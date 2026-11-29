@@ -1,0 +1,329 @@
+{
+ "wb-green-curry": {
+  "ru": {
+   "prep": [
+    ["chicken", "нарежь тонкими ломтиками"],
+    ["greenbeans", "нарежь кусочками 3 см"],
+    ["zucchini", "нарежь полукружьями"],
+    ["cilantro", "отложи несколько листиков для подачи"],
+    ["ginger", "нарежь"],
+    ["chili", "удали семена"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Пробей кинзу ({Q cilantro}), имбирь ({Q ginger}), чили ({Q chili}), цедру и сок лайма ({Q lime}), карри и ложку воды. {BLEND}", "ok": "Ярко-зелёная густая паста.", "why": "Свежая паста из зелени — то, что делает карри зелёным."},
+    {"t": "Обжарь пасту на масле ({Q oil}) 1 минуту, затем влей кокосовое молоко ({Q coconutmilk}).", "fire": "mid", "ok": "Пахнет ярко, по краям выступили капли масла."},
+    {"t": "Добавь курицу ({Q chicken}), фасоль ({Q greenbeans}) и кабачок ({Q zucchini}). {STEW 12}", "fire": "low", "ok": "Курица белая внутри, фасоль мягкая, но хрустит."},
+    {"t": "Приправь рыбным соусом ({Q fishsauce}) и сахаром ({Q sugar}), попробуй: должно быть солёно, сладко и остро одновременно."},
+    {"t": "Подавай с рисом, посыпав листиками кинзы."}
+   ],
+   "swap": "Курица — креветками или тофу. Кабачок — баклажаном."
+  },
+  "en": {
+   "prep": [
+    ["chicken", "slice thinly"],
+    ["greenbeans", "cut into 3 cm pieces"],
+    ["zucchini", "cut into half-moons"],
+    ["cilantro", "keep a few leaves for serving"],
+    ["ginger", "chop"],
+    ["chili", "deseed"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Blend the cilantro ({Q cilantro}), ginger ({Q ginger}), chilli ({Q chili}), lime zest and juice ({Q lime}), curry powder and a spoon of water. {BLEND}", "ok": "A bright green thick paste.", "why": "A fresh herb paste is what makes the curry green."},
+    {"t": "Fry the paste in the oil ({Q oil}) for 1 minute, then pour in the coconut milk ({Q coconutmilk}).", "fire": "mid", "ok": "It smells vivid and drops of oil show at the edges."},
+    {"t": "Add the chicken ({Q chicken}), beans ({Q greenbeans}) and zucchini ({Q zucchini}). {STEW 12}", "fire": "low", "ok": "The chicken is white inside and the beans tender but crisp."},
+    {"t": "Season with the fish sauce ({Q fishsauce}) and sugar ({Q sugar}) and taste: it should be salty, sweet and hot at once."},
+    {"t": "Serve with the rice, scattered with cilantro leaves."}
+   ],
+   "swap": "Chicken — shrimp or tofu. Zucchini — eggplant."
+  },
+  "de": {
+   "prep": [
+    ["chicken", "in dünne Scheiben schneiden"],
+    ["greenbeans", "in 3 cm lange Stücke schneiden"],
+    ["zucchini", "in Halbmonde schneiden"],
+    ["cilantro", "ein paar Blätter zum Servieren aufheben"],
+    ["ginger", "hacken"],
+    ["chili", "entkernen"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Koriander ({Q cilantro}), Ingwer ({Q ginger}), Chili ({Q chili}), Limettenschale und -saft ({Q lime}), Currypulver und einen Löffel Wasser pürieren. {BLEND}", "ok": "Eine leuchtend grüne, dicke Paste.", "why": "Die frische Kräuterpaste macht das Curry grün."},
+    {"t": "Die Paste 1 Minute im Öl ({Q oil}) anbraten, dann die Kokosmilch ({Q coconutmilk}) angießen.", "fire": "mid", "ok": "Es duftet kräftig, am Rand zeigen sich Öltropfen."},
+    {"t": "Hähnchen ({Q chicken}), Bohnen ({Q greenbeans}) und Zucchini ({Q zucchini}) dazugeben. {STEW 12}", "fire": "low", "ok": "Das Hähnchen ist innen weiß, die Bohnen weich, aber knackig."},
+    {"t": "Mit Fischsoße ({Q fishsauce}) und Zucker ({Q sugar}) abschmecken: salzig, süß und scharf zugleich."},
+    {"t": "Mit Reis servieren und mit Korianderblättern bestreuen."}
+   ],
+   "swap": "Hähnchen — Garnelen oder Tofu. Zucchini — Aubergine."
+  }
+ },
+ "wb-yassa": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь тонкими полукольцами — лука должно быть больше, чем курицы"],
+    ["lemon", "выжми сок"],
+    ["garlic", "натри"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Разведи бульон: {ML 150} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Замаринуй курицу ({Q chickenthigh}) с лимонным соком ({Q lemon}), горчицей ({Q mustard}), чесноком ({Q garlic}), паприкой, хлопьями чили и солью на 30 минут.", "why": "Ясса — сенегальское блюдо, где лимон и горчица делают курицу нежной и яркой."},
+    {"t": "Вынь курицу из маринада (маринад сохрани), обсуши и обжарь на масле ({Q oil}). {FRY 8}", "fire": "midhigh", "ok": "Тёмно-золотистая корочка.", "sub": ["Переложи на тарелку."]},
+    {"t": "В той же сковороде томи лук ({Q onion}) с щепоткой соли. {FRY 12}", "fire": "mid", "sub": ["Соскребай лопаткой коричневый налёт со дна."], "ok": "Лук мягкий и золотисто-карамельный."},
+    {"t": "Верни курицу, влей маринад и бульон. {STEW 25}", "fire": "low", "sub": ["Под крышкой."], "ok": "Курица мягкая, лук превратился в густой кисло-сладкий соус."},
+    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Поперчи и подавай курицу с луком на рисе."}
+   ],
+   "swap": "Для детей не клади чили. Рис — кускусом."
+  },
+  "en": {
+   "prep": [
+    ["onion", "slice thinly — there should be more onion than chicken"],
+    ["lemon", "squeeze"],
+    ["garlic", "grate"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Make the stock: {ML 150} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Marinate the chicken ({Q chickenthigh}) in the lemon juice ({Q lemon}), mustard ({Q mustard}), garlic ({Q garlic}), paprika, chilli flakes and salt for 30 minutes.", "why": "Yassa is Senegalese: lemon and mustard make the chicken tender and bright."},
+    {"t": "Lift the chicken out (keep the marinade), pat dry and brown in the oil ({Q oil}). {FRY 8}", "fire": "midhigh", "ok": "A deep golden crust.", "sub": ["Set aside on a plate."]},
+    {"t": "In the same pan cook the onions ({Q onion}) slowly with a pinch of salt. {FRY 12}", "fire": "mid", "sub": ["Scrape up the brown bits from the bottom."], "ok": "The onions are soft and golden-caramel."},
+    {"t": "Return the chicken, pour in the marinade and stock. {STEW 25}", "fire": "low", "sub": ["Covered."], "ok": "The chicken is tender and the onions have become a thick sweet-sour sauce."},
+    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Season with pepper and serve the chicken and onions over the rice."}
+   ],
+   "swap": "For kids, skip the chilli. Rice — couscous."
+  },
+  "de": {
+   "prep": [
+    ["onion", "in dünne Halbringe schneiden — es soll mehr Zwiebel als Hähnchen sein"],
+    ["lemon", "auspressen"],
+    ["garlic", "reiben"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Brühe ansetzen: {ML 150} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chickenthigh}) mit Zitronensaft ({Q lemon}), Senf ({Q mustard}), Knoblauch ({Q garlic}), Paprikapulver, Chiliflocken und Salz 30 Minuten marinieren.", "why": "Yassa stammt aus dem Senegal: Zitrone und Senf machen das Hähnchen zart und frisch."},
+    {"t": "Hähnchen herausnehmen (Marinade aufheben), trocken tupfen und im Öl ({Q oil}) anbraten. {FRY 8}", "fire": "midhigh", "ok": "Eine tief goldbraune Kruste.", "sub": ["Auf einen Teller geben."]},
+    {"t": "In derselben Pfanne die Zwiebeln ({Q onion}) mit einer Prise Salz langsam garen. {FRY 12}", "fire": "mid", "sub": ["Den braunen Bratensatz vom Boden lösen."], "ok": "Die Zwiebeln sind weich und goldkaramellig."},
+    {"t": "Hähnchen zurückgeben, Marinade und Brühe angießen. {STEW 25}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Hähnchen ist zart, die Zwiebeln sind zu einer dicken süßsauren Soße geworden."},
+    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
+    {"t": "Pfeffern und Hähnchen mit Zwiebeln auf dem Reis servieren."}
+   ],
+   "swap": "Für Kinder ohne Chili. Reis — Couscous."
+  }
+ },
+ "wb-chicken-biryani": {
+  "ru": {
+   "prep": [
+    ["rice", "бери басмати; промой и замочи в тёплой воде на 15 минут"],
+    ["onion", "нарежь тонкими полукольцами"],
+    ["chicken", "нарежь кусками 3 см, посоли"],
+    ["cilantro", "порежь"],
+    ["", "Разведи бульон: {ML 150} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) на масле ({Q butter}) до золотистого, добавь курицу ({Q chicken}) и карри. {FRY 8}", "fire": "mid", "ok": "Лук золотисто-коричневый, курица побелела."},
+    {"t": "Слей рис и всыпь его, добавь куркуму, щепотку корицы, лавровый лист и изюм ({Q raisins}), влей бульон.", "why": "Замоченный басмати варится быстрее и получается длинным и рассыпчатым."},
+    {"t": "Доведи до кипения, накрой плотной крышкой. {STEW 20}", "fire": "min", "sub": ["Не открывай крышку и не мешай."], "ok": "Рис впитал всю жидкость, на поверхности видны «дырочки»."},
+    {"t": "Сними с огня и дай постоять 5 минут, затем аккуратно разрыхли вилкой."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и кинзой ({Q cilantro})."}
+   ],
+   "fix": "Пригорело снизу — не мешай, переложи верхний слой, а дно оставь.",
+   "swap": "Изюм — миндалём. Добавь горошек за 5 минут до конца."
+  },
+  "en": {
+   "prep": [
+    ["rice", "use basmati; rinse and soak in warm water for 15 minutes"],
+    ["onion", "slice thinly"],
+    ["chicken", "cut into 3 cm pieces and salt"],
+    ["cilantro", "chop"],
+    ["", "Make the stock: {ML 150} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) in the butter ({Q butter}) until golden, then add the chicken ({Q chicken}) and curry powder. {FRY 8}", "fire": "mid", "ok": "The onion is golden brown and the chicken white."},
+    {"t": "Drain the rice and stir it in with the turmeric, a pinch of cinnamon, bay leaf and raisins ({Q raisins}), then pour in the stock.", "why": "Soaked basmati cooks faster and comes out long and separate."},
+    {"t": "Bring to the boil and cover tightly. {STEW 20}", "fire": "min", "sub": ["Don’t lift the lid or stir."], "ok": "The rice has absorbed all the liquid and there are little holes on the surface."},
+    {"t": "Take off the heat and rest for 5 minutes, then fluff gently with a fork."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and cilantro ({Q cilantro})."}
+   ],
+   "fix": "Caught on the bottom — don’t stir; spoon off the top and leave the base.",
+   "swap": "Raisins — almonds. Add peas 5 minutes before the end."
+  },
+  "de": {
+   "prep": [
+    ["rice", "Basmati nehmen; waschen und 15 Minuten in warmem Wasser einweichen"],
+    ["onion", "in dünne Halbringe schneiden"],
+    ["chicken", "in 3 cm große Stücke schneiden und salzen"],
+    ["cilantro", "hacken"],
+    ["", "Brühe ansetzen: {ML 150} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}) in Butter ({Q butter}) goldbraun braten, dann Hähnchen ({Q chicken}) und Currypulver dazugeben. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun, das Hähnchen weiß."},
+    {"t": "Reis abgießen und mit Kurkuma, einer Prise Zimt, Lorbeer und Rosinen ({Q raisins}) unterrühren, dann die Brühe angießen.", "why": "Eingeweichter Basmati gart schneller und wird lang und körnig."},
+    {"t": "Aufkochen und fest zudecken. {STEW 20}", "fire": "min", "sub": ["Deckel nicht anheben, nicht rühren."], "ok": "Der Reis hat alle Flüssigkeit aufgenommen, auf der Oberfläche sind kleine Löcher."},
+    {"t": "Vom Herd nehmen, 5 Minuten ruhen lassen und vorsichtig mit der Gabel auflockern."},
+    {"t": "Mit Joghurt ({Q yogurt}) und Koriander ({Q cilantro}) servieren."}
+   ],
+   "fix": "Am Boden angesetzt — nicht rühren; die obere Schicht abnehmen und den Boden lassen.",
+   "swap": "Rosinen — Mandeln. 5 Minuten vor Ende Erbsen dazugeben."
+  }
+ },
+ "wb-chicken-rice-salad": {
+  "ru": {
+   "prep": [
+    ["rice", "промой до прозрачной воды"],
+    ["mushrooms", "нарежь пластинами"],
+    ["nuts", "крупно поруби"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари рис ({Q rice}) и, в отдельной кастрюле, курицу ({Q chicken}) в подсоленной воде. {BOIL 15}", "fire": "low", "sub": ["Курицу вари на едва заметном кипении.", "Остуди и нарежь кубиками."], "ok": "Курица белая в самом толстом месте."},
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди, очисти и нарежь."]},
+    {"t": "Обжарь грибы ({Q mushrooms}) на сухой сковороде. {FRY 5}", "fire": "high", "ok": "Грибы подрумянились, жидкости нет.", "why": "Без масла грибы не впитают жир, и салат будет лёгким."},
+    {"t": "Смешай йогурт ({Q yogurt}), майонез ({Q mayo}), лимонный сок ({Q lemon}), горчицу ({Q mustard}), соль и перец."},
+    {"t": "Соедини холодный рис, курицу, грибы, яйцо, орехи ({Q nuts}) и заправку, посыпь петрушкой ({Q parsley}).", "why": "Всё должно остыть, иначе заправка расслоится."}
+   ],
+   "swap": "Рис — булгуром. Грибы — кукурузой."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse until the water runs clear"],
+    ["mushrooms", "slice"],
+    ["nuts", "chop roughly"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Cook the rice ({Q rice}) and, in a separate pan, the chicken ({Q chicken}) in salted water. {BOIL 15}", "fire": "low", "sub": ["Keep the chicken at a bare simmer.", "Cool and dice."], "ok": "The chicken is white at the thickest point."},
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool, peel and chop."]},
+    {"t": "Fry the mushrooms ({Q mushrooms}) in a dry pan. {FRY 5}", "fire": "high", "ok": "The mushrooms are browned with no liquid.", "why": "Without oil the mushrooms don’t soak up fat and the salad stays light."},
+    {"t": "Mix the yogurt ({Q yogurt}), mayo ({Q mayo}), lemon juice ({Q lemon}), mustard ({Q mustard}), salt and pepper."},
+    {"t": "Combine the cold rice, chicken, mushrooms, egg, nuts ({Q nuts}) and dressing and sprinkle with parsley ({Q parsley}).", "why": "Everything must be cool or the dressing splits."}
+   ],
+   "swap": "Rice — bulgur. Mushrooms — corn."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["mushrooms", "in Scheiben schneiden"],
+    ["nuts", "grob hacken"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Reis ({Q rice}) kochen und in einem zweiten Topf das Hähnchen ({Q chicken}) in Salzwasser garen. {BOIL 15}", "fire": "low", "sub": ["Das Hähnchen nur leicht sieden lassen.", "Abkühlen lassen und würfeln."], "ok": "Das Hähnchen ist an der dicksten Stelle weiß."},
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen, schälen und hacken."]},
+    {"t": "Pilze ({Q mushrooms}) in einer trockenen Pfanne braten. {FRY 5}", "fire": "high", "ok": "Die Pilze sind gebräunt, ohne Flüssigkeit.", "why": "Ohne Öl saugen die Pilze kein Fett auf, und der Salat bleibt leicht."},
+    {"t": "Joghurt ({Q yogurt}), Mayo ({Q mayo}), Zitronensaft ({Q lemon}), Senf ({Q mustard}), Salz und Pfeffer verrühren."},
+    {"t": "Kalten Reis, Hähnchen, Pilze, Ei, Nüsse ({Q nuts}) und Dressing mischen und mit Petersilie ({Q parsley}) bestreuen.", "why": "Alles muss abgekühlt sein, sonst trennt sich das Dressing."}
+   ],
+   "swap": "Reis — Bulgur. Pilze — Mais."
+  }
+ },
+ "wb-asian-chicken-salad": {
+  "ru": {
+   "prep": [
+    ["broccoli", "разбери на мелкие соцветия"],
+    ["cabbage", "тонко нашинкуй"],
+    ["carrot", "натри или нарежь соломкой"],
+    ["lettuce", "промой и разорви"],
+    ["orange", "срежь кожуру с плёнкой и нарежь кусочками"]
+   ],
+   "steps": [
+    {"t": "Посоли курицу ({Q chicken}) и смажь каплей масла. {GRILL 10}", "sub": ["Переверни на середине.", "Дай постоять 3 минуты и нарежь полосками."], "ok": "Сок прозрачный."},
+    {"t": "Бланшируй брокколи ({Q broccoli}) и горошек ({Q peas}) в кипящей подсоленной воде. {BOIL 3}", "fire": "high", "sub": ["Сразу промой ледяной водой."], "ok": "Ярко-зелёные и хрустящие."},
+    {"t": "Смешай соевый соус ({Q soy}), масло ({Q oil}), мёд ({Q honey}) и сок лайма ({Q lime})."},
+    {"t": "Собери салат ({Q lettuce}), капусту ({Q cabbage}), морковь ({Q carrot}), брокколи, горошек, апельсин ({Q orange}) и курицу."},
+    {"t": "Полей заправкой и посыпь кунжутом ({Q sesame})."}
+   ],
+   "swap": "Добавь рисовую лапшу или арахис. Апельсин — мандарином."
+  },
+  "en": {
+   "prep": [
+    ["broccoli", "break into small florets"],
+    ["cabbage", "shred thinly"],
+    ["carrot", "grate or cut into matchsticks"],
+    ["lettuce", "rinse and tear"],
+    ["orange", "cut away peel and pith and chop"]
+   ],
+   "steps": [
+    {"t": "Salt the chicken ({Q chicken}) and brush with a drop of oil. {GRILL 10}", "sub": ["Turn halfway.", "Rest for 3 minutes and slice into strips."], "ok": "The juices run clear."},
+    {"t": "Blanch the broccoli ({Q broccoli}) and peas ({Q peas}) in boiling salted water. {BOIL 3}", "fire": "high", "sub": ["Rinse at once in iced water."], "ok": "Bright green and crunchy."},
+    {"t": "Mix the soy sauce ({Q soy}), oil ({Q oil}), honey ({Q honey}) and lime juice ({Q lime})."},
+    {"t": "Assemble the lettuce ({Q lettuce}), cabbage ({Q cabbage}), carrot ({Q carrot}), broccoli, peas, orange ({Q orange}) and chicken."},
+    {"t": "Pour over the dressing and sprinkle with the sesame ({Q sesame})."}
+   ],
+   "swap": "Add rice noodles or peanuts. Orange — mandarin."
+  },
+  "de": {
+   "prep": [
+    ["broccoli", "in kleine Röschen teilen"],
+    ["cabbage", "fein hobeln"],
+    ["carrot", "reiben oder in Stifte schneiden"],
+    ["lettuce", "waschen und zerzupfen"],
+    ["orange", "Schale samt weißer Haut abschneiden und in Stücke schneiden"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) salzen und mit einem Tropfen Öl bestreichen. {GRILL 10}", "sub": ["Nach der Hälfte wenden.", "3 Minuten ruhen lassen und in Streifen schneiden."], "ok": "Der Saft ist klar."},
+    {"t": "Brokkoli ({Q broccoli}) und Erbsen ({Q peas}) in kochendem Salzwasser blanchieren. {BOIL 3}", "fire": "high", "sub": ["Sofort in Eiswasser abschrecken."], "ok": "Leuchtend grün und knackig."},
+    {"t": "Sojasoße ({Q soy}), Öl ({Q oil}), Honig ({Q honey}) und Limettensaft ({Q lime}) verrühren."},
+    {"t": "Salat ({Q lettuce}), Kohl ({Q cabbage}), Karotte ({Q carrot}), Brokkoli, Erbsen, Orange ({Q orange}) und Hähnchen anrichten."},
+    {"t": "Mit dem Dressing beträufeln und mit Sesam ({Q sesame}) bestreuen."}
+   ],
+   "swap": "Reisnudeln oder Erdnüsse dazu. Orange — Mandarine."
+  }
+ },
+ "wb-chicken-arugula-salad": {
+  "ru": {
+   "prep": [
+    ["bread", "нарежь кубиками 1,5 см"],
+    ["cherry", "разрежь пополам"],
+    ["arugula", "промой и обсуши"],
+    ["parmesan", "настрогай овощечисткой лепестками"]
+   ],
+   "steps": [
+    {"t": "Посоли курицу ({Q chicken}) и смажь каплей масла. {GRILL 10}", "sub": ["Переверни на середине."], "ok": "Сок прозрачный.", "why": "Дай курице постоять 3 минуты перед нарезкой — сок останется внутри."},
+    {"t": "Сбрызни хлеб ({Q bread}) маслом. {AIR 180 5}", "ok": "Гренки золотистые и хрустят."},
+    {"t": "Взбей лимонный сок ({Q lemon}), горчицу ({Q mustard}), оставшееся масло ({Q oil}), соль и перец.", "ok": "Заправка стала густой и мутной — эмульгировалась."},
+    {"t": "Выложи рукколу ({Q arugula}) и черри ({Q cherry}), сверху тёплую нарезанную курицу и гренки."},
+    {"t": "Полей заправкой и посыпь пармезаном ({Q parmesan})."}
+   ],
+   "swap": "Добавь авокадо или груши. Гренки — кедровыми орешками."
+  },
+  "en": {
+   "prep": [
+    ["bread", "cut into 1.5 cm cubes"],
+    ["cherry", "halve"],
+    ["arugula", "rinse and dry"],
+    ["parmesan", "shave with a peeler"]
+   ],
+   "steps": [
+    {"t": "Salt the chicken ({Q chicken}) and brush with a drop of oil. {GRILL 10}", "sub": ["Turn halfway."], "ok": "The juices run clear.", "why": "Rest the chicken 3 minutes before slicing so the juices stay inside."},
+    {"t": "Spray the bread ({Q bread}) with oil. {AIR 180 5}", "ok": "The croutons are golden and crisp."},
+    {"t": "Whisk the lemon juice ({Q lemon}), mustard ({Q mustard}), the remaining oil ({Q oil}), salt and pepper.", "ok": "The dressing is thick and cloudy — emulsified."},
+    {"t": "Arrange the arugula ({Q arugula}) and cherry tomatoes ({Q cherry}), with the warm sliced chicken and croutons on top."},
+    {"t": "Drizzle with the dressing and scatter with the parmesan ({Q parmesan})."}
+   ],
+   "swap": "Add avocado or pear. Croutons — pine nuts."
+  },
+  "de": {
+   "prep": [
+    ["bread", "in 1,5 cm große Würfel schneiden"],
+    ["cherry", "halbieren"],
+    ["arugula", "waschen und trocknen"],
+    ["parmesan", "mit dem Sparschäler hobeln"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) salzen und mit einem Tropfen Öl bestreichen. {GRILL 10}", "sub": ["Nach der Hälfte wenden."], "ok": "Der Saft ist klar.", "why": "Das Hähnchen 3 Minuten ruhen lassen, dann bleibt der Saft drin."},
+    {"t": "Brot ({Q bread}) mit Öl besprühen. {AIR 180 5}", "ok": "Die Croûtons sind goldbraun und knusprig."},
+    {"t": "Zitronensaft ({Q lemon}), Senf ({Q mustard}), restliches Öl ({Q oil}), Salz und Pfeffer verquirlen.", "ok": "Das Dressing ist dick und trüb — emulgiert."},
+    {"t": "Rucola ({Q arugula}) und Cherrytomaten ({Q cherry}) anrichten, warmes geschnittenes Hähnchen und Croûtons darauf."},
+    {"t": "Mit dem Dressing beträufeln und mit Parmesan ({Q parmesan}) bestreuen."}
+   ],
+   "swap": "Avocado oder Birne dazu. Croûtons — Pinienkerne."
+  }
+ }
+}

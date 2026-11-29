@@ -1,0 +1,341 @@
+{
+ "wb-general-tso": {
+  "ru": {
+   "prep": [
+    ["chickenthigh", "нарежь кусочками 3 см"],
+    ["egg", "взбей"],
+    ["ginger", "натри"],
+    ["garlic", "натри"],
+    ["chili", "порежь"],
+    ["broccoli", "разбери на соцветия"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Смешай курицу ({Q chickenthigh}) с яйцом ({Q egg}), половиной соевого соуса ({Q soy 1/2}) и крахмалом ({Q starch}).", "ok": "Каждый кусочек покрыт тонким липким слоем."},
+    {"t": "Выложи в один слой и сбрызни половиной масла ({Q oil 1/2}). {AIR 200 15}", "sub": ["Встряхни на середине."], "ok": "Корочка хрустит и золотится.", "why": "Аэрогриль заменяет фритюр — меньше масла, хруст тот же."},
+    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min", "sub": ["Брокколи ({Q broccoli}) опусти в кипящую подсоленную воду на 3 минуты отдельно."]},
+    {"t": "На оставшемся масле обжарь имбирь, чеснок и чили ({Q chili}) 30 секунд, добавь оставшийся соевый соус, сахар ({Q sugar}), ложку уксуса ({Q vinegar}) и воду ({ML 50}). {FRY 2}", "fire": "mid", "ok": "Соус загустел до сиропа и блестит."},
+    {"t": "Вмешай курицу в соус прямо перед подачей, посыпь кунжутом ({Q sesame}), подавай с рисом и брокколи.", "why": "Если курица полежит в соусе, корочка размокнет."}
+   ],
+   "swap": "Аэрогриль — духовка 220 °C, 20 минут. Курица — тофу."
+  },
+  "en": {
+   "prep": [
+    ["chickenthigh", "cut into 3 cm pieces"],
+    ["egg", "beat"],
+    ["ginger", "grate"],
+    ["garlic", "grate"],
+    ["chili", "chop"],
+    ["broccoli", "break into florets"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Mix the chicken ({Q chickenthigh}) with the egg ({Q egg}), half the soy sauce ({Q soy 1/2}) and the starch ({Q starch}).", "ok": "Every piece has a thin sticky coating."},
+    {"t": "Lay in a single layer and spray with half the oil ({Q oil 1/2}). {AIR 200 15}", "sub": ["Shake halfway through."], "ok": "The coating is crisp and golden.", "why": "The air fryer stands in for deep-frying — less oil, same crunch."},
+    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min", "sub": ["Boil the broccoli ({Q broccoli}) separately in salted water for 3 minutes."]},
+    {"t": "In the remaining oil fry the ginger, garlic and chilli ({Q chili}) for 30 seconds, then add the rest of the soy sauce, sugar ({Q sugar}), a spoon of vinegar ({Q vinegar}) and water ({ML 50}). {FRY 2}", "fire": "mid", "ok": "The sauce has thickened to a glossy syrup."},
+    {"t": "Toss the chicken in the sauce just before serving, sprinkle with the sesame ({Q sesame}) and serve with the rice and broccoli.", "why": "Leave the chicken sitting in sauce and the crust goes soft."}
+   ],
+   "swap": "No air fryer — oven at 220 °C for 20 minutes. Chicken — tofu."
+  },
+  "de": {
+   "prep": [
+    ["chickenthigh", "in 3 cm große Stücke schneiden"],
+    ["egg", "verquirlen"],
+    ["ginger", "reiben"],
+    ["garlic", "reiben"],
+    ["chili", "hacken"],
+    ["broccoli", "in Röschen teilen"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chickenthigh}) mit Ei ({Q egg}), der Hälfte der Sojasoße ({Q soy 1/2}) und Stärke ({Q starch}) mischen.", "ok": "Jedes Stück ist dünn und klebrig überzogen."},
+    {"t": "In einer Lage hineinlegen und mit der Hälfte des Öls ({Q oil 1/2}) besprühen. {AIR 200 15}", "sub": ["Nach der Hälfte schütteln."], "ok": "Die Hülle ist knusprig und goldbraun.", "why": "Die Heißluftfritteuse ersetzt das Frittieren — weniger Öl, gleicher Crunch."},
+    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min", "sub": ["Brokkoli ({Q broccoli}) separat 3 Minuten in Salzwasser kochen."]},
+    {"t": "Im restlichen Öl Ingwer, Knoblauch und Chili ({Q chili}) 30 Sekunden braten, dann restliche Sojasoße, Zucker ({Q sugar}), einen Löffel Essig ({Q vinegar}) und Wasser ({ML 50}) dazugeben. {FRY 2}", "fire": "mid", "ok": "Die Soße ist zu einem glänzenden Sirup eingedickt."},
+    {"t": "Das Hähnchen erst kurz vor dem Servieren in der Soße schwenken, mit Sesam ({Q sesame}) bestreuen und mit Reis und Brokkoli servieren.", "why": "Liegt das Hähnchen in der Soße, wird die Kruste weich."}
+   ],
+   "swap": "Ohne Heißluftfritteuse — Ofen 220 °C, 20 Minuten. Hähnchen — Tofu."
+  }
+ },
+ "wb-honey-garlic-chicken": {
+  "ru": {
+   "prep": [
+    ["chicken", "если филе толстое, разрежь вдоль пополам; обсуши"],
+    ["garlic", "натри"],
+    ["greenbeans", "срежь кончики"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Посоли, поперчи курицу ({Q chicken}) и обжарь на масле ({Q oil}) с двух сторон. {FRY 10}", "fire": "mid", "ok": "В самом толстом месте мясо белое, сок прозрачный."},
+    {"t": "Смешай мёд ({Q honey}), соевый соус ({Q soy}) и чеснок ({Q garlic}), влей на сковороду и переворачивай курицу в глазури. {FRY 2}", "fire": "low", "ok": "Глазурь загустела, курица блестит.", "why": "На слабом огне мёд карамелизуется, а не горит."},
+    {"t": "Отвари стручковую фасоль ({Q greenbeans}) в подсоленной воде. {BOIL 5}", "fire": "high"},
+    {"t": "Нарежь курицу ломтиками, подавай с рисом и фасолью, полей остатками глазури и посыпь кунжутом ({Q sesame})."}
+   ],
+   "swap": "Филе — бёдрами (жарь на 4 минуты дольше). Фасоль — брокколи."
+  },
+  "en": {
+   "prep": [
+    ["chicken", "if the fillet is thick, halve horizontally; pat dry"],
+    ["garlic", "grate"],
+    ["greenbeans", "trim"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Season the chicken ({Q chicken}) and fry in the oil ({Q oil}) on both sides. {FRY 10}", "fire": "mid", "ok": "The meat is white at the thickest point and the juices clear."},
+    {"t": "Mix the honey ({Q honey}), soy sauce ({Q soy}) and garlic ({Q garlic}), pour into the pan and turn the chicken in the glaze. {FRY 2}", "fire": "low", "ok": "The glaze has thickened and the chicken is glossy.", "why": "On low heat the honey caramelises rather than burns."},
+    {"t": "Boil the green beans ({Q greenbeans}) in salted water. {BOIL 5}", "fire": "high"},
+    {"t": "Slice the chicken and serve with the rice and beans, spoon over the rest of the glaze and sprinkle with the sesame ({Q sesame})."}
+   ],
+   "swap": "Breast — thighs (fry 4 minutes longer). Beans — broccoli."
+  },
+  "de": {
+   "prep": [
+    ["chicken", "dickes Filet waagerecht halbieren; trocken tupfen"],
+    ["garlic", "reiben"],
+    ["greenbeans", "putzen"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Hähnchen ({Q chicken}) salzen, pfeffern und im Öl ({Q oil}) von beiden Seiten braten. {FRY 10}", "fire": "mid", "ok": "An der dicksten Stelle ist das Fleisch weiß, der Saft klar."},
+    {"t": "Honig ({Q honey}), Sojasoße ({Q soy}) und Knoblauch ({Q garlic}) mischen, in die Pfanne gießen und das Hähnchen darin wenden. {FRY 2}", "fire": "low", "ok": "Die Glasur ist eingedickt, das Hähnchen glänzt.", "why": "Bei schwacher Hitze karamellisiert der Honig, statt zu verbrennen."},
+    {"t": "Grüne Bohnen ({Q greenbeans}) in Salzwasser kochen. {BOIL 5}", "fire": "high"},
+    {"t": "Hähnchen in Scheiben schneiden, mit Reis und Bohnen servieren, mit der restlichen Glasur beträufeln und mit Sesam ({Q sesame}) bestreuen."}
+   ],
+   "swap": "Brust — Oberschenkel (4 Minuten länger braten). Bohnen — Brokkoli."
+  }
+ },
+ "wb-greek-chicken": {
+  "ru": {
+   "prep": [
+    ["garlic", "натри"],
+    ["mint", "мелко порежь"],
+    ["tomato", "нарежь крупными кусками"],
+    ["cucumber", "нарежь полукружьями"],
+    ["redonion", "нарежь тонкими кольцами"]
+   ],
+   "steps": [
+    {"t": "Смешай масло ({Q oil}), лимонный сок ({Q lemon}), чеснок ({Q garlic}), сушёные травы, тимьян, розмарин, мяту ({Q mint}), соль и перец. Замаринуй курицу ({Q chickenthigh}) на 15 минут."},
+    {"t": "{GRILL 15}", "sub": ["Переворачивай каждые 4–5 минут."], "ok": "Корочка с тёмными полосками, сок прозрачный.", "why": "Бёдра на гриле прощают лишнюю минуту — остаются сочными."},
+    {"t": "Смешай помидор ({Q tomato}), огурец ({Q cucumber}) и лук ({Q redonion}), посоли, сверху раскроши фету ({Q feta})."},
+    {"t": "Прогрей питу ({Q pita}) на сухой сковороде или на гриле 30 секунд."},
+    {"t": "Дай курице постоять 3 минуты и подавай с салатом и питой."}
+   ],
+   "swap": "Гриль — сковорода, по 6–7 минут с каждой стороны. Добавь цацики."
+  },
+  "en": {
+   "prep": [
+    ["garlic", "grate"],
+    ["mint", "chop finely"],
+    ["tomato", "cut into chunks"],
+    ["cucumber", "cut into half-moons"],
+    ["redonion", "slice into thin rings"]
+   ],
+   "steps": [
+    {"t": "Mix the oil ({Q oil}), lemon juice ({Q lemon}), garlic ({Q garlic}), dried herbs, thyme, rosemary, mint ({Q mint}), salt and pepper. Marinate the chicken ({Q chickenthigh}) for 15 minutes."},
+    {"t": "{GRILL 15}", "sub": ["Turn every 4–5 minutes."], "ok": "The crust has dark stripes and the juices run clear.", "why": "Thighs on the grill forgive an extra minute and stay juicy."},
+    {"t": "Mix the tomato ({Q tomato}), cucumber ({Q cucumber}) and onion ({Q redonion}), salt and crumble the feta ({Q feta}) on top."},
+    {"t": "Warm the pita ({Q pita}) in a dry pan or on the grill for 30 seconds."},
+    {"t": "Rest the chicken for 3 minutes and serve with the salad and pita."}
+   ],
+   "swap": "No grill — a pan, 6–7 minutes each side. Add tzatziki."
+  },
+  "de": {
+   "prep": [
+    ["garlic", "reiben"],
+    ["mint", "fein hacken"],
+    ["tomato", "in grobe Stücke schneiden"],
+    ["cucumber", "in Halbmonde schneiden"],
+    ["redonion", "in dünne Ringe schneiden"]
+   ],
+   "steps": [
+    {"t": "Öl ({Q oil}), Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}), getrocknete Kräuter, Thymian, Rosmarin, Minze ({Q mint}), Salz und Pfeffer verrühren. Das Hähnchen ({Q chickenthigh}) 15 Minuten marinieren."},
+    {"t": "{GRILL 15}", "sub": ["Alle 4–5 Minuten wenden."], "ok": "Die Kruste hat dunkle Streifen, der Saft ist klar.", "why": "Oberschenkel verzeihen auf dem Grill eine Minute mehr und bleiben saftig."},
+    {"t": "Tomate ({Q tomato}), Gurke ({Q cucumber}) und Zwiebel ({Q redonion}) mischen, salzen und Feta ({Q feta}) darüberbröseln."},
+    {"t": "Pita ({Q pita}) 30 Sekunden in einer trockenen Pfanne oder auf dem Grill erwärmen."},
+    {"t": "Das Hähnchen 3 Minuten ruhen lassen und mit Salat und Pita servieren."}
+   ],
+   "swap": "Ohne Grill — Pfanne, je Seite 6–7 Minuten. Tzatziki dazu."
+  }
+ },
+ "wb-jerk-chicken": {
+  "ru": {
+   "prep": [
+    ["ginger", "натри"],
+    ["blackbeans", "промой и слей"],
+    ["cilantro", "порежь"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Смешай горчицу ({Q mustard}), тимьян, корицу, мускат, хлопья чили, имбирь ({Q ginger}), сок лайма ({Q lime}), масло ({Q oil}), соль и перец.", "why": "Джерк — ямайская смесь: острое, пряное и сладковатое одновременно."},
+    {"t": "Натри курицу ({Q chicken}) пастой со всех сторон и оставь на 20 минут."},
+    {"t": "{BAKE 200 25}", "ok": "Курица с тёмной корочкой, сок прозрачный."},
+    {"t": "Тем временем отвари рис ({Q rice}), в последние 3 минуты вмешай фасоль ({Q blackbeans}). {BOIL 15}", "fire": "min"},
+    {"t": "Подавай курицу с рисом и фасолью, посыпь кинзой ({Q cilantro})."}
+   ],
+   "swap": "Для детей чили не добавляй. Фасоль — красной."
+  },
+  "en": {
+   "prep": [
+    ["ginger", "grate"],
+    ["blackbeans", "rinse and drain"],
+    ["cilantro", "chop"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Mix the mustard ({Q mustard}), thyme, cinnamon, nutmeg, chilli flakes, ginger ({Q ginger}), lime juice ({Q lime}), oil ({Q oil}), salt and pepper.", "why": "Jerk is a Jamaican blend: hot, spicy and slightly sweet all at once."},
+    {"t": "Rub the paste all over the chicken ({Q chicken}) and leave for 20 minutes."},
+    {"t": "{BAKE 200 25}", "ok": "The chicken has a dark crust and the juices run clear."},
+    {"t": "Meanwhile cook the rice ({Q rice}), stirring in the beans ({Q blackbeans}) for the last 3 minutes. {BOIL 15}", "fire": "min"},
+    {"t": "Serve the chicken with the rice and beans, sprinkled with the cilantro ({Q cilantro})."}
+   ],
+   "swap": "For kids, leave out the chilli. Black beans — kidney beans."
+  },
+  "de": {
+   "prep": [
+    ["ginger", "reiben"],
+    ["blackbeans", "abspülen und abtropfen lassen"],
+    ["cilantro", "hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Senf ({Q mustard}), Thymian, Zimt, Muskat, Chiliflocken, Ingwer ({Q ginger}), Limettensaft ({Q lime}), Öl ({Q oil}), Salz und Pfeffer verrühren.", "why": "Jerk ist eine jamaikanische Mischung: scharf, würzig und leicht süß zugleich."},
+    {"t": "Das Hähnchen ({Q chicken}) rundum mit der Paste einreiben und 20 Minuten ziehen lassen."},
+    {"t": "{BAKE 200 25}", "ok": "Das Hähnchen hat eine dunkle Kruste, der Saft ist klar."},
+    {"t": "Inzwischen den Reis ({Q rice}) kochen, in den letzten 3 Minuten die Bohnen ({Q blackbeans}) unterrühren. {BOIL 15}", "fire": "min"},
+    {"t": "Hähnchen mit Reis und Bohnen servieren und mit Koriander ({Q cilantro}) bestreuen."}
+   ],
+   "swap": "Für Kinder ohne Chili. Schwarze Bohnen — Kidneybohnen."
+  }
+ },
+ "wb-khao-pad-gai": {
+  "ru": {
+   "prep": [
+    ["rice", "лучше вчерашний; если варишь сейчас — свари заранее и разложи остывать тонким слоем"],
+    ["chicken", "нарежь тонкими полосками"],
+    ["garlic", "нарежь мелко"],
+    ["onion", "нарежь дольками"],
+    ["tomato", "нарежь дольками"],
+    ["greenonion", "нарежь кусочками 3 см"],
+    ["egg", "разбей в чашку"]
+   ],
+   "steps": [
+    {"t": "Если риса нет — свари ({Q rice}) и остуди. {BOIL 15}", "fire": "min", "why": "Тёплый рис слипнется в кашу; холодный обжаривается отдельными зёрнами."},
+    {"t": "Сильно разогрей масло ({Q oil}) в воке или сковороде, обжарь чеснок 20 секунд, затем курицу ({Q chicken}). {FRY 5}", "fire": "high", "ok": "Курица белая и местами подрумянилась."},
+    {"t": "Сдвинь курицу к краю, вбей яйцо ({Q egg}) и перемешай его, пока не схватится.", "fire": "high"},
+    {"t": "Добавь лук ({Q onion}), рис, рыбный ({Q fishsauce}) и соевый ({Q soy}) соусы. {FRY 4}", "fire": "high", "sub": ["Постоянно подбрасывай и разминай комки лопаткой."], "ok": "Рис горячий, рассыпчатый, слегка подрумянился."},
+    {"t": "Вмешай помидор ({Q tomato}) и зелёный лук ({Q greenonion}), подавай с кинзой ({Q cilantro}) и долькой лайма ({Q lime})."}
+   ],
+   "swap": "Курица — креветками. Рыбный соус — ещё ложкой соевого."
+  },
+  "en": {
+   "prep": [
+    ["rice", "day-old is best; if cooking now, cook ahead and spread out thinly to cool"],
+    ["chicken", "cut into thin strips"],
+    ["garlic", "chop finely"],
+    ["onion", "cut into wedges"],
+    ["tomato", "cut into wedges"],
+    ["greenonion", "cut into 3 cm pieces"],
+    ["egg", "crack into a cup"]
+   ],
+   "steps": [
+    {"t": "If you have no cooked rice, cook it ({Q rice}) and cool. {BOIL 15}", "fire": "min", "why": "Warm rice clumps into mush; cold rice fries into separate grains."},
+    {"t": "Heat the oil ({Q oil}) hard in a wok or pan, fry the garlic for 20 seconds, then the chicken ({Q chicken}). {FRY 5}", "fire": "high", "ok": "The chicken is white and browned in places."},
+    {"t": "Push the chicken aside, crack in the egg ({Q egg}) and scramble until set.", "fire": "high"},
+    {"t": "Add the onion ({Q onion}), rice, fish sauce ({Q fishsauce}) and soy sauce ({Q soy}). {FRY 4}", "fire": "high", "sub": ["Keep tossing and break up lumps with the spatula."], "ok": "The rice is hot, separate and lightly toasted."},
+    {"t": "Stir in the tomato ({Q tomato}) and green onion ({Q greenonion}) and serve with the cilantro ({Q cilantro}) and a lime wedge ({Q lime})."}
+   ],
+   "swap": "Chicken — shrimp. Fish sauce — another spoon of soy."
+  },
+  "de": {
+   "prep": [
+    ["rice", "am besten vom Vortag; wenn frisch gekocht, vorher kochen und dünn ausgebreitet abkühlen lassen"],
+    ["chicken", "in dünne Streifen schneiden"],
+    ["garlic", "fein hacken"],
+    ["onion", "in Spalten schneiden"],
+    ["tomato", "in Spalten schneiden"],
+    ["greenonion", "in 3 cm lange Stücke schneiden"],
+    ["egg", "in eine Tasse aufschlagen"]
+   ],
+   "steps": [
+    {"t": "Falls kein gekochter Reis da ist, Reis ({Q rice}) kochen und abkühlen lassen. {BOIL 15}", "fire": "min", "why": "Warmer Reis klumpt zu Brei; kalter Reis brät zu einzelnen Körnern."},
+    {"t": "Öl ({Q oil}) im Wok oder in der Pfanne stark erhitzen, Knoblauch 20 Sekunden braten, dann das Hähnchen ({Q chicken}). {FRY 5}", "fire": "high", "ok": "Das Hähnchen ist weiß und stellenweise gebräunt."},
+    {"t": "Hähnchen zur Seite schieben, Ei ({Q egg}) hineingeben und verrühren, bis es stockt.", "fire": "high"},
+    {"t": "Zwiebel ({Q onion}), Reis, Fischsoße ({Q fishsauce}) und Sojasoße ({Q soy}) dazugeben. {FRY 4}", "fire": "high", "sub": ["Ständig schwenken und Klumpen mit dem Wender zerdrücken."], "ok": "Der Reis ist heiß, körnig und leicht angeröstet."},
+    {"t": "Tomate ({Q tomato}) und Frühlingszwiebel ({Q greenonion}) unterheben und mit Koriander ({Q cilantro}) und einer Limettenspalte ({Q lime}) servieren."}
+   ],
+   "swap": "Hähnchen — Garnelen. Fischsoße — noch ein Löffel Sojasoße."
+  }
+ },
+ "wb-chicken-korma": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["ginger", "натри"],
+    ["garlic", "натри"],
+    ["chicken", "нарежь кусками 3 см"],
+    ["almonds", "измельчи в блендере или ступке в крошку"],
+    ["yogurt", "достань заранее, чтобы был комнатной температуры"],
+    ["rice", "промой до прозрачной воды"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 8}", "fire": "mid", "ok": "Лук золотистый и сладкий.", "why": "Хорошо обжаренный лук — основа мягкого сливочного вкуса кормы."},
+    {"t": "Добавь имбирь ({Q ginger}), чеснок ({Q garlic}), кориандр, зиру, мускат и корицу, через 30 секунд — курицу ({Q chicken}). {FRY 5}", "fire": "mid", "ok": "Курица побелела со всех сторон."},
+    {"t": "Убавь огонь, вмешай йогурт ({Q yogurt}) по ложке, затем влей воду ({ML 100}). {STEW 20}", "fire": "low", "why": "Холодный йогурт на сильном огне сворачивается хлопьями."},
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Добавь миндаль ({Q almonds}) и сливки ({Q cream}), посоли и прогрей ещё 5 минут.", "fire": "low", "ok": "Соус густой, кремовый, бледно-золотистый."},
+    {"t": "Подавай с рисом и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Миндаль — кешью. Сливки — кокосовым молоком."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["ginger", "grate"],
+    ["garlic", "grate"],
+    ["chicken", "cut into 3 cm pieces"],
+    ["almonds", "grind to crumbs in a blender or mortar"],
+    ["yogurt", "take out ahead to reach room temperature"],
+    ["rice", "rinse until the water runs clear"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 8}", "fire": "mid", "ok": "The onion is golden and sweet.", "why": "Well-browned onion is the base of korma’s mild, creamy flavour."},
+    {"t": "Add the ginger ({Q ginger}), garlic ({Q garlic}), coriander, cumin, nutmeg and cinnamon, then after 30 seconds the chicken ({Q chicken}). {FRY 5}", "fire": "mid", "ok": "The chicken is white all over."},
+    {"t": "Turn down the heat, stir in the yogurt ({Q yogurt}) a spoon at a time, then add the water ({ML 100}). {STEW 20}", "fire": "low", "why": "Cold yogurt on high heat curdles."},
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Add the almonds ({Q almonds}) and cream ({Q cream}), salt and heat for 5 minutes more.", "fire": "low", "ok": "The sauce is thick, creamy and pale gold."},
+    {"t": "Serve with the rice and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Almonds — cashews. Cream — coconut milk."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["ginger", "reiben"],
+    ["garlic", "reiben"],
+    ["chicken", "in 3 cm große Stücke schneiden"],
+    ["almonds", "im Mixer oder Mörser fein mahlen"],
+    ["yogurt", "rechtzeitig herausnehmen, damit er Zimmertemperatur hat"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Die Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun und süß.", "why": "Gut gebräunte Zwiebel ist die Basis des milden, cremigen Korma-Geschmacks."},
+    {"t": "Ingwer ({Q ginger}), Knoblauch ({Q garlic}), Koriander, Kreuzkümmel, Muskat und Zimt dazugeben, nach 30 Sekunden das Hähnchen ({Q chicken}). {FRY 5}", "fire": "mid", "ok": "Das Hähnchen ist rundum weiß."},
+    {"t": "Hitze reduzieren, den Joghurt ({Q yogurt}) löffelweise einrühren, dann Wasser ({ML 100}) angießen. {STEW 20}", "fire": "low", "why": "Kalter Joghurt flockt bei starker Hitze aus."},
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Mandeln ({Q almonds}) und Sahne ({Q cream}) dazugeben, salzen und weitere 5 Minuten erhitzen.", "fire": "low", "ok": "Die Soße ist dick, cremig und hellgolden."},
+    {"t": "Mit Reis und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Mandeln — Cashews. Sahne — Kokosmilch."
+  }
+ }
+}

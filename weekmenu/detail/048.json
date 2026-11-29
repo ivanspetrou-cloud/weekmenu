@@ -1,0 +1,329 @@
+{
+ "wb-musakhan": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь тонкими полукольцами — его много, так и задумано"],
+    ["lemon", "сними тонкую цедру и выжми сок"],
+    ["parsley", "порежь"],
+    ["", "Разогрей духовку."]
+   ],
+   "steps": [
+    {"t": "Томи лук ({Q onion}) на масле ({Q oil}) с щепоткой соли. {FRY 12}", "fire": "low", "sub": ["Помешивай каждые 2–3 минуты."], "ok": "Лук мягкий, сладкий, светло-золотистый.", "why": "Медленно томлёный лук — главное в мусахане, он становится соусом."},
+    {"t": "Приправь курицу ({Q chickenthigh}) солью, перцем, паприкой, цедрой и соком лимона ({Q lemon}).", "why": "Традиционно берут сумах; лимонная цедра даёт похожую кислинку."},
+    {"t": "Выложи половину лука в форму, сверху курицу. {BAKE 200 25}", "ok": "Курица подрумянилась, сок прозрачный."},
+    {"t": "Подрумянь миндаль ({Q almonds}) на сухой сковороде. {FRY 2}", "fire": "mid"},
+    {"t": "Положи питу ({Q pita}) на противень, выложи оставшийся лук и курицу. {BAKE 200 5}", "ok": "Края питы хрустят, низ пропитался соком."},
+    {"t": "Посыпь миндалём и петрушкой ({Q parsley})."}
+   ],
+   "swap": "Пита — лавашом. Миндаль — кедровыми орешками."
+  },
+  "en": {
+   "prep": [
+    ["onion", "slice thinly — there’s a lot of it, that’s the idea"],
+    ["lemon", "zest thinly and squeeze"],
+    ["parsley", "chop"],
+    ["", "Preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Cook the onion ({Q onion}) slowly in the oil ({Q oil}) with a pinch of salt. {FRY 12}", "fire": "low", "sub": ["Stir every 2–3 minutes."], "ok": "The onion is soft, sweet and pale golden.", "why": "Slow-cooked onion is the heart of musakhan — it becomes the sauce."},
+    {"t": "Season the chicken ({Q chickenthigh}) with salt, pepper, paprika and the lemon zest and juice ({Q lemon}).", "why": "Sumac is traditional; lemon zest gives a similar tang."},
+    {"t": "Put half the onion in a dish and the chicken on top. {BAKE 200 25}", "ok": "The chicken is browned and the juices clear."},
+    {"t": "Toast the almonds ({Q almonds}) in a dry pan. {FRY 2}", "fire": "mid"},
+    {"t": "Lay the pita ({Q pita}) on a tray and top with the remaining onion and the chicken. {BAKE 200 5}", "ok": "The pita edges are crisp and the base has soaked up the juices."},
+    {"t": "Sprinkle with the almonds and parsley ({Q parsley})."}
+   ],
+   "swap": "Pita — lavash. Almonds — pine nuts."
+  },
+  "de": {
+   "prep": [
+    ["onion", "in dünne Halbringe schneiden — es ist viel, das ist Absicht"],
+    ["lemon", "Schale dünn abreiben und Saft auspressen"],
+    ["parsley", "hacken"],
+    ["", "Den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Die Zwiebel ({Q onion}) im Öl ({Q oil}) mit einer Prise Salz langsam garen. {FRY 12}", "fire": "low", "sub": ["Alle 2–3 Minuten umrühren."], "ok": "Die Zwiebel ist weich, süß und hellgolden.", "why": "Langsam gegarte Zwiebel ist das Herz des Musakhan — sie wird zur Soße."},
+    {"t": "Hähnchen ({Q chickenthigh}) mit Salz, Pfeffer, Paprikapulver, Zitronenschale und -saft ({Q lemon}) würzen.", "why": "Traditionell nimmt man Sumach; Zitronenschale gibt eine ähnliche Säure."},
+    {"t": "Die Hälfte der Zwiebel in eine Form geben, das Hähnchen darauflegen. {BAKE 200 25}", "ok": "Das Hähnchen ist gebräunt, der Saft klar."},
+    {"t": "Mandeln ({Q almonds}) in einer trockenen Pfanne rösten. {FRY 2}", "fire": "mid"},
+    {"t": "Pita ({Q pita}) auf ein Blech legen, restliche Zwiebel und Hähnchen darauf verteilen. {BAKE 200 5}", "ok": "Die Ränder der Pita sind knusprig, der Boden hat den Saft aufgesogen."},
+    {"t": "Mit Mandeln und Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "swap": "Pita — Lavasch. Mandeln — Pinienkerne."
+  }
+ },
+ "wb-pad-kra-pao": {
+  "ru": {
+   "prep": [
+    ["garlic", "мелко поруби"],
+    ["chili", "мелко порежь"],
+    ["greenbeans", "нарежь кусочками 1 см"],
+    ["basil", "оборви листья"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Смешай рыбный ({Q fishsauce}) и соевый ({Q soy}) соусы с сахаром ({Q sugar})."]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Сильно разогрей масло ({Q oil}), обжарь чеснок и чили ({Q chili}) 30 секунд.", "fire": "high", "why": "Не отходи: чеснок за минуту становится горьким."},
+    {"t": "Добавь фарш ({Q chickenmince}) и фасоль ({Q greenbeans}). {FRY 6}", "fire": "high", "sub": ["Разбивай фарш лопаткой на мелкие кусочки."], "ok": "Фарш рассыпчатый и подрумяненный, фасоль ярко-зелёная."},
+    {"t": "Влей соус, перемешай и сними с огня. Вмешай базилик ({Q basil}).", "ok": "Базилик только опал и сильно пахнет."},
+    {"t": "Пожарь яйцо ({Q egg}) на сильном огне. {FRY 3}", "fire": "high", "ok": "Края кружевные и хрустящие, желток жидкий.", "why": "По-тайски яйцо жарят в горячем масле — края становятся хрустящими."},
+    {"t": "Подавай курицу на рисе, сверху — яйцо."}
+   ],
+   "swap": "Курица — свиным фаршем. Для детей чили убери."
+  },
+  "en": {
+   "prep": [
+    ["garlic", "chop finely"],
+    ["chili", "chop finely"],
+    ["greenbeans", "cut into 1 cm pieces"],
+    ["basil", "pick the leaves"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Mix the fish sauce ({Q fishsauce}) and soy sauce ({Q soy}) with the sugar ({Q sugar})."]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Heat the oil ({Q oil}) hard and fry the garlic and chilli ({Q chili}) for 30 seconds.", "fire": "high", "why": "Stay put: garlic turns bitter within a minute."},
+    {"t": "Add the mince ({Q chickenmince}) and beans ({Q greenbeans}). {FRY 6}", "fire": "high", "sub": ["Break the mince into small bits with the spatula."], "ok": "The mince is crumbly and browned and the beans bright green."},
+    {"t": "Pour in the sauce, toss and take off the heat. Stir in the basil ({Q basil}).", "ok": "The basil has just wilted and smells strong."},
+    {"t": "Fry the egg ({Q egg}) over high heat. {FRY 3}", "fire": "high", "ok": "The edges are lacy and crisp and the yolk runny.", "why": "The Thai way is to fry the egg in hot oil so the edges crisp up."},
+    {"t": "Serve the chicken on the rice with the egg on top."}
+   ],
+   "swap": "Chicken — pork mince. For kids, leave out the chilli."
+  },
+  "de": {
+   "prep": [
+    ["garlic", "fein hacken"],
+    ["chili", "fein hacken"],
+    ["greenbeans", "in 1 cm lange Stücke schneiden"],
+    ["basil", "Blätter abzupfen"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Fischsoße ({Q fishsauce}) und Sojasoße ({Q soy}) mit Zucker ({Q sugar}) verrühren."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Öl ({Q oil}) stark erhitzen und Knoblauch mit Chili ({Q chili}) 30 Sekunden braten.", "fire": "high", "why": "Dabeibleiben: Knoblauch wird in einer Minute bitter."},
+    {"t": "Hackfleisch ({Q chickenmince}) und Bohnen ({Q greenbeans}) dazugeben. {FRY 6}", "fire": "high", "sub": ["Das Hack mit dem Wender in kleine Stücke zerteilen."], "ok": "Das Hack ist krümelig und gebräunt, die Bohnen leuchtend grün."},
+    {"t": "Soße angießen, durchschwenken und vom Herd nehmen. Basilikum ({Q basil}) unterrühren.", "ok": "Das Basilikum ist gerade zusammengefallen und duftet stark."},
+    {"t": "Das Ei ({Q egg}) bei starker Hitze braten. {FRY 3}", "fire": "high", "ok": "Die Ränder sind spitzenartig und knusprig, das Eigelb flüssig.", "why": "Auf thailändische Art wird das Ei in heißem Öl gebraten, damit die Ränder knusprig werden."},
+    {"t": "Hähnchen auf dem Reis servieren, das Ei obendrauf."}
+   ],
+   "swap": "Hähnchen — Schweinehack. Für Kinder ohne Chili."
+  }
+ },
+ "wb-peri-peri": {
+  "ru": {
+   "prep": [
+    ["bellpepper", "удали семена и нарежь крупно"],
+    ["chili", "удали семена"],
+    ["onion", "нарежь крупно"],
+    ["potato", "нарежь дольками, обсуши"],
+    ["lettuce", "промой и обсуши"],
+    ["parsley", "порежь"],
+    ["", "Разогрей духовку, застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Пробей перец ({Q bellpepper}), чили ({Q chili}), чеснок ({Q garlic}), лук ({Q onion}), лимонный сок ({Q lemon}), ложку уксуса, паприку, тимьян, соль и половину масла ({Q oil 1/2}). {BLEND}", "ok": "Получился ярко-красный жидкий соус.", "why": "Пири-пири — португальско-африканский соус: остро, кисло и ароматно."},
+    {"t": "Отложи пару ложек соуса для подачи, остальным замаринуй курицу ({Q chickenthigh}) минимум на 20 минут."},
+    {"t": "Смешай картофель ({Q potato}) с оставшимся маслом и солью."},
+    {"t": "Выложи курицу кожей вверх и картофель на противень. {BAKE 200 35}", "ok": "Кожа курицы тёмная и хрустящая, картофель золотистый."},
+    {"t": "Подавай с салатом ({Q lettuce}) и отложенным соусом, посыпь петрушкой ({Q parsley})."}
+   ],
+   "swap": "Острота регулируется количеством чили. Картофель — бататом."
+  },
+  "en": {
+   "prep": [
+    ["bellpepper", "deseed and chop roughly"],
+    ["chili", "deseed"],
+    ["onion", "chop roughly"],
+    ["potato", "cut into wedges and pat dry"],
+    ["lettuce", "rinse and dry"],
+    ["parsley", "chop"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Blend the pepper ({Q bellpepper}), chilli ({Q chili}), garlic ({Q garlic}), onion ({Q onion}), lemon juice ({Q lemon}), a spoon of vinegar, paprika, thyme, salt and half the oil ({Q oil 1/2}). {BLEND}", "ok": "You have a bright red runny sauce.", "why": "Peri-peri is a Portuguese-African sauce: hot, sour and aromatic."},
+    {"t": "Keep a couple of spoons of sauce for serving and marinate the chicken ({Q chickenthigh}) in the rest for at least 20 minutes."},
+    {"t": "Toss the potatoes ({Q potato}) with the remaining oil and salt."},
+    {"t": "Lay the chicken skin side up and the potatoes on the tray. {BAKE 200 35}", "ok": "The chicken skin is dark and crisp and the potatoes golden."},
+    {"t": "Serve with the lettuce ({Q lettuce}) and the reserved sauce, sprinkled with parsley ({Q parsley})."}
+   ],
+   "swap": "Adjust the heat with the amount of chilli. Potatoes — sweet potato."
+  },
+  "de": {
+   "prep": [
+    ["bellpepper", "entkernen und grob schneiden"],
+    ["chili", "entkernen"],
+    ["onion", "grob schneiden"],
+    ["potato", "in Spalten schneiden und trocken tupfen"],
+    ["lettuce", "waschen und trocknen"],
+    ["parsley", "hacken"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Paprika ({Q bellpepper}), Chili ({Q chili}), Knoblauch ({Q garlic}), Zwiebel ({Q onion}), Zitronensaft ({Q lemon}), einen Löffel Essig, Paprikapulver, Thymian, Salz und die Hälfte des Öls ({Q oil 1/2}) pürieren. {BLEND}", "ok": "Es ist eine leuchtend rote, flüssige Soße.", "why": "Peri-Peri ist eine portugiesisch-afrikanische Soße: scharf, sauer und aromatisch."},
+    {"t": "Ein paar Löffel Soße zum Servieren aufheben, das Hähnchen ({Q chickenthigh}) im Rest mindestens 20 Minuten marinieren."},
+    {"t": "Kartoffeln ({Q potato}) mit dem restlichen Öl und Salz mischen."},
+    {"t": "Hähnchen mit der Haut nach oben und die Kartoffeln aufs Blech legen. {BAKE 200 35}", "ok": "Die Haut ist dunkel und knusprig, die Kartoffeln goldbraun."},
+    {"t": "Mit Salat ({Q lettuce}) und der aufgehobenen Soße servieren, mit Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "swap": "Die Schärfe über die Chilimenge regeln. Kartoffeln — Süßkartoffel."
+  }
+ },
+ "wb-chicken-mushrooms": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти и нарежь крупно"],
+    ["chicken", "отбей под плёнкой до толщины 1,5 см"],
+    ["mushrooms", "нарежь пластинами"],
+    ["parsley", "порежь"],
+    ["", "Разведи бульон: {ML 100} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}) в подсоленной воде. {BOIL 20}", "fire": "mid", "sub": ["Слей и разомни с горячим молоком ({Q milk})."], "ok": "Пюре гладкое и пышное."},
+    {"t": "Посыпь курицу ({Q chicken}) солью, перцем и паприкой и обваляй в муке ({Q flour}), стряхнув лишнее.", "why": "Мука даёт корочку и потом загущает соус."},
+    {"t": "Обжарь на масле ({Q oil}) с двух сторон. {FRY 8}", "fire": "midhigh", "ok": "Корочка золотистая."},
+    {"t": "Добавь грибы ({Q mushrooms}) и розмарин, через 2 минуты влей бульон и лимонный сок ({Q lemon}). {STEW 8}", "fire": "low", "ok": "Соус загустел, курица прожарилась."},
+    {"t": "Подавай с пюре, посыпь петрушкой ({Q parsley})."}
+   ],
+   "swap": "Добавь в соус ложку сметаны. Пюре — рисом."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel and chop roughly"],
+    ["chicken", "pound under cling film to 1.5 cm"],
+    ["mushrooms", "slice"],
+    ["parsley", "chop"],
+    ["", "Make the stock: {ML 100} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}) in salted water. {BOIL 20}", "fire": "mid", "sub": ["Drain and mash with the hot milk ({Q milk})."], "ok": "The mash is smooth and fluffy."},
+    {"t": "Season the chicken ({Q chicken}) with salt, pepper and paprika and dust in the flour ({Q flour}), shaking off the excess.", "why": "Flour gives a crust and later thickens the sauce."},
+    {"t": "Fry in the oil ({Q oil}) on both sides. {FRY 8}", "fire": "midhigh", "ok": "The crust is golden."},
+    {"t": "Add the mushrooms ({Q mushrooms}) and rosemary; after 2 minutes pour in the stock and lemon juice ({Q lemon}). {STEW 8}", "fire": "low", "ok": "The sauce has thickened and the chicken is cooked through."},
+    {"t": "Serve with the mash, sprinkled with parsley ({Q parsley})."}
+   ],
+   "swap": "Add a spoon of sour cream to the sauce. Mash — rice."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen und grob schneiden"],
+    ["chicken", "unter Folie auf 1,5 cm plattieren"],
+    ["mushrooms", "in Scheiben schneiden"],
+    ["parsley", "hacken"],
+    ["", "Brühe ansetzen: {ML 100} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) in Salzwasser kochen. {BOIL 20}", "fire": "mid", "sub": ["Abgießen und mit heißer Milch ({Q milk}) stampfen."], "ok": "Das Püree ist glatt und locker."},
+    {"t": "Hähnchen ({Q chicken}) mit Salz, Pfeffer und Paprikapulver würzen und in Mehl ({Q flour}) wenden, überschüssiges abklopfen.", "why": "Mehl gibt eine Kruste und bindet später die Soße."},
+    {"t": "Im Öl ({Q oil}) von beiden Seiten braten. {FRY 8}", "fire": "midhigh", "ok": "Die Kruste ist goldbraun."},
+    {"t": "Pilze ({Q mushrooms}) und Rosmarin dazugeben, nach 2 Minuten Brühe und Zitronensaft ({Q lemon}) angießen. {STEW 8}", "fire": "low", "ok": "Die Soße ist eingedickt, das Hähnchen durchgegart."},
+    {"t": "Mit Püree servieren und mit Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "swap": "Einen Löffel Schmand in die Soße. Püree — Reis."
+  }
+ },
+ "wb-spiced-drumsticks": {
+  "ru": {
+   "prep": [
+    ["garlic", "натри"],
+    ["sweetpotato", "очисти и нарежь дольками"],
+    ["cabbage", "тонко нашинкуй"]
+   ],
+   "steps": [
+    {"t": "Натри курицу ({Q chickenthigh}) паприкой, хлопьями чили, чесноком ({Q garlic}), солью и половиной масла ({Q oil 1/2})."},
+    {"t": "Перемешай батат ({Q sweetpotato}) с оставшимся маслом и солью."},
+    {"t": "Выложи курицу кожей вверх и батат в аэрогриль в один слой. {AIR 200 22}", "sub": ["На середине переверни батат."], "ok": "Кожа хрустящая, сок прозрачный, батат мягкий.", "why": "Если не помещается в один слой — готовь в два захода, иначе всё будет тушиться."},
+    {"t": "Посоли капусту ({Q cabbage}), помни руками и заправь лимонным соком ({Q lemon})."},
+    {"t": "Подавай курицу с бататом и капустным салатом."}
+   ],
+   "swap": "Аэрогриль — духовка 210 °C, 30 минут. Батат — картофелем."
+  },
+  "en": {
+   "prep": [
+    ["garlic", "grate"],
+    ["sweetpotato", "peel and cut into wedges"],
+    ["cabbage", "shred thinly"]
+   ],
+   "steps": [
+    {"t": "Rub the chicken ({Q chickenthigh}) with paprika, chilli flakes, garlic ({Q garlic}), salt and half the oil ({Q oil 1/2})."},
+    {"t": "Toss the sweet potato ({Q sweetpotato}) with the remaining oil and salt."},
+    {"t": "Lay the chicken skin side up and the sweet potato in the air fryer in a single layer. {AIR 200 22}", "sub": ["Turn the sweet potato halfway."], "ok": "The skin is crisp, the juices clear and the sweet potato soft.", "why": "If it doesn’t fit in one layer, cook in two batches or everything steams."},
+    {"t": "Salt the cabbage ({Q cabbage}), squeeze with your hands and dress with the lemon juice ({Q lemon})."},
+    {"t": "Serve the chicken with the sweet potato and slaw."}
+   ],
+   "swap": "No air fryer — oven at 210 °C for 30 minutes. Sweet potato — potato."
+  },
+  "de": {
+   "prep": [
+    ["garlic", "reiben"],
+    ["sweetpotato", "schälen und in Spalten schneiden"],
+    ["cabbage", "fein hobeln"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chickenthigh}) mit Paprikapulver, Chiliflocken, Knoblauch ({Q garlic}), Salz und der Hälfte des Öls ({Q oil 1/2}) einreiben."},
+    {"t": "Süßkartoffel ({Q sweetpotato}) mit dem restlichen Öl und Salz mischen."},
+    {"t": "Hähnchen mit der Haut nach oben und Süßkartoffeln in einer Lage in die Heißluftfritteuse geben. {AIR 200 22}", "sub": ["Die Süßkartoffeln nach der Hälfte wenden."], "ok": "Die Haut ist knusprig, der Saft klar, die Süßkartoffel weich.", "why": "Passt nicht alles in eine Lage, in zwei Runden garen, sonst dämpft alles."},
+    {"t": "Kohl ({Q cabbage}) salzen, mit den Händen kneten und mit Zitronensaft ({Q lemon}) anmachen."},
+    {"t": "Hähnchen mit Süßkartoffeln und Krautsalat servieren."}
+   ],
+   "swap": "Ohne Heißluftfritteuse — Ofen 210 °C, 30 Minuten. Süßkartoffel — Kartoffel."
+  }
+ },
+ "wb-spicy-chicken-stew": {
+  "ru": {
+   "prep": [
+    ["chickenthigh", "нарежь кусками 4 см и обваляй в муке ({Q flour})"],
+    ["potato", "очисти и нарежь кубиками 3 см"],
+    ["onion", "нарежь"],
+    ["garlic", "нарежь мелко"],
+    ["chili", "порежь"],
+    ["parsley", "порежь"],
+    ["", "Разведи бульон: {ML 250} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Обжарь курицу ({Q chickenthigh}) на масле ({Q oil}) в кастрюле с толстым дном. {FRY 6}", "fire": "midhigh", "ok": "Золотистая корочка со всех сторон."},
+    {"t": "Добавь лук ({Q onion}), чеснок, чили ({Q chili}), карри и томатную пасту ({Q tomatopaste}). {FRY 3}", "fire": "mid", "ok": "Паста потемнела, специи пахнут.", "why": "Обжаренная паста теряет кислоту и даёт глубокий вкус."},
+    {"t": "Влей бульон, добавь картофель ({Q potato}) и рыбный соус ({Q fishsauce}). {STEW 30}", "fire": "low", "sub": ["Под крышкой, помешивай раз в 10 минут."], "ok": "Картофель мягкий, соус загустел от муки и крахмала картофеля."},
+    {"t": "Попробуй, досоли и посыпь петрушкой ({Q parsley}).", "par": "На второй день рагу ещё вкуснее."}
+   ],
+   "swap": "Рыбный соус — соевым. Добавь морковь вместе с картофелем."
+  },
+  "en": {
+   "prep": [
+    ["chickenthigh", "cut into 4 cm pieces and dust in the flour ({Q flour})"],
+    ["potato", "peel and cut into 3 cm cubes"],
+    ["onion", "chop"],
+    ["garlic", "chop finely"],
+    ["chili", "chop"],
+    ["parsley", "chop"],
+    ["", "Make the stock: {ML 250} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Brown the chicken ({Q chickenthigh}) in the oil ({Q oil}) in a heavy pot. {FRY 6}", "fire": "midhigh", "ok": "Golden crust all over."},
+    {"t": "Add the onion ({Q onion}), garlic, chilli ({Q chili}), curry powder and tomato paste ({Q tomatopaste}). {FRY 3}", "fire": "mid", "ok": "The paste has darkened and the spices smell.", "why": "Frying the paste removes its sourness and deepens the flavour."},
+    {"t": "Pour in the stock and add the potatoes ({Q potato}) and fish sauce ({Q fishsauce}). {STEW 30}", "fire": "low", "sub": ["Covered, stirring every 10 minutes."], "ok": "The potatoes are soft and the sauce thickened by the flour and potato starch."},
+    {"t": "Taste, add salt and sprinkle with the parsley ({Q parsley}).", "par": "Even better on day two."}
+   ],
+   "swap": "Fish sauce — soy sauce. Add carrot with the potatoes."
+  },
+  "de": {
+   "prep": [
+    ["chickenthigh", "in 4 cm große Stücke schneiden und in Mehl ({Q flour}) wenden"],
+    ["potato", "schälen und in 3 cm große Würfel schneiden"],
+    ["onion", "hacken"],
+    ["garlic", "fein hacken"],
+    ["chili", "hacken"],
+    ["parsley", "hacken"],
+    ["", "Brühe ansetzen: {ML 250} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chickenthigh}) im Öl ({Q oil}) in einem schweren Topf anbraten. {FRY 6}", "fire": "midhigh", "ok": "Rundum goldbraune Kruste."},
+    {"t": "Zwiebel ({Q onion}), Knoblauch, Chili ({Q chili}), Currypulver und Tomatenmark ({Q tomatopaste}) dazugeben. {FRY 3}", "fire": "mid", "ok": "Das Mark ist dunkler geworden, die Gewürze duften.", "why": "Angeröstetes Tomatenmark verliert die Säure und gibt Tiefe."},
+    {"t": "Brühe angießen, Kartoffeln ({Q potato}) und Fischsoße ({Q fishsauce}) dazugeben. {STEW 30}", "fire": "low", "sub": ["Mit Deckel, alle 10 Minuten umrühren."], "ok": "Die Kartoffeln sind weich, die Soße durch Mehl und Kartoffelstärke eingedickt."},
+    {"t": "Abschmecken, nachsalzen und mit Petersilie ({Q parsley}) bestreuen.", "par": "Am zweiten Tag noch besser."}
+   ],
+   "swap": "Fischsoße — Sojasoße. Karotte mit den Kartoffeln dazugeben."
+  }
+ }
+}

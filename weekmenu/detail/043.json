@@ -1,0 +1,275 @@
+{
+ "wb-miso-eggplant": {
+  "ru": {
+   "prep": [
+    ["eggplant", "разрежь вдоль пополам и надрежь мякоть сеточкой глубиной 1 см, не прорезая кожуру"],
+    ["greenonion", "порежь"]
+   ],
+   "steps": [
+    {"t": "Смажь срезы маслом ({Q oil}). {GRILL 8}", "sub": ["Клади срезом вниз на 5 минут, затем переверни на кожуру."], "ok": "Мякоть мягкая, на срезе румяные полосы.", "why": "Надрезы помогают баклажану прожариться и впитать глазурь."},
+    {"t": "Смешай мисо ({Q miso}) с мёдом ({Q honey}) и ложкой воды до гладкости."},
+    {"t": "Смажь срезы глазурью толстым слоем. {BAKE 220 5}", "ok": "Глазурь пузырится и местами карамелизовалась.", "why": "Мисо с мёдом быстро горит — не отходи от духовки."},
+    {"t": "Посыпь кунжутом ({Q sesame}) и зелёным луком ({Q greenonion})."}
+   ],
+   "swap": "Мисо — соевым соусом с ложкой арахисовой пасты. Подавай с рисом."
+  },
+  "en": {
+   "prep": [
+    ["eggplant", "halve lengthways and score the flesh in a 1 cm deep crosshatch without cutting the skin"],
+    ["greenonion", "chop"]
+   ],
+   "steps": [
+    {"t": "Brush the cut sides with the oil ({Q oil}). {GRILL 8}", "sub": ["Cut side down for 5 minutes, then turn onto the skin."], "ok": "The flesh is soft with browned stripes on the cut side.", "why": "Scoring helps the eggplant cook through and soak up the glaze."},
+    {"t": "Mix the miso ({Q miso}) with the honey ({Q honey}) and a spoon of water until smooth."},
+    {"t": "Spread the glaze thickly over the cut sides. {BAKE 220 5}", "ok": "The glaze is bubbling and caramelised in places.", "why": "Miso and honey burn fast — stay by the oven."},
+    {"t": "Sprinkle with the sesame ({Q sesame}) and green onion ({Q greenonion})."}
+   ],
+   "swap": "Miso — soy sauce with a spoon of peanut butter. Serve with rice."
+  },
+  "de": {
+   "prep": [
+    ["eggplant", "längs halbieren und das Fruchtfleisch 1 cm tief rautenförmig einschneiden, ohne die Schale zu verletzen"],
+    ["greenonion", "hacken"]
+   ],
+   "steps": [
+    {"t": "Die Schnittflächen mit Öl ({Q oil}) bestreichen. {GRILL 8}", "sub": ["5 Minuten mit der Schnittfläche nach unten, dann auf die Schale drehen."], "ok": "Das Fruchtfleisch ist weich, die Schnittfläche hat braune Streifen.", "why": "Die Einschnitte helfen der Aubergine, durchzugaren und die Glasur aufzunehmen."},
+    {"t": "Miso ({Q miso}) mit Honig ({Q honey}) und einem Löffel Wasser glatt rühren."},
+    {"t": "Die Glasur dick auf die Schnittflächen streichen. {BAKE 220 5}", "ok": "Die Glasur blubbert und ist stellenweise karamellisiert.", "why": "Miso mit Honig verbrennt schnell — am Ofen bleiben."},
+    {"t": "Mit Sesam ({Q sesame}) und Frühlingszwiebel ({Q greenonion}) bestreuen."}
+   ],
+   "swap": "Miso — Sojasoße mit einem Löffel Erdnussbutter. Mit Reis servieren."
+  }
+ },
+ "wb-zucchini-orange-salad": {
+  "ru": {
+   "prep": [
+    ["zucchini", "бери молодой; нарежь тонкими лентами овощечисткой вдоль"],
+    ["cherry", "разрежь пополам"],
+    ["orange", "срежь кожуру с белой плёнкой и нарежь кружками; сок, который вытечет, сохрани"],
+    ["lettuce", "промой и обсуши"]
+   ],
+   "steps": [
+    {"t": "Смешай лимонный сок ({Q lemon}), ложку апельсинового сока, масло ({Q oil}), соль и перец."},
+    {"t": "Полей ленты кабачка ({Q zucchini}) половиной заправки и оставь на 5 минут.", "why": "Кислота слегка «маринует» кабачок — он становится нежнее."},
+    {"t": "Выложи на листья салата ({Q lettuce}) кабачок, черри ({Q cherry}) и апельсин ({Q orange}), полей остатком заправки."}
+   ],
+   "swap": "Добавь фету или моцареллу. Апельсин — грейпфрутом."
+  },
+  "en": {
+   "prep": [
+    ["zucchini", "use a young one; shave into thin ribbons lengthways with a peeler"],
+    ["cherry", "halve"],
+    ["orange", "cut away the peel and pith and slice into rounds; keep any juice that runs out"],
+    ["lettuce", "rinse and dry"]
+   ],
+   "steps": [
+    {"t": "Mix the lemon juice ({Q lemon}), a spoon of orange juice, oil ({Q oil}), salt and pepper."},
+    {"t": "Pour half the dressing over the zucchini ribbons ({Q zucchini}) and leave for 5 minutes.", "why": "The acid lightly “cooks” the zucchini so it turns tender."},
+    {"t": "Arrange the zucchini, cherry tomatoes ({Q cherry}) and orange ({Q orange}) on the lettuce ({Q lettuce}) and pour over the rest of the dressing."}
+   ],
+   "swap": "Add feta or mozzarella. Orange — grapefruit."
+  },
+  "de": {
+   "prep": [
+    ["zucchini", "eine junge nehmen; mit dem Sparschäler längs in dünne Bänder hobeln"],
+    ["cherry", "halbieren"],
+    ["orange", "Schale samt weißer Haut abschneiden und in Scheiben schneiden; austretenden Saft auffangen"],
+    ["lettuce", "waschen und trocknen"]
+   ],
+   "steps": [
+    {"t": "Zitronensaft ({Q lemon}), einen Löffel Orangensaft, Öl ({Q oil}), Salz und Pfeffer verrühren."},
+    {"t": "Die Hälfte des Dressings über die Zucchinibänder ({Q zucchini}) geben und 5 Minuten ziehen lassen.", "why": "Die Säure „gart“ die Zucchini leicht, sie wird zarter."},
+    {"t": "Zucchini, Cherrytomaten ({Q cherry}) und Orange ({Q orange}) auf dem Salat ({Q lettuce}) anrichten und mit dem restlichen Dressing beträufeln."}
+   ],
+   "swap": "Feta oder Mozzarella dazu. Orange — Grapefruit."
+  }
+ },
+ "wb-moroccan-salad": {
+  "ru": {
+   "prep": [
+    ["tomato", "удали семена и нарежь очень мелкими кубиками 5 мм"],
+    ["bellpepper", "нарежь такими же кубиками"],
+    ["onion", "нарежь очень мелко"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Смешай помидоры ({Q tomato}), перец ({Q bellpepper}), лук ({Q onion}) и кинзу ({Q cilantro}).", "why": "Мелкая одинаковая нарезка — главное в этом салате: каждая ложка со всем сразу."},
+    {"t": "Заправь лимонным соком ({Q lemon}), маслом ({Q oil}), щепоткой зиры ({Q cumin}), солью и перцем."},
+    {"t": "Дай постоять 10 минут.", "ok": "Овощи пустили немного сока, а зира пахнет ярко."}
+   ],
+   "swap": "Добавь огурец. Кинза — петрушкой."
+  },
+  "en": {
+   "prep": [
+    ["tomato", "deseed and dice very finely (5 mm)"],
+    ["bellpepper", "dice to the same size"],
+    ["onion", "chop very finely"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Mix the tomatoes ({Q tomato}), pepper ({Q bellpepper}), onion ({Q onion}) and cilantro ({Q cilantro}).", "why": "Fine, even dice is the point — every spoonful gets a bit of everything."},
+    {"t": "Dress with the lemon juice ({Q lemon}), oil ({Q oil}), a pinch of cumin ({Q cumin}), salt and pepper."},
+    {"t": "Leave for 10 minutes.", "ok": "The vegetables have released some juice and the cumin smells bright."}
+   ],
+   "swap": "Add cucumber. Cilantro — parsley."
+  },
+  "de": {
+   "prep": [
+    ["tomato", "entkernen und sehr fein würfeln (5 mm)"],
+    ["bellpepper", "gleich groß würfeln"],
+    ["onion", "sehr fein hacken"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Tomaten ({Q tomato}), Paprika ({Q bellpepper}), Zwiebel ({Q onion}) und Koriander ({Q cilantro}) mischen.", "why": "Feine, gleichmäßige Würfel sind das Wichtigste — jeder Löffel hat von allem etwas."},
+    {"t": "Mit Zitronensaft ({Q lemon}), Öl ({Q oil}), einer Prise Kreuzkümmel ({Q cumin}), Salz und Pfeffer anmachen."},
+    {"t": "10 Minuten ziehen lassen.", "ok": "Das Gemüse hat etwas Saft gezogen, der Kreuzkümmel duftet kräftig."}
+   ],
+   "swap": "Gurke dazu. Koriander — Petersilie."
+  }
+ },
+ "wb-kanachi": {
+  "ru": {
+   "prep": [
+    ["greenonion", "вымой, обсуши и оставь целыми перьями"],
+    ["basil", "вымой и обсуши веточками"],
+    ["mint", "вымой и обсуши веточками"],
+    ["cilantro", "вымой и обсуши веточками"],
+    ["dill", "вымой и обсуши веточками"],
+    ["radish", "вымой и разрежь пополам"],
+    ["feta", "нарежь брусками"]
+   ],
+   "steps": [
+    {"t": "Выложи на большую тарелку пучками зелень, редис ({Q radish}) и сыр ({Q feta}).", "why": "Это кавказская традиция: зелень едят руками, как самостоятельное блюдо."},
+    {"t": "Прогрей питу или лаваш ({Q pita}) на сухой сковороде 30 секунд."},
+    {"t": "Подавай: каждый заворачивает в хлеб кусочек сыра, редис и любимую зелень."}
+   ],
+   "swap": "Брынза — сулугуни или адыгейским сыром. Добавь огурец и помидор."
+  },
+  "en": {
+   "prep": [
+    ["greenonion", "wash, dry and leave whole"],
+    ["basil", "wash and dry in sprigs"],
+    ["mint", "wash and dry in sprigs"],
+    ["cilantro", "wash and dry in sprigs"],
+    ["dill", "wash and dry in sprigs"],
+    ["radish", "wash and halve"],
+    ["feta", "cut into batons"]
+   ],
+   "steps": [
+    {"t": "Arrange the herbs in bunches on a large plate with the radishes ({Q radish}) and cheese ({Q feta}).", "why": "It’s a Caucasian tradition: herbs eaten by hand as a dish in their own right."},
+    {"t": "Warm the pita or flatbread ({Q pita}) in a dry pan for 30 seconds."},
+    {"t": "Serve: everyone wraps a piece of cheese, radish and their favourite herbs in bread."}
+   ],
+   "swap": "Feta — another brined cheese. Add cucumber and tomato."
+  },
+  "de": {
+   "prep": [
+    ["greenonion", "waschen, trocknen und ganz lassen"],
+    ["basil", "waschen und als Zweige trocknen"],
+    ["mint", "waschen und als Zweige trocknen"],
+    ["cilantro", "waschen und als Zweige trocknen"],
+    ["dill", "waschen und als Zweige trocknen"],
+    ["radish", "waschen und halbieren"],
+    ["feta", "in Stifte schneiden"]
+   ],
+   "steps": [
+    {"t": "Die Kräuter bündelweise mit Radieschen ({Q radish}) und Käse ({Q feta}) auf einem großen Teller anrichten.", "why": "Eine kaukasische Tradition: Kräuter werden mit den Händen als eigenes Gericht gegessen."},
+    {"t": "Pita oder Fladenbrot ({Q pita}) 30 Sekunden in einer trockenen Pfanne erwärmen."},
+    {"t": "Servieren: Jeder wickelt ein Stück Käse, Radieschen und seine Lieblingskräuter ins Brot."}
+   ],
+   "swap": "Feta — ein anderer Salzlakenkäse. Gurke und Tomate dazu."
+  }
+ },
+ "wb-coleslaw": {
+  "ru": {
+   "prep": [
+    ["cabbage", "нашинкуй очень тонко"],
+    ["carrot", "очисти и натри на крупной тёрке"],
+    ["redonion", "нарежь тонкими полукольцами"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Посоли капусту ({Q cabbage}) и помни руками 1 минуту.", "ok": "Капуста стала мягче и пустила немного сока.", "why": "Так салат не будет жёстким и лучше впитает заправку."},
+    {"t": "Добавь морковь ({Q carrot}) и лук ({Q redonion})."},
+    {"t": "Смешай йогурт ({Q yogurt}), майонез ({Q mayo}), масло ({Q oil}), уксус ({Q vinegar}) и перец."},
+    {"t": "Перемешай овощи с заправкой и дай постоять 15 минут."},
+    {"t": "Посыпь петрушкой ({Q parsley}).", "par": "На следующий день ещё вкуснее — хорош к бургерам и курице."}
+   ],
+   "swap": "Добавь краснокочанную капусту или яблоко."
+  },
+  "en": {
+   "prep": [
+    ["cabbage", "shred very finely"],
+    ["carrot", "peel and grate coarsely"],
+    ["redonion", "slice thinly"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Salt the cabbage ({Q cabbage}) and squeeze with your hands for 1 minute.", "ok": "The cabbage has softened and released some juice.", "why": "This stops the slaw being tough and helps it soak up the dressing."},
+    {"t": "Add the carrot ({Q carrot}) and onion ({Q redonion})."},
+    {"t": "Mix the yogurt ({Q yogurt}), mayo ({Q mayo}), oil ({Q oil}), vinegar ({Q vinegar}) and pepper."},
+    {"t": "Toss the vegetables with the dressing and leave for 15 minutes."},
+    {"t": "Sprinkle with the parsley ({Q parsley}).", "par": "Even better the next day — great with burgers and chicken."}
+   ],
+   "swap": "Add red cabbage or apple."
+  },
+  "de": {
+   "prep": [
+    ["cabbage", "sehr fein hobeln"],
+    ["carrot", "schälen und grob reiben"],
+    ["redonion", "in dünne Halbringe schneiden"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Kohl ({Q cabbage}) salzen und 1 Minute mit den Händen kneten.", "ok": "Der Kohl ist weicher geworden und hat etwas Saft gezogen.", "why": "So wird der Salat nicht zäh und nimmt das Dressing besser auf."},
+    {"t": "Karotte ({Q carrot}) und Zwiebel ({Q redonion}) dazugeben."},
+    {"t": "Joghurt ({Q yogurt}), Mayo ({Q mayo}), Öl ({Q oil}), Essig ({Q vinegar}) und Pfeffer verrühren."},
+    {"t": "Das Gemüse mit dem Dressing mischen und 15 Minuten ziehen lassen."},
+    {"t": "Mit Petersilie ({Q parsley}) bestreuen.", "par": "Am nächsten Tag noch besser — passt zu Burgern und Hähnchen."}
+   ],
+   "swap": "Rotkohl oder Apfel dazu."
+  }
+ },
+ "wb-pea-salad": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари горошек ({Q peas}) в подсоленной воде. {BOIL 4}", "fire": "high", "sub": ["Слей и промой холодной водой."], "why": "Холодная вода сохраняет яркий цвет."},
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди, очисти и нарежь кубиками."]},
+    {"t": "Смешай горошек, яйцо, лук ({Q onion}), майонез ({Q mayo}), йогурт ({Q yogurt}), соль и перец."},
+    {"t": "Посыпь петрушкой ({Q parsley})."}
+   ],
+   "swap": "Добавь кубики сыра или ветчины. Лук — зелёным луком."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Boil the peas ({Q peas}) in salted water. {BOIL 4}", "fire": "high", "sub": ["Drain and rinse in cold water."], "why": "Cold water keeps the colour bright."},
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool, peel and dice."]},
+    {"t": "Mix the peas, egg, onion ({Q onion}), mayo ({Q mayo}), yogurt ({Q yogurt}), salt and pepper."},
+    {"t": "Sprinkle with the parsley ({Q parsley})."}
+   ],
+   "swap": "Add diced cheese or ham. Onion — green onion."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Erbsen ({Q peas}) in Salzwasser kochen. {BOIL 4}", "fire": "high", "sub": ["Abgießen und kalt abspülen."], "why": "Kaltes Wasser erhält die leuchtende Farbe."},
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen, schälen und würfeln."]},
+    {"t": "Erbsen, Ei, Zwiebel ({Q onion}), Mayo ({Q mayo}), Joghurt ({Q yogurt}), Salz und Pfeffer mischen."},
+    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "swap": "Käse- oder Schinkenwürfel dazu. Zwiebel — Frühlingszwiebel."
+  }
+ }
+}
