@@ -1,0 +1,291 @@
+{
+ "chickpea-curry": {
+  "ru": {
+   "prep": [
+    ["chickpeas", "откинь на сито и промой"],
+    ["onion", "нарежь мелкими кубиками"],
+    ["garlic", "натри"],
+    ["ginger", "натри"],
+    ["spinach", "крупно порежь"],
+    ["rice", "промой"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 75}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — готовь карри."},
+    {"t": "Разогрей масло ({Q oil}), обжарь лук до мягкости, затем добавь чеснок, имбирь и карри. {FRY 5}", "fire": "mid", "ok": "Лук мягкий, специи ароматные, но не потемнели."},
+    {"t": "Добавь нут ({Q chickpeas}), томаты ({Q tomatoescan}) и кокосовое молоко ({Q coconutmilk}), посоли. Слегка раздави часть нута ложкой.", "why": "Раздавленный нут сделает соус гуще."},
+    {"t": "Доведи до кипения и томи без крышки, помешивая. {STEW 15}", "fire": "low", "ok": "Соус густой, нут мягкий и пропитался."},
+    {"t": "Вмешай шпинат ({Q spinach}) и прогрей минуту, пока не опадёт. Попробуй и досоли. Подавай с рисом."}
+   ],
+   "fix": "Жидко — ещё 5 минут без крышки. Пресно — соль и сок половинки лимона.",
+   "swap": "Нут — красной чечевицей (+100 мл воды). Шпинат — кейлом. Рис — лепёшкой."
+  },
+  "en": {
+   "prep": [
+    ["chickpeas", "tip into a sieve and rinse"],
+    ["onion", "dice finely"],
+    ["garlic", "grate"],
+    ["ginger", "grate"],
+    ["spinach", "chop roughly"],
+    ["rice", "rinse"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 75}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the curry."},
+    {"t": "Heat the oil ({Q oil}), fry the onion until soft, then add the garlic, ginger and curry powder. {FRY 5}", "fire": "mid", "ok": "The onion is soft and the spices fragrant but not darkened."},
+    {"t": "Add the chickpeas ({Q chickpeas}), tomatoes ({Q tomatoescan}) and coconut milk ({Q coconutmilk}) and salt. Lightly crush some of the chickpeas with a spoon.", "why": "Crushed chickpeas thicken the sauce."},
+    {"t": "Bring to the boil and simmer uncovered, stirring. {STEW 15}", "fire": "low", "ok": "The sauce is thick and the chickpeas tender and soaked."},
+    {"t": "Stir in the spinach ({Q spinach}) and heat for a minute until wilted. Taste and add salt. Serve with the rice."}
+   ],
+   "fix": "Too thin — another 5 minutes uncovered. Bland — salt and the juice of half a lemon.",
+   "swap": "Chickpeas — red lentils (+100 ml water). Spinach — kale. Rice — flatbread."
+  },
+  "de": {
+   "prep": [
+    ["chickpeas", "in ein Sieb geben und abspülen"],
+    ["onion", "fein würfeln"],
+    ["garlic", "reiben"],
+    ["ginger", "reiben"],
+    ["spinach", "grob hacken"],
+    ["rice", "waschen"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 75}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, das Curry zubereiten."},
+    {"t": "Das Öl ({Q oil}) erhitzen, die Zwiebel weich braten, dann Knoblauch, Ingwer und Curry dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich, die Gewürze duften, sind aber nicht dunkel."},
+    {"t": "Kichererbsen ({Q chickpeas}), Tomaten ({Q tomatoescan}) und Kokosmilch ({Q coconutmilk}) dazugeben und salzen. Einen Teil der Kichererbsen mit dem Löffel leicht zerdrücken.", "why": "Zerdrückte Kichererbsen machen die Soße dicker."},
+    {"t": "Aufkochen und ohne Deckel unter Rühren köcheln lassen. {STEW 15}", "fire": "low", "ok": "Die Soße ist dick, die Kichererbsen weich und durchgezogen."},
+    {"t": "Den Spinat ({Q spinach}) unterrühren und eine Minute erhitzen, bis er zusammenfällt. Abschmecken und salzen. Mit dem Reis servieren."}
+   ],
+   "fix": "Zu dünn — noch 5 Minuten ohne Deckel. Fad — Salz und der Saft einer halben Zitrone.",
+   "swap": "Kichererbsen — rote Linsen (+100 ml Wasser). Spinat — Grünkohl. Reis — Fladenbrot."
+  }
+ },
+ "tofu-noodles": {
+  "ru": {
+   "prep": [
+    ["tofu", "заверни в полотенце и придави чем-то тяжёлым на 10 минут, нарежь кубиками 2 см"],
+    ["bellpepper", "нарежь соломкой"],
+    ["carrot", "нарежь соломкой"],
+    ["broccoli", "разбери на мелкие соцветия"],
+    ["garlic", "натри"],
+    ["ginger", "натри"]
+   ],
+   "steps": [
+    {"t": "Сбрызни тофу ({Q tofu}) половиной соевого соуса ({Q soy 0.5}) и перемешай.", "why": "Отжатый тофу лучше впитывает соус и становится хрустящим."},
+    {"t": "Разложи тофу в один слой. {AIR 200 15}", "sub": ["Встряхни на середине."], "ok": "Кубики золотистые и хрустят снаружи.", "par": "Пока готовится тофу — замочи лапшу и обжарь овощи."},
+    {"t": "Залей рисовую лапшу ({Q ricenoodles}) горячей водой на 8 минут, затем откинь и промой холодной водой.", "ok": "Лапша мягкая, но упругая.", "why": "Холодная вода смывает крахмал — лапша не слипнется."},
+    {"t": "Разогрей масло ({Q oil}), обжарь перец ({Q bellpepper}), морковь ({Q carrot}) и брокколи ({Q broccoli}). {FRY 6}", "fire": "high", "ok": "Овощи яркие и чуть хрустят."},
+    {"t": "Соус: смешай остаток соевого соуса ({Q soy 0.5}), арахисовую пасту ({Q peanutbutter}), лимонный сок ({Q lemon}), чеснок, имбирь и 2 ст. л. воды.", "ok": "Соус гладкий, как жидкий йогурт."},
+    {"t": "Вмешай в сковороду лапшу и соус, прогрей минуту, сверху выложи тофу."}
+   ],
+   "fix": "Соус густой — добавь воды по ложке. Лапша слиплась — сбрызни маслом и разбери палочками.",
+   "swap": "Тофу — курицей или креветками. Арахисовая паста — тахини. Рисовая лапша — пшеничной."
+  },
+  "en": {
+   "prep": [
+    ["tofu", "wrap in a towel and press under something heavy for 10 minutes, cut into 2 cm cubes"],
+    ["bellpepper", "cut into strips"],
+    ["carrot", "cut into matchsticks"],
+    ["broccoli", "break into small florets"],
+    ["garlic", "grate"],
+    ["ginger", "grate"]
+   ],
+   "steps": [
+    {"t": "Drizzle the tofu ({Q tofu}) with half the soy sauce ({Q soy 0.5}) and toss.", "why": "Pressed tofu absorbs sauce better and crisps up."},
+    {"t": "Spread the tofu in a single layer. {AIR 200 15}", "sub": ["Shake halfway."], "ok": "The cubes are golden and crisp outside.", "par": "While the tofu cooks, soak the noodles and fry the vegetables."},
+    {"t": "Cover the rice noodles ({Q ricenoodles}) with hot water for 8 minutes, then drain and rinse in cold water.", "ok": "The noodles are soft but springy.", "why": "Cold water washes off starch so they don’t stick."},
+    {"t": "Heat the oil ({Q oil}) and fry the pepper ({Q bellpepper}), carrot ({Q carrot}) and broccoli ({Q broccoli}). {FRY 6}", "fire": "high", "ok": "The vegetables are bright and slightly crunchy."},
+    {"t": "Sauce: mix the rest of the soy sauce ({Q soy 0.5}), peanut butter ({Q peanutbutter}), lemon juice ({Q lemon}), garlic, ginger and 2 tbsp water.", "ok": "The sauce is smooth like runny yogurt."},
+    {"t": "Toss the noodles and sauce into the pan, heat for a minute and top with the tofu."}
+   ],
+   "fix": "Sauce too thick — add water a spoonful at a time. Noodles stuck — drizzle with oil and separate with chopsticks.",
+   "swap": "Tofu — chicken or prawns. Peanut butter — tahini. Rice noodles — wheat noodles."
+  },
+  "de": {
+   "prep": [
+    ["tofu", "in ein Tuch wickeln und 10 Minuten mit etwas Schwerem pressen, in 2 cm große Würfel schneiden"],
+    ["bellpepper", "in Streifen schneiden"],
+    ["carrot", "in Stifte schneiden"],
+    ["broccoli", "in kleine Röschen teilen"],
+    ["garlic", "reiben"],
+    ["ginger", "reiben"]
+   ],
+   "steps": [
+    {"t": "Den Tofu ({Q tofu}) mit der Hälfte der Sojasoße ({Q soy 0.5}) beträufeln und mischen.", "why": "Gepresster Tofu nimmt die Soße besser auf und wird knusprig."},
+    {"t": "Den Tofu in einer Lage verteilen. {AIR 200 15}", "sub": ["Nach der Hälfte schütteln."], "ok": "Die Würfel sind goldbraun und außen knusprig.", "par": "Während der Tofu gart, Nudeln einweichen und Gemüse braten."},
+    {"t": "Die Reisnudeln ({Q ricenoodles}) 8 Minuten mit heißem Wasser übergießen, dann abgießen und kalt abspülen.", "ok": "Die Nudeln sind weich, aber elastisch.", "why": "Kaltes Wasser spült die Stärke ab — sie kleben nicht."},
+    {"t": "Das Öl ({Q oil}) erhitzen und Paprika ({Q bellpepper}), Karotte ({Q carrot}) und Brokkoli ({Q broccoli}) braten. {FRY 6}", "fire": "high", "ok": "Das Gemüse ist leuchtend und leicht knackig."},
+    {"t": "Soße: restliche Sojasoße ({Q soy 0.5}), Erdnussbutter ({Q peanutbutter}), Zitronensaft ({Q lemon}), Knoblauch, Ingwer und 2 EL Wasser verrühren.", "ok": "Die Soße ist glatt wie flüssiger Joghurt."},
+    {"t": "Nudeln und Soße in die Pfanne geben, eine Minute erhitzen und den Tofu darauflegen."}
+   ],
+   "fix": "Soße zu dick — löffelweise Wasser dazu. Nudeln verklebt — mit Öl beträufeln und mit Stäbchen lösen.",
+   "swap": "Tofu — Hähnchen oder Garnelen. Erdnussbutter — Tahin. Reisnudeln — Weizennudeln."
+  }
+ },
+ "falafel-bowl": {
+  "ru": {
+   "prep": [
+    ["chickpeas", "откинь на сито, промой и тщательно обсуши полотенцем"],
+    ["onion", "нарежь крупно"],
+    ["parsley", "оборви листья"],
+    ["tomato", "нарежь кубиками"],
+    ["cucumber", "нарежь кубиками"],
+    ["lettuce", "промой и порви"]
+   ],
+   "steps": [
+    {"t": "Сложи в чашу нут ({Q chickpeas}), лук, петрушку ({Q parsley}), чеснок, зиру и соль. {BLEND}", "sub": ["Пульсируй короткими нажатиями, счищая со стенок."], "ok": "Масса как влажный песок, держится комком, если сжать.", "why": "Не превращай в пюре — фалафель будет вязким."},
+    {"t": "Вмешай муку ({Q flour}), скатай шарики размером с грецкий орех и чуть приплюсни. Сбрызни маслом ({Q oil}).", "why": "Мука связывает массу; если шарики разваливаются — ещё ложка муки."},
+    {"t": "Выложи с промежутками. {AIR 190 14}", "sub": ["На середине переверни."], "ok": "Тёмно-золотистые и хрустят снаружи, внутри мягкие и зелёные."},
+    {"t": "Выложи в миску салат ({Q lettuce}), помидор ({Q tomato}) и огурец ({Q cucumber}), посоли."},
+    {"t": "Сверху фалафель, полей йогуртом ({Q yogurt}) — можно смешать его с чесноком и лимоном."}
+   ],
+   "fix": "Шарики разваливаются — нут был мокрый: обсуши и добавь муки. Сухие внутри — в следующий раз меньше на 2 минуты.",
+   "swap": "Йогурт — тахини с лимоном и водой. Добавь питу или булгур, чтобы было сытнее."
+  },
+  "en": {
+   "prep": [
+    ["chickpeas", "drain, rinse and dry thoroughly with a towel"],
+    ["onion", "chop roughly"],
+    ["parsley", "pick the leaves"],
+    ["tomato", "dice"],
+    ["cucumber", "dice"],
+    ["lettuce", "rinse and tear"]
+   ],
+   "steps": [
+    {"t": "Put the chickpeas ({Q chickpeas}), onion, parsley ({Q parsley}), garlic, cumin and salt in the jug. {BLEND}", "sub": ["Pulse in short bursts, scraping down the sides."], "ok": "The mixture is like damp sand and holds together when squeezed.", "why": "Don’t turn it into a purée — the falafel will be gummy."},
+    {"t": "Stir in the flour ({Q flour}), roll into walnut-sized balls and flatten slightly. Drizzle with the oil ({Q oil}).", "why": "Flour binds the mixture; if the balls fall apart, another spoonful of flour."},
+    {"t": "Lay out with gaps. {AIR 190 14}", "sub": ["Turn halfway."], "ok": "Deep golden and crisp outside, soft and green inside."},
+    {"t": "Put the lettuce ({Q lettuce}), tomato ({Q tomato}) and cucumber ({Q cucumber}) in a bowl and salt."},
+    {"t": "Top with the falafel and drizzle with the yogurt ({Q yogurt}) — you can mix it with garlic and lemon."}
+   ],
+   "fix": "Falling apart — the chickpeas were wet: dry them and add flour. Dry inside — 2 minutes less next time.",
+   "swap": "Yogurt — tahini with lemon and water. Add pita or bulgur to make it more filling."
+  },
+  "de": {
+   "prep": [
+    ["chickpeas", "abtropfen, abspülen und gründlich mit einem Tuch trocknen"],
+    ["onion", "grob schneiden"],
+    ["parsley", "Blätter abzupfen"],
+    ["tomato", "würfeln"],
+    ["cucumber", "würfeln"],
+    ["lettuce", "waschen und zupfen"]
+   ],
+   "steps": [
+    {"t": "Kichererbsen ({Q chickpeas}), Zwiebel, Petersilie ({Q parsley}), Knoblauch, Kreuzkümmel und Salz in den Becher geben. {BLEND}", "sub": ["In kurzen Stößen mixen und dabei von den Wänden abschaben."], "ok": "Die Masse ist wie feuchter Sand und hält zusammengedrückt.", "why": "Nicht zu Püree machen — sonst wird die Falafel klebrig."},
+    {"t": "Das Mehl ({Q flour}) unterrühren, walnussgroße Bällchen formen und leicht flach drücken. Mit dem Öl ({Q oil}) beträufeln.", "why": "Das Mehl bindet; zerfallen die Bällchen, noch einen Löffel Mehl."},
+    {"t": "Mit Abstand auslegen. {AIR 190 14}", "sub": ["Nach der Hälfte wenden."], "ok": "Tief goldbraun und außen knusprig, innen weich und grün."},
+    {"t": "Salat ({Q lettuce}), Tomate ({Q tomato}) und Gurke ({Q cucumber}) in eine Schale geben und salzen."},
+    {"t": "Die Falafel darauflegen und mit Joghurt ({Q yogurt}) beträufeln — er kann mit Knoblauch und Zitrone verrührt werden."}
+   ],
+   "fix": "Zerfallen — die Kichererbsen waren nass: trocknen und Mehl dazu. Innen trocken — nächstes Mal 2 Minuten kürzer.",
+   "swap": "Joghurt — Tahin mit Zitrone und Wasser. Mit Pita oder Bulgur wird es sättigender."
+  }
+ },
+ "veg-ragout": {
+  "ru": {
+   "prep": [
+    ["eggplant", "нарежь кубиками 2 см, посоли и оставь на 10 минут, затем промокни"],
+    ["zucchini", "нарежь кубиками 2 см"],
+    ["bellpepper", "удали семена, нарежь кубиками 2 см"],
+    ["tomato", "нарежь кубиками"],
+    ["onion", "нарежь кубиками"],
+    ["garlic", "мелко порежь"],
+    ["beans", "откинь на сито и промой"],
+    ["basil", "оборви листья"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь лук и баклажан ({Q eggplant}). {FRY 6}", "fire": "midhigh", "ok": "Баклажан подрумянился и стал мягче.", "why": "Соль заранее вытягивает лишнюю влагу — баклажан не впитает всё масло."},
+    {"t": "Добавь кабачок ({Q zucchini}) и перец ({Q bellpepper}), через 3 минуты — помидоры ({Q tomato}), фасоль ({Q beans}), чеснок и соль.", "fire": "mid"},
+    {"t": "Накрой и туши, помешивая раз в 10 минут. {STEW 25}", "fire": "low", "ok": "Овощи мягкие, но держат форму, соус густой.", "why": "Если жидко — последние 5 минут без крышки."},
+    {"t": "Попробуй, поперчи и посыпь базиликом. Подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Фасоль — нутом. Базилик — петрушкой. Хлеб — булгуром или пастой."
+  },
+  "en": {
+   "prep": [
+    ["eggplant", "cut into 2 cm cubes, salt and leave for 10 minutes, then pat dry"],
+    ["zucchini", "cut into 2 cm cubes"],
+    ["bellpepper", "remove the seeds and cut into 2 cm pieces"],
+    ["tomato", "dice"],
+    ["onion", "dice"],
+    ["garlic", "chop finely"],
+    ["beans", "drain and rinse"],
+    ["basil", "pick the leaves"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a deep pan and fry the onion and aubergine ({Q eggplant}). {FRY 6}", "fire": "midhigh", "ok": "The aubergine has browned and softened.", "why": "Salting first draws out moisture so the aubergine doesn’t soak up all the oil."},
+    {"t": "Add the courgette ({Q zucchini}) and pepper ({Q bellpepper}); after 3 minutes add the tomatoes ({Q tomato}), beans ({Q beans}), garlic and salt.", "fire": "mid"},
+    {"t": "Cover and simmer, stirring every 10 minutes. {STEW 25}", "fire": "low", "ok": "The vegetables are soft but hold their shape and the sauce is thick.", "why": "If it’s too liquid, uncover for the last 5 minutes."},
+    {"t": "Taste, add pepper and sprinkle with basil. Serve with bread ({Q bread})."}
+   ],
+   "swap": "Beans — chickpeas. Basil — parsley. Bread — bulgur or pasta."
+  },
+  "de": {
+   "prep": [
+    ["eggplant", "in 2 cm große Würfel schneiden, salzen, 10 Minuten ziehen lassen und trocken tupfen"],
+    ["zucchini", "in 2 cm große Würfel schneiden"],
+    ["bellpepper", "entkernen und in 2 cm große Stücke schneiden"],
+    ["tomato", "würfeln"],
+    ["onion", "würfeln"],
+    ["garlic", "fein hacken"],
+    ["beans", "abtropfen lassen und abspülen"],
+    ["basil", "Blätter abzupfen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und Zwiebel und Aubergine ({Q eggplant}) anbraten. {FRY 6}", "fire": "midhigh", "ok": "Die Aubergine ist gebräunt und weicher.", "why": "Vorher salzen entzieht Wasser — so saugt die Aubergine nicht das ganze Öl auf."},
+    {"t": "Zucchini ({Q zucchini}) und Paprika ({Q bellpepper}) dazugeben, nach 3 Minuten Tomaten ({Q tomato}), Bohnen ({Q beans}), Knoblauch und Salz.", "fire": "mid"},
+    {"t": "Zudecken und schmoren, alle 10 Minuten umrühren. {STEW 25}", "fire": "low", "ok": "Das Gemüse ist weich, behält aber die Form, die Soße ist dick.", "why": "Zu flüssig — die letzten 5 Minuten ohne Deckel."},
+    {"t": "Abschmecken, pfeffern und mit Basilikum bestreuen. Mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Bohnen — Kichererbsen. Basilikum — Petersilie. Brot — Bulgur oder Nudeln."
+  }
+ },
+ "mushroom-risotto": {
+  "ru": {
+   "prep": [
+    ["mushrooms", "протри, нарежь пластинами"],
+    ["onion", "нарежь очень мелко"],
+    ["parmesan", "натри"],
+    ["", "Разведи бульонный кубик в горячей воде ({ML 300}) и держи на слабом огне — бульон должен быть горячим."]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь лук и грибы ({Q mushrooms}). {FRY 6}", "fire": "midhigh", "ok": "Грибы подрумянились, жидкость выпарилась."},
+    {"t": "Добавь рис ({Q arborio}) и помешивай 1 минуту, пока зёрна не станут полупрозрачными по краям.", "why": "Прогрев в масле не даёт рису разварится в кашу."},
+    {"t": "Вливай горячий бульон по половнику, постоянно помешивая; следующий — когда предыдущий почти впитался. {BOIL 20}", "fire": "mid", "ok": "Рис мягкий, но с лёгкой упругостью в центре; ризотто «течёт» волной, если наклонить тарелку.", "why": "Помешивание высвобождает крахмал — так получается кремовость без сливок."},
+    {"t": "Сними с огня, вмешай масло ({Q butter}) и пармезан ({Q parmesan}), накрой на 2 минуты. Посоли и поперчи."}
+   ],
+   "fix": "Бульон кончился, а рис твёрдый — подливай горячую воду. Густое, как каша, — добавь половник бульона перед подачей.",
+   "swap": "Арборио — другой круглый рис для ризотто. Грибы — тыквой. Бульонный кубик — домашним бульоном."
+  },
+  "en": {
+   "prep": [
+    ["mushrooms", "wipe and slice"],
+    ["onion", "chop very finely"],
+    ["parmesan", "grate"],
+    ["", "Dissolve the stock cube in hot water ({ML 300}) and keep it on low heat — the stock must be hot."]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a deep pan and fry the onion and mushrooms ({Q mushrooms}). {FRY 6}", "fire": "midhigh", "ok": "The mushrooms are browned and the liquid has evaporated."},
+    {"t": "Add the rice ({Q arborio}) and stir for 1 minute until the grains turn translucent at the edges.", "why": "Toasting in oil stops the rice turning to mush."},
+    {"t": "Add the hot stock a ladle at a time, stirring constantly; add the next when the last is almost absorbed. {BOIL 20}", "fire": "mid", "ok": "The rice is soft with a slight bite in the centre; the risotto flows in a wave when you tilt the plate.", "why": "Stirring releases starch — that’s what makes it creamy without cream."},
+    {"t": "Take off the heat, stir in the butter ({Q butter}) and parmesan ({Q parmesan}) and cover for 2 minutes. Season."}
+   ],
+   "fix": "Stock gone but rice still hard — add hot water. Thick like porridge — stir in a ladle of stock before serving.",
+   "swap": "Arborio — another round risotto rice. Mushrooms — pumpkin. Stock cube — homemade stock."
+  },
+  "de": {
+   "prep": [
+    ["mushrooms", "abreiben und in Scheiben schneiden"],
+    ["onion", "sehr fein hacken"],
+    ["parmesan", "reiben"],
+    ["", "Den Brühwürfel in heißem Wasser ({ML 300}) auflösen und auf kleiner Flamme warm halten — die Brühe muss heiß sein."]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und Zwiebel und Pilze ({Q mushrooms}) anbraten. {FRY 6}", "fire": "midhigh", "ok": "Die Pilze sind gebräunt, die Flüssigkeit verdampft."},
+    {"t": "Den Reis ({Q arborio}) dazugeben und 1 Minute rühren, bis die Körner am Rand glasig werden.", "why": "Das Anrösten im Öl verhindert, dass der Reis breiig wird."},
+    {"t": "Die heiße Brühe kellenweise unter ständigem Rühren zugeben; die nächste Kelle erst, wenn die vorige fast aufgesogen ist. {BOIL 20}", "fire": "mid", "ok": "Der Reis ist weich mit leichtem Biss in der Mitte; das Risotto fließt wellenartig, wenn man den Teller neigt.", "why": "Das Rühren löst Stärke — so wird es cremig ohne Sahne."},
+    {"t": "Vom Herd nehmen, Butter ({Q butter}) und Parmesan ({Q parmesan}) unterrühren und 2 Minuten zugedeckt ruhen lassen. Salzen und pfeffern."}
+   ],
+   "fix": "Brühe alle, Reis noch hart — heißes Wasser nachgießen. Dick wie Brei — vor dem Servieren eine Kelle Brühe unterrühren.",
+   "swap": "Arborio — anderer Rundkornreis für Risotto. Pilze — Kürbis. Brühwürfel — selbst gemachte Brühe."
+  }
+ }
+}
