@@ -163,10 +163,9 @@ struct ShoppingView: View {
     private func category(_ g: ShoppingViewModel.ShopGroup) -> some View {
         let real = g.items.filter { $0.grams > 0 || g.cat == "pantry" }
         let done = real.filter { vm.isChecked($0.key) }.count
-        let sorted = g.items.enumerated().sorted { a, b in
-            let ca = vm.isChecked(a.element.key), cb = vm.isChecked(b.element.key)
-            return ca != cb ? !ca : a.offset < b.offset
-        }.map(\.element)
+        let open: [ShopItem] = g.items.filter { !vm.isChecked($0.key) }
+        let bought: [ShopItem] = g.items.filter { vm.isChecked($0.key) }
+        let sorted: [ShopItem] = open + bought
         return VStack(alignment: .leading, spacing: 6) {
             header(g.cat, g.icon, g.title, done: done, total: real.count)
             if !vm.collapsed.contains(g.cat) {

@@ -36,11 +36,15 @@ final class SwapViewModel: StoreViewModel {
         }
         func d(_ a: Int, _ c: Int, _ floor: Double) -> Double { abs(Double(a - c)) / max(floor, Double(c)) }
         func dist(_ r: Recipe) -> Double {
-            d(r.kcal, cur.kcal, 150) * 3 + d(r.p, cur.p, 10) + d(r.f, cur.f, 8) * 0.6 + d(r.c, cur.c, 15) * 0.6
-                - (pl.isMatch(r) ? 0.35 : pl.likers(r).isEmpty ? 0 : 0.15)
-                + Double(plan.batches.filter { $0.rid == r.id }.count) * 0.3
+            let macros: Double = d(r.kcal, cur.kcal, 150) * 3 + d(r.p, cur.p, 10) + d(r.f, cur.f, 8) * 0.6 + d(r.c, cur.c, 15) * 0.6
+            let liked: Double = pl.isMatch(r) ? 0.35 : (pl.likers(r).isEmpty ? 0 : 0.15)
+            let repeats: Double = Double(plan.batches.filter { $0.rid == r.id }.count) * 0.3
+            return macros - liked + repeats
         }
-        return Array(av.map { ($0, dist($0)) }.sorted { $0.1 < $1.1 }.prefix(12).map { $0.0 })
+        var scored: [(Recipe, Double)] = []
+        for r in av { scored.append((r, dist(r))) }
+        scored.sort { (a: (Recipe, Double), b: (Recipe, Double)) -> Bool in a.1 < b.1 }
+        return scored.prefix(12).map { (x: (Recipe, Double)) -> Recipe in x.0 }
     }
 
     func isMatch(_ r: Recipe) -> Bool { state.people.count > 1 && planner.isMatch(r) }

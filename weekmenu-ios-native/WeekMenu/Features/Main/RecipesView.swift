@@ -15,12 +15,18 @@ final class RecipesViewModel: StoreViewModel {
 
     /// Сначала то, что можно приготовить на этой кухне, дальше по алфавиту.
     var recipes: [Recipe] {
-        let pl = planner
-        let loc = Loc.lang.locale
-        return RecipeFilter.apply(catalog.all.filter { !$0.isTakeaway }, filter: filter, satiety: nil, query: query, voter: voter, planner: pl)
-            .map { ($0, pl.missingDevices($0).count) }
-            .sorted { a, b in a.1 != b.1 ? a.1 < b.1 : a.0.name.compare(b.0.name, locale: loc) == .orderedAscending }
-            .map { $0.0 }
+        let pl: Planner = planner
+        let loc: Locale = Loc.lang.locale
+        let own: [Recipe] = catalog.all.filter { (r: Recipe) -> Bool in !r.isTakeaway }
+        let list: [Recipe] = RecipeFilter.apply(own, filter: filter, satiety: nil, query: query, voter: voter, planner: pl)
+        var missing: [String: Int] = [:]
+        for r in list { missing[r.id] = pl.missingDevices(r).count }
+        return list.sorted { (a: Recipe, b: Recipe) -> Bool in
+            let ma: Int = missing[a.id] ?? 0
+            let mb: Int = missing[b.id] ?? 0
+            if ma != mb { return ma < mb }
+            return a.name.compare(b.name, locale: loc) == .orderedAscending
+        }
     }
 
     func likeCount(_ pid: String) -> Int { (state.votes[pid] ?? [:]).values.filter { $0 == 1 }.count }
