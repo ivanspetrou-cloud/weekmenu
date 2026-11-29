@@ -859,6 +859,14 @@
   "en": "Rebuild",
   "de": "Neu erstellen"
  },
+ "Неделя этого меню закончилась. Соберём новое?": {
+  "en": "This menu’s week is over. Build a new one?",
+  "de": "Die Woche dieses Menüs ist vorbei. Ein neues erstellen?"
+ },
+ "Меню ещё не началось — первый день впереди.": {
+  "en": "This menu hasn’t started yet — day one is ahead.",
+  "de": "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."
+ },
  "Заменить блюдо": {
   "en": "Swap dish",
   "de": "Gericht tauschen"
@@ -1134,6 +1142,46 @@
  "Своё": {
   "en": "My items",
   "de": "Eigenes"
+ },
+ "Кратко": {
+  "en": "Short",
+  "de": "Kurz"
+ },
+ "Подробно": {
+  "en": "Detailed",
+  "de": "Ausführlich"
+ },
+ "Перед началом": {
+  "en": "Before you start",
+  "de": "Vorbereitung"
+ },
+ "Если что-то пошло не так": {
+  "en": "If something goes wrong",
+  "de": "Wenn etwas schiefgeht"
+ },
+ "Чем заменить": {
+  "en": "Substitutes",
+  "de": "Ersatz"
+ },
+ "минимальный огонь": {
+  "en": "lowest heat",
+  "de": "kleinste Stufe"
+ },
+ "слабый огонь": {
+  "en": "low heat",
+  "de": "schwache Hitze"
+ },
+ "средний огонь": {
+  "en": "medium heat",
+  "de": "mittlere Hitze"
+ },
+ "выше среднего": {
+  "en": "medium-high heat",
+  "de": "mittlere bis starke Hitze"
+ },
+ "сильный огонь": {
+  "en": "high heat",
+  "de": "starke Hitze"
  },
  "Совпадение": {
   "en": "It’s a match",

@@ -115,4 +115,9 @@ enum DateUtil {
         return cal.date(byAdding: .day, value: k == 0 ? 7 : k, to: now) ?? now
     }
     static func date(start: String, plus i: Int) -> Date { cal.date(byAdding: .day, value: i, to: parse(start)) ?? Date() }
+    static var todayISO: String { iso(Date()) }
+    /// Номер сегодняшнего дня в плане: 0…6 — неделя идёт, <0 — ещё не началась, >6 — закончилась.
+    static func todayIndex(start: String) -> Int {
+        cal.dateComponents([.day], from: parse(start), to: parse(todayISO)).day ?? 0
+    }
 }

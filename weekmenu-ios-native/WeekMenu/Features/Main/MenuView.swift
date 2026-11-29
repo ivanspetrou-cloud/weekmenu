@@ -46,6 +46,35 @@ final class MenuViewModel: StoreViewModel {
     }
 
     func setDay(_ d: Int) { day = max(0, min(6, d)) }
+
+    // MARK: Календарь
+    var todayIndex: Int? { plan.map { DateUtil.todayIndex(start: $0.start) } }
+    var weekOver: Bool { (todayIndex ?? 0) > 6 }
+    var notStarted: Bool { (todayIndex ?? 0) < 0 }
+    private var autoKey: String?
+
+    /// При первом показе за день открываем сегодняшний день плана.
+    func syncToday() {
+        guard let plan else { return }
+        let key = "\(plan.key)|\(plan.start)|\(DateUtil.todayISO)"
+        guard autoKey != key else { return }
+        autoKey = key
+        if let ti = todayIndex, (0...6).contains(ti) { day = ti } else { day = 0 }
+    }
+
+    /// Новые даты начала для кнопок «неделя закончилась».
+    var newStartOptions: [(String, String)] {
+        let now = Date(), mon = DateUtil.nextMonday()
+        var out = [(DateUtil.iso(now), Txt.startOption(2, now))]
+        if DateUtil.iso(mon) != DateUtil.iso(now) { out.append((DateUtil.iso(mon), Txt.startOption(0, mon))) }
+        return out
+    }
+
+    func startNewWeek(_ start: String) {
+        autoKey = nil
+        update { $0.prefs.start = start }
+        onRebuild?()
+    }
 }
 
 struct MenuView: View {
@@ -61,6 +90,7 @@ struct MenuView: View {
                         LinkButton(title: t("Пересобрать")) { vm.onRebuild?() }
                     }
                 }
+                weekNote
                 dayPicker
                 dayContent
                     .id(vm.day)
@@ -69,16 +99,45 @@ struct MenuView: View {
             .padding(.horizontal, Theme.gutter).padding(.vertical, 10)
         }
         .screenBackground()
+        .onAppear { vm.syncToday() }
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in vm.syncToday() }
+        .onChange(of: vm.plan?.start) { _ in vm.syncToday() }
         .simultaneousGesture(DragGesture(minimumDistance: 30).onEnded { v in
             guard abs(v.translation.width) > 70, abs(v.translation.width) > abs(v.translation.height) * 1.5 else { return }
             withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(vm.day + (v.translation.width < 0 ? 1 : -1)) }
         })
     }
 
+    @ViewBuilder private var weekNote: some View {
+        if vm.weekOver {
+            VStack(alignment: .leading, spacing: 10) {
+                Text(Loc.pick("Неделя этого меню закончилась. Соберём новое?",
+                              "This menu’s week is over. Build a new one?",
+                              "Die Woche dieses Menüs ist vorbei. Ein neues erstellen?"))
+                    .font(Theme.body(15, .bold)).foregroundColor(Theme.ink)
+                FlowLayout(spacing: 8) {
+                    ForEach(vm.newStartOptions, id: \.0) { opt in
+                        Button { vm.startNewWeek(opt.0) } label: {
+                            Text(opt.1).font(Theme.body(14, .semibold)).foregroundColor(Theme.ink)
+                                .padding(.horizontal, 14).padding(.vertical, 8)
+                                .background(Capsule().fill(Theme.lemon).overlay(Capsule().stroke(Theme.ink, lineWidth: 1.5)))
+                        }
+                        .buttonStyle(PressableStyle())
+                    }
+                }
+            }
+            .inkCard()
+        } else if vm.notStarted {
+            SmallText(text: Loc.pick("Меню ещё не началось — первый день впереди.",
+                                     "This menu hasn’t started yet — day one is ahead.",
+                                     "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."))
+        }
+    }
+
     private var dayPicker: some View {
         HStack(spacing: 6) {
             ForEach(0..<7, id: \.self) { i in
-                let d = vm.date(i), on = vm.day == i
+                let d = vm.date(i), on = vm.day == i, isToday = vm.todayIndex == i
                 Button {
                     UISelectionFeedbackGenerator().selectionChanged()
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(i) }
@@ -86,20 +145,22 @@ struct MenuView: View {
                     VStack(spacing: 2) {
                         Text(Loc.weekdayShort(d)).font(Theme.body(12.5, .bold))
                         Text("\(Loc.calendar.component(.day, from: d))").font(Theme.body(17, .heavy))
+                            .foregroundColor(on ? Theme.paper : (isToday ? Theme.cherry : Theme.ink))
                         Circle().fill(vm.cookDays.contains(i) ? (on ? Theme.lemon : Theme.cherry) : Color.clear).frame(width: 5, height: 5)
                     }
                     .foregroundColor(on ? Theme.paper : Theme.ink)
                     .frame(maxWidth: .infinity).padding(.vertical, 8)
                     .background {
                         if on {
-                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.ink).matchedGeometryEffect(id: "day", in: ns)
+                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(isToday ? Theme.cherry : Theme.ink).matchedGeometryEffect(id: "day", in: ns)
                         } else {
-                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.paper).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5))
+                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.paper)
+                                .overlay(RoundedRectangle(cornerRadius: 14).stroke(isToday ? Theme.cherry : Theme.ink, lineWidth: isToday ? 2.5 : 1.5))
                         }
                     }
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel(Txt.dayTitle(d))
+                .accessibilityLabel(isToday ? Txt.dayTitle(d) + ", " + Loc.pick("сегодня", "today", "heute") : Txt.dayTitle(d))
                 .accessibilityAddTraits(on ? .isSelected : [])
             }
         }

@@ -174,7 +174,12 @@ const FF_HOME = new Set(['home-burger','tortilla-pizza','shawarma','quesadilla',
 
 /* ───────── состояние и синхронизация ───────── */
 const CLIENT = Math.random().toString(36).slice(2,8);
-const nextMonday = () => { const d=new Date(); d.setHours(12,0,0,0); const k=(8-d.getDay())%7||7; d.setDate(d.getDate()+(d.getDay()===1?0:k)); return d.toISOString().slice(0,10); };
+// локальная дата YYYY-MM-DD (toISOString даёт UTC и ночью ошибается на день)
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const todayYmd = (plus=0) => { const d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()+plus); return ymd(d); };
+const nextMonday = () => { const d=new Date(); d.setHours(12,0,0,0); const k=(8-d.getDay())%7||7; d.setDate(d.getDate()+(d.getDay()===1?0:k)); return ymd(d); };
+// номер сегодняшнего дня внутри плана: 0..6 — неделя идёт, <0 — ещё не началась, >6 — закончилась
+const todayIdx = start => Math.round((new Date(todayYmd()+'T12:00:00') - new Date(start+'T12:00:00')) / 864e5);
 function defaults(){
   return { v:2, step:'welcome', ts:0, rev:'',
     people:[{id:'p1',name:'',sex:'',age:'',h:'',w:'',act:1.375,goal:'gentle',exclude:[]},{id:'p2',name:'',sex:'',age:'',h:'',w:'',act:1.375,goal:'gentle',exclude:[]}],
@@ -554,7 +559,7 @@ function scPrefs(){
   go(el=>{
     const draw = () => {
       const pr = S.prefs;
-      const starts = [[nextMonday(),'С понедельника'],[(()=>{const d=new Date();d.setDate(d.getDate()+1);return d.toISOString().slice(0,10);})(),'С завтра'],[new Date().toISOString().slice(0,10),'С сегодня']];
+      const starts = [[nextMonday(),'С понедельника'],[todayYmd(1),'С завтра'],[todayYmd(),'С сегодня']];
       el.innerHTML = wtop('prefs') + `<h2>Как вы едите?</h2><p class="sub">Под это подстроится расписание готовки и порции.</p>
       <div class="section"><span class="lbl">Приёмы пищи</span><div class="chips">${SLOTS.map(s=>`<button class="chip" data-meal="${s}" aria-pressed="${pr.meals[s]}">${SLOT[s]}</button>`).join('')}</div></div>
       <div class="section"><span class="lbl">Как готовим</span><div class="stack" style="gap:10px">${STYLES.map(s=>`<button class="opt" data-style="${s[0]}" aria-pressed="${pr.style===s[0]}"><span class="t"><b>${s[1]}</b><span>${s[2]}</span></span></button>`).join('')}</div></div>
@@ -735,7 +740,7 @@ function scVariants(){
       <button class="link" id="reroll" style="margin:16px auto 0">Показать другие варианты</button>
       <div class="foot" style="padding-top:4px"></div>`;
     bindBack(el,'variants');
-    el.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ S.plan = UI.variants[+b.dataset.v]; S.checked = {}; UI.editing=false; UI.tab='menu'; UI.day=0; S.step='app'; save(); route(); toast('Меню готово. Приятного аппетита!'); });
+    el.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ S.plan = UI.variants[+b.dataset.v]; S.checked = {}; UI.editing=false; UI.tab='menu'; UI.day=0; UI.dayAuto=null; S.step='app'; save(); route(); toast('Меню готово. Приятного аппетита!'); });
     el.querySelector('#reroll').onclick = () => { UI.seed++; UI.variants=null; scVariants(); };
   });
 }
@@ -761,12 +766,22 @@ function scApp(silent){
 function tabMenu(el){
   const pl = S.plan; if(!pl) return;
   const v = VARIANTS.find(x=>x[0]===pl.key);
+  // при первом показе за день открываем сегодняшний день недели плана
+  const ti = todayIdx(pl.start), autoKey = pl.key+'|'+pl.start+'|'+todayYmd();
+  if(UI.dayAuto !== autoKey){ UI.dayAuto = autoKey; if(ti>=0 && ti<=6) UI.day = ti; }
   UI.day = clamp(UI.day,0,6);
   const cookSet = new Set(pl.batches.filter(b=>RX[b.rid]&&RX[b.rid].time>6).map(b=>b.cookDay));
+  const mon = nextMonday(), tod = todayYmd();
+  const weekNote = ti>6 ? `<div class="card weekover"><p><b>Неделя этого меню закончилась. Соберём новое?</b></p><div class="chips">
+      <button class="chip" data-newstart="${tod}">С сегодня, ${dShort(new Date(tod+'T12:00:00'))}</button>
+      ${mon!==tod?`<button class="chip" data-newstart="${mon}">С понедельника, ${dShort(new Date(mon+'T12:00:00'))}</button>`:''}</div></div>`
+    : ti<0 ? `<p class="small weeksoon">Меню ещё не началось — первый день впереди.</p>` : '';
   el.innerHTML = `<p class="small" style="margin:-4px 0 10px">${v?`Вариант «${v[1]}».`:''} <button class="link" id="regen">Пересобрать</button></p>
-    <div class="days" role="tablist">${[...Array(7)].map((_,i)=>{const d=dateOf(pl.start,i);return `<button class="dbtn ${cookSet.has(i)?'cook':''}" data-day="${i}" aria-pressed="${UI.day===i}"><b>${WD[d.getDay()]}</b><span>${d.getDate()}</span><i></i></button>`;}).join('')}</div>
+    ${weekNote}
+    <div class="days" role="tablist">${[...Array(7)].map((_,i)=>{const d=dateOf(pl.start,i);return `<button class="dbtn ${cookSet.has(i)?'cook':''} ${i===ti?'today':''}" data-day="${i}" aria-pressed="${UI.day===i}"${i===ti?' aria-current="date"':''}><b>${WD[d.getDay()]}</b><span>${d.getDate()}</span><i></i></button>`;}).join('')}</div>
     <div id="dayv"></div>`;
   el.querySelector('#regen').onclick = () => { UI.variants=null; UI.seed++; setStep('variants'); };
+  el.querySelectorAll('[data-newstart]').forEach(b=>b.onclick=()=>{ S.prefs.start=b.dataset.newstart; UI.variants=null; UI.seed++; UI.dayAuto=null; save(); setStep('variants'); });
   const setDay = i => { UI.day=clamp(i,0,6); el.querySelectorAll('[data-day]').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.day===UI.day)); const v=el.querySelector('#dayv'); v.style.animation='none'; v.offsetHeight; v.style.animation=''; drawDay(v); };
   el.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>setDay(+b.dataset.day));
   // свайп влево/вправо по дню — соседний день
