@@ -1,0 +1,288 @@
+{
+ "chicken-mex-bowl": {
+  "ru": {
+   "prep": [
+    ["rice", "промой до прозрачной воды"],
+    ["chicken", "обсуши, нарежь полосками толщиной 1 см"],
+    ["bellpepper", "удали семена, нарежь соломкой"],
+    ["beans", "откинь на сито и промой — уйдёт лишняя соль и слизь"],
+    ["corn", "слей жидкость"],
+    ["tomato", "нарежь мелкими кубиками"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 85}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — обжарь курицу и сделай сальсу."},
+    {"t": "Посыпь курицу ({Q chicken}) и перец ({Q bellpepper}) паприкой, зирой и солью, перемешай."},
+    {"t": "Разогрей сковороду с маслом ({Q oil}), выложи курицу с перцем одним слоем. {FRY 10}", "fire": "high", "sub": ["Первые 2 минуты не трогай, потом помешивай."], "ok": "Курица с корочкой и без розового внутри, перец мягкий, края подпалились.", "why": "Сильный огонь даёт «гриль»-вкус; если сковорода маленькая — в две партии."},
+    {"t": "Сальса: смешай помидор ({Q tomato}) с лимонным соком ({Q lemon}) и щепоткой соли.", "why": "Посоли за 5 минут до подачи — помидор даст сок, сальса станет сочнее."},
+    {"t": "Собери в миске секторами: рис, курица с перцем, фасоль ({Q beans}), кукуруза ({Q corn}), сальса. Сверху ложка йогурта ({Q yogurt})."}
+   ],
+   "fix": "Пресно — больше лимона и соли в сальсу, щепотка чили. Курица сухая — в следующий раз бёдра.",
+   "swap": "Курица — фаршем индейки. Рис — киноа. Йогурт — сметаной или авокадо."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse until the water runs clear"],
+    ["chicken", "pat dry and cut into 1 cm strips"],
+    ["bellpepper", "remove the seeds and cut into strips"],
+    ["beans", "tip into a sieve and rinse — this removes excess salt and slime"],
+    ["corn", "drain"],
+    ["tomato", "dice finely"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 85}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, fry the chicken and make the salsa."},
+    {"t": "Sprinkle the chicken ({Q chicken}) and pepper ({Q bellpepper}) with paprika, cumin and salt and toss."},
+    {"t": "Heat a pan with the oil ({Q oil}) and add the chicken and pepper in a single layer. {FRY 10}", "fire": "high", "sub": ["Leave them for the first 2 minutes, then stir."], "ok": "The chicken is browned with no pink inside, the pepper is soft and slightly charred at the edges.", "why": "High heat gives a grilled flavour; if the pan is small, fry in two batches."},
+    {"t": "Salsa: mix the tomato ({Q tomato}) with the lemon juice ({Q lemon}) and a pinch of salt.", "why": "Salt it 5 minutes before serving — the tomato releases juice and the salsa gets juicier."},
+    {"t": "Arrange in a bowl in sections: rice, chicken and pepper, beans ({Q beans}), corn ({Q corn}) and salsa. Top with a spoonful of yogurt ({Q yogurt})."}
+   ],
+   "fix": "Bland — more lemon and salt in the salsa, a pinch of chilli. Dry chicken — use thighs next time.",
+   "swap": "Chicken — minced turkey. Rice — quinoa. Yogurt — sour cream or avocado."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["chicken", "trocken tupfen und in 1 cm breite Streifen schneiden"],
+    ["bellpepper", "entkernen und in Streifen schneiden"],
+    ["beans", "in ein Sieb geben und abspülen — so geht überschüssiges Salz und Schleim weg"],
+    ["corn", "abtropfen lassen"],
+    ["tomato", "fein würfeln"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 85}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, Hähnchen braten und Salsa machen."},
+    {"t": "Hähnchen ({Q chicken}) und Paprika ({Q bellpepper}) mit Paprikapulver, Kreuzkümmel und Salz bestreuen und mischen."},
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) erhitzen und Hähnchen und Paprika in einer Lage hineingeben. {FRY 10}", "fire": "high", "sub": ["Die ersten 2 Minuten nicht bewegen, dann rühren."], "ok": "Das Hähnchen ist gebräunt und innen nicht mehr rosa, die Paprika weich und am Rand leicht angeröstet.", "why": "Starke Hitze gibt Grillgeschmack; ist die Pfanne klein, in zwei Portionen braten."},
+    {"t": "Salsa: Tomate ({Q tomato}) mit Zitronensaft ({Q lemon}) und einer Prise Salz mischen.", "why": "5 Minuten vor dem Servieren salzen — die Tomate gibt Saft ab und die Salsa wird saftiger."},
+    {"t": "In einer Schale in Abschnitten anrichten: Reis, Hähnchen mit Paprika, Bohnen ({Q beans}), Mais ({Q corn}) und Salsa. Obenauf einen Löffel Joghurt ({Q yogurt})."}
+   ],
+   "fix": "Fad — mehr Zitrone und Salz in die Salsa, eine Prise Chili. Hähnchen trocken — nächstes Mal Schenkel nehmen.",
+   "swap": "Hähnchen — Putenhack. Reis — Quinoa. Joghurt — saure Sahne oder Avocado."
+  }
+ },
+ "chicken-noodle-soup": {
+  "ru": {
+   "prep": [
+    ["onion", "очисти и оставь целой"],
+    ["potato", "очисти, нарежь кубиками 1,5 см"],
+    ["carrot", "нарежь кружками или полукружьями"],
+    ["dill", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Положи курицу ({Q chicken}) в кастрюлю, залей холодной водой ({ML 400}) и доведи до кипения.", "sub": ["Когда поднимется серая пена — сними её шумовкой, пока не перестанет появляться."], "fire": "high", "why": "Холодная вода и снятая пена дают прозрачный бульон."},
+    {"t": "Добавь целую луковицу и лавровый лист, убавь огонь, чтобы бульон едва булькал. {BOIL 20}", "fire": "low", "ok": "Курица легко прокалывается ножом, сок прозрачный.", "why": "Сильное кипение делает бульон мутным, а курицу жёсткой."},
+    {"t": "Достань курицу и лук; лук и лавр выброси. Курицу остуди 3 минуты и разбери вилками на волокна.", "par": "Пока курица остывает — опусти в бульон картофель и морковь."},
+    {"t": "Положи в бульон картофель ({Q potato}) и морковь ({Q carrot}), посоли. {BOIL 10}", "fire": "mid", "ok": "Картофель почти мягкий, но ещё держит форму."},
+    {"t": "Добавь лапшу ({Q noodles}) и курицу, вари по времени на пачке (обычно 4–6 минут), помешивая первую минуту.", "ok": "Лапша мягкая, но упругая.", "why": "Первую минуту мешай — лапша иначе слипнется комом."},
+    {"t": "Попробуй, досоли и поперчи, посыпь укропом. Дай постоять 2–3 минуты под крышкой."}
+   ],
+   "fix": "Лапша разбухла на следующий день — это нормально; при разогреве добавь кипятка. Бульон мутный — в следующий раз не давай бурлить.",
+   "swap": "Грудка — бёдрами (бульон наваристее, +5 минут). Лапша — рисом (добавь вместе с картофелем) или вермишелью."
+  },
+  "en": {
+   "prep": [
+    ["onion", "peel and leave whole"],
+    ["potato", "peel and cut into 1.5 cm cubes"],
+    ["carrot", "slice into rounds or half-moons"],
+    ["dill", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Put the chicken ({Q chicken}) in a pot, cover with cold water ({ML 400}) and bring to the boil.", "sub": ["When grey foam rises, skim it off with a slotted spoon until no more appears."], "fire": "high", "why": "Starting in cold water and skimming gives a clear broth."},
+    {"t": "Add the whole onion and the bay leaf and lower the heat so the broth barely bubbles. {BOIL 20}", "fire": "low", "ok": "The chicken is easily pierced with a knife and the juices run clear.", "why": "A hard boil makes the broth cloudy and the chicken tough."},
+    {"t": "Take out the chicken and onion; discard the onion and bay leaf. Cool the chicken for 3 minutes and shred it with forks.", "par": "While the chicken cools, add the potato and carrot to the broth."},
+    {"t": "Add the potato ({Q potato}) and carrot ({Q carrot}) to the broth and salt it. {BOIL 10}", "fire": "mid", "ok": "The potato is almost soft but still holds its shape."},
+    {"t": "Add the noodles ({Q noodles}) and chicken and cook for the time on the pack (usually 4–6 minutes), stirring for the first minute.", "ok": "The noodles are soft but springy.", "why": "Stir for the first minute or the noodles clump together."},
+    {"t": "Taste, season with salt and pepper and sprinkle with dill. Leave covered for 2–3 minutes."}
+   ],
+   "fix": "Noodles swollen the next day — that’s normal; add boiling water when reheating. Cloudy broth — don’t let it boil hard next time.",
+   "swap": "Breast — thighs (richer broth, +5 minutes). Noodles — rice (add with the potato) or vermicelli."
+  },
+  "de": {
+   "prep": [
+    ["onion", "schälen und ganz lassen"],
+    ["potato", "schälen und in 1,5 cm große Würfel schneiden"],
+    ["carrot", "in Scheiben oder Halbmonde schneiden"],
+    ["dill", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Hähnchen ({Q chicken}) in einen Topf legen, mit kaltem Wasser ({ML 400}) bedecken und aufkochen.", "sub": ["Wenn grauer Schaum aufsteigt, ihn mit einer Schaumkelle abschöpfen, bis keiner mehr kommt."], "fire": "high", "why": "Kaltes Wasser und abgeschöpfter Schaum ergeben eine klare Brühe."},
+    {"t": "Die ganze Zwiebel und das Lorbeerblatt dazugeben und die Hitze reduzieren, sodass die Brühe nur leicht blubbert. {BOIL 20}", "fire": "low", "ok": "Das Hähnchen lässt sich leicht mit dem Messer durchstechen, der Saft ist klar.", "why": "Starkes Kochen macht die Brühe trüb und das Fleisch zäh."},
+    {"t": "Hähnchen und Zwiebel herausnehmen; Zwiebel und Lorbeer wegwerfen. Das Hähnchen 3 Minuten abkühlen lassen und mit Gabeln zerzupfen.", "par": "Während das Hähnchen abkühlt, Kartoffeln und Karotten in die Brühe geben."},
+    {"t": "Kartoffeln ({Q potato}) und Karotten ({Q carrot}) in die Brühe geben und salzen. {BOIL 10}", "fire": "mid", "ok": "Die Kartoffeln sind fast weich, behalten aber ihre Form."},
+    {"t": "Nudeln ({Q noodles}) und Hähnchen dazugeben und nach Packungsangabe kochen (meist 4–6 Minuten), in der ersten Minute umrühren.", "ok": "Die Nudeln sind weich, aber noch bissfest.", "why": "In der ersten Minute rühren, sonst kleben die Nudeln zusammen."},
+    {"t": "Abschmecken, salzen und pfeffern, mit Dill bestreuen. 2–3 Minuten zugedeckt ziehen lassen."}
+   ],
+   "fix": "Nudeln am nächsten Tag aufgequollen — das ist normal; beim Aufwärmen kochendes Wasser zugeben. Trübe Brühe — nächstes Mal nicht sprudelnd kochen.",
+   "swap": "Brust — Schenkel (kräftigere Brühe, +5 Minuten). Nudeln — Reis (mit den Kartoffeln zugeben) oder Fadennudeln."
+  }
+ },
+ "turkey-cutlets": {
+  "ru": {
+   "prep": [
+    ["onion", "натри на мелкой тёрке вместе с соком"],
+    ["buckwheat", "промой"],
+    ["cucumber", "нарежь полукружьями"],
+    ["dill", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Смешай фарш ({Q turkeymince}) с луком, яйцом ({Q egg}), хлопьями ({Q oats}), солью и перцем. Вымешивай рукой 1 минуту.", "ok": "Фарш стал однородным и липким.", "why": "Хлопья впитывают сок — котлеты будут сочными."},
+    {"t": "Дай постоять 10 минут.", "par": "Пока фарш стоит — поставь гречку."},
+    {"t": "Залей гречку ({Q buckwheat}) водой ({ML 120}), посоли, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "ok": "Вода впиталась, гречка рассыпчатая."},
+    {"t": "Мокрыми руками сформуй котлеты толщиной около 2 см и выложи с промежутками. {AIR 190 15}", "sub": ["На середине переверни."], "ok": "Румяные с двух сторон, при надрезе сок прозрачный.", "why": "Мокрые руки не дают фаршу липнуть, котлеты получаются ровными."},
+    {"t": "Салат: смешай огурец ({Q cucumber}) со сметаной ({Q sourcream}) и укропом, посоли перед подачей."},
+    {"t": "Подавай котлеты с гречкой и салатом."}
+   ],
+   "fix": "Котлеты разваливаются — фарш жидкий, добавь ложку хлопьев. Сухие — в следующий раз на 2 минуты меньше.",
+   "swap": "Индейка — куриным фаршем. Хлопья — панировочными сухарями. Гречка — рисом или пюре."
+  },
+  "en": {
+   "prep": [
+    ["onion", "grate finely, keeping the juice"],
+    ["buckwheat", "rinse"],
+    ["cucumber", "cut into half-moons"],
+    ["dill", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Mix the mince ({Q turkeymince}) with the onion, egg ({Q egg}), oats ({Q oats}), salt and pepper. Knead with your hand for 1 minute.", "ok": "The mince is even and sticky.", "why": "The oats soak up the juices so the patties stay juicy."},
+    {"t": "Leave for 10 minutes.", "par": "While it rests, start the buckwheat."},
+    {"t": "Cover the buckwheat ({Q buckwheat}) with water ({ML 120}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "ok": "The water has been absorbed and the buckwheat is fluffy."},
+    {"t": "With wet hands shape patties about 2 cm thick and lay them out with gaps. {AIR 190 15}", "sub": ["Turn halfway."], "ok": "Golden on both sides; the juices run clear when cut.", "why": "Wet hands stop the mince sticking and the patties come out even."},
+    {"t": "Salad: mix the cucumber ({Q cucumber}) with the sour cream ({Q sourcream}) and dill; salt just before serving."},
+    {"t": "Serve the patties with the buckwheat and salad."}
+   ],
+   "fix": "Patties falling apart — the mince is too wet, add a spoonful of oats. Dry — 2 minutes less next time.",
+   "swap": "Turkey — chicken mince. Oats — breadcrumbs. Buckwheat — rice or mash."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein reiben, samt Saft"],
+    ["buckwheat", "waschen"],
+    ["cucumber", "in Halbmonde schneiden"],
+    ["dill", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Hack ({Q turkeymince}) mit Zwiebel, Ei ({Q egg}), Haferflocken ({Q oats}), Salz und Pfeffer mischen. 1 Minute mit der Hand kneten.", "ok": "Die Masse ist gleichmäßig und klebrig.", "why": "Die Flocken nehmen den Saft auf — die Frikadellen bleiben saftig."},
+    {"t": "10 Minuten ruhen lassen.", "par": "In der Zwischenzeit den Buchweizen aufsetzen."},
+    {"t": "Buchweizen ({Q buckwheat}) mit Wasser ({ML 120}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "ok": "Das Wasser ist aufgesogen, der Buchweizen locker."},
+    {"t": "Mit nassen Händen etwa 2 cm dicke Frikadellen formen und mit Abstand auslegen. {AIR 190 15}", "sub": ["Nach der Hälfte wenden."], "ok": "Beidseitig goldbraun, beim Anschneiden tritt klarer Saft aus.", "why": "Mit nassen Händen klebt das Hack nicht und die Frikadellen werden gleichmäßig."},
+    {"t": "Salat: Gurke ({Q cucumber}) mit saurer Sahne ({Q sourcream}) und Dill mischen, erst vor dem Servieren salzen."},
+    {"t": "Die Frikadellen mit Buchweizen und Salat servieren."}
+   ],
+   "fix": "Frikadellen zerfallen — die Masse ist zu feucht, einen Löffel Flocken dazu. Trocken — nächstes Mal 2 Minuten kürzer.",
+   "swap": "Pute — Hähnchenhack. Haferflocken — Paniermehl. Buchweizen — Reis oder Püree."
+  }
+ },
+ "chicken-skewers": {
+  "ru": {
+   "prep": [
+    ["chicken", "нарежь кубиками 3 см"],
+    ["garlic", "натри"],
+    ["zucchini", "нарежь кружками 1 см"],
+    ["bellpepper", "удали семена, нарежь крупно, 3 см"],
+    ["", "Деревянные шпажки замочи в воде на 15 минут — не сгорят."]
+   ],
+   "steps": [
+    {"t": "Смешай курицу ({Q chicken}) с йогуртом ({Q yogurt}), чесноком, паприкой, половиной лимонного сока ({Q lemon 0.5}) и солью. Оставь на 15 минут.", "why": "Йогурт и лимон делают курицу нежной; дольше 2 часов не держи — станет рыхлой.", "par": "Пока курица маринуется — нарежь овощи и сделай кускус."},
+    {"t": "Сбрызни кабачок ({Q zucchini}) и перец ({Q bellpepper}) маслом ({Q oil}), посоли."},
+    {"t": "Нанижи курицу на шпажки плотно, но не сдавливая. {GRILL 10}", "fire": "midhigh", "sub": ["Переворачивай каждые 2–3 минуты."], "ok": "Полоски от гриля, сок прозрачный, внутри белое."},
+    {"t": "Приготовь овощи так же. {GRILL 8}", "ok": "Мягкие, с тёмными полосками, но не раскисли."},
+    {"t": "Залей кускус ({Q couscous}) кипятком ({ML 65}) со щепоткой соли, накрой на 5 минут, затем разрыхли вилкой.", "ok": "Зёрна рассыпчатые и мягкие, воды не осталось."},
+    {"t": "Выложи кускус, сверху шашлычки и овощи, сбрызни оставшимся лимоном ({Q lemon 0.5})."}
+   ],
+   "fix": "Курица прилипает к решётке — смажь её маслом и не переворачивай раньше 2 минут. Кускус слипся — разрыхли с ложкой масла.",
+   "swap": "Курица — индейкой или креветками (креветки 4–5 минут). Кускус — булгуром или рисом."
+  },
+  "en": {
+   "prep": [
+    ["chicken", "cut into 3 cm cubes"],
+    ["garlic", "grate"],
+    ["zucchini", "slice into 1 cm rounds"],
+    ["bellpepper", "remove the seeds and cut into large 3 cm pieces"],
+    ["", "Soak wooden skewers in water for 15 minutes so they don’t burn."]
+   ],
+   "steps": [
+    {"t": "Mix the chicken ({Q chicken}) with the yogurt ({Q yogurt}), garlic, paprika, half the lemon juice ({Q lemon 0.5}) and salt. Leave for 15 minutes.", "why": "Yogurt and lemon make the chicken tender; don’t leave it longer than 2 hours or it turns mushy.", "par": "While the chicken marinates, cut the vegetables and make the couscous."},
+    {"t": "Drizzle the courgette ({Q zucchini}) and pepper ({Q bellpepper}) with the oil ({Q oil}) and salt them."},
+    {"t": "Thread the chicken onto skewers snugly but not squashed. {GRILL 10}", "fire": "midhigh", "sub": ["Turn every 2–3 minutes."], "ok": "Grill marks, clear juices, white inside."},
+    {"t": "Cook the vegetables the same way. {GRILL 8}", "ok": "Soft with dark stripes but not soggy."},
+    {"t": "Pour boiling water ({ML 65}) with a pinch of salt over the couscous ({Q couscous}), cover for 5 minutes, then fluff with a fork.", "ok": "The grains are separate and soft with no water left."},
+    {"t": "Spoon out the couscous, top with the skewers and vegetables and squeeze over the rest of the lemon ({Q lemon 0.5})."}
+   ],
+   "fix": "Chicken sticking to the grill — oil it and don’t turn before 2 minutes. Couscous clumped — fluff with a spoonful of oil.",
+   "swap": "Chicken — turkey or prawns (prawns 4–5 minutes). Couscous — bulgur or rice."
+  },
+  "de": {
+   "prep": [
+    ["chicken", "in 3 cm große Würfel schneiden"],
+    ["garlic", "reiben"],
+    ["zucchini", "in 1 cm dicke Scheiben schneiden"],
+    ["bellpepper", "entkernen und in große 3-cm-Stücke schneiden"],
+    ["", "Holzspieße 15 Minuten in Wasser einweichen, damit sie nicht verbrennen."]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) mit Joghurt ({Q yogurt}), Knoblauch, Paprikapulver, der Hälfte des Zitronensafts ({Q lemon 0.5}) und Salz mischen. 15 Minuten ziehen lassen.", "why": "Joghurt und Zitrone machen das Fleisch zart; nicht länger als 2 Stunden, sonst wird es mürbe.", "par": "Während das Hähnchen mariniert, Gemüse schneiden und Couscous zubereiten."},
+    {"t": "Zucchini ({Q zucchini}) und Paprika ({Q bellpepper}) mit dem Öl ({Q oil}) beträufeln und salzen."},
+    {"t": "Das Hähnchen eng, aber ohne zu drücken auf Spieße stecken. {GRILL 10}", "fire": "midhigh", "sub": ["Alle 2–3 Minuten wenden."], "ok": "Grillstreifen, klarer Saft, innen weiß."},
+    {"t": "Das Gemüse genauso garen. {GRILL 8}", "ok": "Weich mit dunklen Streifen, aber nicht matschig."},
+    {"t": "Couscous ({Q couscous}) mit kochendem Wasser ({ML 65}) und einer Prise Salz übergießen, 5 Minuten zudecken, dann mit einer Gabel auflockern.", "ok": "Die Körner sind locker und weich, kein Wasser mehr übrig."},
+    {"t": "Couscous anrichten, Spieße und Gemüse darauflegen und mit dem restlichen Zitronensaft ({Q lemon 0.5}) beträufeln."}
+   ],
+   "fix": "Hähnchen klebt am Grill — einölen und nicht vor 2 Minuten wenden. Couscous verklebt — mit einem Löffel Öl auflockern.",
+   "swap": "Hähnchen — Pute oder Garnelen (Garnelen 4–5 Minuten). Couscous — Bulgur oder Reis."
+  }
+ },
+ "caesar": {
+  "ru": {
+   "prep": [
+    ["lettuce", "промой, тщательно обсуши (салатной сушилкой или полотенцем) и порви руками"],
+    ["cherry", "разрежь пополам"],
+    ["bread", "нарежь кубиками 1,5 см"],
+    ["parmesan", "натри; половину — в соус"],
+    ["garlic", "натри на мелкой тёрке"]
+   ],
+   "steps": [
+    {"t": "Посоли и поперчи курицу ({Q chicken}), сбрызни маслом ({Q oil 0.6}). {GRILL 10}", "fire": "midhigh", "sub": ["Переверни на середине; дай полежать 3 минуты перед нарезкой."], "ok": "Сок прозрачный, внутри белое, но сочное.", "why": "Если сразу резать — сок вытечет и курица будет сухой."},
+    {"t": "Перемешай кубики хлеба ({Q bread}) с остатком масла ({Q oil 0.4}). {AIR 180 5}", "ok": "Гренки золотистые и хрустят.", "par": "Пока готовятся гренки — сделай соус."},
+    {"t": "Соус: смешай йогурт ({Q yogurt}), горчицу ({Q mustard}), лимонный сок ({Q lemon}), чеснок и половину пармезана ({Q parmesan 0.5}), посоли и поперчи.", "ok": "Соус густой, как сметана; если густо — ложка воды."},
+    {"t": "Выложи салат ({Q lettuce}) и черри ({Q cherry}), сверху курицу ломтиками.", "why": "Листья должны быть сухими — иначе соус стечёт и салат будет водянистым."},
+    {"t": "Полей соусом прямо перед подачей, посыпь гренками и оставшимся пармезаном ({Q parmesan 0.5})."}
+   ],
+   "fix": "Салат вялый — заправлен заранее; соус клади в последний момент. Гренки мягкие — в следующий раз дольше на 2 минуты.",
+   "swap": "Курица — креветками. Йогурт — лёгким майонезом пополам с йогуртом. Хлеб — хлебцами."
+  },
+  "en": {
+   "prep": [
+    ["lettuce", "rinse, dry thoroughly (salad spinner or towel) and tear by hand"],
+    ["cherry", "halve"],
+    ["bread", "cut into 1.5 cm cubes"],
+    ["parmesan", "grate; half goes into the dressing"],
+    ["garlic", "grate finely"]
+   ],
+   "steps": [
+    {"t": "Season the chicken ({Q chicken}) with salt and pepper and drizzle with oil ({Q oil 0.6}). {GRILL 10}", "fire": "midhigh", "sub": ["Turn halfway; let it rest for 3 minutes before slicing."], "ok": "Clear juices, white but juicy inside.", "why": "Cut straight away and the juices run out, leaving the chicken dry."},
+    {"t": "Toss the bread cubes ({Q bread}) with the rest of the oil ({Q oil 0.4}). {AIR 180 5}", "ok": "The croutons are golden and crunchy.", "par": "While the croutons cook, make the dressing."},
+    {"t": "Dressing: mix the yogurt ({Q yogurt}), mustard ({Q mustard}), lemon juice ({Q lemon}), garlic and half the parmesan ({Q parmesan 0.5}); season.", "ok": "The dressing is thick like sour cream; if too thick, add a spoonful of water."},
+    {"t": "Arrange the lettuce ({Q lettuce}) and cherry tomatoes ({Q cherry}) and top with the sliced chicken.", "why": "The leaves must be dry or the dressing slides off and the salad turns watery."},
+    {"t": "Pour over the dressing just before serving and sprinkle with the croutons and remaining parmesan ({Q parmesan 0.5})."}
+   ],
+   "fix": "Limp salad — dressed too early; add the dressing at the last moment. Soft croutons — 2 minutes longer next time.",
+   "swap": "Chicken — prawns. Yogurt — light mayonnaise mixed half and half with yogurt. Bread — crispbread."
+  },
+  "de": {
+   "prep": [
+    ["lettuce", "waschen, gründlich trocknen (Salatschleuder oder Tuch) und mit den Händen zerpflücken"],
+    ["cherry", "halbieren"],
+    ["bread", "in 1,5 cm große Würfel schneiden"],
+    ["parmesan", "reiben; die Hälfte kommt ins Dressing"],
+    ["garlic", "fein reiben"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) salzen, pfeffern und mit Öl ({Q oil 0.6}) beträufeln. {GRILL 10}", "fire": "midhigh", "sub": ["Nach der Hälfte wenden; vor dem Schneiden 3 Minuten ruhen lassen."], "ok": "Klarer Saft, innen weiß, aber saftig.", "why": "Sofort angeschnitten läuft der Saft heraus und das Fleisch wird trocken."},
+    {"t": "Brotwürfel ({Q bread}) mit dem restlichen Öl ({Q oil 0.4}) mischen. {AIR 180 5}", "ok": "Die Croûtons sind goldbraun und knusprig.", "par": "Während die Croûtons garen, das Dressing anrühren."},
+    {"t": "Dressing: Joghurt ({Q yogurt}), Senf ({Q mustard}), Zitronensaft ({Q lemon}), Knoblauch und die Hälfte des Parmesans ({Q parmesan 0.5}) verrühren, salzen und pfeffern.", "ok": "Das Dressing ist dick wie saure Sahne; zu dick — einen Löffel Wasser dazu."},
+    {"t": "Salat ({Q lettuce}) und Kirschtomaten ({Q cherry}) anrichten und das Hähnchen in Scheiben darauflegen.", "why": "Die Blätter müssen trocken sein, sonst läuft das Dressing ab und der Salat wird wässrig."},
+    {"t": "Erst kurz vor dem Servieren mit Dressing übergießen, mit Croûtons und dem restlichen Parmesan ({Q parmesan 0.5}) bestreuen."}
+   ],
+   "fix": "Salat welk — zu früh angemacht; Dressing erst ganz zum Schluss. Croûtons weich — nächstes Mal 2 Minuten länger.",
+   "swap": "Hähnchen — Garnelen. Joghurt — leichte Mayonnaise halb und halb mit Joghurt. Brot — Knäckebrot."
+  }
+ }
+}
