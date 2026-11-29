@@ -1,0 +1,356 @@
+{
+ "wb-mjeddrah": {
+  "ru": {
+   "prep": [
+    ["greenlentils", "промой"],
+    ["rice", "промой до прозрачной воды"],
+    ["onion", "нарежь тонкими полукольцами — его много"],
+    ["garlic", "натри"],
+    ["cucumber", "нарежь"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Залей чечевицу ({Q greenlentils}) водой ({ML 300}). {BOIL 15}", "fire": "low", "ok": "Чечевица наполовину готова — мягкая снаружи, твёрдая внутри."},
+    {"t": "Добавь рис ({Q rice}), зиру, щепотку корицы, чеснок и соль; если воды мало, долей так, чтобы она покрывала всё на 1 см. {STEW 20}", "fire": "min", "sub": ["Под крышкой, не мешай."], "ok": "Рис и чечевица мягкие, вода впиталась."},
+    {"t": "Тем временем обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 15}", "fire": "mid", "sub": ["Помешивай чаще под конец."], "ok": "Лук тёмно-золотистый и местами хрустящий.", "why": "Жареный лук — душа муджаддары: без него это просто рис с чечевицей."},
+    {"t": "Выложи рис с чечевицей на блюдо, сверху лук с маслом."},
+    {"t": "Подавай с йогуртом ({Q yogurt}), огурцом ({Q cucumber}) и петрушкой ({Q parsley})."}
+   ],
+   "swap": "Рис — булгуром. Йогурт — салатом из помидоров."
+  },
+  "en": {
+   "prep": [
+    ["greenlentils", "rinse"],
+    ["rice", "rinse until the water runs clear"],
+    ["onion", "slice thinly — there’s a lot"],
+    ["garlic", "grate"],
+    ["cucumber", "chop"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Cover the lentils ({Q greenlentils}) with the water ({ML 300}). {BOIL 15}", "fire": "low", "ok": "The lentils are half done — soft outside, firm inside."},
+    {"t": "Add the rice ({Q rice}), cumin, a pinch of cinnamon, garlic and salt; if needed add water to cover by 1 cm. {STEW 20}", "fire": "min", "sub": ["Covered, without stirring."], "ok": "The rice and lentils are tender and the water absorbed."},
+    {"t": "Meanwhile fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 15}", "fire": "mid", "sub": ["Stir more often towards the end."], "ok": "The onion is deep golden and crisp in places.", "why": "Fried onion is the soul of mujaddara — without it it’s just rice and lentils."},
+    {"t": "Spoon the rice and lentils onto a platter and top with the onion and its oil."},
+    {"t": "Serve with the yogurt ({Q yogurt}), cucumber ({Q cucumber}) and parsley ({Q parsley})."}
+   ],
+   "swap": "Rice — bulgur. Yogurt — tomato salad."
+  },
+  "de": {
+   "prep": [
+    ["greenlentils", "abspülen"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["onion", "in dünne Halbringe schneiden — es ist viel"],
+    ["garlic", "reiben"],
+    ["cucumber", "schneiden"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Linsen ({Q greenlentils}) mit Wasser ({ML 300}) bedecken. {BOIL 15}", "fire": "low", "ok": "Die Linsen sind halb gar — außen weich, innen fest."},
+    {"t": "Reis ({Q rice}), Kreuzkümmel, eine Prise Zimt, Knoblauch und Salz dazugeben; bei Bedarf Wasser auffüllen, bis alles 1 cm bedeckt ist. {STEW 20}", "fire": "min", "sub": ["Mit Deckel, nicht rühren."], "ok": "Reis und Linsen sind weich, das Wasser aufgesogen."},
+    {"t": "Inzwischen die Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 15}", "fire": "mid", "sub": ["Gegen Ende öfter rühren."], "ok": "Die Zwiebel ist tief goldbraun und stellenweise knusprig.", "why": "Gebratene Zwiebel ist die Seele der Mujaddara — ohne sie ist es nur Reis mit Linsen."},
+    {"t": "Reis mit Linsen auf eine Platte geben, die Zwiebel mit dem Öl darauf verteilen."},
+    {"t": "Mit Joghurt ({Q yogurt}), Gurke ({Q cucumber}) und Petersilie ({Q parsley}) servieren."}
+   ],
+   "swap": "Reis — Bulgur. Joghurt — Tomatensalat."
+  }
+ },
+ "wb-koshari": {
+  "ru": {
+   "prep": [
+    ["rice", "промой"],
+    ["lentils", "промой"],
+    ["onion", "половину нарежь тонкими кольцами, половину — мелко"],
+    ["garlic", "натри"],
+    ["chickpeas", "промой и прогрей"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари рис ({Q rice}), чечевицу ({Q lentils}) и макароны ({Q pasta}) в отдельных кастрюлях в подсоленной воде. {BOIL 15}", "fire": "low", "sub": ["Макароны сними через 8–10 минут."], "why": "У каждого компонента своё время — если варить вместе, что-то разварится."},
+    {"t": "Обжарь кольца лука на половине масла ({Q oil 1/2}) до хруста и выложи на бумажное полотенце. {FRY 10}", "fire": "mid", "ok": "Лук тёмно-золотистый и хрустит."},
+    {"t": "В оставшемся масле обжарь мелкий лук ({Q onion}) и чеснок, добавь томаты ({Q tomatoescan}), томатную пасту ({Q tomatopaste}), зиру, щепотку корицы, хлопья чили и ложку уксуса. {STEW 10}", "fire": "low", "ok": "Соус густой, кисловато-пряный."},
+    {"t": "Смешай рис, чечевицу, макароны и нут ({Q chickpeas})."},
+    {"t": "Полей соусом, сверху хрустящий лук и петрушка ({Q parsley}).", "why": "Кошари — самая народная еда Каира: всё дешёвое, сытное и вкусное в одной тарелке."}
+   ],
+   "swap": "Макароны — вермишелью. Чечевица — коричневой или зелёной."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse"],
+    ["lentils", "rinse"],
+    ["onion", "slice half into thin rings and chop the rest finely"],
+    ["garlic", "grate"],
+    ["chickpeas", "rinse and warm"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Cook the rice ({Q rice}), lentils ({Q lentils}) and pasta ({Q pasta}) in separate pans of salted water. {BOIL 15}", "fire": "low", "sub": ["Take the pasta off after 8–10 minutes."], "why": "Each needs its own time — cooked together, something turns to mush."},
+    {"t": "Fry the onion rings in half the oil ({Q oil 1/2}) until crisp and drain on paper towel. {FRY 10}", "fire": "mid", "ok": "The onion is deep golden and crunchy."},
+    {"t": "In the remaining oil fry the chopped onion ({Q onion}) and garlic, then add the tomatoes ({Q tomatoescan}), tomato paste ({Q tomatopaste}), cumin, a pinch of cinnamon, chilli flakes and a spoon of vinegar. {STEW 10}", "fire": "low", "ok": "The sauce is thick, tangy and spiced."},
+    {"t": "Mix the rice, lentils, pasta and chickpeas ({Q chickpeas})."},
+    {"t": "Pour over the sauce and top with the crispy onion and parsley ({Q parsley}).", "why": "Koshari is Cairo’s everyday food: cheap, filling and tasty in one bowl."}
+   ],
+   "swap": "Pasta — vermicelli. Lentils — brown or green."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen"],
+    ["lentils", "abspülen"],
+    ["onion", "die Hälfte in dünne Ringe schneiden, den Rest fein hacken"],
+    ["garlic", "reiben"],
+    ["chickpeas", "abspülen und erwärmen"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Reis ({Q rice}), Linsen ({Q lentils}) und Nudeln ({Q pasta}) in getrennten Töpfen in Salzwasser kochen. {BOIL 15}", "fire": "low", "sub": ["Die Nudeln nach 8–10 Minuten abgießen."], "why": "Jede Zutat braucht ihre eigene Zeit — zusammen gekocht wird etwas matschig."},
+    {"t": "Die Zwiebelringe in der Hälfte des Öls ({Q oil 1/2}) knusprig braten und auf Küchenpapier abtropfen lassen. {FRY 10}", "fire": "mid", "ok": "Die Zwiebel ist tief goldbraun und knusprig."},
+    {"t": "Im restlichen Öl gehackte Zwiebel ({Q onion}) und Knoblauch braten, dann Tomaten ({Q tomatoescan}), Tomatenmark ({Q tomatopaste}), Kreuzkümmel, eine Prise Zimt, Chiliflocken und einen Löffel Essig dazugeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist dick, säuerlich und würzig."},
+    {"t": "Reis, Linsen, Nudeln und Kichererbsen ({Q chickpeas}) mischen."},
+    {"t": "Mit Soße übergießen und mit knuspriger Zwiebel und Petersilie ({Q parsley}) bestreuen.", "why": "Koshari ist das Alltagsessen Kairos: günstig, sättigend und lecker in einer Schale."}
+   ],
+   "swap": "Nudeln — Fadennudeln. Linsen — braune oder grüne."
+  }
+ },
+ "wb-gallo-pinto": {
+  "ru": {
+   "prep": [
+    ["rice", "промой до прозрачной воды"],
+    ["onion", "нарежь мелко"],
+    ["bellpepper", "нарежь мелко"],
+    ["garlic", "нарежь мелко"],
+    ["blackbeans", "слей, оставив 3 ложки жидкости"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари рис ({Q rice}) с лавровым листом. {BOIL 15}", "fire": "min", "why": "Для гальо пинто лучше всего вчерашний рис — он не слипается."},
+    {"t": "Обжарь лук ({Q onion}), перец ({Q bellpepper}) и чеснок на масле ({Q oil}) с зирой. {FRY 5}", "fire": "mid", "ok": "Овощи мягкие."},
+    {"t": "Добавь фасоль ({Q blackbeans}) с жидкостью и рис, перемешай. {FRY 4}", "fire": "mid", "ok": "Рис окрасился в тёмный цвет от фасоли — отсюда название «пёстрый петух»."},
+    {"t": "Пожарь яйцо ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Белок схватился, желток жидкий."},
+    {"t": "Посоли, поперчи и подавай с яйцом и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Добавь сметану и жареный банан, как в Коста-Рике."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse until the water runs clear"],
+    ["onion", "chop finely"],
+    ["bellpepper", "chop finely"],
+    ["garlic", "chop finely"],
+    ["blackbeans", "drain, keeping 3 spoons of liquid"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Cook the rice ({Q rice}) with a bay leaf. {BOIL 15}", "fire": "min", "why": "Day-old rice is best for gallo pinto — it doesn’t clump."},
+    {"t": "Fry the onion ({Q onion}), pepper ({Q bellpepper}) and garlic in the oil ({Q oil}) with cumin. {FRY 5}", "fire": "mid", "ok": "The vegetables are soft."},
+    {"t": "Add the beans ({Q blackbeans}) with their liquid and the rice and mix. {FRY 4}", "fire": "mid", "ok": "The rice has turned dark from the beans — hence the name “spotted rooster”."},
+    {"t": "Fry the egg ({Q egg}). {FRY 3}", "fire": "mid", "ok": "The white is set and the yolk runny."},
+    {"t": "Season and serve with the egg and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Add sour cream and fried plantain, as in Costa Rica."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["onion", "fein hacken"],
+    ["bellpepper", "fein hacken"],
+    ["garlic", "fein hacken"],
+    ["blackbeans", "abgießen, 3 Löffel Flüssigkeit aufheben"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Reis ({Q rice}) mit einem Lorbeerblatt kochen. {BOIL 15}", "fire": "min", "why": "Reis vom Vortag ist ideal für Gallo Pinto — er klumpt nicht."},
+    {"t": "Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch im Öl ({Q oil}) mit Kreuzkümmel braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich."},
+    {"t": "Bohnen ({Q blackbeans}) mit Flüssigkeit und den Reis dazugeben und mischen. {FRY 4}", "fire": "mid", "ok": "Der Reis ist durch die Bohnen dunkel gefärbt — daher der Name „gefleckter Hahn“."},
+    {"t": "Das Ei ({Q egg}) braten. {FRY 3}", "fire": "mid", "ok": "Das Eiweiß ist gestockt, das Eigelb flüssig."},
+    {"t": "Würzen und mit Ei und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Wie in Costa Rica Schmand und gebratene Kochbanane dazu."
+  }
+ },
+ "wb-three-sisters": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь"],
+    ["garlic", "нарежь"],
+    ["bellpepper", "нарежь"],
+    ["pumpkin", "очисти и нарежь кубиками 2 см"],
+    ["chili", "порежь"],
+    ["beans", "слей"],
+    ["corn", "слей"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}), чеснок и перец ({Q bellpepper}) на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие."},
+    {"t": "Добавь тыкву ({Q pumpkin}), томаты ({Q tomatoescan}), чили ({Q chili}), зиру и воду ({ML 100}). {STEW 20}", "fire": "low", "sub": ["Под крышкой."], "ok": "Тыква мягкая, но держит форму."},
+    {"t": "Вмешай фасоль ({Q beans}) и кукурузу ({Q corn}). {STEW 5}", "fire": "low", "why": "«Три сестры» — так индейцы Северной Америки называли тыкву, фасоль и кукурузу, которые растили вместе."},
+    {"t": "Посоли, поперчи и посыпь кинзой ({Q cilantro})."},
+    {"t": "Подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Тыква — бататом или кабачком."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop"],
+    ["garlic", "chop"],
+    ["bellpepper", "chop"],
+    ["pumpkin", "peel and cut into 2 cm cubes"],
+    ["chili", "chop"],
+    ["beans", "drain"],
+    ["corn", "drain"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}), garlic and pepper ({Q bellpepper}) in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft."},
+    {"t": "Add the pumpkin ({Q pumpkin}), tomatoes ({Q tomatoescan}), chilli ({Q chili}), cumin and water ({ML 100}). {STEW 20}", "fire": "low", "sub": ["Covered."], "ok": "The pumpkin is soft but holds its shape."},
+    {"t": "Stir in the beans ({Q beans}) and corn ({Q corn}). {STEW 5}", "fire": "low", "why": "“Three sisters” is what Native North Americans called squash, beans and corn, grown together."},
+    {"t": "Season and sprinkle with the cilantro ({Q cilantro})."},
+    {"t": "Serve with the bread ({Q bread})."}
+   ],
+   "swap": "Pumpkin — sweet potato or zucchini."
+  },
+  "de": {
+   "prep": [
+    ["onion", "hacken"],
+    ["garlic", "hacken"],
+    ["bellpepper", "hacken"],
+    ["pumpkin", "schälen und in 2 cm große Würfel schneiden"],
+    ["chili", "hacken"],
+    ["beans", "abgießen"],
+    ["corn", "abtropfen lassen"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}), Knoblauch und Paprika ({Q bellpepper}) im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich."},
+    {"t": "Kürbis ({Q pumpkin}), Tomaten ({Q tomatoescan}), Chili ({Q chili}), Kreuzkümmel und Wasser ({ML 100}) dazugeben. {STEW 20}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Der Kürbis ist weich, behält aber die Form."},
+    {"t": "Bohnen ({Q beans}) und Mais ({Q corn}) unterrühren. {STEW 5}", "fire": "low", "why": "„Drei Schwestern“ nannten die Ureinwohner Nordamerikas Kürbis, Bohnen und Mais, die zusammen angebaut wurden."},
+    {"t": "Würzen und mit Koriander ({Q cilantro}) bestreuen."},
+    {"t": "Mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Kürbis — Süßkartoffel oder Zucchini."
+  }
+ },
+ "wb-ratatouille": {
+  "ru": {
+   "prep": [
+    ["eggplant", "нарежь кубиками 2 см"],
+    ["zucchini", "нарежь кубиками 2 см"],
+    ["bellpepper", "нарежь кубиками 2 см"],
+    ["tomato", "нарежь кубиками"],
+    ["onion", "нарежь"],
+    ["garlic", "нарежь тонко"],
+    ["feta", "раскроши"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}), добавь баклажан ({Q eggplant}) и перец ({Q bellpepper}). {FRY 8}", "fire": "midhigh", "ok": "Баклажан подрумянился и впитал масло.", "why": "Баклажан обжариваем первым — так он не будет губчатым."},
+    {"t": "Положи кабачок ({Q zucchini}), помидоры ({Q tomato}) и прованские травы. {STEW 30}", "fire": "low", "sub": ["Под крышкой первые 20 минут, затем без неё."], "ok": "Овощи мягкие, но держат форму; сок уварился."},
+    {"t": "Посоли и поперчи."},
+    {"t": "Подавай с раскрошенной фетой ({Q feta}) и хлебом ({Q bread}).", "par": "Рататуй вкусен и тёплым, и холодным — на следующий день ещё лучше."}
+   ],
+   "swap": "Фета — моцареллой. Подавай с пастой или рисом."
+  },
+  "en": {
+   "prep": [
+    ["eggplant", "cut into 2 cm cubes"],
+    ["zucchini", "cut into 2 cm cubes"],
+    ["bellpepper", "cut into 2 cm cubes"],
+    ["tomato", "dice"],
+    ["onion", "chop"],
+    ["garlic", "slice thinly"],
+    ["feta", "crumble"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}), then add the eggplant ({Q eggplant}) and pepper ({Q bellpepper}). {FRY 8}", "fire": "midhigh", "ok": "The eggplant is browned and has soaked up the oil.", "why": "Frying the eggplant first stops it being spongy."},
+    {"t": "Add the zucchini ({Q zucchini}), tomatoes ({Q tomato}) and herbes de Provence. {STEW 30}", "fire": "low", "sub": ["Covered for the first 20 minutes, then uncovered."], "ok": "The vegetables are soft but hold their shape and the juices have reduced."},
+    {"t": "Season with salt and pepper."},
+    {"t": "Serve with the crumbled feta ({Q feta}) and bread ({Q bread}).", "par": "Ratatouille is good warm or cold — even better the next day."}
+   ],
+   "swap": "Feta — mozzarella. Serve with pasta or rice."
+  },
+  "de": {
+   "prep": [
+    ["eggplant", "in 2 cm große Würfel schneiden"],
+    ["zucchini", "in 2 cm große Würfel schneiden"],
+    ["bellpepper", "in 2 cm große Würfel schneiden"],
+    ["tomato", "würfeln"],
+    ["onion", "hacken"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["feta", "zerbröseln"]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) braten, dann Aubergine ({Q eggplant}) und Paprika ({Q bellpepper}) dazugeben. {FRY 8}", "fire": "midhigh", "ok": "Die Aubergine ist gebräunt und hat das Öl aufgenommen.", "why": "Die Aubergine zuerst anbraten — so wird sie nicht schwammig."},
+    {"t": "Zucchini ({Q zucchini}), Tomaten ({Q tomato}) und Kräuter der Provence dazugeben. {STEW 30}", "fire": "low", "sub": ["Die ersten 20 Minuten mit Deckel, dann ohne."], "ok": "Das Gemüse ist weich, behält aber die Form; der Saft ist eingekocht."},
+    {"t": "Salzen und pfeffern."},
+    {"t": "Mit zerbröseltem Feta ({Q feta}) und Brot ({Q bread}) servieren.", "par": "Ratatouille schmeckt warm und kalt — am nächsten Tag noch besser."}
+   ],
+   "swap": "Feta — Mozzarella. Mit Pasta oder Reis servieren."
+  }
+ },
+ "wb-stuffed-tomatoes": {
+  "ru": {
+   "prep": [
+    ["rice", "промой"],
+    ["tomato", "срежь верхушки и выбери мякоть ложкой; мякоть мелко порежь"],
+    ["onion", "нарежь мелко"],
+    ["mushrooms", "нарежь мелко"],
+    ["cheese", "натри"],
+    ["basil", "порежь"],
+    ["parsley", "порежь"],
+    ["dill", "порежь"],
+    ["", "Разогрей духовку и смажь форму."]
+   ],
+   "steps": [
+    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Посоли помидоры ({Q tomato}) изнутри и переверни на 5 минут, чтобы стёк сок."},
+    {"t": "Обжарь лук ({Q onion}) и грибы ({Q mushrooms}) на масле ({Q oil}), добавь мякоть помидоров. {FRY 6}", "fire": "midhigh", "ok": "Жидкость почти выпарилась.", "why": "Лишний сок сделает начинку мокрой."},
+    {"t": "Смешай с рисом, базиликом ({Q basil}), петрушкой ({Q parsley}) и укропом ({Q dill}), посоли, поперчи. Наполни помидоры и посыпь сыром ({Q cheese})."},
+    {"t": "{BAKE 190 20}", "ok": "Сыр зарумянился, помидоры мягкие, но не лопнули."},
+    {"t": "Подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Добавь в начинку фарш. Рис — булгуром."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse"],
+    ["tomato", "slice off the tops and scoop out the flesh; chop the flesh finely"],
+    ["onion", "chop finely"],
+    ["mushrooms", "chop finely"],
+    ["cheese", "grate"],
+    ["basil", "chop"],
+    ["parsley", "chop"],
+    ["dill", "chop"],
+    ["", "Preheat the oven and grease a dish."]
+   ],
+   "steps": [
+    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Salt the inside of the tomatoes ({Q tomato}) and turn upside down for 5 minutes to drain."},
+    {"t": "Fry the onion ({Q onion}) and mushrooms ({Q mushrooms}) in the oil ({Q oil}) and add the tomato flesh. {FRY 6}", "fire": "midhigh", "ok": "The liquid has nearly evaporated.", "why": "Excess juice makes the filling soggy."},
+    {"t": "Mix with the rice, basil ({Q basil}), parsley ({Q parsley}) and dill ({Q dill}) and season. Fill the tomatoes and sprinkle with the cheese ({Q cheese})."},
+    {"t": "{BAKE 190 20}", "ok": "The cheese is browned and the tomatoes soft but not split."},
+    {"t": "Serve with the bread ({Q bread})."}
+   ],
+   "swap": "Add mince to the filling. Rice — bulgur."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen"],
+    ["tomato", "Deckel abschneiden und das Innere herauslöffeln; das Fruchtfleisch fein hacken"],
+    ["onion", "fein hacken"],
+    ["mushrooms", "fein hacken"],
+    ["cheese", "reiben"],
+    ["basil", "hacken"],
+    ["parsley", "hacken"],
+    ["dill", "hacken"],
+    ["", "Den Ofen vorheizen und eine Form einfetten."]
+   ],
+   "steps": [
+    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
+    {"t": "Die Tomaten ({Q tomato}) innen salzen und 5 Minuten kopfüber abtropfen lassen."},
+    {"t": "Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) im Öl ({Q oil}) braten und das Tomatenfleisch dazugeben. {FRY 6}", "fire": "midhigh", "ok": "Die Flüssigkeit ist fast verdampft.", "why": "Zu viel Saft macht die Füllung matschig."},
+    {"t": "Mit Reis, Basilikum ({Q basil}), Petersilie ({Q parsley}) und Dill ({Q dill}) mischen und würzen. Die Tomaten füllen und mit Käse ({Q cheese}) bestreuen."},
+    {"t": "{BAKE 190 20}", "ok": "Der Käse ist gebräunt, die Tomaten weich, aber nicht geplatzt."},
+    {"t": "Mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Hack in die Füllung geben. Reis — Bulgur."
+  }
+ }
+}

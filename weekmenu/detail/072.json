@@ -1,0 +1,314 @@
+{
+ "wb-kale-pasta": {
+  "ru": {
+   "prep": [
+    ["garlic", "нарежь тонкими пластинками"],
+    ["kale", "удали жёсткие стебли, листья нарежь полосками"],
+    ["parmesan", "натри"]
+   ],
+   "steps": [
+    {"t": "Поставь вариться пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "fire": "high", "sub": ["Сохрани стакан воды от варки."]},
+    {"t": "Томи чеснок ({Q garlic}) в масле ({Q oil}) со сливочным маслом ({Q butter}) и хлопьями чили. {FRY 3}", "fire": "low", "ok": "Чеснок светло-золотистый.", "why": "Чеснока много — он становится сладким и мягким, если не торопиться."},
+    {"t": "Добавь кейл ({Q kale}) и ложку воды. {FRY 4}", "fire": "mid", "ok": "Кейл опал и стал ярко-зелёным."},
+    {"t": "Вмешай пасту с 3–4 ложками воды от варки и посоли.", "ok": "Паста блестит, кейл распределился."},
+    {"t": "Посыпь пармезаном ({Q parmesan})."}
+   ],
+   "swap": "Кейл — шпинатом или брокколи. Добавь лимонную цедру."
+  },
+  "en": {
+   "prep": [
+    ["garlic", "slice thinly"],
+    ["kale", "strip out the tough stems and cut the leaves into ribbons"],
+    ["parmesan", "grate"]
+   ],
+   "steps": [
+    {"t": "Put the pasta ({Q pasta}) on to boil in salted water. {BOIL 10}", "fire": "high", "sub": ["Keep a cup of the cooking water."]},
+    {"t": "Gently cook the garlic ({Q garlic}) in the oil ({Q oil}) and butter ({Q butter}) with chilli flakes. {FRY 3}", "fire": "low", "ok": "The garlic is pale golden.", "why": "There’s a lot of garlic — taken slowly it turns sweet and mellow."},
+    {"t": "Add the kale ({Q kale}) and a spoon of water. {FRY 4}", "fire": "mid", "ok": "The kale has wilted and turned bright green."},
+    {"t": "Toss in the pasta with 3–4 spoons of the cooking water and salt.", "ok": "The pasta is glossy and the kale evenly spread."},
+    {"t": "Sprinkle with the parmesan ({Q parmesan})."}
+   ],
+   "swap": "Kale — spinach or broccoli. Add lemon zest."
+  },
+  "de": {
+   "prep": [
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["kale", "harte Stiele entfernen und die Blätter in Streifen schneiden"],
+    ["parmesan", "reiben"]
+   ],
+   "steps": [
+    {"t": "Pasta ({Q pasta}) in Salzwasser aufsetzen. {BOIL 10}", "fire": "high", "sub": ["Eine Tasse Kochwasser aufheben."]},
+    {"t": "Knoblauch ({Q garlic}) in Öl ({Q oil}) und Butter ({Q butter}) mit Chiliflocken sanft garen. {FRY 3}", "fire": "low", "ok": "Der Knoblauch ist hellgolden.", "why": "Es ist viel Knoblauch — langsam gegart wird er süß und mild."},
+    {"t": "Grünkohl ({Q kale}) und einen Löffel Wasser dazugeben. {FRY 4}", "fire": "mid", "ok": "Der Grünkohl ist zusammengefallen und leuchtend grün."},
+    {"t": "Pasta mit 3–4 Löffeln Kochwasser unterheben und salzen.", "ok": "Die Pasta glänzt, der Kohl ist gleichmäßig verteilt."},
+    {"t": "Mit Parmesan ({Q parmesan}) bestreuen."}
+   ],
+   "swap": "Grünkohl — Spinat oder Brokkoli. Zitronenschale dazu."
+  }
+ },
+ "wb-spinach-pesto-pasta": {
+  "ru": {
+   "prep": [
+    ["spinach", "промой и обсуши"],
+    ["garlic", "очисти"],
+    ["olives", "нарежь кольцами"],
+    ["feta", "раскроши"],
+    ["chicken", "обсуши и посоли"]
+   ],
+   "steps": [
+    {"t": "Отвари пасту ({Q spaghetti}), в последние 2 минуты добавь горошек ({Q peas}). {BOIL 10}", "fire": "high", "sub": ["Сохрани полстакана воды от варки."]},
+    {"t": "Обжарь курицу ({Q chicken}) на капле масла. {FRY 8}", "fire": "mid", "sub": ["Нарежь ломтиками."], "ok": "Сок прозрачный."},
+    {"t": "Пробей шпинат ({Q spinach}), чеснок ({Q garlic}), масло ({Q oil}), базилик ({Q basil}) и соль. {BLEND}", "ok": "Ярко-зелёное густое песто.", "why": "Шпинат даёт мягкий вкус и много зелени — песто дешевле и нежнее базиликового."},
+    {"t": "Смешай пасту с песто, курицей и маслинами ({Q olives}), разбавляя водой от варки.", "ok": "Паста равномерно зелёная."},
+    {"t": "Сверху раскроши фету ({Q feta}) и поперчи."}
+   ],
+   "swap": "Курица — креветками или без мяса. Добавь грецкие орехи в песто."
+  },
+  "en": {
+   "prep": [
+    ["spinach", "rinse and dry"],
+    ["garlic", "peel"],
+    ["olives", "slice into rings"],
+    ["feta", "crumble"],
+    ["chicken", "pat dry and salt"]
+   ],
+   "steps": [
+    {"t": "Boil the pasta ({Q spaghetti}), adding the peas ({Q peas}) for the last 2 minutes. {BOIL 10}", "fire": "high", "sub": ["Keep half a cup of the cooking water."]},
+    {"t": "Fry the chicken ({Q chicken}) in a drop of oil. {FRY 8}", "fire": "mid", "sub": ["Slice."], "ok": "The juices run clear."},
+    {"t": "Blend the spinach ({Q spinach}), garlic ({Q garlic}), oil ({Q oil}), basil ({Q basil}) and salt. {BLEND}", "ok": "A bright green, thick pesto.", "why": "Spinach gives a mild flavour and lots of green — cheaper and gentler than basil pesto."},
+    {"t": "Toss the pasta with the pesto, chicken and olives ({Q olives}), loosening with the cooking water.", "ok": "The pasta is evenly green."},
+    {"t": "Crumble the feta ({Q feta}) over the top and season with pepper."}
+   ],
+   "swap": "Chicken — shrimp or no meat. Add walnuts to the pesto."
+  },
+  "de": {
+   "prep": [
+    ["spinach", "waschen und trocknen"],
+    ["garlic", "schälen"],
+    ["olives", "in Ringe schneiden"],
+    ["feta", "zerbröseln"],
+    ["chicken", "trocken tupfen und salzen"]
+   ],
+   "steps": [
+    {"t": "Pasta ({Q spaghetti}) kochen, in den letzten 2 Minuten die Erbsen ({Q peas}) dazugeben. {BOIL 10}", "fire": "high", "sub": ["Eine halbe Tasse Kochwasser aufheben."]},
+    {"t": "Hähnchen ({Q chicken}) in einem Tropfen Öl braten. {FRY 8}", "fire": "mid", "sub": ["In Scheiben schneiden."], "ok": "Der Saft ist klar."},
+    {"t": "Spinat ({Q spinach}), Knoblauch ({Q garlic}), Öl ({Q oil}), Basilikum ({Q basil}) und Salz pürieren. {BLEND}", "ok": "Ein leuchtend grünes, dickes Pesto.", "why": "Spinat ist mild und sehr grün — günstiger und zarter als Basilikumpesto."},
+    {"t": "Pasta mit Pesto, Hähnchen und Oliven ({Q olives}) mischen, mit Kochwasser lockern.", "ok": "Die Pasta ist gleichmäßig grün."},
+    {"t": "Feta ({Q feta}) darüberbröseln und pfeffern."}
+   ],
+   "swap": "Hähnchen — Garnelen oder ohne Fleisch. Walnüsse ins Pesto."
+  }
+ },
+ "wb-mpt": {
+  "ru": {
+   "prep": [
+    ["cherry", "разрежь пополам"],
+    ["mozzarella", "нарежь кубиками 1 см и обсуши"],
+    ["garlic", "натри"]
+   ],
+   "steps": [
+    {"t": "Смешай черри ({Q cherry}) с маслом ({Q oil}), чесноком ({Q garlic}), солью и рваным базиликом ({Q basil}). Оставь на 10 минут.", "why": "Помидоры пустят сок — это и будет соус без готовки."},
+    {"t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "fire": "high"},
+    {"t": "Слей и сразу, горячей, смешай с помидорами и моцареллой ({Q mozzarella}).", "ok": "Моцарелла начала тянуться и таять."},
+    {"t": "Поперчи и подавай сразу."}
+   ],
+   "swap": "Добавь рукколу или маслины. Подходит и холодной — как салат."
+  },
+  "en": {
+   "prep": [
+    ["cherry", "halve"],
+    ["mozzarella", "cut into 1 cm cubes and pat dry"],
+    ["garlic", "grate"]
+   ],
+   "steps": [
+    {"t": "Mix the cherry tomatoes ({Q cherry}) with the oil ({Q oil}), garlic ({Q garlic}), salt and torn basil ({Q basil}). Leave for 10 minutes.", "why": "The tomatoes release juice — that’s your no-cook sauce."},
+    {"t": "Boil the pasta ({Q pasta}) in salted water. {BOIL 10}", "fire": "high"},
+    {"t": "Drain and immediately, while hot, toss with the tomatoes and mozzarella ({Q mozzarella}).", "ok": "The mozzarella has started to string and melt."},
+    {"t": "Season with pepper and serve at once."}
+   ],
+   "swap": "Add arugula or olives. Also good cold as a salad."
+  },
+  "de": {
+   "prep": [
+    ["cherry", "halbieren"],
+    ["mozzarella", "in 1-cm-Würfel schneiden und trocken tupfen"],
+    ["garlic", "reiben"]
+   ],
+   "steps": [
+    {"t": "Cherrytomaten ({Q cherry}) mit Öl ({Q oil}), Knoblauch ({Q garlic}), Salz und zerzupftem Basilikum ({Q basil}) mischen. 10 Minuten ziehen lassen.", "why": "Die Tomaten geben Saft ab — das ist die Soße ohne Kochen."},
+    {"t": "Pasta ({Q pasta}) in Salzwasser kochen. {BOIL 10}", "fire": "high"},
+    {"t": "Abgießen und sofort heiß mit Tomaten und Mozzarella ({Q mozzarella}) mischen.", "ok": "Der Mozzarella zieht Fäden und schmilzt."},
+    {"t": "Pfeffern und sofort servieren."}
+   ],
+   "swap": "Rucola oder Oliven dazu. Schmeckt auch kalt als Salat."
+  }
+ },
+ "wb-mac-cheese": {
+  "ru": {
+   "prep": [
+    ["broccoli", "разбери на мелкие соцветия"],
+    ["onion", "нарежь очень мелко"],
+    ["cheese", "натри"],
+    ["", "Разогрей духовку и смажь форму."]
+   ],
+   "steps": [
+    {"t": "Отвари макароны ({Q pasta}) и брокколи ({Q broccoli}) вместе в подсоленной воде. {BOIL 8}", "fire": "high", "why": "Чуть недоваренные макароны дойдут в духовке и не станут мягкими."},
+    {"t": "Растопи масло ({Q butter}), обжарь лук ({Q onion}), вмешай муку ({Q flour}) и тонкой струйкой влей молоко ({Q milk}). {BOIL 4}", "fire": "low", "sub": ["Мешай венчиком не переставая."], "ok": "Соус густой, как жидкая сметана."},
+    {"t": "Сними с огня, добавь горчицу ({Q mustard}), паприку и большую часть сыра ({Q cheese}), посоли.", "ok": "Сыр расплавился, соус гладкий.", "why": "Сыр добавляем не на огне — так он не станет зернистым."},
+    {"t": "Смешай соус с макаронами и брокколи, выложи в форму, посыпь сухарями ({Q breadcrumbs}) и оставшимся сыром."},
+    {"t": "{BAKE 200 15}", "ok": "Верх золотистый и хрустит, по краям пузырится."}
+   ],
+   "swap": "Брокколи — цветной капустой или горошком. Добавь ветчину."
+  },
+  "en": {
+   "prep": [
+    ["broccoli", "break into small florets"],
+    ["onion", "chop very finely"],
+    ["cheese", "grate"],
+    ["", "Preheat the oven and grease a dish."]
+   ],
+   "steps": [
+    {"t": "Boil the pasta ({Q pasta}) and broccoli ({Q broccoli}) together in salted water. {BOIL 8}", "fire": "high", "why": "Slightly undercooked pasta finishes in the oven without going soft."},
+    {"t": "Melt the butter ({Q butter}), fry the onion ({Q onion}), stir in the flour ({Q flour}) and pour in the milk ({Q milk}) in a thin stream. {BOIL 4}", "fire": "low", "sub": ["Whisk constantly."], "ok": "The sauce is like thin sour cream."},
+    {"t": "Off the heat, add the mustard ({Q mustard}), paprika and most of the cheese ({Q cheese}) and salt.", "ok": "The cheese has melted and the sauce is smooth.", "why": "Adding cheese off the heat stops it turning grainy."},
+    {"t": "Mix the sauce with the pasta and broccoli, spread in the dish and top with the breadcrumbs ({Q breadcrumbs}) and remaining cheese."},
+    {"t": "{BAKE 200 15}", "ok": "The top is golden and crisp and bubbling at the edges."}
+   ],
+   "swap": "Broccoli — cauliflower or peas. Add ham."
+  },
+  "de": {
+   "prep": [
+    ["broccoli", "in kleine Röschen teilen"],
+    ["onion", "sehr fein hacken"],
+    ["cheese", "reiben"],
+    ["", "Den Ofen vorheizen und eine Form einfetten."]
+   ],
+   "steps": [
+    {"t": "Nudeln ({Q pasta}) und Brokkoli ({Q broccoli}) zusammen in Salzwasser kochen. {BOIL 8}", "fire": "high", "why": "Etwas zu kurz gekochte Nudeln garen im Ofen nach, ohne weich zu werden."},
+    {"t": "Butter ({Q butter}) zerlassen, Zwiebel ({Q onion}) braten, Mehl ({Q flour}) einrühren und die Milch ({Q milk}) in dünnem Strahl angießen. {BOIL 4}", "fire": "low", "sub": ["Ständig mit dem Schneebesen rühren."], "ok": "Die Soße ist wie dünner Schmand."},
+    {"t": "Vom Herd nehmen, Senf ({Q mustard}), Paprikapulver und den Großteil des Käses ({Q cheese}) unterrühren und salzen.", "ok": "Der Käse ist geschmolzen, die Soße glatt.", "why": "Käse abseits der Hitze dazugeben — so wird er nicht körnig."},
+    {"t": "Soße mit Nudeln und Brokkoli mischen, in die Form geben, mit Semmelbröseln ({Q breadcrumbs}) und restlichem Käse bestreuen."},
+    {"t": "{BAKE 200 15}", "ok": "Die Oberfläche ist goldbraun und knusprig, am Rand blubbert es."}
+   ],
+   "swap": "Brokkoli — Blumenkohl oder Erbsen. Schinken dazu."
+  }
+ },
+ "wb-tofu-saltado": {
+  "ru": {
+   "prep": [
+    ["potato", "нарежь брусочками 1 см и обсуши"],
+    ["tofu", "промокни полотенцем и нарежь кубиками 2 см"],
+    ["redonion", "нарежь толстыми дольками"],
+    ["bellpepper", "нарежь полосками"],
+    ["tomato", "нарежь дольками"],
+    ["garlic", "нарежь мелко"],
+    ["mint", "порежь"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Смешай картофель ({Q potato}) с третью масла ({Q oil 1/3}) и солью. {AIR 200 18}", "sub": ["Встряхни 2 раза."], "ok": "Картошка золотистая и хрустящая."},
+    {"t": "Обжарь тофу ({Q tofu}) на оставшемся масле. {FRY 6}", "fire": "high", "ok": "Тофу с корочкой со всех сторон.", "why": "Хорошо высушенный тофу не разваливается и даёт корочку."},
+    {"t": "Добавь лук ({Q redonion}), перец ({Q bellpepper}), чеснок, кориандр и зиру. {FRY 4}", "fire": "high", "ok": "Лук ещё хрустит."},
+    {"t": "Влей соевый соус ({Q soy}) и ложку уксуса, добавь помидоры ({Q tomato}). {FRY 2}", "fire": "high"},
+    {"t": "Вмешай картофель прямо перед подачей, посыпь мятой ({Q mint}) и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Тофу — говядиной (это будет ломо сальтадо)."
+  },
+  "en": {
+   "prep": [
+    ["potato", "cut into 1 cm sticks and pat dry"],
+    ["tofu", "press with a towel and cut into 2 cm cubes"],
+    ["redonion", "cut into thick wedges"],
+    ["bellpepper", "cut into strips"],
+    ["tomato", "cut into wedges"],
+    ["garlic", "chop finely"],
+    ["mint", "chop"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Toss the potatoes ({Q potato}) with a third of the oil ({Q oil 1/3}) and salt. {AIR 200 18}", "sub": ["Shake twice."], "ok": "The fries are golden and crisp."},
+    {"t": "Fry the tofu ({Q tofu}) in the remaining oil. {FRY 6}", "fire": "high", "ok": "The tofu is crusted on all sides.", "why": "Well-dried tofu doesn’t break and gets a crust."},
+    {"t": "Add the onion ({Q redonion}), pepper ({Q bellpepper}), garlic, coriander and cumin. {FRY 4}", "fire": "high", "ok": "The onion still has crunch."},
+    {"t": "Pour in the soy sauce ({Q soy}) and a spoon of vinegar and add the tomatoes ({Q tomato}). {FRY 2}", "fire": "high"},
+    {"t": "Toss in the fries just before serving and scatter with the mint ({Q mint}) and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Tofu — beef (making lomo saltado)."
+  },
+  "de": {
+   "prep": [
+    ["potato", "in 1 cm dicke Stifte schneiden und trocken tupfen"],
+    ["tofu", "mit einem Tuch auspressen und in 2 cm große Würfel schneiden"],
+    ["redonion", "in dicke Spalten schneiden"],
+    ["bellpepper", "in Streifen schneiden"],
+    ["tomato", "in Spalten schneiden"],
+    ["garlic", "fein hacken"],
+    ["mint", "hacken"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) mit einem Drittel des Öls ({Q oil 1/3}) und Salz mischen. {AIR 200 18}", "sub": ["Zweimal schütteln."], "ok": "Die Pommes sind goldbraun und knusprig."},
+    {"t": "Tofu ({Q tofu}) im restlichen Öl braten. {FRY 6}", "fire": "high", "ok": "Der Tofu hat rundum eine Kruste.", "why": "Gut getrockneter Tofu zerfällt nicht und bekommt eine Kruste."},
+    {"t": "Zwiebel ({Q redonion}), Paprika ({Q bellpepper}), Knoblauch, Koriander und Kreuzkümmel dazugeben. {FRY 4}", "fire": "high", "ok": "Die Zwiebel hat noch Biss."},
+    {"t": "Sojasoße ({Q soy}) und einen Löffel Essig angießen, Tomaten ({Q tomato}) dazugeben. {FRY 2}", "fire": "high"},
+    {"t": "Pommes kurz vor dem Servieren unterheben und mit Minze ({Q mint}) und Koriander ({Q cilantro}) bestreuen."}
+   ],
+   "swap": "Tofu — Rindfleisch (dann ist es Lomo Saltado)."
+  }
+ },
+ "wb-tandoori-tofu": {
+  "ru": {
+   "prep": [
+    ["tofu", "нарежь брусками и хорошо промокни полотенцем"],
+    ["garlic", "натри"],
+    ["ginger", "натри"],
+    ["rice", "промой до прозрачной воды"],
+    ["cucumber", "нарежь"],
+    ["cilantro", "порежь"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Смешай йогурт ({Q yogurt}), томатную пасту ({Q tomatopaste}), масло ({Q oil}), чеснок, имбирь ({Q ginger}), лимонный сок ({Q lemon}), гарам масалу, паприку, зиру и соль. Замаринуй тофу ({Q tofu}) на 20 минут.", "why": "Тофу сам по себе пресный — маринад делает весь вкус."},
+    {"t": "Выложи тофу на противень, не стряхивая маринад. {BAKE 200 25}", "sub": ["Переверни на середине."], "ok": "Края подпеклись тёмными пятнами."},
+    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Подавай тофу с рисом, огурцом ({Q cucumber}) и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Тофу — паниром или курицей. Духовка — гриль, 12 минут."
+  },
+  "en": {
+   "prep": [
+    ["tofu", "cut into batons and press well with a towel"],
+    ["garlic", "grate"],
+    ["ginger", "grate"],
+    ["rice", "rinse until the water runs clear"],
+    ["cucumber", "slice"],
+    ["cilantro", "chop"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Mix the yogurt ({Q yogurt}), tomato paste ({Q tomatopaste}), oil ({Q oil}), garlic, ginger ({Q ginger}), lemon juice ({Q lemon}), garam masala, paprika, cumin and salt. Marinate the tofu ({Q tofu}) for 20 minutes.", "why": "Tofu is bland on its own — the marinade is all the flavour."},
+    {"t": "Lay the tofu on the tray without shaking off the marinade. {BAKE 200 25}", "sub": ["Turn halfway."], "ok": "The edges are charred in dark spots."},
+    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Serve the tofu with the rice, cucumber ({Q cucumber}) and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Tofu — paneer or chicken. Oven — grill, 12 minutes."
+  },
+  "de": {
+   "prep": [
+    ["tofu", "in Stifte schneiden und gut mit einem Tuch auspressen"],
+    ["garlic", "reiben"],
+    ["ginger", "reiben"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["cucumber", "in Scheiben schneiden"],
+    ["cilantro", "hacken"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Joghurt ({Q yogurt}), Tomatenmark ({Q tomatopaste}), Öl ({Q oil}), Knoblauch, Ingwer ({Q ginger}), Zitronensaft ({Q lemon}), Garam Masala, Paprikapulver, Kreuzkümmel und Salz verrühren. Tofu ({Q tofu}) 20 Minuten marinieren.", "why": "Tofu ist allein fad — die Marinade bringt den ganzen Geschmack."},
+    {"t": "Tofu aufs Blech legen, ohne die Marinade abzuschütteln. {BAKE 200 25}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Ränder haben dunkle Röststellen."},
+    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
+    {"t": "Tofu mit Reis, Gurke ({Q cucumber}) und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Tofu — Paneer oder Hähnchen. Ofen — Grill, 12 Minuten."
+  }
+ }
+}
