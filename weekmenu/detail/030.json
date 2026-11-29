@@ -1,0 +1,281 @@
+{
+ "wb-pizza-omelet": {
+  "ru": {
+   "prep": [
+    ["mushrooms", "нарежь тонкими пластинами"],
+    ["bellpepper", "нарежь тонкими полосками"],
+    ["mozzarella", "порви на кусочки"],
+    ["egg", "взбей с солью и перцем"],
+    ["", "Соус: смешай томаты, томатную пасту, травы и щепотку соли."]
+   ],
+   "steps": [
+    {"t": "Разогрей сковороду с маслом ({Q oil}), вылей яйца ({Q egg}) и дай схватиться снизу. {FRY 2}", "fire": "mid", "ok": "Низ схватился, верх ещё жидковат."},
+    {"t": "Смажь омлет соусом ({Q tomatoescan} томатов, {Q tomatopaste} пасты), разложи грибы ({Q mushrooms}), перец ({Q bellpepper}) и моцареллу ({Q mozzarella}). Накрой крышкой. {FRY 4}", "fire": "low", "ok": "Сыр расплавился, верх омлета схватился, грибы прогрелись.", "why": "Слабый огонь и крышка — чтобы низ не подгорел, пока плавится сыр."},
+    {"t": "Сдвинь на тарелку, нарежь как пиццу и подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Грибы — ветчиной. Моцарелла — любым тянущимся сыром."
+  },
+  "en": {
+   "prep": [
+    ["mushrooms", "slice thinly"],
+    ["bellpepper", "cut into thin strips"],
+    ["mozzarella", "tear into pieces"],
+    ["egg", "beat with salt and pepper"],
+    ["", "Sauce: mix the tomatoes, tomato paste, herbs and a pinch of salt."]
+   ],
+   "steps": [
+    {"t": "Heat a pan with the oil ({Q oil}), pour in the eggs ({Q egg}) and let the bottom set. {FRY 2}", "fire": "mid", "ok": "The bottom has set; the top is still runny."},
+    {"t": "Spread the omelette with the sauce ({Q tomatoescan} tomatoes, {Q tomatopaste} paste) and top with the mushrooms ({Q mushrooms}), pepper ({Q bellpepper}) and mozzarella ({Q mozzarella}). Cover. {FRY 4}", "fire": "low", "ok": "The cheese has melted, the top has set and the mushrooms are warm.", "why": "Low heat and a lid so the bottom doesn’t burn while the cheese melts."},
+    {"t": "Slide onto a plate, cut like a pizza and serve with bread ({Q bread})."}
+   ],
+   "swap": "Mushrooms — ham. Mozzarella — any melting cheese."
+  },
+  "de": {
+   "prep": [
+    ["mushrooms", "in dünne Scheiben schneiden"],
+    ["bellpepper", "in dünne Streifen schneiden"],
+    ["mozzarella", "in Stücke zupfen"],
+    ["egg", "mit Salz und Pfeffer verquirlen"],
+    ["", "Soße: Tomaten, Tomatenmark, Kräuter und eine Prise Salz verrühren."]
+   ],
+   "steps": [
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) erhitzen, die Eier ({Q egg}) hineingießen und unten stocken lassen. {FRY 2}", "fire": "mid", "ok": "Die Unterseite ist gestockt, oben noch flüssig."},
+    {"t": "Das Omelett mit der Soße ({Q tomatoescan} Tomaten, {Q tomatopaste} Mark) bestreichen, Pilze ({Q mushrooms}), Paprika ({Q bellpepper}) und Mozzarella ({Q mozzarella}) verteilen. Zudecken. {FRY 4}", "fire": "low", "ok": "Der Käse ist geschmolzen, das Omelett oben gestockt, die Pilze warm.", "why": "Schwache Hitze und Deckel, damit die Unterseite nicht verbrennt, während der Käse schmilzt."},
+    {"t": "Auf einen Teller gleiten lassen, wie eine Pizza schneiden und mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Pilze — Schinken. Mozzarella — jeder schmelzende Käse."
+  }
+ },
+ "wb-pita-eggs": {
+  "ru": {
+   "prep": [
+    ["pita", "разрежь на 4 части"],
+    ["tomato", "нарежь дольками"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}), обжарь питу ({Q pita}) с двух сторон. {FRY 2}", "fire": "mid", "ok": "Пита золотистая и хрустит."},
+    {"t": "Вбей яйца ({Q egg}) прямо поверх питы, посоли и поперчи, накрой крышкой. {FRY 4}", "fire": "low", "ok": "Белок схватился и пропитал питу, желток мягкий."},
+    {"t": "Подавай с помидором ({Q tomato}) и петрушкой."}
+   ],
+   "swap": "Пита — лавашем или тортильей. Добавь щепотку зиры или фету."
+  },
+  "en": {
+   "prep": [
+    ["pita", "cut into 4 pieces"],
+    ["tomato", "cut into wedges"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) and fry the pita ({Q pita}) on both sides. {FRY 2}", "fire": "mid", "ok": "The pita is golden and crisp."},
+    {"t": "Crack the eggs ({Q egg}) straight over the pita, season and cover. {FRY 4}", "fire": "low", "ok": "The whites have set and soaked into the pita; the yolks are soft."},
+    {"t": "Serve with the tomato ({Q tomato}) and parsley."}
+   ],
+   "swap": "Pita — lavash or tortilla. Add a pinch of cumin or feta."
+  },
+  "de": {
+   "prep": [
+    ["pita", "in 4 Stücke schneiden"],
+    ["tomato", "in Spalten schneiden"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) erhitzen und die Pita ({Q pita}) beidseitig anbraten. {FRY 2}", "fire": "mid", "ok": "Die Pita ist goldbraun und knusprig."},
+    {"t": "Die Eier ({Q egg}) direkt über die Pita schlagen, salzen, pfeffern und zudecken. {FRY 4}", "fire": "low", "ok": "Das Eiweiß ist gestockt und hat die Pita durchzogen, das Eigelb ist weich."},
+    {"t": "Mit Tomate ({Q tomato}) und Petersilie servieren."}
+   ],
+   "swap": "Pita — Lavash oder Tortilla. Eine Prise Kreuzkümmel oder Feta dazu."
+  }
+ },
+ "wb-cheese-egg-toast": {
+  "ru": {
+   "prep": [
+    ["cheese", "нарежь тонкими ломтиками"],
+    ["cucumber", "нарежь"],
+    ["egg", "взбей в широкой тарелке с солью и перцем"]
+   ],
+   "steps": [
+    {"t": "Положи сыр ({Q cheese}) между двумя ломтиками хлеба ({Q bread}) и слегка прижми."},
+    {"t": "Обмакни сэндвич в яйцо ({Q egg}) с обеих сторон по 10 секунд.", "why": "Хлеб должен пропитаться, но не раскиснуть."},
+    {"t": "Растопи масло ({Q butter}) и обжарь сэндвич, переворачивая один раз. {FRY 5}", "fire": "mid", "ok": "Корочка золотистая, сыр внутри расплавился.", "why": "На сильном огне корочка подгорит раньше, чем расплавится сыр."},
+    {"t": "Разрежь по диагонали и подавай с огурцом ({Q cucumber})."}
+   ],
+   "swap": "Добавь ломтик ветчины или помидора внутрь. Огурец — салатом."
+  },
+  "en": {
+   "prep": [
+    ["cheese", "slice thinly"],
+    ["cucumber", "slice"],
+    ["egg", "beat in a wide dish with salt and pepper"]
+   ],
+   "steps": [
+    {"t": "Put the cheese ({Q cheese}) between two slices of bread ({Q bread}) and press lightly."},
+    {"t": "Dip the sandwich in the egg ({Q egg}) for 10 seconds per side.", "why": "The bread should soak but not go soggy."},
+    {"t": "Melt the butter ({Q butter}) and fry the sandwich, turning once. {FRY 5}", "fire": "mid", "ok": "Golden crust and melted cheese inside.", "why": "On high heat the crust burns before the cheese melts."},
+    {"t": "Cut diagonally and serve with the cucumber ({Q cucumber})."}
+   ],
+   "swap": "Add a slice of ham or tomato inside. Cucumber — salad."
+  },
+  "de": {
+   "prep": [
+    ["cheese", "in dünne Scheiben schneiden"],
+    ["cucumber", "schneiden"],
+    ["egg", "in einem tiefen Teller mit Salz und Pfeffer verquirlen"]
+   ],
+   "steps": [
+    {"t": "Den Käse ({Q cheese}) zwischen zwei Scheiben Brot ({Q bread}) legen und leicht andrücken."},
+    {"t": "Das Sandwich pro Seite 10 Sekunden in das Ei ({Q egg}) tauchen.", "why": "Das Brot soll sich vollsaugen, aber nicht matschig werden."},
+    {"t": "Die Butter ({Q butter}) schmelzen und das Sandwich braten, einmal wenden. {FRY 5}", "fire": "mid", "ok": "Goldbraune Kruste, innen geschmolzener Käse.", "why": "Bei starker Hitze verbrennt die Kruste, bevor der Käse schmilzt."},
+    {"t": "Diagonal halbieren und mit der Gurke ({Q cucumber}) servieren."}
+   ],
+   "swap": "Eine Scheibe Schinken oder Tomate hineinlegen. Gurke — Salat."
+  }
+ },
+ "wb-mexican-omelet": {
+  "ru": {
+   "prep": [
+    ["tomato", "нарежь мелкими кубиками"],
+    ["redonion", "нарежь очень мелко"],
+    ["chili", "мелко порежь"],
+    ["cilantro", "мелко порежь"],
+    ["cheese", "натри"]
+   ],
+   "steps": [
+    {"t": "Сальса: смешай помидор ({Q tomato}), лук ({Q redonion}), чили ({Q chili}) и кинзу, сбрызни лаймом ({Q lime}) и посоли.", "why": "Сальса должна постоять 5 минут — вкус соберётся."},
+    {"t": "Взбей яйца ({Q egg}) со щепоткой соли."},
+    {"t": "Растопи масло ({Q butter}), влей яйца и подтягивай схватившиеся края к центру, наклоняя сковороду. {FRY 3}", "fire": "mid", "ok": "Омлет схватился, сверху ещё влажный."},
+    {"t": "Посыпь сыром ({Q cheese}), выложи на одну половину половину сальсы и сложи омлет."},
+    {"t": "Подавай с остатком сальсы и тёплой тортильей ({Q tortilla})."}
+   ],
+   "swap": "Лайм — лимоном. Добавь авокадо в сальсу."
+  },
+  "en": {
+   "prep": [
+    ["tomato", "dice finely"],
+    ["redonion", "chop very finely"],
+    ["chili", "chop finely"],
+    ["cilantro", "chop finely"],
+    ["cheese", "grate"]
+   ],
+   "steps": [
+    {"t": "Salsa: mix the tomato ({Q tomato}), onion ({Q redonion}), chilli ({Q chili}) and coriander, squeeze over the lime ({Q lime}) and salt.", "why": "Let the salsa stand for 5 minutes — the flavours come together."},
+    {"t": "Beat the eggs ({Q egg}) with a pinch of salt."},
+    {"t": "Melt the butter ({Q butter}), pour in the eggs and pull the set edges to the centre, tilting the pan. {FRY 3}", "fire": "mid", "ok": "The omelette has set but is still moist on top."},
+    {"t": "Sprinkle with the cheese ({Q cheese}), spoon half the salsa onto one half and fold."},
+    {"t": "Serve with the rest of the salsa and a warm tortilla ({Q tortilla})."}
+   ],
+   "swap": "Lime — lemon. Add avocado to the salsa."
+  },
+  "de": {
+   "prep": [
+    ["tomato", "fein würfeln"],
+    ["redonion", "sehr fein hacken"],
+    ["chili", "fein hacken"],
+    ["cilantro", "fein hacken"],
+    ["cheese", "reiben"]
+   ],
+   "steps": [
+    {"t": "Salsa: Tomate ({Q tomato}), Zwiebel ({Q redonion}), Chili ({Q chili}) und Koriander mischen, mit Limette ({Q lime}) beträufeln und salzen.", "why": "Die Salsa 5 Minuten ziehen lassen — dann verbinden sich die Aromen."},
+    {"t": "Die Eier ({Q egg}) mit einer Prise Salz verquirlen."},
+    {"t": "Die Butter ({Q butter}) schmelzen, die Eier hineingießen und die gestockten Ränder zur Mitte ziehen, dabei die Pfanne neigen. {FRY 3}", "fire": "mid", "ok": "Das Omelett ist gestockt, oben noch feucht."},
+    {"t": "Mit Käse ({Q cheese}) bestreuen, die Hälfte der Salsa auf eine Hälfte geben und zusammenklappen."},
+    {"t": "Mit der restlichen Salsa und einer warmen Tortilla ({Q tortilla}) servieren."}
+   ],
+   "swap": "Limette — Zitrone. Avocado in die Salsa geben."
+  }
+ },
+ "wb-baked-oatmeal": {
+  "ru": {
+   "prep": [
+    ["apple", "нарежь мелкими кубиками; половину отложи для верха"],
+    ["butter", "растопи"],
+    ["", "Смажь небольшую форму и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай хлопья ({Q oats}), щепотку разрыхлителя, корицу и соль."},
+    {"t": "Взбей молоко ({Q milk}) с яйцом ({Q egg}), мёдом ({Q honey}) и растопленным маслом ({Q butter}), соедини с хлопьями.", "ok": "Масса жидкая — хлопья плавают, это нормально."},
+    {"t": "Вмешай половину яблока ({Q apple 0.5}), вылей в форму, сверху разложи остальное."},
+    {"t": "{BAKE 180 30}", "ok": "Края золотистые, центр схватился и пружинит.", "why": "Хлопья впитают молоко при выпечке — получится что-то среднее между кашей и пирогом."},
+    {"t": "Дай остыть 5 минут и нарежь. Можно полить йогуртом."}
+   ],
+   "swap": "Яблоко — бананом или ягодами. Мёд — кленовым сиропом."
+  },
+  "en": {
+   "prep": [
+    ["apple", "dice finely; set half aside for the top"],
+    ["butter", "melt"],
+    ["", "Grease a small dish and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the oats ({Q oats}), a pinch of baking powder, cinnamon and salt."},
+    {"t": "Whisk the milk ({Q milk}) with the egg ({Q egg}), honey ({Q honey}) and melted butter ({Q butter}) and combine with the oats.", "ok": "The mixture is runny — the oats float; that’s normal."},
+    {"t": "Stir in half the apple ({Q apple 0.5}), pour into the dish and scatter the rest on top."},
+    {"t": "{BAKE 180 30}", "ok": "Golden edges, the centre has set and is springy.", "why": "The oats absorb the milk as it bakes — something between porridge and cake."},
+    {"t": "Cool for 5 minutes and cut. Good with yogurt."}
+   ],
+   "swap": "Apple — banana or berries. Honey — maple syrup."
+  },
+  "de": {
+   "prep": [
+    ["apple", "fein würfeln; die Hälfte für oben beiseitelegen"],
+    ["butter", "schmelzen"],
+    ["", "Eine kleine Form einfetten und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Haferflocken ({Q oats}), eine Prise Backpulver, Zimt und Salz mischen."},
+    {"t": "Milch ({Q milk}) mit Ei ({Q egg}), Honig ({Q honey}) und geschmolzener Butter ({Q butter}) verquirlen und mit den Flocken mischen.", "ok": "Die Masse ist flüssig — die Flocken schwimmen, das ist normal."},
+    {"t": "Die Hälfte des Apfels ({Q apple 0.5}) unterrühren, in die Form gießen und den Rest darauf verteilen."},
+    {"t": "{BAKE 180 30}", "ok": "Goldene Ränder, die Mitte ist gestockt und federt.", "why": "Die Flocken saugen beim Backen die Milch auf — etwas zwischen Brei und Kuchen."},
+    {"t": "5 Minuten abkühlen lassen und schneiden. Passt mit Joghurt."}
+   ],
+   "swap": "Apfel — Banane oder Beeren. Honig — Ahornsirup."
+  }
+ },
+ "wb-granola": {
+  "ru": {
+   "prep": [
+    ["nuts", "крупно поруби"],
+    ["almonds", "крупно поруби"],
+    ["", "Застели противень пергаментом и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай хлопья ({Q oats}), орехи ({Q nuts}), миндаль ({Q almonds}), корицу и щепотку соли."},
+    {"t": "Подогрей мёд ({Q honey}) с маслом ({Q oil}) 20 секунд, полей хлопья и перемешай, чтобы всё покрылось.", "why": "Тёплый мёд жидкий — распределится равномерно."},
+    {"t": "Распредели тонким слоем на противне. {BAKE 160 20}", "sub": ["На середине перемешай лопаткой, сдвигая края в центр — края темнеют быстрее."], "ok": "Хлопья золотистые и пахнут карамелью."},
+    {"t": "Остуди на противне, не трогая, — гранола станет хрустящей. Вмешай изюм ({Q raisins}).", "why": "Горячая гранола мягкая — хрустит только после остывания."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и ягодами ({Q berries}). Остаток храни в закрытой банке до недели."}
+   ],
+   "swap": "Изюм — курагой или клюквой. Мёд — кленовым сиропом. Добавь семечки."
+  },
+  "en": {
+   "prep": [
+    ["nuts", "chop roughly"],
+    ["almonds", "chop roughly"],
+    ["", "Line a tray with baking paper and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the oats ({Q oats}), nuts ({Q nuts}), almonds ({Q almonds}), cinnamon and a pinch of salt."},
+    {"t": "Warm the honey ({Q honey}) with the oil ({Q oil}) for 20 seconds, pour over the oats and stir to coat everything.", "why": "Warm honey is runny — it spreads evenly."},
+    {"t": "Spread thinly on the tray. {BAKE 160 20}", "sub": ["Halfway through, stir with a spatula, moving the edges to the centre — they darken faster."], "ok": "The oats are golden and smell of caramel."},
+    {"t": "Cool on the tray without touching — the granola crisps up. Stir in the raisins ({Q raisins}).", "why": "Hot granola is soft — it only crunches once cool."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and berries ({Q berries}). Store the rest in a closed jar for up to a week."}
+   ],
+   "swap": "Raisins — dried apricots or cranberries. Honey — maple syrup. Add seeds."
+  },
+  "de": {
+   "prep": [
+    ["nuts", "grob hacken"],
+    ["almonds", "grob hacken"],
+    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Haferflocken ({Q oats}), Nüsse ({Q nuts}), Mandeln ({Q almonds}), Zimt und eine Prise Salz mischen."},
+    {"t": "Honig ({Q honey}) mit dem Öl ({Q oil}) 20 Sekunden erwärmen, über die Flocken gießen und alles gut überziehen.", "why": "Warmer Honig ist flüssig — er verteilt sich gleichmäßig."},
+    {"t": "Dünn auf dem Blech verteilen. {BAKE 160 20}", "sub": ["Nach der Hälfte mit dem Pfannenwender umrühren und die Ränder zur Mitte schieben — sie werden schneller dunkel."], "ok": "Die Flocken sind goldbraun und duften nach Karamell."},
+    {"t": "Auf dem Blech abkühlen lassen, ohne zu rühren — so wird das Granola knusprig. Rosinen ({Q raisins}) unterrühren.", "why": "Heißes Granola ist weich — knusprig wird es erst abgekühlt."},
+    {"t": "Mit Joghurt ({Q yogurt}) und Beeren ({Q berries}) servieren. Den Rest im verschlossenen Glas bis zu einer Woche aufbewahren."}
+   ],
+   "swap": "Rosinen — getrocknete Aprikosen oder Cranberrys. Honig — Ahornsirup. Kerne dazugeben."
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "wb-cabbage-eggs": {
+  "ru": {
+   "prep": [
+    ["cabbage", "тонко нашинкуй"],
+    ["turkeyham", "нарежь полосками"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сковороде с крышкой, обжарь капусту ({Q cabbage}) 3 минуты, затем добавь томатную пасту ({Q tomatopaste}), паприку, соль и воду ({ML 50}). {STEW 10}", "fire": "low", "ok": "Капуста мягкая и сладкая, жидкость почти выпарилась."},
+    {"t": "Вмешай ветчину ({Q turkeyham}), сделай ложкой углубления и вбей в них яйца ({Q egg}). Посоли и поперчи."},
+    {"t": "Накрой крышкой. {FRY 4}", "fire": "low", "ok": "Белок схватился, желток мягкий."},
+    {"t": "Посыпь петрушкой и подавай прямо в сковороде."}
+   ],
+   "swap": "Ветчина — сосисками или без мяса. Капуста — кабачком."
+  },
+  "en": {
+   "prep": [
+    ["cabbage", "shred finely"],
+    ["turkeyham", "cut into strips"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a lidded pan and fry the cabbage ({Q cabbage}) for 3 minutes, then add the tomato paste ({Q tomatopaste}), paprika, salt and water ({ML 50}). {STEW 10}", "fire": "low", "ok": "The cabbage is soft and sweet and the liquid almost gone."},
+    {"t": "Stir in the ham ({Q turkeyham}), make hollows with a spoon and crack the eggs ({Q egg}) into them. Season."},
+    {"t": "Cover. {FRY 4}", "fire": "low", "ok": "The whites are set and the yolks soft."},
+    {"t": "Sprinkle with parsley and serve straight from the pan."}
+   ],
+   "swap": "Ham — sausages or no meat. Cabbage — courgette."
+  },
+  "de": {
+   "prep": [
+    ["cabbage", "fein hobeln"],
+    ["turkeyham", "in Streifen schneiden"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einer Pfanne mit Deckel erhitzen, den Kohl ({Q cabbage}) 3 Minuten braten, dann Tomatenmark ({Q tomatopaste}), Paprikapulver, Salz und Wasser ({ML 50}) dazugeben. {STEW 10}", "fire": "low", "ok": "Der Kohl ist weich und süß, die Flüssigkeit fast verdampft."},
+    {"t": "Schinken ({Q turkeyham}) unterrühren, mit einem Löffel Mulden formen und die Eier ({Q egg}) hineinschlagen. Salzen und pfeffern."},
+    {"t": "Zudecken. {FRY 4}", "fire": "low", "ok": "Das Eiweiß ist gestockt, das Eigelb weich."},
+    {"t": "Mit Petersilie bestreuen und direkt in der Pfanne servieren."}
+   ],
+   "swap": "Schinken — Würstchen oder ohne Fleisch. Kohl — Zucchini."
+  }
+ },
+ "wb-silog": {
+  "ru": {
+   "prep": [
+    ["rice", "лучше вчерашний варёный; если нет — свари и остуди"],
+    ["garlic", "мелко порежь"],
+    ["tomato", "нарежь дольками"],
+    ["cucumber", "нарежь кружками"]
+   ],
+   "steps": [
+    {"t": "Если риса нет — залей рис ({Q rice}) водой ({ML 90}), отвари и разложи остывать. {BOIL 15}", "fire": "min", "why": "Холодный рис при жарке остаётся рассыпчатым."},
+    {"t": "Разогрей масло ({Q oil}), обжарь чеснок ({Q garlic}), помешивая.", "fire": "mid", "ok": "Чеснок золотистый и хрустит.", "why": "Сними за секунду до готовности — потемнеет и загорчит."},
+    {"t": "Добавь рис, посоли и жарь, помешивая. {FRY 4}", "fire": "high", "ok": "Рис горячий и пропитался чесночным маслом."},
+    {"t": "Сдвинь рис к краю и пожарь яйцо ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Края белка хрустящие, желток жидкий."},
+    {"t": "Подавай рис с яйцом, помидором ({Q tomato}) и огурцом ({Q cucumber})."}
+   ],
+   "swap": "Добавь жареную колбаску или курицу — это уже «тосилог». Огурец — квашеной капустой."
+  },
+  "en": {
+   "prep": [
+    ["rice", "day-old cooked rice is best; if not, cook it and let it cool"],
+    ["garlic", "chop finely"],
+    ["tomato", "cut into wedges"],
+    ["cucumber", "slice"]
+   ],
+   "steps": [
+    {"t": "If you have no cooked rice, cover the rice ({Q rice}) with water ({ML 90}), cook it and spread it out to cool. {BOIL 15}", "fire": "min", "why": "Cold rice stays separate when fried."},
+    {"t": "Heat the oil ({Q oil}) and fry the garlic ({Q garlic}), stirring.", "fire": "mid", "ok": "The garlic is golden and crisp.", "why": "Take it off a second before it’s done — it darkens and turns bitter."},
+    {"t": "Add the rice, salt and fry, stirring. {FRY 4}", "fire": "high", "ok": "The rice is hot and coated in garlic oil."},
+    {"t": "Push the rice aside and fry the egg ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Crisp edges, runny yolk."},
+    {"t": "Serve the rice with the egg, tomato ({Q tomato}) and cucumber ({Q cucumber})."}
+   ],
+   "swap": "Add fried sausage or chicken. Cucumber — sauerkraut."
+  },
+  "de": {
+   "prep": [
+    ["rice", "am besten gekochter Reis vom Vortag; sonst kochen und abkühlen lassen"],
+    ["garlic", "fein hacken"],
+    ["tomato", "in Spalten schneiden"],
+    ["cucumber", "in Scheiben schneiden"]
+   ],
+   "steps": [
+    {"t": "Ohne gekochten Reis: Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, kochen und zum Abkühlen ausbreiten. {BOIL 15}", "fire": "min", "why": "Kalter Reis bleibt beim Braten locker."},
+    {"t": "Das Öl ({Q oil}) erhitzen und den Knoblauch ({Q garlic}) unter Rühren braten.", "fire": "mid", "ok": "Der Knoblauch ist goldgelb und knusprig.", "why": "Eine Sekunde früher herunternehmen — er wird dunkel und bitter."},
+    {"t": "Reis dazugeben, salzen und unter Rühren braten. {FRY 4}", "fire": "high", "ok": "Der Reis ist heiß und mit Knoblauchöl überzogen."},
+    {"t": "Den Reis zur Seite schieben und das Ei ({Q egg}) braten. {FRY 3}", "fire": "mid", "ok": "Knuspriger Rand, flüssiges Eigelb."},
+    {"t": "Den Reis mit Ei, Tomate ({Q tomato}) und Gurke ({Q cucumber}) servieren."}
+   ],
+   "swap": "Gebratene Wurst oder Hähnchen dazu. Gurke — Sauerkraut."
+  }
+ },
+ "wb-kedgeree": {
+  "ru": {
+   "prep": [
+    ["rice", "промой"],
+    ["smokedsalmon", "нарежь кусочками"],
+    ["onion", "нарежь мелко"],
+    ["parsley", "мелко порежь"],
+    ["lemon", "нарежь дольками"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 75}), добавь лавровый лист, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — свари яйцо и обжарь лук."},
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "sub": ["Остуди, очисти и нарежь дольками."]},
+    {"t": "Растопи масло ({Q butter}), обжарь лук с карри. {FRY 5}", "fire": "mid", "ok": "Лук мягкий и жёлтый от карри."},
+    {"t": "Вмешай рис и лосось ({Q smokedsalmon}), посоли, поперчи и прогрей минуту.", "fire": "low", "why": "Лосось добавляют в конце, только прогреть — иначе пересохнет."},
+    {"t": "Выложи сверху яйцо, сбрызни лимоном ({Q lemon}) и посыпь петрушкой."}
+   ],
+   "swap": "Лосось — копчёной скумбрией или отварной треской. Петрушка — кинзой."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse"],
+    ["smokedsalmon", "cut into pieces"],
+    ["onion", "chop finely"],
+    ["parsley", "chop finely"],
+    ["lemon", "cut into wedges"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 75}), add the bay leaf, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, boil the egg and fry the onion."},
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "sub": ["Cool, peel and cut into wedges."]},
+    {"t": "Melt the butter ({Q butter}) and fry the onion with the curry powder. {FRY 5}", "fire": "mid", "ok": "The onion is soft and yellow from the curry."},
+    {"t": "Stir in the rice and salmon ({Q smokedsalmon}), season and heat for a minute.", "fire": "low", "why": "The salmon goes in at the end just to warm through — otherwise it dries out."},
+    {"t": "Top with the egg, squeeze over lemon ({Q lemon}) and sprinkle with parsley."}
+   ],
+   "swap": "Salmon — smoked mackerel or poached cod. Parsley — coriander."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen"],
+    ["smokedsalmon", "in Stücke schneiden"],
+    ["onion", "fein hacken"],
+    ["parsley", "fein hacken"],
+    ["lemon", "in Spalten schneiden"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 75}) bedecken, Lorbeer dazu, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, das Ei kochen und die Zwiebel braten."},
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "sub": ["Abkühlen, schälen und in Spalten schneiden."]},
+    {"t": "Die Butter ({Q butter}) schmelzen und die Zwiebel mit dem Curry anbraten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich und gelb vom Curry."},
+    {"t": "Reis und Lachs ({Q smokedsalmon}) unterrühren, salzen, pfeffern und eine Minute erwärmen.", "fire": "low", "why": "Der Lachs kommt zum Schluss nur zum Erwärmen dazu — sonst wird er trocken."},
+    {"t": "Ei darauflegen, mit Zitrone ({Q lemon}) beträufeln und mit Petersilie bestreuen."}
+   ],
+   "swap": "Lachs — geräucherte Makrele oder pochierter Kabeljau. Petersilie — Koriander."
+  }
+ },
+ "wb-bubble-squeak": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти, нарежь на 4 части"],
+    ["cabbage", "тонко нашинкуй"],
+    ["onion", "нарежь тонко"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Залей картофель ({Q potato}) горячей водой, посоли и свари, затем слей и разомни. {BOIL 15}", "ok": "Пюре густое, без комков."},
+    {"t": "На половине масла ({Q oil 0.5}) обжарь капусту ({Q cabbage}) и лук. {FRY 6}", "fire": "mid", "ok": "Капуста мягкая, местами подрумянилась."},
+    {"t": "Смешай овощи с пюре, посоли, поперчи и сформуй лепёшку толщиной 2 см.", "why": "Масса должна быть плотной — если жидкая, добавь ложку муки."},
+    {"t": "Разогрей остаток масла ({Q oil 0.5}) и обжарь лепёшку с двух сторон. {FRY 8}", "fire": "mid", "sub": ["Переверни с помощью тарелки: накрой, переверни сковороду и соскользни обратно."], "ok": "Хрустящая тёмно-золотистая корочка с обеих сторон."},
+    {"t": "Подавай с жареным яйцом ({Q egg}) и петрушкой."}
+   ],
+   "swap": "Капуста — брюссельской капустой. Яйцо — беконом."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel and quarter"],
+    ["cabbage", "shred finely"],
+    ["onion", "slice thinly"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Cover the potatoes ({Q potato}) with hot water, salt and boil, then drain and mash. {BOIL 15}", "ok": "A thick mash with no lumps."},
+    {"t": "Fry the cabbage ({Q cabbage}) and onion in half the oil ({Q oil 0.5}). {FRY 6}", "fire": "mid", "ok": "The cabbage is soft and browned in places."},
+    {"t": "Mix the vegetables into the mash, season and shape into a 2 cm thick cake.", "why": "The mixture should be firm — if it’s wet, add a spoonful of flour."},
+    {"t": "Heat the rest of the oil ({Q oil 0.5}) and fry the cake on both sides. {FRY 8}", "fire": "mid", "sub": ["Flip using a plate: cover, invert the pan and slide it back."], "ok": "A crisp, deep golden crust on both sides."},
+    {"t": "Serve with a fried egg ({Q egg}) and parsley."}
+   ],
+   "swap": "Cabbage — Brussels sprouts. Egg — bacon."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen und vierteln"],
+    ["cabbage", "fein hobeln"],
+    ["onion", "in dünne Scheiben schneiden"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) mit heißem Wasser bedecken, salzen, kochen, dann abgießen und stampfen. {BOIL 15}", "ok": "Ein dickes Püree ohne Klümpchen."},
+    {"t": "Kohl ({Q cabbage}) und Zwiebel in der Hälfte des Öls ({Q oil 0.5}) braten. {FRY 6}", "fire": "mid", "ok": "Der Kohl ist weich und stellenweise gebräunt."},
+    {"t": "Das Gemüse unter das Püree mischen, salzen, pfeffern und einen 2 cm dicken Fladen formen.", "why": "Die Masse soll fest sein — ist sie nass, einen Löffel Mehl dazu."},
+    {"t": "Das restliche Öl ({Q oil 0.5}) erhitzen und den Fladen beidseitig braten. {FRY 8}", "fire": "mid", "sub": ["Mit einem Teller wenden: abdecken, die Pfanne umdrehen und zurückgleiten lassen."], "ok": "Beidseitig knusprige, tief goldbraune Kruste."},
+    {"t": "Mit Spiegelei ({Q egg}) und Petersilie servieren."}
+   ],
+   "swap": "Kohl — Rosenkohl. Ei — Speck."
+  }
+ },
+ "wb-bliny": {
+  "ru": {
+   "prep": [
+    ["milk", "подогрей до тёплого — как парное, около 37 °C"],
+    ["butter", "растопи"],
+    ["egg", "взбей"]
+   ],
+   "steps": [
+    {"t": "Раствори в тёплом молоке ({Q milk}) сухие дрожжи и сахар ({Q sugar}), оставь на 10 минут.", "ok": "На поверхности появилась пенка — дрожжи живые.", "why": "Горячее молоко убьёт дрожжи — проверь пальцем: тепло, но не горячо."},
+    {"t": "Вмешай муку ({Q flour}) и соль, накрой полотенцем и оставь в тепле на час.", "ok": "Тесто поднялось вдвое и покрылось пузырьками."},
+    {"t": "Добавь яйцо ({Q egg}) и растопленное масло ({Q butter}), размешай до жидкого теста, как густые сливки."},
+    {"t": "Разогрей сковороду, смажь маслом ({Q oil}) и пеки тонкие блины, наливая тесто половником и распределяя его наклоном сковороды. {FRY 15}", "fire": "mid", "sub": ["Переворачивай, когда края подсохнут и низ станет золотистым — примерно через минуту."], "ok": "Блины тонкие, кружевные, с дырочками.", "why": "Первый блин часто комом — сковорода только разогрелась."},
+    {"t": "Складывай стопкой, смазывая маслом. Подавай со сметаной ({Q sourcream})."}
+   ],
+   "swap": "Сметана — икрой, лососем, мёдом или вареньем."
+  },
+  "en": {
+   "prep": [
+    ["milk", "warm to blood temperature, about 37 °C"],
+    ["butter", "melt"],
+    ["egg", "beat"]
+   ],
+   "steps": [
+    {"t": "Dissolve the dried yeast and sugar ({Q sugar}) in the warm milk ({Q milk}) and leave for 10 minutes.", "ok": "Foam has appeared on top — the yeast is alive.", "why": "Hot milk kills yeast — test with a finger: warm, not hot."},
+    {"t": "Stir in the flour ({Q flour}) and salt, cover with a towel and leave somewhere warm for an hour.", "ok": "The batter has doubled and is full of bubbles."},
+    {"t": "Add the egg ({Q egg}) and melted butter ({Q butter}) and stir to a thin batter like double cream."},
+    {"t": "Heat a pan, grease with the oil ({Q oil}) and cook thin pancakes, pouring in a ladle of batter and swirling the pan to spread it. {FRY 15}", "fire": "mid", "sub": ["Flip when the edges dry and the underside is golden — after about a minute."], "ok": "Thin, lacy pancakes full of holes.", "why": "The first pancake is often a flop — the pan has only just heated up."},
+    {"t": "Stack them, brushing each with butter. Serve with sour cream ({Q sourcream})."}
+   ],
+   "swap": "Sour cream — caviar, salmon, honey or jam."
+  },
+  "de": {
+   "prep": [
+    ["milk", "auf Körpertemperatur erwärmen, etwa 37 °C"],
+    ["butter", "schmelzen"],
+    ["egg", "verquirlen"]
+   ],
+   "steps": [
+    {"t": "Trockenhefe und Zucker ({Q sugar}) in der warmen Milch ({Q milk}) auflösen und 10 Minuten stehen lassen.", "ok": "Oben hat sich Schaum gebildet — die Hefe lebt.", "why": "Heiße Milch tötet die Hefe — mit dem Finger prüfen: warm, nicht heiß."},
+    {"t": "Mehl ({Q flour}) und Salz unterrühren, mit einem Tuch abdecken und eine Stunde an einem warmen Ort gehen lassen.", "ok": "Der Teig hat sich verdoppelt und ist voller Bläschen."},
+    {"t": "Ei ({Q egg}) und geschmolzene Butter ({Q butter}) dazugeben und zu einem dünnen Teig wie Sahne verrühren."},
+    {"t": "Eine Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten und dünne Blini backen: eine Kelle Teig hineingießen und durch Schwenken verteilen. {FRY 15}", "fire": "mid", "sub": ["Wenden, wenn die Ränder trocken und die Unterseite goldbraun ist — nach etwa einer Minute."], "ok": "Dünne, spitzenartige Blini voller Löcher.", "why": "Der erste Blin misslingt oft — die Pfanne ist gerade erst heiß."},
+    {"t": "Stapeln und jeden mit Butter bestreichen. Mit saurer Sahne ({Q sourcream}) servieren."}
+   ],
+   "swap": "Saure Sahne — Kaviar, Lachs, Honig oder Marmelade."
+  }
+ },
+ "wb-blueberry-pancakes": {
+  "ru": {
+   "prep": [
+    ["butter", "растопи"],
+    ["berries", "замороженные не размораживай — меньше окрасят тесто"]
+   ],
+   "steps": [
+    {"t": "Смешай муку ({Q flour}), щепотку разрыхлителя, сахар ({Q sugar}), корицу, мускат и соль."},
+    {"t": "Взбей кефир ({Q kefir}) с яйцом ({Q egg}) и растопленным маслом ({Q butter}), соедини с сухой смесью парой движений.", "ok": "Тесто густое, с небольшими комочками — так и нужно.", "why": "Если вымешивать долго, панкейки станут резиновыми."},
+    {"t": "Аккуратно вмешай половину ягод ({Q berries 0.5})."},
+    {"t": "Разогрей антипригарную сковороду без масла, выкладывай тесто по 2 ложки. {FRY 10}", "fire": "mid", "sub": ["Переворачивай, когда сверху пойдут лопающиеся пузырьки, примерно через 2 минуты."], "ok": "Пышные, золотистые с двух сторон, внутри пропечённые."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и остатком ягод ({Q berries 0.5})."}
+   ],
+   "swap": "Черника — любыми ягодами или бананом. Кефир — йогуртом пополам с молоком."
+  },
+  "en": {
+   "prep": [
+    ["butter", "melt"],
+    ["berries", "don’t thaw frozen berries — they’ll stain the batter less"]
+   ],
+   "steps": [
+    {"t": "Mix the flour ({Q flour}), a pinch of baking powder, sugar ({Q sugar}), cinnamon, nutmeg and salt."},
+    {"t": "Whisk the kefir ({Q kefir}) with the egg ({Q egg}) and melted butter ({Q butter}) and fold into the dry mix in a few strokes.", "ok": "The batter is thick with small lumps — that’s right.", "why": "Overmix and the pancakes turn rubbery."},
+    {"t": "Gently fold in half the berries ({Q berries 0.5})."},
+    {"t": "Heat a non-stick pan without oil and drop in 2 spoonfuls of batter per pancake. {FRY 10}", "fire": "mid", "sub": ["Flip when bursting bubbles appear on top, after about 2 minutes."], "ok": "Fluffy, golden on both sides and cooked through."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and the rest of the berries ({Q berries 0.5})."}
+   ],
+   "swap": "Blueberries — any berries or banana. Kefir — yogurt mixed with milk."
+  },
+  "de": {
+   "prep": [
+    ["butter", "schmelzen"],
+    ["berries", "TK-Beeren nicht auftauen — sie färben den Teig weniger"]
+   ],
+   "steps": [
+    {"t": "Mehl ({Q flour}), eine Prise Backpulver, Zucker ({Q sugar}), Zimt, Muskat und Salz mischen."},
+    {"t": "Kefir ({Q kefir}) mit Ei ({Q egg}) und geschmolzener Butter ({Q butter}) verquirlen und mit wenigen Zügen unter die trockene Mischung heben.", "ok": "Der Teig ist dick mit kleinen Klümpchen — genau richtig.", "why": "Zu lange gerührt werden die Pancakes gummiartig."},
+    {"t": "Die Hälfte der Beeren ({Q berries 0.5}) vorsichtig unterheben."},
+    {"t": "Eine beschichtete Pfanne ohne Öl erhitzen und je 2 Löffel Teig hineingeben. {FRY 10}", "fire": "mid", "sub": ["Wenden, wenn oben platzende Bläschen erscheinen, nach etwa 2 Minuten."], "ok": "Fluffig, beidseitig goldbraun und durchgebacken."},
+    {"t": "Mit Joghurt ({Q yogurt}) und den restlichen Beeren ({Q berries 0.5}) servieren."}
+   ],
+   "swap": "Heidelbeeren — beliebige Beeren oder Banane. Kefir — Joghurt mit Milch gemischt."
+  }
+ }
+}
