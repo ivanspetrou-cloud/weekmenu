@@ -1,0 +1,294 @@
+{
+ "okroshka": {
+  "ru": {
+   "prep": [
+    ["potato", "помой, вари в кожуре (в мундире)"],
+    ["cucumber", "нарежь кубиками 5 мм"],
+    ["turkeyham", "нарежь кубиками 5 мм"],
+    ["dill", "мелко порежь"],
+    ["greenonion", "мелко порежь и разомни с щепоткой соли — станет сочнее"],
+    ["kefir", "убери в холодильник — окрошка вкусна только очень холодной"]
+   ],
+   "steps": [
+    {"t": "Залей картофель ({Q potato}) и яйцо ({Q egg}) холодной водой, посоли и доведи до кипения. {BOIL 20}", "sub": ["Яйцо достань через 9 минут после закипания и переложи в холодную воду."], "ok": "Картофель прокалывается ножом, но не разваливается.", "why": "В кожуре картофель не разваривается и не набирает воды."},
+    {"t": "Остуди картофель полностью, очисти и нарежь кубиками, как огурец. Яйцо тоже.", "why": "Тёплый картофель согреет окрошку и она быстро закиснет."},
+    {"t": "Сложи в миску картофель, яйцо, огурец ({Q cucumber}), ветчину ({Q turkeyham}), укроп и лук."},
+    {"t": "Разбавь кефир ({Q kefir}) холодной водой ({ML 50}), добавь горчицу ({Q mustard}) и соль, перемешай.", "ok": "Заправка жидкая, как питьевой кефир, и чуть острая."},
+    {"t": "Залей овощи заправкой прямо перед подачей. Подавай холодной.", "why": "Если залить заранее — огурцы дадут сок и окрошка станет водянистой; храни отдельно."}
+   ],
+   "swap": "Кефир — квасом или минеральной водой с лимоном и сметаной. Ветчина — отварной курицей или говядиной. Добавь редиску для хруста."
+  },
+  "en": {
+   "prep": [
+    ["potato", "wash and boil in their skins"],
+    ["cucumber", "cut into 5 mm dice"],
+    ["turkeyham", "cut into 5 mm dice"],
+    ["dill", "chop finely"],
+    ["greenonion", "chop finely and crush with a pinch of salt — it gets juicier"],
+    ["kefir", "keep in the fridge — okroshka is only good very cold"]
+   ],
+   "steps": [
+    {"t": "Cover the potatoes ({Q potato}) and egg ({Q egg}) with cold water, salt and bring to the boil. {BOIL 20}", "sub": ["Take the egg out 9 minutes after boiling and put it in cold water."], "ok": "The potatoes pierce with a knife but don’t fall apart.", "why": "In their skins the potatoes don’t go mushy or waterlogged."},
+    {"t": "Cool the potatoes completely, peel and dice like the cucumber. Do the same with the egg.", "why": "Warm potatoes warm the soup and it sours quickly."},
+    {"t": "Put the potatoes, egg, cucumber ({Q cucumber}), ham ({Q turkeyham}), dill and spring onion into a bowl."},
+    {"t": "Thin the kefir ({Q kefir}) with cold water ({ML 50}), add the mustard ({Q mustard}) and salt and stir.", "ok": "The dressing is runny like drinking kefir and slightly sharp."},
+    {"t": "Pour the dressing over the vegetables just before serving. Serve cold.", "why": "Poured in advance, the cucumbers release juice and the soup gets watery; store separately."}
+   ],
+   "swap": "Kefir — kvass or sparkling water with lemon and sour cream. Ham — boiled chicken or beef. Add radishes for crunch."
+  },
+  "de": {
+   "prep": [
+    ["potato", "waschen und mit Schale kochen"],
+    ["cucumber", "in 5 mm große Würfel schneiden"],
+    ["turkeyham", "in 5 mm große Würfel schneiden"],
+    ["dill", "fein hacken"],
+    ["greenonion", "fein schneiden und mit einer Prise Salz zerdrücken — so wird sie saftiger"],
+    ["kefir", "in den Kühlschrank stellen — Okroschka schmeckt nur sehr kalt"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) und Ei ({Q egg}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}", "sub": ["Das Ei 9 Minuten nach dem Aufkochen herausnehmen und in kaltes Wasser legen."], "ok": "Die Kartoffeln lassen sich mit dem Messer einstechen, zerfallen aber nicht.", "why": "Mit Schale zerkochen die Kartoffeln nicht und ziehen kein Wasser."},
+    {"t": "Die Kartoffeln vollständig abkühlen lassen, schälen und wie die Gurke würfeln. Das Ei ebenso.", "why": "Warme Kartoffeln erwärmen die Suppe, und sie wird schnell sauer."},
+    {"t": "Kartoffeln, Ei, Gurke ({Q cucumber}), Schinken ({Q turkeyham}), Dill und Frühlingszwiebeln in eine Schüssel geben."},
+    {"t": "Den Kefir ({Q kefir}) mit kaltem Wasser ({ML 50}) verdünnen, Senf ({Q mustard}) und Salz dazugeben und verrühren.", "ok": "Das Dressing ist flüssig wie Trinkkefir und leicht scharf."},
+    {"t": "Erst kurz vor dem Servieren über das Gemüse gießen. Kalt servieren.", "why": "Vorher übergossen geben die Gurken Saft ab und die Suppe wird wässrig; getrennt aufbewahren."}
+   ],
+   "swap": "Kefir — Kwas oder Mineralwasser mit Zitrone und saurer Sahne. Schinken — gekochtes Hähnchen oder Rind. Radieschen für Biss dazugeben."
+  }
+ },
+ "borscht": {
+  "ru": {
+   "prep": [
+    ["beet", "очисти, нарежь соломкой 4–5 мм (в перчатках — свёкла красит)"],
+    ["cabbage", "тонко нашинкуй"],
+    ["potato", "очисти, нарежь кубиками"],
+    ["carrot", "натри на крупной тёрке"],
+    ["onion", "нарежь мелкими кубиками"],
+    ["garlic", "раздави или натри"],
+    ["dill", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Залей говядину ({Q beef}) холодной водой ({ML 400}) и доведи до кипения, снимая пену. Убавь огонь, чтобы едва булькало. {BOIL 40}", "fire": "low", "ok": "Мясо мягкое, бульон прозрачный.", "par": "Пока варится бульон — приготовь свёклу и зажарку."},
+    {"t": "Обжарь свёклу ({Q beet}) на половине масла ({Q oil 0.5}) с томатной пастой ({Q tomatopaste}) и щепоткой сахара или каплей лимона. {FRY 8}", "fire": "mid", "ok": "Свёкла мягкая и тёмно-рубиновая.", "why": "Кислота (лимон или паста) сохраняет яркий цвет борща — без неё он побуреет."},
+    {"t": "На остатке масла ({Q oil 0.5}) обжарь лук и морковь ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "Лук прозрачный, морковь мягкая."},
+    {"t": "Достань мясо, нарежь кусочками и верни. Положи в бульон картофель ({Q potato}) и капусту ({Q cabbage}). {BOIL 10}", "ok": "Картофель почти мягкий."},
+    {"t": "Добавь свёклу, зажарку, лавровый лист, соль и перец. {BOIL 10}", "fire": "low", "why": "После свёклы борщ не должен бурно кипеть — цвет потускнеет."},
+    {"t": "Выключи, добавь чеснок, накрой и дай настояться 15 минут.", "ok": "Вкус собрался, борщ кисло-сладкий."},
+    {"t": "Подавай со сметаной ({Q sourcream}) и укропом."}
+   ],
+   "fix": "Борщ бледный — добавь ложку лимонного сока и не кипяти. Пресно — соль и щепотка сахара. На следующий день он вкуснее — так и задумано.",
+   "swap": "Говядина — свининой или без мяса на воде с бобами. Свежую капусту — наполовину квашеной."
+  },
+  "en": {
+   "prep": [
+    ["beet", "peel and cut into 4–5 mm matchsticks (wear gloves — beetroot stains)"],
+    ["cabbage", "shred finely"],
+    ["potato", "peel and dice"],
+    ["carrot", "grate coarsely"],
+    ["onion", "dice finely"],
+    ["garlic", "crush or grate"],
+    ["dill", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Cover the beef ({Q beef}) with cold water ({ML 400}) and bring to the boil, skimming off the foam. Lower the heat so it barely bubbles. {BOIL 40}", "fire": "low", "ok": "The meat is tender and the broth clear.", "par": "While the broth cooks, make the beetroot and the fried vegetables."},
+    {"t": "Fry the beetroot ({Q beet}) in half the oil ({Q oil 0.5}) with the tomato paste ({Q tomatopaste}) and a pinch of sugar or a drop of lemon. {FRY 8}", "fire": "mid", "ok": "The beetroot is soft and deep ruby.", "why": "Acid (lemon or paste) keeps borscht bright — without it the colour turns brown."},
+    {"t": "Fry the onion and carrot ({Q carrot}) in the rest of the oil ({Q oil 0.5}). {FRY 5}", "fire": "mid", "ok": "The onion is translucent, the carrot soft."},
+    {"t": "Take out the meat, cut it into pieces and return it. Add the potatoes ({Q potato}) and cabbage ({Q cabbage}) to the broth. {BOIL 10}", "ok": "The potatoes are almost soft."},
+    {"t": "Add the beetroot, fried vegetables, bay leaf, salt and pepper. {BOIL 10}", "fire": "low", "why": "Once the beetroot is in, borscht shouldn’t boil hard — the colour fades."},
+    {"t": "Switch off, add the garlic, cover and leave for 15 minutes.", "ok": "The flavours have come together; sweet and sour."},
+    {"t": "Serve with sour cream ({Q sourcream}) and dill."}
+   ],
+   "fix": "Pale borscht — add a spoonful of lemon juice and don’t boil. Bland — salt and a pinch of sugar. It tastes better the next day — that’s the idea.",
+   "swap": "Beef — pork, or meatless with beans. Fresh cabbage — half sauerkraut."
+  },
+  "de": {
+   "prep": [
+    ["beet", "schälen und in 4–5 mm dicke Stifte schneiden (mit Handschuhen — Rote Bete färbt)"],
+    ["cabbage", "fein hobeln"],
+    ["potato", "schälen und würfeln"],
+    ["carrot", "grob reiben"],
+    ["onion", "fein würfeln"],
+    ["garlic", "andrücken oder reiben"],
+    ["dill", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Rindfleisch ({Q beef}) mit kaltem Wasser ({ML 400}) bedecken und aufkochen, dabei den Schaum abschöpfen. Hitze so reduzieren, dass es nur leicht blubbert. {BOIL 40}", "fire": "low", "ok": "Das Fleisch ist weich, die Brühe klar.", "par": "Während die Brühe kocht, Rote Bete und Gemüse anbraten."},
+    {"t": "Rote Bete ({Q beet}) in der Hälfte des Öls ({Q oil 0.5}) mit Tomatenmark ({Q tomatopaste}) und einer Prise Zucker oder einem Tropfen Zitrone braten. {FRY 8}", "fire": "mid", "ok": "Die Rote Bete ist weich und tief rubinrot.", "why": "Säure (Zitrone oder Mark) hält den Borschtsch leuchtend — sonst wird er bräunlich."},
+    {"t": "Im restlichen Öl ({Q oil 0.5}) Zwiebel und Karotte ({Q carrot}) anbraten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist glasig, die Karotte weich."},
+    {"t": "Das Fleisch herausnehmen, in Stücke schneiden und zurückgeben. Kartoffeln ({Q potato}) und Kohl ({Q cabbage}) in die Brühe geben. {BOIL 10}", "ok": "Die Kartoffeln sind fast weich."},
+    {"t": "Rote Bete, Gemüse, Lorbeer, Salz und Pfeffer dazugeben. {BOIL 10}", "fire": "low", "why": "Nach der Roten Bete soll der Borschtsch nicht sprudelnd kochen — die Farbe verblasst."},
+    {"t": "Ausschalten, den Knoblauch dazugeben, zudecken und 15 Minuten ziehen lassen.", "ok": "Der Geschmack hat sich verbunden, süßsauer."},
+    {"t": "Mit saurer Sahne ({Q sourcream}) und Dill servieren."}
+   ],
+   "fix": "Blass — einen Löffel Zitronensaft dazu und nicht kochen. Fad — Salz und eine Prise Zucker. Am nächsten Tag schmeckt er besser — so soll es sein.",
+   "swap": "Rind — Schwein oder ohne Fleisch mit Bohnen. Frischer Kohl — zur Hälfte Sauerkraut."
+  }
+ },
+ "pumpkin-soup": {
+  "ru": {
+   "prep": [
+    ["pumpkin", "очисти от кожуры и семян, нарежь кубиками 2 см"],
+    ["carrot", "нарежь кружками"],
+    ["onion", "нарежь крупно"],
+    ["ginger", "натри"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в кастрюле, обжарь тыкву ({Q pumpkin}), морковь ({Q carrot}) и лук. {FRY 5}", "fire": "mid", "ok": "Лук прозрачный, края тыквы чуть подрумянились.", "why": "Обжарка добавляет супу сладости и глубины."},
+    {"t": "Залей горячей водой, чтобы только покрыть овощи, добавь имбирь и соль. {BOIL 20}", "fire": "low", "ok": "Тыква и морковь легко разминаются ложкой.", "why": "Много воды — суп будет жидким; лучше долить потом."},
+    {"t": "{PUREE}", "ok": "Суп однородный и бархатный, без кусочков."},
+    {"t": "Влей сливки ({Q cream}), прогрей, не доводя до кипения. Попробуй и досоли, поперчи.", "why": "Если густо — добавь горячей воды по ложке."},
+    {"t": "Подсуши семечки ({Q seeds}) на сухой сковороде 2 минуты. Подавай суп с семечками и хлебом ({Q bread})."}
+   ],
+   "swap": "Сливки — кокосовым молоком. Тыква — бататом. Семечки — крутонами из хлеба."
+  },
+  "en": {
+   "prep": [
+    ["pumpkin", "peel, remove the seeds and cut into 2 cm cubes"],
+    ["carrot", "slice into rounds"],
+    ["onion", "chop roughly"],
+    ["ginger", "grate"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a pot and fry the pumpkin ({Q pumpkin}), carrot ({Q carrot}) and onion. {FRY 5}", "fire": "mid", "ok": "The onion is translucent and the pumpkin edges slightly browned.", "why": "Frying adds sweetness and depth to the soup."},
+    {"t": "Add hot water just to cover the vegetables, plus the ginger and salt. {BOIL 20}", "fire": "low", "ok": "The pumpkin and carrot mash easily with a spoon.", "why": "Too much water makes a thin soup; better to top up later."},
+    {"t": "{PUREE}", "ok": "The soup is smooth and velvety with no lumps."},
+    {"t": "Pour in the cream ({Q cream}) and heat without boiling. Taste and season.", "why": "If it’s too thick, add hot water a spoonful at a time."},
+    {"t": "Toast the seeds ({Q seeds}) in a dry pan for 2 minutes. Serve the soup with the seeds and bread ({Q bread})."}
+   ],
+   "swap": "Cream — coconut milk. Pumpkin — sweet potato. Seeds — bread croutons."
+  },
+  "de": {
+   "prep": [
+    ["pumpkin", "schälen, entkernen und in 2 cm große Würfel schneiden"],
+    ["carrot", "in Scheiben schneiden"],
+    ["onion", "grob schneiden"],
+    ["ginger", "reiben"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und Kürbis ({Q pumpkin}), Karotte ({Q carrot}) und Zwiebel anbraten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist glasig, die Kürbisränder leicht gebräunt.", "why": "Das Anbraten gibt der Suppe Süße und Tiefe."},
+    {"t": "So viel heißes Wasser angießen, dass das Gemüse gerade bedeckt ist, Ingwer und Salz dazugeben. {BOIL 20}", "fire": "low", "ok": "Kürbis und Karotte lassen sich leicht mit dem Löffel zerdrücken.", "why": "Zu viel Wasser macht die Suppe dünn; lieber später nachgießen."},
+    {"t": "{PUREE}", "ok": "Die Suppe ist glatt und samtig, ohne Stücke."},
+    {"t": "Die Sahne ({Q cream}) dazugießen und erhitzen, ohne zu kochen. Abschmecken, salzen und pfeffern.", "why": "Ist sie zu dick, löffelweise heißes Wasser dazugeben."},
+    {"t": "Die Kerne ({Q seeds}) 2 Minuten in einer trockenen Pfanne rösten. Die Suppe mit Kernen und Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Sahne — Kokosmilch. Kürbis — Süßkartoffel. Kerne — Brotcroûtons."
+  }
+ },
+ "lentil-soup": {
+  "ru": {
+   "prep": [
+    ["lentils", "промой в сите до прозрачной воды"],
+    ["carrot", "нарежь мелкими кубиками"],
+    ["onion", "нарежь мелкими кубиками"],
+    ["garlic", "мелко порежь"],
+    ["lemon", "нарежь дольками"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в кастрюле, обжарь лук и морковь ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "Лук прозрачный, морковь мягкая."},
+    {"t": "Добавь чеснок, зиру и паприку, помешивай 1 минуту, затем всыпь чечевицу ({Q lentils}) и добавь томаты ({Q tomatoescan}).", "why": "Специи раскрываются в масле, но горят быстро — не дольше минуты."},
+    {"t": "Залей водой ({ML 400}), посоли и доведи до кипения. Убавь огонь и вари, помешивая раз в 5 минут. {BOIL 20}", "fire": "low", "ok": "Чечевица полностью разварилась.", "why": "Красная чечевица прилипает ко дну — помешивай."},
+    {"t": "{PUREE}", "ok": "Суп гладкий, густой, как жидкое пюре."},
+    {"t": "Попробуй и досоли. Подавай с долькой лимона ({Q lemon}) — выжми в тарелку.", "why": "Лимон делает вкус ярким — не пропускай."}
+   ],
+   "fix": "Слишком густой — горячая вода по половнику. Пресный — соль и больше лимона.",
+   "swap": "Томаты — 1 ст. л. томатной пасты. Лимон — йогуртом. Можно добавить кокосовое молоко."
+  },
+  "en": {
+   "prep": [
+    ["lentils", "rinse in a sieve until the water runs clear"],
+    ["carrot", "dice finely"],
+    ["onion", "dice finely"],
+    ["garlic", "chop finely"],
+    ["lemon", "cut into wedges"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a pot and fry the onion and carrot ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "The onion is translucent and the carrot soft."},
+    {"t": "Add the garlic, cumin and paprika and stir for 1 minute, then add the lentils ({Q lentils}) and tomatoes ({Q tomatoescan}).", "why": "Spices bloom in oil but burn quickly — no longer than a minute."},
+    {"t": "Pour in water ({ML 400}), salt and bring to the boil. Lower the heat and cook, stirring every 5 minutes. {BOIL 20}", "fire": "low", "ok": "The lentils have completely broken down.", "why": "Red lentils stick to the bottom — keep stirring."},
+    {"t": "{PUREE}", "ok": "The soup is smooth and thick like a loose purée."},
+    {"t": "Taste and add salt. Serve with a lemon wedge ({Q lemon}) to squeeze into the bowl.", "why": "Lemon brightens the flavour — don’t skip it."}
+   ],
+   "fix": "Too thick — hot water a ladle at a time. Bland — salt and more lemon.",
+   "swap": "Tomatoes — 1 tbsp tomato paste. Lemon — yogurt. You can add coconut milk."
+  },
+  "de": {
+   "prep": [
+    ["lentils", "im Sieb waschen, bis das Wasser klar ist"],
+    ["carrot", "fein würfeln"],
+    ["onion", "fein würfeln"],
+    ["garlic", "fein hacken"],
+    ["lemon", "in Spalten schneiden"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und Zwiebel und Karotte ({Q carrot}) anbraten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist glasig, die Karotte weich."},
+    {"t": "Knoblauch, Kreuzkümmel und Paprikapulver dazugeben, 1 Minute rühren, dann Linsen ({Q lentils}) und Tomaten ({Q tomatoescan}) dazugeben.", "why": "Gewürze entfalten sich im Öl, verbrennen aber schnell — nicht länger als eine Minute."},
+    {"t": "Wasser ({ML 400}) angießen, salzen und aufkochen. Hitze reduzieren und unter Rühren alle 5 Minuten kochen. {BOIL 20}", "fire": "low", "ok": "Die Linsen sind vollständig zerfallen.", "why": "Rote Linsen setzen am Boden an — umrühren."},
+    {"t": "{PUREE}", "ok": "Die Suppe ist glatt und dick wie ein flüssiges Püree."},
+    {"t": "Abschmecken und salzen. Mit einer Zitronenspalte ({Q lemon}) zum Auspressen servieren.", "why": "Zitrone macht den Geschmack frisch — nicht weglassen."}
+   ],
+   "fix": "Zu dick — kellenweise heißes Wasser. Fad — Salz und mehr Zitrone.",
+   "swap": "Tomaten — 1 EL Tomatenmark. Zitrone — Joghurt. Kokosmilch passt auch."
+  }
+ },
+ "ramen": {
+  "ru": {
+   "prep": [
+    ["chicken", "нарежь тонкими ломтиками 3–4 мм"],
+    ["mushrooms", "нарежь пластинами"],
+    ["ginger", "нарежь тонкими кружками"],
+    ["garlic", "раздави"],
+    ["greenonion", "нарежь наискосок"],
+    ["", "Приготовь миску с ледяной водой для яйца."]
+   ],
+   "steps": [
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 7}", "sub": ["Сразу переложи в ледяную воду на 5 минут, очисти и разрежь пополам."], "ok": "Белок плотный, желток густой и жидкий в центре.", "why": "Ледяная вода останавливает готовку — желток останется кремовым."},
+    {"t": "Доведи до кипения воду ({ML 450}) с бульонным кубиком, соевым соусом ({Q soy}), имбирём и чесноком.", "fire": "high"},
+    {"t": "Положи курицу ({Q chicken}) и грибы ({Q mushrooms}), убавь огонь. {BOIL 8}", "fire": "low", "ok": "Курица белая, грибы мягкие.", "par": "Пока варится бульон — поставь воду для лапши."},
+    {"t": "Отдельно отвари лапшу ({Q noodles}) и откинь. {BOIL 4}", "why": "Отдельно — чтобы крахмал не замутил бульон."},
+    {"t": "Разложи лапшу по мискам, залей горячим бульоном с курицей, добавь шпинат ({Q spinach}) — он опадёт от тепла.", "why": "Имбирь и чеснок можно вынуть или оставить — по вкусу."},
+    {"t": "Сверху выложи половинки яйца и зелёный лук. Ешь сразу, пока лапша не размокла."}
+   ],
+   "fix": "Бульон пресный — ещё ложка соевого соуса или кусочек кубика. Лапша слиплась — промой её горячей водой.",
+   "swap": "Курица — свининой или тофу. Шпинат — пак-чой. Добавь кукурузу или нори."
+  },
+  "en": {
+   "prep": [
+    ["chicken", "slice thinly, 3–4 mm"],
+    ["mushrooms", "slice"],
+    ["ginger", "slice into thin rounds"],
+    ["garlic", "crush"],
+    ["greenonion", "slice diagonally"],
+    ["", "Have a bowl of iced water ready for the egg."]
+   ],
+   "steps": [
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 7}", "sub": ["Move it straight into iced water for 5 minutes, peel and halve."], "ok": "The white is firm, the yolk thick and runny in the centre.", "why": "Iced water stops the cooking — the yolk stays creamy."},
+    {"t": "Bring the water ({ML 450}) to the boil with the stock cube, soy sauce ({Q soy}), ginger and garlic.", "fire": "high"},
+    {"t": "Add the chicken ({Q chicken}) and mushrooms ({Q mushrooms}) and lower the heat. {BOIL 8}", "fire": "low", "ok": "The chicken is white and the mushrooms soft.", "par": "While the broth simmers, put the noodle water on."},
+    {"t": "Cook the noodles ({Q noodles}) separately and drain. {BOIL 4}", "why": "Separately so the starch doesn’t cloud the broth."},
+    {"t": "Divide the noodles between bowls, pour over the hot broth with the chicken and add the spinach ({Q spinach}) — the heat wilts it.", "why": "Take out the ginger and garlic or leave them in — to taste."},
+    {"t": "Top with the egg halves and spring onion. Eat straight away before the noodles go soft."}
+   ],
+   "fix": "Bland broth — another spoonful of soy sauce or a piece of stock cube. Noodles stuck together — rinse with hot water.",
+   "swap": "Chicken — pork or tofu. Spinach — pak choi. Add corn or nori."
+  },
+  "de": {
+   "prep": [
+    ["chicken", "in dünne 3–4 mm Scheiben schneiden"],
+    ["mushrooms", "in Scheiben schneiden"],
+    ["ginger", "in dünne Scheiben schneiden"],
+    ["garlic", "andrücken"],
+    ["greenonion", "schräg schneiden"],
+    ["", "Eine Schüssel Eiswasser für das Ei bereitstellen."]
+   ],
+   "steps": [
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 7}", "sub": ["Sofort 5 Minuten in Eiswasser legen, schälen und halbieren."], "ok": "Das Eiweiß ist fest, das Eigelb dick und in der Mitte flüssig.", "why": "Eiswasser stoppt das Garen — das Eigelb bleibt cremig."},
+    {"t": "Das Wasser ({ML 450}) mit Brühwürfel, Sojasoße ({Q soy}), Ingwer und Knoblauch aufkochen.", "fire": "high"},
+    {"t": "Hähnchen ({Q chicken}) und Pilze ({Q mushrooms}) dazugeben und die Hitze reduzieren. {BOIL 8}", "fire": "low", "ok": "Das Hähnchen ist weiß, die Pilze weich.", "par": "Während die Brühe köchelt, das Nudelwasser aufsetzen."},
+    {"t": "Die Nudeln ({Q noodles}) separat kochen und abgießen. {BOIL 4}", "why": "Separat, damit die Stärke die Brühe nicht trübt."},
+    {"t": "Die Nudeln auf Schalen verteilen, mit der heißen Brühe samt Hähnchen übergießen und den Spinat ({Q spinach}) dazugeben — er fällt durch die Hitze zusammen.", "why": "Ingwer und Knoblauch herausnehmen oder drinlassen — nach Geschmack."},
+    {"t": "Mit den Eihälften und Frühlingszwiebeln belegen. Sofort essen, bevor die Nudeln weich werden."}
+   ],
+   "fix": "Brühe fad — noch einen Löffel Sojasoße oder ein Stück Brühwürfel. Nudeln verklebt — mit heißem Wasser abspülen.",
+   "swap": "Hähnchen — Schwein oder Tofu. Spinat — Pak Choi. Mais oder Nori dazugeben."
+  }
+ }
+}

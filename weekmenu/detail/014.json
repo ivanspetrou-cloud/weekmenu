@@ -1,0 +1,294 @@
+{
+ "tomyum": {
+  "ru": {
+   "prep": [
+    ["shrimp", "если замороженные — разморозь в холодной воде 10 минут и обсуши"],
+    ["mushrooms", "нарежь четвертинками"],
+    ["cherry", "разрежь пополам"],
+    ["ginger", "нарежь тонкими кружками"],
+    ["chili", "разрежь вдоль; меньше остроты — удали семена"],
+    ["cilantro", "крупно порви"],
+    ["lemon", "выжми сок"],
+    ["rice", "промой"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 60}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — готовь суп."},
+    {"t": "Доведи до кипения воду ({ML 350}) с бульонным кубиком, имбирём и чили ({Q chili}), прокипяти 3 минуты.", "fire": "mid", "why": "Имбирь и чили отдают бульону аромат и остроту."},
+    {"t": "Добавь грибы ({Q mushrooms}) и черри ({Q cherry}). {BOIL 5}", "fire": "mid"},
+    {"t": "Положи креветки ({Q shrimp}) и влей кокосовое молоко ({Q coconutmilk}). {BOIL 3}", "fire": "low", "ok": "Креветки стали розовыми и закрутились в букву «С».", "why": "Креветки в виде «О» — переварены и жёсткие; снимай сразу."},
+    {"t": "Сними с огня, влей лимонный сок ({Q lemon}), добавь кинзу и попробуй: суп должен быть одновременно кислым, острым и солёным.", "why": "Лимон добавляют вне огня — от кипения он горчит."},
+    {"t": "Подавай рис отдельно — его кладут в суп по ложке."}
+   ],
+   "fix": "Слишком остро — больше кокосового молока. Мало кислоты — ещё лимона. Пресно — щепотка соли или рыбный соус.",
+   "swap": "Креветки — курицей (варить 8 минут). Лимон — лаймом. Кокосовое молоко можно убрать — получится прозрачный том ям."
+  },
+  "en": {
+   "prep": [
+    ["shrimp", "if frozen, thaw in cold water for 10 minutes and pat dry"],
+    ["mushrooms", "quarter"],
+    ["cherry", "halve"],
+    ["ginger", "slice into thin rounds"],
+    ["chili", "slit lengthways; for less heat, remove the seeds"],
+    ["cilantro", "tear roughly"],
+    ["lemon", "squeeze the juice"],
+    ["rice", "rinse"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 60}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the soup."},
+    {"t": "Bring the water ({ML 350}) to the boil with the stock cube, ginger and chilli ({Q chili}) and boil for 3 minutes.", "fire": "mid", "why": "Ginger and chilli give the broth aroma and heat."},
+    {"t": "Add the mushrooms ({Q mushrooms}) and cherry tomatoes ({Q cherry}). {BOIL 5}", "fire": "mid"},
+    {"t": "Add the prawns ({Q shrimp}) and pour in the coconut milk ({Q coconutmilk}). {BOIL 3}", "fire": "low", "ok": "The prawns are pink and curled into a C.", "why": "Prawns curled into an O are overcooked and tough; take off straight away."},
+    {"t": "Take off the heat, add the lemon juice ({Q lemon}) and coriander and taste: it should be sour, hot and salty all at once.", "why": "Lemon goes in off the heat — boiling makes it bitter."},
+    {"t": "Serve the rice separately — add it to the soup a spoonful at a time."}
+   ],
+   "fix": "Too hot — more coconut milk. Not sour enough — more lemon. Bland — a pinch of salt or fish sauce.",
+   "swap": "Prawns — chicken (simmer 8 minutes). Lemon — lime. Leave out the coconut milk for a clear tom yum."
+  },
+  "de": {
+   "prep": [
+    ["shrimp", "TK-Garnelen 10 Minuten in kaltem Wasser auftauen und trocken tupfen"],
+    ["mushrooms", "vierteln"],
+    ["cherry", "halbieren"],
+    ["ginger", "in dünne Scheiben schneiden"],
+    ["chili", "längs aufschneiden; für weniger Schärfe entkernen"],
+    ["cilantro", "grob zupfen"],
+    ["lemon", "auspressen"],
+    ["rice", "waschen"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 60}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, die Suppe zubereiten."},
+    {"t": "Das Wasser ({ML 350}) mit Brühwürfel, Ingwer und Chili ({Q chili}) aufkochen und 3 Minuten kochen lassen.", "fire": "mid", "why": "Ingwer und Chili geben der Brühe Aroma und Schärfe."},
+    {"t": "Pilze ({Q mushrooms}) und Kirschtomaten ({Q cherry}) dazugeben. {BOIL 5}", "fire": "mid"},
+    {"t": "Garnelen ({Q shrimp}) dazugeben und Kokosmilch ({Q coconutmilk}) angießen. {BOIL 3}", "fire": "low", "ok": "Die Garnelen sind rosa und zu einem C gebogen.", "why": "Zu einem O gebogene Garnelen sind übergart und zäh; sofort vom Herd."},
+    {"t": "Vom Herd nehmen, Zitronensaft ({Q lemon}) und Koriander dazugeben und abschmecken: sauer, scharf und salzig zugleich.", "why": "Zitrone kommt neben dem Herd dazu — beim Kochen wird sie bitter."},
+    {"t": "Den Reis separat servieren — er wird löffelweise in die Suppe gegeben."}
+   ],
+   "fix": "Zu scharf — mehr Kokosmilch. Zu wenig Säure — mehr Zitrone. Fad — eine Prise Salz oder Fischsoße.",
+   "swap": "Garnelen — Hähnchen (8 Minuten köcheln). Zitrone — Limette. Ohne Kokosmilch wird es eine klare Tom Yum."
+  }
+ },
+ "meatball-soup": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти, нарежь кубиками 1,5 см"],
+    ["carrot", "натри на крупной тёрке"],
+    ["onion", "нарежь очень мелко"],
+    ["dill", "мелко порежь"],
+    ["chickenmince", "посоли, поперчи и вымешай 1 минуту"]
+   ],
+   "steps": [
+    {"t": "Доведи до кипения воду ({ML 400}), посоли.", "fire": "high"},
+    {"t": "Положи картофель ({Q potato}). {BOIL 8}", "fire": "mid", "par": "Пока варится картофель — скатай фрикадельки."},
+    {"t": "Мокрыми руками скатай из фарша ({Q chickenmince}) шарики размером с вишню.", "why": "Мокрые руки — шарики гладкие и не липнут."},
+    {"t": "Добавь в суп морковь ({Q carrot}) и лук, затем по одной опусти фрикадельки. {BOIL 10}", "fire": "low", "sub": ["Сними пену, если появится."], "ok": "Фрикадельки всплыли и внутри белые, картофель мягкий.", "why": "Кипение должно быть тихим — от бурного фрикадельки разваливаются."},
+    {"t": "Добавь лавровый лист, попробуй и досоли, посыпь укропом. Дай постоять 5 минут."}
+   ],
+   "fix": "Фрикадельки разваливаются — добавь в фарш ложку манки или хлопьев. Бульон мутный — меньше огонь.",
+   "swap": "Курица — индейкой или говядиной (говяжьи варить 15 минут). Картофель — вермишелью (за 5 минут до конца)."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel and cut into 1.5 cm cubes"],
+    ["carrot", "grate coarsely"],
+    ["onion", "chop very finely"],
+    ["dill", "chop finely"],
+    ["chickenmince", "season with salt and pepper and knead for 1 minute"]
+   ],
+   "steps": [
+    {"t": "Bring the water ({ML 400}) to the boil and salt it.", "fire": "high"},
+    {"t": "Add the potatoes ({Q potato}). {BOIL 8}", "fire": "mid", "par": "While the potatoes cook, roll the meatballs."},
+    {"t": "With wet hands roll the mince ({Q chickenmince}) into cherry-sized balls.", "why": "Wet hands — smooth balls that don’t stick."},
+    {"t": "Add the carrot ({Q carrot}) and onion to the soup, then drop in the meatballs one by one. {BOIL 10}", "fire": "low", "sub": ["Skim off any foam."], "ok": "The meatballs have floated up and are white inside; the potatoes are soft.", "why": "Keep it at a gentle simmer — a hard boil breaks the meatballs."},
+    {"t": "Add the bay leaf, taste and adjust the salt, sprinkle with dill. Leave for 5 minutes."}
+   ],
+   "fix": "Meatballs falling apart — add a spoonful of semolina or oats to the mince. Cloudy broth — lower the heat.",
+   "swap": "Chicken — turkey or beef (beef 15 minutes). Potatoes — vermicelli (5 minutes before the end)."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen und in 1,5 cm große Würfel schneiden"],
+    ["carrot", "grob reiben"],
+    ["onion", "sehr fein hacken"],
+    ["dill", "fein hacken"],
+    ["chickenmince", "salzen, pfeffern und 1 Minute kneten"]
+   ],
+   "steps": [
+    {"t": "Das Wasser ({ML 400}) aufkochen und salzen.", "fire": "high"},
+    {"t": "Kartoffeln ({Q potato}) hineingeben. {BOIL 8}", "fire": "mid", "par": "Während die Kartoffeln kochen, die Klößchen formen."},
+    {"t": "Mit nassen Händen aus dem Hack ({Q chickenmince}) kirschgroße Bällchen rollen.", "why": "Nasse Hände — glatte Bällchen, die nicht kleben."},
+    {"t": "Karotte ({Q carrot}) und Zwiebel in die Suppe geben, dann die Bällchen einzeln hineingleiten lassen. {BOIL 10}", "fire": "low", "sub": ["Eventuellen Schaum abschöpfen."], "ok": "Die Bällchen sind aufgeschwommen und innen weiß, die Kartoffeln weich.", "why": "Nur leise köcheln lassen — sprudelndes Kochen zerreißt die Bällchen."},
+    {"t": "Lorbeerblatt dazugeben, abschmecken, salzen und mit Dill bestreuen. 5 Minuten ziehen lassen."}
+   ],
+   "fix": "Bällchen zerfallen — einen Löffel Grieß oder Haferflocken ins Hack. Trübe Brühe — weniger Hitze.",
+   "swap": "Hähnchen — Pute oder Rind (Rind 15 Minuten). Kartoffeln — Fadennudeln (5 Minuten vor Ende)."
+  }
+ },
+ "broccoli-soup": {
+  "ru": {
+   "prep": [
+    ["broccoli", "разбери на соцветия, стебель очисти и нарежь — он тоже пойдёт в суп"],
+    ["potato", "очисти, нарежь кубиками"],
+    ["onion", "нарежь"],
+    ["cheese", "натри"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в кастрюле, обжарь лук. {FRY 3}", "fire": "mid", "ok": "Лук мягкий, но не коричневый."},
+    {"t": "Добавь брокколи ({Q broccoli}) и картофель ({Q potato}), залей горячей водой, чтобы только покрыть, посоли. {BOIL 15}", "fire": "mid", "ok": "Картофель разминается ложкой, брокколи мягкая, но ещё зелёная.", "why": "Не переваривай: брокколи потеряет цвет и даст капустный запах."},
+    {"t": "{PUREE}", "ok": "Суп гладкий и ярко-зелёный."},
+    {"t": "Влей сливки ({Q cream}), вмешай сыр ({Q cheese}) на слабом огне до растворения. Посоли и поперчи.", "fire": "low"},
+    {"t": "Подсуши семечки ({Q seeds}) на сухой сковороде и посыпь суп при подаче."}
+   ],
+   "swap": "Сливки — молоком или плавленым сыром. Брокколи — цветной капустой. Семечки — гренками."
+  },
+  "en": {
+   "prep": [
+    ["broccoli", "break into florets; peel and chop the stalk — it goes in too"],
+    ["potato", "peel and dice"],
+    ["onion", "chop"],
+    ["cheese", "grate"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a pot and fry the onion. {FRY 3}", "fire": "mid", "ok": "The onion is soft but not brown."},
+    {"t": "Add the broccoli ({Q broccoli}) and potato ({Q potato}), add hot water just to cover and salt. {BOIL 15}", "fire": "mid", "ok": "The potato mashes with a spoon; the broccoli is soft but still green.", "why": "Don’t overcook: broccoli loses its colour and smells of cabbage."},
+    {"t": "{PUREE}", "ok": "The soup is smooth and bright green."},
+    {"t": "Pour in the cream ({Q cream}) and stir in the cheese ({Q cheese}) over low heat until melted. Season.", "fire": "low"},
+    {"t": "Toast the seeds ({Q seeds}) in a dry pan and sprinkle over the soup to serve."}
+   ],
+   "swap": "Cream — milk or processed cheese. Broccoli — cauliflower. Seeds — croutons."
+  },
+  "de": {
+   "prep": [
+    ["broccoli", "in Röschen teilen; den Strunk schälen und schneiden — er kommt auch hinein"],
+    ["potato", "schälen und würfeln"],
+    ["onion", "schneiden"],
+    ["cheese", "reiben"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und die Zwiebel anbraten. {FRY 3}", "fire": "mid", "ok": "Die Zwiebel ist weich, aber nicht braun."},
+    {"t": "Brokkoli ({Q broccoli}) und Kartoffel ({Q potato}) dazugeben, so viel heißes Wasser angießen, dass alles bedeckt ist, und salzen. {BOIL 15}", "fire": "mid", "ok": "Die Kartoffel lässt sich zerdrücken, der Brokkoli ist weich, aber noch grün.", "why": "Nicht zu lange kochen: Brokkoli verliert die Farbe und riecht nach Kohl."},
+    {"t": "{PUREE}", "ok": "Die Suppe ist glatt und leuchtend grün."},
+    {"t": "Sahne ({Q cream}) angießen und den Käse ({Q cheese}) bei schwacher Hitze schmelzen lassen. Salzen und pfeffern.", "fire": "low"},
+    {"t": "Kerne ({Q seeds}) in einer trockenen Pfanne rösten und beim Servieren darüberstreuen."}
+   ],
+   "swap": "Sahne — Milch oder Schmelzkäse. Brokkoli — Blumenkohl. Kerne — Croûtons."
+  }
+ },
+ "cod-tomato": {
+  "ru": {
+   "prep": [
+    ["whitefish", "если замороженная — разморозь в холодильнике, обсуши, нарежь кусками 4 см"],
+    ["onion", "нарежь мелко"],
+    ["garlic", "тонко нарежь"],
+    ["olives", "разрежь пополам"],
+    ["parsley", "мелко порежь"],
+    ["rice", "промой"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — готовь соус и рыбу."},
+    {"t": "Разогрей масло ({Q oil}) в сковороде с бортами, обжарь лук и чеснок. {FRY 3}", "fire": "mid", "ok": "Лук мягкий, чеснок пахнет и не потемнел."},
+    {"t": "Добавь томаты ({Q tomatoescan}) и оливки ({Q olives}), посоли и поперчи. {STEW 8}", "fire": "low", "ok": "Соус загустел."},
+    {"t": "Посоли рыбу ({Q whitefish}), утопи куски в соусе и накрой. {STEW 10}", "fire": "low", "ok": "Рыба белая и непрозрачная, легко расслаивается вилкой.", "why": "Не мешай — рыба развалится; если надо, полей сверху соусом ложкой."},
+    {"t": "Посыпь петрушкой. Подавай с рисом, полив соусом."}
+   ],
+   "fix": "Рыба развалилась — слишком тонкие куски или помешивали. Соус кислый — щепотка сахара.",
+   "swap": "Треска — минтаем, хеком или лососем. Оливки — каперсами. Рис — кускусом или хлебом."
+  },
+  "en": {
+   "prep": [
+    ["whitefish", "if frozen, thaw in the fridge, pat dry and cut into 4 cm pieces"],
+    ["onion", "chop finely"],
+    ["garlic", "slice thinly"],
+    ["olives", "halve"],
+    ["parsley", "chop finely"],
+    ["rice", "rinse"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the sauce and fish."},
+    {"t": "Heat the oil ({Q oil}) in a deep frying pan and fry the onion and garlic. {FRY 3}", "fire": "mid", "ok": "The onion is soft and the garlic fragrant but not brown."},
+    {"t": "Add the tomatoes ({Q tomatoescan}) and olives ({Q olives}) and season. {STEW 8}", "fire": "low", "ok": "The sauce has thickened."},
+    {"t": "Salt the fish ({Q whitefish}), nestle the pieces into the sauce and cover. {STEW 10}", "fire": "low", "ok": "The fish is white, opaque and flakes easily with a fork.", "why": "Don’t stir — the fish breaks up; spoon sauce over the top if needed."},
+    {"t": "Sprinkle with parsley. Serve with the rice and spoon over the sauce."}
+   ],
+   "fix": "Fish broke up — pieces too thin or stirred. Sauce too acidic — a pinch of sugar.",
+   "swap": "Cod — pollock, hake or salmon. Olives — capers. Rice — couscous or bread."
+  },
+  "de": {
+   "prep": [
+    ["whitefish", "TK-Fisch im Kühlschrank auftauen, trocken tupfen und in 4 cm große Stücke schneiden"],
+    ["onion", "fein hacken"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["olives", "halbieren"],
+    ["parsley", "fein hacken"],
+    ["rice", "waschen"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, Soße und Fisch zubereiten."},
+    {"t": "Das Öl ({Q oil}) in einer tiefen Pfanne erhitzen und Zwiebel und Knoblauch anbraten. {FRY 3}", "fire": "mid", "ok": "Die Zwiebel ist weich, der Knoblauch duftet und ist nicht braun."},
+    {"t": "Tomaten ({Q tomatoescan}) und Oliven ({Q olives}) dazugeben, salzen und pfeffern. {STEW 8}", "fire": "low", "ok": "Die Soße ist eingedickt."},
+    {"t": "Den Fisch ({Q whitefish}) salzen, die Stücke in die Soße legen und zudecken. {STEW 10}", "fire": "low", "ok": "Der Fisch ist weiß, nicht mehr glasig und zerfällt leicht mit der Gabel.", "why": "Nicht rühren — der Fisch zerfällt; bei Bedarf mit dem Löffel Soße darübergießen."},
+    {"t": "Mit Petersilie bestreuen. Mit Reis servieren und mit Soße übergießen."}
+   ],
+   "fix": "Fisch zerfallen — Stücke zu dünn oder umgerührt. Soße zu sauer — eine Prise Zucker.",
+   "swap": "Kabeljau — Seelachs, Seehecht oder Lachs. Oliven — Kapern. Reis — Couscous oder Brot."
+  }
+ },
+ "fish-cakes": {
+  "ru": {
+   "prep": [
+    ["whitefish", "разморозь, обсуши, удали кости, нарежь кусками"],
+    ["onion", "нарежь крупно"],
+    ["dill", "мелко порежь"],
+    ["potato", "очисти, нарежь на 4 части"],
+    ["cucumber", "нарежь кружками"]
+   ],
+   "steps": [
+    {"t": "Сложи рыбу ({Q whitefish}) и лук в чашу. {BLEND}", "ok": "Однородный фарш без крупных кусков.", "why": "Если фарш жидкий — отожми его через сито, иначе котлеты расплывутся."},
+    {"t": "Добавь яйцо ({Q egg}), хлопья ({Q oats}), соль, перец и укроп, перемешай и дай постоять 10 минут.", "why": "Хлопья впитают влагу — котлеты будут держать форму.", "par": "Пока фарш стоит — поставь вариться картофель."},
+    {"t": "Залей картофель ({Q potato}) горячей водой, посоли. {BOIL 20}", "ok": "Нож входит без сопротивления."},
+    {"t": "Мокрыми руками сформуй котлеты толщиной 2 см и выложи с промежутками. {AIR 190 14}", "sub": ["На середине аккуратно переверни лопаткой."], "ok": "Золотистые с двух сторон, упругие."},
+    {"t": "Слей воду с картофеля, разомни с горячим молоком ({Q milk})."},
+    {"t": "Подавай котлеты с пюре и огурцом ({Q cucumber})."}
+   ],
+   "fix": "Котлеты расплываются — добавь ещё ложку хлопьев и охлади фарш 15 минут. Сухие — в следующий раз на 2 минуты меньше.",
+   "swap": "Треска — минтаем или лососем. Хлопья — сухарями. Пюре — рисом."
+  },
+  "en": {
+   "prep": [
+    ["whitefish", "thaw, pat dry, remove any bones and cut into pieces"],
+    ["onion", "chop roughly"],
+    ["dill", "chop finely"],
+    ["potato", "peel and quarter"],
+    ["cucumber", "slice into rounds"]
+   ],
+   "steps": [
+    {"t": "Put the fish ({Q whitefish}) and onion in the jug. {BLEND}", "ok": "An even mince with no large pieces.", "why": "If the mince is wet, squeeze it through a sieve or the cakes will spread."},
+    {"t": "Add the egg ({Q egg}), oats ({Q oats}), salt, pepper and dill, mix and leave for 10 minutes.", "why": "The oats absorb moisture so the cakes hold their shape.", "par": "While it rests, put the potatoes on."},
+    {"t": "Cover the potatoes ({Q potato}) with hot water and salt. {BOIL 20}", "ok": "A knife goes in without resistance."},
+    {"t": "With wet hands shape cakes 2 cm thick and lay them out with gaps. {AIR 190 14}", "sub": ["Halfway through, turn carefully with a spatula."], "ok": "Golden on both sides and springy."},
+    {"t": "Drain the potatoes and mash with the hot milk ({Q milk})."},
+    {"t": "Serve the fish cakes with the mash and cucumber ({Q cucumber})."}
+   ],
+   "fix": "Cakes spreading — add another spoonful of oats and chill the mixture for 15 minutes. Dry — 2 minutes less next time.",
+   "swap": "Cod — pollock or salmon. Oats — breadcrumbs. Mash — rice."
+  },
+  "de": {
+   "prep": [
+    ["whitefish", "auftauen, trocken tupfen, Gräten entfernen und in Stücke schneiden"],
+    ["onion", "grob schneiden"],
+    ["dill", "fein hacken"],
+    ["potato", "schälen und vierteln"],
+    ["cucumber", "in Scheiben schneiden"]
+   ],
+   "steps": [
+    {"t": "Fisch ({Q whitefish}) und Zwiebel in den Becher geben. {BLEND}", "ok": "Eine gleichmäßige Masse ohne große Stücke.", "why": "Ist die Masse nass, durch ein Sieb ausdrücken, sonst laufen die Frikadellen auseinander."},
+    {"t": "Ei ({Q egg}), Haferflocken ({Q oats}), Salz, Pfeffer und Dill dazugeben, mischen und 10 Minuten stehen lassen.", "why": "Die Flocken nehmen Feuchtigkeit auf — die Frikadellen halten die Form.", "par": "Während die Masse ruht, die Kartoffeln aufsetzen."},
+    {"t": "Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}", "ok": "Ein Messer gleitet ohne Widerstand hinein."},
+    {"t": "Mit nassen Händen 2 cm dicke Frikadellen formen und mit Abstand auslegen. {AIR 190 14}", "sub": ["Nach der Hälfte vorsichtig mit dem Pfannenwender wenden."], "ok": "Beidseitig goldbraun und elastisch."},
+    {"t": "Kartoffeln abgießen und mit heißer Milch ({Q milk}) stampfen."},
+    {"t": "Die Fischfrikadellen mit Püree und Gurke ({Q cucumber}) servieren."}
+   ],
+   "fix": "Frikadellen laufen auseinander — noch einen Löffel Flocken dazu und die Masse 15 Minuten kühlen. Trocken — nächstes Mal 2 Minuten kürzer.",
+   "swap": "Kabeljau — Seelachs oder Lachs. Haferflocken — Paniermehl. Püree — Reis."
+  }
+ }
+}
