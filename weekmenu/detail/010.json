@@ -1,0 +1,285 @@
+{
+ "chakhokhbili": {
+  "ru": {
+   "prep": [
+    ["chickenthigh", "обсуши; крупные бёдра разрежь пополам"],
+    ["onion", "нарежь полукольцами"],
+    ["bellpepper", "удали семена, нарежь полосками"],
+    ["tomato", "разрежь пополам и натри срезом на крупной тёрке — кожица останется в руке, её выброси"],
+    ["garlic", "мелко порежь"],
+    ["cilantro", "мелко порежь вместе с тонкими стеблями"],
+    ["rice", "промой"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сотейнике, выложи бёдра ({Q chickenthigh}) кожей вниз. {FRY 8}", "fire": "midhigh", "sub": ["Переверни, когда кусочки сами отходят от дна."], "ok": "Золотистая корочка с обеих сторон."},
+    {"t": "Добавь лук и перец ({Q bellpepper}), готовь ещё 5 минут, помешивая.", "fire": "mid", "ok": "Лук мягкий и золотистый."},
+    {"t": "Влей тёртые помидоры ({Q tomato}), посоли и поперчи, доведи до кипения и накрой. {STEW 25}", "fire": "low", "ok": "Мясо легко отходит от кости, соус густой.", "why": "Если соус жидкий — последние 5 минут туши без крышки.", "par": "Пока тушится — отвари рис."},
+    {"t": "Залей рис ({Q rice}) водой ({ML 80}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min"},
+    {"t": "В конце добавь чеснок и кинзу, перемешай, выключи и дай постоять 5 минут под крышкой.", "why": "Зелень и чеснок кладут в самом конце — так сохраняется их свежий аромат."},
+    {"t": "Подавай чахохбили с рисом, полив соусом."}
+   ],
+   "fix": "Кисло — щепотка сахара. Помидоры несочные — добавь 3–4 ложки томатов из банки или воды.",
+   "swap": "Рис — хлебом или лавашем. Кинза — петрушкой с базиликом. Свежие помидоры — томатами в собственном соку."
+  },
+  "en": {
+   "prep": [
+    ["chickenthigh", "pat dry; halve large thighs"],
+    ["onion", "slice into half-rings"],
+    ["bellpepper", "remove the seeds and cut into strips"],
+    ["tomato", "halve and grate the cut side on a coarse grater — the skin stays in your hand; discard it"],
+    ["garlic", "chop finely"],
+    ["cilantro", "chop finely with the thin stalks"],
+    ["rice", "rinse"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a deep pan and add the thighs ({Q chickenthigh}) skin side down. {FRY 8}", "fire": "midhigh", "sub": ["Turn them when they release from the pan on their own."], "ok": "Golden crust on both sides."},
+    {"t": "Add the onion and pepper ({Q bellpepper}) and cook for another 5 minutes, stirring.", "fire": "mid", "ok": "The onion is soft and golden."},
+    {"t": "Pour in the grated tomatoes ({Q tomato}), season, bring to the boil and cover. {STEW 25}", "fire": "low", "ok": "The meat comes away from the bone easily and the sauce is thick.", "why": "If the sauce is thin, simmer uncovered for the last 5 minutes.", "par": "While it simmers, cook the rice."},
+    {"t": "Cover the rice ({Q rice}) with water ({ML 80}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min"},
+    {"t": "At the end add the garlic and coriander, stir, switch off and leave covered for 5 minutes.", "why": "Herbs and garlic go in last so they keep their fresh aroma."},
+    {"t": "Serve the chakhokhbili with the rice and spoon over the sauce."}
+   ],
+   "fix": "Too sour — a pinch of sugar. Tomatoes not juicy — add 3–4 spoonfuls of canned tomatoes or water.",
+   "swap": "Rice — bread or flatbread. Coriander — parsley with basil. Fresh tomatoes — canned tomatoes."
+  },
+  "de": {
+   "prep": [
+    ["chickenthigh", "trocken tupfen; große Schenkel halbieren"],
+    ["onion", "in Halbringe schneiden"],
+    ["bellpepper", "entkernen und in Streifen schneiden"],
+    ["tomato", "halbieren und mit der Schnittfläche auf der groben Reibe reiben — die Haut bleibt in der Hand, wegwerfen"],
+    ["garlic", "fein hacken"],
+    ["cilantro", "samt dünnen Stielen fein hacken"],
+    ["rice", "waschen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einer tiefen Pfanne erhitzen und die Schenkel ({Q chickenthigh}) mit der Hautseite nach unten hineinlegen. {FRY 8}", "fire": "midhigh", "sub": ["Wenden, wenn sie sich von selbst vom Boden lösen."], "ok": "Beidseitig goldbraune Kruste."},
+    {"t": "Zwiebel und Paprika ({Q bellpepper}) dazugeben und weitere 5 Minuten unter Rühren garen.", "fire": "mid", "ok": "Die Zwiebel ist weich und goldbraun."},
+    {"t": "Die geriebenen Tomaten ({Q tomato}) dazugießen, salzen, pfeffern, aufkochen und zudecken. {STEW 25}", "fire": "low", "ok": "Das Fleisch löst sich leicht vom Knochen, die Soße ist dick.", "why": "Ist die Soße dünn, die letzten 5 Minuten ohne Deckel schmoren.", "par": "Während es schmort, den Reis kochen."},
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 80}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min"},
+    {"t": "Zum Schluss Knoblauch und Koriander unterrühren, ausschalten und 5 Minuten zugedeckt ziehen lassen.", "why": "Kräuter und Knoblauch kommen zuletzt hinein — so bleibt ihr frisches Aroma."},
+    {"t": "Das Tschachochbili mit dem Reis servieren und mit Soße übergießen."}
+   ],
+   "fix": "Zu sauer — eine Prise Zucker. Tomaten nicht saftig — 3–4 Löffel Dosentomaten oder Wasser dazu.",
+   "swap": "Reis — Brot oder Fladenbrot. Koriander — Petersilie mit Basilikum. Frische Tomaten — Dosentomaten."
+  }
+ },
+ "shawarma": {
+  "ru": {
+   "prep": [
+    ["chicken", "нарежь полосками 1 см"],
+    ["cabbage", "тонко нашинкуй"],
+    ["cucumber", "нарежь брусочками"],
+    ["tomato", "нарежь полукружьями и промокни"],
+    ["garlic", "раздави"]
+   ],
+   "steps": [
+    {"t": "Смешай курицу ({Q chicken}) с паприкой, зирой, солью и маслом ({Q oil}). Оставь, пока режешь овощи.", "why": "Даже 10 минут маринада делают вкус заметно ярче."},
+    {"t": "Посоли капусту ({Q cabbage}) и помни руками 1 минуту.", "ok": "Капуста стала мягче и дала немного сока.", "why": "Так она не хрустит «сырым» и лучше держится в ролле."},
+    {"t": "Соус: смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли."},
+    {"t": "Приготовь курицу на гриле или сковороде. {GRILL 10}", "fire": "high", "ok": "Края подпалились, внутри не розовое."},
+    {"t": "Положи тортилью ({Q tortilla}), на нижнюю треть — соус, капусту, курицу, огурец ({Q cucumber}) и помидор ({Q tomato}). Подогни бока и плотно сверни от себя.", "why": "Не перекладывай начинку — иначе ролл порвётся."},
+    {"t": "Положи швом вниз и подрумянь с двух сторон. {GRILL 3}", "ok": "Тортилья хрустит и не раскрывается."}
+   ],
+   "fix": "Тортилья рвётся — подогрей её 10 секунд перед сборкой. Течёт соус — меньше соуса и обсуши помидор.",
+   "swap": "Тортилья — лавашем. Курица — говядиной или фалафелем. Йогурт — хумусом."
+  },
+  "en": {
+   "prep": [
+    ["chicken", "cut into 1 cm strips"],
+    ["cabbage", "shred finely"],
+    ["cucumber", "cut into sticks"],
+    ["tomato", "cut into half-moons and pat dry"],
+    ["garlic", "crush"]
+   ],
+   "steps": [
+    {"t": "Mix the chicken ({Q chicken}) with paprika, cumin, salt and the oil ({Q oil}). Leave while you cut the vegetables.", "why": "Even 10 minutes of marinating makes the flavour noticeably brighter."},
+    {"t": "Salt the cabbage ({Q cabbage}) and scrunch it with your hands for 1 minute.", "ok": "The cabbage has softened and released a little juice.", "why": "This way it doesn’t crunch like raw cabbage and holds better in the wrap."},
+    {"t": "Sauce: mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt."},
+    {"t": "Cook the chicken on a grill or in a pan. {GRILL 10}", "fire": "high", "ok": "Charred at the edges, no pink inside."},
+    {"t": "Lay out the tortilla ({Q tortilla}); on the lower third put the sauce, cabbage, chicken, cucumber ({Q cucumber}) and tomato ({Q tomato}). Fold in the sides and roll up tightly away from you.", "why": "Don’t overfill or the wrap tears."},
+    {"t": "Place seam side down and brown on both sides. {GRILL 3}", "ok": "The tortilla is crisp and doesn’t unroll."}
+   ],
+   "fix": "Tortilla tearing — warm it for 10 seconds before filling. Sauce leaking — use less sauce and dry the tomato.",
+   "swap": "Tortilla — lavash. Chicken — beef or falafel. Yogurt — hummus."
+  },
+  "de": {
+   "prep": [
+    ["chicken", "in 1 cm breite Streifen schneiden"],
+    ["cabbage", "fein hobeln"],
+    ["cucumber", "in Stifte schneiden"],
+    ["tomato", "in Halbmonde schneiden und trocken tupfen"],
+    ["garlic", "andrücken"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) mit Paprikapulver, Kreuzkümmel, Salz und dem Öl ({Q oil}) mischen. Ziehen lassen, während du das Gemüse schneidest.", "why": "Schon 10 Minuten Marinade machen den Geschmack deutlich kräftiger."},
+    {"t": "Den Kohl ({Q cabbage}) salzen und 1 Minute mit den Händen kneten.", "ok": "Der Kohl ist weicher geworden und hat etwas Saft abgegeben.", "why": "So knackt er nicht roh und hält besser im Wrap."},
+    {"t": "Soße: Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren."},
+    {"t": "Das Hähnchen auf dem Grill oder in der Pfanne garen. {GRILL 10}", "fire": "high", "ok": "Ränder angeröstet, innen nicht mehr rosa."},
+    {"t": "Die Tortilla ({Q tortilla}) auslegen, aufs untere Drittel Soße, Kohl, Hähnchen, Gurke ({Q cucumber}) und Tomate ({Q tomato}) geben. Seiten einschlagen und fest von sich weg aufrollen.", "why": "Nicht überfüllen, sonst reißt der Wrap."},
+    {"t": "Mit der Naht nach unten legen und beidseitig bräunen. {GRILL 3}", "ok": "Die Tortilla ist knusprig und geht nicht auf."}
+   ],
+   "fix": "Tortilla reißt — vor dem Füllen 10 Sekunden erwärmen. Soße läuft aus — weniger Soße und die Tomate trocknen.",
+   "swap": "Tortilla — Lavash. Hähnchen — Rind oder Falafel. Joghurt — Hummus."
+  }
+ },
+ "chicken-wrap": {
+  "ru": {
+   "prep": [
+    ["lettuce", "промой и обсуши"],
+    ["tomato", "нарежь тонко и промокни"],
+    ["cucumber", "нарежь тонкими брусочками"],
+    ["garlic", "натри"]
+   ],
+   "steps": [
+    {"t": "Посыпь курицу ({Q chicken}) паприкой и солью. {GRILL 10}", "fire": "midhigh", "sub": ["Дай полежать 3 минуты, затем нарежь полосками."], "ok": "Сок прозрачный, внутри белое."},
+    {"t": "Соус: смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли."},
+    {"t": "Намажь тортилью ({Q tortilla}) соусом, оставив 2 см у краёв. Выложи полосой салат ({Q lettuce}), курицу, помидор ({Q tomato}) и огурец ({Q cucumber}).", "why": "Салат снизу защищает тортилью от сока."},
+    {"t": "Подогни нижний край и бока, плотно сверни. Разрежь наискосок.", "why": "Если берёшь с собой — заверни в пергамент: продержится до 4 часов в холодильнике."}
+   ],
+   "swap": "Курица — запечённой индейкой или тунцом. Йогурт — хумусом. Тортилья — лавашем."
+  },
+  "en": {
+   "prep": [
+    ["lettuce", "rinse and dry"],
+    ["tomato", "slice thinly and pat dry"],
+    ["cucumber", "cut into thin sticks"],
+    ["garlic", "grate"]
+   ],
+   "steps": [
+    {"t": "Sprinkle the chicken ({Q chicken}) with paprika and salt. {GRILL 10}", "fire": "midhigh", "sub": ["Rest for 3 minutes, then cut into strips."], "ok": "Clear juices, white inside."},
+    {"t": "Sauce: mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt."},
+    {"t": "Spread the tortilla ({Q tortilla}) with sauce, leaving 2 cm at the edges. Lay the lettuce ({Q lettuce}), chicken, tomato ({Q tomato}) and cucumber ({Q cucumber}) in a strip.", "why": "Lettuce underneath protects the tortilla from the juices."},
+    {"t": "Fold up the bottom edge and the sides and roll tightly. Cut diagonally.", "why": "To take with you, wrap in baking paper: it keeps up to 4 hours in the fridge."}
+   ],
+   "swap": "Chicken — roast turkey or tuna. Yogurt — hummus. Tortilla — lavash."
+  },
+  "de": {
+   "prep": [
+    ["lettuce", "waschen und trocknen"],
+    ["tomato", "dünn schneiden und trocken tupfen"],
+    ["cucumber", "in dünne Stifte schneiden"],
+    ["garlic", "reiben"]
+   ],
+   "steps": [
+    {"t": "Hähnchen ({Q chicken}) mit Paprikapulver und Salz bestreuen. {GRILL 10}", "fire": "midhigh", "sub": ["3 Minuten ruhen lassen, dann in Streifen schneiden."], "ok": "Klarer Saft, innen weiß."},
+    {"t": "Soße: Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren."},
+    {"t": "Die Tortilla ({Q tortilla}) mit Soße bestreichen, dabei 2 cm Rand lassen. Salat ({Q lettuce}), Hähnchen, Tomate ({Q tomato}) und Gurke ({Q cucumber}) als Streifen darauflegen.", "why": "Der Salat unten schützt die Tortilla vor dem Saft."},
+    {"t": "Unteren Rand und Seiten einschlagen und fest aufrollen. Schräg halbieren.", "why": "Zum Mitnehmen in Backpapier wickeln: hält bis zu 4 Stunden im Kühlschrank."}
+   ],
+   "swap": "Hähnchen — gebratene Pute oder Thunfisch. Joghurt — Hummus. Tortilla — Lavash."
+  }
+ },
+ "turkey-bolognese": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["carrot", "натри на мелкой тёрке"],
+    ["garlic", "мелко порежь"],
+    ["parmesan", "натри"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь лук и морковь ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие и сладко пахнут, но не подгорели."},
+    {"t": "Прибавь огонь, добавь фарш ({Q turkeymince}) и разбивай комочки лопаткой. {FRY 6}", "fire": "high", "ok": "Фарш рассыпчатый, вся розовость ушла, жидкость выпарилась.", "why": "Пока фарш пускает сок — не накрывай, пусть выпарится, тогда соус будет мясным, а не водянистым."},
+    {"t": "Влей томаты ({Q tomatoescan}), раздави их ложкой, добавь чеснок, травы, соль и перец. Доведи до кипения и накрой, оставив щель. {STEW 20}", "fire": "low", "ok": "Соус густой, ложка оставляет дорожку на дне.", "par": "За 10 минут до готовности соуса поставь воду для пасты."},
+    {"t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "sub": ["Оставь полстакана воды от пасты."], "ok": "Аль денте — мягкая, но с упругой серединкой."},
+    {"t": "Смешай пасту с частью соуса и 2–3 ложками воды от пасты, сверху выложи остальной соус и посыпь пармезаном ({Q parmesan})."}
+   ],
+   "fix": "Соус кислый — щепотка сахара или чайная ложка сливочного масла. Жидкий — ещё 5–10 минут без крышки.",
+   "swap": "Индейка — говяжьим фаршем (+10 минут тушения). Паста — цельнозерновой или кабачковой лапшой."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["carrot", "grate finely"],
+    ["garlic", "chop finely"],
+    ["parmesan", "grate"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a deep pan and fry the onion and carrot ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft and smell sweet but haven’t burnt."},
+    {"t": "Turn up the heat, add the mince ({Q turkeymince}) and break up the lumps with a spatula. {FRY 6}", "fire": "high", "ok": "The mince is crumbly, no pink left and the liquid has evaporated.", "why": "While the mince releases juice, don’t cover — let it evaporate so the sauce tastes meaty, not watery."},
+    {"t": "Pour in the tomatoes ({Q tomatoescan}), crush them with a spoon, add the garlic, herbs, salt and pepper. Bring to the boil and cover, leaving a gap. {STEW 20}", "fire": "low", "ok": "The sauce is thick and a spoon leaves a trail on the bottom.", "par": "10 minutes before the sauce is ready, put the pasta water on."},
+    {"t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}", "sub": ["Save half a glass of the pasta water."], "ok": "Al dente — soft but with a firm centre."},
+    {"t": "Toss the pasta with some of the sauce and 2–3 spoonfuls of pasta water, top with the rest of the sauce and sprinkle with parmesan ({Q parmesan})."}
+   ],
+   "fix": "Sauce too acidic — a pinch of sugar or a teaspoon of butter. Too thin — another 5–10 minutes uncovered.",
+   "swap": "Turkey — beef mince (+10 minutes simmering). Pasta — wholewheat or courgette noodles."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["carrot", "fein reiben"],
+    ["garlic", "fein hacken"],
+    ["parmesan", "reiben"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einer tiefen Pfanne erhitzen und Zwiebel und Karotte ({Q carrot}) anbraten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich und duftet süß, ist aber nicht angebrannt."},
+    {"t": "Hitze erhöhen, das Hack ({Q turkeymince}) dazugeben und mit dem Pfannenwender zerteilen. {FRY 6}", "fire": "high", "ok": "Das Hack ist krümelig, nicht mehr rosa, die Flüssigkeit verdampft.", "why": "Solange das Hack Saft abgibt, nicht zudecken — er soll verdampfen, dann schmeckt die Soße fleischig statt wässrig."},
+    {"t": "Tomaten ({Q tomatoescan}) dazugießen, mit dem Löffel zerdrücken, Knoblauch, Kräuter, Salz und Pfeffer dazugeben. Aufkochen und mit einem Spalt zudecken. {STEW 20}", "fire": "low", "ok": "Die Soße ist dick, der Löffel hinterlässt eine Spur am Boden.", "par": "10 Minuten bevor die Soße fertig ist, das Nudelwasser aufsetzen."},
+    {"t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}", "sub": ["Ein halbes Glas Nudelwasser aufheben."], "ok": "Al dente — weich, aber mit festem Kern."},
+    {"t": "Die Nudeln mit einem Teil der Soße und 2–3 Löffeln Nudelwasser mischen, die restliche Soße darauf geben und mit Parmesan ({Q parmesan}) bestreuen."}
+   ],
+   "fix": "Soße zu sauer — eine Prise Zucker oder ein Teelöffel Butter. Zu dünn — noch 5–10 Minuten ohne Deckel.",
+   "swap": "Pute — Rinderhack (+10 Minuten schmoren). Nudeln — Vollkorn- oder Zucchininudeln."
+  }
+ },
+ "chili": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь кубиками"],
+    ["bellpepper", "удали семена, нарежь кубиками 1 см"],
+    ["chili", "удали семена (если не любишь остро) и мелко порежь; после — вымой руки"],
+    ["beans", "откинь на сито и промой"],
+    ["corn", "слей жидкость"],
+    ["rice", "промой"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь лук и перец ({Q bellpepper}). {FRY 5}", "fire": "mid", "ok": "Лук прозрачный, перец мягкий."},
+    {"t": "Добавь фарш ({Q beefmince}), зиру, паприку и чили, разбивая комочки. {FRY 6}", "fire": "high", "ok": "Фарш потемнел и рассыпался, специи пахнут."},
+    {"t": "Влей томаты ({Q tomatoescan}), добавь фасоль ({Q beans}) и кукурузу ({Q corn}), посоли. Доведи до кипения и накрой. {STEW 25}", "fire": "low", "sub": ["Помешивай раз в 5–7 минут, чтобы не пригорело ко дну."], "ok": "Густое рагу, фарш мягкий, вкус собрался.", "par": "Пока тушится — отвари рис."},
+    {"t": "Залей рис ({Q rice}) водой ({ML 70}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min"},
+    {"t": "Попробуй чили, при необходимости досоли. Подавай с рисом и ложкой йогурта ({Q yogurt}).", "why": "Йогурт гасит остроту — у кого острее, тому побольше."}
+   ],
+   "fix": "Слишком остро — больше йогурта и риса. Жидкое — 5 минут без крышки. Пресно — щепотка соли и сок лимона.",
+   "swap": "Говядина — индейкой или чечевицей (вегетарианский вариант, +10 минут). Рис — тортильей."
+  },
+  "en": {
+   "prep": [
+    ["onion", "dice"],
+    ["bellpepper", "remove the seeds and cut into 1 cm dice"],
+    ["chili", "remove the seeds (if you don’t like heat) and chop finely; wash your hands afterwards"],
+    ["beans", "tip into a sieve and rinse"],
+    ["corn", "drain"],
+    ["rice", "rinse"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a deep pan and fry the onion and pepper ({Q bellpepper}). {FRY 5}", "fire": "mid", "ok": "The onion is translucent and the pepper soft."},
+    {"t": "Add the mince ({Q beefmince}), cumin, paprika and chilli, breaking up the lumps. {FRY 6}", "fire": "high", "ok": "The mince has darkened and crumbled and the spices smell fragrant."},
+    {"t": "Pour in the tomatoes ({Q tomatoescan}), add the beans ({Q beans}) and corn ({Q corn}) and season with salt. Bring to the boil and cover. {STEW 25}", "fire": "low", "sub": ["Stir every 5–7 minutes so nothing catches on the bottom."], "ok": "A thick stew, tender mince and the flavours have come together.", "par": "While it simmers, cook the rice."},
+    {"t": "Cover the rice ({Q rice}) with water ({ML 70}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min"},
+    {"t": "Taste the chilli and add salt if needed. Serve with the rice and a spoonful of yogurt ({Q yogurt}).", "why": "Yogurt tames the heat — whoever finds it hotter gets more."}
+   ],
+   "fix": "Too hot — more yogurt and rice. Too runny — 5 minutes uncovered. Bland — a pinch of salt and a squeeze of lemon.",
+   "swap": "Beef — turkey or lentils (vegetarian, +10 minutes). Rice — tortilla."
+  },
+  "de": {
+   "prep": [
+    ["onion", "würfeln"],
+    ["bellpepper", "entkernen und in 1 cm große Würfel schneiden"],
+    ["chili", "entkernen (wenn du es nicht scharf magst) und fein hacken; danach die Hände waschen"],
+    ["beans", "in ein Sieb geben und abspülen"],
+    ["corn", "abtropfen lassen"],
+    ["rice", "waschen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einer tiefen Pfanne erhitzen und Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist glasig, die Paprika weich."},
+    {"t": "Hack ({Q beefmince}), Kreuzkümmel, Paprikapulver und Chili dazugeben und dabei zerteilen. {FRY 6}", "fire": "high", "ok": "Das Hack ist dunkler und krümelig, die Gewürze duften."},
+    {"t": "Tomaten ({Q tomatoescan}) angießen, Bohnen ({Q beans}) und Mais ({Q corn}) dazugeben und salzen. Aufkochen und zudecken. {STEW 25}", "fire": "low", "sub": ["Alle 5–7 Minuten umrühren, damit nichts am Boden ansetzt."], "ok": "Dicker Eintopf, zartes Hack, die Aromen haben sich verbunden.", "par": "Während es schmort, den Reis kochen."},
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 70}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min"},
+    {"t": "Das Chili abschmecken und bei Bedarf salzen. Mit Reis und einem Löffel Joghurt ({Q yogurt}) servieren.", "why": "Joghurt mildert die Schärfe — wer es schärfer findet, nimmt mehr."}
+   ],
+   "fix": "Zu scharf — mehr Joghurt und Reis. Zu flüssig — 5 Minuten ohne Deckel. Fad — eine Prise Salz und ein Spritzer Zitrone.",
+   "swap": "Rind — Pute oder Linsen (vegetarisch, +10 Minuten). Reis — Tortilla."
+  }
+ }
+}
