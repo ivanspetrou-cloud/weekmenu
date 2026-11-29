@@ -1,0 +1,347 @@
+{
+ "wb-keema": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["ginger", "натри"],
+    ["garlic", "натри"],
+    ["chili", "порежь"],
+    ["tomato", "нарежь мелко"],
+    ["rice", "промой до прозрачной воды"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 8}", "fire": "mid", "ok": "Лук золотисто-коричневый.", "why": "Хорошо обжаренный лук даёт киме сладость и цвет."},
+    {"t": "Добавь имбирь, чеснок, чили ({Q chili}) и фарш ({Q beefmince}), жарь, разбивая комочки. {FRY 6}", "fire": "midhigh", "ok": "Фарш рассыпчатый, без розового."},
+    {"t": "Вмешай помидор ({Q tomato}), гарам масалу, соль и йогурт ({Q yogurt}). {STEW 10}", "fire": "low", "ok": "Соус загустел и обволакивает фарш."},
+    {"t": "Добавь горошек ({Q peas}) и готовь ещё 5 минут.", "fire": "low"},
+    {"t": "Тем временем свари рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Подавай киму с рисом и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Говядина — бараниной или индейкой. Рис — лепёшками."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["ginger", "grate"],
+    ["garlic", "grate"],
+    ["chili", "chop"],
+    ["tomato", "chop finely"],
+    ["rice", "rinse until the water runs clear"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 8}", "fire": "mid", "ok": "The onion is golden brown.", "why": "Well-browned onion gives keema its sweetness and colour."},
+    {"t": "Add the ginger, garlic, chilli ({Q chili}) and mince ({Q beefmince}) and fry, breaking up lumps. {FRY 6}", "fire": "midhigh", "ok": "The mince is crumbly with no pink."},
+    {"t": "Stir in the tomato ({Q tomato}), garam masala, salt and yogurt ({Q yogurt}). {STEW 10}", "fire": "low", "ok": "The sauce has thickened and coats the mince."},
+    {"t": "Add the peas ({Q peas}) and cook 5 minutes more.", "fire": "low"},
+    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Serve the keema with the rice and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Beef — lamb or turkey. Rice — flatbreads."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["ginger", "reiben"],
+    ["garlic", "reiben"],
+    ["chili", "hacken"],
+    ["tomato", "fein hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun.", "why": "Gut gebräunte Zwiebel gibt Keema Süße und Farbe."},
+    {"t": "Ingwer, Knoblauch, Chili ({Q chili}) und Hack ({Q beefmince}) dazugeben und krümelig braten. {FRY 6}", "fire": "midhigh", "ok": "Das Hack ist krümelig, ohne Rosa."},
+    {"t": "Tomate ({Q tomato}), Garam Masala, Salz und Joghurt ({Q yogurt}) unterrühren. {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt und überzieht das Hack."},
+    {"t": "Erbsen ({Q peas}) dazugeben und weitere 5 Minuten garen.", "fire": "low"},
+    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
+    {"t": "Keema mit Reis und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Rind — Lamm oder Pute. Reis — Fladenbrot."
+  }
+ },
+ "wb-bigos": {
+  "ru": {
+   "prep": [
+    ["pork", "нарежь кубиками 2 см"],
+    ["onion", "нарежь"],
+    ["sauerkraut", "отожми; если очень кислая — промой"],
+    ["cabbage", "тонко нашинкуй"],
+    ["mushrooms", "нарежь"],
+    ["potato", "очисти"],
+    ["dill", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь свинину ({Q pork}) с луком ({Q onion}) на масле ({Q oil}) в кастрюле с толстым дном. {FRY 8}", "fire": "midhigh", "ok": "Мясо подрумянилось."},
+    {"t": "Добавь грибы ({Q mushrooms}), свежую ({Q cabbage}) и квашеную ({Q sauerkraut}) капусту.", "why": "Смесь свежей и квашеной капусты — суть бигоса: кислинка плюс сладость."},
+    {"t": "Вмешай томатную пасту ({Q tomatopaste}), лавровый лист, перец и воду ({ML 150}). {STEW 60}", "fire": "min", "sub": ["Под крышкой, помешивай каждые 15 минут.", "Если подсыхает — подлей немного воды."], "ok": "Капуста мягкая, тёмно-золотистая, мясо разваливается."},
+    {"t": "За 20 минут до конца отвари картофель ({Q potato}). {BOIL 20}", "fire": "mid"},
+    {"t": "Посоли по вкусу и подавай с картофелем и укропом ({Q dill}).", "par": "На следующий день бигос ещё вкуснее — его специально готовят заранее."}
+   ],
+   "swap": "Добавь копчёную колбасу или чернослив. Картофель — ржаным хлебом."
+  },
+  "en": {
+   "prep": [
+    ["pork", "cut into 2 cm cubes"],
+    ["onion", "chop"],
+    ["sauerkraut", "squeeze out; rinse if very sour"],
+    ["cabbage", "shred thinly"],
+    ["mushrooms", "chop"],
+    ["potato", "peel"],
+    ["dill", "chop"]
+   ],
+   "steps": [
+    {"t": "Brown the pork ({Q pork}) with the onion ({Q onion}) in the oil ({Q oil}) in a heavy pot. {FRY 8}", "fire": "midhigh", "ok": "The meat is browned."},
+    {"t": "Add the mushrooms ({Q mushrooms}) and the fresh ({Q cabbage}) and pickled ({Q sauerkraut}) cabbage.", "why": "Mixing fresh and pickled cabbage is the essence of bigos: sourness plus sweetness."},
+    {"t": "Stir in the tomato paste ({Q tomatopaste}), bay leaf, pepper and water ({ML 150}). {STEW 60}", "fire": "min", "sub": ["Covered, stirring every 15 minutes.", "Add a little water if it dries out."], "ok": "The cabbage is soft and dark golden and the meat falls apart."},
+    {"t": "20 minutes before the end, boil the potatoes ({Q potato}). {BOIL 20}", "fire": "mid"},
+    {"t": "Salt to taste and serve with the potatoes and dill ({Q dill}).", "par": "Even better the next day — it’s often made ahead on purpose."}
+   ],
+   "swap": "Add smoked sausage or prunes. Potatoes — rye bread."
+  },
+  "de": {
+   "prep": [
+    ["pork", "in 2 cm große Würfel schneiden"],
+    ["onion", "hacken"],
+    ["sauerkraut", "ausdrücken; sehr saures abspülen"],
+    ["cabbage", "fein hobeln"],
+    ["mushrooms", "hacken"],
+    ["potato", "schälen"],
+    ["dill", "hacken"]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) mit Zwiebel ({Q onion}) im Öl ({Q oil}) in einem schweren Topf anbraten. {FRY 8}", "fire": "midhigh", "ok": "Das Fleisch ist gebräunt."},
+    {"t": "Pilze ({Q mushrooms}), frischen Kohl ({Q cabbage}) und Sauerkraut ({Q sauerkraut}) dazugeben.", "why": "Die Mischung aus frischem Kohl und Sauerkraut macht Bigos aus: Säure plus Süße."},
+    {"t": "Tomatenmark ({Q tomatopaste}), Lorbeer, Pfeffer und Wasser ({ML 150}) einrühren. {STEW 60}", "fire": "min", "sub": ["Mit Deckel, alle 15 Minuten umrühren.", "Wird es trocken, etwas Wasser nachgießen."], "ok": "Der Kohl ist weich und dunkelgolden, das Fleisch zerfällt."},
+    {"t": "20 Minuten vor Ende die Kartoffeln ({Q potato}) kochen. {BOIL 20}", "fire": "mid"},
+    {"t": "Nach Geschmack salzen und mit Kartoffeln und Dill ({Q dill}) servieren.", "par": "Am nächsten Tag noch besser — wird oft absichtlich vorgekocht."}
+   ],
+   "swap": "Räucherwurst oder Backpflaumen dazu. Kartoffeln — Roggenbrot."
+  }
+ },
+ "wb-maklubi": {
+  "ru": {
+   "prep": [
+    ["eggplant", "нарежь кружками 1 см, посоли и через 10 минут промокни"],
+    ["onion", "нарежь мелко"],
+    ["rice", "промой до прозрачной воды"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Смажь баклажан ({Q eggplant}) половиной масла ({Q oil 1/2}). {AIR 200 12}", "ok": "Кружки мягкие и золотистые.", "why": "Традиционно баклажан жарят во фритюре; аэрогриль даёт тот же цвет почти без масла."},
+    {"t": "Обжарь лук ({Q onion}) и фарш ({Q beefmince}) на оставшемся масле с корицей, зирой, солью и перцем. {FRY 8}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумяненный."},
+    {"t": "Выложи в кастрюлю слоями: баклажан, фарш, рис ({Q rice}). Влей горячую воду ({ML 150}) с солью.", "sub": ["Вода должна едва покрывать рис."]},
+    {"t": "Накрой крышкой. {STEW 25}", "fire": "min", "sub": ["Не мешай."], "ok": "Рис мягкий, воды не осталось."},
+    {"t": "Дай постоять 10 минут, затем накрой большим блюдом и резко переверни.", "why": "«Маклюба» значит «перевёрнутая» — блюдо выходит красивым тортом."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и петрушкой ({Q parsley})."}
+   ],
+   "swap": "Фарш — курицей. Баклажан — цветной капустой."
+  },
+  "en": {
+   "prep": [
+    ["eggplant", "slice 1 cm thick, salt and pat dry after 10 minutes"],
+    ["onion", "chop finely"],
+    ["rice", "rinse until the water runs clear"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Brush the eggplant ({Q eggplant}) with half the oil ({Q oil 1/2}). {AIR 200 12}", "ok": "The slices are soft and golden.", "why": "Traditionally the eggplant is deep-fried; the air fryer gives the same colour with hardly any oil."},
+    {"t": "Fry the onion ({Q onion}) and mince ({Q beefmince}) in the remaining oil with cinnamon, cumin, salt and pepper. {FRY 8}", "fire": "midhigh", "ok": "The mince is crumbly and browned."},
+    {"t": "Layer in a pot: eggplant, mince, rice ({Q rice}). Pour in the hot salted water ({ML 150}).", "sub": ["The water should barely cover the rice."]},
+    {"t": "Cover. {STEW 25}", "fire": "min", "sub": ["Don’t stir."], "ok": "The rice is tender and no water is left."},
+    {"t": "Rest for 10 minutes, then cover with a large platter and flip over in one go.", "why": "“Maqluba” means “upside down” — it comes out like a cake."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and parsley ({Q parsley})."}
+   ],
+   "swap": "Mince — chicken. Eggplant — cauliflower."
+  },
+  "de": {
+   "prep": [
+    ["eggplant", "in 1 cm dicke Scheiben schneiden, salzen und nach 10 Minuten trocken tupfen"],
+    ["onion", "fein hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Aubergine ({Q eggplant}) mit der Hälfte des Öls ({Q oil 1/2}) bestreichen. {AIR 200 12}", "ok": "Die Scheiben sind weich und goldbraun.", "why": "Traditionell wird die Aubergine frittiert; die Heißluftfritteuse bräunt fast ohne Öl."},
+    {"t": "Zwiebel ({Q onion}) und Hack ({Q beefmince}) im restlichen Öl mit Zimt, Kreuzkümmel, Salz und Pfeffer braten. {FRY 8}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt."},
+    {"t": "In einen Topf schichten: Aubergine, Hack, Reis ({Q rice}). Heißes Salzwasser ({ML 150}) angießen.", "sub": ["Das Wasser soll den Reis knapp bedecken."]},
+    {"t": "Zudecken. {STEW 25}", "fire": "min", "sub": ["Nicht rühren."], "ok": "Der Reis ist weich, kein Wasser mehr."},
+    {"t": "10 Minuten ruhen lassen, dann eine große Platte auflegen und mit Schwung stürzen.", "why": "„Maqluba“ heißt „umgedreht“ — es kommt wie ein Kuchen heraus."},
+    {"t": "Mit Joghurt ({Q yogurt}) und Petersilie ({Q parsley}) servieren."}
+   ],
+   "swap": "Hack — Hähnchen. Aubergine — Blumenkohl."
+  }
+ },
+ "wb-qabuli": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь полукольцами"],
+    ["chickpeas", "промой и слей"],
+    ["carrot", "нарежь тонкой соломкой"],
+    ["rice", "промой до прозрачной воды"],
+    ["almonds", "крупно поруби"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 8}", "fire": "mid", "ok": "Лук тёмно-золотистый.", "why": "От цвета лука зависит цвет всего плова."},
+    {"t": "Добавь томатную пасту ({Q tomatopaste}), куркуму, зиру и хлопья чили, перемешай 30 секунд, затем нут ({Q chickpeas})."},
+    {"t": "Положи морковь ({Q carrot}) и рис ({Q rice}) ровным слоем, влей горячую воду ({ML 160}) с солью. {STEW 25}", "fire": "min", "sub": ["Под крышкой, не мешай."], "ok": "Рис мягкий и рассыпчатый, жидкость впиталась."},
+    {"t": "Прогрей изюм ({Q raisins}) и миндаль ({Q almonds}) на сухой сковороде. {FRY 2}", "fire": "mid", "ok": "Изюм надулся, миндаль пахнет."},
+    {"t": "Перемешай плов и подавай, посыпав изюмом, миндалём и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Добавь баранину, как в Афганистане. Изюм — курагой."
+  },
+  "en": {
+   "prep": [
+    ["onion", "slice"],
+    ["chickpeas", "rinse and drain"],
+    ["carrot", "cut into thin matchsticks"],
+    ["rice", "rinse until the water runs clear"],
+    ["almonds", "chop roughly"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 8}", "fire": "mid", "ok": "The onion is deep golden.", "why": "The colour of the onion sets the colour of the whole pilaf."},
+    {"t": "Add the tomato paste ({Q tomatopaste}), turmeric, cumin and chilli flakes, stir for 30 seconds, then add the chickpeas ({Q chickpeas})."},
+    {"t": "Spread the carrot ({Q carrot}) and rice ({Q rice}) on top and pour in the hot salted water ({ML 160}). {STEW 25}", "fire": "min", "sub": ["Covered, without stirring."], "ok": "The rice is tender and separate and the liquid absorbed."},
+    {"t": "Warm the raisins ({Q raisins}) and almonds ({Q almonds}) in a dry pan. {FRY 2}", "fire": "mid", "ok": "The raisins have plumped and the almonds smell toasted."},
+    {"t": "Stir the pilaf and serve topped with the raisins, almonds and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Add lamb, as in Afghanistan. Raisins — dried apricots."
+  },
+  "de": {
+   "prep": [
+    ["onion", "in Halbringe schneiden"],
+    ["chickpeas", "abspülen und abtropfen lassen"],
+    ["carrot", "in feine Stifte schneiden"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["almonds", "grob hacken"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist tief goldbraun.", "why": "Die Farbe der Zwiebel bestimmt die Farbe des ganzen Pilaws."},
+    {"t": "Tomatenmark ({Q tomatopaste}), Kurkuma, Kreuzkümmel und Chiliflocken 30 Sekunden mitrühren, dann die Kichererbsen ({Q chickpeas}) dazugeben."},
+    {"t": "Karotte ({Q carrot}) und Reis ({Q rice}) gleichmäßig darauf verteilen und heißes Salzwasser ({ML 160}) angießen. {STEW 25}", "fire": "min", "sub": ["Mit Deckel, nicht rühren."], "ok": "Der Reis ist weich und körnig, die Flüssigkeit aufgesogen."},
+    {"t": "Rosinen ({Q raisins}) und Mandeln ({Q almonds}) in einer trockenen Pfanne erwärmen. {FRY 2}", "fire": "mid", "ok": "Die Rosinen sind prall, die Mandeln duften."},
+    {"t": "Pilaw umrühren und mit Rosinen, Mandeln und Koriander ({Q cilantro}) bestreut servieren."}
+   ],
+   "swap": "Wie in Afghanistan Lamm dazugeben. Rosinen — getrocknete Aprikosen."
+  }
+ },
+ "wb-hamburger-skillet": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["garlic", "нарежь мелко"],
+    ["cheese", "натри"],
+    ["parsley", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь фарш ({Q beefmince}) с луком ({Q onion}) и чесноком в глубокой сковороде. {FRY 7}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумяненный."},
+    {"t": "Добавь томаты ({Q tomatoescan}), томатную пасту ({Q tomatopaste}), паприку, соль, перец и воду ({ML 200}), доведи до кипения."},
+    {"t": "Всыпь сухие макароны ({Q pasta}) и вари под крышкой. {STEW 12}", "fire": "low", "sub": ["Помешивай каждые 3 минуты, чтобы не прилипли."], "ok": "Макароны мягкие, соус загустел.", "why": "Макароны варятся прямо в соусе и отдают ему крахмал — соус становится густым и бархатистым."},
+    {"t": "Посыпь сыром ({Q cheese}), накрой на минуту, чтобы расплавился."},
+    {"t": "Посыпь петрушкой ({Q parsley})."}
+   ],
+   "fix": "Макароны ещё твёрдые, а соус ушёл — подлей 50 мл воды.",
+   "swap": "Добавь кукурузу или перец. Фарш — индейкой."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["garlic", "chop finely"],
+    ["cheese", "grate"],
+    ["parsley", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the mince ({Q beefmince}) with the onion ({Q onion}) and garlic in a deep pan. {FRY 7}", "fire": "midhigh", "ok": "The mince is crumbly and browned."},
+    {"t": "Add the tomatoes ({Q tomatoescan}), tomato paste ({Q tomatopaste}), paprika, salt, pepper and water ({ML 200}) and bring to the boil."},
+    {"t": "Stir in the dry pasta ({Q pasta}) and cook covered. {STEW 12}", "fire": "low", "sub": ["Stir every 3 minutes so it doesn’t stick."], "ok": "The pasta is tender and the sauce thick.", "why": "The pasta cooks in the sauce and releases starch, making it thick and velvety."},
+    {"t": "Sprinkle with the cheese ({Q cheese}) and cover for a minute to melt."},
+    {"t": "Sprinkle with the parsley ({Q parsley})."}
+   ],
+   "fix": "Pasta still hard and the sauce gone — add 50 ml water.",
+   "swap": "Add corn or peppers. Mince — turkey."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["garlic", "fein hacken"],
+    ["cheese", "reiben"],
+    ["parsley", "hacken"]
+   ],
+   "steps": [
+    {"t": "Hack ({Q beefmince}) mit Zwiebel ({Q onion}) und Knoblauch in einer tiefen Pfanne braten. {FRY 7}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt."},
+    {"t": "Tomaten ({Q tomatoescan}), Tomatenmark ({Q tomatopaste}), Paprikapulver, Salz, Pfeffer und Wasser ({ML 200}) dazugeben und aufkochen."},
+    {"t": "Trockene Nudeln ({Q pasta}) einrühren und zugedeckt garen. {STEW 12}", "fire": "low", "sub": ["Alle 3 Minuten umrühren, damit nichts ansetzt."], "ok": "Die Nudeln sind weich, die Soße dick.", "why": "Die Nudeln garen in der Soße und geben Stärke ab — die Soße wird dick und samtig."},
+    {"t": "Mit Käse ({Q cheese}) bestreuen und eine Minute zudecken, damit er schmilzt."},
+    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "fix": "Nudeln noch hart, Soße weg — 50 ml Wasser nachgießen.",
+   "swap": "Mais oder Paprika dazu. Hack — Pute."
+  }
+ },
+ "wb-mapo-tofu": {
+  "ru": {
+   "prep": [
+    ["tofu", "нарежь кубиками 2 см"],
+    ["onion", "нарежь мелко"],
+    ["ginger", "натри"],
+    ["garlic", "натри"],
+    ["mushrooms", "нарежь мелко"],
+    ["greenonion", "порежь"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Разведи крахмал ({Q starch}) в ложке холодной воды."]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Обжарь фарш ({Q beefmince}) на масле ({Q oil}) до хруста, затем добавь лук ({Q onion}), имбирь, чеснок и хлопья чили. {FRY 5}", "fire": "high", "ok": "Фарш тёмный и хрустящий, масло стало красноватым."},
+    {"t": "Влей воду ({ML 150}) и соевый соус ({Q soy}), добавь грибы ({Q mushrooms}) и тофу ({Q tofu}). {STEW 8}", "fire": "low", "sub": ["Не мешай ложкой — встряхивай сковороду, чтобы тофу не раскрошился."]},
+    {"t": "Влей разведённый крахмал и встряхни.", "ok": "Соус загустел и глянцево обволакивает тофу."},
+    {"t": "Посыпь зелёным луком ({Q greenonion}) и молотым перцем, подавай с рисом.", "why": "В Сычуани перец — сычуаньский, он слегка немеет на языке; обычный чёрный тоже хорош."}
+   ],
+   "swap": "Вегетарианская версия — без фарша, грибов вдвое больше."
+  },
+  "en": {
+   "prep": [
+    ["tofu", "cut into 2 cm cubes"],
+    ["onion", "chop finely"],
+    ["ginger", "grate"],
+    ["garlic", "grate"],
+    ["mushrooms", "chop finely"],
+    ["greenonion", "chop"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Mix the starch ({Q starch}) with a spoon of cold water."]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Fry the mince ({Q beefmince}) in the oil ({Q oil}) until crisp, then add the onion ({Q onion}), ginger, garlic and chilli flakes. {FRY 5}", "fire": "high", "ok": "The mince is dark and crisp and the oil has turned reddish."},
+    {"t": "Pour in the water ({ML 150}) and soy sauce ({Q soy}) and add the mushrooms ({Q mushrooms}) and tofu ({Q tofu}). {STEW 8}", "fire": "low", "sub": ["Don’t stir with a spoon — shake the pan so the tofu doesn’t break."]},
+    {"t": "Pour in the starch mixture and shake.", "ok": "The sauce has thickened and glossily coats the tofu."},
+    {"t": "Sprinkle with the green onion ({Q greenonion}) and ground pepper and serve with the rice.", "why": "In Sichuan it’s Sichuan pepper, which numbs the tongue slightly; black pepper works too."}
+   ],
+   "swap": "Vegetarian version — no mince and double the mushrooms."
+  },
+  "de": {
+   "prep": [
+    ["tofu", "in 2 cm große Würfel schneiden"],
+    ["onion", "fein hacken"],
+    ["ginger", "reiben"],
+    ["garlic", "reiben"],
+    ["mushrooms", "fein hacken"],
+    ["greenonion", "hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Stärke ({Q starch}) mit einem Löffel kaltem Wasser anrühren."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Hack ({Q beefmince}) im Öl ({Q oil}) knusprig braten, dann Zwiebel ({Q onion}), Ingwer, Knoblauch und Chiliflocken dazugeben. {FRY 5}", "fire": "high", "ok": "Das Hack ist dunkel und knusprig, das Öl rötlich."},
+    {"t": "Wasser ({ML 150}) und Sojasoße ({Q soy}) angießen, Pilze ({Q mushrooms}) und Tofu ({Q tofu}) dazugeben. {STEW 8}", "fire": "low", "sub": ["Nicht mit dem Löffel rühren — die Pfanne schütteln, damit der Tofu nicht zerfällt."]},
+    {"t": "Die angerührte Stärke dazugießen und schütteln.", "ok": "Die Soße ist eingedickt und überzieht den Tofu glänzend."},
+    {"t": "Mit Frühlingszwiebel ({Q greenonion}) und gemahlenem Pfeffer bestreuen und mit Reis servieren.", "why": "In Sichuan nimmt man Szechuanpfeffer, der die Zunge leicht betäubt; schwarzer Pfeffer geht auch."}
+   ],
+   "swap": "Vegetarisch — ohne Hack, dafür doppelt so viele Pilze."
+  }
+ }
+}

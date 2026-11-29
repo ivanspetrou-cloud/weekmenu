@@ -1,0 +1,338 @@
+{
+ "wb-pork-cacciatore": {
+  "ru": {
+   "prep": [
+    ["pork", "нарежь кусками 3 см, посоли и поперчи"],
+    ["carrot", "нарежь кружками"],
+    ["onion", "нарежь"],
+    ["garlic", "нарежь тонко"],
+    ["parmesan", "натри"]
+   ],
+   "steps": [
+    {"t": "Обжарь свинину ({Q pork}) на масле ({Q oil}) в сотейнике. {FRY 6}", "fire": "midhigh", "ok": "Корочка со всех сторон."},
+    {"t": "Добавь лук ({Q onion}), морковь ({Q carrot}) и чеснок, через 3 минуты — томаты ({Q tomatoescan}) и травы. {STEW 25}", "fire": "low", "sub": ["Под крышкой."], "ok": "Мясо мягкое, соус густой."},
+    {"t": "Доведи до кипения подсоленную воду ({ML 200}) и тонкой струйкой всыпь кукурузную крупу ({Q cornmeal}), всё время мешая венчиком. {BOIL 12}", "fire": "low", "sub": ["Дальше мешай лопаткой каждую минуту — полента плюётся, держись подальше."], "ok": "Полента густая и отходит от стенок.", "why": "Если всыпать сразу, образуются комки, которые уже не разбить."},
+    {"t": "Вмешай в поленту масло ({Q butter}) и пармезан ({Q parmesan})."},
+    {"t": "Выложи поленту на тарелку, сверху свинину с соусом."}
+   ],
+   "swap": "Полента — пастой или пюре. Свинина — курицей."
+  },
+  "en": {
+   "prep": [
+    ["pork", "cut into 3 cm pieces and season"],
+    ["carrot", "slice into rounds"],
+    ["onion", "chop"],
+    ["garlic", "slice thinly"],
+    ["parmesan", "grate"]
+   ],
+   "steps": [
+    {"t": "Brown the pork ({Q pork}) in the oil ({Q oil}) in a deep pan. {FRY 6}", "fire": "midhigh", "ok": "Crust on all sides."},
+    {"t": "Add the onion ({Q onion}), carrot ({Q carrot}) and garlic; after 3 minutes add the tomatoes ({Q tomatoescan}) and herbs. {STEW 25}", "fire": "low", "sub": ["Covered."], "ok": "The meat is tender and the sauce thick."},
+    {"t": "Bring salted water ({ML 200}) to the boil and pour in the cornmeal ({Q cornmeal}) in a thin stream, whisking constantly. {BOIL 12}", "fire": "low", "sub": ["Then stir with a spatula every minute — polenta spits, keep your distance."], "ok": "The polenta is thick and pulls away from the sides.", "why": "Tip it in all at once and you get lumps you can’t break up."},
+    {"t": "Stir the butter ({Q butter}) and parmesan ({Q parmesan}) into the polenta."},
+    {"t": "Spoon the polenta onto plates and top with the pork and sauce."}
+   ],
+   "swap": "Polenta — pasta or mash. Pork — chicken."
+  },
+  "de": {
+   "prep": [
+    ["pork", "in 3 cm große Stücke schneiden, salzen und pfeffern"],
+    ["carrot", "in Scheiben schneiden"],
+    ["onion", "hacken"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["parmesan", "reiben"]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) im Öl ({Q oil}) in einem Schmortopf anbraten. {FRY 6}", "fire": "midhigh", "ok": "Rundum eine Kruste."},
+    {"t": "Zwiebel ({Q onion}), Karotte ({Q carrot}) und Knoblauch dazugeben, nach 3 Minuten Tomaten ({Q tomatoescan}) und Kräuter. {STEW 25}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Fleisch ist zart, die Soße dick."},
+    {"t": "Salzwasser ({ML 200}) aufkochen und den Maisgrieß ({Q cornmeal}) in dünnem Strahl unter ständigem Rühren mit dem Schneebesen einrieseln lassen. {BOIL 12}", "fire": "low", "sub": ["Dann jede Minute mit dem Kochlöffel rühren — Polenta spritzt, Abstand halten."], "ok": "Die Polenta ist dick und löst sich vom Topfrand.", "why": "Auf einmal hineingegeben entstehen Klumpen, die sich nicht mehr auflösen."},
+    {"t": "Butter ({Q butter}) und Parmesan ({Q parmesan}) unter die Polenta rühren."},
+    {"t": "Polenta auf Teller geben und Schwein mit Soße darauf anrichten."}
+   ],
+   "swap": "Polenta — Pasta oder Püree. Schwein — Hähnchen."
+  }
+ },
+ "wb-rosemary-pork": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["lemon", "сними цедру и выжми сок"],
+    ["garlic", "натри"],
+    ["potato", "нарежь дольками"],
+    ["greenbeans", "срежь кончики"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Смешай лук ({Q onion}), масло ({Q oil}), сок и цедру лимона ({Q lemon}), чеснок, розмарин, тимьян, соль и перец."},
+    {"t": "Натри вырезку ({Q pork}) половиной маринада, остальным смешай картофель ({Q potato}).", "why": "Даже 15 минут в маринаде делают вырезку ароматнее."},
+    {"t": "Выложи мясо и картофель на противень. {BAKE 200 25}", "ok": "В самом толстом месте вырезка светло-розовая, сок прозрачный; картофель золотистый."},
+    {"t": "Накрой мясо фольгой и дай отдохнуть 5 минут.", "why": "Вырезка постная — без отдыха сок вытечет на доску, и мясо станет сухим."},
+    {"t": "Отвари фасоль ({Q greenbeans}) в подсоленной воде. {BOIL 5}", "fire": "high"},
+    {"t": "Нарежь вырезку медальонами и подавай с картофелем и фасолью, полив соком с противня."}
+   ],
+   "swap": "Свинина — индейкой. Фасоль — брокколи."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["lemon", "zest and squeeze"],
+    ["garlic", "grate"],
+    ["potato", "cut into wedges"],
+    ["greenbeans", "trim"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Mix the onion ({Q onion}), oil ({Q oil}), lemon juice and zest ({Q lemon}), garlic, rosemary, thyme, salt and pepper."},
+    {"t": "Rub the tenderloin ({Q pork}) with half the marinade and toss the potatoes ({Q potato}) in the rest.", "why": "Even 15 minutes in the marinade makes the tenderloin more fragrant."},
+    {"t": "Put the meat and potatoes on the tray. {BAKE 200 25}", "ok": "The tenderloin is pale pink at its thickest with clear juices; the potatoes are golden."},
+    {"t": "Cover the meat with foil and rest for 5 minutes.", "why": "Tenderloin is lean — without resting, the juices run onto the board and it dries out."},
+    {"t": "Boil the beans ({Q greenbeans}) in salted water. {BOIL 5}", "fire": "high"},
+    {"t": "Slice the tenderloin into medallions and serve with the potatoes and beans, spooning over the tray juices."}
+   ],
+   "swap": "Pork — turkey. Beans — broccoli."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["lemon", "Schale abreiben und auspressen"],
+    ["garlic", "reiben"],
+    ["potato", "in Spalten schneiden"],
+    ["greenbeans", "putzen"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}), Öl ({Q oil}), Zitronensaft und -schale ({Q lemon}), Knoblauch, Rosmarin, Thymian, Salz und Pfeffer verrühren."},
+    {"t": "Das Filet ({Q pork}) mit der Hälfte der Marinade einreiben, die Kartoffeln ({Q potato}) im Rest wenden.", "why": "Schon 15 Minuten Marinade machen das Filet aromatischer."},
+    {"t": "Fleisch und Kartoffeln aufs Blech legen. {BAKE 200 25}", "ok": "Das Filet ist an der dicksten Stelle zartrosa, der Saft klar; die Kartoffeln goldbraun."},
+    {"t": "Das Fleisch mit Alufolie abdecken und 5 Minuten ruhen lassen.", "why": "Filet ist mager — ohne Ruhezeit läuft der Saft aufs Brett und es wird trocken."},
+    {"t": "Bohnen ({Q greenbeans}) in Salzwasser kochen. {BOIL 5}", "fire": "high"},
+    {"t": "Filet in Medaillons schneiden und mit Kartoffeln und Bohnen servieren, mit dem Bratensaft beträufeln."}
+   ],
+   "swap": "Schwein — Pute. Bohnen — Brokkoli."
+  }
+ },
+ "wb-sweet-sour-pork": {
+  "ru": {
+   "prep": [
+    ["pork", "нарежь кубиками 2,5 см"],
+    ["egg", "взбей"],
+    ["bellpepper", "нарежь квадратами"],
+    ["onion", "нарежь дольками"],
+    ["pineapple", "нарежь кусочками"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Смешай свинину ({Q pork}) с яйцом ({Q egg}) и крахмалом ({Q starch}), выложи в один слой и сбрызни третью масла ({Q oil 1/3}). {AIR 200 12}", "sub": ["Встряхни на середине."], "ok": "Корочка хрустящая и золотистая."},
+    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Обжарь перец ({Q bellpepper}) и лук ({Q onion}) на оставшемся масле. {FRY 3}", "fire": "high", "ok": "Овощи яркие и хрустят."},
+    {"t": "Влей томатную пасту ({Q tomatopaste}), соевый соус ({Q soy}), сахар ({Q sugar}), ложку уксуса и воду ({ML 50}), добавь ананас ({Q pineapple}).", "ok": "Соус кипит и становится глянцевым.", "why": "Баланс кислого и сладкого — попробуй и поправь уксусом или сахаром."},
+    {"t": "Вмешай свинину, прогрей минуту и подавай с рисом.", "why": "Не держи свинину в соусе долго — корочка размокнет."}
+   ],
+   "swap": "Свинина — курицей. Ананас — кусочками апельсина."
+  },
+  "en": {
+   "prep": [
+    ["pork", "cut into 2.5 cm cubes"],
+    ["egg", "beat"],
+    ["bellpepper", "cut into squares"],
+    ["onion", "cut into wedges"],
+    ["pineapple", "cut into chunks"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Mix the pork ({Q pork}) with the egg ({Q egg}) and starch ({Q starch}), spread in a single layer and spray with a third of the oil ({Q oil 1/3}). {AIR 200 12}", "sub": ["Shake halfway."], "ok": "The coating is crisp and golden."},
+    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Fry the pepper ({Q bellpepper}) and onion ({Q onion}) in the remaining oil. {FRY 3}", "fire": "high", "ok": "The vegetables are bright and crunchy."},
+    {"t": "Add the tomato paste ({Q tomatopaste}), soy sauce ({Q soy}), sugar ({Q sugar}), a spoon of vinegar and the water ({ML 50}), plus the pineapple ({Q pineapple}).", "ok": "The sauce is bubbling and glossy.", "why": "It’s about balance — taste and adjust with vinegar or sugar."},
+    {"t": "Toss in the pork, heat for a minute and serve with the rice.", "why": "Don’t leave the pork in the sauce — the crust goes soft."}
+   ],
+   "swap": "Pork — chicken. Pineapple — orange segments."
+  },
+  "de": {
+   "prep": [
+    ["pork", "in 2,5 cm große Würfel schneiden"],
+    ["egg", "verquirlen"],
+    ["bellpepper", "in Quadrate schneiden"],
+    ["onion", "in Spalten schneiden"],
+    ["pineapple", "in Stücke schneiden"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) mit Ei ({Q egg}) und Stärke ({Q starch}) mischen, in einer Lage verteilen und mit einem Drittel des Öls ({Q oil 1/3}) besprühen. {AIR 200 12}", "sub": ["Nach der Hälfte schütteln."], "ok": "Die Hülle ist knusprig und goldbraun."},
+    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
+    {"t": "Paprika ({Q bellpepper}) und Zwiebel ({Q onion}) im restlichen Öl braten. {FRY 3}", "fire": "high", "ok": "Das Gemüse ist leuchtend und knackig."},
+    {"t": "Tomatenmark ({Q tomatopaste}), Sojasoße ({Q soy}), Zucker ({Q sugar}), einen Löffel Essig und Wasser ({ML 50}) dazugeben, dazu die Ananas ({Q pineapple}).", "ok": "Die Soße kocht und glänzt.", "why": "Es geht um die Balance — abschmecken und mit Essig oder Zucker nachjustieren."},
+    {"t": "Schwein unterheben, eine Minute erhitzen und mit Reis servieren.", "why": "Das Fleisch nicht lange in der Soße lassen — die Kruste wird weich."}
+   ],
+   "swap": "Schwein — Hähnchen. Ananas — Orangenstücke."
+  }
+ },
+ "wb-babi-kecap": {
+  "ru": {
+   "prep": [
+    ["pork", "нарежь кубиками 3 см"],
+    ["onion", "нарежь полукольцами"],
+    ["garlic", "нарежь"],
+    ["ginger", "натри"],
+    ["chili", "порежь"],
+    ["cucumber", "нарежь"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Обжарь свинину ({Q pork}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Мясо подрумянилось со всех сторон."},
+    {"t": "Добавь лук ({Q onion}), чеснок, имбирь ({Q ginger}) и чили ({Q chili}). {FRY 5}", "fire": "mid", "ok": "Лук мягкий."},
+    {"t": "Влей соевый соус ({Q soy}) с мёдом ({Q honey}) и воду ({ML 100}), поперчи. {STEW 40}", "fire": "low", "sub": ["Под крышкой; последние 10 минут без крышки."], "ok": "Мясо мягкое, соус тёмный, густой и липкий.", "why": "Мёд с соевым соусом заменяют индонезийский сладкий соус кечап манис."},
+    {"t": "За 15 минут до конца поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Подавай с рисом и огурцом ({Q cucumber})."}
+   ],
+   "swap": "Свинина — курицей (тушить 25 минут)."
+  },
+  "en": {
+   "prep": [
+    ["pork", "cut into 3 cm cubes"],
+    ["onion", "slice"],
+    ["garlic", "chop"],
+    ["ginger", "grate"],
+    ["chili", "chop"],
+    ["cucumber", "slice"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Brown the pork ({Q pork}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The meat is browned all over."},
+    {"t": "Add the onion ({Q onion}), garlic, ginger ({Q ginger}) and chilli ({Q chili}). {FRY 5}", "fire": "mid", "ok": "The onion is soft."},
+    {"t": "Pour in the soy sauce ({Q soy}) with the honey ({Q honey}) and the water ({ML 100}) and season with pepper. {STEW 40}", "fire": "low", "sub": ["Covered; uncovered for the last 10 minutes."], "ok": "The meat is tender and the sauce dark, thick and sticky.", "why": "Honey and soy stand in for Indonesian sweet soy sauce, kecap manis."},
+    {"t": "15 minutes before the end, put the rice ({Q rice}) on. {BOIL 15}", "fire": "min"},
+    {"t": "Serve with the rice and cucumber ({Q cucumber})."}
+   ],
+   "swap": "Pork — chicken (braise 25 minutes)."
+  },
+  "de": {
+   "prep": [
+    ["pork", "in 3 cm große Würfel schneiden"],
+    ["onion", "in Halbringe schneiden"],
+    ["garlic", "hacken"],
+    ["ginger", "reiben"],
+    ["chili", "hacken"],
+    ["cucumber", "in Scheiben schneiden"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) im Öl ({Q oil}) anbraten. {FRY 6}", "fire": "midhigh", "ok": "Das Fleisch ist rundum gebräunt."},
+    {"t": "Zwiebel ({Q onion}), Knoblauch, Ingwer ({Q ginger}) und Chili ({Q chili}) dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich."},
+    {"t": "Sojasoße ({Q soy}) mit Honig ({Q honey}) und Wasser ({ML 100}) angießen und pfeffern. {STEW 40}", "fire": "low", "sub": ["Mit Deckel; die letzten 10 Minuten ohne."], "ok": "Das Fleisch ist zart, die Soße dunkel, dick und klebrig.", "why": "Honig mit Sojasoße ersetzt die indonesische süße Sojasoße Kecap Manis."},
+    {"t": "15 Minuten vor Ende den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Mit Reis und Gurke ({Q cucumber}) servieren."}
+   ],
+   "swap": "Schwein — Hähnchen (25 Minuten schmoren)."
+  }
+ },
+ "wb-pork-beans": {
+  "ru": {
+   "prep": [
+    ["pork", "нарежь кусками 3 см и обваляй в муке ({Q flour})"],
+    ["onion", "нарежь"],
+    ["carrot", "нарежь кружками"],
+    ["whitebeans", "слей и промой"],
+    ["parsley", "порежь"],
+    ["", "Разведи бульон: {ML 150} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Обжарь свинину ({Q pork}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Золотистая корочка."},
+    {"t": "Добавь лук ({Q onion}) и морковь ({Q carrot}). {FRY 4}", "fire": "mid"},
+    {"t": "Влей бульон, добавь базилик, соль и перец. {STEW 20}", "fire": "low", "sub": ["Под крышкой."], "ok": "Мясо мягкое, соус загустел от муки."},
+    {"t": "Вмешай фасоль ({Q whitebeans}) и прогрей 5 минут.", "fire": "low", "why": "Консервированная фасоль уже готова — её только прогреваем, чтобы не развалилась."},
+    {"t": "Посыпь петрушкой ({Q parsley})."}
+   ],
+   "swap": "Добавь помидоры для томатного соуса. Свинина — колбасками."
+  },
+  "en": {
+   "prep": [
+    ["pork", "cut into 3 cm pieces and dust in the flour ({Q flour})"],
+    ["onion", "chop"],
+    ["carrot", "slice into rounds"],
+    ["whitebeans", "drain and rinse"],
+    ["parsley", "chop"],
+    ["", "Make the stock: {ML 150} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Brown the pork ({Q pork}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Golden crust."},
+    {"t": "Add the onion ({Q onion}) and carrot ({Q carrot}). {FRY 4}", "fire": "mid"},
+    {"t": "Pour in the stock and add basil, salt and pepper. {STEW 20}", "fire": "low", "sub": ["Covered."], "ok": "The meat is tender and the sauce thickened by the flour."},
+    {"t": "Stir in the beans ({Q whitebeans}) and heat for 5 minutes.", "fire": "low", "why": "Canned beans are already cooked — just warm them so they don’t fall apart."},
+    {"t": "Sprinkle with the parsley ({Q parsley})."}
+   ],
+   "swap": "Add tomatoes for a tomato sauce. Pork — sausages."
+  },
+  "de": {
+   "prep": [
+    ["pork", "in 3 cm große Stücke schneiden und in Mehl ({Q flour}) wenden"],
+    ["onion", "hacken"],
+    ["carrot", "in Scheiben schneiden"],
+    ["whitebeans", "abgießen und abspülen"],
+    ["parsley", "hacken"],
+    ["", "Brühe ansetzen: {ML 150} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) im Öl ({Q oil}) anbraten. {FRY 6}", "fire": "midhigh", "ok": "Goldbraune Kruste."},
+    {"t": "Zwiebel ({Q onion}) und Karotte ({Q carrot}) dazugeben. {FRY 4}", "fire": "mid"},
+    {"t": "Brühe angießen, Basilikum, Salz und Pfeffer dazugeben. {STEW 20}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Fleisch ist zart, die Soße durch das Mehl eingedickt."},
+    {"t": "Bohnen ({Q whitebeans}) unterrühren und 5 Minuten erwärmen.", "fire": "low", "why": "Dosenbohnen sind schon gar — nur erwärmen, damit sie nicht zerfallen."},
+    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+   ],
+   "swap": "Tomaten für eine Tomatensoße dazugeben. Schwein — Würstchen."
+  }
+ },
+ "wb-honey-lime-pork": {
+  "ru": {
+   "prep": [
+    ["lime", "сними цедру и выжми сок"],
+    ["garlic", "натри"],
+    ["sweetpotato", "нарежь дольками"],
+    ["lettuce", "промой и обсуши"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Смешай мёд ({Q honey}), сок и цедру лайма ({Q lime}), чеснок, хлопья чили и соль — это глазурь."},
+    {"t": "Натри вырезку ({Q pork}) половиной глазури. Батат ({Q sweetpotato}) смешай с маслом ({Q oil}) и солью."},
+    {"t": "Выложи всё на противень. {BAKE 200 25}", "sub": ["За 5 минут до конца смажь мясо оставшейся глазурью."], "ok": "Глазурь карамелизовалась, сок вырезки прозрачный.", "why": "Если смазать мёдом сразу, он сгорит раньше, чем мясо приготовится."},
+    {"t": "Дай мясу отдохнуть 5 минут под фольгой."},
+    {"t": "Нарежь и подавай с бататом и салатом ({Q lettuce})."}
+   ],
+   "swap": "Лайм — лимоном. Батат — картофелем."
+  },
+  "en": {
+   "prep": [
+    ["lime", "zest and squeeze"],
+    ["garlic", "grate"],
+    ["sweetpotato", "cut into wedges"],
+    ["lettuce", "rinse and dry"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Mix the honey ({Q honey}), lime juice and zest ({Q lime}), garlic, chilli flakes and salt — this is the glaze."},
+    {"t": "Rub the tenderloin ({Q pork}) with half the glaze. Toss the sweet potato ({Q sweetpotato}) with the oil ({Q oil}) and salt."},
+    {"t": "Put everything on the tray. {BAKE 200 25}", "sub": ["5 minutes before the end, brush the meat with the rest of the glaze."], "ok": "The glaze has caramelised and the juices run clear.", "why": "Glaze with honey from the start and it burns before the meat is cooked."},
+    {"t": "Rest the meat for 5 minutes under foil."},
+    {"t": "Slice and serve with the sweet potato and lettuce ({Q lettuce})."}
+   ],
+   "swap": "Lime — lemon. Sweet potato — potato."
+  },
+  "de": {
+   "prep": [
+    ["lime", "Schale abreiben und auspressen"],
+    ["garlic", "reiben"],
+    ["sweetpotato", "in Spalten schneiden"],
+    ["lettuce", "waschen und trocknen"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Honig ({Q honey}), Limettensaft und -schale ({Q lime}), Knoblauch, Chiliflocken und Salz verrühren — das ist die Glasur."},
+    {"t": "Das Filet ({Q pork}) mit der Hälfte der Glasur einreiben. Süßkartoffel ({Q sweetpotato}) mit Öl ({Q oil}) und Salz mischen."},
+    {"t": "Alles aufs Blech legen. {BAKE 200 25}", "sub": ["5 Minuten vor Ende das Fleisch mit der restlichen Glasur bestreichen."], "ok": "Die Glasur ist karamellisiert, der Saft klar.", "why": "Mit Honig von Anfang an verbrennt die Glasur, bevor das Fleisch gar ist."},
+    {"t": "Das Fleisch 5 Minuten unter Alufolie ruhen lassen."},
+    {"t": "In Scheiben schneiden und mit Süßkartoffel und Salat ({Q lettuce}) servieren."}
+   ],
+   "swap": "Limette — Zitrone. Süßkartoffel — Kartoffel."
+  }
+ }
+}

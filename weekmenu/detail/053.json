@@ -1,0 +1,341 @@
+{
+ "wb-swedish-meatballs": {
+  "ru": {
+   "prep": [
+    ["onion", "натри на мелкой тёрке"],
+    ["potato", "очисти и нарежь крупно"],
+    ["parsley", "порежь"],
+    ["", "Разведи бульон: {ML 50} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Поставь вариться картофель ({Q potato}). {BOIL 20}", "fire": "mid", "sub": ["Слей, разомни с ложкой масла и каплей молока, посоли."]},
+    {"t": "Замочи сухари ({Q breadcrumbs}) в молоке ({ML 30}) на 5 минут, затем смешай с фаршем ({Q beefmince}), яйцом ({Q egg}), луком ({Q onion}), солью и перцем.", "why": "Размоченные сухари делают тефтели нежными и сочными."},
+    {"t": "Мокрыми руками скатай маленькие тефтели размером с вишню и обжарь на масле ({Q butter}). {FRY 8}", "fire": "mid", "sub": ["Встряхивай сковороду, чтобы тефтели катались и румянились равномерно."], "ok": "Тефтели коричневые со всех сторон."},
+    {"t": "Посыпь мукой ({Q flour}), перемешай, влей оставшееся молоко и бульон. {STEW 5}", "fire": "low", "ok": "Соус гладкий, светло-коричневый, обволакивает тефтели."},
+    {"t": "Подавай тефтели с пюре, соусом и брусникой ({Q berries}), посыпь петрушкой ({Q parsley}).", "why": "Кисло-сладкая брусника — обязательная пара к сливочному соусу."}
+   ],
+   "swap": "Брусника — клюквенным или смородиновым вареньем."
+  },
+  "en": {
+   "prep": [
+    ["onion", "grate finely"],
+    ["potato", "peel and chop roughly"],
+    ["parsley", "chop"],
+    ["", "Make the stock: {ML 50} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Put the potatoes ({Q potato}) on to boil. {BOIL 20}", "fire": "mid", "sub": ["Drain, mash with a knob of butter and a splash of milk, and salt."]},
+    {"t": "Soak the breadcrumbs ({Q breadcrumbs}) in milk ({ML 30}) for 5 minutes, then mix with the mince ({Q beefmince}), egg ({Q egg}), onion ({Q onion}), salt and pepper.", "why": "Soaked crumbs make the meatballs tender and juicy."},
+    {"t": "With wet hands roll small cherry-sized meatballs and fry in the butter ({Q butter}). {FRY 8}", "fire": "mid", "sub": ["Shake the pan so they roll and brown evenly."], "ok": "The meatballs are brown all over."},
+    {"t": "Sprinkle with the flour ({Q flour}), stir, then pour in the rest of the milk and the stock. {STEW 5}", "fire": "low", "ok": "The sauce is smooth, light brown and coats the meatballs."},
+    {"t": "Serve the meatballs with the mash, sauce and lingonberries ({Q berries}), sprinkled with parsley ({Q parsley}).", "why": "Tart-sweet lingonberries are the essential partner to the creamy sauce."}
+   ],
+   "swap": "Lingonberries — cranberry or redcurrant jam."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein reiben"],
+    ["potato", "schälen und grob schneiden"],
+    ["parsley", "hacken"],
+    ["", "Brühe ansetzen: {ML 50} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) aufsetzen. {BOIL 20}", "fire": "mid", "sub": ["Abgießen, mit einem Stück Butter und einem Schuss Milch stampfen und salzen."]},
+    {"t": "Semmelbrösel ({Q breadcrumbs}) 5 Minuten in Milch ({ML 30}) einweichen, dann mit Hack ({Q beefmince}), Ei ({Q egg}), Zwiebel ({Q onion}), Salz und Pfeffer mischen.", "why": "Eingeweichte Brösel machen die Bällchen zart und saftig."},
+    {"t": "Mit nassen Händen kirschgroße Bällchen formen und in Butter ({Q butter}) braten. {FRY 8}", "fire": "mid", "sub": ["Die Pfanne schütteln, damit sie rollen und gleichmäßig bräunen."], "ok": "Die Bällchen sind rundum braun."},
+    {"t": "Mit Mehl ({Q flour}) bestäuben, umrühren, restliche Milch und Brühe angießen. {STEW 5}", "fire": "low", "ok": "Die Soße ist glatt, hellbraun und überzieht die Bällchen."},
+    {"t": "Köttbullar mit Püree, Soße und Preiselbeeren ({Q berries}) servieren, mit Petersilie ({Q parsley}) bestreuen.", "why": "Säuerlich-süße Preiselbeeren gehören unbedingt zur Sahnesoße."}
+   ],
+   "swap": "Preiselbeeren — Cranberry- oder Johannisbeermarmelade."
+  }
+ },
+ "wb-meatloaf": {
+  "ru": {
+   "prep": [
+    ["bread", "разорви и замочи в половине молока ({Q milk 1/2})"],
+    ["onion", "нарежь очень мелко"],
+    ["garlic", "натри"],
+    ["potato", "очисти и нарежь крупно"],
+    ["lettuce", "промой и обсуши"],
+    ["parsley", "порежь"],
+    ["", "Разогрей духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай фарш ({Q beefmince}), хлеб с молоком, лук ({Q onion}), яйцо ({Q egg}), чеснок, травы, соль и перец.", "ok": "Масса однородная и мягкая.", "why": "Размоченный хлеб — секрет сочного рулета."},
+    {"t": "Сформуй мокрыми руками батон, обваляй в сухарях ({Q breadcrumbs}) и положи в форму, налей на дно воду ({ML 50})."},
+    {"t": "{BAKE 180 45}", "sub": ["Через 20 минут полей рулет соком из формы."], "ok": "Корочка тёмно-золотистая, сок прозрачный."},
+    {"t": "Отвари картофель ({Q potato}) и разомни с оставшимся горячим молоком. {BOIL 20}", "fire": "mid"},
+    {"t": "Дай рулету постоять 10 минут, нарежь толстыми ломтями.", "why": "Если резать сразу — рулет раскрошится."},
+    {"t": "Подавай с пюре, салатом ({Q lettuce}) и петрушкой ({Q parsley})."}
+   ],
+   "swap": "Добавь внутрь варёные яйца — так делают в Австрии на праздник."
+  },
+  "en": {
+   "prep": [
+    ["bread", "tear up and soak in half the milk ({Q milk 1/2})"],
+    ["onion", "chop very finely"],
+    ["garlic", "grate"],
+    ["potato", "peel and chop roughly"],
+    ["lettuce", "rinse and dry"],
+    ["parsley", "chop"],
+    ["", "Preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the mince ({Q beefmince}), soaked bread, onion ({Q onion}), egg ({Q egg}), garlic, herbs, salt and pepper.", "ok": "The mix is even and soft.", "why": "Soaked bread is the secret of a juicy loaf."},
+    {"t": "With wet hands shape a loaf, roll in the breadcrumbs ({Q breadcrumbs}) and put it in a dish with the water ({ML 50}) in the bottom."},
+    {"t": "{BAKE 180 45}", "sub": ["After 20 minutes baste with the juices."], "ok": "The crust is deep golden and the juices clear."},
+    {"t": "Boil the potatoes ({Q potato}) and mash with the rest of the hot milk. {BOIL 20}", "fire": "mid"},
+    {"t": "Rest the loaf for 10 minutes and cut into thick slices.", "why": "Cut straight away and it crumbles."},
+    {"t": "Serve with the mash, lettuce ({Q lettuce}) and parsley ({Q parsley})."}
+   ],
+   "swap": "Put boiled eggs inside — the Austrian festive way."
+  },
+  "de": {
+   "prep": [
+    ["bread", "zerzupfen und in der Hälfte der Milch ({Q milk 1/2}) einweichen"],
+    ["onion", "sehr fein hacken"],
+    ["garlic", "reiben"],
+    ["potato", "schälen und grob schneiden"],
+    ["lettuce", "waschen und trocknen"],
+    ["parsley", "hacken"],
+    ["", "Den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Hack ({Q beefmince}), eingeweichtes Brot, Zwiebel ({Q onion}), Ei ({Q egg}), Knoblauch, Kräuter, Salz und Pfeffer vermengen.", "ok": "Die Masse ist gleichmäßig und weich.", "why": "Eingeweichtes Brot ist das Geheimnis eines saftigen Faschierten Bratens."},
+    {"t": "Mit nassen Händen einen Laib formen, in Semmelbröseln ({Q breadcrumbs}) wälzen und in eine Form mit Wasser ({ML 50}) am Boden legen."},
+    {"t": "{BAKE 180 45}", "sub": ["Nach 20 Minuten mit dem Bratensaft übergießen."], "ok": "Die Kruste ist tief goldbraun, der Saft klar."},
+    {"t": "Kartoffeln ({Q potato}) kochen und mit der restlichen heißen Milch stampfen. {BOIL 20}", "fire": "mid"},
+    {"t": "Den Braten 10 Minuten ruhen lassen und in dicke Scheiben schneiden.", "why": "Sofort angeschnitten zerfällt er."},
+    {"t": "Mit Püree, Salat ({Q lettuce}) und Petersilie ({Q parsley}) servieren."}
+   ],
+   "swap": "Gekochte Eier hineinlegen — so macht man es in Österreich zu Festtagen."
+  }
+ },
+ "wb-shashlik": {
+  "ru": {
+   "prep": [
+    ["pork", "бери шею; нарежь кубиками 3 см"],
+    ["onion", "половину нарежь кольцами для маринада, половину — крупными кусками для шпажек"],
+    ["bellpepper", "нарежь квадратами 3 см"],
+    ["tomato", "нарежь дольками"],
+    ["cucumber", "нарежь"],
+    ["dill", "порежь"]
+   ],
+   "steps": [
+    {"t": "Смешай мясо ({Q pork}) с мёдом ({Q honey}), горчицей ({Q mustard}), лимонным соком ({Q lemon}), солью, перцем и луком-кольцами, хорошо помни руками.", "why": "Лук пускает сок и работает как маринад; мёд даёт румяную корочку."},
+    {"t": "Оставь мариноваться минимум на 30 минут, лучше на ночь в холодильнике."},
+    {"t": "Нанижи мясо на шпажки, чередуя с перцем ({Q bellpepper}) и кусками лука, не прижимая плотно.", "why": "Между кусками должно проходить тепло — так мясо прожарится равномерно."},
+    {"t": "{GRILL 15}", "sub": ["Переворачивай каждые 3–4 минуты."], "ok": "Мясо с тёмными подпалинами, сок прозрачный."},
+    {"t": "Подавай с лавашом ({Q pita}), помидорами ({Q tomato}), огурцами ({Q cucumber}) и укропом ({Q dill})."}
+   ],
+   "swap": "Свинина — курицей (бёдра). Гриль — духовка 220 °C на решётке, 20 минут."
+  },
+  "en": {
+   "prep": [
+    ["pork", "use neck; cut into 3 cm cubes"],
+    ["onion", "slice half into rings for the marinade and cut the rest into chunks for the skewers"],
+    ["bellpepper", "cut into 3 cm squares"],
+    ["tomato", "cut into wedges"],
+    ["cucumber", "slice"],
+    ["dill", "chop"]
+   ],
+   "steps": [
+    {"t": "Mix the pork ({Q pork}) with the honey ({Q honey}), mustard ({Q mustard}), lemon juice ({Q lemon}), salt, pepper and onion rings, squeezing well with your hands.", "why": "The onion releases juice and works as a marinade; honey gives a browned crust."},
+    {"t": "Marinate for at least 30 minutes, better overnight in the fridge."},
+    {"t": "Thread the meat onto skewers alternating with pepper ({Q bellpepper}) and onion chunks, not packed tightly.", "why": "Heat needs to pass between the pieces so the meat cooks evenly."},
+    {"t": "{GRILL 15}", "sub": ["Turn every 3–4 minutes."], "ok": "The meat is charred in places and the juices clear."},
+    {"t": "Serve with the flatbread ({Q pita}), tomatoes ({Q tomato}), cucumbers ({Q cucumber}) and dill ({Q dill})."}
+   ],
+   "swap": "Pork — chicken thighs. No grill — oven at 220 °C on a rack for 20 minutes."
+  },
+  "de": {
+   "prep": [
+    ["pork", "Nacken nehmen; in 3 cm große Würfel schneiden"],
+    ["onion", "die Hälfte in Ringe für die Marinade, den Rest in Stücke für die Spieße schneiden"],
+    ["bellpepper", "in 3 cm große Quadrate schneiden"],
+    ["tomato", "in Spalten schneiden"],
+    ["cucumber", "in Scheiben schneiden"],
+    ["dill", "hacken"]
+   ],
+   "steps": [
+    {"t": "Schwein ({Q pork}) mit Honig ({Q honey}), Senf ({Q mustard}), Zitronensaft ({Q lemon}), Salz, Pfeffer und Zwiebelringen mischen und mit den Händen gut durchkneten.", "why": "Die Zwiebel gibt Saft ab und wirkt als Marinade; Honig sorgt für eine braune Kruste."},
+    {"t": "Mindestens 30 Minuten marinieren, besser über Nacht im Kühlschrank."},
+    {"t": "Fleisch abwechselnd mit Paprika ({Q bellpepper}) und Zwiebelstücken locker auf Spieße stecken.", "why": "Zwischen den Stücken muss Hitze durchkommen, damit das Fleisch gleichmäßig gart."},
+    {"t": "{GRILL 15}", "sub": ["Alle 3–4 Minuten wenden."], "ok": "Das Fleisch hat dunkle Röststellen, der Saft ist klar."},
+    {"t": "Mit Fladenbrot ({Q pita}), Tomaten ({Q tomato}), Gurken ({Q cucumber}) und Dill ({Q dill}) servieren."}
+   ],
+   "swap": "Schwein — Hähnchenschenkel. Ohne Grill — Ofen 220 °C auf dem Rost, 20 Minuten."
+  }
+ },
+ "wb-steak-peppers": {
+  "ru": {
+   "prep": [
+    ["beef", "нарежь полосками поперёк волокон"],
+    ["onion", "нарежь полукольцами"],
+    ["bellpepper", "нарежь полосками"],
+    ["capers", "промой"],
+    ["basil", "оборви листья"]
+   ],
+   "steps": [
+    {"t": "Отвари булгур ({Q bulgur}) в подсоленной воде. {BOIL 12}", "fire": "low", "sub": ["Затем накрой и дай постоять 5 минут."]},
+    {"t": "Посоли говядину ({Q beef}) и обжарь на сильном огне на масле ({Q oil}). {FRY 4}", "fire": "high", "ok": "Снаружи корочка.", "sub": ["Выложи на тарелку."], "why": "Мясо вынимаем, чтобы не пережарить, пока тушатся овощи."},
+    {"t": "В той же сковороде обжарь лук ({Q onion}) и перец ({Q bellpepper}). {FRY 5}", "fire": "midhigh", "ok": "Перец мягкий, с подпалинами."},
+    {"t": "Вмешай томаты ({Q tomatoescan}), каперсы ({Q capers}) и хлопья чили, верни мясо. {STEW 15}", "fire": "low", "ok": "Соус густой, мясо мягкое."},
+    {"t": "Посыпь базиликом ({Q basil}) и подавай с булгуром."}
+   ],
+   "swap": "Булгур — рисом или пастой. Каперсы — маслинами."
+  },
+  "en": {
+   "prep": [
+    ["beef", "cut into strips across the grain"],
+    ["onion", "slice"],
+    ["bellpepper", "cut into strips"],
+    ["capers", "rinse"],
+    ["basil", "pick the leaves"]
+   ],
+   "steps": [
+    {"t": "Cook the bulgur ({Q bulgur}) in salted water. {BOIL 12}", "fire": "low", "sub": ["Then cover and rest for 5 minutes."]},
+    {"t": "Salt the beef ({Q beef}) and sear over high heat in the oil ({Q oil}). {FRY 4}", "fire": "high", "ok": "Crust on the outside.", "sub": ["Set aside on a plate."], "why": "The meat comes out so it doesn’t overcook while the vegetables cook."},
+    {"t": "In the same pan fry the onion ({Q onion}) and pepper ({Q bellpepper}). {FRY 5}", "fire": "midhigh", "ok": "The peppers are soft and charred in places."},
+    {"t": "Stir in the tomatoes ({Q tomatoescan}), capers ({Q capers}) and chilli flakes and return the meat. {STEW 15}", "fire": "low", "ok": "The sauce is thick and the meat tender."},
+    {"t": "Scatter with the basil ({Q basil}) and serve with the bulgur."}
+   ],
+   "swap": "Bulgur — rice or pasta. Capers — olives."
+  },
+  "de": {
+   "prep": [
+    ["beef", "quer zur Faser in Streifen schneiden"],
+    ["onion", "in Halbringe schneiden"],
+    ["bellpepper", "in Streifen schneiden"],
+    ["capers", "abspülen"],
+    ["basil", "Blätter abzupfen"]
+   ],
+   "steps": [
+    {"t": "Bulgur ({Q bulgur}) in Salzwasser kochen. {BOIL 12}", "fire": "low", "sub": ["Dann zudecken und 5 Minuten ziehen lassen."]},
+    {"t": "Rindfleisch ({Q beef}) salzen und bei starker Hitze im Öl ({Q oil}) scharf anbraten. {FRY 4}", "fire": "high", "ok": "Außen eine Kruste.", "sub": ["Auf einen Teller geben."], "why": "Das Fleisch kommt heraus, damit es beim Gemüsegaren nicht übergart."},
+    {"t": "In derselben Pfanne Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) braten. {FRY 5}", "fire": "midhigh", "ok": "Die Paprika ist weich und stellenweise angeröstet."},
+    {"t": "Tomaten ({Q tomatoescan}), Kapern ({Q capers}) und Chiliflocken unterrühren, das Fleisch zurückgeben. {STEW 15}", "fire": "low", "ok": "Die Soße ist dick, das Fleisch zart."},
+    {"t": "Mit Basilikum ({Q basil}) bestreuen und mit Bulgur servieren."}
+   ],
+   "swap": "Bulgur — Reis oder Pasta. Kapern — Oliven."
+  }
+ },
+ "wb-taco-salad": {
+  "ru": {
+   "prep": [
+    ["tortilla", "нарежь треугольниками и сбрызни водой или маслом"],
+    ["chicken", "нарежь кубиками 2 см"],
+    ["beans", "слей и промой"],
+    ["onion", "нарежь мелко"],
+    ["tomato", "нарежь кубиками"],
+    ["lettuce", "нарежь полосками"],
+    ["avocado", "нарежь кубиками"],
+    ["cheese", "натри"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Запеки треугольники тортильи ({Q tortilla}) в один слой."], "ok": "Чипсы хрустят."},
+    {"t": "Приправь курицу ({Q chicken}) паприкой, хлопьями чили и солью, обжарь на сухой сковороде. {FRY 7}", "fire": "midhigh", "ok": "Курица подрумянилась, внутри белая."},
+    {"t": "Добавь фасоль ({Q beans}) и лук ({Q onion}) и прогрей 2 минуты."},
+    {"t": "Выложи салат ({Q lettuce}), помидоры ({Q tomato}) и авокадо ({Q avocado}), сверху тёплую курицу с фасолью."},
+    {"t": "Посыпь сыром ({Q cheese}), добавь йогурт ({Q yogurt}), чипсы и кинзу ({Q cilantro}) прямо перед подачей.", "why": "Чипсы кладём в последний момент, чтобы не размякли."}
+   ],
+   "swap": "Курица — фаршем. Йогурт — сальсой."
+  },
+  "en": {
+   "prep": [
+    ["tortilla", "cut into triangles and spray with water or oil"],
+    ["chicken", "cut into 2 cm cubes"],
+    ["beans", "drain and rinse"],
+    ["onion", "chop finely"],
+    ["tomato", "dice"],
+    ["lettuce", "shred"],
+    ["avocado", "dice"],
+    ["cheese", "grate"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla ({Q tortilla}) triangles in a single layer."], "ok": "The chips are crisp."},
+    {"t": "Season the chicken ({Q chicken}) with paprika, chilli flakes and salt and fry in a dry pan. {FRY 7}", "fire": "midhigh", "ok": "The chicken is browned and white inside."},
+    {"t": "Add the beans ({Q beans}) and onion ({Q onion}) and warm through for 2 minutes."},
+    {"t": "Arrange the lettuce ({Q lettuce}), tomatoes ({Q tomato}) and avocado ({Q avocado}) with the warm chicken and beans on top."},
+    {"t": "Sprinkle with the cheese ({Q cheese}) and add the yogurt ({Q yogurt}), chips and cilantro ({Q cilantro}) just before serving.", "why": "The chips go on last so they stay crunchy."}
+   ],
+   "swap": "Chicken — mince. Yogurt — salsa."
+  },
+  "de": {
+   "prep": [
+    ["tortilla", "in Dreiecke schneiden und mit Wasser oder Öl besprühen"],
+    ["chicken", "in 2 cm große Würfel schneiden"],
+    ["beans", "abgießen und abspülen"],
+    ["onion", "fein hacken"],
+    ["tomato", "würfeln"],
+    ["lettuce", "in Streifen schneiden"],
+    ["avocado", "würfeln"],
+    ["cheese", "reiben"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Die Tortilladreiecke ({Q tortilla}) in einer Lage backen."], "ok": "Die Chips sind knusprig."},
+    {"t": "Hähnchen ({Q chicken}) mit Paprikapulver, Chiliflocken und Salz würzen und in einer trockenen Pfanne braten. {FRY 7}", "fire": "midhigh", "ok": "Das Hähnchen ist gebräunt und innen weiß."},
+    {"t": "Bohnen ({Q beans}) und Zwiebel ({Q onion}) dazugeben und 2 Minuten erwärmen."},
+    {"t": "Salat ({Q lettuce}), Tomaten ({Q tomato}) und Avocado ({Q avocado}) anrichten, warmes Hähnchen mit Bohnen darauf."},
+    {"t": "Mit Käse ({Q cheese}) bestreuen, Joghurt ({Q yogurt}), Chips und Koriander ({Q cilantro}) erst kurz vor dem Servieren dazugeben.", "why": "Die Chips kommen zuletzt drauf, damit sie knusprig bleiben."}
+   ],
+   "swap": "Hähnchen — Hack. Joghurt — Salsa."
+  }
+ },
+ "wb-loco-moco": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь тонкими полукольцами"],
+    ["mushrooms", "нарежь пластинами"],
+    ["greenonion", "порежь"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Разведи бульон: {ML 120} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Сформуй из фарша ({Q beefmince}) котлету толщиной 2 см, посоли и поперчи. {GRILL 8}", "sub": ["Переверни один раз."], "ok": "Корочка тёмная, сок прозрачный.", "why": "Не дави котлету лопаткой — сок вытечет."},
+    {"t": "Обжарь лук ({Q onion}) и грибы ({Q mushrooms}) на масле ({Q oil}), всыпь муку ({Q flour}), затем влей бульон и соевый соус ({Q soy}). {STEW 5}", "fire": "low", "ok": "Подливка гладкая и коричневая."},
+    {"t": "Пожарь яйцо ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Белок схватился, желток жидкий."},
+    {"t": "Выложи рис, сверху котлету, подливку и яйцо, посыпь зелёным луком ({Q greenonion}).", "why": "Это гавайская классика: жидкий желток смешивается с подливкой."}
+   ],
+   "swap": "Гриль — сковорода, по 4 минуты с каждой стороны."
+  },
+  "en": {
+   "prep": [
+    ["onion", "slice thinly"],
+    ["mushrooms", "slice"],
+    ["greenonion", "chop"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Make the stock: {ML 120} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Shape the mince ({Q beefmince}) into a 2 cm thick patty and season. {GRILL 8}", "sub": ["Turn once."], "ok": "Dark crust and clear juices.", "why": "Don’t press the patty with the spatula — the juice runs out."},
+    {"t": "Fry the onion ({Q onion}) and mushrooms ({Q mushrooms}) in the oil ({Q oil}), sprinkle in the flour ({Q flour}), then pour in the stock and soy sauce ({Q soy}). {STEW 5}", "fire": "low", "ok": "The gravy is smooth and brown."},
+    {"t": "Fry the egg ({Q egg}). {FRY 3}", "fire": "mid", "ok": "The white is set and the yolk runny."},
+    {"t": "Layer the rice, patty, gravy and egg and sprinkle with the green onion ({Q greenonion}).", "why": "A Hawaiian classic: the runny yolk mixes into the gravy."}
+   ],
+   "swap": "No grill — a pan, 4 minutes each side."
+  },
+  "de": {
+   "prep": [
+    ["onion", "in dünne Halbringe schneiden"],
+    ["mushrooms", "in Scheiben schneiden"],
+    ["greenonion", "hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Brühe ansetzen: {ML 120} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Das Hack ({Q beefmince}) zu einem 2 cm dicken Patty formen und würzen. {GRILL 8}", "sub": ["Einmal wenden."], "ok": "Dunkle Kruste, klarer Saft.", "why": "Das Patty nicht mit dem Wender drücken — sonst läuft der Saft heraus."},
+    {"t": "Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) im Öl ({Q oil}) braten, Mehl ({Q flour}) einstreuen, dann Brühe und Sojasoße ({Q soy}) angießen. {STEW 5}", "fire": "low", "ok": "Die Soße ist glatt und braun."},
+    {"t": "Das Ei ({Q egg}) braten. {FRY 3}", "fire": "mid", "ok": "Das Eiweiß ist gestockt, das Eigelb flüssig."},
+    {"t": "Reis, Patty, Soße und Ei übereinander anrichten und mit Frühlingszwiebel ({Q greenonion}) bestreuen.", "why": "Ein hawaiianischer Klassiker: Das flüssige Eigelb vermischt sich mit der Soße."}
+   ],
+   "swap": "Ohne Grill — Pfanne, je Seite 4 Minuten."
+  }
+ }
+}

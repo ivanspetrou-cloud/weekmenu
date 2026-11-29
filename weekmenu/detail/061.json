@@ -1,0 +1,347 @@
+{
+ "wb-tuna-melt": {
+  "ru": {
+   "prep": [
+    ["tuna", "слей"],
+    ["celery", "нарежь очень мелко"],
+    ["onion", "нарежь очень мелко"],
+    ["mozzarella", "нарежь ломтиками"],
+    ["tomato", "нарежь кружками"],
+    ["bun", "разрежь пополам"],
+    ["", "Разогрей духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай тунец ({Q tuna}) с сельдереем ({Q celery}), луком ({Q onion}), майонезом ({Q mayo}), йогуртом ({Q yogurt}) и перцем.", "why": "Сельдерей даёт хруст и свежесть, без него начинка однообразная."},
+    {"t": "Выложи начинку на половинки булочки ({Q bun}) горкой."},
+    {"t": "Сверху положи кружок помидора ({Q tomato}) и моцареллу ({Q mozzarella})."},
+    {"t": "{BAKE 200 6}", "ok": "Сыр расплавился и пузырится, края булочки хрустят."},
+    {"t": "Подавай с листом салата ({Q lettuce})."}
+   ],
+   "swap": "Моцарелла — чеддером. Булочка — тостовым хлебом."
+  },
+  "en": {
+   "prep": [
+    ["tuna", "drain"],
+    ["celery", "chop very finely"],
+    ["onion", "chop very finely"],
+    ["mozzarella", "slice"],
+    ["tomato", "slice"],
+    ["bun", "split"],
+    ["", "Preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the tuna ({Q tuna}) with the celery ({Q celery}), onion ({Q onion}), mayo ({Q mayo}), yogurt ({Q yogurt}) and pepper.", "why": "Celery adds crunch and freshness; without it the filling is flat."},
+    {"t": "Pile the filling onto the bun halves ({Q bun})."},
+    {"t": "Top with a slice of tomato ({Q tomato}) and the mozzarella ({Q mozzarella})."},
+    {"t": "{BAKE 200 6}", "ok": "The cheese is melted and bubbling and the bun edges crisp."},
+    {"t": "Serve with a lettuce leaf ({Q lettuce})."}
+   ],
+   "swap": "Mozzarella — cheddar. Bun — sliced bread."
+  },
+  "de": {
+   "prep": [
+    ["tuna", "abtropfen lassen"],
+    ["celery", "sehr fein hacken"],
+    ["onion", "sehr fein hacken"],
+    ["mozzarella", "in Scheiben schneiden"],
+    ["tomato", "in Scheiben schneiden"],
+    ["bun", "aufschneiden"],
+    ["", "Den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Thunfisch ({Q tuna}) mit Sellerie ({Q celery}), Zwiebel ({Q onion}), Mayo ({Q mayo}), Joghurt ({Q yogurt}) und Pfeffer mischen.", "why": "Sellerie bringt Biss und Frische, ohne ihn ist die Füllung eintönig."},
+    {"t": "Die Füllung auf die Brötchenhälften ({Q bun}) häufen."},
+    {"t": "Eine Tomatenscheibe ({Q tomato}) und Mozzarella ({Q mozzarella}) darauflegen."},
+    {"t": "{BAKE 200 6}", "ok": "Der Käse ist geschmolzen und blubbert, die Brötchenränder sind knusprig."},
+    {"t": "Mit einem Salatblatt ({Q lettuce}) servieren."}
+   ],
+   "swap": "Mozzarella — Cheddar. Brötchen — Toastbrot."
+  }
+ },
+ "wb-tuna-herb-salad": {
+  "ru": {
+   "prep": [
+    ["lemon", "сними цедру и выжми сок"],
+    ["basil", "мелко порежь"],
+    ["parsley", "мелко порежь"],
+    ["tuna", "слей"],
+    ["whitebeans", "слей и промой"],
+    ["lettuce", "промой и нарежь"],
+    ["tomato", "нарежь"],
+    ["cucumber", "нарежь"]
+   ],
+   "steps": [
+    {"t": "Взбей лимонный сок и цедру ({Q lemon}), горчицу ({Q mustard}), масло ({Q oil}), соль, перец, базилик ({Q basil}), петрушку ({Q parsley}) и щепотку розмарина.", "ok": "Заправка густая, ярко-зелёная."},
+    {"t": "Смешай тунец ({Q tuna}) и фасоль ({Q whitebeans}) с половиной заправки и оставь на 5 минут.", "why": "Фасоль впитывает заправку и перестаёт быть пресной."},
+    {"t": "Выложи салат ({Q lettuce}), помидор ({Q tomato}) и огурец ({Q cucumber})."},
+    {"t": "Сверху — тунец с фасолью, полей остатком заправки."},
+    {"t": "Подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Добавь красный лук или маслины."
+  },
+  "en": {
+   "prep": [
+    ["lemon", "zest and squeeze"],
+    ["basil", "chop finely"],
+    ["parsley", "chop finely"],
+    ["tuna", "drain"],
+    ["whitebeans", "drain and rinse"],
+    ["lettuce", "rinse and chop"],
+    ["tomato", "chop"],
+    ["cucumber", "chop"]
+   ],
+   "steps": [
+    {"t": "Whisk the lemon juice and zest ({Q lemon}), mustard ({Q mustard}), oil ({Q oil}), salt, pepper, basil ({Q basil}), parsley ({Q parsley}) and a pinch of rosemary.", "ok": "The dressing is thick and bright green."},
+    {"t": "Mix the tuna ({Q tuna}) and beans ({Q whitebeans}) with half the dressing and leave for 5 minutes.", "why": "The beans soak up the dressing and stop being bland."},
+    {"t": "Arrange the lettuce ({Q lettuce}), tomato ({Q tomato}) and cucumber ({Q cucumber})."},
+    {"t": "Top with the tuna and beans and pour over the rest of the dressing."},
+    {"t": "Serve with the bread ({Q bread})."}
+   ],
+   "swap": "Add red onion or olives."
+  },
+  "de": {
+   "prep": [
+    ["lemon", "Schale abreiben und auspressen"],
+    ["basil", "fein hacken"],
+    ["parsley", "fein hacken"],
+    ["tuna", "abtropfen lassen"],
+    ["whitebeans", "abgießen und abspülen"],
+    ["lettuce", "waschen und schneiden"],
+    ["tomato", "schneiden"],
+    ["cucumber", "schneiden"]
+   ],
+   "steps": [
+    {"t": "Zitronensaft und -schale ({Q lemon}), Senf ({Q mustard}), Öl ({Q oil}), Salz, Pfeffer, Basilikum ({Q basil}), Petersilie ({Q parsley}) und eine Prise Rosmarin verquirlen.", "ok": "Das Dressing ist dick und leuchtend grün."},
+    {"t": "Thunfisch ({Q tuna}) und Bohnen ({Q whitebeans}) mit der Hälfte des Dressings mischen und 5 Minuten ziehen lassen.", "why": "Die Bohnen nehmen das Dressing auf und schmecken nicht mehr fad."},
+    {"t": "Salat ({Q lettuce}), Tomate ({Q tomato}) und Gurke ({Q cucumber}) anrichten."},
+    {"t": "Thunfisch mit Bohnen darauf geben und mit dem restlichen Dressing beträufeln."},
+    {"t": "Mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Rote Zwiebel oder Oliven dazu."
+  }
+ },
+ "wb-gambas": {
+  "ru": {
+   "prep": [
+    ["shrimp", "очисти, оставив хвостики; обсуши"],
+    ["garlic", "нарежь тонкими пластинками"],
+    ["parsley", "порежь"],
+    ["tomato", "нарежь дольками, посоли"],
+    ["lettuce", "промой"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) с чесноком ({Q garlic}) и щепоткой чили. {FRY 2}", "fire": "low", "ok": "Чеснок светло-золотистый, масло пахнет.", "why": "Начинаем с холодного масла — чеснок отдаёт аромат и не горит."},
+    {"t": "Добавь креветки ({Q shrimp}) и паприку. {FRY 4}", "fire": "mid", "sub": ["Переверни креветки на середине."], "ok": "Креветки розовые и закрутились в букву «С».", "why": "Если креветки свернулись в «О» — переварены и стали резиновыми."},
+    {"t": "Посоли, сбрызни лимоном ({Q lemon}) и посыпь петрушкой ({Q parsley})."},
+    {"t": "Подавай прямо в сковороде с хлебом ({Q bread}) — им макают чесночное масло — и салатом из помидоров ({Q tomato}) и листьев ({Q lettuce})."}
+   ],
+   "swap": "Хлеб — пастой: вмешай в масло с креветками."
+  },
+  "en": {
+   "prep": [
+    ["shrimp", "peel, leaving the tails on; pat dry"],
+    ["garlic", "slice thinly"],
+    ["parsley", "chop"],
+    ["tomato", "cut into wedges and salt"],
+    ["lettuce", "rinse"]
+   ],
+   "steps": [
+    {"t": "Warm the oil ({Q oil}) with the garlic ({Q garlic}) and a pinch of chilli. {FRY 2}", "fire": "low", "ok": "The garlic is pale gold and the oil smells.", "why": "Starting from cold oil lets the garlic release flavour without burning."},
+    {"t": "Add the shrimp ({Q shrimp}) and paprika. {FRY 4}", "fire": "mid", "sub": ["Turn the shrimp halfway."], "ok": "The shrimp are pink and curled into a “C”.", "why": "Shrimp curled into an “O” are overcooked and rubbery."},
+    {"t": "Salt, squeeze over the lemon ({Q lemon}) and sprinkle with parsley ({Q parsley})."},
+    {"t": "Serve straight from the pan with the bread ({Q bread}) for dipping into the garlic oil and a salad of tomatoes ({Q tomato}) and leaves ({Q lettuce})."}
+   ],
+   "swap": "Bread — pasta tossed in the shrimp oil."
+  },
+  "de": {
+   "prep": [
+    ["shrimp", "schälen, Schwanzflossen dranlassen; trocken tupfen"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["parsley", "hacken"],
+    ["tomato", "in Spalten schneiden und salzen"],
+    ["lettuce", "waschen"]
+   ],
+   "steps": [
+    {"t": "Öl ({Q oil}) mit Knoblauch ({Q garlic}) und einer Prise Chili erwärmen. {FRY 2}", "fire": "low", "ok": "Der Knoblauch ist hellgolden, das Öl duftet.", "why": "Mit kaltem Öl beginnen — der Knoblauch gibt Aroma ab, ohne zu verbrennen."},
+    {"t": "Garnelen ({Q shrimp}) und Paprikapulver dazugeben. {FRY 4}", "fire": "mid", "sub": ["Die Garnelen nach der Hälfte wenden."], "ok": "Die Garnelen sind rosa und zu einem „C“ gekrümmt.", "why": "Zu einem „O“ gerollte Garnelen sind übergart und gummiartig."},
+    {"t": "Salzen, mit Zitrone ({Q lemon}) beträufeln und mit Petersilie ({Q parsley}) bestreuen."},
+    {"t": "Direkt in der Pfanne mit Brot ({Q bread}) zum Tunken ins Knoblauchöl und Salat aus Tomaten ({Q tomato}) und Blättern ({Q lettuce}) servieren."}
+   ],
+   "swap": "Brot — Pasta, im Garnelenöl geschwenkt."
+  }
+ },
+ "wb-keralan-prawns": {
+  "ru": {
+   "prep": [
+    ["shrimp", "очисти и обсуши"],
+    ["onion", "нарежь тонко"],
+    ["ginger", "натри"],
+    ["chili", "нарежь"],
+    ["cilantro", "порежь"],
+    ["rice", "промой до прозрачной воды"]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Смешай креветки ({Q shrimp}) с куркумой, кориандром, паприкой и солью."},
+    {"t": "Обжарь лук ({Q onion}), имбирь ({Q ginger}) и чили ({Q chili}) на масле ({Q oil}). {FRY 4}", "fire": "mid", "ok": "Лук мягкий и золотистый."},
+    {"t": "Добавь креветки. {FRY 3}", "fire": "midhigh", "ok": "Креветки порозовели."},
+    {"t": "Влей кокосовое молоко ({Q coconutmilk}) и лимонный сок ({Q lemon}), прогрей. {STEW 3}", "fire": "low", "ok": "Соус золотисто-жёлтый и чуть загустел.", "why": "Креветки быстро становятся жёсткими — только прогреваем."},
+    {"t": "Подавай с рисом и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Креветки — белой рыбой. Добавь горсть шпината."
+  },
+  "en": {
+   "prep": [
+    ["shrimp", "peel and pat dry"],
+    ["onion", "slice thinly"],
+    ["ginger", "grate"],
+    ["chili", "chop"],
+    ["cilantro", "chop"],
+    ["rice", "rinse until the water runs clear"]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Toss the shrimp ({Q shrimp}) with turmeric, coriander, paprika and salt."},
+    {"t": "Fry the onion ({Q onion}), ginger ({Q ginger}) and chilli ({Q chili}) in the oil ({Q oil}). {FRY 4}", "fire": "mid", "ok": "The onion is soft and golden."},
+    {"t": "Add the shrimp. {FRY 3}", "fire": "midhigh", "ok": "The shrimp have turned pink."},
+    {"t": "Pour in the coconut milk ({Q coconutmilk}) and lemon juice ({Q lemon}) and warm through. {STEW 3}", "fire": "low", "ok": "The sauce is golden yellow and slightly thickened.", "why": "Shrimp toughen quickly — just warm them."},
+    {"t": "Serve with the rice and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Shrimp — white fish. Add a handful of spinach."
+  },
+  "de": {
+   "prep": [
+    ["shrimp", "schälen und trocken tupfen"],
+    ["onion", "in dünne Scheiben schneiden"],
+    ["ginger", "reiben"],
+    ["chili", "hacken"],
+    ["cilantro", "hacken"],
+    ["rice", "waschen, bis das Wasser klar ist"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Garnelen ({Q shrimp}) mit Kurkuma, Koriander, Paprikapulver und Salz mischen."},
+    {"t": "Zwiebel ({Q onion}), Ingwer ({Q ginger}) und Chili ({Q chili}) im Öl ({Q oil}) braten. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich und goldgelb."},
+    {"t": "Garnelen dazugeben. {FRY 3}", "fire": "midhigh", "ok": "Die Garnelen sind rosa."},
+    {"t": "Kokosmilch ({Q coconutmilk}) und Zitronensaft ({Q lemon}) angießen und erwärmen. {STEW 3}", "fire": "low", "ok": "Die Soße ist goldgelb und leicht eingedickt.", "why": "Garnelen werden schnell zäh — nur erwärmen."},
+    {"t": "Mit Reis und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Garnelen — weißer Fisch. Eine Handvoll Spinat dazu."
+  }
+ },
+ "wb-shrimp-broccoli": {
+  "ru": {
+   "prep": [
+    ["broccoli", "разбери на соцветия"],
+    ["garlic", "нарежь тонко"],
+    ["shrimp", "очисти и обсуши"],
+    ["rice", "промой до прозрачной воды"],
+    ["", "Разведи крахмал ({Q starch}) в воде ({ML 50})."]
+   ],
+   "steps": [
+    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
+    {"t": "Опусти брокколи ({Q broccoli}) в кипящую подсоленную воду. {BOIL 2}", "fire": "high", "sub": ["Слей."], "ok": "Ярко-зелёная, но ещё твёрдая.", "why": "Бланшировка — и брокколи дойдёт на сковороде за минуту, не потемнев."},
+    {"t": "Обжарь чеснок на масле ({Q oil}) 30 секунд, добавь креветки ({Q shrimp}). {FRY 3}", "fire": "high", "ok": "Креветки розовые."},
+    {"t": "Вмешай брокколи, соевый соус ({Q soy}) и крахмал с водой. {FRY 2}", "fire": "high", "ok": "Соус загустел и блестит на брокколи."},
+    {"t": "Подавай с рисом."}
+   ],
+   "swap": "Креветки — курицей. Добавь имбирь и чили."
+  },
+  "en": {
+   "prep": [
+    ["broccoli", "break into florets"],
+    ["garlic", "slice thinly"],
+    ["shrimp", "peel and pat dry"],
+    ["rice", "rinse until the water runs clear"],
+    ["", "Mix the starch ({Q starch}) into the water ({ML 50})."]
+   ],
+   "steps": [
+    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
+    {"t": "Drop the broccoli ({Q broccoli}) into boiling salted water. {BOIL 2}", "fire": "high", "sub": ["Drain."], "ok": "Bright green but still firm.", "why": "Blanched, it finishes in the pan in a minute without dulling."},
+    {"t": "Fry the garlic in the oil ({Q oil}) for 30 seconds and add the shrimp ({Q shrimp}). {FRY 3}", "fire": "high", "ok": "The shrimp are pink."},
+    {"t": "Stir in the broccoli, soy sauce ({Q soy}) and starch water. {FRY 2}", "fire": "high", "ok": "The sauce has thickened and glazes the broccoli."},
+    {"t": "Serve with the rice."}
+   ],
+   "swap": "Shrimp — chicken. Add ginger and chilli."
+  },
+  "de": {
+   "prep": [
+    ["broccoli", "in Röschen teilen"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["shrimp", "schälen und trocken tupfen"],
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["", "Stärke ({Q starch}) in Wasser ({ML 50}) anrühren."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
+    {"t": "Brokkoli ({Q broccoli}) in kochendes Salzwasser geben. {BOIL 2}", "fire": "high", "sub": ["Abgießen."], "ok": "Leuchtend grün, aber noch fest.", "why": "Blanchiert gart er in der Pfanne in einer Minute fertig, ohne grau zu werden."},
+    {"t": "Knoblauch 30 Sekunden im Öl ({Q oil}) braten und die Garnelen ({Q shrimp}) dazugeben. {FRY 3}", "fire": "high", "ok": "Die Garnelen sind rosa."},
+    {"t": "Brokkoli, Sojasoße ({Q soy}) und das Stärkewasser unterrühren. {FRY 2}", "fire": "high", "ok": "Die Soße ist eingedickt und glänzt auf dem Brokkoli."},
+    {"t": "Mit Reis servieren."}
+   ],
+   "swap": "Garnelen — Hähnchen. Ingwer und Chili dazu."
+  }
+ },
+ "wb-pad-thai": {
+  "ru": {
+   "prep": [
+    ["ricenoodles", "замочи в горячей воде на 10 минут и слей"],
+    ["shrimp", "очисти"],
+    ["tofu", "нарежь мелкими кубиками"],
+    ["garlic", "нарежь мелко"],
+    ["peanuts", "крупно поруби"],
+    ["greenonion", "нарежь кусочками 3 см"],
+    ["cabbage", "нашинкуй тонко"],
+    ["cilantro", "порежь"],
+    ["", "Смешай рыбный соус ({Q fishsauce}), сок лайма ({Q lime}) и сахар ({Q sugar})."]
+   ],
+   "steps": [
+    {"t": "Сильно разогрей масло ({Q oil}) и обжарь чеснок, тофу ({Q tofu}) и креветки ({Q shrimp}). {FRY 3}", "fire": "high", "ok": "Креветки розовые, тофу подрумянился."},
+    {"t": "Сдвинь всё к краю, вбей яйцо ({Q egg}) и перемешай, пока не схватится.", "fire": "high"},
+    {"t": "Добавь лапшу ({Q ricenoodles}), капусту ({Q cabbage}) и соус. {FRY 3}", "fire": "high", "sub": ["Подбрасывай щипцами, чтобы лапша не слиплась."], "ok": "Лапша мягкая, впитала соус и слегка блестит.", "why": "Если лапша сухая и твёрдая — добавь 2 ложки воды."},
+    {"t": "Посыпь арахисом ({Q peanuts}), зелёным луком ({Q greenonion}), кинзой ({Q cilantro}) и хлопьями чили. Подавай с долькой лайма."}
+   ],
+   "swap": "Креветки — курицей. Капуста — ростками сои."
+  },
+  "en": {
+   "prep": [
+    ["ricenoodles", "soak in hot water for 10 minutes and drain"],
+    ["shrimp", "peel"],
+    ["tofu", "cut into small cubes"],
+    ["garlic", "chop finely"],
+    ["peanuts", "chop roughly"],
+    ["greenonion", "cut into 3 cm pieces"],
+    ["cabbage", "shred thinly"],
+    ["cilantro", "chop"],
+    ["", "Mix the fish sauce ({Q fishsauce}), lime juice ({Q lime}) and sugar ({Q sugar})."]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) hard and fry the garlic, tofu ({Q tofu}) and shrimp ({Q shrimp}). {FRY 3}", "fire": "high", "ok": "The shrimp are pink and the tofu browned."},
+    {"t": "Push everything aside, crack in the egg ({Q egg}) and scramble until set.", "fire": "high"},
+    {"t": "Add the noodles ({Q ricenoodles}), cabbage ({Q cabbage}) and sauce. {FRY 3}", "fire": "high", "sub": ["Toss with tongs so the noodles don’t clump."], "ok": "The noodles are soft, have soaked up the sauce and look glossy.", "why": "If the noodles are dry and hard, add 2 spoons of water."},
+    {"t": "Scatter with the peanuts ({Q peanuts}), green onion ({Q greenonion}), cilantro ({Q cilantro}) and chilli flakes. Serve with a lime wedge."}
+   ],
+   "swap": "Shrimp — chicken. Cabbage — bean sprouts."
+  },
+  "de": {
+   "prep": [
+    ["ricenoodles", "10 Minuten in heißem Wasser einweichen und abgießen"],
+    ["shrimp", "schälen"],
+    ["tofu", "in kleine Würfel schneiden"],
+    ["garlic", "fein hacken"],
+    ["peanuts", "grob hacken"],
+    ["greenonion", "in 3 cm lange Stücke schneiden"],
+    ["cabbage", "fein hobeln"],
+    ["cilantro", "hacken"],
+    ["", "Fischsoße ({Q fishsauce}), Limettensaft ({Q lime}) und Zucker ({Q sugar}) verrühren."]
+   ],
+   "steps": [
+    {"t": "Öl ({Q oil}) stark erhitzen und Knoblauch, Tofu ({Q tofu}) und Garnelen ({Q shrimp}) braten. {FRY 3}", "fire": "high", "ok": "Die Garnelen sind rosa, der Tofu gebräunt."},
+    {"t": "Alles zur Seite schieben, Ei ({Q egg}) hineingeben und verrühren, bis es stockt.", "fire": "high"},
+    {"t": "Nudeln ({Q ricenoodles}), Kohl ({Q cabbage}) und Soße dazugeben. {FRY 3}", "fire": "high", "sub": ["Mit der Zange schwenken, damit die Nudeln nicht verkleben."], "ok": "Die Nudeln sind weich, haben die Soße aufgenommen und glänzen.", "why": "Sind die Nudeln trocken und hart, 2 Löffel Wasser dazugeben."},
+    {"t": "Mit Erdnüssen ({Q peanuts}), Frühlingszwiebel ({Q greenonion}), Koriander ({Q cilantro}) und Chiliflocken bestreuen. Mit einer Limettenspalte servieren."}
+   ],
+   "swap": "Garnelen — Hähnchen. Kohl — Sojasprossen."
+  }
+ }
+}

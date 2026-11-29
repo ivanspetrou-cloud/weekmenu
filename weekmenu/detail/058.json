@@ -1,0 +1,308 @@
+{
+ "wb-cabbie-claw": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти и нарежь крупно"],
+    ["parsley", "мелко порежь"],
+    ["whitefish", "нарежь порционными кусками"]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}) и разомни в пюре с ложкой масла. {BOIL 20}", "fire": "mid"},
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди, очисти и мелко поруби."]},
+    {"t": "Положи рыбу ({Q whitefish}) в сотейник, залей подсоленной водой, чтобы покрыла. {BOIL 8}", "fire": "low", "sub": ["Вода должна едва дрожать, не кипеть."], "ok": "Рыба белая и расслаивается.", "why": "Бурное кипение разорвёт рыбу на волокна."},
+    {"t": "Растопи масло ({Q butter}), вмешай муку ({Q flour}), затем тонкой струйкой влей молоко ({Q milk}), помешивая. {BOIL 3}", "fire": "low", "sub": ["Добавь мускат, соль, перец и петрушку ({Q parsley})."], "ok": "Соус гладкий и густой, как жидкая сметана."},
+    {"t": "Выложи рыбу на пюре, полей соусом и посыпь рубленым яйцом.", "why": "Шотландское блюдо из Абердина: яйцо и петрушка делают белый соус ярким."}
+   ],
+   "swap": "Треска — хеком или пикшей. Добавь в соус ложку горчицы."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel and chop roughly"],
+    ["parsley", "chop finely"],
+    ["whitefish", "cut into portions"]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}) and mash with a knob of butter. {BOIL 20}", "fire": "mid"},
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool, peel and chop finely."]},
+    {"t": "Put the fish ({Q whitefish}) in a pan and cover with salted water. {BOIL 8}", "fire": "low", "sub": ["The water should just tremble, not boil."], "ok": "The fish is white and flakes.", "why": "A hard boil tears the fish apart."},
+    {"t": "Melt the butter ({Q butter}), stir in the flour ({Q flour}), then pour in the milk ({Q milk}) in a thin stream, stirring. {BOIL 3}", "fire": "low", "sub": ["Add nutmeg, salt, pepper and the parsley ({Q parsley})."], "ok": "The sauce is smooth and thick, like thin cream."},
+    {"t": "Put the fish on the mash, pour over the sauce and scatter with the chopped egg.", "why": "A dish from Aberdeen: egg and parsley brighten the white sauce."}
+   ],
+   "swap": "Cod — hake or haddock. Add a spoon of mustard to the sauce."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen und grob schneiden"],
+    ["parsley", "fein hacken"],
+    ["whitefish", "in Portionsstücke schneiden"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) kochen und mit einem Stück Butter stampfen. {BOIL 20}", "fire": "mid"},
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen, schälen und fein hacken."]},
+    {"t": "Den Fisch ({Q whitefish}) in einen Topf legen und mit Salzwasser bedecken. {BOIL 8}", "fire": "low", "sub": ["Das Wasser soll nur zittern, nicht kochen."], "ok": "Der Fisch ist weiß und zerfällt.", "why": "Sprudelndes Kochen zerreißt den Fisch."},
+    {"t": "Butter ({Q butter}) zerlassen, Mehl ({Q flour}) einrühren und die Milch ({Q milk}) unter Rühren in dünnem Strahl angießen. {BOIL 3}", "fire": "low", "sub": ["Muskat, Salz, Pfeffer und Petersilie ({Q parsley}) dazugeben."], "ok": "Die Soße ist glatt und dick wie flüssige Sahne."},
+    {"t": "Fisch auf das Püree legen, mit Soße übergießen und mit dem gehackten Ei bestreuen.", "why": "Ein Gericht aus Aberdeen: Ei und Petersilie machen die weiße Soße lebendig."}
+   ],
+   "swap": "Kabeljau — Seehecht oder Schellfisch. Einen Löffel Senf in die Soße."
+  }
+ },
+ "wb-fish-tagine": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь полукольцами"],
+    ["garlic", "нарежь мелко"],
+    ["bellpepper", "нарежь полосками"],
+    ["whitefish", "нарежь кусками 5 см, посоли"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}), чеснок и перец ({Q bellpepper}) на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие."},
+    {"t": "Добавь зиру, паприку, кориандр, щепотку корицы и хлопьев чили, через 30 секунд — томаты ({Q tomatoescan}) и воду ({ML 50}). {STEW 10}", "fire": "low", "ok": "Соус загустел и пахнет пряно."},
+    {"t": "Положи рыбу ({Q whitefish}) в соус, сбрызни лимонным соком ({Q lemon}) и накрой. {STEW 10}", "fire": "low", "sub": ["Не мешай — поливай рыбу соусом ложкой."], "ok": "Рыба белая и расслаивается.", "why": "Рыбу кладём в готовый соус в конце — так она не разваливается."},
+    {"t": "Залей кускус ({Q couscous}) кипятком 1:1,5 с солью, накрой на 5 минут, разрыхли вилкой."},
+    {"t": "Подавай рыбу на кускусе с кинзой ({Q cilantro})."}
+   ],
+   "swap": "Добавь маслины. Кускус — рисом."
+  },
+  "en": {
+   "prep": [
+    ["onion", "slice"],
+    ["garlic", "chop finely"],
+    ["bellpepper", "cut into strips"],
+    ["whitefish", "cut into 5 cm pieces and salt"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}), garlic and pepper ({Q bellpepper}) in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft."},
+    {"t": "Add the cumin, paprika, coriander and a pinch each of cinnamon and chilli flakes; after 30 seconds add the tomatoes ({Q tomatoescan}) and water ({ML 50}). {STEW 10}", "fire": "low", "ok": "The sauce has thickened and smells spicy."},
+    {"t": "Lay the fish ({Q whitefish}) in the sauce, squeeze over the lemon ({Q lemon}) and cover. {STEW 10}", "fire": "low", "sub": ["Don’t stir — spoon the sauce over the fish."], "ok": "The fish is white and flakes.", "why": "The fish goes into the finished sauce at the end so it stays whole."},
+    {"t": "Pour boiling salted water over the couscous ({Q couscous}) at 1:1.5, cover for 5 minutes and fluff with a fork."},
+    {"t": "Serve the fish on the couscous with the cilantro ({Q cilantro})."}
+   ],
+   "swap": "Add olives. Couscous — rice."
+  },
+  "de": {
+   "prep": [
+    ["onion", "in Halbringe schneiden"],
+    ["garlic", "fein hacken"],
+    ["bellpepper", "in Streifen schneiden"],
+    ["whitefish", "in 5 cm große Stücke schneiden und salzen"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "Zwiebel ({Q onion}), Knoblauch und Paprika ({Q bellpepper}) im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich."},
+    {"t": "Kreuzkümmel, Paprikapulver, Koriander und je eine Prise Zimt und Chiliflocken dazugeben, nach 30 Sekunden Tomaten ({Q tomatoescan}) und Wasser ({ML 50}). {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt und duftet würzig."},
+    {"t": "Den Fisch ({Q whitefish}) in die Soße legen, mit Zitronensaft ({Q lemon}) beträufeln und zudecken. {STEW 10}", "fire": "low", "sub": ["Nicht rühren — die Soße mit dem Löffel über den Fisch geben."], "ok": "Der Fisch ist weiß und zerfällt.", "why": "Der Fisch kommt zum Schluss in die fertige Soße, so bleibt er ganz."},
+    {"t": "Couscous ({Q couscous}) im Verhältnis 1:1,5 mit kochendem Salzwasser übergießen, 5 Minuten zudecken und auflockern."},
+    {"t": "Fisch auf dem Couscous mit Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Oliven dazu. Couscous — Reis."
+  }
+ },
+ "wb-fishermans-casserole": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["cheese", "натри"],
+    ["butter", "растопи и смешай с сухарями"],
+    ["", "Разогрей духовку и смажь форму."]
+   ],
+   "steps": [
+    {"t": "Отвари макароны ({Q pasta}) на 2 минуты меньше, чем на упаковке. {BOIL 8}", "fire": "high", "why": "Они дойдут в духовке; полностью сваренные станут мягкими."},
+    {"t": "Припусти лосось ({Q salmon}) в подсоленной воде. {BOIL 8}", "fire": "low", "sub": ["Разбери на крупные кусочки, удали кожу и кости."]},
+    {"t": "Нагрей молоко ({Q milk}) с мукой ({Q flour}), горчицей ({Q mustard}) и половиной сыра ({Q cheese 1/2}), всё время мешая венчиком. {BOIL 3}", "fire": "low", "ok": "Соус густой и гладкий."},
+    {"t": "Смешай макароны, лосось, горошек ({Q peas}), лук ({Q onion}) и соус, посоли, поперчи и выложи в форму."},
+    {"t": "Посыпь сухарями ({Q breadcrumbs}) с маслом ({Q butter}) и оставшимся сыром. {BAKE 190 20}", "ok": "Верх золотистый и хрустит, по краям пузырится соус."}
+   ],
+   "swap": "Лосось — консервированным тунцом. Горошек — кукурузой."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["cheese", "grate"],
+    ["butter", "melt and mix with the breadcrumbs"],
+    ["", "Preheat the oven and grease a dish."]
+   ],
+   "steps": [
+    {"t": "Boil the pasta ({Q pasta}) for 2 minutes less than the packet says. {BOIL 8}", "fire": "high", "why": "It finishes in the oven; fully cooked pasta turns mushy."},
+    {"t": "Poach the salmon ({Q salmon}) in salted water. {BOIL 8}", "fire": "low", "sub": ["Break into large flakes, removing skin and bones."]},
+    {"t": "Heat the milk ({Q milk}) with the flour ({Q flour}), mustard ({Q mustard}) and half the cheese ({Q cheese 1/2}), whisking constantly. {BOIL 3}", "fire": "low", "ok": "The sauce is thick and smooth."},
+    {"t": "Mix the pasta, salmon, peas ({Q peas}), onion ({Q onion}) and sauce, season and spread in the dish."},
+    {"t": "Top with the buttered ({Q butter}) breadcrumbs ({Q breadcrumbs}) and remaining cheese. {BAKE 190 20}", "ok": "The top is golden and crisp and the sauce bubbles at the edges."}
+   ],
+   "swap": "Salmon — canned tuna. Peas — corn."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["cheese", "reiben"],
+    ["butter", "zerlassen und mit den Bröseln mischen"],
+    ["", "Den Ofen vorheizen und eine Form einfetten."]
+   ],
+   "steps": [
+    {"t": "Nudeln ({Q pasta}) 2 Minuten kürzer als angegeben kochen. {BOIL 8}", "fire": "high", "why": "Sie garen im Ofen nach; ganz gekocht werden sie matschig."},
+    {"t": "Lachs ({Q salmon}) in Salzwasser gar ziehen lassen. {BOIL 8}", "fire": "low", "sub": ["In große Stücke zerteilen, Haut und Gräten entfernen."]},
+    {"t": "Milch ({Q milk}) mit Mehl ({Q flour}), Senf ({Q mustard}) und der Hälfte des Käses ({Q cheese 1/2}) unter ständigem Rühren erhitzen. {BOIL 3}", "fire": "low", "ok": "Die Soße ist dick und glatt."},
+    {"t": "Nudeln, Lachs, Erbsen ({Q peas}), Zwiebel ({Q onion}) und Soße mischen, würzen und in die Form geben."},
+    {"t": "Mit den Butter-({Q butter})-Bröseln ({Q breadcrumbs}) und dem restlichen Käse bestreuen. {BAKE 190 20}", "ok": "Die Oberfläche ist goldbraun und knusprig, am Rand blubbert die Soße."}
+   ],
+   "swap": "Lachs — Thunfisch aus der Dose. Erbsen — Mais."
+  }
+ },
+ "wb-herb-crust-fish": {
+  "ru": {
+   "prep": [
+    ["egg", "взбей"],
+    ["potato", "нарежь тонкими дольками"],
+    ["broccoli", "разбери на соцветия"],
+    ["whitefish", "обсуши и посоли"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Измельчи сухари ({Q breadcrumbs}), петрушку ({Q parsley}), укроп ({Q dill}), семечки ({Q seeds}), половину масла ({Q oil 1/2}), соль и перец. {BLEND}", "ok": "Ярко-зелёная влажная крошка."},
+    {"t": "Перемешай картофель ({Q potato}) с оставшимся маслом и солью и выложи на противень. Запекай 10 минут, пока готовишь рыбу.", "why": "Картофелю нужно больше времени, чем рыбе, — даём ему фору."},
+    {"t": "Смажь верх рыбы ({Q whitefish}) яйцом ({Q egg}) и плотно прижми травяную крошку."},
+    {"t": "Положи рыбу к картофелю. {BAKE 200 15}", "ok": "Корочка хрустит, рыба белая и расслаивается."},
+    {"t": "{STEAM 6}", "sub": ["Приготовь брокколи ({Q broccoli})."]},
+    {"t": "Сбрызни рыбу лимонным соком ({Q lemon}) и подавай с картофелем и брокколи."}
+   ],
+   "swap": "Хек — треской или минтаем. Семечки — тёртым пармезаном."
+  },
+  "en": {
+   "prep": [
+    ["egg", "beat"],
+    ["potato", "cut into thin wedges"],
+    ["broccoli", "break into florets"],
+    ["whitefish", "pat dry and salt"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Blitz the breadcrumbs ({Q breadcrumbs}), parsley ({Q parsley}), dill ({Q dill}), seeds ({Q seeds}), half the oil ({Q oil 1/2}), salt and pepper. {BLEND}", "ok": "A bright green, moist crumb."},
+    {"t": "Toss the potatoes ({Q potato}) with the remaining oil and salt and spread on the tray. Bake for 10 minutes while you prepare the fish.", "why": "Potatoes need longer than fish — give them a head start."},
+    {"t": "Brush the top of the fish ({Q whitefish}) with the egg ({Q egg}) and press on the herb crumb firmly."},
+    {"t": "Add the fish to the tray. {BAKE 200 15}", "ok": "The crust is crisp and the fish white and flaky."},
+    {"t": "{STEAM 6}", "sub": ["Cook the broccoli ({Q broccoli})."]},
+    {"t": "Squeeze the lemon ({Q lemon}) over the fish and serve with the potatoes and broccoli."}
+   ],
+   "swap": "Hake — cod or pollock. Seeds — grated parmesan."
+  },
+  "de": {
+   "prep": [
+    ["egg", "verquirlen"],
+    ["potato", "in dünne Spalten schneiden"],
+    ["broccoli", "in Röschen teilen"],
+    ["whitefish", "trocken tupfen und salzen"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Semmelbrösel ({Q breadcrumbs}), Petersilie ({Q parsley}), Dill ({Q dill}), Kerne ({Q seeds}), die Hälfte des Öls ({Q oil 1/2}), Salz und Pfeffer zerkleinern. {BLEND}", "ok": "Leuchtend grüne, feuchte Brösel."},
+    {"t": "Kartoffeln ({Q potato}) mit dem restlichen Öl und Salz mischen und aufs Blech geben. 10 Minuten backen, während du den Fisch vorbereitest.", "why": "Kartoffeln brauchen länger als Fisch — sie bekommen einen Vorsprung."},
+    {"t": "Die Oberseite des Fisches ({Q whitefish}) mit Ei ({Q egg}) bestreichen und die Kräuterbrösel fest andrücken."},
+    {"t": "Den Fisch zu den Kartoffeln legen. {BAKE 200 15}", "ok": "Die Kruste ist knusprig, der Fisch weiß und zart."},
+    {"t": "{STEAM 6}", "sub": ["Den Brokkoli ({Q broccoli}) garen."]},
+    {"t": "Fisch mit Zitronensaft ({Q lemon}) beträufeln und mit Kartoffeln und Brokkoli servieren."}
+   ],
+   "swap": "Seehecht — Kabeljau oder Seelachs. Kerne — geriebener Parmesan."
+  }
+ },
+ "wb-honey-mustard-salmon": {
+  "ru": {
+   "prep": [
+    ["quinoa", "промой в сите до прозрачной воды"],
+    ["greenbeans", "срежь кончики"],
+    ["", "Разогрей духовку и застели противень пергаментом."]
+   ],
+   "steps": [
+    {"t": "Залей киноа ({Q quinoa}) водой 1:2, посоли и свари. {BOIL 15}", "fire": "min", "ok": "Зёрна прозрачные, видны белые колечки-ростки.", "why": "Промывка смывает сапонины — без неё киноа горчит."},
+    {"t": "Смешай мёд ({Q honey}) и горчицу ({Q mustard}). Посоли, поперчи лосось ({Q salmon}) и смажь глазурью."},
+    {"t": "{BAKE 200 15}", "ok": "Глазурь карамелизовалась, лосось в центре чуть розовый и расслаивается."},
+    {"t": "Отвари фасоль ({Q greenbeans}) в подсоленной воде. {BOIL 5}", "fire": "high"},
+    {"t": "Подавай лосось с киноа и фасолью, сбрызни лимоном ({Q lemon})."}
+   ],
+   "swap": "Киноа — рисом. Фасоль — спаржей."
+  },
+  "en": {
+   "prep": [
+    ["quinoa", "rinse in a sieve until the water runs clear"],
+    ["greenbeans", "trim"],
+    ["", "Preheat the oven and line a tray with baking paper."]
+   ],
+   "steps": [
+    {"t": "Cover the quinoa ({Q quinoa}) with water at 1:2, salt and cook. {BOIL 15}", "fire": "min", "ok": "The grains are translucent with little white rings showing.", "why": "Rinsing washes off saponins — without it quinoa tastes bitter."},
+    {"t": "Mix the honey ({Q honey}) and mustard ({Q mustard}). Season the salmon ({Q salmon}) and brush with the glaze."},
+    {"t": "{BAKE 200 15}", "ok": "The glaze has caramelised and the salmon is slightly pink in the centre and flakes."},
+    {"t": "Boil the beans ({Q greenbeans}) in salted water. {BOIL 5}", "fire": "high"},
+    {"t": "Serve the salmon with the quinoa and beans, with a squeeze of lemon ({Q lemon})."}
+   ],
+   "swap": "Quinoa — rice. Beans — asparagus."
+  },
+  "de": {
+   "prep": [
+    ["quinoa", "im Sieb waschen, bis das Wasser klar ist"],
+    ["greenbeans", "putzen"],
+    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Quinoa ({Q quinoa}) mit Wasser im Verhältnis 1:2 bedecken, salzen und kochen. {BOIL 15}", "fire": "min", "ok": "Die Körner sind glasig, kleine weiße Ringe sind sichtbar.", "why": "Waschen entfernt Saponine — ohne schmeckt Quinoa bitter."},
+    {"t": "Honig ({Q honey}) und Senf ({Q mustard}) verrühren. Lachs ({Q salmon}) würzen und mit der Glasur bestreichen."},
+    {"t": "{BAKE 200 15}", "ok": "Die Glasur ist karamellisiert, der Lachs innen leicht rosa und zart."},
+    {"t": "Bohnen ({Q greenbeans}) in Salzwasser kochen. {BOIL 5}", "fire": "high"},
+    {"t": "Lachs mit Quinoa und Bohnen servieren, mit Zitrone ({Q lemon}) beträufeln."}
+   ],
+   "swap": "Quinoa — Reis. Bohnen — Spargel."
+  }
+ },
+ "wb-italian-salmon": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти; крупные разрежь пополам"],
+    ["garlic", "нарежь тонко"],
+    ["capers", "промой"],
+    ["salmon", "обсуши, посоли и обваляй в муке ({Q flour})"]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}). {BOIL 20}", "fire": "mid"},
+    {"t": "Обжарь лосось ({Q salmon}) на масле ({Q oil}) с двух сторон. {FRY 4}", "fire": "midhigh", "ok": "Золотистая корочка, внутри ещё сыро."},
+    {"t": "Добавь чеснок, розмарин, тимьян, томатную пасту ({Q tomatopaste}), каперсы ({Q capers}) и воду ({ML 100}), перемешай вокруг рыбы."},
+    {"t": "{STEW 8}", "fire": "low", "sub": ["Поливай рыбу соусом ложкой."], "ok": "Соус загустел, лосось прошёл насквозь.", "why": "Мука на рыбе загущает соус и не даёт ему быть водянистым."},
+    {"t": "Положи шпинат ({Q spinach}) в соус на последнюю минуту, чтобы опал."},
+    {"t": "Подавай с картофелем, сбрызни лимоном ({Q lemon})."}
+   ],
+   "swap": "Лосось — треской. Картофель — пастой."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel; halve large ones"],
+    ["garlic", "slice thinly"],
+    ["capers", "rinse"],
+    ["salmon", "pat dry, salt and dust in the flour ({Q flour})"]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}). {BOIL 20}", "fire": "mid"},
+    {"t": "Fry the salmon ({Q salmon}) in the oil ({Q oil}) on both sides. {FRY 4}", "fire": "midhigh", "ok": "Golden crust, still raw inside."},
+    {"t": "Add the garlic, rosemary, thyme, tomato paste ({Q tomatopaste}), capers ({Q capers}) and water ({ML 100}) and stir around the fish."},
+    {"t": "{STEW 8}", "fire": "low", "sub": ["Spoon the sauce over the fish."], "ok": "The sauce has thickened and the salmon is cooked through.", "why": "The flour on the fish thickens the sauce so it isn’t watery."},
+    {"t": "Add the spinach ({Q spinach}) to the sauce for the last minute to wilt."},
+    {"t": "Serve with the potatoes and a squeeze of lemon ({Q lemon})."}
+   ],
+   "swap": "Salmon — cod. Potatoes — pasta."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen; große halbieren"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["capers", "abspülen"],
+    ["salmon", "trocken tupfen, salzen und in Mehl ({Q flour}) wenden"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) kochen. {BOIL 20}", "fire": "mid"},
+    {"t": "Lachs ({Q salmon}) im Öl ({Q oil}) von beiden Seiten braten. {FRY 4}", "fire": "midhigh", "ok": "Goldbraune Kruste, innen noch roh."},
+    {"t": "Knoblauch, Rosmarin, Thymian, Tomatenmark ({Q tomatopaste}), Kapern ({Q capers}) und Wasser ({ML 100}) dazugeben und um den Fisch herum verrühren."},
+    {"t": "{STEW 8}", "fire": "low", "sub": ["Die Soße mit dem Löffel über den Fisch geben."], "ok": "Die Soße ist eingedickt, der Lachs durchgegart.", "why": "Das Mehl am Fisch bindet die Soße, damit sie nicht wässrig wird."},
+    {"t": "Spinat ({Q spinach}) für die letzte Minute in die Soße geben, damit er zusammenfällt."},
+    {"t": "Mit Kartoffeln servieren und mit Zitrone ({Q lemon}) beträufeln."}
+   ],
+   "swap": "Lachs — Kabeljau. Kartoffeln — Pasta."
+  }
+ }
+}
