@@ -953,7 +953,7 @@ function detText(text, r, sv, kit, sentence){
   while((m=re.exec(text))){
     html += esc(text.slice(last, m.index));
     const op=m[1], a=m[2].trim().split(/\s+/).filter(Boolean);
-    if(op==='Q'){ const it=r.I.find(x=>x.k===a[0]); html += `<span class="am">${it&&it.g ? fmtQtyPlain(a[0], it.g*sv*(+a[1]||1)).replace(/\s*\(.*\)$/,'') : 'по вкусу'}</span>`; }
+    if(op==='Q'){ const it=r.I.find(x=>x.k===a[0]); html += `<span class="am">${it&&it.g ? fmtQtyPlain(a[0], it.g*sv*fracOf(a[1])).replace(/\s*\(.*\)$/,'') : 'по вкусу'}</span>`; }
     else if(op==='ML'||op==='G'){ const b=(+a[0]||0)*sv, v=Math.max(5, b<50?Math.round(b/5)*5:Math.round(b/10)*10);
       html += `<span class="am">${v>=1000 ? String(Math.round(v/100)/10).replace('.',DEC)+(op==='ML'?' л':' кг') : v+(op==='ML'?' мл':' г')}</span>`; }
     else if(OPS[op]){ const o=OPS[op], d=devFor(op,kit)||o.dev[0]; const fl=window.OPS_L&&OPS_L[op]&&OPS_L[op][d];
@@ -965,6 +965,8 @@ function detText(text, r, sv, kit, sentence){
   if(sentence!==false && !/[.!?…»):;,]$/.test(html.replace(/<[^>]+>/g,''))) html += '.';
   return {html, min, chips};
 }
+// доля из метки {Q ключ 1/2} или {Q ключ 0.5}
+const fracOf = v => { if(!v) return 1; const p=String(v).split('/'); const x = p.length===2 ? (+p[0])/(+p[1]) : +v; return x>0 && isFinite(x) ? x : 1; };
 function howHtml(r, sv, kit){
   const d = detailMode() && detailOf(r.id);
   if(!d) return `<div class="steps">${r.steps.map(s=>`<div class="st" role="button" tabindex="0"><p>${renderStep(s,kit)}</p></div>`).join('')}</div>`;

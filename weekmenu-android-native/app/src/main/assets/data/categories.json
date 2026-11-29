@@ -1,0 +1,47 @@
+{
+ "veg": {
+  "ru": "Овощи и зелень",
+  "en": "Vegetables and herbs",
+  "de": "Gemüse und Kräuter"
+ },
+ "fruit": {
+  "ru": "Фрукты и ягоды",
+  "en": "Fruit and berries",
+  "de": "Obst und Beeren"
+ },
+ "meat": {
+  "ru": "Мясо и птица",
+  "en": "Meat and poultry",
+  "de": "Fleisch und Geflügel"
+ },
+ "fish": {
+  "ru": "Рыба и морепродукты",
+  "en": "Fish and seafood",
+  "de": "Fisch und Meeresfrüchte"
+ },
+ "dairy": {
+  "ru": "Молочное и яйца",
+  "en": "Dairy and eggs",
+  "de": "Milchprodukte und Eier"
+ },
+ "grain": {
+  "ru": "Крупы, хлеб, макароны",
+  "en": "Grains, bread, pasta",
+  "de": "Getreide, Brot, Nudeln"
+ },
+ "legume": {
+  "ru": "Бобовые, тофу, орехи",
+  "en": "Legumes, tofu, nuts",
+  "de": "Hülsenfrüchte, Tofu, Nüsse"
+ },
+ "sauce": {
+  "ru": "Соусы и консервы",
+  "en": "Sauces and cans",
+  "de": "Soßen und Konserven"
+ },
+ "pantry": {
+  "ru": "Масло и специи",
+  "en": "Oil and spices",
+  "de": "Öl und Gewürze"
+ }
+}

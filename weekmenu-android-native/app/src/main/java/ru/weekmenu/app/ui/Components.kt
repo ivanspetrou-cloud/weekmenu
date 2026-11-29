@@ -1,0 +1,358 @@
+package ru.weekmenu.app.ui
+
+import android.graphics.BitmapFactory
+import android.util.LruCache
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.outlined.Restaurant
+import androidx.compose.material.icons.outlined.Schedule
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ru.weekmenu.app.core.Txt
+
+// ── Картинки блюд ──
+
+/** Картинки блюд лежат в assets/dishes/<id>.webp — кешируем декодированные. */
+object DishImages {
+    private val cache = LruCache<String, ImageBitmap>(80)
+    fun load(ctx: android.content.Context, id: String): ImageBitmap? {
+        cache.get(id)?.let { return it }
+        val bmp = runCatching { ctx.assets.open("dishes/$id.webp").use { BitmapFactory.decodeStream(it) } }.getOrNull() ?: return null
+        return bmp.asImageBitmap().also { cache.put(id, it) }
+    }
+}
+
+@Composable
+fun DishImage(id: String, modifier: Modifier = Modifier, corner: Dp = 16.dp) {
+    val ctx = LocalContext.current
+    val img = remember(id) { DishImages.load(ctx, id) }
+    val shape = RoundedCornerShape(corner)
+    if (img != null) {
+        Image(img, contentDescription = null, contentScale = ContentScale.Crop, modifier = modifier.clip(shape))
+    } else {
+        Box(modifier.clip(shape).background(Theme.lemon), contentAlignment = Alignment.Center) {
+            Icon(Icons.Outlined.Restaurant, null, tint = Theme.ink)
+        }
+    }
+}
+
+// ── Карточка с чернильной обводкой и сдвинутой тенью ──
+
+/** Фон «чернильной» карточки: заливка, обводка 2dp и сплошная тень, сдвинутая вниз. */
+fun Modifier.inkBackground(fill: Color = Theme.paper, radius: Dp = Theme.cardRadius, shadow: Dp = 4.dp, stroke: Dp = 2.dp): Modifier =
+    this
+        .drawBehind {
+            val r = CornerRadius(radius.toPx())
+            val sh = shadow.toPx()
+            if (sh > 0) drawRoundRect(Theme.ink, topLeft = Offset(0f, sh), size = size, cornerRadius = r)
+            drawRoundRect(fill, size = size, cornerRadius = r)
+            val sw = stroke.toPx()
+            drawRoundRect(Theme.ink, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
+                cornerRadius = CornerRadius(radius.toPx() - sw / 2), style = Stroke(sw))
+        }
+
+fun Modifier.inkCard(fill: Color = Theme.paper, radius: Dp = Theme.cardRadius, padding: Dp = 16.dp, shadow: Dp = 4.dp): Modifier =
+    this.padding(bottom = shadow).fillMaxWidth().inkBackground(fill, radius, shadow).padding(padding)
+
+@Composable
+fun InkCard(
+    modifier: Modifier = Modifier, fill: Color = Theme.paper, radius: Dp = Theme.cardRadius, padding: Dp = 16.dp, shadow: Dp = 4.dp,
+    spacing: Dp = 10.dp, content: @Composable () -> Unit,
+) {
+    Column(modifier.inkCard(fill, radius, padding, shadow), verticalArrangement = Arrangement.spacedBy(spacing)) { content() }
+}
+
+/** Нажатие с лёгким сжатием — для карточек-кнопок. */
+@Composable
+fun Modifier.pressable(enabled: Boolean = true, role: Role = Role.Button, onClick: () -> Unit): Modifier {
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val s by animateFloatAsState(if (pressed) 0.97f else 1f, spring(dampingRatio = 0.7f, stiffness = 700f), label = "press")
+    return this.scale(s).clickable(src, indication = null, enabled = enabled, role = role, onClick = onClick)
+}
+
+// ── Кнопки ──
+
+@Composable
+fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Theme.cherry, textColor: Color = Color.White, enabled: Boolean = true, onClick: () -> Unit) {
+    val src = remember { MutableInteractionSource() }
+    val pressed by src.collectIsPressedAsState()
+    val dy by animateFloatAsState(if (pressed) 3f else 0f, spring(dampingRatio = 0.6f, stiffness = 800f), label = "dy")
+    val shape = RoundedCornerShape(18.dp)
+    Box(
+        modifier
+            .fillMaxWidth()
+            .padding(bottom = 4.dp)
+            .heightIn(min = 56.dp)
+            .drawBehind {
+                val r = CornerRadius(18.dp.toPx())
+                drawRoundRect(Theme.ink, topLeft = Offset(0f, 4.dp.toPx()), size = size, cornerRadius = r)
+            }
+            .offset(y = dy.dp)
+            .clip(shape)
+            .background(if (enabled) color else color.copy(alpha = 0.5f))
+            .border(2.dp, Theme.ink, shape)
+            .clickable(src, null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 14.dp),
+        contentAlignment = Alignment.Center,
+    ) { Text(text, style = Theme.body(17f, FontWeight.Bold, textColor), textAlign = TextAlign.Center) }
+}
+
+@Composable
+fun SecondaryButton(text: String, modifier: Modifier = Modifier, icon: ImageVector? = null, onClick: () -> Unit) {
+    Row(
+        modifier
+            .pressable(onClick = onClick)
+            .clip(CircleShape)
+            .background(Theme.paper)
+            .border(2.dp, Theme.ink, CircleShape)
+            .padding(horizontal = 16.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        if (icon != null) Icon(icon, null, tint = Theme.ink, modifier = Modifier.size(18.dp))
+        Text(text, style = Theme.body(15f, FontWeight.SemiBold))
+    }
+}
+
+@Composable
+fun LinkButton(text: String, color: Color = Theme.cherry, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Text(
+        text, style = Theme.body(15f, FontWeight.SemiBold, color).copy(textDecoration = TextDecoration.Underline),
+        modifier = modifier.clip(RoundedCornerShape(6.dp)).clickable(role = Role.Button, onClick = onClick).padding(2.dp),
+    )
+}
+
+// ── Чипы, теги, сегменты ──
+
+@Composable
+fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: () -> Unit) {
+    val bg by animateColorAsState(if (selected) (if (negative) Theme.cherry else Theme.mint) else Theme.paper, label = "chip")
+    val fg = if (selected && negative) Color.White else Theme.ink
+    Row(
+        Modifier
+            .semantics { this.selected = selected }
+            .pressable(onClick = onClick)
+            .clip(CircleShape)
+            .background(bg)
+            .border(2.dp, Theme.ink, CircleShape)
+            .padding(horizontal = 13.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        if (selected) Icon(if (negative) Icons.Filled.Close else Icons.Filled.Check, null, tint = fg, modifier = Modifier.size(14.dp))
+        Text(text, style = Theme.body(14.5f, FontWeight.SemiBold, fg))
+    }
+}
+
+@Composable
+fun Pill(text: String, fill: Color = Theme.paper, icon: ImageVector? = null) {
+    Row(
+        Modifier.clip(CircleShape).background(fill).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        if (icon != null) Icon(icon, null, tint = Theme.ink, modifier = Modifier.size(12.dp))
+        Text(text, style = Theme.body(12f, FontWeight.SemiBold), maxLines = 1)
+    }
+}
+
+@Composable
+fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Schedule)
+
+/** Сегментированный выбор в стиле приложения. */
+@Composable
+fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, onSelect: (T) -> Unit) {
+    Row(
+        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape).padding(4.dp),
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        options.forEach { (v, title) ->
+            val on = v == selection
+            val bg by animateColorAsState(if (on) Theme.ink else Color.Transparent, label = "seg")
+            Box(
+                Modifier.weight(1f).heightIn(min = 38.dp).clip(CircleShape).background(bg)
+                    .semantics { selected = on }
+                    .clickable(role = Role.Tab) { onSelect(v) },
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(title, style = Theme.body(14f, FontWeight.SemiBold, if (on) Theme.paper else Theme.ink), maxLines = 1, overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(horizontal = 6.dp))
+            }
+        }
+    }
+}
+
+/** Перенос чипов по строкам. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun Flow(spacing: Dp = 8.dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    FlowRow(modifier, horizontalArrangement = Arrangement.spacedBy(spacing), verticalArrangement = Arrangement.spacedBy(spacing)) { content() }
+}
+
+// ── Люди ──
+
+@Composable
+fun Avatar(name: String, index: Int, size: Dp = 34.dp) {
+    val letter = name.trim().take(1).uppercase().ifEmpty { "?" }
+    val fs = with(LocalDensity.current) { (size.toPx() * 0.45f).toSp() }
+    Box(
+        Modifier.size(size).clip(CircleShape).background(Theme.personColor(index)).border(2.dp, Theme.ink, CircleShape),
+        contentAlignment = Alignment.Center,
+    ) { Text(letter, style = Theme.body(14f, FontWeight.ExtraBold).copy(fontSize = fs)) }
+}
+
+// ── Кольцо прогресса калорий ──
+
+@Composable
+fun Ring(fraction: Double, color: Color, size: Dp = 52.dp, content: @Composable () -> Unit = {}) {
+    val shown = remember { Animatable(0f) }
+    LaunchedEffect(fraction) { shown.animateTo(fraction.toFloat().coerceIn(0f, 1f), tween(700)) }
+    Box(Modifier.size(size), contentAlignment = Alignment.Center) {
+        Canvas(Modifier.size(size - 8.dp)) {
+            val sw = 7.dp.toPx()
+            val inset = sw / 2
+            val arc = Size(this.size.width - sw, this.size.height - sw)
+            drawArc(Theme.ink.copy(alpha = 0.12f), 0f, 360f, false, Offset(inset, inset), arc, style = Stroke(sw))
+            drawArc(color, -90f, 360f * shown.value, false, Offset(inset, inset), arc, style = Stroke(sw, cap = StrokeCap.Round))
+        }
+        content()
+    }
+}
+
+// ── Заголовки, заметки ──
+
+@Composable
+fun ScreenTitle(title: String, subtitle: String? = null) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(title, style = Theme.display(28f))
+        if (subtitle != null) Text(subtitle, style = Theme.body(15.5f, color = Theme.inkSoft))
+    }
+}
+
+@Composable
+fun SectionLabel(text: String) {
+    Text(text.uppercase(), style = Theme.body(12.5f, FontWeight.Bold, Theme.inkSoft).copy(letterSpacing = 0.6.sp), modifier = Modifier.fillMaxWidth())
+}
+
+@Composable
+fun Note(text: String) {
+    val shape = RoundedCornerShape(14.dp)
+    Text(text, style = Theme.body(14f), modifier = Modifier.fillMaxWidth().clip(shape).background(Theme.pink.copy(alpha = 0.6f)).border(1.5.dp, Theme.ink, shape).padding(12.dp))
+}
+
+@Composable
+fun SmallText(text: String, modifier: Modifier = Modifier) {
+    Text(text, style = Theme.small, modifier = modifier.fillMaxWidth())
+}
+
+/** Кнопка-вариант: заголовок, подсказка и необязательное значение справа. */
+@Composable
+fun OptionRow(
+    title: String, subtitle: String? = null, selected: Boolean = false, disabled: Boolean = false,
+    onClick: () -> Unit, trailing: @Composable RowScope.() -> Unit = {},
+) {
+    val fill by animateColorAsState(if (selected) Theme.mint else Theme.paper, label = "opt")
+    Row(
+        Modifier
+            .semantics { this.selected = selected }
+            .pressable(enabled = !disabled, onClick = onClick)
+            .inkCard(fill, 18.dp, 14.dp, if (selected) 4.dp else 3.dp)
+            .let { if (disabled) it.semantics { contentDescription = title } else it },
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            Text(title, style = Theme.body(16f, FontWeight.Bold, if (disabled) Theme.ink.copy(alpha = 0.45f) else Theme.ink))
+            if (subtitle != null) Text(subtitle, style = Theme.body(13.5f, color = Theme.inkSoft.copy(alpha = if (disabled) 0.45f else 1f)))
+        }
+        trailing()
+    }
+}
+
+/** Нижняя закреплённая область с главной кнопкой. */
+@Composable
+fun BottomBar(content: @Composable () -> Unit) {
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .background(Brush.verticalGradient(0f to Theme.butter.copy(alpha = 0f), 0.35f to Theme.butter, 1f to Theme.butter))
+            .navigationBarsPadding()
+            .padding(start = Theme.gutter, end = Theme.gutter, top = 10.dp, bottom = 6.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) { content() }
+}
+
+@Composable
+fun Gap(h: Dp) = Spacer(Modifier.size(h))
+
+@Composable
+fun HGap(w: Dp) = Spacer(Modifier.width(w))
+
+val RoundShape: Shape = RoundedCornerShape(14.dp)
+val CardBorder = BorderStroke(1.5.dp, Theme.ink)

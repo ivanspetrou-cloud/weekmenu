@@ -33,7 +33,7 @@ enum DetailRenderer {
             let args = ns.substring(with: m.range(at: 2)).split(separator: " ").map(String.init)
             switch op {
             case "Q":
-                let frac = args.count > 1 ? (Double(args[1]) ?? 1) : 1
+                let frac = args.count > 1 ? fraction(args[1]) : 1
                 segs.append(Segment(text: amount(args.first ?? "", frac), amount: true))
             case "ML", "G":
                 let base = (Double(args.first ?? "") ?? 0) * servings
@@ -59,6 +59,14 @@ enum DetailRenderer {
             segs.append(Segment(text: ".", amount: false))
         }
         return Rendered(segments: segs, minutes: minutes, substitutions: subs)
+    }
+
+    /// «1/2», «0.5» → доля; непонятное — 1.
+    static func fraction(_ s: String) -> Double {
+        let p = s.split(separator: "/")
+        let v: Double? = p.count == 2 ? (Double(p[0]).flatMap { a in Double(p[1]).map { a / $0 } }) : Double(s)
+        guard let v, v > 0, v.isFinite else { return 1 }
+        return v
     }
 
     /// Те же поправки времени, что во фразах приборов.

@@ -1,0 +1,381 @@
+package ru.weekmenu.app.features.onboarding
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Undo
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FilterList
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
+import ru.weekmenu.app.AppEnv
+import ru.weekmenu.app.Sheet
+import ru.weekmenu.app.core.Recipe
+import ru.weekmenu.app.core.Satiety
+import ru.weekmenu.app.core.Step
+import ru.weekmenu.app.core.Txt
+import ru.weekmenu.app.core.t
+import ru.weekmenu.app.features.shared.RecipeFilter
+import ru.weekmenu.app.features.shared.RecipeRow
+import ru.weekmenu.app.features.shared.VoterBar
+import ru.weekmenu.app.ui.BottomBar
+import ru.weekmenu.app.ui.Chip
+import ru.weekmenu.app.ui.DishImage
+import ru.weekmenu.app.ui.Flow
+import ru.weekmenu.app.ui.Pill
+import ru.weekmenu.app.ui.PrimaryButton
+import ru.weekmenu.app.ui.SectionLabel
+import ru.weekmenu.app.ui.Segmented
+import ru.weekmenu.app.ui.SmallText
+import ru.weekmenu.app.ui.Theme
+import ru.weekmenu.app.ui.TimeTag
+import ru.weekmenu.app.ui.inkCard
+import ru.weekmenu.app.ui.pressable
+import kotlin.math.abs
+import kotlin.math.min
+import kotlin.math.roundToInt
+
+/** Выбор блюд: каждый по очереди отмечает, что хочет (свайп вправо) и что нет (влево). */
+class PickState(private val env: AppEnv) {
+    enum class Mode { DECK, LIST }
+
+    var voter by mutableStateOf(env.state.people.firstOrNull()?.id ?: "")
+    var filter by mutableStateOf(RecipeFilter.ALL)
+    var satiety by mutableStateOf<Satiety?>(null)
+    var mode by mutableStateOf(Mode.DECK)
+
+    private data class Undo(val pid: String, val rid: String, val prev: Int)
+    private val undoStack = ArrayDeque<Undo>()
+    var canUndo by mutableStateOf(false)
+        private set
+
+    val people get() = env.state.people
+    val twoOrMore get() = people.size > 1
+    val currentVoter get() = people.firstOrNull { it.id == voter } ?: people.firstOrNull()
+    val hasFilters get() = filter != RecipeFilter.ALL || satiety != null
+    private val base get() = env.planner.available(ignoreVotes = true)
+
+    fun likeCount(pid: String) = (env.state.votes[pid] ?: emptyMap()).values.count { it == 1 }
+
+    /** Колода: ещё не оценённое этим человеком и то, что он вообще ест; сначала — что понравилось другим. */
+    fun deck(): List<Recipe> {
+        val me = currentVoter ?: return emptyList()
+        val pl = env.planner
+        val others = people.filter { it.id != me.id }.map { it.id }
+        val list = RecipeFilter.apply(base, filter, satiety, "", me.id, pl).filter { pl.vote(me.id, it.id) == 0 && pl.okFor(it, me) }
+        fun liked(r: Recipe) = if (others.any { pl.vote(it, r.id) == 1 }) 1 else 0
+        fun hash(s: String): UInt {
+            var x = 2_166_136_261u
+            for (ch in s) { x = x xor (ch.code.toUInt() and 0xFFFFu); x *= 16_777_619u }
+            return x
+        }
+        return list.sortedWith(compareByDescending<Recipe> { liked(it) }.thenBy { hash(it.id + me.id) })
+    }
+
+    fun list() = RecipeFilter.apply(base, filter, satiety, "", voter, env.planner)
+
+    /** Счётчик на кнопке «Собрать меню». */
+    fun counter(): String {
+        val pl = env.planner
+        val av = base
+        if (twoOrMore) { val n = av.count { pl.isMatch(it) }; return if (n > 0) Txt.matches(n) else "" }
+        val n = av.count { pl.vote(voter, it.id) == 1 }
+        return if (n > 0) Txt.dishes(n) else ""
+    }
+
+    /** Оценка из колоды — с возможностью вернуть. */
+    fun swipe(rid: String, like: Boolean) {
+        undoStack.addLast(Undo(voter, rid, env.state.vote(voter, rid)))
+        if (undoStack.size > 30) undoStack.removeFirst()
+        canUndo = true
+        env.setVote(voter, rid, if (like) 1 else -1)
+    }
+
+    fun undo() {
+        val u = undoStack.removeLastOrNull() ?: return
+        canUndo = undoStack.isNotEmpty()
+        voter = u.pid
+        env.setVote(u.pid, u.rid, u.prev)
+    }
+
+    fun vote(rid: String, v: Int) = env.setVote(voter, rid, v)
+}
+
+@Composable
+fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
+    Column(Modifier.fillMaxSize().background(Theme.butter)) {
+        Box {
+            header()
+            Box(Modifier.align(Alignment.BottomEnd).padding(end = Theme.gutter, bottom = 4.dp)) {
+                Box(
+                    Modifier.size(44.dp).pressable { env.nav.open(Sheet.PickFilters) }.clip(CircleShape)
+                        .background(if (pick.hasFilters) Theme.lemon else Theme.paper).border(2.dp, Theme.ink, CircleShape)
+                        .semantics { contentDescription = t("Фильтры") },
+                    contentAlignment = Alignment.Center,
+                ) { Icon(Icons.Filled.FilterList, null, tint = Theme.ink) }
+            }
+        }
+        Column(Modifier.padding(horizontal = Theme.gutter).padding(bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Text(t("Что хочется?"), style = Theme.display(26f))
+            if (pick.twoOrMore) VoterBar(pick.people, pick.voter, pick::likeCount) { env.vibrate(); pick.voter = it }
+        }
+        Box(Modifier.weight(1f)) {
+            if (pick.mode == PickState.Mode.DECK) Deck(env, pick) else {
+                val items = pick.list()
+                LazyColumn(Modifier.fillMaxSize(), contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = Theme.gutter, vertical = 6.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    if (items.isEmpty()) item { SmallText(t("Здесь пусто. Попробуй другой фильтр."), Modifier.padding(top = 30.dp)) }
+                    items(items, key = { it.id }) { r ->
+                        RecipeRow(r, env.planner, pick.voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { pick.vote(r.id, it) })
+                    }
+                }
+            }
+        }
+        BottomBar {
+            val c = pick.counter()
+            PrimaryButton(if (c.isEmpty()) t("Собрать меню") else t("Собрать меню") + "  ·  " + c) { env.nav.go(Step.VARIANTS) }
+        }
+    }
+}
+
+/** Колода карточек: свайп вправо — хочу, влево — нет. */
+@Composable
+private fun Deck(env: AppEnv, pick: PickState) {
+    val deck = pick.deck()
+    val top = deck.take(3)
+    val scope = rememberCoroutineScope()
+    val dx = remember { Animatable(0f) }
+    val dy = remember { Animatable(0f) }
+    var flying by remember { mutableStateOf<String?>(null) }
+    val density = LocalDensity.current
+    val threshold = with(density) { 100.dp.toPx() }
+
+    fun fly(id: String, like: Boolean, width: Float) {
+        if (flying != null) return
+        flying = id
+        env.vibrate(if (like) longArrayOf(0, 25) else longArrayOf(0, 12))
+        scope.launch {
+            launch { dy.animateTo(dy.value + 120f, tween(250)) }
+            dx.animateTo((if (like) 1 else -1) * (width + 600f), tween(250))
+            pick.swipe(id, like)
+            dx.snapTo(0f); dy.snapTo(0f)
+            flying = null
+        }
+    }
+
+    Column(Modifier.fillMaxSize().padding(horizontal = Theme.gutter), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
+            val wPx = with(density) { maxWidth.toPx() }
+            if (top.isEmpty()) {
+                Column(Modifier.align(Alignment.Center).inkCard().padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text("🎉", style = Theme.body(44f))
+                    Text(Txt.allRated(pick.currentVoter?.name ?: ""), style = Theme.title(20f), textAlign = TextAlign.Center)
+                    Text(Txt.allRatedHint(pick.twoOrMore), style = Theme.body(14.5f, color = Theme.inkSoft), textAlign = TextAlign.Center)
+                }
+            }
+            top.withIndex().reversed().forEach { (depth, r) ->
+                key(r.id) {
+                    val isTop = depth == 0
+                    val progress = if (isTop) min(1f, abs(dx.value) / threshold) else 0f
+                    val nextProgress = min(1f, abs(dx.value) / threshold)
+                    val targetScale = if (isTop) 1f else if (depth == 1) 0.95f + 0.05f * nextProgress else 0.9f
+                    val sc by animateFloatAsState(targetScale, spring(dampingRatio = 0.75f), label = "deckScale")
+                    val ty by animateFloatAsState(if (isTop) 0f else depth * 14f, spring(dampingRatio = 0.75f), label = "deckY")
+                    Box(
+                        Modifier
+                            .fillMaxSize()
+                            .padding(bottom = 6.dp)
+                            .offset { if (isTop) IntOffset(dx.value.roundToInt(), (dy.value * 0.25f).roundToInt()) else IntOffset(0, with(density) { ty.dp.roundToPx() }) }
+                            .graphicsLayer {
+                                scaleX = sc; scaleY = sc
+                                rotationZ = if (isTop) dx.value / with(density) { 16.dp.toPx() } else 0f
+                                transformOrigin = TransformOrigin(0.5f, 1f)
+                            }
+                            .then(if (isTop && flying == null) Modifier.pointerInput(r.id) {
+                                val tracker = VelocityTracker()
+                                detectDragGestures(
+                                    onDragStart = { tracker.resetTracking() },
+                                    onDragEnd = {
+                                        val vx = tracker.calculateVelocity().x
+                                        val predicted = dx.value + vx * 0.25f
+                                        when {
+                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, wPx)
+                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, wPx)
+                                            else -> scope.launch {
+                                                launch { dy.animateTo(0f, spring(dampingRatio = 0.6f)) }
+                                                dx.animateTo(0f, spring(dampingRatio = 0.6f))
+                                            }
+                                        }
+                                    },
+                                    onDragCancel = { scope.launch { dx.animateTo(0f); dy.animateTo(0f) } },
+                                ) { change, amount ->
+                                    change.consume()
+                                    tracker.addPosition(change.uptimeMillis, change.position)
+                                    scope.launch { dx.snapTo(dx.value + amount.x); dy.snapTo(dy.value + amount.y) }
+                                }
+                            } else Modifier)
+                            .clickable(enabled = isTop && flying == null) { env.nav.open(Sheet.Recipe(r.id)) }
+                            .semantics {
+                                customActions = listOf(
+                                    CustomAccessibilityAction(t("Нравится")) { fly(r.id, true, wPx); true },
+                                    CustomAccessibilityAction(t("Не нравится")) { fly(r.id, false, wPx); true },
+                                )
+                            },
+                    ) {
+                        DeckCard(env, r, pick.voter,
+                            likeAlpha = if (isTop && dx.value > 0) progress else 0f,
+                            nopeAlpha = if (isTop && dx.value < 0) progress else 0f)
+                    }
+                }
+            }
+        }
+        // кнопки под колодой
+        val topId = top.firstOrNull()?.id
+        Row(Modifier.fillMaxWidth().padding(bottom = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
+            RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topId != null) { topId?.let { fly(it, false, 1200f) } }
+            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(t("← не хочу · хочу →"), style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft))
+                AnimatedVisibility(pick.canUndo, enter = fadeIn(), exit = fadeOut()) {
+                    Row(Modifier.clip(CircleShape).clickable { pick.undo() }.padding(horizontal = 6.dp, vertical = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Icon(Icons.AutoMirrored.Filled.Undo, null, tint = Theme.cherry, modifier = Modifier.size(16.dp))
+                        Text(t("↶ вернуть").removePrefix("↶ "), style = Theme.body(13.5f, FontWeight.Bold, Theme.cherry))
+                    }
+                }
+            }
+            RoundButton(Icons.Filled.Favorite, Theme.cherry, Color.White, t("Нравится"), enabled = topId != null) { topId?.let { fly(it, true, 1200f) } }
+        }
+    }
+}
+
+@Composable
+private fun RoundButton(icon: androidx.compose.ui.graphics.vector.ImageVector, color: Color, fg: Color, label: String, enabled: Boolean, onClick: () -> Unit) {
+    Box(
+        Modifier.size(58.dp).alpha(if (enabled) 1f else 0.5f)
+            .pressable(enabled = enabled, onClick = onClick)
+            .drawBehind { drawCircle(Theme.ink, center = Offset(size.width / 2, size.height / 2 + 3.dp.toPx())) }
+            .clip(CircleShape).background(color).border(2.dp, Theme.ink, CircleShape)
+            .semantics { contentDescription = label },
+        contentAlignment = Alignment.Center,
+    ) { Icon(icon, null, tint = fg, modifier = Modifier.size(26.dp)) }
+}
+
+@Composable
+private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Float, nopeAlpha: Float) {
+    val pl = env.planner
+    val shape = RoundedCornerShape(26.dp)
+    Box(
+        Modifier.fillMaxSize()
+            .drawBehind { drawRoundRect(Theme.ink, topLeft = Offset(0f, 5.dp.toPx()), size = size, cornerRadius = CornerRadius(26.dp.toPx())) }
+            .clip(shape).background(Theme.paper).border(2.5.dp, Theme.ink, shape),
+    ) {
+        DishImage(recipe.id, Modifier.fillMaxSize(), 26.dp)
+        Column(
+            Modifier.align(Alignment.BottomCenter).padding(12.dp).fillMaxWidth()
+                .clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.ink, RoundedCornerShape(18.dp)).padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            Text(recipe.name, style = Theme.title(20f), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(recipe.desc, style = Theme.body(13.5f, color = Theme.inkSoft), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                Pill(if (recipe.isSoup) t("Суп") else if (recipe.isMain) t("Обед и ужин") else if (recipe.isBreakfast) t("Завтрак") else t("Перекус"))
+                TimeTag(recipe.time)
+                Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
+            }
+        }
+        // как оценили другие
+        val others = pl.people.filter { it.id != voter && pl.vote(it.id, recipe.id) != 0 }
+        if (others.isNotEmpty()) Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            others.forEach { p ->
+                val yes = pl.vote(p.id, recipe.id) == 1
+                Text(Txt.wants(p.name, yes), style = Theme.body(13f, FontWeight.Bold),
+                    modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
+            }
+        }
+        Stamp(t("ХОЧУ"), Theme.leaf, -14f, Modifier.align(Alignment.TopStart).padding(22.dp).alpha(likeAlpha))
+        Stamp(t("НЕТ"), Theme.cherry, 14f, Modifier.align(Alignment.TopEnd).padding(22.dp).alpha(nopeAlpha))
+    }
+}
+
+@Composable
+private fun Stamp(text: String, c: Color, angle: Float, modifier: Modifier) {
+    Text(text, style = Theme.display(30f).copy(color = c),
+        modifier = modifier.rotate(angle).clip(RoundedCornerShape(10.dp)).background(Theme.paper.copy(alpha = 0.85f)).border(4.dp, c, RoundedCornerShape(10.dp))
+            .padding(horizontal = 12.dp, vertical = 4.dp))
+}
+
+/** Шторка фильтров выбора блюд. */
+@Composable
+fun PickFiltersSheet(pick: PickState, onDone: () -> Unit) {
+    Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter).padding(bottom = 20.dp).navigationBarsPadding(),
+        verticalArrangement = Arrangement.spacedBy(18.dp)) {
+        Text(t("Фильтры"), style = Theme.display(24f))
+        SectionLabel(t("Что показывать"))
+        Flow { RecipeFilter.entries.filter { pick.twoOrMore || it != RecipeFilter.MATCH }.forEach { f -> Chip(f.title, pick.filter == f) { pick.filter = f } } }
+        SectionLabel(t("Сытность"))
+        Flow { listOf(Satiety.LIGHT, Satiety.MID, Satiety.HEAVY).forEach { s -> Chip(s.title, pick.satiety == s) { pick.satiety = if (pick.satiety == s) null else s } } }
+        SectionLabel(t("Вид"))
+        Segmented(listOf(PickState.Mode.DECK to t("Карточками"), PickState.Mode.LIST to t("Списком")), pick.mode) { pick.mode = it }
+        PrimaryButton(t("Готово"), onClick = onDone)
+    }
+}
+

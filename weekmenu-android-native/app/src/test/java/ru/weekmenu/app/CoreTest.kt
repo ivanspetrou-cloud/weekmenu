@@ -1,0 +1,129 @@
+package ru.weekmenu.app
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.BeforeClass
+import org.junit.Test
+import ru.weekmenu.app.core.AppState
+import ru.weekmenu.app.core.Catalog
+import ru.weekmenu.app.core.DetailRenderer
+import ru.weekmenu.app.core.Lang
+import ru.weekmenu.app.core.Loc
+import ru.weekmenu.app.core.MenuGenerator
+import ru.weekmenu.app.core.MenuVariant
+import ru.weekmenu.app.core.Migration
+import ru.weekmenu.app.core.Person
+import ru.weekmenu.app.core.Planner
+import ru.weekmenu.app.core.RecipeDetails
+import ru.weekmenu.app.core.Slot
+import ru.weekmenu.app.core.StepRenderer
+import ru.weekmenu.app.core.json
+import java.io.File
+
+class CoreTest {
+    companion object {
+        private val assets = File("src/main/assets")
+        private fun read(p: String) = File(assets, p).readText(Charsets.UTF_8)
+        lateinit var catalog: Catalog
+
+        @BeforeClass @JvmStatic fun setup() {
+            Loc.initForTest(read("data/strings.json"), Lang.RU)
+            RecipeDetails.init(::read)
+            catalog = Catalog(::read)
+        }
+
+        val webState: String get() = File("src/test/resources/web_state.json").readText(Charsets.UTF_8)
+    }
+
+    @Test fun catalogLoads() {
+        assertEquals(440, catalog.all.count { !it.isTakeaway })
+        assertTrue(catalog.takeaways.isNotEmpty())
+        assertEquals(440, RecipeDetails.count)
+    }
+
+    /** Перенос из веб-версии: люди, оценки, план, покупки. */
+    @Test fun migrationFromWeb() {
+        val s = Migration.convert(webState)
+        assertNotNull(s); s!!
+        assertEquals("Аня", s.people[0].name)
+        assertEquals(30, s.people[0].age)            // в вебе возраст хранился строкой
+        assertEquals(170.0, s.people[0].height!!, 0.0)
+        assertEquals(1, s.votes["p1"]!!["oat-berry"])
+        assertEquals(-1, s.votes["p1"]!!["shakshuka"])
+        assertEquals(22, s.plan!!.batches.size)
+        assertEquals(listOf(ru.weekmenu.app.core.Eat(0, Slot.D), ru.weekmenu.app.core.Eat(1, Slot.L)), s.plan!!.batches[1].eat)
+        assertEquals("кофе", s.extra[0].text)
+        assertEquals(true, s.checked["x:abc"])
+        assertEquals(ru.weekmenu.app.core.Step.APP, s.step)
+        // сохраняется и читается обратно в нативном формате
+        val again = json.decodeFromString<AppState>(json.encodeToString(AppState.serializer(), s))
+        assertEquals(s, again)
+    }
+
+    /** Нативный генератор при тех же входных данных собирает то же меню, что и веб-версия. */
+    @Test fun generatorMatchesWeb() {
+        val s = Migration.convert(webState)!!.copy(votes = emptyMap())
+        val web = s.plan!!
+        val plan = MenuGenerator.generate(Planner(catalog, s), web.key, web.seed)
+        assertEquals(web.batches.map { it.rid }, plan.batches.map { it.rid })
+        assertEquals(web.days, plan.days)
+    }
+
+    /** Все варианты меню на двоих, с ограничениями, всеми стилями — без падений и с полной неделей. */
+    @Test fun allVariantsBuild() {
+        val people = listOf(
+            Person("a", "Аня", "f", 30, 170.0, 65.0, goal = "loss", exclude = listOf("pork")),
+            Person("b", "Боря", "m", 35, 182.0, 85.0, goal = "balance", exclude = listOf("fish", "seafood")),
+        )
+        for (style in listOf("daily", "leftovers", "prep")) for (lang in Lang.entries) {
+            Loc.initForTest(read("data/strings.json"), lang)
+            val st = AppState(people = people).let { it.copy(prefs = it.prefs.copy(style = style)) }
+            val pl = Planner(catalog, st)
+            for (v in MenuVariant.all) {
+                val plan = MenuGenerator.generate(pl, v.id, 3)
+                for (d in 0 until 7) for (slot in Slot.entries) {
+                    val ids = plan.ids(d, slot)
+                    assertTrue("$style/${v.id}: день $d ${slot.code} пуст", ids.isNotEmpty())
+                    // каждый человек ест хотя бы одно блюдо в приём
+                    for (p in people) assertTrue(ids.any { p.id in plan.batches[it].who })
+                }
+                val pl2 = Planner(catalog, st.copy(plan = plan))
+                pl2.stats(plan); pl2.shopping(plan); pl2.planCost(plan)
+                // ограничения соблюдены
+                for (b in plan.batches) for (p in pl2.peopleOf(b)) assertTrue(pl2.okFor(catalog[b.rid]!!, p))
+            }
+        }
+        Loc.initForTest(read("data/strings.json"), Lang.RU)
+    }
+
+    /** Все подробные рецепты на трёх языках рендерятся, доли считаются. */
+    @Test fun detailsRender() {
+        val kitchens = listOf(
+            mapOf("stove" to true, "airfryer" to true),
+            mapOf("stove" to true, "oven" to true, "multicooker" to true, "steamer" to true, "blender" to true, "handblender" to true, "grillpan" to true, "toaster" to true),
+        )
+        val st = AppState()
+        val pl = Planner(catalog, st)
+        for (lang in Lang.entries) {
+            Loc.initForTest(read("data/strings.json"), lang)
+            for (r in catalog.all.filter { !it.isTakeaway }) {
+                val d = RecipeDetails.detail(r.id)
+                assertNotNull("${r.id}: нет подробного рецепта", d)
+                for (k in kitchens) {
+                    fun amount(key: String, frac: Double) = r.ingredients.firstOrNull { it.k == key }?.let { pl.quantity(key, it.g * 2 * frac).main } ?: "?"
+                    for (s in d!!.steps) {
+                        val out = DetailRenderer.render(s.t, k, 2.0, true, ::amount)
+                        assertTrue("${r.id}/${lang.code}: метка не раскрылась: ${out.plain}", !out.plain.contains("{"))
+                        if (lang != Lang.RU) assertTrue("${r.id}/${lang.code}: кириллица", !Regex("[А-Яа-яЁё]").containsMatchIn(out.plain))
+                    }
+                    r.steps.forEach { StepRenderer.render(it, k) }
+                }
+            }
+        }
+        Loc.initForTest(read("data/strings.json"), Lang.RU)
+        // {Q ключ 1/2} — половина
+        val half = DetailRenderer.render("{Q oil 1/2}", emptyMap(), 1.0, false) { _, f -> "x$f" }
+        assertEquals("x0.5", half.plain)
+    }
+}

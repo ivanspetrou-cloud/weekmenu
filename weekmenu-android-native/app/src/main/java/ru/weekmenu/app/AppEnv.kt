@@ -1,0 +1,167 @@
+package ru.weekmenu.app
+
+import android.content.Context
+import android.os.Build
+import android.os.VibrationEffect
+import android.os.Vibrator
+import android.os.VibratorManager
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import ru.weekmenu.app.core.AppState
+import ru.weekmenu.app.core.Catalog
+import ru.weekmenu.app.core.Planner
+import ru.weekmenu.app.core.StateStore
+import ru.weekmenu.app.core.Step
+import ru.weekmenu.app.core.t
+
+/** Короткие уведомления сверху экрана и анимация «Совпадение». */
+class Toasts {
+    data class Msg(val id: Long, val text: String)
+    var current by mutableStateOf<Msg?>(null)
+        private set
+    var matchId by mutableIntStateOf(0)
+        private set
+
+    fun show(text: String) { current = Msg(System.nanoTime(), text) }
+    fun hide(id: Long) { if (current?.id == id) current = null }
+    fun showMatch() { matchId++ }
+}
+
+/** Зависимости приложения: каталог, хранилище, уведомления. Аналог AppEnvironment в iOS-версии. */
+class AppEnv(val context: Context) {
+    val catalog = Catalog(context)
+    val store = StateStore(context)
+    val toasts = Toasts()
+    val nav = Nav(this)
+
+    val state: AppState get() = store.state
+    /** Снимок предметной логики на текущее состояние. */
+    val planner: Planner get() = Planner(catalog, store.state)
+
+    fun update(change: (AppState) -> AppState) = store.update(change)
+    fun toast(text: String) = toasts.show(text)
+
+    /** Поставить оценку; если вышло совпадение — показать сердечко. */
+    fun setVote(pid: String, rid: String, value: Int) {
+        update { s ->
+            val m = (s.votes[pid] ?: emptyMap()).toMutableMap()
+            if (value == 0) m.remove(rid) else m[rid] = value
+            s.copy(votes = s.votes + (pid to m))
+        }
+        val r = catalog[rid]
+        if (value == 1 && state.people.size > 1 && r != null && planner.isMatch(r)) {
+            vibrate(longArrayOf(0, 30, 60, 40))
+            toasts.showMatch()
+        }
+    }
+
+    fun vibrate(pattern: LongArray = longArrayOf(0, 15)) {
+        runCatching {
+            val v: Vibrator = if (Build.VERSION.SDK_INT >= 31) (context.getSystemService(VibratorManager::class.java)).defaultVibrator
+            else @Suppress("DEPRECATION") context.getSystemService(Vibrator::class.java)
+            if (Build.VERSION.SDK_INT >= 26) v.vibrate(VibrationEffect.createWaveform(pattern, -1)) else @Suppress("DEPRECATION") v.vibrate(pattern, -1)
+        }
+    }
+}
+
+/** Шторки поверх экранов. */
+sealed interface Sheet {
+    data class Recipe(val id: String, val batch: Int? = null) : Sheet
+    data class Swap(val batch: Int) : Sheet
+    data object Settings : Sheet
+    data object Language : Sheet
+    data object Country : Sheet
+    data object PickFilters : Sheet
+}
+
+/**
+ * Навигация — аналог координаторов iOS-версии: первичная настройка (стек шагов) или основное приложение
+ * (вкладки), плюс стек шторок поверх.
+ */
+class Nav(private val env: AppEnv) {
+    enum class Mode { ONBOARDING, MAIN }
+
+    var mode by mutableStateOf(Mode.ONBOARDING)
+        private set
+    /** Стек шагов настройки. */
+    val steps = mutableStateListOf<Step>()
+    /** Правка одного шага из настроек: «Дальше» — сразу к вариантам, «Назад» — в приложение. */
+    var editing by mutableStateOf(false)
+        private set
+    private var startStep = Step.WELCOME
+    var tab by mutableIntStateOf(0)
+    val sheets = mutableStateListOf<Sheet>()
+    /** Меняется при смене языка или сбросе — экраны пересоздаются. */
+    var generation by mutableIntStateOf(0)
+        private set
+
+    fun start() {
+        sheets.clear()
+        val s = env.state
+        if (s.step == Step.APP && s.plan != null) showMain()
+        else showOnboarding(if (s.step == Step.APP) Step.VARIANTS else s.step, editing = false)
+    }
+
+    fun restart() { generation++; start() }
+
+    fun showOnboarding(step: Step, editing: Boolean) {
+        this.editing = editing
+        startStep = step
+        steps.clear(); steps += step
+        mode = Mode.ONBOARDING
+    }
+
+    fun showMain() { editing = false; mode = Mode.MAIN }
+
+    /** Открыть шаг настройки для правки. */
+    fun edit(step: Step) {
+        sheets.clear()
+        env.update { it.copy(step = step) }
+        showOnboarding(step, editing = true)
+    }
+
+    /** Пересобрать меню — к вариантам. */
+    fun rebuild() = edit(Step.VARIANTS)
+
+    fun next(from: Step) {
+        if (editing) { go(Step.VARIANTS); return }
+        val i = Step.wizard.indexOf(from)
+        if (i >= 0 && i + 1 < Step.wizard.size) go(Step.wizard[i + 1])
+    }
+
+    fun go(step: Step) {
+        env.update { it.copy(step = step) }
+        steps += step
+    }
+
+    fun back() {
+        val cur = steps.lastOrNull() ?: return
+        if (editing && env.state.plan != null && (steps.size <= 1 || cur == startStep)) {
+            env.update { it.copy(step = Step.APP) }
+            showMain()
+            return
+        }
+        if (steps.size > 1) {
+            steps.removeAt(steps.lastIndex)
+        } else {
+            // экран открыт сразу (после перезапуска) — уходим на предыдущий шаг
+            val i = Step.wizard.indexOf(cur)
+            steps[0] = if (i > 0) Step.wizard[i - 1] else Step.WELCOME
+        }
+        env.update { it.copy(step = steps.last()) }
+    }
+
+    fun finish() {
+        env.update { it.copy(step = Step.APP) }
+        env.toast(t("Меню готово. Приятного аппетита!"))
+        showMain()
+        tab = 0
+    }
+
+    fun open(sheet: Sheet) { sheets += sheet }
+    fun close() { if (sheets.isNotEmpty()) sheets.removeAt(sheets.lastIndex) }
+    fun closeAll() = sheets.clear()
+}

@@ -1,0 +1,319 @@
+package ru.weekmenu.app
+
+import android.app.Application
+import android.content.Context
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.ListAlt
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.outlined.ShoppingBasket
+import androidx.compose.material.icons.outlined.SoupKitchen
+import androidx.compose.material.icons.outlined.Tune
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Text
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import ru.weekmenu.app.core.Lang
+import ru.weekmenu.app.core.Loc
+import ru.weekmenu.app.core.Migration
+import ru.weekmenu.app.core.RecipeDetails
+import ru.weekmenu.app.core.Step
+import ru.weekmenu.app.core.t
+import ru.weekmenu.app.features.main.CookingTab
+import ru.weekmenu.app.features.main.CountrySheet
+import ru.weekmenu.app.features.main.LanguageSheet
+import ru.weekmenu.app.features.main.MenuTab
+import ru.weekmenu.app.features.main.RecipesTab
+import ru.weekmenu.app.features.main.SettingsSheet
+import ru.weekmenu.app.features.main.ShoppingTab
+import ru.weekmenu.app.features.main.SwapSheet
+import ru.weekmenu.app.features.onboarding.GoalsScreen
+import ru.weekmenu.app.features.onboarding.KitchenScreen
+import ru.weekmenu.app.features.onboarding.PeopleScreen
+import ru.weekmenu.app.features.onboarding.PickFiltersSheet
+import ru.weekmenu.app.features.onboarding.PickScreen
+import ru.weekmenu.app.features.onboarding.PickState
+import ru.weekmenu.app.features.onboarding.PrefsScreen
+import ru.weekmenu.app.features.onboarding.VariantsScreen
+import ru.weekmenu.app.features.onboarding.WelcomeScreen
+import ru.weekmenu.app.features.onboarding.WizardHeader
+import ru.weekmenu.app.features.recipe.RecipeSheet
+import ru.weekmenu.app.ui.Theme
+
+class WeekMenuApp : Application() {
+    val env: AppEnv by lazy { AppEnv(this) }
+
+    override fun onCreate() {
+        super.onCreate()
+        Loc.init(this)
+        RecipeDetails.init(this)
+    }
+}
+
+class MainActivity : ComponentActivity() {
+    private val env get() = (application as WeekMenuApp).env
+    /** Идёт перенос данных из старой веб-версии. */
+    private var migrating by mutableStateOf(false)
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
+            navigationBarStyle = SystemBarStyle.light(Theme.butter.toArgb(), Theme.butter.toArgb()),
+        )
+        if (savedInstanceState == null) startup()
+        setContent {
+            MaterialTheme(colorScheme = lightColorScheme(primary = Theme.cherry, background = Theme.butter, surface = Theme.butter, onSurface = Theme.ink)) {
+                if (migrating) Migrating() else AppRoot(env)
+            }
+        }
+    }
+
+    /** Первый запуск после обновления со старой веб-версии — забираем её данные. */
+    private fun startup() {
+        val prefs = getSharedPreferences("weekmenu", Context.MODE_PRIVATE)
+        if (!env.store.hadSavedState && !prefs.getBoolean("migrated", false) && Migration.hasLegacyWebData(this)) {
+            migrating = true
+            Migration.readLegacy(this) { raw, lang, detail ->
+                raw?.let { Migration.convert(it) }?.let { env.store.replace(it) }
+                Lang.of(lang)?.let { Loc.set(it) }
+                if (detail == "short" || detail == "0" || detail == "false") prefs.edit().putBoolean("detailMode", false).apply()
+                prefs.edit().putBoolean("migrated", true).apply()
+                env.nav.start()
+                if (raw != null) env.toast(Loc.pick("Данные перенесены из прошлой версии", "Your data was moved from the previous version", "Deine Daten wurden aus der vorigen Version übernommen"))
+                migrating = false
+            }
+        } else {
+            if (env.store.hadSavedState) prefs.edit().putBoolean("migrated", true).apply()
+            env.nav.start()
+        }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        env.store.flush()
+    }
+}
+
+@Composable
+private fun Migrating() {
+    Column(Modifier.fillMaxSize().background(Theme.butter), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+        CircularProgressIndicator(color = Theme.cherry)
+        Text(Loc.pick("Переносим ваши данные…", "Moving your data…", "Daten werden übernommen…"), style = Theme.body(16f, FontWeight.SemiBold), modifier = Modifier.padding(top = 16.dp))
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AppRoot(env: AppEnv) {
+    val nav = env.nav
+    key(nav.generation, Loc.lang) {
+        val pick = remember { PickState(env) }
+        Box(Modifier.fillMaxSize().background(Theme.butter)) {
+            AnimatedContent(nav.mode, transitionSpec = { fadeIn(tween(300)) togetherWith fadeOut(tween(200)) }, label = "mode") { mode ->
+                if (mode == Nav.Mode.MAIN) MainHost(env) else OnboardingHost(env, pick)
+            }
+            // шторки
+            nav.sheets.toList().forEach { sheet ->
+                key(sheet) {
+                    val full = sheet is Sheet.Recipe
+                    val state = rememberModalBottomSheetState(skipPartiallyExpanded = full)
+                    val scope = androidx.compose.runtime.rememberCoroutineScope()
+                    val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { nav.sheets.remove(sheet) } }
+                    ModalBottomSheet(
+                        onDismissRequest = { nav.sheets.remove(sheet) }, sheetState = state, containerColor = Theme.butter,
+                        dragHandle = if (full) null else ({ Box(Modifier.padding(top = 10.dp, bottom = 6.dp).size(36.dp, 5.dp).clip(CircleShape).background(Theme.ink.copy(alpha = 0.25f))) }),
+                        contentWindowInsets = { androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0) },
+                    ) {
+                        when (sheet) {
+                            is Sheet.Recipe -> RecipeSheet(env, sheet.id, sheet.batch, close)
+                            is Sheet.Swap -> SwapSheet(env, sheet.batch, close)
+                            Sheet.Settings -> SettingsSheet(env, close)
+                            Sheet.Language -> LanguageSheet(env, close)
+                            Sheet.Country -> CountrySheet(env, close)
+                            Sheet.PickFilters -> PickFiltersSheet(pick, close)
+                        }
+                    }
+                }
+            }
+            ToastOverlay(env.toasts)
+            MatchOverlay(env.toasts.matchId)
+        }
+        BackHandler(enabled = nav.mode == Nav.Mode.ONBOARDING && (nav.steps.size > 1 || nav.editing || (nav.steps.lastOrNull() ?: Step.WELCOME) != Step.WELCOME)) {
+            nav.back()
+        }
+    }
+}
+
+@Composable
+private fun OnboardingHost(env: AppEnv, pick: PickState) {
+    val nav = env.nav
+    val step = nav.steps.lastOrNull() ?: Step.WELCOME
+    var prevDepth by remember { mutableStateOf(nav.steps.size) }
+    val forward = nav.steps.size >= prevDepth
+    LaunchedEffect(nav.steps.size) { prevDepth = nav.steps.size }
+    AnimatedContent(step, transitionSpec = {
+        val dir = if (forward) 1 else -1
+        (slideInHorizontally(tween(320, easing = FastOutSlowInEasing)) { it * dir } + fadeIn(tween(200))) togetherWith
+            (slideOutHorizontally(tween(320, easing = FastOutSlowInEasing)) { -it / 3 * dir } + fadeOut(tween(200)))
+    }, label = "step") { s ->
+        val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), Step.wizard.size, nav::back) }
+        when (s) {
+            Step.WELCOME, Step.APP -> WelcomeScreen { nav.go(Step.PEOPLE) }
+            Step.PEOPLE -> PeopleScreen(env, header)
+            Step.GOALS -> GoalsScreen(env, header)
+            Step.KITCHEN -> KitchenScreen(env, header)
+            Step.PREFS -> PrefsScreen(env, header)
+            Step.PICK -> PickScreen(env, pick, header)
+            Step.VARIANTS -> VariantsScreen(env, header)
+        }
+    }
+}
+
+@Composable
+private fun MainHost(env: AppEnv) {
+    val nav = env.nav
+    val tabs = listOf(
+        Triple(t("Меню на неделю"), t("Меню"), Icons.AutoMirrored.Outlined.ListAlt),
+        Triple(t("Список покупок"), t("Покупки"), Icons.Outlined.ShoppingBasket),
+        Triple(t("План готовки"), t("Готовка"), Icons.Outlined.SoupKitchen),
+        Triple(t("Рецепты"), t("Рецепты"), Icons.AutoMirrored.Outlined.MenuBook),
+    )
+    Column(Modifier.fillMaxSize().background(Theme.butter)) {
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = Theme.gutter, end = 10.dp, top = 6.dp, bottom = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(tabs[nav.tab].first, style = Theme.title(20f), modifier = Modifier.weight(1f))
+            Box(Modifier.size(44.dp).clip(CircleShape).clickable { nav.open(Sheet.Settings) }
+                .semantics { contentDescription = t("Настройки") }, contentAlignment = Alignment.Center) {
+                Icon(Icons.Outlined.Tune, null, tint = Theme.ink)
+            }
+        }
+        Box(Modifier.weight(1f)) {
+            AnimatedContent(nav.tab, transitionSpec = { fadeIn(tween(220)) togetherWith fadeOut(tween(120)) }, label = "tab") { i ->
+                when (i) {
+                    0 -> MenuTab(env)
+                    1 -> ShoppingTab(env)
+                    2 -> CookingTab(env)
+                    else -> RecipesTab(env)
+                }
+            }
+        }
+        NavigationBar(containerColor = Theme.paper, tonalElevation = 0.dp, modifier = Modifier.border(width = 0.dp, color = Color.Transparent)) {
+            tabs.forEachIndexed { i, (_, label, icon) ->
+                NavigationBarItem(
+                    selected = nav.tab == i, onClick = { nav.tab = i },
+                    icon = { Icon(icon, null) }, label = { Text(label, style = Theme.body(12f, FontWeight.SemiBold)) },
+                    colors = NavigationBarItemDefaults.colors(selectedIconColor = Theme.paper, selectedTextColor = Theme.ink, indicatorColor = Theme.ink,
+                        unselectedIconColor = Theme.inkSoft, unselectedTextColor = Theme.inkSoft),
+                )
+            }
+        }
+    }
+}
+
+/** Короткие уведомления сверху экрана. */
+@Composable
+private fun ToastOverlay(toasts: Toasts) {
+    val msg = toasts.current
+    LaunchedEffect(msg?.id) { if (msg != null) { delay(2600); toasts.hide(msg.id) } }
+    Box(Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 20.dp, vertical = 8.dp), contentAlignment = Alignment.TopCenter) {
+        AnimatedVisibility(msg != null, enter = slideInVertically(spring(dampingRatio = 0.75f)) { -it } + fadeIn(), exit = slideOutVertically { -it / 2 } + fadeOut()) {
+            var last by remember { mutableStateOf("") }
+            if (msg != null) last = msg.text
+            Text(last, style = Theme.body(15f, FontWeight.SemiBold, Theme.paper), textAlign = TextAlign.Center,
+                modifier = Modifier.clip(RoundedCornerShape(18.dp)).background(Theme.ink).padding(horizontal = 16.dp, vertical = 12.dp)
+                    .semantics { liveRegion = LiveRegionMode.Polite })
+        }
+    }
+}
+
+/** «Совпадение» — сердечко выскакивает по центру, пульсирует и улетает вверх. */
+@Composable
+private fun MatchOverlay(id: Int) {
+    if (id == 0) return
+    val scale = remember(id) { Animatable(0.2f) }
+    val alpha = remember(id) { Animatable(0f) }
+    val dy = remember(id) { Animatable(0f) }
+    LaunchedEffect(id) {
+        launch { alpha.animateTo(1f, tween(150)) }
+        scale.animateTo(1.15f, spring(dampingRatio = 0.45f, stiffness = 300f))
+        scale.animateTo(1f, tween(180))
+        scale.animateTo(1.12f, tween(160)); scale.animateTo(1f, tween(160))
+        delay(500)
+        launch { dy.animateTo(-160f, tween(450)) }
+        alpha.animateTo(0f, tween(450))
+    }
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        Column(Modifier.alpha(alpha.value).scale(scale.value).padding(bottom = (-dy.value).dp), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box {
+                Icon(Icons.Filled.Favorite, null, tint = Theme.ink, modifier = Modifier.size(110.dp).padding(top = 4.dp))
+                Icon(Icons.Filled.Favorite, Loc.pick("Совпадение", "It’s a match", "Treffer"), tint = Theme.cherry, modifier = Modifier.size(110.dp).padding(bottom = 4.dp))
+            }
+            Text(Loc.pick("Совпадение", "It’s a match", "Treffer"), style = Theme.display(26f))
+        }
+    }
+}

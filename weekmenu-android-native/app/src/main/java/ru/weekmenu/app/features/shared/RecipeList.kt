@@ -1,0 +1,170 @@
+package ru.weekmenu.app.features.shared
+
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
+import ru.weekmenu.app.core.Loc
+import ru.weekmenu.app.core.Person
+import ru.weekmenu.app.core.Planner
+import ru.weekmenu.app.core.Recipe
+import ru.weekmenu.app.core.Satiety
+import ru.weekmenu.app.core.Txt
+import ru.weekmenu.app.core.t
+import ru.weekmenu.app.ui.Avatar
+import ru.weekmenu.app.ui.DishImage
+import ru.weekmenu.app.ui.Flow
+import ru.weekmenu.app.ui.Pill
+import ru.weekmenu.app.ui.Theme
+import ru.weekmenu.app.ui.TimeTag
+import ru.weekmenu.app.ui.inkCard
+
+/** Фильтры списка рецептов (общие для выбора блюд и вкладки «Рецепты»). */
+enum class RecipeFilter(val code: String) {
+    ALL("all"), B("b"), MAIN("main"), SOUP("soup"), S("s"), MATCH("match"), MINE("mine");
+
+    val title: String
+        get() = t(mapOf("all" to "Все", "b" to "Завтраки", "main" to "Обеды и ужины", "soup" to "Супы", "s" to "Перекусы", "match" to "Совпадения", "mine" to "Мои ♥").getValue(code))
+
+    companion object {
+        fun apply(list: List<Recipe>, f: RecipeFilter, satiety: Satiety?, query: String, voter: String?, pl: Planner): List<Recipe> {
+            val q = query.trim().lowercase()
+            return list.filter { r ->
+                val byKind = when (f) {
+                    ALL -> true
+                    B -> r.isBreakfast
+                    MAIN -> r.isMain && !r.isSoup
+                    SOUP -> r.isSoup
+                    S -> r.isSnack
+                    MATCH -> pl.isMatch(r)
+                    MINE -> voter?.let { pl.vote(it, r.id) == 1 } ?: false
+                }
+                byKind && (satiety == null || r.satiety == satiety) && (q.isEmpty() || r.name.lowercase().contains(q))
+            }
+        }
+    }
+}
+
+/** Кто сейчас ставит оценки (для двоих и больше). */
+@Composable
+fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onSelect: (String) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape).padding(4.dp)
+            .semantics { contentDescription = t("Кто сейчас выбирает") },
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        people.forEachIndexed { i, p ->
+            val on = p.id == selected
+            val bg = animateColorAsState(if (on) Theme.ink else Color.Transparent, label = "voter").value
+            val fg = if (on) Theme.paper else Theme.ink
+            Row(
+                Modifier.weight(1f).clip(CircleShape).background(bg).semantics { this.selected = on }
+                    .clickable(role = Role.Tab) { onSelect(p.id) }.padding(vertical = 6.dp, horizontal = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+            ) {
+                Avatar(p.name, i, 26.dp)
+                Text(p.name, style = Theme.body(14.5f, FontWeight.Bold, fg), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+                Text("♥ ${likes(p.id)}", style = Theme.body(12f, FontWeight.SemiBold, fg.copy(alpha = 0.75f)), maxLines = 1)
+            }
+        }
+    }
+}
+
+/** Строка рецепта с оценкой текущего человека. */
+@Composable
+fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = true, onOpen: () -> Unit, onVote: (Int) -> Unit) {
+    val v = voter?.let { pl.vote(it, recipe.id) } ?: 0
+    Row(
+        Modifier.alpha(if (v == -1) 0.6f else 1f).clickable(onClick = onOpen).inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(74.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(14.dp))) {
+            DishImage(recipe.id, Modifier.size(74.dp), 14.dp)
+        }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(recipe.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Flow(5.dp) {
+                Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
+                TimeTag(recipe.time)
+                if (pl.people.size > 1 && pl.isMatch(recipe)) Pill("♥ " + Loc.pick("совпадение", "match", "Treffer"), Theme.pink)
+                val cant = pl.whoCant(recipe)
+                if (cant.isNotEmpty() && cant.size < pl.people.size) Pill(Txt.doesntEat(cant.map { it.name }), Theme.pink)
+            }
+            val others = pl.people.withIndex().filter { it.value.id != voter && pl.vote(it.value.id, recipe.id) != 0 }
+            if (others.isNotEmpty()) Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                others.forEach { (i, p) ->
+                    val yes = pl.vote(p.id, recipe.id) == 1
+                    Row(Modifier.semantics(mergeDescendants = true) { contentDescription = Txt.wants(p.name, yes) },
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                        Avatar(p.name, i, 18.dp)
+                        Text(if (yes) "♥" else Loc.pick("нет", "no", "nein"), style = Theme.body(12f, FontWeight.Bold, if (yes) Theme.cherry else Theme.inkSoft))
+                    }
+                }
+            }
+        }
+        if (showVotes && voter != null) Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            VoteButton(like = true, on = v == 1) { onVote(if (v == 1) 0 else 1) }
+            VoteButton(like = false, on = v == -1) { onVote(if (v == -1) 0 else -1) }
+        }
+    }
+}
+
+@Composable
+fun VoteButton(like: Boolean, on: Boolean, onClick: () -> Unit) {
+    val bump = remember { Animatable(1f) }
+    val scope = rememberCoroutineScope()
+    val bg = if (on) (if (like) Theme.cherry else Theme.ink) else Theme.paper
+    val fg = if (on) Color.White else if (like) Theme.cherry else Theme.ink
+    Box(
+        Modifier.size(38.dp).scale(bump.value).clip(CircleShape).background(bg).border(2.dp, Theme.ink, CircleShape)
+            .semantics { contentDescription = if (like) t("Нравится") else t("Не нравится"); selected = on }
+            .clickable(role = Role.Button) {
+                scope.launch {
+                    bump.animateTo(1.25f, spring(dampingRatio = 0.5f, stiffness = Spring.StiffnessHigh))
+                    bump.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessMedium))
+                }
+                onClick()
+            },
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(if (like) (if (on) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder) else Icons.Filled.Close, null, tint = fg, modifier = Modifier.size(18.dp))
+    }
+}
+

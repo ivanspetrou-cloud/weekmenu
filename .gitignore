@@ -5,6 +5,7 @@
 !/weekmenu/
 !/weekmenu-android/
 !/weekmenu-ios-native/
+!/weekmenu-android-native/
 !/Открыть на ПК.bat
 
 # Android: зависимости, сборка, локальные пути
@@ -30,3 +31,10 @@ weekmenu-ios-native/build/
 # служебное
 __pycache__/
 weekmenu/_bundle_test.html
+
+# Нативный Android: сборка и локальные пути
+weekmenu-android-native/local.properties
+weekmenu-android-native/.gradle/
+weekmenu-android-native/build/
+weekmenu-android-native/app/build/
+weekmenu-android-native/.kotlin/

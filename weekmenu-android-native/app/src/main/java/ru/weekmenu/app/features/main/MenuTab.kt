@@ -1,0 +1,232 @@
+package ru.weekmenu.app.features.main
+
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.CompareArrows
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import ru.weekmenu.app.AppEnv
+import ru.weekmenu.app.Sheet
+import ru.weekmenu.app.core.DateUtil
+import ru.weekmenu.app.core.Loc
+import ru.weekmenu.app.core.MenuVariant
+import ru.weekmenu.app.core.Slot
+import ru.weekmenu.app.core.Txt
+import ru.weekmenu.app.core.rndInt
+import ru.weekmenu.app.core.t
+import ru.weekmenu.app.ui.Avatar
+import ru.weekmenu.app.ui.DishImage
+import ru.weekmenu.app.ui.Flow
+import ru.weekmenu.app.ui.LinkButton
+import ru.weekmenu.app.ui.Ring
+import ru.weekmenu.app.ui.SectionLabel
+import ru.weekmenu.app.ui.SmallText
+import ru.weekmenu.app.ui.Theme
+import ru.weekmenu.app.ui.TimeTag
+import ru.weekmenu.app.ui.inkCard
+import ru.weekmenu.app.ui.pressable
+import java.time.LocalDate
+import kotlin.math.abs
+
+@Composable
+fun MenuTab(env: AppEnv) {
+    val plan = env.state.plan ?: return
+    val pl = env.planner
+    var day by rememberSaveable { mutableIntStateOf(0) }
+    var autoKey by rememberSaveable { mutableStateOf<String?>(null) }
+    var today by remember { mutableStateOf(DateUtil.todayISO) }
+    val todayIndex = DateUtil.todayIndex(plan.start).let { if (today.isNotEmpty()) it else it }
+
+    // при первом показе за день открываем сегодняшний день плана; при возврате в приложение — проверяем дату снова
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(lifecycle) { lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) { today = DateUtil.todayISO } }
+    LaunchedEffect(plan.key, plan.start, today) {
+        val key = "${plan.key}|${plan.start}|$today"
+        if (autoKey != key) { autoKey = key; day = if (todayIndex in 0..6) todayIndex else 0 }
+    }
+
+    val cookDays = plan.batches.filter { (env.catalog[it.rid]?.time ?: 0) > 6 && env.catalog[it.rid]?.isTakeaway != true }.map { it.cookDay }.toSet()
+    fun date(i: Int): LocalDate = DateUtil.date(plan.start, i)
+
+    Column(
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 10.dp)
+            .pointerInput(Unit) {
+                var acc = 0f
+                detectHorizontalDragGestures(onDragStart = { acc = 0f }, onDragEnd = {
+                    if (abs(acc) > 70.dp.toPx()) day = (day + if (acc < 0) 1 else -1).coerceIn(0, 6)
+                }) { _, d -> acc += d }
+            },
+        verticalArrangement = Arrangement.spacedBy(14.dp),
+    ) {
+        MenuVariant.of(plan.key)?.let { v ->
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(Txt.variantName(v.title), style = Theme.small)
+                LinkButton(t("Пересобрать")) { env.nav.rebuild() }
+            }
+        }
+        // неделя закончилась или ещё не началась
+        if (todayIndex > 6) {
+            Column(Modifier.inkCard(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(Loc.pick("Неделя этого меню закончилась. Соберём новое?", "This menu’s week is over. Build a new one?", "Die Woche dieses Menüs ist vorbei. Ein neues erstellen?"),
+                    style = Theme.body(15f, FontWeight.Bold))
+                val now = LocalDate.now(); val mon = DateUtil.nextMonday()
+                val opts = buildList {
+                    add(DateUtil.iso(now) to Txt.startOption(2, now))
+                    if (mon != now) add(DateUtil.iso(mon) to Txt.startOption(0, mon))
+                }
+                Flow {
+                    opts.forEach { (iso, title) ->
+                        Text(title, style = Theme.body(14f, FontWeight.SemiBold),
+                            modifier = Modifier.pressable {
+                                autoKey = null
+                                env.update { it.copy(prefs = it.prefs.copy(start = iso)) }
+                                env.nav.rebuild()
+                            }.clip(CircleShape).background(Theme.lemon).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
+                    }
+                }
+            }
+        } else if (todayIndex < 0) {
+            SmallText(Loc.pick("Меню ещё не началось — первый день впереди.", "This menu hasn’t started yet — day one is ahead.", "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."))
+        }
+        // дни недели
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            for (i in 0 until 7) {
+                val d = date(i); val on = day == i; val isToday = todayIndex == i
+                val bg by animateColorAsState(if (on) (if (isToday) Theme.cherry else Theme.ink) else Theme.paper, label = "day")
+                val shape = RoundedCornerShape(14.dp)
+                Column(
+                    Modifier.weight(1f).clip(shape).background(bg)
+                        .border(if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.ink, shape)
+                        .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
+                        .clickable(role = Role.Tab) { env.vibrate(longArrayOf(0, 8)); day = i }
+                        .padding(vertical = 8.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    Text(Loc.weekdayShort(d), style = Theme.body(12.5f, FontWeight.Bold, if (on) Theme.paper else Theme.ink))
+                    Text("${d.dayOfMonth}", style = Theme.body(17f, FontWeight.ExtraBold, if (on) Theme.paper else if (isToday) Theme.cherry else Theme.ink))
+                    Box(Modifier.size(5.dp).clip(CircleShape).background(if (i in cookDays) (if (on) Theme.lemon else Theme.cherry) else Color.Transparent))
+                }
+            }
+        }
+        AnimatedContent(day, transitionSpec = {
+            val dir = if (targetState > initialState) 1 else -1
+            (slideInHorizontally { it / 6 * dir } + fadeIn()) togetherWith (slideOutHorizontally { -it / 6 * dir } + fadeOut())
+        }, label = "dayContent") { d ->
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Text(Txt.dayTitle(date(d)), style = Theme.title(22f))
+                // итоги дня
+                Column(Modifier.inkCard(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    pl.dayTotals(plan, d).forEach { tot ->
+                        val fr = tot.kcal.toDouble() / maxOf(1, tot.target)
+                        val ok = abs(1 - fr) <= 0.08
+                        val idx = env.state.people.indexOf(tot.person)
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Ring(fr, if (ok) Theme.leaf else Theme.cherry) { Avatar(tot.person.name, idx, 28.dp) }
+                            Column {
+                                Text(tot.person.name, style = Theme.body(14f, FontWeight.SemiBold, Theme.inkSoft))
+                                Text(Loc.nf(tot.kcal), style = Theme.body(22f, FontWeight.ExtraBold))
+                                Text(Txt.ofWithProtein(tot.target, tot.protein), style = Theme.small)
+                            }
+                        }
+                    }
+                }
+                Slot.entries.forEach { s ->
+                    val ids = plan.ids(d, s)
+                    val rows = ids.mapNotNull { id -> plan.batches.getOrNull(id)?.let { b -> env.catalog[b.rid]?.let { b to it } } }
+                    if (rows.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        SectionLabel(s.title)
+                        rows.forEach { (b, r) ->
+                            val note = when {
+                                r.isTakeaway -> Txt.takeaway(pl.money(pl.costPortion(r), approx = true))
+                                b.cookDay < d -> Txt.cookedOn(date(b.cookDay))
+                                b.eat.size > 1 -> Txt.cookOnceFor(b.eat.size)
+                                else -> null
+                            }
+                            MealCard(env, b.id, r, note, pl.peopleOf(b).map { p ->
+                                Triple(p, env.state.people.indexOf(p), (r.kcal * pl.mult(p, r, s, plan)).rndInt())
+                            })
+                        }
+                    }
+                }
+                SmallText(t("Калории в кружках — сколько съест каждый за день с учётом своей порции."))
+            }
+        }
+    }
+}
+
+@Composable
+private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, note: String?, portions: List<Triple<ru.weekmenu.app.core.Person, Int, Int>>) {
+    Row(
+        Modifier.clickable { env.nav.open(Sheet.Recipe(r.id, batchId)) }.inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Box(Modifier.size(70.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(70.dp), 14.dp) }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Text(r.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
+            if (note != null) Text(note, style = Theme.body(12.5f, FontWeight.SemiBold, Theme.leaf))
+            Flow(5.dp) {
+                portions.forEach { (p, i, kcal) ->
+                    Row(Modifier.clip(CircleShape).background(Theme.butter).border(1.dp, Theme.ink, CircleShape).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Avatar(p.name, i, 18.dp)
+                        Text(Txt.kcal(kcal), style = Theme.body(12f, FontWeight.SemiBold))
+                    }
+                }
+                if (!r.isTakeaway) TimeTag(r.time)
+            }
+        }
+        Box(
+            Modifier.size(38.dp).pressable { env.nav.open(Sheet.Swap(batchId)) }.clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.ink, CircleShape)
+                .semantics { contentDescription = t("Заменить блюдо") },
+            contentAlignment = Alignment.Center,
+        ) { Icon(Icons.AutoMirrored.Filled.CompareArrows, null, tint = Theme.ink, modifier = Modifier.size(18.dp)) }
+    }
+}

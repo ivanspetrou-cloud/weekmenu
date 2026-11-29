@@ -1,0 +1,1286 @@
+{
+ "Плита": {
+  "en": "Stove",
+  "de": "Herd"
+ },
+ "конфорки, сковорода, кастрюли": {
+  "en": "hobs, pan, pots",
+  "de": "Kochfelder, Pfanne, Töpfe"
+ },
+ "Духовка": {
+  "en": "Oven",
+  "de": "Backofen"
+ },
+ "запекание, противень": {
+  "en": "baking, tray",
+  "de": "Backen, Blech"
+ },
+ "Аэрогриль": {
+  "en": "Air fryer",
+  "de": "Heißluftfritteuse"
+ },
+ "или аэрофритюрница": {
+  "en": "or convection fryer",
+  "de": "oder Airfryer"
+ },
+ "Микроволновка": {
+  "en": "Microwave",
+  "de": "Mikrowelle"
+ },
+ "разогрев": {
+  "en": "reheating",
+  "de": "Aufwärmen"
+ },
+ "Мультиварка": {
+  "en": "Multicooker",
+  "de": "Multikocher"
+ },
+ "или скороварка": {
+  "en": "or pressure cooker",
+  "de": "oder Schnellkochtopf"
+ },
+ "Пароварка": {
+  "en": "Steamer",
+  "de": "Dampfgarer"
+ },
+ "готовка на пару": {
+  "en": "steam cooking",
+  "de": "Dampfgaren"
+ },
+ "Блендер": {
+  "en": "Blender",
+  "de": "Standmixer"
+ },
+ "стационарный, для смузи": {
+  "en": "countertop, for smoothies",
+  "de": "für Smoothies"
+ },
+ "Погружной блендер": {
+  "en": "Stick blender",
+  "de": "Stabmixer"
+ },
+ "для супов-пюре": {
+  "en": "for puréed soups",
+  "de": "für Cremesuppen"
+ },
+ "Гриль-сковорода": {
+  "en": "Grill pan",
+  "de": "Grillpfanne"
+ },
+ "или электрогриль": {
+  "en": "or electric grill",
+  "de": "oder Elektrogrill"
+ },
+ "Тостер": {
+  "en": "Toaster",
+  "de": "Toaster"
+ },
+ "для хлеба": {
+  "en": "for bread",
+  "de": "für Brot"
+ },
+ "плита": {
+  "en": "stove",
+  "de": "Herd"
+ },
+ "духовка": {
+  "en": "oven",
+  "de": "Backofen"
+ },
+ "аэрогриль": {
+  "en": "air fryer",
+  "de": "Heißluftfritteuse"
+ },
+ "микроволновка": {
+  "en": "microwave",
+  "de": "Mikrowelle"
+ },
+ "мультиварка": {
+  "en": "multicooker",
+  "de": "Multikocher"
+ },
+ "пароварка": {
+  "en": "steamer",
+  "de": "Dampfgarer"
+ },
+ "блендер": {
+  "en": "blender",
+  "de": "Standmixer"
+ },
+ "погружной блендер": {
+  "en": "stick blender",
+  "de": "Stabmixer"
+ },
+ "гриль-сковорода": {
+  "en": "grill pan",
+  "de": "Grillpfanne"
+ },
+ "тостер": {
+  "en": "toaster",
+  "de": "Toaster"
+ },
+ "разогрей в микроволновке 2–3 минуты": {
+  "en": "reheat in the microwave for 2–3 minutes",
+  "de": "in der Mikrowelle 2–3 Minuten aufwärmen"
+ },
+ "разогрей в аэрогриле при 160 °C 5–6 минут": {
+  "en": "reheat in the air fryer at 160 °C for 5–6 minutes",
+  "de": "in der Heißluftfritteuse bei 160 °C 5–6 Minuten aufwärmen"
+ },
+ "разогрей в духовке при 170 °C 10 минут под фольгой": {
+  "en": "reheat in the oven at 170 °C for 10 minutes under foil",
+  "de": "im Ofen bei 170 °C 10 Minuten unter Folie aufwärmen"
+ },
+ "разогрей на сковороде под крышкой с ложкой воды": {
+  "en": "reheat in a covered pan with a spoonful of water",
+  "de": "in der Pfanne zugedeckt mit einem Löffel Wasser aufwärmen"
+ },
+ "Домашняя": {
+  "en": "Home-style",
+  "de": "Hausmannskost"
+ },
+ "Итальянская": {
+  "en": "Italian",
+  "de": "Italienisch"
+ },
+ "Азиатская": {
+  "en": "Asian",
+  "de": "Asiatisch"
+ },
+ "Средиземноморская": {
+  "en": "Mediterranean",
+  "de": "Mediterran"
+ },
+ "Мексиканская": {
+  "en": "Mexican",
+  "de": "Mexikanisch"
+ },
+ "Индийская": {
+  "en": "Indian",
+  "de": "Indisch"
+ },
+ "Грузинская": {
+  "en": "Georgian",
+  "de": "Georgisch"
+ },
+ "Ближневосточная": {
+  "en": "Middle Eastern",
+  "de": "Nahöstlich"
+ },
+ "Французская": {
+  "en": "French",
+  "de": "Französisch"
+ },
+ "Американская": {
+  "en": "American",
+  "de": "Amerikanisch"
+ },
+ "Европейская": {
+  "en": "European",
+  "de": "Europäisch"
+ },
+ "Завтрак": {
+  "en": "Breakfast",
+  "de": "Frühstück"
+ },
+ "Обед": {
+  "en": "Lunch",
+  "de": "Mittagessen"
+ },
+ "Ужин": {
+  "en": "Dinner",
+  "de": "Abendessen"
+ },
+ "Перекус": {
+  "en": "Snack",
+  "de": "Snack"
+ },
+ "завтрак": {
+  "en": "breakfast",
+  "de": "Frühstück"
+ },
+ "обед": {
+  "en": "lunch",
+  "de": "Mittagessen"
+ },
+ "ужин": {
+  "en": "dinner",
+  "de": "Abendessen"
+ },
+ "перекус": {
+  "en": "snack",
+  "de": "Snack"
+ },
+ "Лёгкое": {
+  "en": "Light",
+  "de": "Leicht"
+ },
+ "Умеренное": {
+  "en": "Moderate",
+  "de": "Mittel"
+ },
+ "Сытное": {
+  "en": "Hearty",
+  "de": "Sättigend"
+ },
+ "Сидячий образ жизни": {
+  "en": "Sedentary",
+  "de": "Sitzend"
+ },
+ "офис, почти без спорта": {
+  "en": "office work, little exercise",
+  "de": "Büro, kaum Sport"
+ },
+ "Лёгкая активность": {
+  "en": "Light activity",
+  "de": "Leicht aktiv"
+ },
+ "прогулки, 1–3 тренировки в неделю": {
+  "en": "walks, 1–3 workouts a week",
+  "de": "Spaziergänge, 1–3 Trainings pro Woche"
+ },
+ "Средняя активность": {
+  "en": "Moderate activity",
+  "de": "Mäßig aktiv"
+ },
+ "3–5 тренировок или работа на ногах": {
+  "en": "3–5 workouts or on your feet at work",
+  "de": "3–5 Trainings oder Arbeit im Stehen"
+ },
+ "Высокая активность": {
+  "en": "High activity",
+  "de": "Sehr aktiv"
+ },
+ "6–7 тренировок или физический труд": {
+  "en": "6–7 workouts or physical work",
+  "de": "6–7 Trainings oder körperliche Arbeit"
+ },
+ "Очень высокая": {
+  "en": "Very high",
+  "de": "Extrem aktiv"
+ },
+ "спорт дважды в день": {
+  "en": "training twice a day",
+  "de": "Training zweimal täglich"
+ },
+ "Интенсивное похудение": {
+  "en": "Intensive weight loss",
+  "de": "Intensiv abnehmen"
+ },
+ "Быстрый результат, держать не дольше 4–6 недель": {
+  "en": "Fast results, keep it to 4–6 weeks at most",
+  "de": "Schnelles Ergebnis, höchstens 4–6 Wochen"
+ },
+ "Похудение": {
+  "en": "Weight loss",
+  "de": "Abnehmen"
+ },
+ "Стабильный темп, без жёстких ограничений": {
+  "en": "Steady pace, no harsh restrictions",
+  "de": "Stetiges Tempo, ohne strenge Verbote"
+ },
+ "Похудение и баланс": {
+  "en": "Weight loss and balance",
+  "de": "Abnehmen und Balance"
+ },
+ "Мягко, почти незаметно для режима": {
+  "en": "Gentle, hardly noticeable",
+  "de": "Sanft, kaum spürbar"
+ },
+ "Баланс": {
+  "en": "Balance",
+  "de": "Balance"
+ },
+ "Поддерживать вес и есть разнообразно": {
+  "en": "Keep your weight and eat a varied diet",
+  "de": "Gewicht halten und abwechslungsreich essen"
+ },
+ "План обновился: кто-то внёс изменения": {
+  "en": "The plan was updated by someone else",
+  "de": "Der Plan wurde von jemand anderem geändert"
+ },
+ "Больше белка": {
+  "en": "More protein",
+  "de": "Mehr Eiweiß"
+ },
+ "Дольше сытость и проще держать дефицит": {
+  "en": "Stay full longer and keep a deficit more easily",
+  "de": "Länger satt, Defizit leichter halten"
+ },
+ "Разнообразие": {
+  "en": "Variety",
+  "de": "Abwechslung"
+ },
+ "Разные кухни и вкусы каждый день": {
+  "en": "Different cuisines and flavours every day",
+  "de": "Jeden Tag andere Küchen und Geschmäcker"
+ },
+ "Быстро и просто": {
+  "en": "Quick and easy",
+  "de": "Schnell und einfach"
+ },
+ "Меньше времени у плиты, больше заготовок": {
+  "en": "Less time at the stove, more batch cooking",
+  "de": "Weniger Zeit am Herd, mehr Vorkochen"
+ },
+ "по вкусу": {
+  "en": "to taste",
+  "de": "nach Geschmack"
+ },
+ "Пн": {
+  "en": "Mo",
+  "de": "Mo"
+ },
+ "Вт": {
+  "en": "Tu",
+  "de": "Di"
+ },
+ "Ср": {
+  "en": "We",
+  "de": "Mi"
+ },
+ "Чт": {
+  "en": "Th",
+  "de": "Do"
+ },
+ "Пт": {
+  "en": "Fr",
+  "de": "Fr"
+ },
+ "Сб": {
+  "en": "Sa",
+  "de": "Sa"
+ },
+ "Вс": {
+  "en": "Su",
+  "de": "So"
+ },
+ "Назад": {
+  "en": "Back",
+  "de": "Zurück"
+ },
+ "Меню на неделю": {
+  "en": "Weekly Menu",
+  "de": "Wochenmenü"
+ },
+ "Выберите, что хочется съесть, и получите готовый план: блюда на каждый день, порции под калораж каждого, список покупок и график готовки.": {
+  "en": "Pick what you feel like eating and get a ready plan: dishes for every day, portions for each person’s calorie needs, a shopping list and a cooking schedule.",
+  "de": "Wählt aus, worauf ihr Lust habt, und bekommt einen fertigen Plan: Gerichte für jeden Tag, Portionen passend zum Kalorienbedarf jedes Einzelnen, Einkaufsliste und Kochplan."
+ },
+ "Рост, вес и активность — чтобы посчитать калории для каждого": {
+  "en": "Height, weight and activity — to work out calories for each person",
+  "de": "Größe, Gewicht und Aktivität — um die Kalorien für jeden zu berechnen"
+ },
+ "Что есть на кухне — рецепты подстроятся под ваши приборы": {
+  "en": "What’s in your kitchen — recipes adapt to your appliances",
+  "de": "Was in eurer Küche steht — die Rezepte passen sich an eure Geräte an"
+ },
+ "Каждый отмечает, что ему нравится, — совпадения попадут в меню первыми": {
+  "en": "Everyone marks what they like — matches go into the menu first",
+  "de": "Jeder markiert, was ihm gefällt — Treffer kommen zuerst ins Menü"
+ },
+ "Без регистрации и интернета: всё хранится только на этом телефоне. Настройка займёт пару минут.": {
+  "en": "No sign-up and no internet needed: everything stays on this phone. Setup takes a couple of minutes.",
+  "de": "Ohne Anmeldung und ohne Internet: alles bleibt nur auf diesem Handy. Die Einrichtung dauert ein paar Minuten."
+ },
+ "Начать": {
+  "en": "Start",
+  "de": "Los geht’s"
+ },
+ "Кто ест?": {
+  "en": "Who’s eating?",
+  "de": "Wer isst mit?"
+ },
+ "Данные нужны только для расчёта калорий и остаются в этом плане.": {
+  "en": "This is only used to work out calories and stays in this plan.",
+  "de": "Die Daten dienen nur zur Kalorienberechnung und bleiben in diesem Plan."
+ },
+ "Добавить человека": {
+  "en": "Add a person",
+  "de": "Person hinzufügen"
+ },
+ "Дальше: цели": {
+  "en": "Next: goals",
+  "de": "Weiter: Ziele"
+ },
+ "Впиши имя каждому": {
+  "en": "Enter a name for everyone",
+  "de": "Gib jedem einen Namen"
+ },
+ "Имена должны отличаться": {
+  "en": "Names must be different",
+  "de": "Die Namen müssen sich unterscheiden"
+ },
+ "Выбери пол у каждого — от него зависит расчёт калорий": {
+  "en": "Choose a sex for everyone — it affects the calorie calculation",
+  "de": "Wähle für jeden das Geschlecht — davon hängt die Kalorienberechnung ab"
+ },
+ "Заполни возраст, рост и вес у всех": {
+  "en": "Fill in age, height and weight for everyone",
+  "de": "Trage Alter, Größe und Gewicht für alle ein"
+ },
+ "Расход в день": {
+  "en": "Daily burn",
+  "de": "Verbrauch pro Tag"
+ },
+ "Базовый обмен": {
+  "en": "Basal rate",
+  "de": "Grundumsatz"
+ },
+ "ккал": {
+  "en": "kcal",
+  "de": "kcal"
+ },
+ "Заполни возраст, рост и вес — посчитаю расход калорий.": {
+  "en": "Fill in age, height and weight — I’ll work out the calorie burn.",
+  "de": "Trage Alter, Größe und Gewicht ein — dann berechne ich den Kalorienverbrauch."
+ },
+ "Имя": {
+  "en": "Name",
+  "de": "Name"
+ },
+ "Убрать": {
+  "en": "Remove",
+  "de": "Entfernen"
+ },
+ "Пол": {
+  "en": "Sex",
+  "de": "Geschlecht"
+ },
+ "Женщина": {
+  "en": "Female",
+  "de": "Frau"
+ },
+ "Мужчина": {
+  "en": "Male",
+  "de": "Mann"
+ },
+ "Возраст": {
+  "en": "Age",
+  "de": "Alter"
+ },
+ "лет": {
+  "en": "years",
+  "de": "Jahre"
+ },
+ "Рост, см": {
+  "en": "Height, cm",
+  "de": "Größe, cm"
+ },
+ "см": {
+  "en": "cm",
+  "de": "cm"
+ },
+ "Вес, кг": {
+  "en": "Weight, kg",
+  "de": "Gewicht, kg"
+ },
+ "кг": {
+  "en": "kg",
+  "de": "kg"
+ },
+ "Активность в среднем за день": {
+  "en": "Average daily activity",
+  "de": "Durchschnittliche Aktivität"
+ },
+ "Какая цель у каждого?": {
+  "en": "What’s everyone’s goal?",
+  "de": "Welches Ziel hat jeder?"
+ },
+ "От режима зависит калораж и то, какие блюда попадут в меню чаще.": {
+  "en": "The goal sets the calories and which dishes appear more often.",
+  "de": "Das Ziel bestimmt die Kalorien und welche Gerichte öfter im Menü landen."
+ },
+ "Дальше: кухня": {
+  "en": "Next: kitchen",
+  "de": "Weiter: Küche"
+ },
+ "Белок: около": {
+  "en": "Protein: about",
+  "de": "Eiweiß: etwa"
+ },
+ "в день. Ожидаемый темп: примерно": {
+  "en": "per day. Expected pace: about",
+  "de": "pro Tag. Erwartetes Tempo: etwa"
+ },
+ "в день.": {
+  "en": "per day.",
+  "de": "pro Tag."
+ },
+ "Ожидаемый темп: примерно": {
+  "en": "Expected pace: about",
+  "de": "Erwartetes Tempo: etwa"
+ },
+ "в неделю.": {
+  "en": "per week.",
+  "de": "pro Woche."
+ },
+ "До 18 лет — только «Баланс»: организм ещё растёт, дефицит калорий не нужен.": {
+  "en": "Under 18 — “Balance” only: the body is still growing and doesn’t need a calorie deficit.",
+  "de": "Unter 18 nur „Balance“: der Körper wächst noch, ein Kaloriendefizit ist nicht nötig."
+ },
+ "Индекс массы тела ниже нормы, худеть не стоит. Лучше выбрать «Баланс».": {
+  "en": "BMI is below normal, so losing weight isn’t a good idea. Better choose “Balance”.",
+  "de": "Der BMI liegt unter dem Normalwert, Abnehmen ist nicht ratsam. Besser „Balance“ wählen."
+ },
+ "Интенсивный режим лучше держать не дольше 4–6 недель, потом перейти на «Похудение».": {
+  "en": "Keep the intensive mode to 4–6 weeks at most, then switch to “Weight loss”.",
+  "de": "Den intensiven Modus höchstens 4–6 Wochen halten, dann zu „Abnehmen“ wechseln."
+ },
+ "Что есть на кухне?": {
+  "en": "What’s in your kitchen?",
+  "de": "Was steht in eurer Küche?"
+ },
+ "Отметь приборы. Похожие подменяют друг друга: аэрогриль ⇄ духовка, пароварка ⇄ мультиварка ⇄ кастрюля с дуршлагом, блендер ⇄ погружной. Рецепты покажут время и температуру для того, что есть у вас.": {
+  "en": "Tick your appliances. Similar ones stand in for each other: air fryer ⇄ oven, steamer ⇄ multicooker ⇄ pot with a colander, blender ⇄ stick blender. Recipes show times and temperatures for what you have.",
+  "de": "Markiere deine Geräte. Ähnliche ersetzen sich gegenseitig: Heißluftfritteuse ⇄ Backofen, Dampfgarer ⇄ Multikocher ⇄ Topf mit Sieb, Standmixer ⇄ Stabmixer. Die Rezepte zeigen Zeit und Temperatur für das, was ihr habt."
+ },
+ "Подходит рецептов:": {
+  "en": "Matching recipes:",
+  "de": "Passende Rezepte:"
+ },
+ "Дальше: предпочтения": {
+  "en": "Next: preferences",
+  "de": "Weiter: Vorlieben"
+ },
+ "С таким набором почти нечего готовить. Отметь хотя бы плиту.": {
+  "en": "There’s hardly anything to cook with this setup. Tick at least the stove.",
+  "de": "Damit lässt sich kaum etwas kochen. Markiere mindestens den Herd."
+ },
+ "Мясо вообще": {
+  "en": "Any meat",
+  "de": "Fleisch generell"
+ },
+ "Птицу": {
+  "en": "Poultry",
+  "de": "Geflügel"
+ },
+ "Говядину": {
+  "en": "Beef",
+  "de": "Rind"
+ },
+ "Свинину": {
+  "en": "Pork",
+  "de": "Schwein"
+ },
+ "Рыбу": {
+  "en": "Fish",
+  "de": "Fisch"
+ },
+ "Морепродукты": {
+  "en": "Seafood",
+  "de": "Meeresfrüchte"
+ },
+ "Молочное": {
+  "en": "Dairy",
+  "de": "Milchprodukte"
+ },
+ "Творог": {
+  "en": "Cottage cheese",
+  "de": "Quark"
+ },
+ "Яйца": {
+  "en": "Eggs",
+  "de": "Eier"
+ },
+ "Глютен": {
+  "en": "Gluten",
+  "de": "Gluten"
+ },
+ "Бобовые": {
+  "en": "Legumes",
+  "de": "Hülsenfrüchte"
+ },
+ "Орехи": {
+  "en": "Nuts",
+  "de": "Nüsse"
+ },
+ "Грибы": {
+  "en": "Mushrooms",
+  "de": "Pilze"
+ },
+ "Острое": {
+  "en": "Spicy food",
+  "de": "Scharfes"
+ },
+ "Каждый день свежее": {
+  "en": "Fresh every day",
+  "de": "Jeden Tag frisch"
+ },
+ "Обед и ужин готовим в тот же день": {
+  "en": "Lunch and dinner are cooked the same day",
+  "de": "Mittag- und Abendessen werden am selben Tag gekocht"
+ },
+ "Ужин с запасом на обед": {
+  "en": "Dinner plus next day’s lunch",
+  "de": "Abendessen mit Rest fürs Mittagessen"
+ },
+ "Готовим вечером на двоих и на завтрашний обед": {
+  "en": "Cook in the evening for dinner and tomorrow’s lunch",
+  "de": "Abends kochen, für das Abendessen und das Mittagessen am nächsten Tag"
+ },
+ "Мил-преп 3 раза в неделю": {
+  "en": "Meal prep 3 times a week",
+  "de": "Meal Prep 3-mal pro Woche"
+ },
+ "Большая готовка в 1-й, 4-й и 6-й день, дальше из контейнеров": {
+  "en": "Big cooking sessions on days 1, 4 and 6, then eat from containers",
+  "de": "Großes Kochen an Tag 1, 4 und 6, dann aus Boxen essen"
+ },
+ "Как вы едите?": {
+  "en": "How do you eat?",
+  "de": "Wie esst ihr?"
+ },
+ "Под это подстроится расписание готовки и порции.": {
+  "en": "The cooking schedule and portions will follow this.",
+  "de": "Kochplan und Portionen richten sich danach."
+ },
+ "Приёмы пищи": {
+  "en": "Meals",
+  "de": "Mahlzeiten"
+ },
+ "Как готовим": {
+  "en": "How we cook",
+  "de": "Wie wir kochen"
+ },
+ "Кто что не ест": {
+  "en": "Who doesn’t eat what",
+  "de": "Wer isst was nicht"
+ },
+ "Если блюдо не подходит одному, ему подберётся своё, а остальным оставим выбранное.": {
+  "en": "If a dish doesn’t suit someone, they get their own and everyone else keeps the chosen one.",
+  "de": "Passt ein Gericht für jemanden nicht, bekommt er ein eigenes, die anderen behalten das gewählte."
+ },
+ "Сколько времени готовить одно блюдо": {
+  "en": "Cooking time per dish",
+  "de": "Kochzeit pro Gericht"
+ },
+ "до 30 мин": {
+  "en": "up to 30 min",
+  "de": "bis 30 Min."
+ },
+ "до часа": {
+  "en": "up to an hour",
+  "de": "bis 1 Stunde"
+ },
+ "не важно": {
+  "en": "any",
+  "de": "egal"
+ },
+ "Начало недели": {
+  "en": "Week starts",
+  "de": "Wochenbeginn"
+ },
+ "Дальше: выбрать блюда": {
+  "en": "Next: choose dishes",
+  "de": "Weiter: Gerichte wählen"
+ },
+ "Слишком строгие фильтры: подходит меньше 12 рецептов": {
+  "en": "Filters are too strict: fewer than 12 recipes match",
+  "de": "Die Filter sind zu streng: weniger als 12 Rezepte passen"
+ },
+ "Все": {
+  "en": "All",
+  "de": "Alle"
+ },
+ "Завтраки": {
+  "en": "Breakfasts",
+  "de": "Frühstück"
+ },
+ "Обеды и ужины": {
+  "en": "Lunch and dinner",
+  "de": "Mittag- und Abendessen"
+ },
+ "Супы": {
+  "en": "Soups",
+  "de": "Suppen"
+ },
+ "Перекусы": {
+  "en": "Snacks",
+  "de": "Snacks"
+ },
+ "Совпадения": {
+  "en": "Matches",
+  "de": "Treffer"
+ },
+ "Мои ♥": {
+  "en": "My ♥",
+  "de": "Meine ♥"
+ },
+ "Время приготовления": {
+  "en": "Cooking time",
+  "de": "Kochzeit"
+ },
+ "Суп": {
+  "en": "Soup",
+  "de": "Suppe"
+ },
+ "Обед и ужин": {
+  "en": "Lunch and dinner",
+  "de": "Mittag- und Abendessen"
+ },
+ "Кто сейчас выбирает": {
+  "en": "Who’s choosing now",
+  "de": "Wer wählt gerade"
+ },
+ "нет": {
+  "en": "no",
+  "de": "nein"
+ },
+ "♥ совпадение": {
+  "en": "♥ match",
+  "de": "♥ Treffer"
+ },
+ "Нравится": {
+  "en": "Like",
+  "de": "Gefällt mir"
+ },
+ "Не нравится": {
+  "en": "Dislike",
+  "de": "Gefällt mir nicht"
+ },
+ "← не хочу · хочу →": {
+  "en": "← nope · want →",
+  "de": "← nein · will ich →"
+ },
+ "↶ вернуть": {
+  "en": "↶ undo",
+  "de": "↶ zurück"
+ },
+ "ХОЧУ": {
+  "en": "WANT",
+  "de": "WILL"
+ },
+ "НЕТ": {
+  "en": "NOPE",
+  "de": "NEIN"
+ },
+ "Фильтры": {
+  "en": "Filters",
+  "de": "Filter"
+ },
+ "Что показывать": {
+  "en": "Show",
+  "de": "Anzeigen"
+ },
+ "Сытность": {
+  "en": "Heartiness",
+  "de": "Sättigung"
+ },
+ "Вид": {
+  "en": "View",
+  "de": "Ansicht"
+ },
+ "Карточками": {
+  "en": "Cards",
+  "de": "Karten"
+ },
+ "Списком": {
+  "en": "List",
+  "de": "Liste"
+ },
+ "Готово": {
+  "en": "Done",
+  "de": "Fertig"
+ },
+ "Что хочется?": {
+  "en": "What do you fancy?",
+  "de": "Worauf habt ihr Lust?"
+ },
+ "Собрать меню": {
+  "en": "Build menu",
+  "de": "Menü erstellen"
+ },
+ "Здесь пусто. Попробуй другой фильтр.": {
+  "en": "Nothing here. Try another filter.",
+  "de": "Hier ist nichts. Probier einen anderen Filter."
+ },
+ "Три варианта меню": {
+  "en": "Three menu options",
+  "de": "Drei Menüvarianten"
+ },
+ "Все три попадают в калораж каждого — отличаются акцентом. Выбери, какой ближе.": {
+  "en": "All three fit everyone’s calories — they differ in focus. Pick the one you like.",
+  "de": "Alle drei passen zu den Kalorien jedes Einzelnen — sie setzen nur andere Schwerpunkte. Wählt eure Variante."
+ },
+ "блюдо": {
+  "en": "dish",
+  "de": "Gericht"
+ },
+ "блюда": {
+  "en": "dishes",
+  "de": "Gerichte"
+ },
+ "блюд": {
+  "en": "dishes",
+  "de": "Gerichte"
+ },
+ "у плиты за неделю": {
+  "en": "at the stove per week",
+  "de": "am Herd pro Woche"
+ },
+ "Показать другие варианты": {
+  "en": "Show other options",
+  "de": "Andere Varianten zeigen"
+ },
+ "Меню готово. Приятного аппетита!": {
+  "en": "Your menu is ready. Enjoy!",
+  "de": "Das Menü ist fertig. Guten Appetit!"
+ },
+ "Меню": {
+  "en": "Menu",
+  "de": "Menü"
+ },
+ "Покупки": {
+  "en": "Shopping",
+  "de": "Einkauf"
+ },
+ "Готовка": {
+  "en": "Cooking",
+  "de": "Kochen"
+ },
+ "Рецепты": {
+  "en": "Recipes",
+  "de": "Rezepte"
+ },
+ "Список покупок": {
+  "en": "Shopping list",
+  "de": "Einkaufsliste"
+ },
+ "План готовки": {
+  "en": "Cooking plan",
+  "de": "Kochplan"
+ },
+ "Настройки": {
+  "en": "Settings",
+  "de": "Einstellungen"
+ },
+ "Пересобрать": {
+  "en": "Rebuild",
+  "de": "Neu erstellen"
+ },
+ "Неделя этого меню закончилась. Соберём новое?": {
+  "en": "This menu’s week is over. Build a new one?",
+  "de": "Die Woche dieses Menüs ist vorbei. Ein neues erstellen?"
+ },
+ "Меню ещё не началось — первый день впереди.": {
+  "en": "This menu hasn’t started yet — day one is ahead.",
+  "de": "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."
+ },
+ "Заменить блюдо": {
+  "en": "Swap dish",
+  "de": "Gericht tauschen"
+ },
+ "Калории в кружках — сколько съест каждый за день с учётом своей порции.": {
+  "en": "The rings show how much each person eats in a day with their own portions.",
+  "de": "Die Ringe zeigen, wie viel jeder pro Tag mit seiner Portion isst."
+ },
+ "Куплено": {
+  "en": "Bought",
+  "de": "Gekauft"
+ },
+ "Скопировать": {
+  "en": "Copy",
+  "de": "Kopieren"
+ },
+ "На всю неделю, с учётом порций каждого.": {
+  "en": "For the whole week, based on everyone’s portions.",
+  "de": "Für die ganze Woche, passend zu den Portionen jedes Einzelnen."
+ },
+ "Проверь, есть ли дома": {
+  "en": "Check if you have at home",
+  "de": "Prüfe, ob zu Hause vorhanden"
+ },
+ "Проверить дома": {
+  "en": "Check at home",
+  "de": "Zu Hause prüfen"
+ },
+ "Список скопирован — вставь его в заметки или мессенджер": {
+  "en": "List copied — paste it into your notes or a messenger",
+  "de": "Liste kopiert — füge sie in Notizen oder einen Messenger ein"
+ },
+ "Не получилось скопировать": {
+  "en": "Couldn’t copy",
+  "de": "Kopieren hat nicht geklappt"
+ },
+ "Когда и что готовить, на сколько порций. Нажми на блюдо — откроется рецепт с уже пересчитанными граммами.": {
+  "en": "What to cook when, and how many portions. Tap a dish to open the recipe with amounts already scaled.",
+  "de": "Was wann gekocht wird und wie viele Portionen. Tippe auf ein Gericht — das Rezept öffnet sich mit bereits umgerechneten Mengen."
+ },
+ "Найти рецепт": {
+  "en": "Find a recipe",
+  "de": "Rezept suchen"
+ },
+ "Поиск рецепта": {
+  "en": "Recipe search",
+  "de": "Rezeptsuche"
+ },
+ "Ничего не нашлось.": {
+  "en": "Nothing found.",
+  "de": "Nichts gefunden."
+ },
+ "Придумать новый рецепт": {
+  "en": "Create a new recipe",
+  "de": "Neues Rezept ausdenken"
+ },
+ "Claude соберёт рецепт под ваши приборы, ограничения и калораж": {
+  "en": "Claude will create a recipe for your appliances, restrictions and calories",
+  "de": "Claude erstellt ein Rezept passend zu euren Geräten, Einschränkungen und Kalorien"
+ },
+ "Свернуть": {
+  "en": "Collapse",
+  "de": "Schließen"
+ },
+ "Закрыть": {
+  "en": "Close",
+  "de": "Schließen"
+ },
+ "Кому сколько": {
+  "en": "Who gets how much",
+  "de": "Wer bekommt wie viel"
+ },
+ "Придумано Claude": {
+  "en": "Created by Claude",
+  "de": "Von Claude erdacht"
+ },
+ "белки, г": {
+  "en": "protein, g",
+  "de": "Eiweiß, g"
+ },
+ "жиры, г": {
+  "en": "fat, g",
+  "de": "Fett, g"
+ },
+ "углев., г": {
+  "en": "carbs, g",
+  "de": "KH, g"
+ },
+ "Ингредиенты": {
+  "en": "Ingredients",
+  "de": "Zutaten"
+ },
+ "Сколько порций": {
+  "en": "Servings",
+  "de": "Portionen"
+ },
+ "как в плане — всем на все приёмы": {
+  "en": "as in the plan — for everyone, all meals",
+  "de": "wie im Plan — für alle, alle Mahlzeiten"
+ },
+ "граммы ниже пересчитаются": {
+  "en": "amounts below adjust",
+  "de": "die Mengen unten passen sich an"
+ },
+ "Меньше порций": {
+  "en": "Fewer servings",
+  "de": "Weniger Portionen"
+ },
+ "Больше порций": {
+  "en": "More servings",
+  "de": "Mehr Portionen"
+ },
+ "порция": {
+  "en": "serving",
+  "de": "Portion"
+ },
+ "порции": {
+  "en": "servings",
+  "de": "Portionen"
+ },
+ "порций": {
+  "en": "servings",
+  "de": "Portionen"
+ },
+ "порция, как в плане": {
+  "en": "serving, as in the plan",
+  "de": "Portion, wie im Plan"
+ },
+ "порции, как в плане": {
+  "en": "servings, as in the plan",
+  "de": "Portionen, wie im Plan"
+ },
+ "порций, как в плане": {
+  "en": "servings, as in the plan",
+  "de": "Portionen, wie im Plan"
+ },
+ "Как готовить": {
+  "en": "How to cook",
+  "de": "Zubereitung"
+ },
+ "Нажимай на шаг, когда он сделан, — так не собьёшься.": {
+  "en": "Tap a step when it’s done so you don’t lose your place.",
+  "de": "Tippe auf einen Schritt, wenn er erledigt ist — so verlierst du nicht den Faden."
+ },
+ "Храни в морозилке до месяца, вари сразу из замороженного.": {
+  "en": "Keep in the freezer for up to a month and cook straight from frozen.",
+  "de": "Bis zu einem Monat einfrieren und direkt gefroren kochen."
+ },
+ "По мотивам рецепта": {
+  "en": "Based on the recipe",
+  "de": "Nach dem Rezept"
+ },
+ "источник": {
+  "en": "source",
+  "de": "Quelle"
+ },
+ "Кому нравится": {
+  "en": "Who likes it",
+  "de": "Wem es gefällt"
+ },
+ "Оценка": {
+  "en": "Rating",
+  "de": "Bewertung"
+ },
+ "Удалить этот рецепт": {
+  "en": "Delete this recipe",
+  "de": "Dieses Rezept löschen"
+ },
+ "Совпадение! Нравится всем": {
+  "en": "It’s a match! Everyone likes it",
+  "de": "Treffer! Allen gefällt es"
+ },
+ "Рецепт удалён": {
+  "en": "Recipe deleted",
+  "de": "Rezept gelöscht"
+ },
+ "Чем заменить?": {
+  "en": "Swap for what?",
+  "de": "Wodurch ersetzen?"
+ },
+ "Заменено. Список покупок обновлён.": {
+  "en": "Swapped. The shopping list is updated.",
+  "de": "Getauscht. Die Einkaufsliste ist aktualisiert."
+ },
+ "После изменений меню соберётся заново.": {
+  "en": "The menu will be rebuilt after changes.",
+  "de": "Nach Änderungen wird das Menü neu erstellt."
+ },
+ "Люди": {
+  "en": "People",
+  "de": "Personen"
+ },
+ "Цели и калораж": {
+  "en": "Goals and calories",
+  "de": "Ziele und Kalorien"
+ },
+ "Кухня": {
+  "en": "Kitchen",
+  "de": "Küche"
+ },
+ "Предпочтения": {
+  "en": "Preferences",
+  "de": "Vorlieben"
+ },
+ "Оценить блюда": {
+  "en": "Rate dishes",
+  "de": "Gerichte bewerten"
+ },
+ "Начать всё с нуля": {
+  "en": "Start over",
+  "de": "Neu beginnen"
+ },
+ "Точно? Нажми ещё раз — всё сотрётся": {
+  "en": "Sure? Tap again — everything will be erased",
+  "de": "Sicher? Nochmal tippen — alles wird gelöscht"
+ },
+ "Язык": {
+  "en": "Language",
+  "de": "Sprache"
+ },
+ "Новый рецепт": {
+  "en": "New recipe",
+  "de": "Neues Rezept"
+ },
+ "Опиши, чего хочется. Claude учтёт ваши приборы, ограничения и цель по калориям.": {
+  "en": "Describe what you’d like. Claude will consider your appliances, restrictions and calorie goal.",
+  "de": "Beschreibe, worauf du Lust hast. Claude berücksichtigt Geräte, Einschränkungen und Kalorienziel."
+ },
+ "Обед или ужин": {
+  "en": "Lunch or dinner",
+  "de": "Mittag- oder Abendessen"
+ },
+ "Например: что-то с тыквой и курицей, тёплое и не острое": {
+  "en": "For example: something warm with pumpkin and chicken, not spicy",
+  "de": "Zum Beispiel: etwas Warmes mit Kürbis und Hähnchen, nicht scharf"
+ },
+ "Придумать": {
+  "en": "Create",
+  "de": "Ausdenken"
+ },
+ "Сейчас Claude недоступен на этой странице.": {
+  "en": "Claude isn’t available on this page right now.",
+  "de": "Claude ist auf dieser Seite gerade nicht verfügbar."
+ },
+ "Придумываю…": {
+  "en": "Thinking…",
+  "de": "Denke nach…"
+ },
+ "Готово! Рецепт добавлен в библиотеку": {
+  "en": "Done! The recipe is added to the library",
+  "de": "Fertig! Das Rezept ist in der Bibliothek"
+ },
+ "Попробовать ещё раз": {
+  "en": "Try again",
+  "de": "Nochmal versuchen"
+ },
+ "Слишком много запросов подряд. Подожди минуту.": {
+  "en": "Too many requests in a row. Wait a minute.",
+  "de": "Zu viele Anfragen hintereinander. Warte eine Minute."
+ },
+ "Нужно разрешить странице обращаться к Claude.": {
+  "en": "Allow this page to talk to Claude.",
+  "de": "Erlaube dieser Seite den Zugriff auf Claude."
+ },
+ "Не получилось собрать рецепт. Попробуй переформулировать.": {
+  "en": "Couldn’t create a recipe. Try rephrasing.",
+  "de": "Das Rezept konnte nicht erstellt werden. Formuliere es anders."
+ },
+ "хранится в морозилке": {
+  "en": "keeps in the freezer",
+  "de": "hält sich im Gefrierfach"
+ },
+ "Своё": {
+  "en": "My items",
+  "de": "Eigenes"
+ },
+ "Кратко": {
+  "en": "Short",
+  "de": "Kurz"
+ },
+ "Подробно": {
+  "en": "Detailed",
+  "de": "Ausführlich"
+ },
+ "Перед началом": {
+  "en": "Before you start",
+  "de": "Vorbereitung"
+ },
+ "Если что-то пошло не так": {
+  "en": "If something goes wrong",
+  "de": "Wenn etwas schiefgeht"
+ },
+ "Чем заменить": {
+  "en": "Substitutes",
+  "de": "Ersatz"
+ },
+ "минимальный огонь": {
+  "en": "lowest heat",
+  "de": "kleinste Stufe"
+ },
+ "слабый огонь": {
+  "en": "low heat",
+  "de": "schwache Hitze"
+ },
+ "средний огонь": {
+  "en": "medium heat",
+  "de": "mittlere Hitze"
+ },
+ "выше среднего": {
+  "en": "medium-high heat",
+  "de": "mittlere bis starke Hitze"
+ },
+ "сильный огонь": {
+  "en": "high heat",
+  "de": "starke Hitze"
+ },
+ "Совпадение": {
+  "en": "It’s a match",
+  "de": "Treffer"
+ },
+ "Экономно": {
+  "en": "Budget",
+  "de": "Sparsam"
+ },
+ "Дешёвые продукты и фастфуд пару раз в неделю": {
+  "en": "Cheap ingredients and fast food a couple of times a week",
+  "de": "Günstige Zutaten und ein paarmal Fast Food pro Woche"
+ },
+ "за неделю": {
+  "en": "per week",
+  "de": "pro Woche"
+ },
+ "В магазине примерно": {
+  "en": "In the shop about",
+  "de": "Im Laden etwa"
+ },
+ "Страна для цен": {
+  "en": "Country for prices",
+  "de": "Land für Preise"
+ },
+ "Германия": {
+  "en": "Germany",
+  "de": "Deutschland"
+ },
+ "Россия": {
+  "en": "Russia",
+  "de": "Russland"
+ },
+ "Италия": {
+  "en": "Italy",
+  "de": "Italien"
+ },
+ "Цены продуктов примерные — чтобы сравнивать блюда и прикидывать бюджет недели.": {
+  "en": "Food prices are approximate — for comparing dishes and estimating the weekly budget.",
+  "de": "Die Preise sind ungefähr — zum Vergleichen der Gerichte und zur Planung des Wochenbudgets."
+ },
+ "Фастфуд в варианте «Экономно»": {
+  "en": "Fast food in the “Budget” option",
+  "de": "Fast Food in der Variante „Sparsam“"
+ },
+ "без него": {
+  "en": "none",
+  "de": "keins"
+ },
+ "1 раз": {
+  "en": "once",
+  "de": "1-mal"
+ },
+ "2 раза": {
+  "en": "twice",
+  "de": "2-mal"
+ },
+ "3 раза": {
+  "en": "3 times",
+  "de": "3-mal"
+ },
+ "В неделю: еда из заведения и домашний фастфуд. Калории остальных блюд подстроятся.": {
+  "en": "Per week: takeaway and homemade fast food. The other dishes adjust their calories.",
+  "de": "Pro Woche: Essen zum Mitnehmen und selbstgemachtes Fast Food. Die Kalorien der übrigen Gerichte passen sich an."
+ },
+ "Это готовая еда из заведения — покупать продукты и готовить не нужно. Чтобы неделя осталась в норме по калориям, порции остальных блюд чуть меньше.": {
+  "en": "This is ready-made takeaway — no shopping or cooking needed. To keep the week within your calories, the other portions are slightly smaller.",
+  "de": "Das ist fertiges Essen zum Mitnehmen — kein Einkaufen und Kochen nötig. Damit die Woche im Kalorienrahmen bleibt, sind die übrigen Portionen etwas kleiner."
+ },
+ "Похожие по калориям и БЖУ — сверху. Цифры на 1 базовую порцию, порции каждому пересчитаются сами.": {
+  "en": "Closest in calories and macros first. Numbers are per 1 base serving; everyone’s portions are recalculated automatically.",
+  "de": "Ähnlichste nach Kalorien und Makros zuerst. Werte pro Grundportion, die Portionen werden automatisch angepasst."
+ },
+ "Б": {
+  "en": "P",
+  "de": "E"
+ },
+ "Ж": {
+  "en": "F",
+  "de": "F"
+ },
+ "У": {
+  "en": "C",
+  "de": "KH"
+ },
+ "Подходящих замен нет — попробуй ослабить фильтры в настройках.": {
+  "en": "No suitable swaps — try loosening the filters in settings.",
+  "de": "Keine passenden Alternativen — lockere die Filter in den Einstellungen."
+ },
+ "Добавить своё, например кофе": {
+  "en": "Add your own, e.g. coffee",
+  "de": "Eigenes hinzufügen, z. B. Kaffee"
+ },
+ "Удалить": {
+  "en": "Delete",
+  "de": "Löschen"
+ },
+ "Добавить": {
+  "en": "Add",
+  "de": "Hinzufügen"
+ }
+}

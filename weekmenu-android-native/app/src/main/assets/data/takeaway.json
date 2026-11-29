@@ -1,0 +1,118 @@
+[
+ {
+  "id": "ff-doner",
+  "meal": "ld",
+  "cuisine": "mid",
+  "name": {
+   "ru": "Дёнер или шаурма",
+   "en": "Döner or shawarma",
+   "de": "Döner oder Dürüm"
+  },
+  "desc": {
+   "ru": "Из ближайшей шаурмичной: мясо, овощи и соус в лаваше.",
+   "en": "From the nearest kebab shop: meat, vegetables and sauce in flatbread.",
+   "de": "Vom Dönerladen um die Ecke: Fleisch, Gemüse und Soße im Fladenbrot."
+  },
+  "kcal": 700,
+  "p": 35,
+  "f": 30,
+  "c": 70,
+  "tags": [
+   "meat",
+   "poultry",
+   "dairy",
+   "gluten"
+  ],
+  "price": [
+   7,
+   350,
+   6
+  ]
+ },
+ {
+  "id": "ff-pizza",
+  "meal": "ld",
+  "cuisine": "ita",
+  "name": {
+   "ru": "Пицца Маргарита, половина",
+   "en": "Pizza Margherita, half",
+   "de": "Pizza Margherita, halbe"
+  },
+  "desc": {
+   "ru": "Половина большой пиццы из пиццерии — вторая на следующий раз или на двоих.",
+   "en": "Half a large pizza from a pizzeria — save the other half for later or share it.",
+   "de": "Eine halbe große Pizza aus der Pizzeria — die andere Hälfte fürs nächste Mal oder zum Teilen."
+  },
+  "kcal": 650,
+  "p": 27,
+  "f": 22,
+  "c": 85,
+  "tags": [
+   "dairy",
+   "gluten"
+  ],
+  "price": [
+   6,
+   400,
+   4
+  ]
+ },
+ {
+  "id": "ff-burger",
+  "meal": "ld",
+  "cuisine": "ame",
+  "name": {
+   "ru": "Бургер с картошкой фри",
+   "en": "Burger with fries",
+   "de": "Burger mit Pommes"
+  },
+  "desc": {
+   "ru": "Комбо из бургерной, без газировки.",
+   "en": "A burger combo, without the soda.",
+   "de": "Burger-Menü, ohne Softdrink."
+  },
+  "kcal": 850,
+  "p": 32,
+  "f": 40,
+  "c": 90,
+  "tags": [
+   "meat",
+   "beef",
+   "gluten",
+   "dairy"
+  ],
+  "price": [
+   9,
+   450,
+   9
+  ]
+ },
+ {
+  "id": "ff-falafel",
+  "meal": "ld",
+  "cuisine": "mid",
+  "name": {
+   "ru": "Фалафель в пите",
+   "en": "Falafel in pita",
+   "de": "Falafel im Pitabrot"
+  },
+  "desc": {
+   "ru": "Нутовые шарики, овощи и соус тахини — из ближневосточного кафе.",
+   "en": "Chickpea balls, vegetables and tahini sauce from a Middle Eastern café.",
+   "de": "Kichererbsenbällchen, Gemüse und Tahinsoße aus dem orientalischen Imbiss."
+  },
+  "kcal": 600,
+  "p": 20,
+  "f": 25,
+  "c": 75,
+  "tags": [
+   "gluten",
+   "legume"
+  ],
+  "price": [
+   6,
+   300,
+   6
+  ]
+ }
+]
