@@ -1,0 +1,263 @@
+{
+ "wb-carrot-spread": {
+  "ru": {
+   "prep": [
+    ["carrot", "натри мелко"],
+    ["onion", "нарежь мелко"],
+    ["bellpepper", "нарежь мелко"],
+    ["garlic", "натри"],
+    ["tofu", "промокни бумажным полотенцем и раскроши"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) и обжарь морковь ({Q carrot}), лук ({Q onion}), перец ({Q bellpepper}) и чеснок. {FRY 6}", "fire": "mid", "ok": "Овощи мягкие и слегка сладкие, без хруста."},
+    {"t": "Сложи в чашу блендера тофу ({Q tofu}), хлопья ({Q oats}), овощи, соевый соус ({Q soy}), горчицу ({Q mustard}) и перец. {BLEND}", "ok": "Паста однородная, с мелкими крапинками моркови.", "why": "Овсяные хлопья связывают пасту и делают её плотной, как паштет."},
+    {"t": "Остуди — паста загустеет. Намазывай на хлебцы ({Q crispbread}).", "par": "В закрытой банке в холодильнике хранится 4 дня."}
+   ],
+   "swap": "Тофу — нутом. Горчица — ложкой томатной пасты."
+  },
+  "en": {
+   "prep": [
+    ["carrot", "grate finely"],
+    ["onion", "chop finely"],
+    ["bellpepper", "chop finely"],
+    ["garlic", "grate"],
+    ["tofu", "pat dry with paper towel and crumble"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) and fry the carrot ({Q carrot}), onion ({Q onion}), pepper ({Q bellpepper}) and garlic. {FRY 6}", "fire": "mid", "ok": "The vegetables are soft and slightly sweet, with no crunch."},
+    {"t": "Put the tofu ({Q tofu}), oats ({Q oats}), vegetables, soy sauce ({Q soy}), mustard ({Q mustard}) and pepper in a blender. {BLEND}", "ok": "The spread is smooth with small flecks of carrot.", "why": "The oats bind the spread and make it firm, like a pâté."},
+    {"t": "Let it cool — it will thicken. Spread on the crispbread ({Q crispbread}).", "par": "Keeps 4 days in a closed jar in the fridge."}
+   ],
+   "swap": "Tofu — chickpeas. Mustard — a spoon of tomato paste."
+  },
+  "de": {
+   "prep": [
+    ["carrot", "fein reiben"],
+    ["onion", "fein hacken"],
+    ["bellpepper", "fein hacken"],
+    ["garlic", "reiben"],
+    ["tofu", "mit Küchenpapier trocken tupfen und zerbröseln"]
+   ],
+   "steps": [
+    {"t": "Öl ({Q oil}) erhitzen und Karotte ({Q carrot}), Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch braten. {FRY 6}", "fire": "mid", "ok": "Das Gemüse ist weich und leicht süß, ohne Biss."},
+    {"t": "Tofu ({Q tofu}), Haferflocken ({Q oats}), Gemüse, Sojasoße ({Q soy}), Senf ({Q mustard}) und Pfeffer in den Mixer geben. {BLEND}", "ok": "Der Aufstrich ist glatt mit kleinen Karottenstückchen.", "why": "Die Haferflocken binden den Aufstrich und machen ihn fest wie eine Pastete."},
+    {"t": "Abkühlen lassen — er wird fester. Auf Knäckebrot ({Q crispbread}) streichen.", "par": "Hält sich im geschlossenen Glas im Kühlschrank 4 Tage."}
+   ],
+   "swap": "Tofu — Kichererbsen. Senf — ein Löffel Tomatenmark."
+  }
+ },
+ "wb-pea-walnut-pate": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["nuts", "подсуши на сухой сковороде 2 минуты"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 6}", "fire": "mid", "ok": "Лук золотистый и сладковатый.", "why": "Обжаренный лук даёт паштету глубину вкуса."},
+    {"t": "Отвари горошек ({Q peas}) в подсоленной воде. {BOIL 3}", "fire": "high", "sub": ["Слей, оставив пару ложек воды."]},
+    {"t": "Пробей горошек, лук, орехи ({Q nuts}), щепотку зиры, соль и перец. {BLEND}", "ok": "Паста густая, но мажется; если суховата — добавь ложку воды от горошка."},
+    {"t": "Подавай на хлебцах ({Q crispbread})."}
+   ],
+   "swap": "Грецкие орехи — семечками подсолнечника. Добавь мяту."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["nuts", "toast in a dry pan for 2 minutes"]
+   ],
+   "steps": [
+    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 6}", "fire": "mid", "ok": "The onion is golden and sweet.", "why": "Fried onion gives the pâté depth of flavour."},
+    {"t": "Boil the peas ({Q peas}) in salted water. {BOIL 3}", "fire": "high", "sub": ["Drain, keeping a couple of spoons of the water."]},
+    {"t": "Blend the peas, onion, nuts ({Q nuts}), a pinch of cumin, salt and pepper. {BLEND}", "ok": "The pâté is thick but spreadable; if it’s dry, add a spoon of the pea water."},
+    {"t": "Serve on the crispbread ({Q crispbread})."}
+   ],
+   "swap": "Walnuts — sunflower seeds. Add mint."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["nuts", "2 Minuten in einer trockenen Pfanne rösten"]
+   ],
+   "steps": [
+    {"t": "Die Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun und süßlich.", "why": "Gebratene Zwiebel gibt der Pastete Tiefe."},
+    {"t": "Erbsen ({Q peas}) in Salzwasser kochen. {BOIL 3}", "fire": "high", "sub": ["Abgießen, ein paar Löffel Kochwasser aufheben."]},
+    {"t": "Erbsen, Zwiebel, Nüsse ({Q nuts}), eine Prise Kreuzkümmel, Salz und Pfeffer pürieren. {BLEND}", "ok": "Die Pastete ist dick, aber streichfähig; ist sie zu trocken, einen Löffel Erbsenwasser dazugeben."},
+    {"t": "Auf Knäckebrot ({Q crispbread}) servieren."}
+   ],
+   "swap": "Walnüsse — Sonnenblumenkerne. Minze dazu."
+  }
+ },
+ "wb-carrot-salad": {
+  "ru": {
+   "prep": [
+    ["carrot", "очисти и натри на крупной тёрке или нарежь тонкой соломкой"],
+    ["arugula", "промой и обсуши"],
+    ["greenonion", "порежь"]
+   ],
+   "steps": [
+    {"t": "Заправь морковь ({Q carrot}) маслом ({Q oil}), уксусом ({Q vinegar}), солью и перцем и помни руками.", "why": "Морковь чуть смягчится и впитает заправку."},
+    {"t": "Подсуши семечки ({Q seeds}) на сухой сковороде. {FRY 2}", "fire": "mid", "ok": "Семечки пахнут и чуть потемнели.", "sub": ["Помешивай — они быстро подгорают."]},
+    {"t": "Выложи морковь на рукколу ({Q arugula}), посыпь семечками и зелёным луком ({Q greenonion})."}
+   ],
+   "swap": "Руккола — шпинатом. Добавь ложку мёда в заправку."
+  },
+  "en": {
+   "prep": [
+    ["carrot", "peel and grate coarsely or cut into thin matchsticks"],
+    ["arugula", "rinse and dry"],
+    ["greenonion", "chop"]
+   ],
+   "steps": [
+    {"t": "Dress the carrot ({Q carrot}) with the oil ({Q oil}), vinegar ({Q vinegar}), salt and pepper and squeeze lightly with your hands.", "why": "The carrot softens slightly and soaks up the dressing."},
+    {"t": "Toast the seeds ({Q seeds}) in a dry pan. {FRY 2}", "fire": "mid", "ok": "The seeds smell toasty and have darkened slightly.", "sub": ["Stir — they burn quickly."]},
+    {"t": "Pile the carrot on the arugula ({Q arugula}) and sprinkle with the seeds and green onion ({Q greenonion})."}
+   ],
+   "swap": "Arugula — spinach. Add a spoon of honey to the dressing."
+  },
+  "de": {
+   "prep": [
+    ["carrot", "schälen und grob reiben oder in feine Streifen schneiden"],
+    ["arugula", "waschen und trocknen"],
+    ["greenonion", "hacken"]
+   ],
+   "steps": [
+    {"t": "Karotte ({Q carrot}) mit Öl ({Q oil}), Essig ({Q vinegar}), Salz und Pfeffer anmachen und mit den Händen leicht durchkneten.", "why": "Die Karotte wird etwas weicher und nimmt das Dressing auf."},
+    {"t": "Die Kerne ({Q seeds}) in einer trockenen Pfanne rösten. {FRY 2}", "fire": "mid", "ok": "Die Kerne duften und sind leicht gebräunt.", "sub": ["Rühren — sie verbrennen schnell."]},
+    {"t": "Karotte auf die Rucola ({Q arugula}) geben, mit Kernen und Frühlingszwiebel ({Q greenonion}) bestreuen."}
+   ],
+   "swap": "Rucola — Spinat. Einen Löffel Honig ins Dressing."
+  }
+ },
+ "wb-carrot-raisin": {
+  "ru": {
+   "prep": [
+    ["raisins", "залей горячей водой на 10 минут, затем слей"],
+    ["carrot", "очисти и натри на мелкой или средней тёрке"],
+    ["orange", "сними тонкую цедру с четверти апельсина и выжми сок"]
+   ],
+   "steps": [
+    {"t": "Смешай сок апельсина ({Q orange}), лимонный сок ({Q lemon}), мёд ({Q honey}) и щепотку цедры.", "why": "Цедра даёт самый яркий аромат — масло в кожуре."},
+    {"t": "Соедини морковь ({Q carrot}) с изюмом ({Q raisins}) и заправкой."},
+    {"t": "Дай постоять 10 минут.", "ok": "Морковь пропиталась соком и стала ярче."}
+   ],
+   "swap": "Добавь грецкие орехи или яблоко. Изюм — курагой."
+  },
+  "en": {
+   "prep": [
+    ["raisins", "soak in hot water for 10 minutes, then drain"],
+    ["carrot", "peel and grate finely or medium"],
+    ["orange", "zest a quarter of the orange thinly and squeeze the juice"]
+   ],
+   "steps": [
+    {"t": "Mix the orange juice ({Q orange}), lemon juice ({Q lemon}), honey ({Q honey}) and a pinch of zest.", "why": "The zest gives the brightest aroma — the oil is in the peel."},
+    {"t": "Combine the carrot ({Q carrot}) with the raisins ({Q raisins}) and dressing."},
+    {"t": "Leave for 10 minutes.", "ok": "The carrot has soaked up the juice and brightened."}
+   ],
+   "swap": "Add walnuts or apple. Raisins — dried apricots."
+  },
+  "de": {
+   "prep": [
+    ["raisins", "10 Minuten in heißem Wasser einweichen, dann abgießen"],
+    ["carrot", "schälen und fein oder mittelfein reiben"],
+    ["orange", "von einem Viertel der Orange dünn die Schale abreiben und den Saft auspressen"]
+   ],
+   "steps": [
+    {"t": "Orangensaft ({Q orange}), Zitronensaft ({Q lemon}), Honig ({Q honey}) und eine Prise Schale verrühren.", "why": "Die Schale gibt das intensivste Aroma — das Öl steckt in ihr."},
+    {"t": "Karotte ({Q carrot}) mit Rosinen ({Q raisins}) und Dressing mischen."},
+    {"t": "10 Minuten ziehen lassen.", "ok": "Die Karotte hat den Saft aufgenommen und leuchtet."}
+   ],
+   "swap": "Walnüsse oder Apfel dazu. Rosinen — getrocknete Aprikosen."
+  }
+ },
+ "wb-applesauce": {
+  "ru": {
+   "prep": [
+    ["apple", "очисти от кожуры и сердцевины, нарежь кусками 2–3 см"]
+   ],
+   "steps": [
+    {"t": "Положи яблоки ({Q apple}) в кастрюлю с водой ({ML 50}) и лимонным соком ({Q lemon}). {STEW 20}", "fire": "low", "sub": ["Накрой крышкой.", "Помешивай раз в 5 минут, чтобы не пригорело."], "ok": "Кусочки легко раздавливаются ложкой.", "why": "Лимон сохраняет светлый цвет и добавляет свежести."},
+    {"t": "Разомни толкушкой. Для гладкого пюре: {PUREE}"},
+    {"t": "Добавь мёд ({Q honey}) и корицу ({Q cinnamon}), попробуй.", "why": "Мёд добавляем в конце, когда пюре чуть остыло, — так сохраняется его аромат."},
+    {"t": "Подавай тёплым или холодным.", "par": "В закрытой банке в холодильнике хранится 5 дней — к блинам, сырникам, кашам."}
+   ],
+   "swap": "Добавь грушу. Мёд можно не класть, если яблоки сладкие."
+  },
+  "en": {
+   "prep": [
+    ["apple", "peel, core and cut into 2–3 cm chunks"]
+   ],
+   "steps": [
+    {"t": "Put the apples ({Q apple}) in a pan with water ({ML 50}) and the lemon juice ({Q lemon}). {STEW 20}", "fire": "low", "sub": ["Cover with a lid.", "Stir every 5 minutes so it doesn’t catch."], "ok": "The pieces crush easily with a spoon.", "why": "Lemon keeps the colour pale and adds freshness."},
+    {"t": "Mash with a potato masher. For a smooth sauce: {PUREE}"},
+    {"t": "Add the honey ({Q honey}) and cinnamon ({Q cinnamon}) and taste.", "why": "Honey goes in last, once the sauce has cooled a little, to keep its aroma."},
+    {"t": "Serve warm or cold.", "par": "Keeps 5 days in a closed jar in the fridge — for pancakes and porridge."}
+   ],
+   "swap": "Add a pear. Skip the honey if the apples are sweet."
+  },
+  "de": {
+   "prep": [
+    ["apple", "schälen, entkernen und in 2–3 cm große Stücke schneiden"]
+   ],
+   "steps": [
+    {"t": "Die Äpfel ({Q apple}) mit Wasser ({ML 50}) und Zitronensaft ({Q lemon}) in einen Topf geben. {STEW 20}", "fire": "low", "sub": ["Mit Deckel garen.", "Alle 5 Minuten umrühren, damit nichts ansetzt."], "ok": "Die Stücke lassen sich leicht mit dem Löffel zerdrücken.", "why": "Zitrone hält die Farbe hell und bringt Frische."},
+    {"t": "Mit dem Kartoffelstampfer zerdrücken. Für glattes Mus: {PUREE}"},
+    {"t": "Honig ({Q honey}) und Zimt ({Q cinnamon}) dazugeben und abschmecken.", "why": "Honig kommt zum Schluss, wenn das Mus etwas abgekühlt ist — so bleibt sein Aroma erhalten."},
+    {"t": "Warm oder kalt servieren.", "par": "Hält sich im geschlossenen Glas im Kühlschrank 5 Tage — zu Pfannkuchen und Brei."}
+   ],
+   "swap": "Eine Birne dazugeben. Bei süßen Äpfeln den Honig weglassen."
+  }
+ },
+ "wb-summer-rolls": {
+  "ru": {
+   "prep": [
+    ["cucumber", "нарежь тонкой соломкой"],
+    ["carrot", "очисти и нарежь тонкой соломкой"],
+    ["lettuce", "промой, обсуши и разорви на куски"],
+    ["mint", "оборви листья"],
+    ["", "Налей в широкую миску тёплую воду и положи рядом влажную доску."]
+   ],
+   "steps": [
+    {"t": "Отвари рисовую лапшу ({Q ricenoodles}) и креветки ({Q shrimp}). {BOIL 3}", "fire": "high", "sub": ["Промой лапшу холодной водой.", "Креветки разрежь вдоль пополам."], "ok": "Креветки розовые и упругие."},
+    {"t": "Окуни лист рисовой бумаги ({Q ricepaper}) в тёплую воду на 10 секунд и положи на доску.", "ok": "Лист ещё чуть жёсткий — он размягчится, пока ты выкладываешь начинку.", "why": "Если передержать, бумага станет липкой и порвётся."},
+    {"t": "На нижнюю треть выложи салат ({Q lettuce}), лапшу, огурец ({Q cucumber}), морковь ({Q carrot}) и мяту ({Q mint}).", "sub": ["Подогни нижний край на начинку.", "Положи половинки креветок срезом вверх.", "Загни бока и плотно сверни."]},
+    {"t": "Смешай соевый соус ({Q soy}) с соком лайма ({Q lime}) для макания и подавай."}
+   ],
+   "fix": "Бумага рвётся — бери два листа сразу или меньше начинки.",
+   "swap": "Креветки — тофу или курицей. В соус добавь ложку арахисовой пасты."
+  },
+  "en": {
+   "prep": [
+    ["cucumber", "cut into thin matchsticks"],
+    ["carrot", "peel and cut into thin matchsticks"],
+    ["lettuce", "rinse, dry and tear into pieces"],
+    ["mint", "pick the leaves"],
+    ["", "Fill a wide bowl with warm water and put a damp board next to it."]
+   ],
+   "steps": [
+    {"t": "Boil the rice noodles ({Q ricenoodles}) and shrimp ({Q shrimp}). {BOIL 3}", "fire": "high", "sub": ["Rinse the noodles in cold water.", "Halve the shrimp lengthways."], "ok": "The shrimp are pink and firm."},
+    {"t": "Dip a rice paper sheet ({Q ricepaper}) in the warm water for 10 seconds and lay it on the board.", "ok": "The sheet is still slightly stiff — it softens while you add the filling.", "why": "Soak it too long and it turns sticky and tears."},
+    {"t": "On the bottom third lay the lettuce ({Q lettuce}), noodles, cucumber ({Q cucumber}), carrot ({Q carrot}) and mint ({Q mint}).", "sub": ["Fold the bottom edge over the filling.", "Lay the shrimp halves cut side up.", "Fold in the sides and roll up tightly."]},
+    {"t": "Mix the soy sauce ({Q soy}) with the lime juice ({Q lime}) for dipping and serve."}
+   ],
+   "fix": "Paper tears — use two sheets together or less filling.",
+   "swap": "Shrimp — tofu or chicken. Add a spoon of peanut butter to the dip."
+  },
+  "de": {
+   "prep": [
+    ["cucumber", "in feine Stifte schneiden"],
+    ["carrot", "schälen und in feine Stifte schneiden"],
+    ["lettuce", "waschen, trocknen und zerzupfen"],
+    ["mint", "Blätter abzupfen"],
+    ["", "Eine breite Schüssel mit warmem Wasser füllen und ein feuchtes Brett danebenlegen."]
+   ],
+   "steps": [
+    {"t": "Reisnudeln ({Q ricenoodles}) und Garnelen ({Q shrimp}) kochen. {BOIL 3}", "fire": "high", "sub": ["Nudeln kalt abspülen.", "Garnelen längs halbieren."], "ok": "Die Garnelen sind rosa und fest."},
+    {"t": "Ein Reispapierblatt ({Q ricepaper}) 10 Sekunden in warmes Wasser tauchen und auf das Brett legen.", "ok": "Das Blatt ist noch leicht fest — es wird weich, während du die Füllung belegst.", "why": "Zu lange eingeweicht wird es klebrig und reißt."},
+    {"t": "Auf das untere Drittel Salat ({Q lettuce}), Nudeln, Gurke ({Q cucumber}), Karotte ({Q carrot}) und Minze ({Q mint}) legen.", "sub": ["Den unteren Rand über die Füllung schlagen.", "Die Garnelenhälften mit der Schnittfläche nach oben auflegen.", "Die Seiten einschlagen und fest aufrollen."]},
+    {"t": "Sojasoße ({Q soy}) mit Limettensaft ({Q lime}) als Dip verrühren und servieren."}
+   ],
+   "fix": "Das Papier reißt — zwei Blätter übereinander oder weniger Füllung nehmen.",
+   "swap": "Garnelen — Tofu oder Hähnchen. Einen Löffel Erdnussbutter in den Dip."
+  }
+ }
+}

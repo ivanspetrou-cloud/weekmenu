@@ -1,0 +1,284 @@
+{
+ "wb-guacamole": {
+  "ru": {
+   "prep": [
+    ["avocado", "выбери мягкий плод — при нажатии он чуть продавливается; разрежь, удали косточку, вынь мякоть ложкой"],
+    ["tomato", "удали семена и нарежь мелкими кубиками"],
+    ["redonion", "нарежь очень мелко"],
+    ["chili", "удали семена и порежь"],
+    ["cilantro", "порежь"],
+    ["garlic", "натри"],
+    ["carrot", "очисти и нарежь палочками"],
+    ["cucumber", "нарежь палочками"]
+   ],
+   "steps": [
+    {"t": "Разомни авокадо ({Q avocado}) вилкой с соком лайма ({Q lime}) и солью.", "ok": "Масса кремовая, с небольшими кусочками.", "why": "Кислота лайма не только даёт вкус, но и замедляет потемнение."},
+    {"t": "Вмешай помидор ({Q tomato}), лук ({Q redonion}), чили ({Q chili}), кинзу ({Q cilantro}) и чеснок ({Q garlic}). Поперчи."},
+    {"t": "Попробуй и добавь соль или лайм по вкусу."},
+    {"t": "Подавай сразу с морковью ({Q carrot}) и огурцом ({Q cucumber}).", "par": "Если нужно подождать, накрой плёнкой вплотную к поверхности."}
+   ],
+   "swap": "Кинза — петрушкой. Палочки — кукурузными чипсами."
+  },
+  "en": {
+   "prep": [
+    ["avocado", "choose a soft one that gives slightly when pressed; halve, stone and scoop out the flesh"],
+    ["tomato", "deseed and dice finely"],
+    ["redonion", "chop very finely"],
+    ["chili", "deseed and chop"],
+    ["cilantro", "chop"],
+    ["garlic", "grate"],
+    ["carrot", "peel and cut into sticks"],
+    ["cucumber", "cut into sticks"]
+   ],
+   "steps": [
+    {"t": "Mash the avocado ({Q avocado}) with a fork with the lime juice ({Q lime}) and salt.", "ok": "The mash is creamy with a few chunks.", "why": "Lime juice adds flavour and slows browning."},
+    {"t": "Stir in the tomato ({Q tomato}), onion ({Q redonion}), chilli ({Q chili}), cilantro ({Q cilantro}) and garlic ({Q garlic}). Season with pepper."},
+    {"t": "Taste and add more salt or lime if needed."},
+    {"t": "Serve straight away with the carrot ({Q carrot}) and cucumber ({Q cucumber}).", "par": "If it has to wait, press cling film onto the surface."}
+   ],
+   "swap": "Cilantro — parsley. Sticks — tortilla chips."
+  },
+  "de": {
+   "prep": [
+    ["avocado", "eine weiche wählen, die auf Druck leicht nachgibt; halbieren, entkernen, das Fruchtfleisch herauslöffeln"],
+    ["tomato", "entkernen und fein würfeln"],
+    ["redonion", "sehr fein hacken"],
+    ["chili", "entkernen und hacken"],
+    ["cilantro", "hacken"],
+    ["garlic", "reiben"],
+    ["carrot", "schälen und in Stifte schneiden"],
+    ["cucumber", "in Stifte schneiden"]
+   ],
+   "steps": [
+    {"t": "Avocado ({Q avocado}) mit Limettensaft ({Q lime}) und Salz mit der Gabel zerdrücken.", "ok": "Die Masse ist cremig mit einigen Stückchen.", "why": "Limettensaft gibt Geschmack und verzögert das Braunwerden."},
+    {"t": "Tomate ({Q tomato}), Zwiebel ({Q redonion}), Chili ({Q chili}), Koriander ({Q cilantro}) und Knoblauch ({Q garlic}) unterrühren. Pfeffern."},
+    {"t": "Abschmecken und nach Bedarf Salz oder Limette ergänzen."},
+    {"t": "Sofort mit Karotte ({Q carrot}) und Gurke ({Q cucumber}) servieren.", "par": "Muss es warten, Frischhaltefolie direkt auf die Oberfläche legen."}
+   ],
+   "swap": "Koriander — Petersilie. Gemüsesticks — Tortillachips."
+  }
+ },
+ "wb-bruschetta": {
+  "ru": {
+   "prep": [
+    ["tomato", "удали семена и нарежь мелкими кубиками"],
+    ["baguette", "нарежь наискосок ломтиками 1,5 см"],
+    ["garlic", "разрежь зубчик пополам"]
+   ],
+   "steps": [
+    {"t": "Посоли помидоры ({Q tomato}), добавь рваный базилик ({Q basil}), половину масла ({Q oil 1/2}) и перец. Оставь на 5 минут.", "why": "Соль вытягивает сок, и помидоры становятся ароматнее."},
+    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q baguette})."], "ok": "Ломтики хрустят снаружи и мягкие внутри."},
+    {"t": "Натри горячий хлеб срезом чеснока и сбрызни остатком масла."},
+    {"t": "Слей лишний сок с помидоров и выложи их на хлеб прямо перед подачей.", "why": "Иначе хлеб размокнет."}
+   ],
+   "swap": "Добавь кубики моцареллы. Базилик — орегано."
+  },
+  "en": {
+   "prep": [
+    ["tomato", "deseed and dice finely"],
+    ["baguette", "slice on the diagonal 1.5 cm thick"],
+    ["garlic", "halve a clove"]
+   ],
+   "steps": [
+    {"t": "Salt the tomato ({Q tomato}) and add torn basil ({Q basil}), half the oil ({Q oil 1/2}) and pepper. Leave for 5 minutes.", "why": "Salt draws out the juice and brings out the flavour."},
+    {"t": "{TOAST}", "sub": ["Toast the bread ({Q baguette})."], "ok": "The slices are crisp outside and soft inside."},
+    {"t": "Rub the hot bread with the cut garlic and drizzle with the rest of the oil."},
+    {"t": "Drain the excess juice from the tomatoes and spoon onto the bread just before serving.", "why": "Otherwise the bread goes soggy."}
+   ],
+   "swap": "Add diced mozzarella. Basil — oregano."
+  },
+  "de": {
+   "prep": [
+    ["tomato", "entkernen und fein würfeln"],
+    ["baguette", "schräg in 1,5 cm dicke Scheiben schneiden"],
+    ["garlic", "eine Zehe halbieren"]
+   ],
+   "steps": [
+    {"t": "Tomaten ({Q tomato}) salzen, zerzupftes Basilikum ({Q basil}), die Hälfte des Öls ({Q oil 1/2}) und Pfeffer dazugeben. 5 Minuten ziehen lassen.", "why": "Salz zieht den Saft heraus und verstärkt das Aroma."},
+    {"t": "{TOAST}", "sub": ["Das Brot ({Q baguette}) rösten."], "ok": "Die Scheiben sind außen knusprig und innen weich."},
+    {"t": "Das heiße Brot mit der Knoblauchschnittfläche einreiben und mit dem restlichen Öl beträufeln."},
+    {"t": "Überschüssigen Saft von den Tomaten abgießen und sie erst kurz vor dem Servieren auf das Brot geben.", "why": "Sonst weicht das Brot durch."}
+   ],
+   "swap": "Mozzarellawürfel dazu. Basilikum — Oregano."
+  }
+ },
+ "wb-cucumber-yogurt": {
+  "ru": {
+   "prep": [
+    ["cucumber", "натри на крупной тёрке, посоли и через 5 минут отожми руками"],
+    ["garlic", "натри"],
+    ["mint", "порежь"],
+    ["dill", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отожми огурец ({Q cucumber}) как можно сильнее.", "why": "Иначе соус станет жидким через полчаса."},
+    {"t": "Смешай огурец с йогуртом ({Q yogurt}), чесноком ({Q garlic}) и солью."},
+    {"t": "Вмешай мяту ({Q mint}) и укроп ({Q dill})."},
+    {"t": "Охлади 10 минут и подавай.", "ok": "Соус густой и холодный.", "par": "Хорош к мясу, картофелю и как дип для питы."}
+   ],
+   "swap": "Йогурт — греческим для большей густоты. Мята — только укропом."
+  },
+  "en": {
+   "prep": [
+    ["cucumber", "grate coarsely, salt and squeeze out by hand after 5 minutes"],
+    ["garlic", "grate"],
+    ["mint", "chop"],
+    ["dill", "chop"]
+   ],
+   "steps": [
+    {"t": "Squeeze the cucumber ({Q cucumber}) as hard as you can.", "why": "Otherwise the dip turns runny within half an hour."},
+    {"t": "Mix the cucumber with the yogurt ({Q yogurt}), garlic ({Q garlic}) and salt."},
+    {"t": "Stir in the mint ({Q mint}) and dill ({Q dill})."},
+    {"t": "Chill for 10 minutes and serve.", "ok": "The dip is thick and cold.", "par": "Good with meat, potatoes and as a dip for pita."}
+   ],
+   "swap": "Yogurt — Greek for a thicker dip. Mint — dill only."
+  },
+  "de": {
+   "prep": [
+    ["cucumber", "grob reiben, salzen und nach 5 Minuten mit den Händen ausdrücken"],
+    ["garlic", "reiben"],
+    ["mint", "hacken"],
+    ["dill", "hacken"]
+   ],
+   "steps": [
+    {"t": "Die Gurke ({Q cucumber}) so kräftig wie möglich ausdrücken.", "why": "Sonst wird die Soße nach einer halben Stunde flüssig."},
+    {"t": "Gurke mit Joghurt ({Q yogurt}), Knoblauch ({Q garlic}) und Salz mischen."},
+    {"t": "Minze ({Q mint}) und Dill ({Q dill}) unterrühren."},
+    {"t": "10 Minuten kühlen und servieren.", "ok": "Die Soße ist dick und kalt.", "par": "Passt zu Fleisch, Kartoffeln und als Dip für Pita."}
+   ],
+   "swap": "Joghurt — griechischer für mehr Dicke. Minze — nur Dill."
+  }
+ },
+ "wb-deviled-eggs": {
+  "ru": {
+   "prep": [
+    ["egg", "достань из холодильника за 10 минут"],
+    ["greenonion", "мелко порежь"],
+    ["", "Вскипяти воду и приготовь миску холодной воды."]
+   ],
+   "steps": [
+    {"t": "Опусти яйца ({Q egg}) в кипящую воду. {BOIL 10}", "fire": "mid", "why": "10 минут — желток твёрдый, но ещё ярко-жёлтый, без серого ободка."},
+    {"t": "Переложи в холодную воду на 5 минут, очисти и разрежь вдоль.", "why": "Резкое охлаждение помогает скорлупе отходить."},
+    {"t": "Вынь желтки и разомни их вилкой с майонезом ({Q mayo}), йогуртом ({Q yogurt}), горчицей ({Q mustard}), солью и перцем.", "ok": "Начинка гладкая, держит форму."},
+    {"t": "Наполни белки начинкой ложкой или пакетом со срезанным уголком.", "sub": ["Посыпь паприкой и зелёным луком ({Q greenonion})."]}
+   ],
+   "swap": "Добавь в начинку тунец или мелко рубленный огурец."
+  },
+  "en": {
+   "prep": [
+    ["egg", "take out of the fridge 10 minutes ahead"],
+    ["greenonion", "chop finely"],
+    ["", "Bring water to the boil and have a bowl of cold water ready."]
+   ],
+   "steps": [
+    {"t": "Lower the eggs ({Q egg}) into the boiling water. {BOIL 10}", "fire": "mid", "why": "10 minutes — the yolk is firm but still bright yellow, with no grey ring."},
+    {"t": "Move to cold water for 5 minutes, peel and halve lengthways.", "why": "Rapid cooling helps the shell come away."},
+    {"t": "Scoop out the yolks and mash with the mayo ({Q mayo}), yogurt ({Q yogurt}), mustard ({Q mustard}), salt and pepper.", "ok": "The filling is smooth and holds its shape."},
+    {"t": "Fill the whites with a spoon or a bag with the corner snipped off.", "sub": ["Sprinkle with paprika and green onion ({Q greenonion})."]}
+   ],
+   "swap": "Add tuna or finely chopped cucumber to the filling."
+  },
+  "de": {
+   "prep": [
+    ["egg", "10 Minuten vorher aus dem Kühlschrank nehmen"],
+    ["greenonion", "fein hacken"],
+    ["", "Wasser aufkochen und eine Schüssel kaltes Wasser bereitstellen."]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) ins kochende Wasser legen. {BOIL 10}", "fire": "mid", "why": "10 Minuten — das Eigelb ist fest, aber noch leuchtend gelb, ohne grauen Rand."},
+    {"t": "5 Minuten ins kalte Wasser legen, schälen und längs halbieren.", "why": "Schnelles Abkühlen hilft, die Schale zu lösen."},
+    {"t": "Eigelbe herauslösen und mit Mayo ({Q mayo}), Joghurt ({Q yogurt}), Senf ({Q mustard}), Salz und Pfeffer zerdrücken.", "ok": "Die Füllung ist glatt und hält ihre Form."},
+    {"t": "Das Eiweiß mit einem Löffel oder einem Beutel mit abgeschnittener Ecke füllen.", "sub": ["Mit Paprikapulver und Frühlingszwiebel ({Q greenonion}) bestreuen."]}
+   ],
+   "swap": "Thunfisch oder fein gehackte Gurke in die Füllung geben."
+  }
+ },
+ "wb-salmon-dip": {
+  "ru": {
+   "prep": [
+    ["smokedsalmon", "мелко нарежь"],
+    ["greenonion", "порежь"],
+    ["dill", "порежь"],
+    ["cucumber", "нарежь тонкими кружками"]
+   ],
+   "steps": [
+    {"t": "Разомни творожный сыр ({Q curdcheese}) со сметаной ({Q sourcream}) и лимонным соком ({Q lemon}) до гладкости."},
+    {"t": "Вмешай лосось ({Q smokedsalmon}), зелёный лук ({Q greenonion}), укроп ({Q dill}) и перец.", "why": "Соль не нужна — её достаточно в лососе."},
+    {"t": "Намажь на хлебцы ({Q crispbread}) толстым слоем и сверху положи огурец ({Q cucumber}).", "par": "Паштет храниться в закрытой банке 2 дня; намазывай прямо перед едой."}
+   ],
+   "swap": "Лосось — скумбрией горячего копчения. Хлебцы — ржаным хлебом."
+  },
+  "en": {
+   "prep": [
+    ["smokedsalmon", "chop finely"],
+    ["greenonion", "chop"],
+    ["dill", "chop"],
+    ["cucumber", "slice thinly"]
+   ],
+   "steps": [
+    {"t": "Beat the cream cheese ({Q curdcheese}) with the sour cream ({Q sourcream}) and lemon juice ({Q lemon}) until smooth."},
+    {"t": "Stir in the salmon ({Q smokedsalmon}), green onion ({Q greenonion}), dill ({Q dill}) and pepper.", "why": "No salt needed — the salmon has plenty."},
+    {"t": "Spread thickly on the crispbread ({Q crispbread}) and top with the cucumber ({Q cucumber}).", "par": "The dip keeps for 2 days in a closed jar; spread just before eating."}
+   ],
+   "swap": "Salmon — hot-smoked mackerel. Crispbread — rye bread."
+  },
+  "de": {
+   "prep": [
+    ["smokedsalmon", "fein hacken"],
+    ["greenonion", "hacken"],
+    ["dill", "hacken"],
+    ["cucumber", "in dünne Scheiben schneiden"]
+   ],
+   "steps": [
+    {"t": "Frischkäse ({Q curdcheese}) mit Schmand ({Q sourcream}) und Zitronensaft ({Q lemon}) glatt rühren."},
+    {"t": "Lachs ({Q smokedsalmon}), Frühlingszwiebel ({Q greenonion}), Dill ({Q dill}) und Pfeffer unterrühren.", "why": "Kein Salz nötig — der Lachs ist salzig genug."},
+    {"t": "Dick auf Knäckebrot ({Q crispbread}) streichen und mit Gurke ({Q cucumber}) belegen.", "par": "Der Aufstrich hält sich 2 Tage im geschlossenen Glas; erst kurz vor dem Essen aufstreichen."}
+   ],
+   "swap": "Lachs — heißgeräucherte Makrele. Knäckebrot — Roggenbrot."
+  }
+ },
+ "wb-paprika-dip": {
+  "ru": {
+   "prep": [
+    ["garlic", "натри"],
+    ["bellpepper", "удали семена и нарежь палочками"],
+    ["carrot", "очисти и нарежь палочками"]
+   ],
+   "steps": [
+    {"t": "Смешай йогурт ({Q yogurt}) и сметану ({Q sourcream})."},
+    {"t": "Добавь паприку, молотую зиру, щепотку хлопьев чили, чеснок ({Q garlic}), соль и перец."},
+    {"t": "Дай постоять 10 минут в холодильнике.", "why": "Специи раскрываются во влажной среде, и соус становится ярче по вкусу и цвету."},
+    {"t": "Подавай с перцем ({Q bellpepper}) и морковью ({Q carrot})."}
+   ],
+   "swap": "Добавь ложку томатной пасты. Овощи — сельдереем и огурцом."
+  },
+  "en": {
+   "prep": [
+    ["garlic", "grate"],
+    ["bellpepper", "deseed and cut into sticks"],
+    ["carrot", "peel and cut into sticks"]
+   ],
+   "steps": [
+    {"t": "Mix the yogurt ({Q yogurt}) and sour cream ({Q sourcream})."},
+    {"t": "Add paprika, ground cumin, a pinch of chilli flakes, the garlic ({Q garlic}), salt and pepper."},
+    {"t": "Leave in the fridge for 10 minutes.", "why": "Spices bloom in the moist base, so the flavour and colour deepen."},
+    {"t": "Serve with the pepper ({Q bellpepper}) and carrot ({Q carrot})."}
+   ],
+   "swap": "Add a spoon of tomato paste. Vegetables — celery and cucumber."
+  },
+  "de": {
+   "prep": [
+    ["garlic", "reiben"],
+    ["bellpepper", "entkernen und in Stifte schneiden"],
+    ["carrot", "schälen und in Stifte schneiden"]
+   ],
+   "steps": [
+    {"t": "Joghurt ({Q yogurt}) und Schmand ({Q sourcream}) verrühren."},
+    {"t": "Paprikapulver, gemahlenen Kreuzkümmel, eine Prise Chiliflocken, Knoblauch ({Q garlic}), Salz und Pfeffer dazugeben."},
+    {"t": "10 Minuten im Kühlschrank ziehen lassen.", "why": "Die Gewürze entfalten sich in der feuchten Masse, Geschmack und Farbe werden kräftiger."},
+    {"t": "Mit Paprika ({Q bellpepper}) und Karotte ({Q carrot}) servieren."}
+   ],
+   "swap": "Einen Löffel Tomatenmark dazugeben. Gemüse — Sellerie und Gurke."
+  }
+ }
+}

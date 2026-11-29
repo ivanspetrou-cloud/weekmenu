@@ -1,0 +1,284 @@
+{
+ "wb-corn-pancakes": {
+  "ru": {
+   "prep": [
+    ["corn", "слей жидкость и обсуши"],
+    ["butter", "растопи"],
+    ["greenonion", "нарежь кольцами"]
+   ],
+   "steps": [
+    {"t": "Смешай муку ({Q flour}), кукурузную крупу ({Q cornmeal}), щепотку разрыхлителя, сахар ({Q sugar}) и соль."},
+    {"t": "Взбей кефир ({Q kefir}), молоко ({Q milk}), яйцо ({Q egg}) и растопленное масло ({Q butter}), соедини с сухой смесью.", "ok": "Тесто густое, как сметана."},
+    {"t": "Вмешай кукурузу ({Q corn}) и дай постоять 5 минут.", "why": "Крупа набухнет — оладьи будут нежнее."},
+    {"t": "Жарь небольшие оладьи на сухой антипригарной сковороде. {FRY 10}", "fire": "mid", "sub": ["Переворачивай, когда края станут матовыми."], "ok": "Золотистые с двух сторон, с хрустящими зёрнами кукурузы."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и зелёным луком."}
+   ],
+   "swap": "Добавь тёртый сыр или чили в тесто. Йогурт — сметаной."
+  },
+  "en": {
+   "prep": [
+    ["corn", "drain and pat dry"],
+    ["butter", "melt"],
+    ["greenonion", "slice into rings"]
+   ],
+   "steps": [
+    {"t": "Mix the flour ({Q flour}), cornmeal ({Q cornmeal}), a pinch of baking powder, sugar ({Q sugar}) and salt."},
+    {"t": "Whisk the kefir ({Q kefir}), milk ({Q milk}), egg ({Q egg}) and melted butter ({Q butter}) and combine with the dry mix.", "ok": "The batter is thick like sour cream."},
+    {"t": "Stir in the corn ({Q corn}) and leave for 5 minutes.", "why": "The cornmeal swells so the pancakes are more tender."},
+    {"t": "Fry small pancakes in a dry non-stick pan. {FRY 10}", "fire": "mid", "sub": ["Flip when the edges look matte."], "ok": "Golden on both sides with crunchy corn kernels."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and spring onion."}
+   ],
+   "swap": "Add grated cheese or chilli to the batter. Yogurt — sour cream."
+  },
+  "de": {
+   "prep": [
+    ["corn", "abtropfen lassen und trocken tupfen"],
+    ["butter", "schmelzen"],
+    ["greenonion", "in Ringe schneiden"]
+   ],
+   "steps": [
+    {"t": "Mehl ({Q flour}), Maisgrieß ({Q cornmeal}), eine Prise Backpulver, Zucker ({Q sugar}) und Salz mischen."},
+    {"t": "Kefir ({Q kefir}), Milch ({Q milk}), Ei ({Q egg}) und geschmolzene Butter ({Q butter}) verquirlen und mit der trockenen Mischung verbinden.", "ok": "Der Teig ist dick wie saure Sahne."},
+    {"t": "Den Mais ({Q corn}) unterrühren und 5 Minuten stehen lassen.", "why": "Der Maisgrieß quillt — die Puffer werden zarter."},
+    {"t": "Kleine Puffer in einer trockenen beschichteten Pfanne braten. {FRY 10}", "fire": "mid", "sub": ["Wenden, wenn die Ränder matt werden."], "ok": "Beidseitig goldbraun mit knackigen Maiskörnern."},
+    {"t": "Mit Joghurt ({Q yogurt}) und Frühlingszwiebeln servieren."}
+   ],
+   "swap": "Geriebenen Käse oder Chili in den Teig. Joghurt — saure Sahne."
+  }
+ },
+ "wb-palatschinken": {
+  "ru": {
+   "prep": [
+    ["cottage", "разомни вилкой"],
+    ["berries", "разморозь, если замороженные"]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) с молоком ({Q milk}) и щепоткой соли, вмешай муку ({Q flour}) до гладкого жидкого теста.", "ok": "Тесто как жидкие сливки, без комков.", "why": "Комочки разобьёшь венчиком; если остались — процеди."},
+    {"t": "Дай постоять 10 минут.", "why": "Мука набухнет — блинчики не будут рваться."},
+    {"t": "Разогрей сковороду, смажь маслом ({Q oil}) и пеки тонкие блинчики. {FRY 10}", "fire": "mid", "sub": ["Наливай немного теста и сразу наклоняй сковороду, чтобы распределить тонко."], "ok": "Тонкие, эластичные, золотистые пятнами."},
+    {"t": "Смешай творог ({Q cottage}) с мёдом ({Q honey})."},
+    {"t": "Положи на каждый блинчик ложку творога, сверни трубочкой или конвертом и подавай с ягодами ({Q berries})."}
+   ],
+   "swap": "Творог — вареньем или бананом. Мёд — сахаром с ванилью."
+  },
+  "en": {
+   "prep": [
+    ["cottage", "mash with a fork"],
+    ["berries", "thaw if frozen"]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with the milk ({Q milk}) and a pinch of salt, then whisk in the flour ({Q flour}) to a smooth thin batter.", "ok": "The batter is like single cream with no lumps.", "why": "Whisk out any lumps; strain if some remain."},
+    {"t": "Leave for 10 minutes.", "why": "The flour swells so the crêpes don’t tear."},
+    {"t": "Heat a pan, grease with the oil ({Q oil}) and cook thin crêpes. {FRY 10}", "fire": "mid", "sub": ["Pour in a little batter and immediately tilt the pan to spread it thinly."], "ok": "Thin, pliable and golden in patches."},
+    {"t": "Mix the cottage cheese ({Q cottage}) with the honey ({Q honey})."},
+    {"t": "Put a spoonful of filling on each crêpe, roll or fold and serve with the berries ({Q berries})."}
+   ],
+   "swap": "Cottage cheese — jam or banana. Honey — sugar with vanilla."
+  },
+  "de": {
+   "prep": [
+    ["cottage", "mit der Gabel zerdrücken"],
+    ["berries", "TK-Beeren auftauen"]
+   ],
+   "steps": [
+    {"t": "Eier ({Q egg}) mit Milch ({Q milk}) und einer Prise Salz verquirlen, das Mehl ({Q flour}) zu einem glatten, dünnen Teig einrühren.", "ok": "Der Teig ist wie flüssige Sahne, ohne Klümpchen.", "why": "Klümpchen mit dem Schneebesen auflösen; bleiben welche, durchsieben."},
+    {"t": "10 Minuten ruhen lassen.", "why": "Das Mehl quillt — die Palatschinken reißen nicht."},
+    {"t": "Eine Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten und dünne Palatschinken backen. {FRY 10}", "fire": "mid", "sub": ["Wenig Teig hineingießen und die Pfanne sofort schwenken, damit er sich dünn verteilt."], "ok": "Dünn, elastisch und fleckig goldbraun."},
+    {"t": "Quark ({Q cottage}) mit Honig ({Q honey}) verrühren."},
+    {"t": "Auf jede Palatschinke einen Löffel Füllung geben, einrollen oder falten und mit Beeren ({Q berries}) servieren."}
+   ],
+   "swap": "Quark — Marmelade oder Banane. Honig — Zucker mit Vanille."
+  }
+ },
+ "wb-ham-cheese-crepes": {
+  "ru": {
+   "prep": [
+    ["cheese", "натри"],
+    ["greenonion", "мелко порежь"],
+    ["", "Смажь небольшую форму."]
+   ],
+   "steps": [
+    {"t": "Взбей яйцо ({Q egg}) с молоком ({Q milk}) и солью, вмешай муку ({Q flour}) до жидкого теста и дай постоять 10 минут."},
+    {"t": "Напеки тонких блинчиков на смазанной маслом ({Q oil}) сковороде. {FRY 10}", "fire": "mid", "ok": "Блинчики тонкие и гибкие."},
+    {"t": "Соус: смешай сметану ({Q sourcream}) с горчицей ({Q mustard}) и зелёным луком."},
+    {"t": "Смажь блинчики соусом, положи ветчину ({Q turkeyham}) и половину сыра ({Q cheese 0.5}), сверни трубочкой и уложи в форму швом вниз.", "par": "Включи духовку."},
+    {"t": "Посыпь остатком сыра ({Q cheese 0.5}). {BAKE 200 10}", "ok": "Сыр расплавился и подрумянился, начинка горячая."}
+   ],
+   "swap": "Ветчина — курицей или грибами. Сметана — творожным сыром."
+  },
+  "en": {
+   "prep": [
+    ["cheese", "grate"],
+    ["greenonion", "chop finely"],
+    ["", "Grease a small dish."]
+   ],
+   "steps": [
+    {"t": "Beat the egg ({Q egg}) with the milk ({Q milk}) and salt, whisk in the flour ({Q flour}) to a thin batter and rest for 10 minutes."},
+    {"t": "Cook thin crêpes in a pan greased with the oil ({Q oil}). {FRY 10}", "fire": "mid", "ok": "The crêpes are thin and pliable."},
+    {"t": "Sauce: mix the sour cream ({Q sourcream}) with the mustard ({Q mustard}) and spring onion."},
+    {"t": "Spread the crêpes with sauce, add the ham ({Q turkeyham}) and half the cheese ({Q cheese 0.5}), roll up and lay seam side down in the dish.", "par": "Preheat the oven."},
+    {"t": "Sprinkle with the rest of the cheese ({Q cheese 0.5}). {BAKE 200 10}", "ok": "The cheese has melted and browned and the filling is hot."}
+   ],
+   "swap": "Ham — chicken or mushrooms. Sour cream — cream cheese."
+  },
+  "de": {
+   "prep": [
+    ["cheese", "reiben"],
+    ["greenonion", "fein schneiden"],
+    ["", "Eine kleine Form einfetten."]
+   ],
+   "steps": [
+    {"t": "Das Ei ({Q egg}) mit Milch ({Q milk}) und Salz verquirlen, das Mehl ({Q flour}) zu einem dünnen Teig einrühren und 10 Minuten ruhen lassen."},
+    {"t": "In einer mit dem Öl ({Q oil}) gefetteten Pfanne dünne Crêpes backen. {FRY 10}", "fire": "mid", "ok": "Die Crêpes sind dünn und biegsam."},
+    {"t": "Soße: saure Sahne ({Q sourcream}) mit Senf ({Q mustard}) und Frühlingszwiebeln verrühren."},
+    {"t": "Die Crêpes mit Soße bestreichen, Schinken ({Q turkeyham}) und die Hälfte des Käses ({Q cheese 0.5}) darauf, einrollen und mit der Naht nach unten in die Form legen.", "par": "Den Ofen vorheizen."},
+    {"t": "Mit dem restlichen Käse ({Q cheese 0.5}) bestreuen. {BAKE 200 10}", "ok": "Der Käse ist geschmolzen und gebräunt, die Füllung heiß."}
+   ],
+   "swap": "Schinken — Hähnchen oder Pilze. Saure Sahne — Frischkäse."
+  }
+ },
+ "wb-oven-pancake": {
+  "ru": {
+   "prep": [
+    ["berries", "разморозь и обсуши, если замороженные"],
+    ["", "Смажь форму 20 см маслом и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай муку ({Q flour}), щепотку разрыхлителя, сахар ({Q sugar}) и соль."},
+    {"t": "Влей молоко ({Q milk}), масло ({Q oil}), ваниль и каплю уксуса, быстро размешай.", "ok": "Тесто однородное, густое, без сухих комков.", "why": "Уксус с разрыхлителем дают пышность — не вымешивай долго."},
+    {"t": "Вылей тесто в форму, сверху разложи ягоды ({Q berries})."},
+    {"t": "{BAKE 200 20}", "ok": "Поднялся, золотистый, зубочистка из центра сухая."},
+    {"t": "Нарежь на куски и подавай с йогуртом ({Q yogurt})."}
+   ],
+   "swap": "Ягоды — яблоком или бананом. Молоко — кефиром (тогда без уксуса)."
+  },
+  "en": {
+   "prep": [
+    ["berries", "thaw and pat dry if frozen"],
+    ["", "Grease a 20 cm dish and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the flour ({Q flour}), a pinch of baking powder, sugar ({Q sugar}) and salt."},
+    {"t": "Pour in the milk ({Q milk}), oil ({Q oil}), vanilla and a drop of vinegar and stir quickly.", "ok": "The batter is even and thick with no dry lumps.", "why": "Vinegar with baking powder makes it rise — don’t overmix."},
+    {"t": "Pour the batter into the dish and scatter the berries ({Q berries}) on top."},
+    {"t": "{BAKE 200 20}", "ok": "Risen and golden; a toothpick from the centre comes out dry."},
+    {"t": "Cut into pieces and serve with the yogurt ({Q yogurt})."}
+   ],
+   "swap": "Berries — apple or banana. Milk — kefir (then no vinegar)."
+  },
+  "de": {
+   "prep": [
+    ["berries", "TK-Beeren auftauen und trocken tupfen"],
+    ["", "Eine 20-cm-Form einfetten und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Mehl ({Q flour}), eine Prise Backpulver, Zucker ({Q sugar}) und Salz mischen."},
+    {"t": "Milch ({Q milk}), Öl ({Q oil}), Vanille und einen Tropfen Essig dazugießen und schnell verrühren.", "ok": "Der Teig ist gleichmäßig und dick, ohne trockene Klümpchen.", "why": "Essig und Backpulver lassen ihn aufgehen — nicht zu lange rühren."},
+    {"t": "Den Teig in die Form gießen und die Beeren ({Q berries}) darauf verteilen."},
+    {"t": "{BAKE 200 20}", "ok": "Aufgegangen und goldbraun, ein Zahnstocher aus der Mitte bleibt trocken."},
+    {"t": "In Stücke schneiden und mit Joghurt ({Q yogurt}) servieren."}
+   ],
+   "swap": "Beeren — Apfel oder Banane. Milch — Kefir (dann ohne Essig)."
+  }
+ },
+ "wb-breakfast-casserole": {
+  "ru": {
+   "prep": [
+    ["bread", "нарежь кубиками 2 см"],
+    ["bellpepper", "нарежь мелко"],
+    ["turkeyham", "нарежь мелко"],
+    ["spinach", "крупно порежь"],
+    ["cheese", "натри"],
+    ["", "Смажь форму."]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) с молоком ({Q milk}), рикоттой ({Q ricotta}), солью и перцем."},
+    {"t": "Выложи в форму хлеб ({Q bread}), ветчину ({Q turkeyham}), перец ({Q bellpepper}) и шпинат ({Q spinach}), перемешай и залей яичной смесью."},
+    {"t": "Посыпь сыром ({Q cheese}) и оставь на 10 минут.", "why": "Хлеб впитает смесь — запеканка получится однородной, без сухих кусочков.", "par": "Включи духовку."},
+    {"t": "{BAKE 180 30}", "ok": "Верх золотистый, центр схватился и не дрожит."},
+    {"t": "Дай постоять 5 минут и нарежь."}
+   ],
+   "swap": "Рикотта — творогом. Ветчина — грибами. Можно собрать с вечера и запечь утром."
+  },
+  "en": {
+   "prep": [
+    ["bread", "cut into 2 cm cubes"],
+    ["bellpepper", "chop finely"],
+    ["turkeyham", "chop finely"],
+    ["spinach", "chop roughly"],
+    ["cheese", "grate"],
+    ["", "Grease a dish."]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with the milk ({Q milk}), ricotta ({Q ricotta}), salt and pepper."},
+    {"t": "Put the bread ({Q bread}), ham ({Q turkeyham}), pepper ({Q bellpepper}) and spinach ({Q spinach}) in the dish, toss and pour over the egg mixture."},
+    {"t": "Sprinkle with the cheese ({Q cheese}) and leave for 10 minutes.", "why": "The bread soaks up the mixture so the bake is even with no dry bits.", "par": "Preheat the oven."},
+    {"t": "{BAKE 180 30}", "ok": "Golden on top and set in the centre."},
+    {"t": "Let it stand for 5 minutes and cut."}
+   ],
+   "swap": "Ricotta — cottage cheese. Ham — mushrooms. Assemble the night before and bake in the morning."
+  },
+  "de": {
+   "prep": [
+    ["bread", "in 2 cm große Würfel schneiden"],
+    ["bellpepper", "fein hacken"],
+    ["turkeyham", "fein hacken"],
+    ["spinach", "grob hacken"],
+    ["cheese", "reiben"],
+    ["", "Eine Form einfetten."]
+   ],
+   "steps": [
+    {"t": "Eier ({Q egg}) mit Milch ({Q milk}), Ricotta ({Q ricotta}), Salz und Pfeffer verquirlen."},
+    {"t": "Brot ({Q bread}), Schinken ({Q turkeyham}), Paprika ({Q bellpepper}) und Spinat ({Q spinach}) in die Form geben, mischen und mit der Eiermischung übergießen."},
+    {"t": "Mit Käse ({Q cheese}) bestreuen und 10 Minuten stehen lassen.", "why": "Das Brot saugt die Mischung auf — der Auflauf wird gleichmäßig ohne trockene Stellen.", "par": "Den Ofen vorheizen."},
+    {"t": "{BAKE 180 30}", "ok": "Oben goldbraun, in der Mitte gestockt."},
+    {"t": "5 Minuten ruhen lassen und schneiden."}
+   ],
+   "swap": "Ricotta — Quark. Schinken — Pilze. Kann am Vorabend vorbereitet und morgens gebacken werden."
+  }
+ },
+ "wb-croque-monsieur": {
+  "ru": {
+   "prep": [
+    ["cheese", "натри"],
+    ["", "Застели противень пергаментом и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Растопи масло ({Q butter}), вмешай муку ({Q flour}) и помешивай 30 секунд, затем влей молоко ({Q milk}) и вари, помешивая венчиком. {BOIL 3}", "fire": "low", "ok": "Соус загустел, как жидкая сметана.", "why": "Молоко вливай постепенно — не будет комков."},
+    {"t": "Приправь соус солью, перцем и щепоткой мускатного ореха."},
+    {"t": "Намажь ломтик хлеба ({Q bread}) горчицей ({Q mustard}), положи ветчину ({Q turkeyham}) и половину сыра ({Q cheese 0.5}), накрой вторым ломтиком."},
+    {"t": "Смажь верх соусом и посыпь остатком сыра ({Q cheese 0.5}). {BAKE 200 10}", "ok": "Верх пузырится и подрумянился, сыр внутри расплавился."},
+    {"t": "Дай остыть 2 минуты и разрежь пополам."}
+   ],
+   "swap": "Сверху жареное яйцо — получится крок-мадам. Ветчина — курицей."
+  },
+  "en": {
+   "prep": [
+    ["cheese", "grate"],
+    ["", "Line a tray with baking paper and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Melt the butter ({Q butter}), stir in the flour ({Q flour}) for 30 seconds, then pour in the milk ({Q milk}) and cook, whisking. {BOIL 3}", "fire": "low", "ok": "The sauce has thickened like loose sour cream.", "why": "Add the milk gradually — no lumps."},
+    {"t": "Season the sauce with salt, pepper and a pinch of nutmeg."},
+    {"t": "Spread a slice of bread ({Q bread}) with the mustard ({Q mustard}), add the ham ({Q turkeyham}) and half the cheese ({Q cheese 0.5}) and top with the second slice."},
+    {"t": "Spread the top with sauce and sprinkle with the rest of the cheese ({Q cheese 0.5}). {BAKE 200 10}", "ok": "The top is bubbling and browned and the cheese inside melted."},
+    {"t": "Cool for 2 minutes and cut in half."}
+   ],
+   "swap": "Top with a fried egg for a croque madame. Ham — chicken."
+  },
+  "de": {
+   "prep": [
+    ["cheese", "reiben"],
+    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Die Butter ({Q butter}) schmelzen, das Mehl ({Q flour}) 30 Sekunden einrühren, dann die Milch ({Q milk}) angießen und unter Rühren mit dem Schneebesen kochen. {BOIL 3}", "fire": "low", "ok": "Die Soße ist eingedickt wie flüssige saure Sahne.", "why": "Die Milch nach und nach zugeben — dann gibt es keine Klümpchen."},
+    {"t": "Die Soße mit Salz, Pfeffer und einer Prise Muskat würzen."},
+    {"t": "Eine Scheibe Brot ({Q bread}) mit Senf ({Q mustard}) bestreichen, Schinken ({Q turkeyham}) und die Hälfte des Käses ({Q cheese 0.5}) darauf und mit der zweiten Scheibe abdecken."},
+    {"t": "Oben mit Soße bestreichen und mit dem restlichen Käse ({Q cheese 0.5}) bestreuen. {BAKE 200 10}", "ok": "Oben blubbernd und gebräunt, der Käse innen geschmolzen."},
+    {"t": "2 Minuten abkühlen lassen und halbieren."}
+   ],
+   "swap": "Mit Spiegelei obenauf wird es ein Croque Madame. Schinken — Hähnchen."
+  }
+ }
+}

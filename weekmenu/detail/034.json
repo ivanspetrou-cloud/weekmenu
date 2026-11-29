@@ -1,0 +1,275 @@
+{
+ "wb-tomato-cheese-toast": {
+  "ru": {
+   "prep": [
+    ["tomato", "нарежь кружками 5 мм и промокни"],
+    ["cheese", "натри или нарежь тонко"],
+    ["garlic", "натри"],
+    ["", "Застели противень пергаментом и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Смешай масло ({Q oil}) с чесноком и каплей лимонного сока ({Q lemon})."},
+    {"t": "Смажь хлеб ({Q bread}) чесночным маслом."},
+    {"t": "Выложи кружки помидора ({Q tomato}), посоли, поперчи, сверху сыр ({Q cheese})."},
+    {"t": "{BAKE 200 6}", "ok": "Сыр расплавился и пузырится, края хлеба хрустят."},
+    {"t": "Посыпь сушёными травами и ешь горячим."}
+   ],
+   "swap": "Чеддер — моцареллой. Добавь ветчину под сыр."
+  },
+  "en": {
+   "prep": [
+    ["tomato", "slice 5 mm thick and pat dry"],
+    ["cheese", "grate or slice thinly"],
+    ["garlic", "grate"],
+    ["", "Line a tray with baking paper and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mix the oil ({Q oil}) with the garlic and a drop of lemon juice ({Q lemon})."},
+    {"t": "Brush the bread ({Q bread}) with the garlic oil."},
+    {"t": "Lay on the tomato slices ({Q tomato}), season and top with the cheese ({Q cheese})."},
+    {"t": "{BAKE 200 6}", "ok": "The cheese is melted and bubbling and the bread edges crisp."},
+    {"t": "Sprinkle with dried herbs and eat hot."}
+   ],
+   "swap": "Cheddar — mozzarella. Add ham under the cheese."
+  },
+  "de": {
+   "prep": [
+    ["tomato", "in 5 mm dicke Scheiben schneiden und trocken tupfen"],
+    ["cheese", "reiben oder dünn schneiden"],
+    ["garlic", "reiben"],
+    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Öl ({Q oil}) mit Knoblauch und einem Tropfen Zitronensaft ({Q lemon}) verrühren."},
+    {"t": "Das Brot ({Q bread}) mit dem Knoblauchöl bestreichen."},
+    {"t": "Tomatenscheiben ({Q tomato}) darauflegen, salzen, pfeffern und mit Käse ({Q cheese}) belegen."},
+    {"t": "{BAKE 200 6}", "ok": "Der Käse ist geschmolzen und blubbert, die Brotränder knusprig."},
+    {"t": "Mit getrockneten Kräutern bestreuen und heiß essen."}
+   ],
+   "swap": "Cheddar — Mozzarella. Schinken unter den Käse legen."
+  }
+ },
+ "wb-pan-tomaca": {
+  "ru": {
+   "prep": [
+    ["baguette", "разрежь вдоль или ломтями наискосок"],
+    ["garlic", "очисти зубчик и разрежь пополам"],
+    ["tomato", "бери самые спелые и сочные; разрежь пополам"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q baguette})."], "ok": "Хлеб хрустит снаружи."},
+    {"t": "Натри тёплый хлеб срезом чеснока.", "why": "Шершавая поверхность работает как тёрка — чеснока нужно совсем немного."},
+    {"t": "Натри хлеб срезом помидора ({Q tomato}), сильно прижимая, — мякоть останется на ломтике, кожицу выброси."},
+    {"t": "Сбрызни маслом ({Q oil}) и посоли крупной солью."},
+    {"t": "Сверху положи ветчину ({Q turkeyham})."}
+   ],
+   "swap": "Ветчина — хамоном или сыром. Багет — чиабаттой."
+  },
+  "en": {
+   "prep": [
+    ["baguette", "slice lengthways or on the diagonal"],
+    ["garlic", "peel a clove and halve it"],
+    ["tomato", "use the ripest, juiciest ones; halve"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "sub": ["Toast the bread ({Q baguette})."], "ok": "The bread is crisp outside."},
+    {"t": "Rub the warm bread with the cut garlic.", "why": "The rough surface acts like a grater — you need very little garlic."},
+    {"t": "Rub the bread with the cut tomato ({Q tomato}), pressing hard — the pulp stays on the bread; discard the skin."},
+    {"t": "Drizzle with the oil ({Q oil}) and season with coarse salt."},
+    {"t": "Top with the ham ({Q turkeyham})."}
+   ],
+   "swap": "Ham — jamón or cheese. Baguette — ciabatta."
+  },
+  "de": {
+   "prep": [
+    ["baguette", "längs oder schräg in Scheiben schneiden"],
+    ["garlic", "eine Zehe schälen und halbieren"],
+    ["tomato", "die reifsten, saftigsten nehmen; halbieren"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "sub": ["Das Brot ({Q baguette}) rösten."], "ok": "Das Brot ist außen knusprig."},
+    {"t": "Das warme Brot mit der Knoblauchschnittfläche einreiben.", "why": "Die raue Oberfläche wirkt wie eine Reibe — man braucht nur wenig Knoblauch."},
+    {"t": "Das Brot mit der Schnittfläche der Tomate ({Q tomato}) kräftig einreiben — das Fruchtfleisch bleibt auf dem Brot, die Haut wegwerfen."},
+    {"t": "Mit dem Öl ({Q oil}) beträufeln und mit grobem Salz bestreuen."},
+    {"t": "Den Schinken ({Q turkeyham}) darauflegen."}
+   ],
+   "swap": "Schinken — Serrano oder Käse. Baguette — Ciabatta."
+  }
+ },
+ "wb-cucumber-sandwich": {
+  "ru": {
+   "prep": [
+    ["cucumber", "нарежь тонкими кружками и промокни"],
+    ["tomato", "нарежь кружками и промокни"],
+    ["lettuce", "промой и обсуши"]
+   ],
+   "steps": [
+    {"t": "Намажь один ломтик хлеба ({Q bread}) творожным сыром ({Q curdcheese})."},
+    {"t": "Разомни авокадо ({Q avocado}) с солью и перцем, намажь на второй ломтик."},
+    {"t": "Выложи салат ({Q lettuce}), огурец ({Q cucumber}) и помидор ({Q tomato}), сбрызни каплей уксуса.", "why": "Уксус освежает огурец — как в английском чайном сэндвиче."},
+    {"t": "Накрой вторым ломтиком, слегка прижми и разрежь по диагонали."}
+   ],
+   "swap": "Авокадо — хумусом. Добавь яйцо или индейку для сытности."
+  },
+  "en": {
+   "prep": [
+    ["cucumber", "slice thinly and pat dry"],
+    ["tomato", "slice and pat dry"],
+    ["lettuce", "rinse and dry"]
+   ],
+   "steps": [
+    {"t": "Spread one slice of bread ({Q bread}) with the cream cheese ({Q curdcheese})."},
+    {"t": "Mash the avocado ({Q avocado}) with salt and pepper and spread on the second slice."},
+    {"t": "Lay on the lettuce ({Q lettuce}), cucumber ({Q cucumber}) and tomato ({Q tomato}) and sprinkle with a drop of vinegar.", "why": "Vinegar freshens the cucumber — like an English tea sandwich."},
+    {"t": "Top with the other slice, press lightly and cut diagonally."}
+   ],
+   "swap": "Avocado — hummus. Add egg or turkey to make it more filling."
+  },
+  "de": {
+   "prep": [
+    ["cucumber", "in dünne Scheiben schneiden und trocken tupfen"],
+    ["tomato", "in Scheiben schneiden und trocken tupfen"],
+    ["lettuce", "waschen und trocknen"]
+   ],
+   "steps": [
+    {"t": "Eine Scheibe Brot ({Q bread}) mit Frischkäse ({Q curdcheese}) bestreichen."},
+    {"t": "Die Avocado ({Q avocado}) mit Salz und Pfeffer zerdrücken und auf die zweite Scheibe streichen."},
+    {"t": "Salat ({Q lettuce}), Gurke ({Q cucumber}) und Tomate ({Q tomato}) darauflegen und mit einem Tropfen Essig beträufeln.", "why": "Essig macht die Gurke frischer — wie beim englischen Tea-Sandwich."},
+    {"t": "Mit der anderen Scheibe abdecken, leicht andrücken und diagonal halbieren."}
+   ],
+   "swap": "Avocado — Hummus. Mit Ei oder Pute wird es sättigender."
+  }
+ },
+ "wb-fruit-salad": {
+  "ru": {
+   "prep": [
+    ["orange", "срежь кожуру ножом вместе с белой плёнкой, нарежь кусочками над миской, чтобы собрать сок"],
+    ["apple", "нарежь кубиками"],
+    ["banana", "нарежь кружками"],
+    ["nuts", "крупно поруби"],
+    ["mint", "оборви листья"]
+   ],
+   "steps": [
+    {"t": "Сложи апельсин ({Q orange}) с соком в миску.", "why": "Белая плёнка горчит — поэтому срезаем её."},
+    {"t": "Добавь яблоко ({Q apple}) и банан ({Q banana}), сразу полей апельсиновым и лимонным соком ({Q lemon}) и перемешай.", "why": "Кислый сок не даёт яблоку и банану потемнеть."},
+    {"t": "Разложи по мискам, сверху йогурт ({Q yogurt}), орехи ({Q nuts}) и мята ({Q mint})."}
+   ],
+   "swap": "Добавь киви, виноград или ягоды. Йогурт — творогом."
+  },
+  "en": {
+   "prep": [
+    ["orange", "cut away the peel and white pith with a knife, then cut into pieces over a bowl to catch the juice"],
+    ["apple", "dice"],
+    ["banana", "slice"],
+    ["nuts", "chop roughly"],
+    ["mint", "pick the leaves"]
+   ],
+   "steps": [
+    {"t": "Put the orange ({Q orange}) and its juice in a bowl.", "why": "The white pith is bitter — that’s why we cut it off."},
+    {"t": "Add the apple ({Q apple}) and banana ({Q banana}), pour over the orange and lemon juice ({Q lemon}) straight away and toss.", "why": "Acidic juice stops the apple and banana browning."},
+    {"t": "Divide between bowls and top with the yogurt ({Q yogurt}), nuts ({Q nuts}) and mint ({Q mint})."}
+   ],
+   "swap": "Add kiwi, grapes or berries. Yogurt — cottage cheese."
+  },
+  "de": {
+   "prep": [
+    ["orange", "Schale samt weißer Haut mit dem Messer abschneiden und über einer Schüssel in Stücke schneiden, um den Saft aufzufangen"],
+    ["apple", "würfeln"],
+    ["banana", "in Scheiben schneiden"],
+    ["nuts", "grob hacken"],
+    ["mint", "Blätter abzupfen"]
+   ],
+   "steps": [
+    {"t": "Die Orange ({Q orange}) mit dem Saft in eine Schüssel geben.", "why": "Die weiße Haut ist bitter — deshalb wird sie entfernt."},
+    {"t": "Apfel ({Q apple}) und Banane ({Q banana}) dazugeben, sofort mit Orangen- und Zitronensaft ({Q lemon}) übergießen und mischen.", "why": "Saurer Saft verhindert, dass Apfel und Banane braun werden."},
+    {"t": "In Schalen verteilen und mit Joghurt ({Q yogurt}), Nüssen ({Q nuts}) und Minze ({Q mint}) belegen."}
+   ],
+   "swap": "Kiwi, Trauben oder Beeren dazu. Joghurt — Quark."
+  }
+ },
+ "wb-ful-medames": {
+  "ru": {
+   "prep": [
+    ["whitebeans", "слей жидкость"],
+    ["garlic", "раздави"],
+    ["tomato", "нарежь кубиками"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Положи фасоль ({Q whitebeans}) в сотейник с водой ({ML 50}), добавь чеснок и зиру. {STEW 10}", "fire": "low", "ok": "Фасоль горячая и мягкая, жидкость почти выпарилась."},
+    {"t": "Слегка разомни часть фасоли вилкой.", "why": "Фул — между пюре и целыми бобами: так он кремовый, но с текстурой."},
+    {"t": "Заправь лимонным соком ({Q lemon}), маслом ({Q oil}), солью и паприкой."},
+    {"t": "Посыпь петрушкой, подавай с помидором ({Q tomato}) и тёплой питой ({Q pita})."}
+   ],
+   "swap": "Белая фасоль — бобами фава или нутом. Добавь варёное яйцо."
+  },
+  "en": {
+   "prep": [
+    ["whitebeans", "drain"],
+    ["garlic", "crush"],
+    ["tomato", "dice"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Put the beans ({Q whitebeans}) in a pan with water ({ML 50}) and add the garlic and cumin. {STEW 10}", "fire": "low", "ok": "The beans are hot and soft and the liquid almost gone."},
+    {"t": "Lightly mash some of the beans with a fork.", "why": "Ful sits between purée and whole beans — creamy but with texture."},
+    {"t": "Dress with the lemon juice ({Q lemon}), oil ({Q oil}), salt and paprika."},
+    {"t": "Sprinkle with parsley and serve with the tomato ({Q tomato}) and warm pita ({Q pita})."}
+   ],
+   "swap": "White beans — fava beans or chickpeas. Add a boiled egg."
+  },
+  "de": {
+   "prep": [
+    ["whitebeans", "abtropfen lassen"],
+    ["garlic", "andrücken"],
+    ["tomato", "würfeln"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Bohnen ({Q whitebeans}) mit Wasser ({ML 50}) in einen Topf geben, Knoblauch und Kreuzkümmel dazu. {STEW 10}", "fire": "low", "ok": "Die Bohnen sind heiß und weich, die Flüssigkeit fast verdampft."},
+    {"t": "Einen Teil der Bohnen leicht mit der Gabel zerdrücken.", "why": "Ful liegt zwischen Püree und ganzen Bohnen — cremig, aber mit Struktur."},
+    {"t": "Mit Zitronensaft ({Q lemon}), Öl ({Q oil}), Salz und Paprikapulver anmachen."},
+    {"t": "Mit Petersilie bestreuen und mit Tomate ({Q tomato}) und warmer Pita ({Q pita}) servieren."}
+   ],
+   "swap": "Weiße Bohnen — Saubohnen oder Kichererbsen. Ein gekochtes Ei dazu."
+  }
+ },
+ "wb-musli": {
+  "ru": {
+   "prep": [
+    ["almonds", "крупно поруби"],
+    ["apple", "натри на крупной тёрке прямо перед подачей"]
+   ],
+   "steps": [
+    {"t": "Смешай хлопья ({Q oats}), миндаль ({Q almonds}), семечки ({Q seeds}) и изюм ({Q raisins}).", "why": "Можно сразу сделать банку на неделю — сухая смесь хранится долго."},
+    {"t": "Насыпь смесь в тарелку и добавь тёртое яблоко ({Q apple})."},
+    {"t": "Залей молоком ({Q milk}) и дай постоять 5 минут.", "ok": "Хлопья чуть размякли, но ещё упругие."}
+   ],
+   "swap": "Молоко — йогуртом или кефиром. Изюм — курагой."
+  },
+  "en": {
+   "prep": [
+    ["almonds", "chop roughly"],
+    ["apple", "grate coarsely just before serving"]
+   ],
+   "steps": [
+    {"t": "Mix the oats ({Q oats}), almonds ({Q almonds}), seeds ({Q seeds}) and raisins ({Q raisins}).", "why": "Make a jar for the week — the dry mix keeps well."},
+    {"t": "Put the mix in a bowl and add the grated apple ({Q apple})."},
+    {"t": "Pour over the milk ({Q milk}) and leave for 5 minutes.", "ok": "The oats have softened slightly but still have bite."}
+   ],
+   "swap": "Milk — yogurt or kefir. Raisins — dried apricots."
+  },
+  "de": {
+   "prep": [
+    ["almonds", "grob hacken"],
+    ["apple", "direkt vor dem Servieren grob reiben"]
+   ],
+   "steps": [
+    {"t": "Haferflocken ({Q oats}), Mandeln ({Q almonds}), Kerne ({Q seeds}) und Rosinen ({Q raisins}) mischen.", "why": "Gleich ein Glas für die Woche machen — die trockene Mischung hält lange."},
+    {"t": "Die Mischung in eine Schale geben und den geriebenen Apfel ({Q apple}) dazugeben."},
+    {"t": "Mit Milch ({Q milk}) übergießen und 5 Minuten stehen lassen.", "ok": "Die Flocken sind etwas weicher, haben aber noch Biss."}
+   ],
+   "swap": "Milch — Joghurt oder Kefir. Rosinen — getrocknete Aprikosen."
+  }
+ }
+}

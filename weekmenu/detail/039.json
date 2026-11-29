@@ -1,0 +1,293 @@
+{
+ "wb-onigiri": {
+  "ru": {
+   "prep": [
+    ["rice", "бери круглый рис; промой в 4–5 водах, пока вода не станет почти прозрачной"],
+    ["tuna", "слей жидкость"],
+    ["cucumber", "нарежь палочками"],
+    ["", "Приготовь миску воды с щепоткой соли для рук."]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой в 1,2 раза больше по объёму, доведи до кипения. {BOIL 15}", "fire": "min", "sub": ["Накрой крышкой и не открывай.", "Сними с огня и дай постоять 10 минут."], "ok": "Рис мягкий, клейкий, вода впиталась.", "why": "Крахмал круглого риса склеивает треугольник без всяких добавок."},
+    {"t": "Смешай тунец ({Q tuna}) с майонезом ({Q mayo})."},
+    {"t": "Смочи руки подсоленной водой, возьми горсть тёплого риса, сделай ямку и положи ложку начинки.", "why": "Мокрые руки не липнут к рису, а соль — это и есть приправа снаружи."},
+    {"t": "Закрой начинку рисом и сожми ладонями в треугольник.", "sub": ["Нажимай 3–4 раза, поворачивая.", "Не дави слишком сильно, иначе рис станет плотным, как камень."], "ok": "Треугольник держит форму, но рис не раздавлен."},
+    {"t": "Посыпь кунжутом ({Q sesame}) и подавай с огурцом ({Q cucumber})."}
+   ],
+   "fix": "Рассыпаются — рис остыл или это не круглый рис; лепи из тёплого.",
+   "swap": "Тунец — лососем. Оберни полоской нори."
+  },
+  "en": {
+   "prep": [
+    ["rice", "use short-grain rice; rinse in 4–5 changes of water until it’s almost clear"],
+    ["tuna", "drain"],
+    ["cucumber", "cut into sticks"],
+    ["", "Have a bowl of water with a pinch of salt for your hands."]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with 1.2 times its volume of water and bring to the boil. {BOIL 15}", "fire": "min", "sub": ["Cover and don’t lift the lid.", "Take off the heat and leave for 10 minutes."], "ok": "The rice is soft and sticky and the water absorbed.", "why": "Short-grain starch holds the triangle together without any binder."},
+    {"t": "Mix the tuna ({Q tuna}) with the mayo ({Q mayo})."},
+    {"t": "Wet your hands in the salted water, take a handful of warm rice, make a hollow and add a spoon of filling.", "why": "Wet hands don’t stick, and the salt is the outside seasoning."},
+    {"t": "Close the rice over the filling and press into a triangle with your palms.", "sub": ["Press 3–4 times, turning each time.", "Don’t squeeze too hard or the rice turns into a brick."], "ok": "The triangle holds its shape but the rice isn’t crushed."},
+    {"t": "Sprinkle with the sesame ({Q sesame}) and serve with the cucumber ({Q cucumber})."}
+   ],
+   "fix": "Falling apart — the rice is cold or not short-grain; shape it warm.",
+   "swap": "Tuna — salmon. Wrap with a strip of nori."
+  },
+  "de": {
+   "prep": [
+    ["rice", "Rundkornreis nehmen; in 4–5 Wasserwechseln waschen, bis das Wasser fast klar ist"],
+    ["tuna", "abtropfen lassen"],
+    ["cucumber", "in Stifte schneiden"],
+    ["", "Eine Schüssel Wasser mit einer Prise Salz für die Hände bereitstellen."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit der 1,2-fachen Menge Wasser aufkochen. {BOIL 15}", "fire": "min", "sub": ["Zudecken und den Deckel nicht anheben.", "Vom Herd nehmen und 10 Minuten stehen lassen."], "ok": "Der Reis ist weich und klebrig, das Wasser aufgesogen.", "why": "Die Stärke des Rundkornreises hält das Dreieck ohne Bindemittel zusammen."},
+    {"t": "Thunfisch ({Q tuna}) mit Mayo ({Q mayo}) mischen."},
+    {"t": "Hände im Salzwasser anfeuchten, eine Handvoll warmen Reis nehmen, eine Mulde drücken und einen Löffel Füllung hineingeben.", "why": "Nasse Hände kleben nicht, und das Salz würzt von außen."},
+    {"t": "Den Reis über der Füllung schließen und mit den Handflächen zu einem Dreieck drücken.", "sub": ["3–4 Mal drücken und dabei drehen.", "Nicht zu fest drücken, sonst wird der Reis steinhart."], "ok": "Das Dreieck hält die Form, der Reis ist nicht zerdrückt."},
+    {"t": "Mit Sesam ({Q sesame}) bestreuen und mit Gurke ({Q cucumber}) servieren."}
+   ],
+   "fix": "Zerfällt — der Reis ist kalt oder kein Rundkornreis; warm formen.",
+   "swap": "Thunfisch — Lachs. Mit einem Streifen Nori umwickeln."
+  }
+ },
+ "wb-nachos": {
+  "ru": {
+   "prep": [
+    ["tortilla", "нарежь треугольниками и слегка сбрызни водой или маслом"],
+    ["cilantro", "порежь"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Запеки треугольники тортильи ({Q tortilla}) в один слой.", "Встряхни на середине."], "ok": "Чипсы хрустят и чуть зарумянились."},
+    {"t": "Обжарь фарш ({Q beefmince}) с зирой и паприкой, разбивая комки, затем добавь томаты ({Q tomatoescan}) и посоли. {FRY 8}", "fire": "midhigh", "ok": "Соус загустел и не растекается.", "why": "Жидкий фарш размочит чипсы."},
+    {"t": "Выложи чипсы на противень или жаропрочное блюдо, сверху фарш и сыр ({Q cheese})."},
+    {"t": "{BAKE 200 3}", "ok": "Сыр расплавился."},
+    {"t": "Подавай сразу со сметаной ({Q sourcream}) и кинзой ({Q cilantro})."}
+   ],
+   "swap": "Фарш — фасолью. Добавь халапеньо и авокадо."
+  },
+  "en": {
+   "prep": [
+    ["tortilla", "cut into triangles and lightly spray with water or oil"],
+    ["cilantro", "chop"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla ({Q tortilla}) triangles in a single layer.", "Shake halfway through."], "ok": "The chips are crisp and lightly browned."},
+    {"t": "Fry the mince ({Q beefmince}) with cumin and paprika, breaking up the lumps, then add the tomatoes ({Q tomatoescan}) and salt. {FRY 8}", "fire": "midhigh", "ok": "The sauce has thickened and doesn’t run.", "why": "Runny mince makes the chips soggy."},
+    {"t": "Spread the chips on a tray or ovenproof dish and top with the mince and cheese ({Q cheese})."},
+    {"t": "{BAKE 200 3}", "ok": "The cheese has melted."},
+    {"t": "Serve at once with the sour cream ({Q sourcream}) and cilantro ({Q cilantro})."}
+   ],
+   "swap": "Mince — beans. Add jalapeños and avocado."
+  },
+  "de": {
+   "prep": [
+    ["tortilla", "in Dreiecke schneiden und leicht mit Wasser oder Öl besprühen"],
+    ["cilantro", "hacken"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Die Tortilladreiecke ({Q tortilla}) in einer Lage backen.", "Nach der Hälfte schütteln."], "ok": "Die Chips sind knusprig und leicht gebräunt."},
+    {"t": "Hackfleisch ({Q beefmince}) mit Kreuzkümmel und Paprika krümelig braten, dann Tomaten ({Q tomatoescan}) dazugeben und salzen. {FRY 8}", "fire": "midhigh", "ok": "Die Soße ist eingedickt und läuft nicht.", "why": "Flüssiges Hack macht die Chips matschig."},
+    {"t": "Chips auf einem Blech oder in einer Auflaufform verteilen, Hack und Käse ({Q cheese}) darauf geben."},
+    {"t": "{BAKE 200 3}", "ok": "Der Käse ist geschmolzen."},
+    {"t": "Sofort mit Schmand ({Q sourcream}) und Koriander ({Q cilantro}) servieren."}
+   ],
+   "swap": "Hack — Bohnen. Jalapeños und Avocado dazu."
+  }
+ },
+ "wb-potato-skins": {
+  "ru": {
+   "prep": [
+    ["potato", "выбери продолговатые клубни, вымой щёткой, обсуши и проколи вилкой"],
+    ["garlic", "натри и смешай с маслом"],
+    ["cheese", "натри"],
+    ["greenonion", "порежь"]
+   ],
+   "steps": [
+    {"t": "Запеки картофель ({Q potato}) целиком. {BAKE 200 40}", "ok": "Нож входит в середину без сопротивления."},
+    {"t": "Дай остыть 5 минут, разрежь вдоль и ложкой выбери часть мякоти, оставив стенки 1 см.", "par": "Мякоть не выбрасывай — пригодится для пюре или котлет."},
+    {"t": "Смажь лодочки внутри и снаружи маслом с чесноком ({Q oil}), посоли и посыпь сыром ({Q cheese})."},
+    {"t": "{AIR 200 8}", "ok": "Кожица хрустит, сыр расплавился и зарумянился."},
+    {"t": "Подавай с йогуртом ({Q yogurt}) и зелёным луком ({Q greenonion})."}
+   ],
+   "swap": "Добавь к сыру бекон или ветчину. Аэрогриль — духовка 220 °C, 10 минут."
+  },
+  "en": {
+   "prep": [
+    ["potato", "choose oval potatoes, scrub, dry and prick with a fork"],
+    ["garlic", "grate and mix with the oil"],
+    ["cheese", "grate"],
+    ["greenonion", "chop"]
+   ],
+   "steps": [
+    {"t": "Bake the potatoes ({Q potato}) whole. {BAKE 200 40}", "ok": "A knife slides into the centre with no resistance."},
+    {"t": "Cool for 5 minutes, halve lengthways and scoop out some flesh, leaving 1 cm walls.", "par": "Keep the flesh — it’s good for mash or potato cakes."},
+    {"t": "Brush the skins inside and out with the garlic oil ({Q oil}), salt and sprinkle with the cheese ({Q cheese})."},
+    {"t": "{AIR 200 8}", "ok": "The skins are crisp and the cheese melted and browned."},
+    {"t": "Serve with the yogurt ({Q yogurt}) and green onion ({Q greenonion})."}
+   ],
+   "swap": "Add bacon or ham with the cheese. No air fryer — oven at 220 °C for 10 minutes."
+  },
+  "de": {
+   "prep": [
+    ["potato", "längliche Kartoffeln wählen, abbürsten, trocknen und mit einer Gabel einstechen"],
+    ["garlic", "reiben und mit dem Öl mischen"],
+    ["cheese", "reiben"],
+    ["greenonion", "hacken"]
+   ],
+   "steps": [
+    {"t": "Die Kartoffeln ({Q potato}) im Ganzen backen. {BAKE 200 40}", "ok": "Ein Messer gleitet ohne Widerstand in die Mitte."},
+    {"t": "5 Minuten abkühlen lassen, längs halbieren und einen Teil des Inneren herauslöffeln, 1 cm Rand stehen lassen.", "par": "Das Innere aufheben — gut für Püree oder Kartoffelpuffer."},
+    {"t": "Die Schalen innen und außen mit Knoblauchöl ({Q oil}) bestreichen, salzen und mit Käse ({Q cheese}) bestreuen."},
+    {"t": "{AIR 200 8}", "ok": "Die Schalen sind knusprig, der Käse geschmolzen und gebräunt."},
+    {"t": "Mit Joghurt ({Q yogurt}) und Frühlingszwiebel ({Q greenonion}) servieren."}
+   ],
+   "swap": "Speck oder Schinken zum Käse. Ohne Heißluftfritteuse — Ofen 220 °C, 10 Minuten."
+  }
+ },
+ "wb-pico-chips": {
+  "ru": {
+   "prep": [
+    ["tortilla", "нарежь треугольниками и слегка сбрызни водой или маслом"],
+    ["tomato", "удали семена и нарежь мелкими кубиками"],
+    ["onion", "нарежь очень мелко"],
+    ["chili", "удали семена и порежь"],
+    ["cilantro", "порежь"],
+    ["garlic", "натри"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Запеки треугольники тортильи ({Q tortilla}) в один слой.", "Встряхни на середине."], "ok": "Чипсы хрустят."},
+    {"t": "Смешай помидоры ({Q tomato}), лук ({Q onion}), чили ({Q chili}), кинзу ({Q cilantro}) и чеснок ({Q garlic})."},
+    {"t": "Заправь соком лайма ({Q lime}), солью и перцем, дай постоять 5 минут.", "why": "Соль и кислота вытягивают сок — сальса становится сочной."},
+    {"t": "Подавай сальсу с чипсами."}
+   ],
+   "swap": "Добавь кубики манго или авокадо."
+  },
+  "en": {
+   "prep": [
+    ["tortilla", "cut into triangles and lightly spray with water or oil"],
+    ["tomato", "deseed and dice finely"],
+    ["onion", "chop very finely"],
+    ["chili", "deseed and chop"],
+    ["cilantro", "chop"],
+    ["garlic", "grate"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla ({Q tortilla}) triangles in a single layer.", "Shake halfway through."], "ok": "The chips are crisp."},
+    {"t": "Mix the tomatoes ({Q tomato}), onion ({Q onion}), chilli ({Q chili}), cilantro ({Q cilantro}) and garlic ({Q garlic})."},
+    {"t": "Dress with the lime juice ({Q lime}), salt and pepper and leave for 5 minutes.", "why": "Salt and acid draw out the juice so the salsa turns juicy."},
+    {"t": "Serve the salsa with the chips."}
+   ],
+   "swap": "Add diced mango or avocado."
+  },
+  "de": {
+   "prep": [
+    ["tortilla", "in Dreiecke schneiden und leicht mit Wasser oder Öl besprühen"],
+    ["tomato", "entkernen und fein würfeln"],
+    ["onion", "sehr fein hacken"],
+    ["chili", "entkernen und hacken"],
+    ["cilantro", "hacken"],
+    ["garlic", "reiben"]
+   ],
+   "steps": [
+    {"t": "{AIR 180 6}", "sub": ["Die Tortilladreiecke ({Q tortilla}) in einer Lage backen.", "Nach der Hälfte schütteln."], "ok": "Die Chips sind knusprig."},
+    {"t": "Tomaten ({Q tomato}), Zwiebel ({Q onion}), Chili ({Q chili}), Koriander ({Q cilantro}) und Knoblauch ({Q garlic}) mischen."},
+    {"t": "Mit Limettensaft ({Q lime}), Salz und Pfeffer anmachen und 5 Minuten ziehen lassen.", "why": "Salz und Säure ziehen Saft heraus — die Salsa wird saftig."},
+    {"t": "Die Salsa mit den Chips servieren."}
+   ],
+   "swap": "Mango- oder Avocadowürfel dazu."
+  }
+ },
+ "wb-shrimp-toast": {
+  "ru": {
+   "prep": [
+    ["shrimp", "очисти, удали кишечную вену и обсуши"],
+    ["egg", "отдели белок — нужен только он"],
+    ["greenonion", "мелко порежь"],
+    ["bread", "срежь корки, если хочешь аккуратные тосты"]
+   ],
+   "steps": [
+    {"t": "Пробей креветки ({Q shrimp}) с белком ({Q egg}), крахмалом ({Q starch}), солью и перцем. {BLEND}", "ok": "Получилась липкая плотная паста.", "why": "Белок и крахмал связывают пасту, и она не отваливается от хлеба."},
+    {"t": "Вмешай зелёный лук ({Q greenonion})."},
+    {"t": "Намажь пасту на хлеб ({Q bread}) слоем 5 мм до самых краёв и обмакни этой стороной в кунжут ({Q sesame})."},
+    {"t": "Смажь обе стороны маслом ({Q oil}) и разрежь на треугольники."},
+    {"t": "{AIR 190 10}", "sub": ["Выкладывай пастой вверх."], "ok": "Кунжут золотистый, паста побелела и упругая."}
+   ],
+   "swap": "Аэрогриль — сковорода: жарь пастой вниз 3 минуты, затем 1 минуту другой стороной."
+  },
+  "en": {
+   "prep": [
+    ["shrimp", "peel, devein and pat dry"],
+    ["egg", "separate — you only need the white"],
+    ["greenonion", "chop finely"],
+    ["bread", "cut off the crusts if you want neat toasts"]
+   ],
+   "steps": [
+    {"t": "Blend the shrimp ({Q shrimp}) with the egg white ({Q egg}), starch ({Q starch}), salt and pepper. {BLEND}", "ok": "You have a sticky, firm paste.", "why": "The egg white and starch bind the paste so it stays on the bread."},
+    {"t": "Stir in the green onion ({Q greenonion})."},
+    {"t": "Spread the paste 5 mm thick right to the edges of the bread ({Q bread}) and dip that side in the sesame ({Q sesame})."},
+    {"t": "Brush both sides with the oil ({Q oil}) and cut into triangles."},
+    {"t": "{AIR 190 10}", "sub": ["Lay them paste side up."], "ok": "The sesame is golden and the paste white and springy."}
+   ],
+   "swap": "No air fryer — pan-fry paste side down for 3 minutes, then 1 minute on the other side."
+  },
+  "de": {
+   "prep": [
+    ["shrimp", "schälen, Darm entfernen und trocken tupfen"],
+    ["egg", "trennen — nur das Eiweiß wird gebraucht"],
+    ["greenonion", "fein hacken"],
+    ["bread", "Rinde abschneiden, wenn die Toasts ordentlich aussehen sollen"]
+   ],
+   "steps": [
+    {"t": "Garnelen ({Q shrimp}) mit Eiweiß ({Q egg}), Stärke ({Q starch}), Salz und Pfeffer pürieren. {BLEND}", "ok": "Es ist eine klebrige, feste Paste.", "why": "Eiweiß und Stärke binden die Paste, damit sie am Brot hält."},
+    {"t": "Frühlingszwiebel ({Q greenonion}) unterrühren."},
+    {"t": "Die Paste 5 mm dick bis an den Rand auf das Brot ({Q bread}) streichen und diese Seite in Sesam ({Q sesame}) drücken."},
+    {"t": "Beide Seiten mit Öl ({Q oil}) bestreichen und in Dreiecke schneiden."},
+    {"t": "{AIR 190 10}", "sub": ["Mit der Pastenseite nach oben hineinlegen."], "ok": "Der Sesam ist goldbraun, die Paste weiß und elastisch."}
+   ],
+   "swap": "Ohne Heißluftfritteuse — in der Pfanne 3 Minuten auf der Pastenseite, dann 1 Minute auf der anderen braten."
+  }
+ },
+ "wb-egg-butter": {
+  "ru": {
+   "prep": [
+    ["butter", "достань заранее, чтобы размягчилось"],
+    ["dill", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 10}", "fire": "mid"},
+    {"t": "Остуди в холодной воде, очисти и очень мелко поруби или натри на мелкой тёрке."},
+    {"t": "Смешай с мягким маслом ({Q butter}), солью и перцем.", "ok": "Масса однородная и легко мажется.", "why": "Это старинная карельская намазка — чем мельче яйцо, тем нежнее."},
+    {"t": "Намажь на ржаной хлеб ({Q ryebread}) и посыпь укропом ({Q dill}).", "par": "В холодильнике хранится 3 дня."}
+   ],
+   "swap": "Добавь зелёный лук или щепотку горчицы."
+  },
+  "en": {
+   "prep": [
+    ["butter", "take out ahead to soften"],
+    ["dill", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 10}", "fire": "mid"},
+    {"t": "Cool in cold water, peel and chop very finely or grate finely."},
+    {"t": "Mix with the soft butter ({Q butter}), salt and pepper.", "ok": "The mix is even and spreads easily.", "why": "It’s an old Karelian spread — the finer the egg, the silkier it is."},
+    {"t": "Spread on the rye bread ({Q ryebread}) and sprinkle with the dill ({Q dill}).", "par": "Keeps 3 days in the fridge."}
+   ],
+   "swap": "Add green onion or a pinch of mustard."
+  },
+  "de": {
+   "prep": [
+    ["butter", "rechtzeitig herausnehmen, damit sie weich wird"],
+    ["dill", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 10}", "fire": "mid"},
+    {"t": "In kaltem Wasser abkühlen, schälen und sehr fein hacken oder fein reiben."},
+    {"t": "Mit der weichen Butter ({Q butter}), Salz und Pfeffer mischen.", "ok": "Die Masse ist gleichmäßig und lässt sich leicht streichen.", "why": "Ein alter karelischer Aufstrich — je feiner das Ei, desto zarter."},
+    {"t": "Auf Roggenbrot ({Q ryebread}) streichen und mit Dill ({Q dill}) bestreuen.", "par": "Hält sich 3 Tage im Kühlschrank."}
+   ],
+   "swap": "Frühlingszwiebel oder eine Prise Senf dazu."
+  }
+ }
+}
