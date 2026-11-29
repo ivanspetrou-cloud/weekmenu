@@ -72,9 +72,12 @@ struct WelcomeView: View {
         GeometryReader { g in
             let w = min(g.size.width / 2.4, 170)
             ZStack {
-                card(heroes[0], w).rotationEffect(.degrees(appeared ? -8 : 0)).offset(x: appeared ? -w * 0.72 : 0, y: 14)
-                card(heroes[2], w).rotationEffect(.degrees(appeared ? 8 : 0)).offset(x: appeared ? w * 0.72 : 0, y: 14)
-                card(heroes[1], w * 1.08).offset(y: appeared ? -4 : 10)
+                let spread: CGFloat = appeared ? w * 0.72 : 0
+                let angle: Double = appeared ? 8 : 0
+                let lift: CGFloat = appeared ? -4 : 10
+                card(heroes[0], w).rotationEffect(.degrees(-angle)).offset(x: -spread, y: 14)
+                card(heroes[2], w).rotationEffect(.degrees(angle)).offset(x: spread, y: 14)
+                card(heroes[1], w * 1.08).offset(y: lift)
             }
             .frame(width: g.size.width, height: g.size.height)
         }

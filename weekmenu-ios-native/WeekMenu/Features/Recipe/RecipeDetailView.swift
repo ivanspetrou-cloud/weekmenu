@@ -210,7 +210,7 @@ struct RecipeDetailView: View {
                     }
                     if let src = r.source, let u = src.url, u.hasPrefix("https://"), let url = URL(string: u) {
                         Button { vm.onOpenLink?(url) } label: {
-                            Text(t("По мотивам рецепта") + " ") + Text(src.title ?? t("источник")).underline() + Text(src.license.map { " (\($0))" } ?? "")
+                            sourceLabel(title: src.title ?? t("источник"), license: src.license)
                         }
                         .font(Theme.small).foregroundColor(Theme.inkSoft).buttonStyle(.plain)
                     }
@@ -221,6 +221,13 @@ struct RecipeDetailView: View {
         }
         .ignoresSafeArea(edges: .top)
         .screenBackground()
+    }
+
+    private func sourceLabel(title: String, license: String?) -> Text {
+        let lead: Text = Text(t("По мотивам рецепта") + " ")
+        let name: Text = Text(title).underline()
+        let lic: String = license.map { " (" + $0 + ")" } ?? ""
+        return lead + name + Text(lic)
     }
 
     private func macros(_ r: Recipe) -> some View {

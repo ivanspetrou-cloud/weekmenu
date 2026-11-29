@@ -96,8 +96,8 @@ private struct DeckView: View {
         let progress = min(1, abs(dx) / 110)
         return DeckCard(recipe: r, planner: vm.planner, voter: vm.voter, likeOpacity: isTop && dx > 0 ? progress : 0, nopeOpacity: isTop && dx < 0 ? progress : 0)
             .frame(width: size.width, height: size.height)
-            .scaleEffect(isTop ? 1 : (depth == 1 ? 0.95 + 0.05 * progressFromDrag : 0.9))
-            .offset(x: isTop ? drag.width : 0, y: isTop ? drag.height * 0.25 : CGFloat(depth) * 14)
+            .scaleEffect(scale(isTop: isTop, depth: depth))
+            .offset(x: isTop ? drag.width : 0, y: offsetY(isTop: isTop, depth: depth))
             .rotationEffect(.degrees(isTop ? Double(drag.width / 16) : 0), anchor: .bottom)
             .opacity(depth > 2 ? 0 : 1)
             .zIndex(Double(10 - depth))
@@ -110,6 +110,15 @@ private struct DeckView: View {
     }
 
     private var progressFromDrag: CGFloat { min(1, abs(drag.width) / 110) }
+    private func scale(isTop: Bool, depth: Int) -> CGFloat {
+        if isTop { return 1 }
+        if depth == 1 { return 0.95 + 0.05 * progressFromDrag }
+        return 0.9
+    }
+    private func offsetY(isTop: Bool, depth: Int) -> CGFloat {
+        if isTop { return drag.height * 0.25 }
+        return CGFloat(depth) * 14
+    }
 
     private func dragGesture(_ id: String, width: CGFloat) -> some Gesture {
         DragGesture(minimumDistance: 8)
@@ -128,7 +137,9 @@ private struct DeckView: View {
         guard flying == nil else { return }
         flying = id
         UIImpactFeedbackGenerator(style: like ? .medium : .light).impactOccurred()
-        withAnimation(.easeIn(duration: 0.25)) { drag = CGSize(width: (like ? 1 : -1) * (width + 200), height: drag.height + 40) }
+        let dir: CGFloat = like ? 1 : -1
+        let target = CGSize(width: dir * (width + 200), height: drag.height + 40)
+        withAnimation(.easeIn(duration: 0.25)) { drag = target }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
             vm.swipe(id, like: like)
             drag = .zero

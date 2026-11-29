@@ -75,7 +75,9 @@ final class MenuGenerator {
         else if lk > 0 { s += n > 0 ? 0 : 2.5 }                     // нравится кому-то одному
         s -= n * (key == "variety" ? 7 : key == "fast" ? 2.5 : 4.5)
         let pr = Double(x.p) * 4 / Double(max(1, x.kcal)), cap = td + (key == "protein" ? 0.04 : 0.015)
-        s += min(pr, cap) * 4 * gw + min(x.veg, 350) / 100 * 0.35 * gw
+        let protPart: Double = min(pr, cap) * 4.0 * gw
+        let vegPart: Double = min(x.veg, 350.0) / 100.0 * 0.35 * gw
+        s += protPart + vegPart
         if pr > cap { s -= (pr - cap) * (slot == .b || slot == .s ? 12 : 30) }
         if gw >= 2 && x.satiety == .heavy { s -= 1.6 }
         if key == "protein" { s += min(pr, cap) * 16 }

@@ -82,7 +82,8 @@ struct Planner {
 
     static func calc(_ p: Person, goal: String? = nil) -> Calories? {
         guard isComplete(p), let age = p.age, let h = p.height, let w = p.weight else { return nil }
-        let bmr = 10 * w + 6.25 * h - 5 * Double(age) + (p.sex == "m" ? 5 : -161)
+        let sexK: Double = p.sex == "m" ? 5 : -161
+        let bmr: Double = 10.0 * w + 6.25 * h - 5.0 * Double(age) + sexK
         let tdee = bmr * p.activity
         let g = Goal.of(goal ?? p.goal)
         let minor = age < 18
@@ -196,7 +197,8 @@ struct Planner {
     func money(_ v: Double, approx: Bool = false) -> String {
         let s: String
         if country == "ru" {
-            s = Loc.nf(v >= 1000 ? (v / 50).rounded() * 50 : (v / 10).rounded() * 10) + " ₽"
+            let r: Double = v >= 1000 ? (v / 50).rounded() * 50 : (v / 10).rounded() * 10
+            s = Loc.nf(r) + " ₽"
         } else if v >= 20 || abs(v - v.rounded()) < 0.05 {
             s = Loc.nf(v) + " €"
         } else {
@@ -247,11 +249,13 @@ struct Planner {
         guard g > 0 else { return (t("по вкусу"), nil) }
         let liquid = Planner.liquids.contains(k)
         let unit = liquid ? "мл" : "г"
-        let w = g < 50 ? (g / 5).rounded(.up) * 5 : g < 1000 ? (g / 10).rounded(.up) * 10 : (g / 50).rounded(.up) * 50
+        let step: Double = g < 50 ? 5 : (g < 1000 ? 10 : 50)
+        let w: Double = (g / step).rounded(.up) * step
         let ws = w >= 1000 ? Loc.dec(w / 1000) + " " + Loc.unit(liquid ? "л" : "кг") : "\(Int(w)) " + Loc.unit(unit)
         if let d = catalog.ingredients[k], d.unitG > 0, !d.unit.isEmpty {
             var n = g / d.unitG
-            n = (k == "egg" || d.unit == "банк." || (d.unit == "шт" && d.unitG <= 60)) ? n.rounded(.up) : (n * 2).rounded(.up) / 2
+            let whole: Bool = k == "egg" || d.unit == "банк." || (d.unit == "шт" && d.unitG <= 60)
+            n = whole ? n.rounded(.up) : (n * 2).rounded(.up) / 2
             return ("\(Loc.dec(n)) \(Loc.unit(d.unit))", ws)
         }
         return (ws, nil)
@@ -264,6 +268,8 @@ struct Planner {
 
     /// Вес готового: «350 г» / «1,2 кг».
     static func grams(_ g: Double) -> String {
-        g >= 1000 ? Loc.dec(g / 1000) + " " + Loc.unit("кг") : "\(Int((g / 10).rounded() * 10)) " + Loc.unit("г")
+        if g >= 1000 { return Loc.dec(g / 1000) + " " + Loc.unit("кг") }
+        let r: Int = Int((g / 10).rounded() * 10)
+        return "\(r) " + Loc.unit("г")
     }
 }

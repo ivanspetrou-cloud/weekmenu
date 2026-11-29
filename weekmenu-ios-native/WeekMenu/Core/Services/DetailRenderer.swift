@@ -37,7 +37,8 @@ enum DetailRenderer {
                 segs.append(Segment(text: amount(args.first ?? "", frac), amount: true))
             case "ML", "G":
                 let base = (Double(args.first ?? "") ?? 0) * servings
-                let v = base < 50 ? (base / 5).rounded() * 5 : (base / 10).rounded() * 10
+                let step: Double = base < 50 ? 5 : 10
+                let v: Double = (base / step).rounded() * step
                 let unit = op == "ML" ? (v >= 1000 ? "л" : "мл") : (v >= 1000 ? "кг" : "г")
                 let shown = v >= 1000 ? Loc.dec(v / 1000) : String(Int(max(5, v)))
                 segs.append(Segment(text: "\(shown) \(Loc.unit(unit))", amount: true))
