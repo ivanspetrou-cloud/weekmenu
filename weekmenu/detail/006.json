@@ -1,0 +1,228 @@
+{
+ "egg-wrap": {
+  "ru": {
+   "prep": [
+    ["spinach", "крупно порежь"],
+    ["tomato", "нарежь тонкими полукружьями и промокни"],
+    ["cheese", "натри"]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) со щепоткой соли вилкой до однородности."},
+    {"t": "Разогрей сковороду с маслом ({Q oil}), обжарь шпинат 30 секунд, влей яйца и медленно помешивай лопаткой. {FRY 3}", "fire": "mid", "ok": "Яйца схватились крупными мягкими хлопьями, но ещё чуть влажные.", "why": "Сними чуть раньше, чем кажется: в ролле яйца ещё дойдут."},
+    {"t": "Выложи болтунью полосой на нижнюю треть тортильи ({Q tortilla}), сверху сыр ({Q cheese}) и помидор ({Q tomato}).", "sub": ["Подогни боковые края внутрь и плотно сверни рулетом от себя."]},
+    {"t": "Положи ролл швом вниз и подрумянь со всех сторон. {GRILL 4}", "ok": "Тортилья золотистая и хрустит, сыр внутри расплавился.", "why": "Шов вниз — так ролл «запечатается» и не раскроется."},
+    {"t": "Разрежь пополам наискосок и подавай сразу."}
+   ],
+   "fix": "Тортилья трескается при сворачивании — подогрей её 10 секунд на сухой сковороде, станет эластичной.",
+   "swap": "Шпинат — болгарским перцем. Сыр — фетой. Помидор — авокадо."
+  },
+  "en": {
+   "prep": [
+    ["spinach", "chop roughly"],
+    ["tomato", "slice into thin half-moons and pat dry"],
+    ["cheese", "grate"]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with a pinch of salt with a fork until even."},
+    {"t": "Heat a pan with the oil ({Q oil}), fry the spinach for 30 seconds, pour in the eggs and stir slowly with a spatula. {FRY 3}", "fire": "mid", "ok": "The eggs have set in large soft curds but are still slightly moist.", "why": "Take them off a little earlier than you think: they finish cooking in the wrap."},
+    {"t": "Lay the scrambled eggs in a strip on the lower third of the tortilla ({Q tortilla}), top with the cheese ({Q cheese}) and tomato ({Q tomato}).", "sub": ["Fold in the sides and roll up tightly away from you."]},
+    {"t": "Place the wrap seam side down and brown on all sides. {GRILL 4}", "ok": "The tortilla is golden and crisp, the cheese inside has melted.", "why": "Seam side down seals the wrap so it doesn’t unroll."},
+    {"t": "Cut in half diagonally and serve straight away."}
+   ],
+   "fix": "Tortilla cracks when rolling — warm it for 10 seconds in a dry pan to make it pliable.",
+   "swap": "Spinach — bell pepper. Cheese — feta. Tomato — avocado."
+  },
+  "de": {
+   "prep": [
+    ["spinach", "grob hacken"],
+    ["tomato", "in dünne Halbmonde schneiden und trocken tupfen"],
+    ["cheese", "reiben"]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) mit einer Prise Salz mit der Gabel glatt verquirlen."},
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) erhitzen, Spinat 30 Sekunden anbraten, die Eier dazugießen und mit dem Pfannenwender langsam rühren. {FRY 3}", "fire": "mid", "ok": "Die Eier sind in großen weichen Flocken gestockt, aber noch leicht feucht.", "why": "Etwas früher herunternehmen, als man denkt: Im Wrap garen sie nach."},
+    {"t": "Das Rührei als Streifen auf das untere Drittel der Tortilla ({Q tortilla}) legen, Käse ({Q cheese}) und Tomate ({Q tomato}) darauf.", "sub": ["Die Seiten einschlagen und fest von sich weg aufrollen."]},
+    {"t": "Den Wrap mit der Naht nach unten legen und rundum bräunen. {GRILL 4}", "ok": "Die Tortilla ist goldbraun und knusprig, der Käse innen geschmolzen.", "why": "Mit der Naht nach unten verschließt sich der Wrap und rollt nicht auf."},
+    {"t": "Schräg halbieren und sofort servieren."}
+   ],
+   "fix": "Tortilla reißt beim Rollen — 10 Sekunden in einer trockenen Pfanne erwärmen, dann wird sie geschmeidig.",
+   "swap": "Spinat — Paprika. Käse — Feta. Tomate — Avocado."
+  }
+ },
+ "chia-pudding": {
+  "ru": {
+   "prep": [
+    ["", "Возьми банку или стакан с крышкой на каждую порцию."]
+   ],
+   "steps": [
+    {"t": "Смешай в банке чиа ({Q chia}) с молоком ({Q milk}), мёдом ({Q honey}) и щепоткой ванили.", "why": "Мёд проще размешать, если молоко чуть тёплое."},
+    {"t": "Через 10 минут перемешай ещё раз — тщательно, по стенкам и дну.", "ok": "Нет слипшихся комков семян.", "why": "Если пропустить этот шаг, чиа соберутся комками внизу."},
+    {"t": "Закрой и убери в холодильник минимум на 4 часа, лучше на ночь.", "ok": "Пудинг густой, ложка стоит."},
+    {"t": "Перед подачей перемешай, сверху выложи йогурт ({Q yogurt}) и ягоды ({Q berries})."}
+   ],
+   "fix": "Жидкий — добавь чайную ложку чиа и подожди ещё час. Слишком плотный — разбавь 2–3 ложками молока.",
+   "swap": "Молоко — кокосовым или миндальным. Ягоды — манго или бананом."
+  },
+  "en": {
+   "prep": [
+    ["", "Use a lidded jar or glass for each serving."]
+   ],
+   "steps": [
+    {"t": "Mix the chia ({Q chia}) in the jar with the milk ({Q milk}), honey ({Q honey}) and a pinch of vanilla.", "why": "Honey dissolves more easily if the milk is slightly warm."},
+    {"t": "After 10 minutes stir again — thoroughly, round the sides and bottom.", "ok": "No clumps of seeds.", "why": "Skip this and the chia clumps at the bottom."},
+    {"t": "Cover and refrigerate for at least 4 hours, ideally overnight.", "ok": "The pudding is thick enough for a spoon to stand up."},
+    {"t": "Before serving, stir and top with the yogurt ({Q yogurt}) and berries ({Q berries})."}
+   ],
+   "fix": "Runny — add a teaspoon of chia and wait another hour. Too firm — loosen with 2–3 spoonfuls of milk.",
+   "swap": "Milk — coconut or almond milk. Berries — mango or banana."
+  },
+  "de": {
+   "prep": [
+    ["", "Pro Portion ein Glas mit Deckel nehmen."]
+   ],
+   "steps": [
+    {"t": "Chia ({Q chia}) im Glas mit Milch ({Q milk}), Honig ({Q honey}) und einer Prise Vanille verrühren.", "why": "Der Honig löst sich leichter, wenn die Milch leicht warm ist."},
+    {"t": "Nach 10 Minuten noch einmal gründlich umrühren, auch an Rand und Boden.", "ok": "Keine verklebten Samenklumpen.", "why": "Ohne diesen Schritt sammeln sich die Chiasamen unten als Klumpen."},
+    {"t": "Verschließen und mindestens 4 Stunden, besser über Nacht, kühlen.", "ok": "Der Pudding ist so dick, dass ein Löffel darin steht."},
+    {"t": "Vor dem Servieren umrühren und mit Joghurt ({Q yogurt}) und Beeren ({Q berries}) belegen."}
+   ],
+   "fix": "Zu flüssig — einen Teelöffel Chia dazu und noch eine Stunde warten. Zu fest — mit 2–3 Löffeln Milch verdünnen.",
+   "swap": "Milch — Kokos- oder Mandeldrink. Beeren — Mango oder Banane."
+  }
+ },
+ "cottage-casserole": {
+  "ru": {
+   "prep": [
+    ["", "Застели небольшую форму пергаментом (на 2 порции хватит формы 15×15 см)."],
+    ["cottage", "если зернистый — разомни вилкой или пробей блендером"]
+   ],
+   "steps": [
+    {"t": "Смешай творог ({Q cottage}), яйцо ({Q egg}), манку ({Q semolina}), мёд ({Q honey}) и щепотку ванили до однородности.", "ok": "Масса густая, как сметана, без крупных зёрен."},
+    {"t": "Оставь на 10 минут.", "why": "Манка набухнет — запеканка будет держать форму и не осядет.", "par": "Пока ждёшь — включи духовку."},
+    {"t": "Выложи массу в форму и разровняй мокрой ложкой.", "sub": ["Для румяной корочки смажь верх ложкой йогурта."]},
+    {"t": "{BAKE 180 35}", "ok": "Верх золотистый и упругий, края отходят от стенок, зубочистка из центра чистая.", "why": "Дверцу первые 20 минут не открывай — запеканка может опасть."},
+    {"t": "Остуди в форме 10 минут, затем нарежь. Подавай с йогуртом ({Q yogurt}) и ягодами ({Q berries}).", "why": "Горячую резать нельзя — развалится; остывшая режется ровно."}
+   ],
+   "fix": "Треснула сверху — духовка была слишком горячей, в следующий раз на 10 °C меньше. Сырая в центре — накрой фольгой и ещё 10 минут.",
+   "swap": "Манка — 1,5 ст. л. муки или крахмала. Мёд — сахаром. Можно добавить изюм или кусочки яблока."
+  },
+  "en": {
+   "prep": [
+    ["", "Line a small dish with baking paper (a 15×15 cm dish is enough for 2 servings)."],
+    ["cottage", "if it’s grainy, mash with a fork or blitz with a blender"]
+   ],
+   "steps": [
+    {"t": "Mix the cottage cheese ({Q cottage}), egg ({Q egg}), semolina ({Q semolina}), honey ({Q honey}) and a pinch of vanilla until smooth.", "ok": "The mixture is thick like sour cream with no large curds."},
+    {"t": "Leave for 10 minutes.", "why": "The semolina swells, so the bake holds its shape and doesn’t sink.", "par": "While you wait, preheat the oven."},
+    {"t": "Spread the mixture in the dish and smooth it with a wet spoon.", "sub": ["For a golden top, brush it with a spoonful of yogurt."]},
+    {"t": "{BAKE 180 35}", "ok": "The top is golden and springy, the edges pull away from the sides, and a toothpick from the centre comes out clean.", "why": "Don’t open the door for the first 20 minutes or it may sink."},
+    {"t": "Cool in the dish for 10 minutes, then slice. Serve with yogurt ({Q yogurt}) and berries ({Q berries}).", "why": "Cut hot, it falls apart; cooled, it slices neatly."}
+   ],
+   "fix": "Cracked on top — the oven was too hot; next time 10 °C lower. Raw in the centre — cover with foil and give it 10 more minutes.",
+   "swap": "Semolina — 1.5 tbsp flour or starch. Honey — sugar. You can add raisins or pieces of apple."
+  },
+  "de": {
+   "prep": [
+    ["", "Eine kleine Form mit Backpapier auslegen (für 2 Portionen reicht 15×15 cm)."],
+    ["cottage", "wenn er körnig ist, mit der Gabel zerdrücken oder kurz mixen"]
+   ],
+   "steps": [
+    {"t": "Quark ({Q cottage}), Ei ({Q egg}), Grieß ({Q semolina}), Honig ({Q honey}) und eine Prise Vanille glatt verrühren.", "ok": "Die Masse ist dick wie saure Sahne, ohne grobe Körner."},
+    {"t": "10 Minuten stehen lassen.", "why": "Der Grieß quillt — der Auflauf hält die Form und fällt nicht zusammen.", "par": "In der Zwischenzeit den Ofen vorheizen."},
+    {"t": "Die Masse in die Form geben und mit einem nassen Löffel glatt streichen.", "sub": ["Für eine goldene Oberfläche mit einem Löffel Joghurt bestreichen."]},
+    {"t": "{BAKE 180 35}", "ok": "Oben goldbraun und elastisch, die Ränder lösen sich von der Form, ein Zahnstocher aus der Mitte bleibt sauber.", "why": "Die ersten 20 Minuten die Ofentür nicht öffnen — sonst fällt er zusammen."},
+    {"t": "10 Minuten in der Form abkühlen lassen, dann schneiden. Mit Joghurt ({Q yogurt}) und Beeren ({Q berries}) servieren.", "why": "Heiß zerfällt er; abgekühlt lässt er sich sauber schneiden."}
+   ],
+   "fix": "Oben gerissen — der Ofen war zu heiß, nächstes Mal 10 °C weniger. In der Mitte roh — mit Folie abdecken und weitere 10 Minuten backen.",
+   "swap": "Grieß — 1,5 EL Mehl oder Stärke. Honig — Zucker. Rosinen oder Apfelstücke passen auch."
+  }
+ },
+ "fried-eggs": {
+  "ru": {
+   "prep": [
+    ["cucumber", "нарежь полукружьями"],
+    ["tomato", "нарежь дольками"],
+    ["egg", "разбей каждое яйцо в отдельную чашку — так желток останется целым"]
+   ],
+   "steps": [
+    {"t": "Сложи огурец ({Q cucumber}) и помидор ({Q tomato}) в миску, посоли и поперчи.", "why": "Солят за пару минут до подачи — овощи дадут немного сока, салат станет сочнее."},
+    {"t": "Разогрей сковороду с маслом ({Q oil}) 1 минуту, аккуратно вылей яйца ({Q egg}). {FRY 4}", "fire": "mid", "sub": ["Посоли белок, не желток — на желтке соль оставляет белые точки."], "ok": "Белок белый и схватился, края слегка хрустят, желток блестит и дрожит.", "why": "Хочешь желток плотнее — последние 1–2 минуты под крышкой."},
+    {"t": "Переложи лопаткой на тарелку, рядом — салат и ломтик хлеба ({Q bread})."}
+   ],
+   "fix": "Белок вокруг желтка сырой — накрой крышкой на минуту. Яйца прилипли — сковорода была холодной или мало масла.",
+   "swap": "Хлеб — цельнозерновым хлебцем. Салат — любыми сезонными овощами."
+  },
+  "en": {
+   "prep": [
+    ["cucumber", "cut into half-moons"],
+    ["tomato", "cut into wedges"],
+    ["egg", "crack each egg into its own cup — the yolk stays whole"]
+   ],
+   "steps": [
+    {"t": "Put the cucumber ({Q cucumber}) and tomato ({Q tomato}) in a bowl and season with salt and pepper.", "why": "Salt them a couple of minutes before serving — they release a little juice and the salad gets juicier."},
+    {"t": "Heat a pan with the oil ({Q oil}) for 1 minute and gently pour in the eggs ({Q egg}). {FRY 4}", "fire": "mid", "sub": ["Salt the white, not the yolk — salt leaves white spots on the yolk."], "ok": "The white is set, the edges slightly crisp, the yolk glossy and wobbly.", "why": "For a firmer yolk, cover for the last 1–2 minutes."},
+    {"t": "Slide onto a plate with a spatula and serve with the salad and a slice of bread ({Q bread})."}
+   ],
+   "fix": "White around the yolk still raw — cover for a minute. Eggs stuck — the pan was cold or there wasn’t enough oil.",
+   "swap": "Bread — a wholegrain crispbread. Salad — any seasonal vegetables."
+  },
+  "de": {
+   "prep": [
+    ["cucumber", "in Halbmonde schneiden"],
+    ["tomato", "in Spalten schneiden"],
+    ["egg", "jedes Ei in eine eigene Tasse schlagen — so bleibt das Eigelb ganz"]
+   ],
+   "steps": [
+    {"t": "Gurke ({Q cucumber}) und Tomate ({Q tomato}) in eine Schale geben, salzen und pfeffern.", "why": "Ein paar Minuten vor dem Servieren salzen — das Gemüse gibt etwas Saft ab und der Salat wird saftiger."},
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) 1 Minute erhitzen und die Eier ({Q egg}) vorsichtig hineingleiten lassen. {FRY 4}", "fire": "mid", "sub": ["Das Eiweiß salzen, nicht das Eigelb — Salz hinterlässt auf dem Eigelb weiße Punkte."], "ok": "Das Eiweiß ist gestockt, die Ränder leicht knusprig, das Eigelb glänzt und wackelt.", "why": "Für festeres Eigelb die letzten 1–2 Minuten zudecken."},
+    {"t": "Mit dem Pfannenwender auf einen Teller geben, dazu Salat und eine Scheibe Brot ({Q bread})."}
+   ],
+   "fix": "Eiweiß ums Eigelb noch roh — 1 Minute zudecken. Eier kleben — die Pfanne war kalt oder zu wenig Öl.",
+   "swap": "Brot — Vollkorn-Knäckebrot. Salat — beliebiges Saisongemüse."
+  }
+ },
+ "salmon-toast": {
+  "ru": {
+   "prep": [
+    ["cucumber", "нарежь очень тонкими кружками — овощечисткой или ножом"],
+    ["dill", "мелко порежь"],
+    ["lemon", "нарежь дольками"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "ok": "Хлеб хрустит и чуть остыл — иначе сыр растает."},
+    {"t": "Намажь тост творожным сыром ({Q curdcheese}) толстым слоем до краёв."},
+    {"t": "Выложи внахлёст кружки огурца ({Q cucumber}), сверху ломтики лосося ({Q smokedsalmon}), собирая их волной.", "why": "Огурец под рыбой даёт хруст и свежесть."},
+    {"t": "Сбрызни лимоном ({Q lemon}), посыпь укропом и молотым перцем. Соль не нужна — рыба солёная."}
+   ],
+   "swap": "Лосось — тунцом или яйцом. Творожный сыр — авокадо. Укроп — зелёным луком."
+  },
+  "en": {
+   "prep": [
+    ["cucumber", "slice very thinly — with a peeler or a knife"],
+    ["dill", "chop finely"],
+    ["lemon", "cut into wedges"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "ok": "The bread is crisp and has cooled slightly — otherwise the cheese melts."},
+    {"t": "Spread the toast thickly with cream cheese ({Q curdcheese}) right to the edges."},
+    {"t": "Overlap the cucumber slices ({Q cucumber}) and top with the salmon ({Q smokedsalmon}), folding it in waves.", "why": "Cucumber under the fish adds crunch and freshness."},
+    {"t": "Squeeze over the lemon ({Q lemon}) and sprinkle with dill and black pepper. No salt needed — the fish is salty."}
+   ],
+   "swap": "Salmon — tuna or egg. Cream cheese — avocado. Dill — spring onion."
+  },
+  "de": {
+   "prep": [
+    ["cucumber", "sehr dünn hobeln — mit dem Sparschäler oder Messer"],
+    ["dill", "fein hacken"],
+    ["lemon", "in Spalten schneiden"]
+   ],
+   "steps": [
+    {"t": "{TOAST}", "ok": "Das Brot ist knusprig und etwas abgekühlt — sonst schmilzt der Käse."},
+    {"t": "Den Toast dick bis zum Rand mit Frischkäse ({Q curdcheese}) bestreichen."},
+    {"t": "Gurkenscheiben ({Q cucumber}) überlappend auflegen, darauf den Lachs ({Q smokedsalmon}) in Wellen legen.", "why": "Die Gurke unter dem Fisch bringt Knackigkeit und Frische."},
+    {"t": "Mit Zitrone ({Q lemon}) beträufeln, mit Dill und Pfeffer bestreuen. Kein Salz nötig — der Fisch ist salzig."}
+   ],
+   "swap": "Lachs — Thunfisch oder Ei. Frischkäse — Avocado. Dill — Frühlingszwiebeln."
+  }
+ }
+}
