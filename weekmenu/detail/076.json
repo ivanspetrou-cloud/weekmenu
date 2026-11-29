@@ -1,0 +1,323 @@
+{
+ "wb-russian-salad": {
+  "ru": {
+   "prep": [
+    ["potato", "вымой щёткой, не очищая"],
+    ["carrot", "вымой, не очищая"],
+    ["pickles", "нарежь мелкими кубиками"],
+    ["corn", "слей"],
+    ["peas", "если замороженный — отвари 3 минуты; консервированный — слей"],
+    ["dill", "порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}) и морковь ({Q carrot}) в мундире в подсоленной воде. {BOIL 20}", "fire": "mid", "ok": "Нож входит легко.", "why": "В мундире овощи не набирают воду и не разваливаются при нарезке."},
+    {"t": "Отдельно отвари курицу ({Q chicken}) и яйцо ({Q egg}). {BOIL 12}", "fire": "low", "sub": ["Яйцо вынь через 9 минут."]},
+    {"t": "Полностью остуди, очисти и нарежь всё одинаковыми кубиками 7–8 мм вместе с огурцами ({Q pickles}).", "why": "Тёплые овощи с заправкой быстро скисают — салат должен быть холодным."},
+    {"t": "Добавь горошек ({Q peas}) и кукурузу ({Q corn})."},
+    {"t": "Заправь смесью майонеза ({Q mayo}) и йогурта ({Q yogurt}), посоли, поперчи и посыпь укропом ({Q dill}).", "par": "Заправляй перед подачей — так салат хранится дольше."}
+   ],
+   "swap": "Курица — варёной колбасой или говядиной. Добавь яблоко."
+  },
+  "en": {
+   "prep": [
+    ["potato", "scrub, leaving the skin on"],
+    ["carrot", "wash, leaving the skin on"],
+    ["pickles", "dice small"],
+    ["corn", "drain"],
+    ["peas", "boil frozen peas for 3 minutes; drain canned"],
+    ["dill", "chop"]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}) and carrot ({Q carrot}) in their skins in salted water. {BOIL 20}", "fire": "mid", "ok": "A knife goes in easily.", "why": "Cooked in their skins, vegetables don’t get waterlogged or fall apart when diced."},
+    {"t": "Separately boil the chicken ({Q chicken}) and egg ({Q egg}). {BOIL 12}", "fire": "low", "sub": ["Take the egg out after 9 minutes."]},
+    {"t": "Cool completely, peel and dice everything into even 7–8 mm cubes with the pickles ({Q pickles}).", "why": "Warm vegetables with dressing spoil quickly — the salad should be cold."},
+    {"t": "Add the peas ({Q peas}) and corn ({Q corn})."},
+    {"t": "Dress with the mayo ({Q mayo}) and yogurt ({Q yogurt}) mixed together, season and sprinkle with dill ({Q dill}).", "par": "Dress just before serving — the salad keeps longer."}
+   ],
+   "swap": "Chicken — cooked sausage or beef. Add apple."
+  },
+  "de": {
+   "prep": [
+    ["potato", "abbürsten, ungeschält lassen"],
+    ["carrot", "waschen, ungeschält lassen"],
+    ["pickles", "klein würfeln"],
+    ["corn", "abtropfen lassen"],
+    ["peas", "TK-Erbsen 3 Minuten kochen; Dosenerbsen abgießen"],
+    ["dill", "hacken"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) und Karotte ({Q carrot}) mit Schale in Salzwasser kochen. {BOIL 20}", "fire": "mid", "ok": "Ein Messer gleitet leicht hinein.", "why": "Mit Schale gekocht saugt sich das Gemüse nicht voll und zerfällt beim Würfeln nicht."},
+    {"t": "Hähnchen ({Q chicken}) und Ei ({Q egg}) separat kochen. {BOIL 12}", "fire": "low", "sub": ["Das Ei nach 9 Minuten herausnehmen."]},
+    {"t": "Alles vollständig abkühlen lassen, schälen und mit den Gurken ({Q pickles}) in gleichmäßige 7–8-mm-Würfel schneiden.", "why": "Warmes Gemüse mit Dressing verdirbt schnell — der Salat muss kalt sein."},
+    {"t": "Erbsen ({Q peas}) und Mais ({Q corn}) dazugeben."},
+    {"t": "Mit einer Mischung aus Mayo ({Q mayo}) und Joghurt ({Q yogurt}) anmachen, würzen und mit Dill ({Q dill}) bestreuen.", "par": "Erst vor dem Servieren anmachen — so hält der Salat länger."}
+   ],
+   "swap": "Hähnchen — Fleischwurst oder Rind. Apfel dazu."
+  }
+ },
+ "wb-german-potato-salad": {
+  "ru": {
+   "prep": [
+    ["potato", "бери плотный картофель, вымой щёткой"],
+    ["redonion", "нарежь очень мелко"],
+    ["greenonion", "порежь"],
+    ["turkeyham", "нарежь полосками"],
+    ["pickles", "нарежь мелко"],
+    ["", "Разведи бульон: {ML 50} горячей воды с бульонным кубиком."]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}) в мундире. {BOIL 20}", "fire": "mid", "ok": "Нож входит, но клубень не разваливается."},
+    {"t": "Очисти картофель тёплым и нарежь кружками 5 мм.", "why": "Тёплый картофель впитывает заправку, холодный — нет."},
+    {"t": "Нагрей бульон с 2 ложками уксуса, горчицей ({Q mustard}), сахаром ({Q sugar}) и маслом ({Q oil}), залей картофель и аккуратно перемешай.", "fire": "low", "ok": "Картофель впитал заправку и стал глянцевым."},
+    {"t": "Обжарь ветчину ({Q turkeyham}). {FRY 3}", "fire": "mid", "ok": "Края хрустят."},
+    {"t": "Добавь лук ({Q redonion}), огурцы ({Q pickles}) и ветчину, посоли, поперчи и посыпь зелёным луком ({Q greenonion}). Подавай тёплым или комнатной температуры."}
+   ],
+   "swap": "Ветчина — беконом. Подавай к колбаскам или шницелю."
+  },
+  "en": {
+   "prep": [
+    ["potato", "use waxy potatoes; scrub"],
+    ["redonion", "chop very finely"],
+    ["greenonion", "chop"],
+    ["turkeyham", "cut into strips"],
+    ["pickles", "chop finely"],
+    ["", "Make the stock: {ML 50} hot water with a stock cube."]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}) in their skins. {BOIL 20}", "fire": "mid", "ok": "A knife goes in but the potato holds together."},
+    {"t": "Peel the potatoes while warm and slice 5 mm thick.", "why": "Warm potatoes soak up the dressing; cold ones don’t."},
+    {"t": "Heat the stock with 2 spoons of vinegar, the mustard ({Q mustard}), sugar ({Q sugar}) and oil ({Q oil}), pour over the potatoes and toss gently.", "fire": "low", "ok": "The potatoes have absorbed the dressing and look glossy."},
+    {"t": "Fry the ham ({Q turkeyham}). {FRY 3}", "fire": "mid", "ok": "The edges are crisp."},
+    {"t": "Add the onion ({Q redonion}), pickles ({Q pickles}) and ham, season and sprinkle with green onion ({Q greenonion}). Serve warm or at room temperature."}
+   ],
+   "swap": "Ham — bacon. Serve with sausages or schnitzel."
+  },
+  "de": {
+   "prep": [
+    ["potato", "festkochende Kartoffeln nehmen; abbürsten"],
+    ["redonion", "sehr fein hacken"],
+    ["greenonion", "hacken"],
+    ["turkeyham", "in Streifen schneiden"],
+    ["pickles", "fein hacken"],
+    ["", "Brühe ansetzen: {ML 50} heißes Wasser mit Brühwürfel."]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) mit Schale kochen. {BOIL 20}", "fire": "mid", "ok": "Ein Messer gleitet hinein, die Kartoffel bleibt aber ganz."},
+    {"t": "Kartoffeln warm pellen und in 5 mm dicke Scheiben schneiden.", "why": "Warme Kartoffeln nehmen das Dressing auf, kalte nicht."},
+    {"t": "Brühe mit 2 Löffeln Essig, Senf ({Q mustard}), Zucker ({Q sugar}) und Öl ({Q oil}) erhitzen, über die Kartoffeln gießen und vorsichtig mischen.", "fire": "low", "ok": "Die Kartoffeln haben das Dressing aufgenommen und glänzen."},
+    {"t": "Schinken ({Q turkeyham}) braten. {FRY 3}", "fire": "mid", "ok": "Die Ränder sind knusprig."},
+    {"t": "Zwiebel ({Q redonion}), Gurken ({Q pickles}) und Schinken dazugeben, würzen und mit Frühlingszwiebel ({Q greenonion}) bestreuen. Lauwarm oder zimmerwarm servieren."}
+   ],
+   "swap": "Schinken — Speck. Zu Würstchen oder Schnitzel servieren."
+  }
+ },
+ "wb-gado-gado": {
+  "ru": {
+   "prep": [
+    ["potato", "очисти и нарежь крупно"],
+    ["greenbeans", "срежь кончики"],
+    ["carrot", "нарежь брусочками"],
+    ["cabbage", "нарежь крупно"],
+    ["cucumber", "нарежь ломтиками"],
+    ["tofu", "промокни и нарежь брусками"],
+    ["garlic", "натри"],
+    ["chili", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Отвари картофель ({Q potato}) и яйцо ({Q egg}). {BOIL 15}", "fire": "mid", "sub": ["Яйцо вынь через 9 минут и очисти."]},
+    {"t": "Бланшируй фасоль ({Q greenbeans}), морковь ({Q carrot}) и капусту ({Q cabbage}) в кипящей подсоленной воде. {BOIL 3}", "fire": "high", "sub": ["Сразу промой холодной водой."], "ok": "Овощи яркие и хрустящие."},
+    {"t": "Обжарь тофу ({Q tofu}) на сухой сковороде с антипригарным покрытием. {FRY 6}", "fire": "midhigh", "ok": "Тофу с золотистой корочкой."},
+    {"t": "Разведи арахисовую пасту ({Q peanutbutter}) 3–4 ложками горячей воды, добавь соевый соус ({Q soy}), сок лайма ({Q lime}), чили ({Q chili}), чеснок ({Q garlic}) и сахар ({Q sugar}).", "ok": "Соус густой, но льётся.", "why": "Гадо-гадо значит «смесь» — соус объединяет все овощи."},
+    {"t": "Разложи на тарелке картофель, овощи, тофу, огурец ({Q cucumber}) и половинки яйца, полей соусом."}
+   ],
+   "swap": "Добавь креветочные чипсы или рис. Тофу — темпе."
+  },
+  "en": {
+   "prep": [
+    ["potato", "peel and chop roughly"],
+    ["greenbeans", "trim"],
+    ["carrot", "cut into batons"],
+    ["cabbage", "chop roughly"],
+    ["cucumber", "slice"],
+    ["tofu", "pat dry and cut into batons"],
+    ["garlic", "grate"],
+    ["chili", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Boil the potatoes ({Q potato}) and egg ({Q egg}). {BOIL 15}", "fire": "mid", "sub": ["Take the egg out after 9 minutes and peel."]},
+    {"t": "Blanch the beans ({Q greenbeans}), carrot ({Q carrot}) and cabbage ({Q cabbage}) in boiling salted water. {BOIL 3}", "fire": "high", "sub": ["Rinse at once in cold water."], "ok": "The vegetables are bright and crunchy."},
+    {"t": "Fry the tofu ({Q tofu}) in a dry non-stick pan. {FRY 6}", "fire": "midhigh", "ok": "The tofu has a golden crust."},
+    {"t": "Loosen the peanut butter ({Q peanutbutter}) with 3–4 spoons of hot water and add the soy sauce ({Q soy}), lime juice ({Q lime}), chilli ({Q chili}), garlic ({Q garlic}) and sugar ({Q sugar}).", "ok": "The sauce is thick but pourable.", "why": "Gado-gado means “mix” — the sauce brings all the vegetables together."},
+    {"t": "Arrange the potatoes, vegetables, tofu, cucumber ({Q cucumber}) and egg halves on a plate and pour over the sauce."}
+   ],
+   "swap": "Add prawn crackers or rice. Tofu — tempeh."
+  },
+  "de": {
+   "prep": [
+    ["potato", "schälen und grob schneiden"],
+    ["greenbeans", "putzen"],
+    ["carrot", "in Stifte schneiden"],
+    ["cabbage", "grob schneiden"],
+    ["cucumber", "in Scheiben schneiden"],
+    ["tofu", "trocken tupfen und in Stifte schneiden"],
+    ["garlic", "reiben"],
+    ["chili", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Kartoffeln ({Q potato}) und Ei ({Q egg}) kochen. {BOIL 15}", "fire": "mid", "sub": ["Das Ei nach 9 Minuten herausnehmen und schälen."]},
+    {"t": "Bohnen ({Q greenbeans}), Karotte ({Q carrot}) und Kohl ({Q cabbage}) in kochendem Salzwasser blanchieren. {BOIL 3}", "fire": "high", "sub": ["Sofort kalt abschrecken."], "ok": "Das Gemüse ist leuchtend und knackig."},
+    {"t": "Tofu ({Q tofu}) in einer trockenen beschichteten Pfanne braten. {FRY 6}", "fire": "midhigh", "ok": "Der Tofu hat eine goldene Kruste."},
+    {"t": "Erdnussbutter ({Q peanutbutter}) mit 3–4 Löffeln heißem Wasser verdünnen, Sojasoße ({Q soy}), Limettensaft ({Q lime}), Chili ({Q chili}), Knoblauch ({Q garlic}) und Zucker ({Q sugar}) dazugeben.", "ok": "Die Soße ist dick, aber gießfähig.", "why": "Gado-Gado heißt „Mischung“ — die Soße verbindet alles Gemüse."},
+    {"t": "Kartoffeln, Gemüse, Tofu, Gurke ({Q cucumber}) und Eihälften auf einem Teller anrichten und mit der Soße übergießen."}
+   ],
+   "swap": "Krabbenchips oder Reis dazu. Tofu — Tempeh."
+  }
+ },
+ "wb-broccoli-salad": {
+  "ru": {
+   "prep": [
+    ["broccoli", "разбери на мелкие соцветия, ножку очисти и нарежь тонко"],
+    ["redonion", "нарежь очень мелко"],
+    ["apple", "нарежь кубиками"],
+    ["turkeyham", "нарежь полосками"]
+   ],
+   "steps": [
+    {"t": "Можно бланшировать брокколи ({Q broccoli}) минуту и сразу остудить — или оставить сырой. {BOIL 1}", "fire": "high", "why": "Сырая брокколи хрустит сильнее, бланшированная — нежнее и ярче."},
+    {"t": "Смешай йогурт ({Q yogurt}), майонез ({Q mayo}), каплю уксуса и соль."},
+    {"t": "Соедини брокколи, лук ({Q redonion}), яблоко ({Q apple}), ветчину ({Q turkeyham}) и изюм ({Q raisins}) с заправкой."},
+    {"t": "Посыпь семечками ({Q seeds}) и дай постоять 15 минут.", "ok": "Брокколи пропиталась заправкой.", "par": "Хорошо хранится до следующего дня."}
+   ],
+   "swap": "Ветчина — беконом или без мяса. Изюм — клюквой."
+  },
+  "en": {
+   "prep": [
+    ["broccoli", "break into small florets; peel and thinly slice the stalk"],
+    ["redonion", "chop very finely"],
+    ["apple", "dice"],
+    ["turkeyham", "cut into strips"]
+   ],
+   "steps": [
+    {"t": "You can blanch the broccoli ({Q broccoli}) for a minute and cool at once — or leave it raw. {BOIL 1}", "fire": "high", "why": "Raw broccoli is crunchier; blanched is more tender and brighter."},
+    {"t": "Mix the yogurt ({Q yogurt}), mayo ({Q mayo}), a drop of vinegar and salt."},
+    {"t": "Combine the broccoli, onion ({Q redonion}), apple ({Q apple}), ham ({Q turkeyham}) and raisins ({Q raisins}) with the dressing."},
+    {"t": "Sprinkle with the seeds ({Q seeds}) and leave for 15 minutes.", "ok": "The broccoli has soaked up the dressing.", "par": "Keeps well until the next day."}
+   ],
+   "swap": "Ham — bacon or no meat. Raisins — cranberries."
+  },
+  "de": {
+   "prep": [
+    ["broccoli", "in kleine Röschen teilen, den Stiel schälen und dünn schneiden"],
+    ["redonion", "sehr fein hacken"],
+    ["apple", "würfeln"],
+    ["turkeyham", "in Streifen schneiden"]
+   ],
+   "steps": [
+    {"t": "Brokkoli ({Q broccoli}) kann man eine Minute blanchieren und sofort abkühlen — oder roh lassen. {BOIL 1}", "fire": "high", "why": "Roher Brokkoli ist knackiger, blanchierter zarter und leuchtender."},
+    {"t": "Joghurt ({Q yogurt}), Mayo ({Q mayo}), einen Tropfen Essig und Salz verrühren."},
+    {"t": "Brokkoli, Zwiebel ({Q redonion}), Apfel ({Q apple}), Schinken ({Q turkeyham}) und Rosinen ({Q raisins}) mit dem Dressing mischen."},
+    {"t": "Mit Kernen ({Q seeds}) bestreuen und 15 Minuten ziehen lassen.", "ok": "Der Brokkoli hat das Dressing aufgenommen.", "par": "Hält sich gut bis zum nächsten Tag."}
+   ],
+   "swap": "Schinken — Speck oder ohne Fleisch. Rosinen — Cranberrys."
+  }
+ },
+ "wb-spinach-salad": {
+  "ru": {
+   "prep": [
+    ["spinach", "промой и обсуши"],
+    ["redonion", "нарежь тонкими полукольцами"],
+    ["mushrooms", "нарежь тонко"]
+   ],
+   "steps": [
+    {"t": "Опусти яйца ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди, очисти и разрежь пополам."]},
+    {"t": "Обжарь грибы ({Q mushrooms}) на капле масла. {FRY 5}", "fire": "high", "ok": "Грибы подрумянились."},
+    {"t": "Взбей оставшееся масло ({Q oil}), ложку уксуса, горчицу ({Q mustard}), щепотку паприки, соль и перец.", "ok": "Заправка загустела и стала однородной."},
+    {"t": "Выложи шпинат ({Q spinach}), лук ({Q redonion}), тёплые грибы и половинки яиц.", "why": "Тёплые грибы слегка смягчают шпинат — это классика американского салата со шпинатом."},
+    {"t": "Полей заправкой и подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Добавь бекон к грибам. Шпинат — салатом."
+  },
+  "en": {
+   "prep": [
+    ["spinach", "rinse and dry"],
+    ["redonion", "slice thinly"],
+    ["mushrooms", "slice thinly"]
+   ],
+   "steps": [
+    {"t": "Lower the eggs ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool, peel and halve."]},
+    {"t": "Fry the mushrooms ({Q mushrooms}) in a drop of oil. {FRY 5}", "fire": "high", "ok": "The mushrooms are browned."},
+    {"t": "Whisk the remaining oil ({Q oil}), a spoon of vinegar, the mustard ({Q mustard}), a pinch of paprika, salt and pepper.", "ok": "The dressing has thickened and is smooth."},
+    {"t": "Arrange the spinach ({Q spinach}), onion ({Q redonion}), warm mushrooms and egg halves.", "why": "Warm mushrooms lightly wilt the spinach — a classic American spinach salad."},
+    {"t": "Drizzle with the dressing and serve with the bread ({Q bread})."}
+   ],
+   "swap": "Add bacon with the mushrooms. Spinach — lettuce."
+  },
+  "de": {
+   "prep": [
+    ["spinach", "waschen und trocknen"],
+    ["redonion", "in dünne Halbringe schneiden"],
+    ["mushrooms", "dünn schneiden"]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen, schälen und halbieren."]},
+    {"t": "Pilze ({Q mushrooms}) in einem Tropfen Öl braten. {FRY 5}", "fire": "high", "ok": "Die Pilze sind gebräunt."},
+    {"t": "Restliches Öl ({Q oil}), einen Löffel Essig, Senf ({Q mustard}), eine Prise Paprikapulver, Salz und Pfeffer verquirlen.", "ok": "Das Dressing ist dick und glatt."},
+    {"t": "Spinat ({Q spinach}), Zwiebel ({Q redonion}), warme Pilze und Eihälften anrichten.", "why": "Warme Pilze lassen den Spinat leicht zusammenfallen — ein amerikanischer Klassiker."},
+    {"t": "Mit dem Dressing beträufeln und mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Speck mit den Pilzen braten. Spinat — Blattsalat."
+  }
+ },
+ "wb-salade-frisee": {
+  "ru": {
+   "prep": [
+    ["bread", "нарежь кубиками 1,5 см"],
+    ["lettuce", "промой и разорви"],
+    ["arugula", "промой"],
+    ["feta", "раскроши"],
+    ["", "Вскипяти воду в небольшой кастрюле и добавь ложку уксуса."]
+   ],
+   "steps": [
+    {"t": "Сбрызни хлеб ({Q bread}) каплей масла. {AIR 180 5}", "ok": "Гренки хрустят."},
+    {"t": "Убавь огонь, чтобы вода едва дрожала, закрути воронку и аккуратно вылей яйцо ({Q egg}) в центр. {BOIL 3}", "fire": "low", "ok": "Белок обволок желток, желток мягкий.", "why": "Уксус и свежее яйцо помогают белку собраться, а не расплыться."},
+    {"t": "Взбей масло ({Q oil}), ложку уксуса, горчицу ({Q mustard}), соль и перец."},
+    {"t": "Перемешай салат ({Q lettuce}) и рукколу ({Q arugula}) с заправкой и гренками, сверху сыр ({Q feta})."},
+    {"t": "Положи яйцо в центр — разрежь, и желток станет второй заправкой."}
+   ],
+   "swap": "Фета — козьим сыром. Добавь бекон, как в Лионе."
+  },
+  "en": {
+   "prep": [
+    ["bread", "cut into 1.5 cm cubes"],
+    ["lettuce", "rinse and tear"],
+    ["arugula", "rinse"],
+    ["feta", "crumble"],
+    ["", "Bring water to the boil in a small pan and add a spoon of vinegar."]
+   ],
+   "steps": [
+    {"t": "Spray the bread ({Q bread}) with a drop of oil. {AIR 180 5}", "ok": "The croutons are crisp."},
+    {"t": "Lower the heat so the water just trembles, stir a whirlpool and gently tip the egg ({Q egg}) into the centre. {BOIL 3}", "fire": "low", "ok": "The white has wrapped the yolk and the yolk is soft.", "why": "Vinegar and a fresh egg help the white hold together instead of spreading."},
+    {"t": "Whisk the oil ({Q oil}), a spoon of vinegar, the mustard ({Q mustard}), salt and pepper."},
+    {"t": "Toss the lettuce ({Q lettuce}) and arugula ({Q arugula}) with the dressing and croutons and top with the cheese ({Q feta})."},
+    {"t": "Set the egg in the centre — cut it open and the yolk becomes a second dressing."}
+   ],
+   "swap": "Feta — goat’s cheese. Add bacon, as in Lyon."
+  },
+  "de": {
+   "prep": [
+    ["bread", "in 1,5 cm große Würfel schneiden"],
+    ["lettuce", "waschen und zerzupfen"],
+    ["arugula", "waschen"],
+    ["feta", "zerbröseln"],
+    ["", "Wasser in einem kleinen Topf aufkochen und einen Löffel Essig dazugeben."]
+   ],
+   "steps": [
+    {"t": "Brot ({Q bread}) mit einem Tropfen Öl besprühen. {AIR 180 5}", "ok": "Die Croûtons sind knusprig."},
+    {"t": "Hitze reduzieren, bis das Wasser nur zittert, einen Strudel rühren und das Ei ({Q egg}) vorsichtig in die Mitte gleiten lassen. {BOIL 3}", "fire": "low", "ok": "Das Eiweiß umhüllt das Eigelb, das Eigelb ist weich.", "why": "Essig und ein frisches Ei helfen dem Eiweiß, zusammenzuhalten statt zu zerfließen."},
+    {"t": "Öl ({Q oil}), einen Löffel Essig, Senf ({Q mustard}), Salz und Pfeffer verquirlen."},
+    {"t": "Salat ({Q lettuce}) und Rucola ({Q arugula}) mit Dressing und Croûtons mischen, Käse ({Q feta}) darauf."},
+    {"t": "Das Ei in die Mitte setzen — aufgeschnitten wird das Eigelb zum zweiten Dressing."}
+   ],
+   "swap": "Feta — Ziegenkäse. Wie in Lyon Speck dazu."
+  }
+ }
+}
