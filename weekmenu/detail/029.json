@@ -1,0 +1,287 @@
+{
+ "wb-egg-tomato-scramble": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["tomato", "нарежь кубиками 1,5 см"],
+    ["cucumber", "нарежь брусочками"],
+    ["dill", "мелко порежь"],
+    ["egg", "взбей со щепоткой соли"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}), обжарь лук до прозрачности, добавь помидоры ({Q tomato}) и соль. {FRY 5}", "fire": "mid", "ok": "Помидоры размякли, но ещё держат форму."},
+    {"t": "Влей яйца ({Q egg}) и медленно помешивай лопаткой. {FRY 3}", "fire": "low", "ok": "Яйца схватились мягкими хлопьями и пропитались томатным соком."},
+    {"t": "Посыпь укропом, поперчи. Подавай с огурцом ({Q cucumber}) и хлебом ({Q bread})."}
+   ],
+   "swap": "Укроп — зелёным луком. Добавь тёртый сыр в конце."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["tomato", "cut into 1.5 cm dice"],
+    ["cucumber", "cut into sticks"],
+    ["dill", "chop finely"],
+    ["egg", "beat with a pinch of salt"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}), fry the onion until translucent, then add the tomatoes ({Q tomato}) and salt. {FRY 5}", "fire": "mid", "ok": "The tomatoes have softened but still hold their shape."},
+    {"t": "Pour in the eggs ({Q egg}) and stir slowly with a spatula. {FRY 3}", "fire": "low", "ok": "The eggs have set in soft curds soaked with tomato juice."},
+    {"t": "Sprinkle with dill and pepper. Serve with the cucumber ({Q cucumber}) and bread ({Q bread})."}
+   ],
+   "swap": "Dill — spring onion. Add grated cheese at the end."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["tomato", "in 1,5 cm große Würfel schneiden"],
+    ["cucumber", "in Stifte schneiden"],
+    ["dill", "fein hacken"],
+    ["egg", "mit einer Prise Salz verquirlen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) erhitzen, die Zwiebel glasig braten, dann Tomaten ({Q tomato}) und Salz dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Tomaten sind weich, behalten aber die Form."},
+    {"t": "Die Eier ({Q egg}) dazugießen und langsam mit dem Pfannenwender rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind in weichen Flocken gestockt und mit Tomatensaft durchzogen."},
+    {"t": "Mit Dill und Pfeffer bestreuen. Mit Gurke ({Q cucumber}) und Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Dill — Frühlingszwiebeln. Zum Schluss geriebenen Käse dazu."
+  }
+ },
+ "wb-southwest-scramble": {
+  "ru": {
+   "prep": [
+    ["redonion", "нарежь мелко"],
+    ["bellpepper", "нарежь кубиками"],
+    ["chili", "мелко порежь"],
+    ["blackbeans", "откинь на сито и промой"],
+    ["cilantro", "порви"],
+    ["egg", "взбей с молоком и солью"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}), обжарь лук, перец ({Q bellpepper}) и чили ({Q chili}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие."},
+    {"t": "Добавь фасоль ({Q blackbeans}) и прогрей минуту."},
+    {"t": "Влей яйца ({Q egg}) с молоком ({Q milk}) и помешивай до мягких хлопьев. {FRY 3}", "fire": "low"},
+    {"t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде. Посыпь яйца кинзой ({Q cilantro}) и подавай с тортильей."}
+   ],
+   "swap": "Чёрная фасоль — красной. Кинза — зелёным луком. Добавь сальсу или авокадо."
+  },
+  "en": {
+   "prep": [
+    ["redonion", "chop finely"],
+    ["bellpepper", "dice"],
+    ["chili", "chop finely"],
+    ["blackbeans", "drain and rinse"],
+    ["cilantro", "tear"],
+    ["egg", "beat with the milk and salt"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) and fry the onion, pepper ({Q bellpepper}) and chilli ({Q chili}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft."},
+    {"t": "Add the beans ({Q blackbeans}) and heat for a minute."},
+    {"t": "Pour in the eggs ({Q egg}) with the milk ({Q milk}) and stir to soft curds. {FRY 3}", "fire": "low"},
+    {"t": "Warm the tortilla ({Q tortilla}) in a dry pan. Sprinkle the eggs with coriander ({Q cilantro}) and serve with the tortilla."}
+   ],
+   "swap": "Black beans — kidney beans. Coriander — spring onion. Add salsa or avocado."
+  },
+  "de": {
+   "prep": [
+    ["redonion", "fein hacken"],
+    ["bellpepper", "würfeln"],
+    ["chili", "fein hacken"],
+    ["blackbeans", "abtropfen und abspülen"],
+    ["cilantro", "zupfen"],
+    ["egg", "mit der Milch und Salz verquirlen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) erhitzen und Zwiebel, Paprika ({Q bellpepper}) und Chili ({Q chili}) anbraten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich."},
+    {"t": "Die Bohnen ({Q blackbeans}) dazugeben und eine Minute erwärmen."},
+    {"t": "Die Eier ({Q egg}) mit der Milch ({Q milk}) dazugießen und zu weichen Flocken rühren. {FRY 3}", "fire": "low"},
+    {"t": "Die Tortilla ({Q tortilla}) in einer trockenen Pfanne erwärmen. Die Eier mit Koriander ({Q cilantro}) bestreuen und mit der Tortilla servieren."}
+   ],
+   "swap": "Schwarze Bohnen — Kidneybohnen. Koriander — Frühlingszwiebeln. Salsa oder Avocado dazu."
+  }
+ },
+ "wb-portobello-eggs": {
+  "ru": {
+   "prep": [
+    ["mushrooms", "выбери самые крупные шляпки, протри, удали ножки и выскобли ложкой немного мякоти"],
+    ["egg", "взбей с солью и перцем"],
+    ["parmesan", "натри"],
+    ["parsley", "мелко порежь"],
+    ["", "Включи духовку; застели форму пергаментом."]
+   ],
+   "steps": [
+    {"t": "Смажь шляпки ({Q mushrooms}) маслом ({Q oil}) снаружи и изнутри, посоли и поставь в форму углублением вверх."},
+    {"t": "Разлей взбитые яйца ({Q egg}) по шляпкам, посыпь пармезаном ({Q parmesan}) и сушёными травами.", "why": "Не наливай до краёв — яйца поднимутся."},
+    {"t": "{BAKE 200 15}", "ok": "Яйца схватились, грибы мягкие, пармезан золотистый."},
+    {"t": "Посыпь петрушкой и подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Шампиньоны — помидорами (срезать верх, вынуть мякоть). Пармезан — любым твёрдым сыром."
+  },
+  "en": {
+   "prep": [
+    ["mushrooms", "choose the largest caps, wipe, remove the stalks and scoop out a little flesh"],
+    ["egg", "beat with salt and pepper"],
+    ["parmesan", "grate"],
+    ["parsley", "chop finely"],
+    ["", "Preheat the oven and line a dish with baking paper."]
+   ],
+   "steps": [
+    {"t": "Brush the caps ({Q mushrooms}) with oil ({Q oil}) inside and out, salt them and set in the dish hollow side up."},
+    {"t": "Pour the beaten eggs ({Q egg}) into the caps and sprinkle with parmesan ({Q parmesan}) and dried herbs.", "why": "Don’t fill to the brim — the eggs rise."},
+    {"t": "{BAKE 200 15}", "ok": "The eggs have set, the mushrooms are soft and the parmesan golden."},
+    {"t": "Sprinkle with parsley and serve with bread ({Q bread})."}
+   ],
+   "swap": "Mushrooms — tomatoes (cut off the tops and scoop out). Parmesan — any hard cheese."
+  },
+  "de": {
+   "prep": [
+    ["mushrooms", "die größten Hüte nehmen, abreiben, Stiele entfernen und etwas Fleisch mit dem Löffel herausschaben"],
+    ["egg", "mit Salz und Pfeffer verquirlen"],
+    ["parmesan", "reiben"],
+    ["parsley", "fein hacken"],
+    ["", "Den Ofen vorheizen und eine Form mit Backpapier auslegen."]
+   ],
+   "steps": [
+    {"t": "Die Hüte ({Q mushrooms}) innen und außen mit Öl ({Q oil}) bestreichen, salzen und mit der Öffnung nach oben in die Form setzen."},
+    {"t": "Die verquirlten Eier ({Q egg}) in die Hüte gießen und mit Parmesan ({Q parmesan}) und getrockneten Kräutern bestreuen.", "why": "Nicht bis zum Rand füllen — die Eier gehen auf."},
+    {"t": "{BAKE 200 15}", "ok": "Die Eier sind gestockt, die Pilze weich, der Parmesan goldbraun."},
+    {"t": "Mit Petersilie bestreuen und mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Champignons — Tomaten (Deckel abschneiden, aushöhlen). Parmesan — jeder Hartkäse."
+  }
+ },
+ "wb-shirred-eggs": {
+  "ru": {
+   "prep": [
+    ["spinach", "крупно порежь; если крупные листья — опусти на 30 секунд в кипяток и отожми"],
+    ["cheese", "натри"],
+    ["", "Смажь маслом керамическую формочку (рамекин) или маленькую форму; включи духовку."]
+   ],
+   "steps": [
+    {"t": "Смажь формочку маслом ({Q butter}) и выложи на дно шпинат ({Q spinach}), посоли."},
+    {"t": "Вбей яйца ({Q egg}) сверху, полей сливками ({Q cream}), посоли, поперчи и добавь щепотку мускатного ореха.", "why": "Сливки не дают белку пересохнуть."},
+    {"t": "Посыпь сыром ({Q cheese}) и сухарями ({Q breadcrumbs})."},
+    {"t": "{BAKE 180 15}", "ok": "Белок схватился и побелел, желток дрожит, сверху золотистая корочка.", "why": "Желток доходит, пока остывает, — вынимай, когда он ещё жидкий."},
+    {"t": "Подавай с хлебом ({Q bread}) — им удобно макать желток."}
+   ],
+   "swap": "Шпинат — ветчиной или грибами. Сливки — молоком."
+  },
+  "en": {
+   "prep": [
+    ["spinach", "chop roughly; if the leaves are large, dip in boiling water for 30 seconds and squeeze"],
+    ["cheese", "grate"],
+    ["", "Butter a ramekin or small dish and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Grease the ramekin with the butter ({Q butter}), put the spinach ({Q spinach}) in the bottom and salt it."},
+    {"t": "Crack the eggs ({Q egg}) on top, pour over the cream ({Q cream}), season and add a pinch of nutmeg.", "why": "The cream keeps the whites from drying out."},
+    {"t": "Sprinkle with the cheese ({Q cheese}) and breadcrumbs ({Q breadcrumbs})."},
+    {"t": "{BAKE 180 15}", "ok": "The whites have set, the yolks wobble and the top is golden.", "why": "The yolk keeps cooking as it cools — take it out while still runny."},
+    {"t": "Serve with bread ({Q bread}) for dipping into the yolk."}
+   ],
+   "swap": "Spinach — ham or mushrooms. Cream — milk."
+  },
+  "de": {
+   "prep": [
+    ["spinach", "grob hacken; große Blätter 30 Sekunden in kochendes Wasser tauchen und ausdrücken"],
+    ["cheese", "reiben"],
+    ["", "Ein Keramikförmchen oder eine kleine Form buttern und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Das Förmchen mit der Butter ({Q butter}) einfetten, den Spinat ({Q spinach}) auf den Boden geben und salzen."},
+    {"t": "Die Eier ({Q egg}) darüberschlagen, mit Sahne ({Q cream}) übergießen, salzen, pfeffern und eine Prise Muskat dazugeben.", "why": "Die Sahne verhindert, dass das Eiweiß austrocknet."},
+    {"t": "Mit Käse ({Q cheese}) und Paniermehl ({Q breadcrumbs}) bestreuen."},
+    {"t": "{BAKE 180 15}", "ok": "Das Eiweiß ist gestockt und weiß, das Eigelb wackelt, oben eine goldene Kruste.", "why": "Das Eigelb gart beim Abkühlen nach — herausnehmen, solange es noch flüssig ist."},
+    {"t": "Mit Brot ({Q bread}) zum Eintunken ins Eigelb servieren."}
+   ],
+   "swap": "Spinat — Schinken oder Pilze. Sahne — Milch."
+  }
+ },
+ "wb-eggs-benedict-light": {
+  "ru": {
+   "prep": [
+    ["egg", "разбей каждое в отдельную чашку"],
+    ["spinach", "промой"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Соус: смешай йогурт ({Q yogurt}), горчицу ({Q mustard}), лимонный сок ({Q lemon}) и щепотку соли.", "ok": "Соус гладкий, кисловато-острый."},
+    {"t": "{TOAST}"},
+    {"t": "Доведи воду до лёгкого кипения, добавь ложку уксуса, сделай воронку и вылей яйцо в центр. {BOIL 3}", "fire": "low", "sub": ["Вари по одному-два яйца."], "ok": "Белок белый и обернул желток, желток мягкий."},
+    {"t": "Выложи на тосты ({Q bread}) шпинат ({Q spinach}), ветчину ({Q turkeyham}) и яйца, вынутые шумовкой и обсушенные салфеткой."},
+    {"t": "Полей соусом и посыпь петрушкой. Ешь сразу, пока яйца горячие."}
+   ],
+   "swap": "Ветчина — копчёным лососем. Йогуртовый соус — голландским (для праздника)."
+  },
+  "en": {
+   "prep": [
+    ["egg", "crack each into its own cup"],
+    ["spinach", "rinse"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Sauce: mix the yogurt ({Q yogurt}), mustard ({Q mustard}), lemon juice ({Q lemon}) and a pinch of salt.", "ok": "The sauce is smooth, tangy and sharp."},
+    {"t": "{TOAST}"},
+    {"t": "Bring water to a gentle simmer, add a spoonful of vinegar, swirl a whirlpool and drop an egg into the centre. {BOIL 3}", "fire": "low", "sub": ["Poach one or two eggs at a time."], "ok": "The white is set and wrapped around the yolk; the yolk is soft."},
+    {"t": "Arrange the spinach ({Q spinach}), ham ({Q turkeyham}) and eggs — lifted out with a slotted spoon and dabbed dry — on the toast ({Q bread})."},
+    {"t": "Pour over the sauce and sprinkle with parsley. Eat straight away while the eggs are hot."}
+   ],
+   "swap": "Ham — smoked salmon. Yogurt sauce — hollandaise (for a treat)."
+  },
+  "de": {
+   "prep": [
+    ["egg", "jedes in eine eigene Tasse schlagen"],
+    ["spinach", "waschen"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Soße: Joghurt ({Q yogurt}), Senf ({Q mustard}), Zitronensaft ({Q lemon}) und eine Prise Salz verrühren.", "ok": "Die Soße ist glatt, säuerlich und würzig."},
+    {"t": "{TOAST}"},
+    {"t": "Wasser leicht köcheln lassen, einen Löffel Essig dazugeben, einen Strudel erzeugen und ein Ei in die Mitte gleiten lassen. {BOIL 3}", "fire": "low", "sub": ["Jeweils ein bis zwei Eier pochieren."], "ok": "Das Eiweiß ist weiß und umhüllt das Eigelb, das Eigelb ist weich."},
+    {"t": "Spinat ({Q spinach}), Schinken ({Q turkeyham}) und die mit der Schaumkelle herausgehobenen, abgetupften Eier auf den Toast ({Q bread}) legen."},
+    {"t": "Mit der Soße übergießen und mit Petersilie bestreuen. Sofort essen, solange die Eier heiß sind."}
+   ],
+   "swap": "Schinken — Räucherlachs. Joghurtsoße — Hollandaise (zum Feiern)."
+  }
+ },
+ "wb-cottage-scramble": {
+  "ru": {
+   "prep": [
+    ["greenonion", "мелко порежь"],
+    ["tomato", "нарежь дольками"]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) с творогом ({Q cottage}), паприкой и солью.", "why": "Творог делает болтунью сытнее и нежнее."},
+    {"t": "Разогрей сковороду с маслом ({Q oil}) на среднем огне, вылей смесь.", "fire": "mid"},
+    {"t": "Помешивай лопаткой, пока яйца не схватятся мягкими хлопьями. {FRY 3}", "fire": "low", "ok": "Хлопья мягкие, творог прогрелся, но не растёкся."},
+    {"t": "Посыпь зелёным луком, подавай с помидором ({Q tomato}) и хлебом ({Q bread})."}
+   ],
+   "swap": "Творог — фетой. Паприка — карри."
+  },
+  "en": {
+   "prep": [
+    ["greenonion", "chop finely"],
+    ["tomato", "cut into wedges"]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with the cottage cheese ({Q cottage}), paprika and salt.", "why": "Cottage cheese makes the scramble more filling and tender."},
+    {"t": "Heat a pan with the oil ({Q oil}) over medium heat and pour in the mixture.", "fire": "mid"},
+    {"t": "Stir with a spatula until the eggs set in soft curds. {FRY 3}", "fire": "low", "ok": "The curds are soft and the cheese warmed through but not runny."},
+    {"t": "Sprinkle with spring onion and serve with the tomato ({Q tomato}) and bread ({Q bread})."}
+   ],
+   "swap": "Cottage cheese — feta. Paprika — curry powder."
+  },
+  "de": {
+   "prep": [
+    ["greenonion", "fein schneiden"],
+    ["tomato", "in Spalten schneiden"]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) mit Quark ({Q cottage}), Paprikapulver und Salz verquirlen.", "why": "Quark macht das Rührei sättigender und zarter."},
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) bei mittlerer Hitze erhitzen und die Mischung hineingießen.", "fire": "mid"},
+    {"t": "Mit dem Pfannenwender rühren, bis die Eier zu weichen Flocken stocken. {FRY 3}", "fire": "low", "ok": "Die Flocken sind weich, der Quark ist warm, aber nicht zerlaufen."},
+    {"t": "Mit Frühlingszwiebeln bestreuen und mit Tomate ({Q tomato}) und Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Quark — Feta. Paprikapulver — Curry."
+  }
+ }
+}

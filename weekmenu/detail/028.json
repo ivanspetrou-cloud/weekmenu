@@ -1,0 +1,284 @@
+{
+ "wb-menemen": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["bellpepper", "удали семена, нарежь мелко"],
+    ["tomato", "нарежь кубиками (кожицу можно снять, ошпарив кипятком)"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}) в сковороде, обжарь лук и перец ({Q bellpepper}). {FRY 6}", "fire": "mid", "ok": "Перец мягкий, лук прозрачный."},
+    {"t": "Добавь помидоры ({Q tomato}), паприку, сушёные травы и соль. Томи, помешивая. {STEW 8}", "fire": "low", "ok": "Помидоры развалились, соус загустел.", "why": "Если помидоры водянистые — оставь без крышки, чтобы жидкость выпарилась."},
+    {"t": "Вбей яйца ({Q egg}) прямо в соус и 2–3 раза аккуратно проведи лопаткой — без активного мешания. {FRY 3}", "fire": "low", "ok": "Яйца схватились крупными мягкими хлопьями, местами желток ещё жидкий.", "why": "Менемен — не болтунья: яйца должны остаться кусочками."},
+    {"t": "Посыпь петрушкой, подавай прямо в сковороде с хлебом ({Q bread})."}
+   ],
+   "swap": "Добавь сыр фету в конце. Хлеб — лавашем."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["bellpepper", "remove the seeds and chop finely"],
+    ["tomato", "dice (you can peel them by scalding with boiling water)"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) in a pan and fry the onion and pepper ({Q bellpepper}). {FRY 6}", "fire": "mid", "ok": "The pepper is soft and the onion translucent."},
+    {"t": "Add the tomatoes ({Q tomato}), paprika, dried herbs and salt. Simmer, stirring. {STEW 8}", "fire": "low", "ok": "The tomatoes have broken down and the sauce thickened.", "why": "If the tomatoes are watery, leave uncovered so the liquid evaporates."},
+    {"t": "Crack the eggs ({Q egg}) straight into the sauce and draw the spatula through 2–3 times — no vigorous stirring. {FRY 3}", "fire": "low", "ok": "The eggs have set in large soft curds, with some yolk still runny.", "why": "Menemen isn’t scrambled eggs — the eggs should stay in pieces."},
+    {"t": "Sprinkle with parsley and serve straight from the pan with bread ({Q bread})."}
+   ],
+   "swap": "Add feta at the end. Bread — flatbread."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["bellpepper", "entkernen und fein hacken"],
+    ["tomato", "würfeln (man kann sie nach dem Überbrühen häuten)"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) in einer Pfanne erhitzen und Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 6}", "fire": "mid", "ok": "Die Paprika ist weich, die Zwiebel glasig."},
+    {"t": "Tomaten ({Q tomato}), Paprikapulver, getrocknete Kräuter und Salz dazugeben. Unter Rühren köcheln lassen. {STEW 8}", "fire": "low", "ok": "Die Tomaten sind zerfallen, die Soße ist eingedickt.", "why": "Sind die Tomaten wässrig, ohne Deckel köcheln, damit die Flüssigkeit verdampft."},
+    {"t": "Die Eier ({Q egg}) direkt in die Soße schlagen und 2–3 Mal vorsichtig mit dem Pfannenwender durchziehen — nicht kräftig rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind in großen weichen Flocken gestockt, das Eigelb ist stellenweise noch flüssig.", "why": "Menemen ist kein Rührei — die Eier sollen stückig bleiben."},
+    {"t": "Mit Petersilie bestreuen und direkt in der Pfanne mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Zum Schluss Feta dazugeben. Brot — Fladenbrot."
+  }
+ },
+ "wb-huevos-rancheros": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелко"],
+    ["garlic", "мелко порежь"],
+    ["chili", "удали семена и мелко порежь"],
+    ["cilantro", "порви листья"]
+   ],
+   "steps": [
+    {"t": "Обжарь лук, чеснок и чили ({Q chili}) на половине масла ({Q oil 0.5}) 2 минуты, добавь томаты ({Q tomatoescan}) и соль. {STEW 8}", "fire": "low", "ok": "Соус загустел и стал однородным."},
+    {"t": "На второй сковороде с остатком масла ({Q oil 0.5}) пожарь яйца ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Белок схватился, желток жидкий."},
+    {"t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде по 30 секунд с каждой стороны.", "fire": "mid", "ok": "Тортилья мягкая, с подрумяненными пятнами."},
+    {"t": "Выложи на тортилью соус, сверху яйца, посыпь кинзой ({Q cilantro})."}
+   ],
+   "swap": "Добавь фасоль или авокадо. Кинза — зелёным луком."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop finely"],
+    ["garlic", "chop finely"],
+    ["chili", "remove the seeds and chop finely"],
+    ["cilantro", "tear the leaves"]
+   ],
+   "steps": [
+    {"t": "Fry the onion, garlic and chilli ({Q chili}) in half the oil ({Q oil 0.5}) for 2 minutes, then add the tomatoes ({Q tomatoescan}) and salt. {STEW 8}", "fire": "low", "ok": "The sauce has thickened and is even."},
+    {"t": "In a second pan with the rest of the oil ({Q oil 0.5}) fry the eggs ({Q egg}). {FRY 3}", "fire": "mid", "ok": "The whites are set and the yolks runny."},
+    {"t": "Warm the tortilla ({Q tortilla}) in a dry pan for 30 seconds per side.", "fire": "mid", "ok": "The tortilla is soft with toasted spots."},
+    {"t": "Spoon the sauce onto the tortilla, top with the eggs and sprinkle with coriander ({Q cilantro})."}
+   ],
+   "swap": "Add beans or avocado. Coriander — spring onion."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein hacken"],
+    ["garlic", "fein hacken"],
+    ["chili", "entkernen und fein hacken"],
+    ["cilantro", "Blätter zupfen"]
+   ],
+   "steps": [
+    {"t": "Zwiebel, Knoblauch und Chili ({Q chili}) in der Hälfte des Öls ({Q oil 0.5}) 2 Minuten braten, dann Tomaten ({Q tomatoescan}) und Salz dazugeben. {STEW 8}", "fire": "low", "ok": "Die Soße ist eingedickt und gleichmäßig."},
+    {"t": "In einer zweiten Pfanne mit dem restlichen Öl ({Q oil 0.5}) die Eier ({Q egg}) braten. {FRY 3}", "fire": "mid", "ok": "Das Eiweiß ist gestockt, das Eigelb flüssig."},
+    {"t": "Die Tortilla ({Q tortilla}) in einer trockenen Pfanne pro Seite 30 Sekunden erwärmen.", "fire": "mid", "ok": "Die Tortilla ist weich mit gerösteten Flecken."},
+    {"t": "Soße auf die Tortilla geben, Eier darauflegen und mit Koriander ({Q cilantro}) bestreuen."}
+   ],
+   "swap": "Bohnen oder Avocado dazu. Koriander — Frühlingszwiebeln."
+  }
+ },
+ "wb-cilbir": {
+  "ru": {
+   "prep": [
+    ["yogurt", "достань заранее — должен быть комнатной температуры"],
+    ["garlic", "натри"],
+    ["dill", "мелко порежь"],
+    ["egg", "разбей каждое в отдельную чашку"]
+   ],
+   "steps": [
+    {"t": "Смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли, выложи на тарелку, сделав углубление.", "why": "Холодный йогурт остудит яйца — поэтому он тёплый, комнатный."},
+    {"t": "Вскипяти воду в небольшой кастрюле, добавь ложку уксуса, убавь огонь до лёгкого кипения. Сделай ложкой воронку и вылей в центр яйцо. {BOIL 3}", "fire": "low", "sub": ["Яйца вари по одному или по два, каждый раз делая воронку."], "ok": "Белок обернулся вокруг желтка и стал белым, желток мягкий на ощупь.", "why": "Уксус помогает белку быстрее схватиться и не растекаться."},
+    {"t": "Вынь яйца шумовкой, дай стечь воде и положи на йогурт."},
+    {"t": "Растопи масло ({Q butter}) с паприкой и щепоткой хлопьев чили, пока не зашипит, и полей яйца.", "fire": "low", "why": "Не перегревай масло — паприка подгорает за секунды."},
+    {"t": "Посыпь укропом и подавай с хлебом ({Q bread})."}
+   ],
+   "swap": "Укроп — мятой или петрушкой. Хлеб — питой."
+  },
+  "en": {
+   "prep": [
+    ["yogurt", "take out ahead — it should be at room temperature"],
+    ["garlic", "grate"],
+    ["dill", "chop finely"],
+    ["egg", "crack each into its own cup"]
+   ],
+   "steps": [
+    {"t": "Mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt and spread on a plate with a dip in the middle.", "why": "Cold yogurt cools the eggs — that’s why it’s at room temperature."},
+    {"t": "Bring water to the boil in a small pan, add a spoonful of vinegar and lower to a gentle simmer. Swirl a whirlpool with a spoon and drop an egg into the centre. {BOIL 3}", "fire": "low", "sub": ["Poach the eggs one or two at a time, making a whirlpool each time."], "ok": "The white has wrapped around the yolk and turned white; the yolk feels soft.", "why": "Vinegar helps the white set faster without spreading."},
+    {"t": "Lift out the eggs with a slotted spoon, drain and place on the yogurt."},
+    {"t": "Melt the butter ({Q butter}) with paprika and a pinch of chilli flakes until it sizzles and pour over the eggs.", "fire": "low", "why": "Don’t overheat the butter — paprika burns in seconds."},
+    {"t": "Sprinkle with dill and serve with bread ({Q bread})."}
+   ],
+   "swap": "Dill — mint or parsley. Bread — pita."
+  },
+  "de": {
+   "prep": [
+    ["yogurt", "vorher herausnehmen — er soll Zimmertemperatur haben"],
+    ["garlic", "reiben"],
+    ["dill", "fein hacken"],
+    ["egg", "jedes in eine eigene Tasse schlagen"]
+   ],
+   "steps": [
+    {"t": "Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren und mit einer Mulde auf einen Teller streichen.", "why": "Kalter Joghurt kühlt die Eier ab — deshalb zimmerwarm."},
+    {"t": "Wasser in einem kleinen Topf aufkochen, einen Löffel Essig dazugeben und auf leises Köcheln reduzieren. Mit einem Löffel einen Strudel erzeugen und ein Ei in die Mitte gleiten lassen. {BOIL 3}", "fire": "low", "sub": ["Die Eier einzeln oder zu zweit pochieren, jedes Mal einen Strudel erzeugen."], "ok": "Das Eiweiß hat sich um das Eigelb gelegt und ist weiß, das Eigelb fühlt sich weich an.", "why": "Essig lässt das Eiweiß schneller stocken, ohne dass es ausfranst."},
+    {"t": "Die Eier mit der Schaumkelle herausnehmen, abtropfen lassen und auf den Joghurt legen."},
+    {"t": "Die Butter ({Q butter}) mit Paprikapulver und einer Prise Chiliflocken schmelzen, bis sie zischt, und über die Eier gießen.", "fire": "low", "why": "Die Butter nicht überhitzen — Paprikapulver verbrennt in Sekunden."},
+    {"t": "Mit Dill bestreuen und mit Brot ({Q bread}) servieren."}
+   ],
+   "swap": "Dill — Minze oder Petersilie. Brot — Pita."
+  }
+ },
+ "wb-masala-omelet": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь очень мелко"],
+    ["tomato", "удали семена, нарежь мелко"],
+    ["chili", "мелко порежь"],
+    ["cilantro", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) с солью, перцем и щепоткой зиры, вмешай лук, помидор ({Q tomato}), чили ({Q chili}) и кинзу.", "why": "Овощи нарезаны мелко, чтобы омлет хорошо держался и не рвался."},
+    {"t": "Разогрей масло ({Q oil}), вылей смесь и разровняй. {FRY 3}", "fire": "mid", "ok": "Низ золотистый, верх почти схватился."},
+    {"t": "Переверни омлет лопаткой целиком или половинками и доведи до готовности. {FRY 2}", "fire": "mid", "ok": "Омлет золотистый с двух сторон."},
+    {"t": "Подавай с тостом ({Q bread})."}
+   ],
+   "swap": "Добавь щепотку куркумы. Чили — хлопьями. Тост — лепёшкой."
+  },
+  "en": {
+   "prep": [
+    ["onion", "chop very finely"],
+    ["tomato", "remove the seeds and chop finely"],
+    ["chili", "chop finely"],
+    ["cilantro", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with salt, pepper and a pinch of cumin, then stir in the onion, tomato ({Q tomato}), chilli ({Q chili}) and coriander.", "why": "Fine vegetables help the omelette hold together without tearing."},
+    {"t": "Heat the oil ({Q oil}), pour in the mixture and spread it out. {FRY 3}", "fire": "mid", "ok": "The bottom is golden and the top almost set."},
+    {"t": "Flip the omelette whole or in halves with a spatula and finish cooking. {FRY 2}", "fire": "mid", "ok": "Golden on both sides."},
+    {"t": "Serve with toast ({Q bread})."}
+   ],
+   "swap": "Add a pinch of turmeric. Chilli — flakes. Toast — flatbread."
+  },
+  "de": {
+   "prep": [
+    ["onion", "sehr fein hacken"],
+    ["tomato", "entkernen und fein hacken"],
+    ["chili", "fein hacken"],
+    ["cilantro", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) mit Salz, Pfeffer und einer Prise Kreuzkümmel verquirlen, dann Zwiebel, Tomate ({Q tomato}), Chili ({Q chili}) und Koriander unterrühren.", "why": "Fein geschnittenes Gemüse hält das Omelett zusammen, es reißt nicht."},
+    {"t": "Das Öl ({Q oil}) erhitzen, die Mischung hineingießen und verteilen. {FRY 3}", "fire": "mid", "ok": "Die Unterseite ist goldbraun, die Oberseite fast gestockt."},
+    {"t": "Das Omelett im Ganzen oder in Hälften wenden und fertig garen. {FRY 2}", "fire": "mid", "ok": "Beidseitig goldbraun."},
+    {"t": "Mit Toast ({Q bread}) servieren."}
+   ],
+   "swap": "Eine Prise Kurkuma dazu. Chili — Flocken. Toast — Fladenbrot."
+  }
+ },
+ "wb-chickpea-omelette": {
+  "ru": {
+   "prep": [
+    ["spinach", "крупно порежь"],
+    ["tomato", "нарежь дольками"],
+    ["parsley", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Смешай нутовую муку ({Q chickpeaflour}), щепотку разрыхлителя, куркуму, паприку и соль.", "why": "Сухое смешивают сначала — иначе будут комочки."},
+    {"t": "Влей воду ({ML 80}) и размешай венчиком до гладкости, дай постоять 5 минут.", "ok": "Тесто жидкое, как блинное."},
+    {"t": "Разогрей масло ({Q oil}), вылей тесто и разровняй, сверху разложи шпинат ({Q spinach}). {FRY 4}", "fire": "mid", "ok": "Края отходят от сковороды, верх матовый."},
+    {"t": "Переверни и дожарь. {FRY 2}", "fire": "mid", "ok": "Золотистый с двух сторон, в центре пружинит."},
+    {"t": "Подавай с помидором ({Q tomato}), ложкой йогурта ({Q yogurt}) и петрушкой."}
+   ],
+   "swap": "Шпинат — грибами или луком. Йогурт — хумусом (для веганского варианта)."
+  },
+  "en": {
+   "prep": [
+    ["spinach", "chop roughly"],
+    ["tomato", "cut into wedges"],
+    ["parsley", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Mix the chickpea flour ({Q chickpeaflour}), a pinch of baking powder, turmeric, paprika and salt.", "why": "Mix the dry ingredients first or you’ll get lumps."},
+    {"t": "Pour in the water ({ML 80}) and whisk until smooth; leave for 5 minutes.", "ok": "The batter is runny like pancake batter."},
+    {"t": "Heat the oil ({Q oil}), pour in the batter, spread it out and scatter the spinach ({Q spinach}) on top. {FRY 4}", "fire": "mid", "ok": "The edges come away from the pan and the top looks matte."},
+    {"t": "Flip and finish cooking. {FRY 2}", "fire": "mid", "ok": "Golden on both sides and springy in the centre."},
+    {"t": "Serve with the tomato ({Q tomato}), a spoonful of yogurt ({Q yogurt}) and parsley."}
+   ],
+   "swap": "Spinach — mushrooms or onion. Yogurt — hummus (for a vegan version)."
+  },
+  "de": {
+   "prep": [
+    ["spinach", "grob hacken"],
+    ["tomato", "in Spalten schneiden"],
+    ["parsley", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Kichererbsenmehl ({Q chickpeaflour}), eine Prise Backpulver, Kurkuma, Paprikapulver und Salz mischen.", "why": "Erst das Trockene mischen, sonst gibt es Klümpchen."},
+    {"t": "Das Wasser ({ML 80}) angießen und glatt rühren; 5 Minuten stehen lassen.", "ok": "Der Teig ist flüssig wie Pfannkuchenteig."},
+    {"t": "Das Öl ({Q oil}) erhitzen, den Teig hineingießen, verteilen und den Spinat ({Q spinach}) darauf verteilen. {FRY 4}", "fire": "mid", "ok": "Die Ränder lösen sich von der Pfanne, die Oberfläche ist matt."},
+    {"t": "Wenden und fertig braten. {FRY 2}", "fire": "mid", "ok": "Beidseitig goldbraun und in der Mitte federnd."},
+    {"t": "Mit Tomate ({Q tomato}), einem Löffel Joghurt ({Q yogurt}) und Petersilie servieren."}
+   ],
+   "swap": "Spinat — Pilze oder Zwiebel. Joghurt — Hummus (für eine vegane Variante)."
+  }
+ },
+ "wb-herb-scramble": {
+  "ru": {
+   "prep": [
+    ["parsley", "мелко порежь вместе с базиликом и щепоткой розмарина"],
+    ["cherry", "разрежь пополам"]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) с молоком ({Q milk}), солью и перцем."},
+    {"t": "Растопи масло ({Q butter}) на слабом огне, влей яйца и медленно води лопаткой от краёв к центру. {FRY 3}", "fire": "low", "ok": "Крупные мягкие хлопья, яйца ещё блестят и чуть влажные.", "why": "Слабый огонь — секрет кремового скрэмбла. Сними раньше, чем кажется: дойдёт на тарелке."},
+    {"t": "Вмешай травы в самом конце, сняв с огня.", "why": "Травы от жара темнеют и теряют аромат."},
+    {"t": "{TOAST}"},
+    {"t": "Подавай на тосте ({Q bread}) с черри ({Q cherry})."}
+   ],
+   "swap": "Травы — зелёным луком и укропом. Молоко — ложкой сметаны."
+  },
+  "en": {
+   "prep": [
+    ["parsley", "chop finely with the basil and a pinch of rosemary"],
+    ["cherry", "halve"]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with the milk ({Q milk}), salt and pepper."},
+    {"t": "Melt the butter ({Q butter}) over low heat, pour in the eggs and slowly push them from the edges to the centre with a spatula. {FRY 3}", "fire": "low", "ok": "Large soft curds; the eggs still glisten and are slightly wet.", "why": "Low heat is the secret to creamy scrambled eggs. Take them off earlier than you think — they finish on the plate."},
+    {"t": "Stir in the herbs right at the end, off the heat.", "why": "Heat darkens herbs and dulls their aroma."},
+    {"t": "{TOAST}"},
+    {"t": "Serve on the toast ({Q bread}) with the cherry tomatoes ({Q cherry})."}
+   ],
+   "swap": "Herbs — spring onion and dill. Milk — a spoonful of sour cream."
+  },
+  "de": {
+   "prep": [
+    ["parsley", "zusammen mit Basilikum und einer Prise Rosmarin fein hacken"],
+    ["cherry", "halbieren"]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) mit Milch ({Q milk}), Salz und Pfeffer verquirlen."},
+    {"t": "Die Butter ({Q butter}) bei schwacher Hitze schmelzen, die Eier hineingießen und langsam mit dem Spatel vom Rand zur Mitte schieben. {FRY 3}", "fire": "low", "ok": "Große weiche Flocken, die Eier glänzen noch und sind leicht feucht.", "why": "Schwache Hitze ist das Geheimnis von cremigem Rührei. Früher herunternehmen, als man denkt — es gart auf dem Teller nach."},
+    {"t": "Die Kräuter ganz zum Schluss neben dem Herd unterrühren.", "why": "Hitze macht Kräuter dunkel und nimmt ihr Aroma."},
+    {"t": "{TOAST}"},
+    {"t": "Auf dem Toast ({Q bread}) mit Kirschtomaten ({Q cherry}) servieren."}
+   ],
+   "swap": "Kräuter — Frühlingszwiebeln und Dill. Milch — ein Löffel saure Sahne."
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "tuna-toast": {
+  "ru": {
+   "prep": [
+    ["tuna", "слей жидкость"],
+    ["cucumber", "нарежь тонкими кружками"]
+   ],
+   "steps": [
+    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "sub": ["Остуди в холодной воде, очисти и мелко порежь."], "ok": "Желток плотный, без серого ободка."},
+    {"t": "Смешай тунец ({Q tuna}) с йогуртом ({Q yogurt}), яйцом, солью и перцем, разминая вилкой.", "ok": "Паста густая и намазывается."},
+    {"t": "Выложи на хлеб ({Q bread}), сверху огурец ({Q cucumber})."}
+   ],
+   "swap": "Йогурт — лёгким майонезом. Хлеб — хлебцем. Добавь горчицу или каперсы."
+  },
+  "en": {
+   "prep": [
+    ["tuna", "drain"],
+    ["cucumber", "slice thinly"]
+   ],
+   "steps": [
+    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "sub": ["Cool in cold water, peel and chop finely."], "ok": "Firm yolk with no grey ring."},
+    {"t": "Mash the tuna ({Q tuna}) with the yogurt ({Q yogurt}), egg, salt and pepper using a fork.", "ok": "The spread is thick and spreadable."},
+    {"t": "Pile onto the bread ({Q bread}) and top with the cucumber ({Q cucumber})."}
+   ],
+   "swap": "Yogurt — light mayonnaise. Bread — crispbread. Add mustard or capers."
+  },
+  "de": {
+   "prep": [
+    ["tuna", "abtropfen lassen"],
+    ["cucumber", "in dünne Scheiben schneiden"]
+   ],
+   "steps": [
+    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "sub": ["In kaltem Wasser abkühlen, schälen und fein hacken."], "ok": "Festes Eigelb ohne grauen Rand."},
+    {"t": "Thunfisch ({Q tuna}) mit Joghurt ({Q yogurt}), Ei, Salz und Pfeffer mit der Gabel zerdrücken.", "ok": "Die Creme ist dick und streichfähig."},
+    {"t": "Aufs Brot ({Q bread}) geben und die Gurke ({Q cucumber}) darauflegen."}
+   ],
+   "swap": "Joghurt — leichte Mayonnaise. Brot — Knäckebrot. Senf oder Kapern dazu."
+  }
+ },
+ "oat-cookies": {
+  "ru": {
+   "prep": [
+    ["banana", "бери очень спелый — с тёмными пятнами"],
+    ["", "Застели противень пергаментом и включи духовку."]
+   ],
+   "steps": [
+    {"t": "Разомни банан ({Q banana}) вилкой в пюре, вмешай хлопья ({Q oats}), щепотку корицы и ягоды ({Q berries}).", "ok": "Масса липкая и держит форму.", "why": "Банан — единственный «клей» и сахар, поэтому он должен быть спелым."},
+    {"t": "Выкладывай ложкой небольшие кучки и приплюсни мокрой ложкой до толщины 1 см."},
+    {"t": "{BAKE 180 15}", "ok": "Края золотистые, низ подрумянился."},
+    {"t": "Остуди на противне 10 минут.", "why": "Горячее печенье мягкое и ломается, остывшее становится плотнее."}
+   ],
+   "swap": "Ягоды — изюмом, орехами или кусочками шоколада. Корица — ванилью."
+  },
+  "en": {
+   "prep": [
+    ["banana", "use a very ripe one — with dark spots"],
+    ["", "Line a tray with baking paper and preheat the oven."]
+   ],
+   "steps": [
+    {"t": "Mash the banana ({Q banana}) with a fork, then stir in the oats ({Q oats}), a pinch of cinnamon and the berries ({Q berries}).", "ok": "The mixture is sticky and holds its shape.", "why": "Banana is the only glue and sugar here, so it must be ripe."},
+    {"t": "Spoon small mounds onto the tray and flatten to 1 cm with a wet spoon."},
+    {"t": "{BAKE 180 15}", "ok": "The edges are golden and the bottoms browned."},
+    {"t": "Cool on the tray for 10 minutes.", "why": "Hot, they’re soft and break; cooled, they firm up."}
+   ],
+   "swap": "Berries — raisins, nuts or chocolate chips. Cinnamon — vanilla."
+  },
+  "de": {
+   "prep": [
+    ["banana", "eine sehr reife nehmen — mit dunklen Flecken"],
+    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+   ],
+   "steps": [
+    {"t": "Die Banane ({Q banana}) mit der Gabel zerdrücken, Haferflocken ({Q oats}), eine Prise Zimt und Beeren ({Q berries}) unterrühren.", "ok": "Die Masse ist klebrig und hält die Form.", "why": "Die Banane ist der einzige Kleber und Zucker — deshalb muss sie reif sein."},
+    {"t": "Mit einem Löffel kleine Häufchen aufs Blech setzen und mit einem nassen Löffel auf 1 cm flach drücken."},
+    {"t": "{BAKE 180 15}", "ok": "Die Ränder sind goldbraun, die Unterseite gebräunt."},
+    {"t": "10 Minuten auf dem Blech abkühlen lassen.", "why": "Heiß sind sie weich und brechen, abgekühlt werden sie fester."}
+   ],
+   "swap": "Beeren — Rosinen, Nüsse oder Schokostückchen. Zimt — Vanille."
+  }
+ },
+ "cheese-apple": {
+  "ru": {
+   "prep": [
+    ["apple", "помой"]
+   ],
+   "steps": [
+    {"t": "Разрежь яблоко ({Q apple}) на 4 части, вырежь сердцевину и нарежь дольками.", "why": "Если готовишь с собой — сбрызни лимоном, чтобы не потемнело."},
+    {"t": "Нарежь сыр ({Q cheese}) кубиками или тонкими ломтиками. Ешь вместе — дольку яблока с кусочком сыра."}
+   ],
+   "swap": "Яблоко — грушей или виноградом. Твёрдый сыр — моцареллой или брынзой."
+  },
+  "en": {
+   "prep": [
+    ["apple", "wash"]
+   ],
+   "steps": [
+    {"t": "Quarter the apple ({Q apple}), cut out the core and slice into wedges.", "why": "If taking it with you, sprinkle with lemon so it doesn’t brown."},
+    {"t": "Cut the cheese ({Q cheese}) into cubes or thin slices. Eat together — a wedge of apple with a piece of cheese."}
+   ],
+   "swap": "Apple — pear or grapes. Hard cheese — mozzarella or feta."
+  },
+  "de": {
+   "prep": [
+    ["apple", "waschen"]
+   ],
+   "steps": [
+    {"t": "Den Apfel ({Q apple}) vierteln, das Kerngehäuse entfernen und in Spalten schneiden.", "why": "Zum Mitnehmen mit Zitrone beträufeln, damit er nicht braun wird."},
+    {"t": "Den Käse ({Q cheese}) würfeln oder in dünne Scheiben schneiden. Zusammen essen — eine Apfelspalte mit einem Stück Käse."}
+   ],
+   "swap": "Apfel — Birne oder Trauben. Hartkäse — Mozzarella oder Feta."
+  }
+ },
+ "kefir-shake": {
+  "ru": {
+   "prep": [
+    ["berries", "замороженные можно не размораживать — напиток будет холоднее и гуще"]
+   ],
+   "steps": [
+    {"t": "Влей кефир ({Q kefir}) в чашу, добавь ягоды ({Q berries}) и мёд ({Q honey}). {BLEND}", "ok": "Однородный, розовый, без кусочков ягод."},
+    {"t": "Перелей в стакан и пей сразу.", "why": "Постояв, коктейль расслаивается — если что, перемешай ложкой."}
+   ],
+   "swap": "Кефир — йогуртом с водой. Добавь горсть хлопьев — будет сытнее."
+  },
+  "en": {
+   "prep": [
+    ["berries", "frozen berries needn’t be thawed — the drink will be colder and thicker"]
+   ],
+   "steps": [
+    {"t": "Pour the kefir ({Q kefir}) into the jug and add the berries ({Q berries}) and honey ({Q honey}). {BLEND}", "ok": "Smooth and pink with no bits of berry."},
+    {"t": "Pour into a glass and drink straight away.", "why": "If it stands it separates — just stir with a spoon."}
+   ],
+   "swap": "Kefir — yogurt with water. Add a handful of oats to make it more filling."
+  },
+  "de": {
+   "prep": [
+    ["berries", "TK-Beeren müssen nicht auftauen — das Getränk wird kälter und dicker"]
+   ],
+   "steps": [
+    {"t": "Kefir ({Q kefir}) in den Becher gießen, Beeren ({Q berries}) und Honig ({Q honey}) dazugeben. {BLEND}", "ok": "Glatt und rosa, ohne Beerenstücke."},
+    {"t": "In ein Glas füllen und sofort trinken.", "why": "Wenn er steht, trennt er sich — einfach mit dem Löffel umrühren."}
+   ],
+   "swap": "Kefir — Joghurt mit Wasser. Eine Handvoll Haferflocken macht ihn sättigender."
+  }
+ },
+ "wb-french-omelette": {
+  "ru": {
+   "prep": [
+    ["greenonion", "мелко порежь"],
+    ["cherry", "разрежь пополам"],
+    ["", "Нужна сковорода 20 см с антипригарным покрытием и силиконовая лопатка."]
+   ],
+   "steps": [
+    {"t": "Взбей яйца ({Q egg}) вилкой с солью и перцем 30 секунд — до однородности, без пены.", "why": "Белок и желток должны полностью смешаться, иначе будут белые прожилки."},
+    {"t": "Растопи масло ({Q butter}) на среднем огне, пока не перестанет пениться, влей яйца.", "fire": "mid"},
+    {"t": "Сразу помешивай лопаткой мелкими кругами и встряхивай сковороду. {FRY 2}", "fire": "mid", "ok": "Низ схватился тонким слоем, верх ещё кремовый и чуть влажный.", "why": "Французский омлет не должен подрумяниться — он бледно-жёлтый и нежный."},
+    {"t": "Сними с огня, посыпь зелёным луком, сверни омлет втрое лопаткой и переложи на тарелку швом вниз."},
+    {"t": "Подавай с черри ({Q cherry}) и ломтиком хлеба ({Q bread})."}
+   ],
+   "fix": "Омлет подрумянился и стал резиновым — огонь сильный; в следующий раз снимай раньше.",
+   "swap": "Зелёный лук — тёртым сыром или травами. Хлеб — подсушенным тостом."
+  },
+  "en": {
+   "prep": [
+    ["greenonion", "chop finely"],
+    ["cherry", "halve"],
+    ["", "You need a 20 cm non-stick pan and a silicone spatula."]
+   ],
+   "steps": [
+    {"t": "Beat the eggs ({Q egg}) with salt and pepper with a fork for 30 seconds — until even, without froth.", "why": "White and yolk must be fully mixed or you’ll get white streaks."},
+    {"t": "Melt the butter ({Q butter}) over medium heat until it stops foaming and pour in the eggs.", "fire": "mid"},
+    {"t": "Immediately stir in small circles with the spatula while shaking the pan. {FRY 2}", "fire": "mid", "ok": "The bottom has set in a thin layer and the top is still creamy and slightly wet.", "why": "A French omelette shouldn’t brown — it’s pale yellow and tender."},
+    {"t": "Take off the heat, sprinkle with spring onion, fold the omelette into thirds with the spatula and slide onto a plate seam side down."},
+    {"t": "Serve with the cherry tomatoes ({Q cherry}) and a slice of bread ({Q bread})."}
+   ],
+   "fix": "Browned and rubbery — the heat was too high; take it off earlier next time.",
+   "swap": "Spring onion — grated cheese or herbs. Bread — toast."
+  },
+  "de": {
+   "prep": [
+    ["greenonion", "fein schneiden"],
+    ["cherry", "halbieren"],
+    ["", "Eine beschichtete Pfanne mit 20 cm und einen Silikonspatel bereitlegen."]
+   ],
+   "steps": [
+    {"t": "Die Eier ({Q egg}) mit Salz und Pfeffer 30 Sekunden mit der Gabel verquirlen — gleichmäßig, ohne Schaum.", "why": "Eiweiß und Eigelb müssen ganz vermischt sein, sonst gibt es weiße Schlieren."},
+    {"t": "Die Butter ({Q butter}) bei mittlerer Hitze schmelzen, bis sie nicht mehr schäumt, und die Eier hineingießen.", "fire": "mid"},
+    {"t": "Sofort mit dem Spatel in kleinen Kreisen rühren und die Pfanne dabei rütteln. {FRY 2}", "fire": "mid", "ok": "Die Unterseite ist dünn gestockt, die Oberseite noch cremig und leicht feucht.", "why": "Ein französisches Omelett soll nicht bräunen — es ist hellgelb und zart."},
+    {"t": "Vom Herd nehmen, mit Frühlingszwiebeln bestreuen, mit dem Spatel dreifach zusammenklappen und mit der Naht nach unten auf einen Teller gleiten lassen."},
+    {"t": "Mit Kirschtomaten ({Q cherry}) und einer Scheibe Brot ({Q bread}) servieren."}
+   ],
+   "fix": "Gebräunt und gummiartig — die Hitze war zu stark; nächstes Mal früher herunternehmen.",
+   "swap": "Frühlingszwiebeln — geriebener Käse oder Kräuter. Brot — Toast."
+  }
+ },
+ "wb-denver-omelet": {
+  "ru": {
+   "prep": [
+    ["onion", "нарежь мелкими кубиками"],
+    ["bellpepper", "нарежь мелкими кубиками"],
+    ["turkeyham", "нарежь мелкими кубиками"],
+    ["cheese", "натри"],
+    ["egg", "взбей с солью и перцем"]
+   ],
+   "steps": [
+    {"t": "Разогрей масло ({Q oil}), обжарь лук и перец ({Q bellpepper}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие и чуть подрумянились."},
+    {"t": "Добавь ветчину ({Q turkeyham}) и прогрей минуту.", "why": "Ветчина отдаст аромат и чуть подрумянится."},
+    {"t": "Разровняй начинку, залей яйцами ({Q egg}) и посыпь сыром ({Q cheese}). Накрой. {FRY 4}", "fire": "low", "ok": "Верх схватился, сыр расплавился, низ золотистый."},
+    {"t": "Сложи омлет пополам лопаткой и подавай."}
+   ],
+   "swap": "Ветчина — курицей или беконом. Сыр — чеддером."
+  },
+  "en": {
+   "prep": [
+    ["onion", "dice finely"],
+    ["bellpepper", "dice finely"],
+    ["turkeyham", "dice finely"],
+    ["cheese", "grate"],
+    ["egg", "beat with salt and pepper"]
+   ],
+   "steps": [
+    {"t": "Heat the oil ({Q oil}) and fry the onion and pepper ({Q bellpepper}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft and lightly browned."},
+    {"t": "Add the ham ({Q turkeyham}) and heat for a minute.", "why": "The ham releases its flavour and browns a little."},
+    {"t": "Spread out the filling, pour over the eggs ({Q egg}) and sprinkle with the cheese ({Q cheese}). Cover. {FRY 4}", "fire": "low", "ok": "The top has set, the cheese melted and the bottom is golden."},
+    {"t": "Fold the omelette in half with a spatula and serve."}
+   ],
+   "swap": "Ham — chicken or bacon. Cheese — cheddar."
+  },
+  "de": {
+   "prep": [
+    ["onion", "fein würfeln"],
+    ["bellpepper", "fein würfeln"],
+    ["turkeyham", "fein würfeln"],
+    ["cheese", "reiben"],
+    ["egg", "mit Salz und Pfeffer verquirlen"]
+   ],
+   "steps": [
+    {"t": "Das Öl ({Q oil}) erhitzen und Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich und leicht gebräunt."},
+    {"t": "Den Schinken ({Q turkeyham}) dazugeben und eine Minute erhitzen.", "why": "Der Schinken gibt Aroma ab und bräunt etwas."},
+    {"t": "Die Füllung verteilen, mit den Eiern ({Q egg}) übergießen und mit Käse ({Q cheese}) bestreuen. Zudecken. {FRY 4}", "fire": "low", "ok": "Die Oberfläche ist gestockt, der Käse geschmolzen, die Unterseite goldbraun."},
+    {"t": "Das Omelett mit dem Pfannenwender zur Hälfte zusammenklappen und servieren."}
+   ],
+   "swap": "Schinken — Hähnchen oder Speck. Käse — Cheddar."
+  }
+ }
+}
