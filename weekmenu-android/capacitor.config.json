@@ -1,0 +1,11 @@
+{
+  "appId": "ru.weekmenu.app",
+  "appName": "Меню на неделю",
+  "webDir": "www",
+  "backgroundColor": "#FFF0C4",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

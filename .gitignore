@@ -1,0 +1,32 @@
+# Всё, что лежит в корне, кроме проектов: сборки, архивы, картинки, рабочие папки
+/*
+!/.gitignore
+!/README.md
+!/weekmenu/
+!/weekmenu-android/
+!/weekmenu-ios-native/
+!/Открыть на ПК.bat
+
+# Android: зависимости, сборка, локальные пути
+weekmenu-android/node_modules/
+weekmenu-android/www/
+weekmenu-android/build.log
+weekmenu-android/android/local.properties
+weekmenu-android/android/.gradle/
+weekmenu-android/android/build/
+weekmenu-android/android/app/build/
+weekmenu-android/android/capacitor-cordova-android-plugins/build/
+weekmenu-android/android/app/src/main/assets/public/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# iOS
+weekmenu-ios-native/**/xcuserdata/
+weekmenu-ios-native/build/
+.DS_Store
+
+# служебное
+__pycache__/
+weekmenu/_bundle_test.html

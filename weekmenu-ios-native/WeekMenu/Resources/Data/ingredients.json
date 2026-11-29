@@ -1,0 +1,2690 @@
+[
+ {
+  "key": "onion",
+  "name": {
+   "ru": "Лук репчатый",
+   "en": "Onion",
+   "de": "Zwiebel"
+  },
+  "kcal": 40,
+  "p": 1.1,
+  "f": 0.1,
+  "c": 9.3,
+  "cat": "veg",
+  "unitG": 100,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "redonion",
+  "name": {
+   "ru": "Лук красный",
+   "en": "Red onion",
+   "de": "Rote Zwiebel"
+  },
+  "kcal": 40,
+  "p": 1.1,
+  "f": 0.1,
+  "c": 9.3,
+  "cat": "veg",
+  "unitG": 100,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "garlic",
+  "name": {
+   "ru": "Чеснок",
+   "en": "Garlic",
+   "de": "Knoblauch"
+  },
+  "kcal": 149,
+  "p": 6.4,
+  "f": 0.5,
+  "c": 33,
+  "cat": "veg",
+  "unitG": 5,
+  "unit": "зубч.",
+  "tags": []
+ },
+ {
+  "key": "carrot",
+  "name": {
+   "ru": "Морковь",
+   "en": "Carrots",
+   "de": "Karotten"
+  },
+  "kcal": 41,
+  "p": 0.9,
+  "f": 0.2,
+  "c": 9.6,
+  "cat": "veg",
+  "unitG": 80,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "potato",
+  "name": {
+   "ru": "Картофель",
+   "en": "Potatoes",
+   "de": "Kartoffeln"
+  },
+  "kcal": 77,
+  "p": 2,
+  "f": 0.1,
+  "c": 17,
+  "cat": "veg",
+  "unitG": 150,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "sweetpotato",
+  "name": {
+   "ru": "Батат",
+   "en": "Sweet potato",
+   "de": "Süßkartoffel"
+  },
+  "kcal": 86,
+  "p": 1.6,
+  "f": 0.1,
+  "c": 20,
+  "cat": "veg",
+  "unitG": 250,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "tomato",
+  "name": {
+   "ru": "Помидоры",
+   "en": "Tomatoes",
+   "de": "Tomaten"
+  },
+  "kcal": 18,
+  "p": 0.9,
+  "f": 0.2,
+  "c": 3.9,
+  "cat": "veg",
+  "unitG": 120,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "cherry",
+  "name": {
+   "ru": "Помидоры черри",
+   "en": "Cherry tomatoes",
+   "de": "Kirschtomaten"
+  },
+  "kcal": 18,
+  "p": 0.9,
+  "f": 0.2,
+  "c": 3.9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "cucumber",
+  "name": {
+   "ru": "Огурцы",
+   "en": "Cucumbers",
+   "de": "Gurken"
+  },
+  "kcal": 15,
+  "p": 0.7,
+  "f": 0.1,
+  "c": 3.6,
+  "cat": "veg",
+  "unitG": 120,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "bellpepper",
+  "name": {
+   "ru": "Перец болгарский",
+   "en": "Bell pepper",
+   "de": "Paprika (Gemüse)"
+  },
+  "kcal": 26,
+  "p": 1,
+  "f": 0.3,
+  "c": 6,
+  "cat": "veg",
+  "unitG": 150,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "zucchini",
+  "name": {
+   "ru": "Кабачок",
+   "en": "Zucchini",
+   "de": "Zucchini"
+  },
+  "kcal": 17,
+  "p": 1.2,
+  "f": 0.3,
+  "c": 3.1,
+  "cat": "veg",
+  "unitG": 250,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "eggplant",
+  "name": {
+   "ru": "Баклажан",
+   "en": "Eggplant",
+   "de": "Aubergine"
+  },
+  "kcal": 25,
+  "p": 1,
+  "f": 0.2,
+  "c": 6,
+  "cat": "veg",
+  "unitG": 300,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "broccoli",
+  "name": {
+   "ru": "Брокколи",
+   "en": "Broccoli",
+   "de": "Brokkoli"
+  },
+  "kcal": 34,
+  "p": 2.8,
+  "f": 0.4,
+  "c": 7,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "cauliflower",
+  "name": {
+   "ru": "Цветная капуста",
+   "en": "Cauliflower",
+   "de": "Blumenkohl"
+  },
+  "kcal": 25,
+  "p": 1.9,
+  "f": 0.3,
+  "c": 5,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "cabbage",
+  "name": {
+   "ru": "Капуста белокочанная",
+   "en": "White cabbage",
+   "de": "Weißkohl"
+  },
+  "kcal": 25,
+  "p": 1.3,
+  "f": 0.1,
+  "c": 5.8,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "spinach",
+  "name": {
+   "ru": "Шпинат",
+   "en": "Spinach",
+   "de": "Spinat"
+  },
+  "kcal": 23,
+  "p": 2.9,
+  "f": 0.4,
+  "c": 3.6,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "lettuce",
+  "name": {
+   "ru": "Салат листовой",
+   "en": "Lettuce",
+   "de": "Blattsalat"
+  },
+  "kcal": 15,
+  "p": 1.4,
+  "f": 0.2,
+  "c": 2.9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "arugula",
+  "name": {
+   "ru": "Руккола",
+   "en": "Arugula",
+   "de": "Rucola"
+  },
+  "kcal": 25,
+  "p": 2.6,
+  "f": 0.7,
+  "c": 3.7,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "greenbeans",
+  "name": {
+   "ru": "Стручковая фасоль (замор.)",
+   "en": "Green beans (frozen)",
+   "de": "Grüne Bohnen (TK)"
+  },
+  "kcal": 31,
+  "p": 1.8,
+  "f": 0.2,
+  "c": 7,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "peas",
+  "name": {
+   "ru": "Зелёный горошек (замор.)",
+   "en": "Green peas (frozen)",
+   "de": "Erbsen (TK)"
+  },
+  "kcal": 81,
+  "p": 5.4,
+  "f": 0.4,
+  "c": 14,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "corn",
+  "name": {
+   "ru": "Кукуруза консервированная",
+   "en": "Canned sweetcorn",
+   "de": "Mais (Dose)"
+  },
+  "kcal": 80,
+  "p": 2.5,
+  "f": 1.2,
+  "c": 15,
+  "cat": "veg",
+  "unitG": 200,
+  "unit": "банк.",
+  "tags": []
+ },
+ {
+  "key": "mushrooms",
+  "name": {
+   "ru": "Шампиньоны",
+   "en": "Mushrooms",
+   "de": "Champignons"
+  },
+  "kcal": 22,
+  "p": 3.1,
+  "f": 0.3,
+  "c": 3.3,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "mushroom"
+  ]
+ },
+ {
+  "key": "beet",
+  "name": {
+   "ru": "Свёкла",
+   "en": "Beetroot",
+   "de": "Rote Bete"
+  },
+  "kcal": 43,
+  "p": 1.6,
+  "f": 0.2,
+  "c": 9.6,
+  "cat": "veg",
+  "unitG": 200,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "pumpkin",
+  "name": {
+   "ru": "Тыква",
+   "en": "Pumpkin",
+   "de": "Kürbis"
+  },
+  "kcal": 26,
+  "p": 1,
+  "f": 0.1,
+  "c": 6.5,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "avocado",
+  "name": {
+   "ru": "Авокадо",
+   "en": "Avocado",
+   "de": "Avocado"
+  },
+  "kcal": 160,
+  "p": 2,
+  "f": 15,
+  "c": 9,
+  "cat": "veg",
+  "unitG": 140,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "greenonion",
+  "name": {
+   "ru": "Зелёный лук",
+   "en": "Spring onions",
+   "de": "Frühlingszwiebeln"
+  },
+  "kcal": 32,
+  "p": 1.8,
+  "f": 0.2,
+  "c": 7,
+  "cat": "veg",
+  "unitG": 30,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "dill",
+  "name": {
+   "ru": "Укроп",
+   "en": "Dill",
+   "de": "Dill"
+  },
+  "kcal": 43,
+  "p": 3.5,
+  "f": 1.1,
+  "c": 7,
+  "cat": "veg",
+  "unitG": 30,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "parsley",
+  "name": {
+   "ru": "Петрушка",
+   "en": "Parsley",
+   "de": "Petersilie"
+  },
+  "kcal": 36,
+  "p": 3,
+  "f": 0.8,
+  "c": 6,
+  "cat": "veg",
+  "unitG": 30,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "cilantro",
+  "name": {
+   "ru": "Кинза",
+   "en": "Coriander leaves",
+   "de": "Koriandergrün"
+  },
+  "kcal": 23,
+  "p": 2.1,
+  "f": 0.5,
+  "c": 3.7,
+  "cat": "veg",
+  "unitG": 30,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "basil",
+  "name": {
+   "ru": "Базилик",
+   "en": "Basil",
+   "de": "Basilikum"
+  },
+  "kcal": 23,
+  "p": 3.2,
+  "f": 0.6,
+  "c": 2.7,
+  "cat": "veg",
+  "unitG": 20,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "ginger",
+  "name": {
+   "ru": "Имбирь",
+   "en": "Ginger",
+   "de": "Ingwer"
+  },
+  "kcal": 80,
+  "p": 1.8,
+  "f": 0.8,
+  "c": 18,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "chili",
+  "name": {
+   "ru": "Перец чили",
+   "en": "Chili pepper",
+   "de": "Chilischote"
+  },
+  "kcal": 40,
+  "p": 1.9,
+  "f": 0.4,
+  "c": 9,
+  "cat": "veg",
+  "unitG": 15,
+  "unit": "шт",
+  "tags": [
+   "spicy"
+  ]
+ },
+ {
+  "key": "lemon",
+  "name": {
+   "ru": "Лимон",
+   "en": "Lemon",
+   "de": "Zitrone"
+  },
+  "kcal": 29,
+  "p": 1.1,
+  "f": 0.3,
+  "c": 9,
+  "cat": "fruit",
+  "unitG": 100,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "leek",
+  "name": {
+   "ru": "Лук-порей",
+   "en": "Leek",
+   "de": "Lauch"
+  },
+  "kcal": 61,
+  "p": 1.5,
+  "f": 0.3,
+  "c": 14,
+  "cat": "veg",
+  "unitG": 200,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "celery",
+  "name": {
+   "ru": "Сельдерей черешковый",
+   "en": "Celery",
+   "de": "Staudensellerie"
+  },
+  "kcal": 16,
+  "p": 0.7,
+  "f": 0.2,
+  "c": 3,
+  "cat": "veg",
+  "unitG": 40,
+  "unit": "стеб.",
+  "tags": []
+ },
+ {
+  "key": "radish",
+  "name": {
+   "ru": "Редис",
+   "en": "Radishes",
+   "de": "Radieschen"
+  },
+  "kcal": 16,
+  "p": 0.7,
+  "f": 0.1,
+  "c": 3.4,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "asparagus",
+  "name": {
+   "ru": "Спаржа зелёная",
+   "en": "Green asparagus",
+   "de": "Grüner Spargel"
+  },
+  "kcal": 20,
+  "p": 2.2,
+  "f": 0.1,
+  "c": 3.9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "kale",
+  "name": {
+   "ru": "Капуста кейл",
+   "en": "Kale",
+   "de": "Grünkohl"
+  },
+  "kcal": 49,
+  "p": 4.3,
+  "f": 0.9,
+  "c": 9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "brussels",
+  "name": {
+   "ru": "Брюссельская капуста",
+   "en": "Brussels sprouts",
+   "de": "Rosenkohl"
+  },
+  "kcal": 43,
+  "p": 3.4,
+  "f": 0.3,
+  "c": 9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "pickles",
+  "name": {
+   "ru": "Огурцы солёные",
+   "en": "Pickled cucumbers",
+   "de": "Salzgurken"
+  },
+  "kcal": 11,
+  "p": 0.5,
+  "f": 0.3,
+  "c": 1.7,
+  "cat": "veg",
+  "unitG": 60,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "sauerkraut",
+  "name": {
+   "ru": "Квашеная капуста",
+   "en": "Sauerkraut",
+   "de": "Sauerkraut"
+  },
+  "kcal": 19,
+  "p": 0.9,
+  "f": 0.1,
+  "c": 4.3,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "mint",
+  "name": {
+   "ru": "Мята свежая",
+   "en": "Fresh mint",
+   "de": "Frische Minze"
+  },
+  "kcal": 44,
+  "p": 3.3,
+  "f": 0.7,
+  "c": 8,
+  "cat": "veg",
+  "unitG": 20,
+  "unit": "пуч.",
+  "tags": []
+ },
+ {
+  "key": "lime",
+  "name": {
+   "ru": "Лайм",
+   "en": "Lime",
+   "de": "Limette"
+  },
+  "kcal": 30,
+  "p": 0.7,
+  "f": 0.2,
+  "c": 10,
+  "cat": "fruit",
+  "unitG": 70,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "frozenmix",
+  "name": {
+   "ru": "Овощная смесь (замор.)",
+   "en": "Frozen mixed vegetables",
+   "de": "Gemüsemischung (TK)"
+  },
+  "kcal": 50,
+  "p": 2.5,
+  "f": 0.3,
+  "c": 9,
+  "cat": "veg",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "banana",
+  "name": {
+   "ru": "Бананы",
+   "en": "Bananas",
+   "de": "Bananen"
+  },
+  "kcal": 89,
+  "p": 1.1,
+  "f": 0.3,
+  "c": 23,
+  "cat": "fruit",
+  "unitG": 120,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "apple",
+  "name": {
+   "ru": "Яблоки",
+   "en": "Apples",
+   "de": "Äpfel"
+  },
+  "kcal": 52,
+  "p": 0.3,
+  "f": 0.2,
+  "c": 14,
+  "cat": "fruit",
+  "unitG": 180,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "berries",
+  "name": {
+   "ru": "Ягоды (замор. или свежие)",
+   "en": "Berries (frozen or fresh)",
+   "de": "Beeren (TK oder frisch)"
+  },
+  "kcal": 50,
+  "p": 0.8,
+  "f": 0.3,
+  "c": 11,
+  "cat": "fruit",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "orange",
+  "name": {
+   "ru": "Апельсины",
+   "en": "Oranges",
+   "de": "Orangen"
+  },
+  "kcal": 47,
+  "p": 0.9,
+  "f": 0.1,
+  "c": 12,
+  "cat": "fruit",
+  "unitG": 200,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "pear",
+  "name": {
+   "ru": "Груши",
+   "en": "Pears",
+   "de": "Birnen"
+  },
+  "kcal": 57,
+  "p": 0.4,
+  "f": 0.1,
+  "c": 15,
+  "cat": "fruit",
+  "unitG": 170,
+  "unit": "шт",
+  "tags": []
+ },
+ {
+  "key": "raisins",
+  "name": {
+   "ru": "Изюм",
+   "en": "Raisins",
+   "de": "Rosinen"
+  },
+  "kcal": 299,
+  "p": 3,
+  "f": 0.5,
+  "c": 79,
+  "cat": "fruit",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "pineapple",
+  "name": {
+   "ru": "Ананас консервированный (в соку)",
+   "en": "Canned pineapple (in juice)",
+   "de": "Ananas (Dose, im Saft)"
+  },
+  "kcal": 60,
+  "p": 0.4,
+  "f": 0.1,
+  "c": 15,
+  "cat": "fruit",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "chicken",
+  "name": {
+   "ru": "Куриное филе",
+   "en": "Chicken breast",
+   "de": "Hähnchenbrustfilet"
+  },
+  "kcal": 110,
+  "p": 23,
+  "f": 1.5,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "chickenthigh",
+  "name": {
+   "ru": "Куриное бедро без кожи и кости",
+   "en": "Boneless skinless chicken thighs",
+   "de": "Hähnchenschenkel ohne Haut und Knochen"
+  },
+  "kcal": 125,
+  "p": 19.5,
+  "f": 5,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "chickenmince",
+  "name": {
+   "ru": "Куриный фарш",
+   "en": "Minced chicken",
+   "de": "Hähnchenhackfleisch"
+  },
+  "kcal": 143,
+  "p": 17.4,
+  "f": 8,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "turkey",
+  "name": {
+   "ru": "Филе индейки",
+   "en": "Turkey breast",
+   "de": "Putenbrustfilet"
+  },
+  "kcal": 115,
+  "p": 24,
+  "f": 1.5,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "turkeymince",
+  "name": {
+   "ru": "Фарш из индейки",
+   "en": "Minced turkey",
+   "de": "Putenhackfleisch"
+  },
+  "kcal": 150,
+  "p": 19,
+  "f": 8,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "turkeyham",
+  "name": {
+   "ru": "Ветчина из индейки",
+   "en": "Turkey ham",
+   "de": "Putenschinken"
+  },
+  "kcal": 110,
+  "p": 19,
+  "f": 3,
+  "c": 1.5,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "poultry"
+  ]
+ },
+ {
+  "key": "beef",
+  "name": {
+   "ru": "Говядина (постная)",
+   "en": "Lean beef",
+   "de": "Rindfleisch (mager)"
+  },
+  "kcal": 150,
+  "p": 21,
+  "f": 7,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "beef"
+  ]
+ },
+ {
+  "key": "beefmince",
+  "name": {
+   "ru": "Говяжий фарш",
+   "en": "Minced beef",
+   "de": "Rinderhackfleisch"
+  },
+  "kcal": 176,
+  "p": 20,
+  "f": 10,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "beef"
+  ]
+ },
+ {
+  "key": "pork",
+  "name": {
+   "ru": "Свиная вырезка",
+   "en": "Pork tenderloin",
+   "de": "Schweinefilet"
+  },
+  "kcal": 143,
+  "p": 21,
+  "f": 6,
+  "c": 0,
+  "cat": "meat",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "meat",
+   "pork"
+  ]
+ },
+ {
+  "key": "salmon",
+  "name": {
+   "ru": "Лосось (филе)",
+   "en": "Salmon fillet",
+   "de": "Lachsfilet"
+  },
+  "kcal": 208,
+  "p": 20,
+  "f": 13,
+  "c": 0,
+  "cat": "fish",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "key": "smokedsalmon",
+  "name": {
+   "ru": "Слабосолёный лосось",
+   "en": "Lightly salted salmon",
+   "de": "Graved Lachs / Räucherlachs"
+  },
+  "kcal": 140,
+  "p": 20,
+  "f": 6.5,
+  "c": 0,
+  "cat": "fish",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "key": "whitefish",
+  "name": {
+   "ru": "Белая рыба (треска, минтай)",
+   "en": "White fish (cod, pollock)",
+   "de": "Weißfisch (Kabeljau, Seelachs)"
+  },
+  "kcal": 82,
+  "p": 18,
+  "f": 0.7,
+  "c": 0,
+  "cat": "fish",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "key": "tuna",
+  "name": {
+   "ru": "Тунец в собственном соку",
+   "en": "Tuna in water",
+   "de": "Thunfisch im eigenen Saft"
+  },
+  "kcal": 105,
+  "p": 24,
+  "f": 1,
+  "c": 0,
+  "cat": "fish",
+  "unitG": 120,
+  "unit": "банк.",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "key": "shrimp",
+  "name": {
+   "ru": "Креветки очищенные",
+   "en": "Peeled shrimp",
+   "de": "Garnelen, geschält"
+  },
+  "kcal": 85,
+  "p": 20,
+  "f": 0.5,
+  "c": 0,
+  "cat": "fish",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "seafood"
+  ]
+ },
+ {
+  "key": "egg",
+  "name": {
+   "ru": "Яйца",
+   "en": "Eggs",
+   "de": "Eier"
+  },
+  "kcal": 143,
+  "p": 12.6,
+  "f": 9.5,
+  "c": 0.7,
+  "cat": "dairy",
+  "unitG": 55,
+  "unit": "шт",
+  "tags": [
+   "egg"
+  ]
+ },
+ {
+  "key": "milk",
+  "name": {
+   "ru": "Молоко 1,5%",
+   "en": "Milk 1.5%",
+   "de": "Milch 1,5 %"
+  },
+  "kcal": 44,
+  "p": 3,
+  "f": 1.5,
+  "c": 4.8,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "kefir",
+  "name": {
+   "ru": "Кефир 1%",
+   "en": "Kefir 1%",
+   "de": "Kefir 1 %"
+  },
+  "kcal": 40,
+  "p": 3,
+  "f": 1,
+  "c": 4,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "yogurt",
+  "name": {
+   "ru": "Греческий йогурт 2%",
+   "en": "Greek yogurt 2%",
+   "de": "Griechischer Joghurt 2 %"
+  },
+  "kcal": 73,
+  "p": 10,
+  "f": 2,
+  "c": 3.6,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "cottage",
+  "name": {
+   "ru": "Творог 5%",
+   "en": "Cottage cheese 5%",
+   "de": "Körniger Frischkäse / Quark"
+  },
+  "kcal": 121,
+  "p": 17,
+  "f": 5,
+  "c": 1.8,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy",
+   "cottage"
+  ]
+ },
+ {
+  "key": "cheese",
+  "name": {
+   "ru": "Сыр полутвёрдый",
+   "en": "Semi-hard cheese",
+   "de": "Schnittkäse"
+  },
+  "kcal": 350,
+  "p": 25,
+  "f": 27,
+  "c": 1,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "mozzarella",
+  "name": {
+   "ru": "Моцарелла",
+   "en": "Mozzarella",
+   "de": "Mozzarella"
+  },
+  "kcal": 250,
+  "p": 22,
+  "f": 17,
+  "c": 2,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "feta",
+  "name": {
+   "ru": "Фета",
+   "en": "Feta",
+   "de": "Feta"
+  },
+  "kcal": 264,
+  "p": 14,
+  "f": 21,
+  "c": 4,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "parmesan",
+  "name": {
+   "ru": "Пармезан",
+   "en": "Parmesan",
+   "de": "Parmesan"
+  },
+  "kcal": 392,
+  "p": 36,
+  "f": 26,
+  "c": 3,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "curdcheese",
+  "name": {
+   "ru": "Творожный сыр",
+   "en": "Cream cheese",
+   "de": "Frischkäse"
+  },
+  "kcal": 230,
+  "p": 7,
+  "f": 21,
+  "c": 4,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "sourcream",
+  "name": {
+   "ru": "Сметана 15%",
+   "en": "Sour cream 15%",
+   "de": "Saure Sahne / Schmand"
+  },
+  "kcal": 160,
+  "p": 2.6,
+  "f": 15,
+  "c": 3,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "cream",
+  "name": {
+   "ru": "Сливки 10%",
+   "en": "Cream 10%",
+   "de": "Kochsahne 10 %"
+  },
+  "kcal": 118,
+  "p": 3,
+  "f": 10,
+  "c": 4,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "butter",
+  "name": {
+   "ru": "Сливочное масло",
+   "en": "Butter",
+   "de": "Butter"
+  },
+  "kcal": 717,
+  "p": 0.9,
+  "f": 81,
+  "c": 0.1,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "ricotta",
+  "name": {
+   "ru": "Рикотта",
+   "en": "Ricotta",
+   "de": "Ricotta"
+  },
+  "kcal": 150,
+  "p": 9,
+  "f": 10,
+  "c": 4,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "paneer",
+  "name": {
+   "ru": "Адыгейский сыр (панир)",
+   "en": "Paneer",
+   "de": "Paneer"
+  },
+  "kcal": 240,
+  "p": 18,
+  "f": 17,
+  "c": 2,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "dairy"
+  ]
+ },
+ {
+  "key": "rice",
+  "name": {
+   "ru": "Рис",
+   "en": "Rice",
+   "de": "Reis"
+  },
+  "kcal": 360,
+  "p": 7,
+  "f": 0.6,
+  "c": 79,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "arborio",
+  "name": {
+   "ru": "Рис для ризотто (арборио)",
+   "en": "Risotto rice (arborio)",
+   "de": "Risottoreis (Arborio)"
+  },
+  "kcal": 350,
+  "p": 7,
+  "f": 0.6,
+  "c": 78,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "buckwheat",
+  "name": {
+   "ru": "Гречка",
+   "en": "Buckwheat",
+   "de": "Buchweizen"
+  },
+  "kcal": 330,
+  "p": 12.6,
+  "f": 3.3,
+  "c": 64,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "oats",
+  "name": {
+   "ru": "Овсяные хлопья",
+   "en": "Rolled oats",
+   "de": "Haferflocken"
+  },
+  "kcal": 370,
+  "p": 13,
+  "f": 6.5,
+  "c": 62,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "bulgur",
+  "name": {
+   "ru": "Булгур",
+   "en": "Bulgur",
+   "de": "Bulgur"
+  },
+  "kcal": 342,
+  "p": 12,
+  "f": 1.3,
+  "c": 76,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "quinoa",
+  "name": {
+   "ru": "Киноа",
+   "en": "Quinoa",
+   "de": "Quinoa"
+  },
+  "kcal": 368,
+  "p": 14,
+  "f": 6,
+  "c": 64,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "couscous",
+  "name": {
+   "ru": "Кускус",
+   "en": "Couscous",
+   "de": "Couscous"
+  },
+  "kcal": 376,
+  "p": 12.8,
+  "f": 0.6,
+  "c": 77,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "millet",
+  "name": {
+   "ru": "Пшено",
+   "en": "Millet",
+   "de": "Hirse"
+  },
+  "kcal": 348,
+  "p": 11.5,
+  "f": 3.3,
+  "c": 66,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "semolina",
+  "name": {
+   "ru": "Манка",
+   "en": "Semolina",
+   "de": "Grieß"
+  },
+  "kcal": 333,
+  "p": 10.3,
+  "f": 1,
+  "c": 70,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "pasta",
+  "name": {
+   "ru": "Макароны из твёрдых сортов",
+   "en": "Durum wheat pasta",
+   "de": "Nudeln aus Hartweizen"
+  },
+  "kcal": 350,
+  "p": 12,
+  "f": 1.5,
+  "c": 71,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "lasagna",
+  "name": {
+   "ru": "Листы для лазаньи",
+   "en": "Lasagne sheets",
+   "de": "Lasagneplatten"
+  },
+  "kcal": 350,
+  "p": 12,
+  "f": 1.5,
+  "c": 71,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "spaghetti",
+  "name": {
+   "ru": "Спагетти",
+   "en": "Spaghetti",
+   "de": "Spaghetti"
+  },
+  "kcal": 350,
+  "p": 12,
+  "f": 1.5,
+  "c": 71,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "noodles",
+  "name": {
+   "ru": "Пшеничная лапша",
+   "en": "Wheat noodles",
+   "de": "Weizennudeln"
+  },
+  "kcal": 350,
+  "p": 12,
+  "f": 1.5,
+  "c": 72,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "ricenoodles",
+  "name": {
+   "ru": "Рисовая лапша",
+   "en": "Rice noodles",
+   "de": "Reisnudeln"
+  },
+  "kcal": 360,
+  "p": 6,
+  "f": 0.6,
+  "c": 80,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "bread",
+  "name": {
+   "ru": "Цельнозерновой хлеб",
+   "en": "Wholegrain bread",
+   "de": "Vollkornbrot"
+  },
+  "kcal": 247,
+  "p": 13,
+  "f": 3.4,
+  "c": 41,
+  "cat": "grain",
+  "unitG": 35,
+  "unit": "ломт.",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "baguette",
+  "name": {
+   "ru": "Багет или чиабатта",
+   "en": "Baguette or ciabatta",
+   "de": "Baguette oder Ciabatta"
+  },
+  "kcal": 262,
+  "p": 9,
+  "f": 3,
+  "c": 50,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "ryebread",
+  "name": {
+   "ru": "Ржаной хлеб",
+   "en": "Rye bread",
+   "de": "Roggenbrot"
+  },
+  "kcal": 210,
+  "p": 6.5,
+  "f": 1.2,
+  "c": 40,
+  "cat": "grain",
+  "unitG": 30,
+  "unit": "ломт.",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "tortilla",
+  "name": {
+   "ru": "Тортилья пшеничная",
+   "en": "Wheat tortillas",
+   "de": "Weizentortillas"
+  },
+  "kcal": 300,
+  "p": 8,
+  "f": 7,
+  "c": 50,
+  "cat": "grain",
+  "unitG": 60,
+  "unit": "шт",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "bun",
+  "name": {
+   "ru": "Булочка для бургера",
+   "en": "Burger buns",
+   "de": "Burgerbrötchen"
+  },
+  "kcal": 270,
+  "p": 9,
+  "f": 4,
+  "c": 50,
+  "cat": "grain",
+  "unitG": 70,
+  "unit": "шт",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "flour",
+  "name": {
+   "ru": "Мука пшеничная",
+   "en": "Wheat flour",
+   "de": "Weizenmehl"
+  },
+  "kcal": 364,
+  "p": 10,
+  "f": 1,
+  "c": 76,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "barley",
+  "name": {
+   "ru": "Перловка",
+   "en": "Pearl barley",
+   "de": "Perlgraupen"
+  },
+  "kcal": 320,
+  "p": 9.3,
+  "f": 1.1,
+  "c": 73,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "cornmeal",
+  "name": {
+   "ru": "Кукурузная крупа (полента)",
+   "en": "Cornmeal (polenta)",
+   "de": "Polenta (Maisgrieß)"
+  },
+  "kcal": 360,
+  "p": 8,
+  "f": 1.5,
+  "c": 77,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "pita",
+  "name": {
+   "ru": "Пита",
+   "en": "Pita bread",
+   "de": "Pitabrot"
+  },
+  "kcal": 275,
+  "p": 9,
+  "f": 1.2,
+  "c": 56,
+  "cat": "grain",
+  "unitG": 60,
+  "unit": "шт",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "crispbread",
+  "name": {
+   "ru": "Хлебцы цельнозерновые",
+   "en": "Wholegrain crispbread",
+   "de": "Vollkorn-Knäckebrot"
+  },
+  "kcal": 330,
+  "p": 11,
+  "f": 2.5,
+  "c": 65,
+  "cat": "grain",
+  "unitG": 10,
+  "unit": "шт",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "breadcrumbs",
+  "name": {
+   "ru": "Панировочные сухари",
+   "en": "Breadcrumbs",
+   "de": "Paniermehl"
+  },
+  "kcal": 395,
+  "p": 13,
+  "f": 5,
+  "c": 72,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "ricepaper",
+  "name": {
+   "ru": "Рисовая бумага",
+   "en": "Rice paper",
+   "de": "Reispapier"
+  },
+  "kcal": 330,
+  "p": 6,
+  "f": 0.5,
+  "c": 80,
+  "cat": "grain",
+  "unitG": 8,
+  "unit": "лист",
+  "tags": []
+ },
+ {
+  "key": "popcorn",
+  "name": {
+   "ru": "Кукуруза для попкорна",
+   "en": "Popcorn kernels",
+   "de": "Popcornmais"
+  },
+  "kcal": 375,
+  "p": 11,
+  "f": 4,
+  "c": 74,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "starch",
+  "name": {
+   "ru": "Крахмал кукурузный",
+   "en": "Cornstarch",
+   "de": "Speisestärke"
+  },
+  "kcal": 380,
+  "p": 0.3,
+  "f": 0.1,
+  "c": 91,
+  "cat": "grain",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "lentils",
+  "name": {
+   "ru": "Чечевица красная",
+   "en": "Red lentils",
+   "de": "Rote Linsen"
+  },
+  "kcal": 358,
+  "p": 24,
+  "f": 2,
+  "c": 60,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "chickpeas",
+  "name": {
+   "ru": "Нут консервированный",
+   "en": "Canned chickpeas",
+   "de": "Kichererbsen (Dose)"
+  },
+  "kcal": 139,
+  "p": 7,
+  "f": 2.6,
+  "c": 22,
+  "cat": "legume",
+  "unitG": 240,
+  "unit": "банк.",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "beans",
+  "name": {
+   "ru": "Фасоль красная консерв.",
+   "en": "Canned red beans",
+   "de": "Kidneybohnen (Dose)"
+  },
+  "kcal": 110,
+  "p": 7,
+  "f": 0.5,
+  "c": 20,
+  "cat": "legume",
+  "unitG": 240,
+  "unit": "банк.",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "tofu",
+  "name": {
+   "ru": "Тофу",
+   "en": "Tofu",
+   "de": "Tofu"
+  },
+  "kcal": 144,
+  "p": 15.5,
+  "f": 8.5,
+  "c": 2.8,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "peanutbutter",
+  "name": {
+   "ru": "Арахисовая паста",
+   "en": "Peanut butter",
+   "de": "Erdnussbutter"
+  },
+  "kcal": 588,
+  "p": 25,
+  "f": 50,
+  "c": 20,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "nuts"
+  ]
+ },
+ {
+  "key": "nuts",
+  "name": {
+   "ru": "Грецкие орехи",
+   "en": "Walnuts",
+   "de": "Walnüsse"
+  },
+  "kcal": 654,
+  "p": 15,
+  "f": 65,
+  "c": 14,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "nuts"
+  ]
+ },
+ {
+  "key": "almonds",
+  "name": {
+   "ru": "Миндаль",
+   "en": "Almonds",
+   "de": "Mandeln"
+  },
+  "kcal": 579,
+  "p": 21,
+  "f": 50,
+  "c": 22,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "nuts"
+  ]
+ },
+ {
+  "key": "sesame",
+  "name": {
+   "ru": "Кунжут",
+   "en": "Sesame seeds",
+   "de": "Sesam"
+  },
+  "kcal": 573,
+  "p": 18,
+  "f": 50,
+  "c": 23,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "seeds",
+  "name": {
+   "ru": "Тыквенные семечки",
+   "en": "Pumpkin seeds",
+   "de": "Kürbiskerne"
+  },
+  "kcal": 559,
+  "p": 30,
+  "f": 49,
+  "c": 11,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "chia",
+  "name": {
+   "ru": "Семена чиа",
+   "en": "Chia seeds",
+   "de": "Chiasamen"
+  },
+  "kcal": 486,
+  "p": 17,
+  "f": 31,
+  "c": 42,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "greenlentils",
+  "name": {
+   "ru": "Чечевица зелёная",
+   "en": "Green lentils",
+   "de": "Grüne Linsen"
+  },
+  "kcal": 300,
+  "p": 24,
+  "f": 1.5,
+  "c": 46,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "splitpeas",
+  "name": {
+   "ru": "Горох колотый",
+   "en": "Split peas",
+   "de": "Schälerbsen"
+  },
+  "kcal": 300,
+  "p": 20.5,
+  "f": 2,
+  "c": 49,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "whitebeans",
+  "name": {
+   "ru": "Фасоль белая консерв.",
+   "en": "Canned white beans",
+   "de": "Weiße Bohnen (Dose)"
+  },
+  "kcal": 100,
+  "p": 6.7,
+  "f": 0.4,
+  "c": 17,
+  "cat": "legume",
+  "unitG": 240,
+  "unit": "банк.",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "blackbeans",
+  "name": {
+   "ru": "Фасоль чёрная консерв.",
+   "en": "Canned black beans",
+   "de": "Schwarze Bohnen (Dose)"
+  },
+  "kcal": 91,
+  "p": 6,
+  "f": 0.3,
+  "c": 16,
+  "cat": "legume",
+  "unitG": 240,
+  "unit": "банк.",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "peanuts",
+  "name": {
+   "ru": "Арахис жареный",
+   "en": "Roasted peanuts",
+   "de": "Geröstete Erdnüsse"
+  },
+  "kcal": 585,
+  "p": 26,
+  "f": 49,
+  "c": 16,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "nuts"
+  ]
+ },
+ {
+  "key": "cashew",
+  "name": {
+   "ru": "Кешью",
+   "en": "Cashews",
+   "de": "Cashewkerne"
+  },
+  "kcal": 553,
+  "p": 18,
+  "f": 44,
+  "c": 30,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "nuts"
+  ]
+ },
+ {
+  "key": "tahini",
+  "name": {
+   "ru": "Тахини (кунжутная паста)",
+   "en": "Tahini (sesame paste)",
+   "de": "Tahin (Sesampaste)"
+  },
+  "kcal": 595,
+  "p": 17,
+  "f": 54,
+  "c": 21,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "miso",
+  "name": {
+   "ru": "Мисо-паста",
+   "en": "Miso paste",
+   "de": "Misopaste"
+  },
+  "kcal": 199,
+  "p": 12,
+  "f": 6,
+  "c": 26,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "chickpeaflour",
+  "name": {
+   "ru": "Нутовая мука",
+   "en": "Chickpea flour",
+   "de": "Kichererbsenmehl"
+  },
+  "kcal": 387,
+  "p": 22,
+  "f": 6.7,
+  "c": 58,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
+  "key": "tomatoescan",
+  "name": {
+   "ru": "Томаты в собственном соку",
+   "en": "Canned tomatoes",
+   "de": "Tomaten (Dose)"
+  },
+  "kcal": 21,
+  "p": 1,
+  "f": 0.2,
+  "c": 4,
+  "cat": "sauce",
+  "unitG": 400,
+  "unit": "банк.",
+  "tags": []
+ },
+ {
+  "key": "tomatopaste",
+  "name": {
+   "ru": "Томатная паста",
+   "en": "Tomato paste",
+   "de": "Tomatenmark"
+  },
+  "kcal": 82,
+  "p": 4.3,
+  "f": 0.5,
+  "c": 19,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "soy",
+  "name": {
+   "ru": "Соевый соус",
+   "en": "Soy sauce",
+   "de": "Sojasoße"
+  },
+  "kcal": 53,
+  "p": 8,
+  "f": 0.6,
+  "c": 5,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "gluten"
+  ]
+ },
+ {
+  "key": "honey",
+  "name": {
+   "ru": "Мёд",
+   "en": "Honey",
+   "de": "Honig"
+  },
+  "kcal": 304,
+  "p": 0.3,
+  "f": 0,
+  "c": 82,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "mustard",
+  "name": {
+   "ru": "Горчица",
+   "en": "Mustard",
+   "de": "Senf"
+  },
+  "kcal": 66,
+  "p": 4,
+  "f": 3.3,
+  "c": 6,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "coconutmilk",
+  "name": {
+   "ru": "Кокосовое молоко (лайт)",
+   "en": "Light coconut milk",
+   "de": "Kokosmilch (light)"
+  },
+  "kcal": 70,
+  "p": 0.7,
+  "f": 6.5,
+  "c": 2.5,
+  "cat": "sauce",
+  "unitG": 400,
+  "unit": "банк.",
+  "tags": []
+ },
+ {
+  "key": "olives",
+  "name": {
+   "ru": "Оливки",
+   "en": "Olives",
+   "de": "Oliven"
+  },
+  "kcal": 115,
+  "p": 0.8,
+  "f": 11,
+  "c": 6,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "mayo",
+  "name": {
+   "ru": "Майонез лёгкий",
+   "en": "Light mayonnaise",
+   "de": "Leichte Mayonnaise"
+  },
+  "kcal": 260,
+  "p": 0.5,
+  "f": 27,
+  "c": 4,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "egg"
+  ]
+ },
+ {
+  "key": "fishsauce",
+  "name": {
+   "ru": "Рыбный соус",
+   "en": "Fish sauce",
+   "de": "Fischsoße"
+  },
+  "kcal": 35,
+  "p": 5,
+  "f": 0,
+  "c": 3.6,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "key": "sugar",
+  "name": {
+   "ru": "Сахар",
+   "en": "Sugar",
+   "de": "Zucker"
+  },
+  "kcal": 398,
+  "p": 0,
+  "f": 0,
+  "c": 99.8,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "capers",
+  "name": {
+   "ru": "Каперсы",
+   "en": "Capers",
+   "de": "Kapern"
+  },
+  "kcal": 23,
+  "p": 2.4,
+  "f": 0.9,
+  "c": 5,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "oil",
+  "name": {
+   "ru": "Масло оливковое или растительное",
+   "en": "Olive or vegetable oil",
+   "de": "Oliven- oder Pflanzenöl"
+  },
+  "kcal": 899,
+  "p": 0,
+  "f": 99.9,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "salt",
+  "name": {
+   "ru": "Соль",
+   "en": "Salt",
+   "de": "Salz"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "pepper",
+  "name": {
+   "ru": "Перец чёрный молотый",
+   "en": "Ground black pepper",
+   "de": "Schwarzer Pfeffer, gemahlen"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "paprika",
+  "name": {
+   "ru": "Паприка",
+   "en": "Paprika (spice)",
+   "de": "Paprikapulver"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "cumin",
+  "name": {
+   "ru": "Зира",
+   "en": "Cumin",
+   "de": "Kreuzkümmel"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "curry",
+  "name": {
+   "ru": "Карри (порошок)",
+   "en": "Curry powder",
+   "de": "Currypulver"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "herbs",
+  "name": {
+   "ru": "Итальянские травы",
+   "en": "Italian herbs",
+   "de": "Italienische Kräuter"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "cinnamon",
+  "name": {
+   "ru": "Корица",
+   "en": "Cinnamon",
+   "de": "Zimt"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "chiliflakes",
+  "name": {
+   "ru": "Хлопья чили",
+   "en": "Chili flakes",
+   "de": "Chiliflocken"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "spicy"
+  ]
+ },
+ {
+  "key": "bakingpowder",
+  "name": {
+   "ru": "Разрыхлитель",
+   "en": "Baking powder",
+   "de": "Backpulver"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "bayleaf",
+  "name": {
+   "ru": "Лавровый лист",
+   "en": "Bay leaf",
+   "de": "Lorbeerblatt"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "bouillon",
+  "name": {
+   "ru": "Бульонный кубик или готовый бульон",
+   "en": "Stock cube or ready stock",
+   "de": "Brühwürfel oder fertige Brühe"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "turmeric",
+  "name": {
+   "ru": "Куркума",
+   "en": "Turmeric",
+   "de": "Kurkuma"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "coriander",
+  "name": {
+   "ru": "Кориандр молотый",
+   "en": "Ground coriander",
+   "de": "Koriander, gemahlen"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "garam",
+  "name": {
+   "ru": "Гарам масала",
+   "en": "Garam masala",
+   "de": "Garam Masala"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "thyme",
+  "name": {
+   "ru": "Тимьян",
+   "en": "Thyme",
+   "de": "Thymian"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "rosemary",
+  "name": {
+   "ru": "Розмарин",
+   "en": "Rosemary",
+   "de": "Rosmarin"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "nutmeg",
+  "name": {
+   "ru": "Мускатный орех",
+   "en": "Nutmeg",
+   "de": "Muskatnuss"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "vinegar",
+  "name": {
+   "ru": "Уксус (винный или яблочный)",
+   "en": "Vinegar (wine or apple)",
+   "de": "Essig (Wein- oder Apfelessig)"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "yeast",
+  "name": {
+   "ru": "Сухие дрожжи",
+   "en": "Dry yeast",
+   "de": "Trockenhefe"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "vanilla",
+  "name": {
+   "ru": "Ванильный сахар",
+   "en": "Vanilla sugar",
+   "de": "Vanillezucker"
+  },
+  "kcal": 0,
+  "p": 0,
+  "f": 0,
+  "c": 0,
+  "cat": "pantry",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ }
+]

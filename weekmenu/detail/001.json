@@ -1,0 +1,67 @@
+{
+ "wb-lasagna-ricotta": {
+  "ru": {
+   "prep": [
+    ["", "Включи духовку на 190 °C."],
+    ["spinach", "свежий — подержи 1–2 мин в большой сковороде с ложкой воды на сильном огне, пока не опадёт; замороженный — разморозь. Откинь на дуршлаг и отожми руками досуха, мелко поруби"],
+    ["garlic", "мелко порежь"],
+    ["mozzarella", "натри или порви на мелкие кусочки"],
+    ["parmesan", "натри"],
+    ["basil", "оборви листья"],
+    ["lasagna", "посмотри на пачке: «без варки» — ничего не делай; если нужно варить — по 4–5 листов 2 мин в подсоленной воде с ложкой масла, раскладывай на полотенце"]
+   ],
+   "steps": [
+    {"t": "Соус: в кастрюлю выложи томаты с соком ({Q tomatoescan}), чеснок, травы, соль, щепотку сахара и {ML 20} воды. Разомни томаты ложкой, доведи до кипения. {STEW 10}", "fire": "low", "ok": "Соус чуть загустел, но остаётся жидким, как томатное пюре, а не как паста.", "why": "Вода нужна листам: при запекании они впитывают жидкость. Попробуй и досоли.", "par": "Пока томится соус — смешай начинку."},
+    {"t": "Начинка: смешай рикотту ({Q ricotta}), яйца ({Q egg}), отжатый шпинат, мускатный орех, соль, перец и половину пармезана.", "ok": "Масса густая и держится на ложке горкой.", "why": "Если растекается — шпинат был мокрым: отожми его ещё раз или будь готов запекать на 5–10 мин дольше."},
+    {"t": "Собери лазанью в форме, повтори слои три раза:", "sub": ["тонкий слой соуса на дно — чтобы ничего не пригорело;", "листы внахлёст на 1 см, лишнее отломи под форму;", "треть начинки, разровняй тонко до краёв;", "полтора половника соуса."], "ok": "Сверху последний слой листов и весь оставшийся соус — листы закрыты полностью.", "why": "Лист, который торчит сухим, останется твёрдым."},
+    {"t": "Посыпь моцареллой и оставшимся пармезаном. Изнанку фольги смажь каплей масла, накрой форму и плотно загни края.", "why": "Масло на фольге — чтобы сыр не прилип и не оторвался вместе с ней."},
+    {"t": "Запекай на среднем уровне под фольгой. {BAKE 190 35}", "sub": ["Потом сними фольгу и запекай ещё 10–15 мин до румяной корочки."], "ok": "Нож входит до дна без сопротивления, по краям пузырится соус, сыр в коричневых пятнах."},
+    {"t": "Дай постоять 15 минут, посыпь базиликом и нарежь на порции.", "why": "Без отдыха слои поплывут и кусок развалится."}
+   ],
+   "fix": "Листы по краям твёрдые — полей края 3–4 ложками воды или соуса, снова накрой фольгой и запекай ещё 10 мин. Внутри водянисто — дай постоять 20–30 мин, лазанья заберёт жидкость.",
+   "swap": "Рикотту — творогом 5 %, протёртым с 2 ложками сметаны. Свежий шпинат — замороженным, тот же вес."
+  },
+  "en": {
+   "prep": [
+    ["", "Preheat the oven to 190 °C."],
+    ["spinach", "fresh — wilt for 1–2 min in a large pan with a spoonful of water over high heat; frozen — thaw. Drain in a colander, squeeze bone-dry with your hands and chop finely"],
+    ["garlic", "chop finely"],
+    ["mozzarella", "grate or tear into small pieces"],
+    ["parmesan", "grate"],
+    ["basil", "pick the leaves"],
+    ["lasagna", "check the pack: “no pre-cooking” — nothing to do; otherwise cook 4–5 sheets at a time for 2 min in salted water with a spoonful of oil and lay them on a towel"]
+   ],
+   "steps": [
+    {"t": "Sauce: put the tomatoes with their juice ({Q tomatoescan}), garlic, herbs, salt, a pinch of sugar and {ML 20} of water into a pot. Crush the tomatoes with a spoon and bring to the boil. {STEW 10}", "fire": "low", "ok": "The sauce has thickened slightly but is still runny, like passata rather than paste.", "why": "The sheets need the water: they soak up liquid while baking. Taste and add salt.", "par": "While the sauce simmers, mix the filling."},
+    {"t": "Filling: mix the ricotta ({Q ricotta}), eggs ({Q egg}), squeezed spinach, nutmeg, salt, pepper and half of the parmesan.", "ok": "The mixture is thick and holds a mound on a spoon.", "why": "If it spreads, the spinach was wet: squeeze it again or be ready to bake 5–10 min longer."},
+    {"t": "Assemble the lasagne in the dish, repeating the layers three times:", "sub": ["a thin layer of sauce on the bottom so nothing burns;", "sheets overlapping by 1 cm, snap off any excess to fit;", "a third of the filling, spread thinly to the edges;", "a ladle and a half of sauce."], "ok": "Finish with a layer of sheets and all the remaining sauce — the sheets are fully covered.", "why": "Any sheet left sticking out dry will stay hard."},
+    {"t": "Scatter over the mozzarella and the rest of the parmesan. Grease the underside of a sheet of foil with a drop of oil, cover the dish and crimp the edges tightly.", "why": "The oil keeps the cheese from sticking to the foil and tearing off with it."},
+    {"t": "Bake on the middle shelf under the foil. {BAKE 190 35}", "sub": ["Then remove the foil and bake for another 10–15 min until golden."], "ok": "A knife slides to the bottom without resistance, the sauce bubbles at the edges and the cheese has brown spots."},
+    {"t": "Let it rest for 15 minutes, scatter with basil and cut into portions.", "why": "Without resting the layers slide and the slice falls apart."}
+   ],
+   "fix": "Hard sheets at the edges — pour 3–4 spoonfuls of water or sauce over them, cover with foil again and bake 10 min more. Watery inside — let it rest 20–30 min, the lasagne will absorb the liquid.",
+   "swap": "Ricotta — cottage cheese, blended with 2 spoonfuls of sour cream. Fresh spinach — frozen, same weight."
+  },
+  "de": {
+   "prep": [
+    ["", "Den Backofen auf 190 °C vorheizen."],
+    ["spinach", "frisch — 1–2 Min. in einer großen Pfanne mit einem Löffel Wasser bei starker Hitze zusammenfallen lassen; TK — auftauen. Im Sieb abtropfen, mit den Händen gründlich ausdrücken und fein hacken"],
+    ["garlic", "fein hacken"],
+    ["mozzarella", "reiben oder in kleine Stücke zupfen"],
+    ["parmesan", "reiben"],
+    ["basil", "Blätter abzupfen"],
+    ["lasagna", "auf der Packung nachsehen: „ohne Vorkochen“ — nichts tun; sonst je 4–5 Platten 2 Min. in Salzwasser mit einem Löffel Öl kochen und auf ein Tuch legen"]
+   ],
+   "steps": [
+    {"t": "Soße: Tomaten mit Saft ({Q tomatoescan}), Knoblauch, Kräuter, Salz, eine Prise Zucker und {ML 20} Wasser in einen Topf geben. Tomaten mit einem Löffel zerdrücken und aufkochen. {STEW 10}", "fire": "low", "ok": "Die Soße ist leicht eingedickt, aber noch flüssig wie passierte Tomaten, nicht wie Mark.", "why": "Das Wasser brauchen die Platten: Sie saugen beim Backen Flüssigkeit auf. Abschmecken und salzen.", "par": "Während die Soße köchelt, die Füllung mischen."},
+    {"t": "Füllung: Ricotta ({Q ricotta}), Eier ({Q egg}), ausgedrückten Spinat, Muskat, Salz, Pfeffer und die Hälfte des Parmesans verrühren.", "ok": "Die Masse ist dick und bleibt auf dem Löffel als Häufchen stehen.", "why": "Läuft sie auseinander, war der Spinat nass: nochmals ausdrücken oder 5–10 Min. länger backen."},
+    {"t": "Die Lasagne in der Form schichten, dreimal wiederholen:", "sub": ["eine dünne Schicht Soße auf den Boden, damit nichts anbrennt;", "Platten 1 cm überlappend, Überstehendes passend abbrechen;", "ein Drittel der Füllung dünn bis zum Rand verstreichen;", "anderthalb Kellen Soße."], "ok": "Oben eine letzte Schicht Platten und die ganze restliche Soße — die Platten sind vollständig bedeckt.", "why": "Eine Platte, die trocken herausschaut, bleibt hart."},
+    {"t": "Mit Mozzarella und dem restlichen Parmesan bestreuen. Die Unterseite der Alufolie mit etwas Öl bestreichen, die Form abdecken und die Ränder fest andrücken.", "why": "Das Öl verhindert, dass der Käse an der Folie klebt und mit abreißt."},
+    {"t": "Auf mittlerer Schiene unter der Folie backen. {BAKE 190 35}", "sub": ["Dann die Folie abnehmen und weitere 10–15 Min. goldbraun backen."], "ok": "Ein Messer gleitet ohne Widerstand bis zum Boden, am Rand blubbert die Soße, der Käse hat braune Flecken."},
+    {"t": "15 Minuten ruhen lassen, mit Basilikum bestreuen und in Portionen schneiden.", "why": "Ohne Ruhezeit verrutschen die Schichten und das Stück fällt auseinander."}
+   ],
+   "fix": "Harte Platten am Rand — 3–4 Löffel Wasser oder Soße darübergeben, wieder mit Folie abdecken und 10 Min. weiterbacken. Innen wässrig — 20–30 Min. ruhen lassen, die Lasagne nimmt die Flüssigkeit auf.",
+   "swap": "Ricotta — Quark, mit 2 Löffeln saurer Sahne glatt gerührt. Frischer Spinat — TK-Spinat, gleiches Gewicht."
+  }
+ }
+}

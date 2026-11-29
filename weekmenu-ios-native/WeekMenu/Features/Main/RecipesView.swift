@@ -1,0 +1,69 @@
+import SwiftUI
+
+final class RecipesViewModel: StoreViewModel {
+    @Published var query = ""
+    @Published var filter: RecipeFilter = .all
+    @Published var voter = ""
+    var onOpenRecipe: ((String) -> Void)?
+
+    override init(env: AppEnvironment) {
+        super.init(env: env)
+        voter = env.store.state.people.first?.id ?? ""
+    }
+
+    var people: [Person] { state.people }
+
+    /// Сначала то, что можно приготовить на этой кухне, дальше по алфавиту.
+    var recipes: [Recipe] {
+        let pl = planner
+        let loc = Loc.lang.locale
+        return RecipeFilter.apply(catalog.all.filter { !$0.isTakeaway }, filter: filter, satiety: nil, query: query, voter: voter, planner: pl)
+            .map { ($0, pl.missingDevices($0).count) }
+            .sorted { a, b in a.1 != b.1 ? a.1 < b.1 : a.0.name.compare(b.0.name, locale: loc) == .orderedAscending }
+            .map { $0.0 }
+    }
+
+    func likeCount(_ pid: String) -> Int { (state.votes[pid] ?? [:]).values.filter { $0 == 1 }.count }
+    func vote(_ rid: String, _ v: Int) { setVote(person: voter, recipe: rid, value: v) }
+}
+
+struct RecipesView: View {
+    @ObservedObject var vm: RecipesViewModel
+
+    var body: some View {
+        let list = vm.recipes
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 10) {
+                if vm.people.count > 1 {
+                    VoterBar(people: vm.people, selected: vm.voter, likes: vm.likeCount) { vm.voter = $0 }
+                }
+                HStack(spacing: 8) {
+                    Image(systemName: "magnifyingglass").foregroundColor(Theme.inkSoft)
+                    TextField(t("Найти рецепт"), text: $vm.query).font(Theme.body(16)).autocorrectionDisabled()
+                    if !vm.query.isEmpty {
+                        Button { vm.query = "" } label: { Image(systemName: "xmark.circle.fill").foregroundColor(Theme.inkSoft) }.buttonStyle(.plain)
+                    }
+                }
+                .padding(.horizontal, 12).frame(height: 46)
+                .background(RoundedRectangle(cornerRadius: 14).fill(Theme.paper).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 2)))
+                .accessibilityLabel(t("Поиск рецепта"))
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 8) {
+                        ForEach(RecipeFilter.allCases.filter { vm.people.count > 1 || $0 != .match }, id: \.self) { f in
+                            Chip(title: f.title, selected: vm.filter == f) { withAnimation(.spring(response: 0.3)) { vm.filter = f } }
+                        }
+                    }
+                    .padding(.vertical, 2)
+                }
+                Text(Txt.recipes(list.count)).font(Theme.small).foregroundColor(Theme.inkSoft)
+                if list.isEmpty { SmallText(text: t("Ничего не нашлось.")).padding(.top, 20) }
+                ForEach(list) { r in
+                    RecipeRow(recipe: r, planner: vm.planner, voter: vm.voter, onOpen: { vm.onOpenRecipe?(r.id) }, onVote: { vm.vote(r.id, $0) })
+                }
+            }
+            .padding(.horizontal, Theme.gutter).padding(.vertical, 10)
+        }
+        .scrollDismissesKeyboard(.immediately)
+        .screenBackground()
+    }
+}

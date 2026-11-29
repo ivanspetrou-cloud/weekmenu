@@ -1,0 +1,14 @@
+{
+  "name": "weekmenu-android",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "sync-web": "node copy-web.js && npx cap sync android",
+    "build": "npm run sync-web && cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
+  }
+}
