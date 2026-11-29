@@ -1,0 +1,326 @@
+{
+ "pork-stirfry": {
+  "ru": {
+   "prep": [
+    ["pork", "подморозь 15 минут, нарежь тонкими полосками 3–4 мм"],
+    ["bellpepper", "нарежь кусочками 2 см"],
+    ["broccoli", "разбери на мелкие соцветия"],
+    ["garlic", "натри"],
+    ["ginger", "натри"],
+    ["rice", "промой"],
+    ["", "Соус: смешай соевый соус и мёд."]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — жарь свинину и овощи."},
+    {"t": "Раскали сковороду с маслом ({Q oil}), обжарь свинину ({Q pork}) одним слоем. {FRY 5}", "fire": "high", "ok": "Полоски подрумянились, внутри не розовые."},
+    {"t": "Добавь перец ({Q bellpepper}), брокколи ({Q broccoli}), чеснок и имбирь, постоянно помешивая. {FRY 4}", "fire": "high", "ok": "Овощи яркие и хрустят.", "why": "Если брокколи жёсткая — добавь 2 ложки воды и накрой на минуту."},
+    {"t": "Влей соус ({Q soy} соевого, {Q honey} мёда), перемешай 30 секунд, пока он не заблестит. Подавай с рисом, посыпь кунжутом ({Q sesame})."}
+   ],
+   "swap": "Свинина — курицей или говядиной. Брокколи — стручковой фасолью или кабачком."
+  },
+  "en": {
+   "prep": [
+    ["pork", "freeze for 15 minutes and slice into thin 3–4 mm strips"],
+    ["bellpepper", "cut into 2 cm pieces"],
+    ["broccoli", "break into small florets"],
+    ["garlic", "grate"],
+    ["ginger", "grate"],
+    ["rice", "rinse"],
+    ["", "Sauce: mix the soy sauce and honey."]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, fry the pork and vegetables."},
+    {"t": "Heat a pan with the oil ({Q oil}) and fry the pork ({Q pork}) in a single layer. {FRY 5}", "fire": "high", "ok": "The strips are browned and not pink inside."},
+    {"t": "Add the pepper ({Q bellpepper}), broccoli ({Q broccoli}), garlic and ginger, stirring constantly. {FRY 4}", "fire": "high", "ok": "The vegetables are bright and crunchy.", "why": "If the broccoli is still hard, add 2 spoonfuls of water and cover for a minute."},
+    {"t": "Pour in the sauce ({Q soy} soy sauce, {Q honey} honey) and toss for 30 seconds until glossy. Serve with the rice and sprinkle with sesame ({Q sesame})."}
+   ],
+   "swap": "Pork — chicken or beef. Broccoli — green beans or courgette."
+  },
+  "de": {
+   "prep": [
+    ["pork", "15 Minuten anfrieren und in dünne 3–4 mm Streifen schneiden"],
+    ["bellpepper", "in 2 cm große Stücke schneiden"],
+    ["broccoli", "in kleine Röschen teilen"],
+    ["garlic", "reiben"],
+    ["ginger", "reiben"],
+    ["rice", "waschen"],
+    ["", "Soße: Sojasoße und Honig verrühren."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, Fleisch und Gemüse braten."},
+    {"t": "Eine Pfanne mit dem Öl ({Q oil}) stark erhitzen und das Schweinefleisch ({Q pork}) in einer Lage braten. {FRY 5}", "fire": "high", "ok": "Die Streifen sind gebräunt und innen nicht mehr rosa."},
+    {"t": "Paprika ({Q bellpepper}), Brokkoli ({Q broccoli}), Knoblauch und Ingwer unter ständigem Rühren dazugeben. {FRY 4}", "fire": "high", "ok": "Das Gemüse ist leuchtend und knackig.", "why": "Ist der Brokkoli noch hart, 2 Löffel Wasser dazu und eine Minute zudecken."},
+    {"t": "Die Soße ({Q soy} Sojasoße, {Q honey} Honig) dazugießen und 30 Sekunden schwenken, bis sie glänzt. Mit Reis servieren und mit Sesam ({Q sesame}) bestreuen."}
+   ],
+   "swap": "Schwein — Hähnchen oder Rind. Brokkoli — grüne Bohnen oder Zucchini."
+  }
+ },
+ "salmon-teriyaki": {
+  "ru": {
+   "prep": [
+    ["rice", "промой до прозрачной воды"],
+    ["salmon", "обсуши, проверь пальцами, нет ли костей"],
+    ["ginger", "натри"],
+    ["cucumber", "нарежь тонкими кружками или брусочками"],
+    ["greenonion", "нарежь наискосок"],
+    ["", "Застели форму пергаментом — мёд пригорает к металлу."]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — приготовь лосось."},
+    {"t": "Смешай соевый соус ({Q soy}), мёд ({Q honey}) и имбирь. Половиной смажь лосось ({Q salmon}), вторую оставь для подачи."},
+    {"t": "Выложи лосось кожей вниз. {BAKE 200 14}", "sub": ["За 3 минуты до конца ещё раз смажь соусом."], "ok": "Глазурь потемнела и блестит, мякоть расслаивается, в центре чуть розовая.", "why": "Пересушенный лосось становится волокнистым — проверь чуть раньше."},
+    {"t": "Выложи рис, лосось и огурец ({Q cucumber}), полей оставшимся соусом, посыпь кунжутом ({Q sesame}) и луком."}
+   ],
+   "swap": "Лосось — курицей (бедро, 18–20 минут) или тофу. Огурец — авокадо или эдамаме."
+  },
+  "en": {
+   "prep": [
+    ["rice", "rinse until the water runs clear"],
+    ["salmon", "pat dry and feel for bones with your fingers"],
+    ["ginger", "grate"],
+    ["cucumber", "slice thinly or cut into sticks"],
+    ["greenonion", "slice diagonally"],
+    ["", "Line the dish with baking paper — honey burns onto metal."]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, prepare the salmon."},
+    {"t": "Mix the soy sauce ({Q soy}), honey ({Q honey}) and ginger. Brush half over the salmon ({Q salmon}) and keep the rest for serving."},
+    {"t": "Place the salmon skin side down. {BAKE 200 14}", "sub": ["3 minutes before the end, brush with sauce again."], "ok": "The glaze has darkened and looks glossy; the flesh flakes and is slightly pink in the centre.", "why": "Overcooked salmon turns stringy — check a little early."},
+    {"t": "Serve the rice, salmon and cucumber ({Q cucumber}), drizzle with the rest of the sauce and sprinkle with sesame ({Q sesame}) and spring onion."}
+   ],
+   "swap": "Salmon — chicken thigh (18–20 minutes) or tofu. Cucumber — avocado or edamame."
+  },
+  "de": {
+   "prep": [
+    ["rice", "waschen, bis das Wasser klar ist"],
+    ["salmon", "trocken tupfen und mit den Fingern auf Gräten prüfen"],
+    ["ginger", "reiben"],
+    ["cucumber", "in dünne Scheiben oder Stifte schneiden"],
+    ["greenonion", "schräg schneiden"],
+    ["", "Die Form mit Backpapier auslegen — Honig brennt auf Metall an."]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, den Lachs vorbereiten."},
+    {"t": "Sojasoße ({Q soy}), Honig ({Q honey}) und Ingwer verrühren. Den Lachs ({Q salmon}) mit der Hälfte bestreichen, den Rest zum Servieren aufheben."},
+    {"t": "Den Lachs mit der Hautseite nach unten legen. {BAKE 200 14}", "sub": ["3 Minuten vor Ende noch einmal mit Soße bestreichen."], "ok": "Die Glasur ist dunkler und glänzt, das Fleisch zerfällt und ist in der Mitte leicht rosa.", "why": "Zu lange gegart wird Lachs faserig — lieber etwas früher prüfen."},
+    {"t": "Reis, Lachs und Gurke ({Q cucumber}) anrichten, mit der restlichen Soße beträufeln und mit Sesam ({Q sesame}) und Frühlingszwiebeln bestreuen."}
+   ],
+   "swap": "Lachs — Hähnchenschenkel (18–20 Minuten) oder Tofu. Gurke — Avocado oder Edamame."
+  }
+ },
+ "ukha": {
+  "ru": {
+   "prep": [
+    ["whitefish", "нарежь кусками 4 см; если есть кости — выбери"],
+    ["potato", "очисти, нарежь кубиками 2 см"],
+    ["carrot", "нарежь кружками"],
+    ["onion", "очисти, оставь целой"],
+    ["dill", "мелко порежь"]
+   ],
+   "steps": [
+    {"t": "Доведи до кипения воду ({ML 400}), положи картофель ({Q potato}), морковь ({Q carrot}) и целую луковицу, посоли. {BOIL 15}", "fire": "mid", "ok": "Картофель почти мягкий."},
+    {"t": "Опусти рыбу ({Q whitefish}), добавь лавровый лист и горошины перца. Убавь огонь, чтобы едва кипело. {BOIL 8}", "fire": "low", "ok": "Рыба белая и легко отходит от кожи и костей.", "why": "При бурном кипении рыба развалится, а бульон помутнеет."},
+    {"t": "Достань лук и лавровый лист, попробуй и досоли.", "why": "Лук отдал вкус — больше он не нужен."},
+    {"t": "Посыпь укропом, накрой и дай постоять 5 минут."}
+   ],
+   "swap": "Треска — лососем, судаком или смесью рыб. Добавь горсть пшена вместе с картофелем — будет наваристее."
+  },
+  "en": {
+   "prep": [
+    ["whitefish", "cut into 4 cm pieces; pick out any bones"],
+    ["potato", "peel and cut into 2 cm cubes"],
+    ["carrot", "slice into rounds"],
+    ["onion", "peel and leave whole"],
+    ["dill", "chop finely"]
+   ],
+   "steps": [
+    {"t": "Bring the water ({ML 400}) to the boil, add the potatoes ({Q potato}), carrot ({Q carrot}) and whole onion and salt. {BOIL 15}", "fire": "mid", "ok": "The potatoes are almost soft."},
+    {"t": "Add the fish ({Q whitefish}), bay leaf and peppercorns. Lower the heat so it barely simmers. {BOIL 8}", "fire": "low", "ok": "The fish is white and comes away easily from skin and bones.", "why": "A hard boil breaks up the fish and clouds the broth."},
+    {"t": "Remove the onion and bay leaf, taste and add salt.", "why": "The onion has given its flavour — it’s no longer needed."},
+    {"t": "Sprinkle with dill, cover and leave for 5 minutes."}
+   ],
+   "swap": "Cod — salmon, zander or mixed fish. Add a handful of millet with the potatoes for a heartier soup."
+  },
+  "de": {
+   "prep": [
+    ["whitefish", "in 4 cm große Stücke schneiden; Gräten entfernen"],
+    ["potato", "schälen und in 2 cm große Würfel schneiden"],
+    ["carrot", "in Scheiben schneiden"],
+    ["onion", "schälen und ganz lassen"],
+    ["dill", "fein hacken"]
+   ],
+   "steps": [
+    {"t": "Das Wasser ({ML 400}) aufkochen, Kartoffeln ({Q potato}), Karotte ({Q carrot}) und die ganze Zwiebel hineingeben und salzen. {BOIL 15}", "fire": "mid", "ok": "Die Kartoffeln sind fast weich."},
+    {"t": "Fisch ({Q whitefish}), Lorbeerblatt und Pfefferkörner dazugeben. Die Hitze so reduzieren, dass es nur leicht köchelt. {BOIL 8}", "fire": "low", "ok": "Der Fisch ist weiß und löst sich leicht von Haut und Gräten.", "why": "Bei starkem Kochen zerfällt der Fisch und die Brühe wird trüb."},
+    {"t": "Zwiebel und Lorbeer herausnehmen, abschmecken und salzen.", "why": "Die Zwiebel hat ihren Geschmack abgegeben — sie wird nicht mehr gebraucht."},
+    {"t": "Mit Dill bestreuen, zudecken und 5 Minuten ziehen lassen."}
+   ],
+   "swap": "Kabeljau — Lachs, Zander oder gemischter Fisch. Mit den Kartoffeln eine Handvoll Hirse dazu — dann wird sie kräftiger."
+  }
+ },
+ "crispy-fish-peas": {
+  "ru": {
+   "prep": [
+    ["whitefish", "разморозь, обсуши, нарежь брусками 2×8 см и посоли"],
+    ["bread", "подсуши в тостере и натри на тёрке или измельчи в крошку"],
+    ["egg", "взбей в тарелке вилкой"],
+    ["lemon", "нарежь дольками"],
+    ["", "Поставь три тарелки: мука, яйцо, крошка."]
+   ],
+   "steps": [
+    {"t": "Обваляй каждый брусок рыбы ({Q whitefish}) в муке ({Q flour}), стряхни лишнее, затем окуни в яйцо ({Q egg}) и плотно обваляй в хлебной крошке.", "why": "Одна рука — сухая (мука, крошка), другая — мокрая (яйцо): пальцы не облепит тестом."},
+    {"t": "Выложи в один слой, сбрызни каплей масла или обрызгай. {AIR 200 12}", "sub": ["На середине переверни."], "ok": "Корочка золотистая и хрустит, рыба внутри белая.", "par": "Пока рыба готовится — свари горошек."},
+    {"t": "Опусти горошек ({Q peas}) в кипящую подсоленную воду. {BOIL 5}", "ok": "Ярко-зелёный и мягкий."},
+    {"t": "Слей воду, оставив 2 ложки, добавь масло ({Q butter}) и соль. {BLEND}", "ok": "Пюре гладкое или слегка зернистое — как нравится."},
+    {"t": "Подавай рыбу на пюре с долькой лимона ({Q lemon})."}
+   ],
+   "fix": "Панировка отваливается — рыба была мокрой; обсуши лучше. Не хрустит — сбрызни маслом.",
+   "swap": "Хлебная крошка — панировочными сухарями или овсяными хлопьями. Горошек — картофельным пюре."
+  },
+  "en": {
+   "prep": [
+    ["whitefish", "thaw, pat dry, cut into 2×8 cm fingers and salt"],
+    ["bread", "toast and grate or blitz into crumbs"],
+    ["egg", "beat in a dish with a fork"],
+    ["lemon", "cut into wedges"],
+    ["", "Set out three plates: flour, egg, crumbs."]
+   ],
+   "steps": [
+    {"t": "Coat each fish finger ({Q whitefish}) in flour ({Q flour}), shake off the excess, dip in the egg ({Q egg}) and press firmly into the breadcrumbs.", "why": "One hand dry (flour, crumbs), the other wet (egg) — your fingers won’t get coated."},
+    {"t": "Lay out in a single layer and drizzle or spray with a little oil. {AIR 200 12}", "sub": ["Turn halfway."], "ok": "The crust is golden and crisp and the fish white inside.", "par": "While the fish cooks, boil the peas."},
+    {"t": "Drop the peas ({Q peas}) into boiling salted water. {BOIL 5}", "ok": "Bright green and soft."},
+    {"t": "Drain, keeping 2 spoonfuls of the water, and add the butter ({Q butter}) and salt. {BLEND}", "ok": "The purée is smooth or slightly coarse — as you like."},
+    {"t": "Serve the fish on the purée with a lemon wedge ({Q lemon})."}
+   ],
+   "fix": "Coating falling off — the fish was wet; dry it better. Not crisp — drizzle with oil.",
+   "swap": "Breadcrumbs — dried breadcrumbs or oats. Peas — mashed potatoes."
+  },
+  "de": {
+   "prep": [
+    ["whitefish", "auftauen, trocken tupfen, in 2×8 cm große Stäbchen schneiden und salzen"],
+    ["bread", "toasten und reiben oder zu Bröseln mixen"],
+    ["egg", "in einem Teller mit der Gabel verquirlen"],
+    ["lemon", "in Spalten schneiden"],
+    ["", "Drei Teller bereitstellen: Mehl, Ei, Brösel."]
+   ],
+   "steps": [
+    {"t": "Jedes Fischstäbchen ({Q whitefish}) in Mehl ({Q flour}) wenden, abklopfen, durch das Ei ({Q egg}) ziehen und fest in die Brösel drücken.", "why": "Eine Hand trocken (Mehl, Brösel), die andere nass (Ei) — so verkleben die Finger nicht."},
+    {"t": "In einer Lage auslegen und mit etwas Öl beträufeln oder besprühen. {AIR 200 12}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Kruste ist goldbraun und knusprig, der Fisch innen weiß.", "par": "Während der Fisch gart, die Erbsen kochen."},
+    {"t": "Die Erbsen ({Q peas}) in kochendes Salzwasser geben. {BOIL 5}", "ok": "Leuchtend grün und weich."},
+    {"t": "Abgießen, dabei 2 Löffel Wasser aufheben, Butter ({Q butter}) und Salz dazugeben. {BLEND}", "ok": "Das Püree ist glatt oder leicht stückig — wie man mag."},
+    {"t": "Den Fisch auf dem Püree mit einer Zitronenspalte ({Q lemon}) servieren."}
+   ],
+   "fix": "Panade fällt ab — der Fisch war nass; besser trocknen. Nicht knusprig — mit Öl beträufeln.",
+   "swap": "Brotbrösel — Paniermehl oder Haferflocken. Erbsen — Kartoffelpüree."
+  }
+ },
+ "shrimp-pasta": {
+  "ru": {
+   "prep": [
+    ["", "Поставь воду для пасты — 1 литр на порцию."],
+    ["shrimp", "разморозь и обсуши"],
+    ["cherry", "разрежь пополам"],
+    ["garlic", "тонко нарежь"],
+    ["basil", "оборви листья"],
+    ["parmesan", "натри"]
+   ],
+   "steps": [
+    {"t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "sub": ["Сохрани полстакана воды от пасты."], "par": "Пока варится паста — сделай соус."},
+    {"t": "Прогрей масло ({Q oil}) с чесноком минуту, добавь черри ({Q cherry}). {FRY 4}", "fire": "mid", "ok": "Помидоры пустили сок."},
+    {"t": "Добавь креветки ({Q shrimp}), посоли. {FRY 3}", "fire": "midhigh", "ok": "Креветки розовые и закрутились в «С».", "why": "Креветки готовятся за минуты — передержанные становятся резиновыми."},
+    {"t": "Вмешай пасту, 2–3 ложки воды от пасты, базилик и хлопья чили. Посыпь пармезаном ({Q parmesan})."}
+   ],
+   "swap": "Креветки — кальмаром или курицей. Черри — томатами из банки (потуши 8 минут)."
+  },
+  "en": {
+   "prep": [
+    ["", "Put the pasta water on — 1 litre per serving."],
+    ["shrimp", "thaw and pat dry"],
+    ["cherry", "halve"],
+    ["garlic", "slice thinly"],
+    ["basil", "pick the leaves"],
+    ["parmesan", "grate"]
+   ],
+   "steps": [
+    {"t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}", "sub": ["Save half a glass of the pasta water."], "par": "While the pasta cooks, make the sauce."},
+    {"t": "Warm the oil ({Q oil}) with the garlic for a minute and add the cherry tomatoes ({Q cherry}). {FRY 4}", "fire": "mid", "ok": "The tomatoes have released their juice."},
+    {"t": "Add the prawns ({Q shrimp}) and salt. {FRY 3}", "fire": "midhigh", "ok": "The prawns are pink and curled into a C.", "why": "Prawns cook in minutes — overcooked, they go rubbery."},
+    {"t": "Toss in the pasta, 2–3 spoonfuls of pasta water, the basil and chilli flakes. Sprinkle with parmesan ({Q parmesan})."}
+   ],
+   "swap": "Prawns — squid or chicken. Cherry tomatoes — canned tomatoes (simmer 8 minutes)."
+  },
+  "de": {
+   "prep": [
+    ["", "Nudelwasser aufsetzen — 1 Liter pro Portion."],
+    ["shrimp", "auftauen und trocken tupfen"],
+    ["cherry", "halbieren"],
+    ["garlic", "in dünne Scheiben schneiden"],
+    ["basil", "Blätter abzupfen"],
+    ["parmesan", "reiben"]
+   ],
+   "steps": [
+    {"t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}", "sub": ["Ein halbes Glas Nudelwasser aufheben."], "par": "Während die Nudeln kochen, die Soße machen."},
+    {"t": "Das Öl ({Q oil}) mit dem Knoblauch eine Minute erwärmen und die Kirschtomaten ({Q cherry}) dazugeben. {FRY 4}", "fire": "mid", "ok": "Die Tomaten haben Saft abgegeben."},
+    {"t": "Die Garnelen ({Q shrimp}) dazugeben und salzen. {FRY 3}", "fire": "midhigh", "ok": "Die Garnelen sind rosa und zu einem C gebogen.", "why": "Garnelen garen in Minuten — zu lange werden sie gummiartig."},
+    {"t": "Nudeln, 2–3 Löffel Nudelwasser, Basilikum und Chiliflocken unterheben. Mit Parmesan ({Q parmesan}) bestreuen."}
+   ],
+   "swap": "Garnelen — Tintenfisch oder Hähnchen. Kirschtomaten — Dosentomaten (8 Minuten köcheln)."
+  }
+ },
+ "shrimp-fried-rice": {
+  "ru": {
+   "prep": [
+    ["rice", "лучше сварить заранее или накануне — холодный рис не слипается при жарке"],
+    ["shrimp", "разморозь и обсуши"],
+    ["carrot", "нарежь мелкими кубиками"],
+    ["egg", "взбей со щепоткой соли"],
+    ["greenonion", "нарежь кольцами"]
+   ],
+   "steps": [
+    {"t": "Залей рис ({Q rice}) водой ({ML 90}), отвари и разложи остывать на тарелке. {BOIL 15}", "fire": "min", "why": "Горячий рис превратится в кашу — остуди хотя бы 15 минут."},
+    {"t": "Раскали сковороду с третью масла ({Q oil 0.33}), обжарь креветки ({Q shrimp}) и переложи. {FRY 3}", "fire": "high", "ok": "Креветки розовые."},
+    {"t": "На ещё трети масла ({Q oil 0.33}) обжарь морковь ({Q carrot}) и горошек ({Q peas}). {FRY 3}", "fire": "high"},
+    {"t": "Сдвинь овощи к краю, на освободившееся место влей яйцо ({Q egg}) и быстро перемешивай 30 секунд, затем смешай с овощами.", "ok": "Яйцо схватилось мелкими кусочками."},
+    {"t": "Добавь остаток масла ({Q oil 0.33}), рис, креветки и соевый соус ({Q soy}), жарь, постоянно перемешивая. {FRY 3}", "fire": "high", "ok": "Рис прогрелся, зёрна отдельные и чуть хрустят.", "why": "Не перемешивай слишком часто — дай рису немного подрумяниться."},
+    {"t": "Посыпь зелёным луком ({Q greenonion})."}
+   ],
+   "swap": "Креветки — курицей или ветчиной. Горошек — кукурузой. Добавь каплю кунжутного масла."
+  },
+  "en": {
+   "prep": [
+    ["rice", "best cooked ahead or the day before — cold rice doesn’t clump when fried"],
+    ["shrimp", "thaw and pat dry"],
+    ["carrot", "dice finely"],
+    ["egg", "beat with a pinch of salt"],
+    ["greenonion", "slice into rings"]
+   ],
+   "steps": [
+    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), cook it and spread on a plate to cool. {BOIL 15}", "fire": "min", "why": "Hot rice turns to mush — cool it for at least 15 minutes."},
+    {"t": "Heat a pan with a third of the oil ({Q oil 0.33}), fry the prawns ({Q shrimp}) and set aside. {FRY 3}", "fire": "high", "ok": "The prawns are pink."},
+    {"t": "In another third of the oil ({Q oil 0.33}) fry the carrot ({Q carrot}) and peas ({Q peas}). {FRY 3}", "fire": "high"},
+    {"t": "Push the vegetables aside, pour the egg ({Q egg}) into the space and stir quickly for 30 seconds, then mix with the vegetables.", "ok": "The egg has set in small pieces."},
+    {"t": "Add the rest of the oil ({Q oil 0.33}), the rice, prawns and soy sauce ({Q soy}) and fry, stirring constantly. {FRY 3}", "fire": "high", "ok": "The rice is hot, the grains separate and slightly crisp.", "why": "Don’t stir too often — let the rice catch a little."},
+    {"t": "Sprinkle with spring onion ({Q greenonion})."}
+   ],
+   "swap": "Prawns — chicken or ham. Peas — corn. Add a drop of sesame oil."
+  },
+  "de": {
+   "prep": [
+    ["rice", "am besten vorher oder am Vortag kochen — kalter Reis klebt beim Braten nicht"],
+    ["shrimp", "auftauen und trocken tupfen"],
+    ["carrot", "fein würfeln"],
+    ["egg", "mit einer Prise Salz verquirlen"],
+    ["greenonion", "in Ringe schneiden"]
+   ],
+   "steps": [
+    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, kochen und zum Abkühlen auf einem Teller ausbreiten. {BOIL 15}", "fire": "min", "why": "Heißer Reis wird matschig — mindestens 15 Minuten abkühlen lassen."},
+    {"t": "Eine Pfanne mit einem Drittel des Öls ({Q oil 0.33}) erhitzen, die Garnelen ({Q shrimp}) braten und herausnehmen. {FRY 3}", "fire": "high", "ok": "Die Garnelen sind rosa."},
+    {"t": "In einem weiteren Drittel Öl ({Q oil 0.33}) Karotte ({Q carrot}) und Erbsen ({Q peas}) braten. {FRY 3}", "fire": "high"},
+    {"t": "Das Gemüse zur Seite schieben, das Ei ({Q egg}) in die freie Stelle gießen, 30 Sekunden schnell rühren und dann mit dem Gemüse mischen.", "ok": "Das Ei ist in kleinen Stücken gestockt."},
+    {"t": "Restliches Öl ({Q oil 0.33}), Reis, Garnelen und Sojasoße ({Q soy}) dazugeben und unter ständigem Rühren braten. {FRY 3}", "fire": "high", "ok": "Der Reis ist heiß, die Körner sind locker und leicht knusprig.", "why": "Nicht zu oft rühren — den Reis etwas anrösten lassen."},
+    {"t": "Mit Frühlingszwiebeln ({Q greenonion}) bestreuen."}
+   ],
+   "swap": "Garnelen — Hähnchen oder Schinken. Erbsen — Mais. Einen Tropfen Sesamöl dazu."
+  }
+ }
+}
