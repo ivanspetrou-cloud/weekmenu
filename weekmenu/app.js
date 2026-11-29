@@ -955,7 +955,7 @@ function howHtml(r, sv, kit){
   if(!d) return `<div class="steps">${r.steps.map(s=>`<div class="st" role="button" tabindex="0"><p>${renderStep(s,kit)}</p></div>`).join('')}</div>`;
   const T = x => detText(x, r, sv, kit);
   const prep = (d.prep||[]).length ? `<div class="card dprep"><div class="dph"><b>Перед началом</b><span class="small">≈ ${Math.max(5,Math.round((d.prep.length*2+2)/5)*5)} мин</span></div>${d.prep.map(([k,how])=>{ const it=k&&r.I.find(x=>x.k===k);
-      return `<div class="dpr">${k?`<div class="dpn"><b>${esc(ING[k][0])}</b>${it&&it.g?`<span class="am">${fmtQtyPlain(k, it.g*sv)}</span>`:''}</div>`:''}<div class="${k?'small':''}">${T(how).html}</div></div>`; }).join('')}</div>` : '';
+      return `<div class="dpr">${k?`<div class="dpn"><b>${esc(ING[k][0])}</b>${it&&it.g?`<span class="am">${fmtQty(k, it.g*sv)}</span>`:''}</div>`:''}<div class="${k?'small':''}">${T(how).html}</div></div>`; }).join('')}</div>` : '';
   const steps = d.steps.map((s,i)=>{ const main=T(s.t), subs=(s.sub||[]).map(T), min=main.min+subs.reduce((a,x)=>a+x.min,0), chips=main.chips.concat(...subs.map(x=>x.chips));
     const key = r.id+':'+i, run = TIMERS[key];
     return `<div class="dst" data-dst="${i}" role="button" tabindex="0"><span class="dn" data-ring="${esc(key)}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="rgba(43,27,85,.12)" stroke-width="3"/><circle class="rg" cx="18" cy="18" r="16" fill="none" stroke="#D91E46" stroke-width="3" stroke-linecap="round" stroke-dasharray="100.5" stroke-dashoffset="${run?100.5*(1-tProg(run)):100.5}" transform="rotate(-90 18 18)"/></svg><i>${i+1}</i></span>
