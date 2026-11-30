@@ -275,7 +275,7 @@ private fun MainHost(env: AppEnv) {
         // нижняя панель: выбранная вкладка — тёмная плашка вокруг иконки и подписи
         Column(Modifier.fillMaxWidth().background(Theme.paper).navigationBarsPadding()) {
             Box(Modifier.fillMaxWidth().height(2.dp).background(Theme.ink.copy(alpha = 0.12f)))
-            Row(Modifier.fillMaxWidth().height(68.dp).padding(horizontal = 8.dp, vertical = 7.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(Modifier.fillMaxWidth().height(72.dp).padding(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 tabs.forEachIndexed { i, (_, label, icon) ->
                     val on = nav.tab == i
                     val bg by androidx.compose.animation.animateColorAsState(if (on) Theme.ink else Color.Transparent, tween(200), label = "tabBg")
