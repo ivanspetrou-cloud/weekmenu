@@ -1003,7 +1003,7 @@ R('wb-keema','Кима — пряный фарш с горошком','Инди�
 
 R('wb-lasagna-ricotta','Лазанья с рикоттой и шпинатом','Вегетарианская лазанья с томатным соусом и сырами.','ld','ita',60,3,
  'plate|#C0432E|casserole,spinach|basil',
- 'lasagna 70, ricotta 60, egg 15, spinach 80, tomatoescan 150, mozzarella 25, parmesan 5, garlic 3, basil 3, herbs, nutmeg, salt, pepper',
+ 'lasagna 70, ricotta 60, egg 15, spinach 40, tomatoescan 150, mozzarella 25, parmesan 5, garlic 3, basil 3, herbs, nutmeg, salt, pepper',
  ['Прогрей томаты с чесноком, травами и солью. {STEW 10}','Смешай рикотту с яйцом, рубленым шпинатом, мускатом, солью и перцем.','Собери слоями: соус, листы лазаньи, рикотта, снова соус.','Сверху моцарелла и пармезан, накрой фольгой. {BAKE 190 35}','Дай постоять 10 минут, посыпь базиликом.'],
  WB('Basic Lasagna','Basic_Lasagna'));
 
