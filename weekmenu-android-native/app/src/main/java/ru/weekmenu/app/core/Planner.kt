@@ -61,6 +61,12 @@ class Planner(val catalog: Catalog, val state: AppState) {
     // ── калории ──
 
     companion object {
+        fun ageIssue(a: Int?): String? = if (a == null || a in 10..100) null else Loc.pick("Возраст — от 10 до 100 лет", "Age must be 10–100", "Alter: 10 bis 100 Jahre")
+        fun heightIssue(h: Double?): String? = if (h == null || h in 120.0..230.0) null else Loc.pick("Рост — от 120 до 230 см", "Height must be 120–230 cm", "Größe: 120 bis 230 cm")
+        fun weightIssue(w: Double?): String? = if (w == null || w in 30.0..300.0) null else Loc.pick("Вес — от 30 до 300 кг", "Weight must be 30–300 kg", "Gewicht: 30 bis 300 kg")
+        /** Что не так с введёнными числами (пустые поля не считаются ошибкой). */
+        fun rangeIssue(p: Person): String? = ageIssue(p.age) ?: heightIssue(p.height) ?: weightIssue(p.weight)
+
         fun isComplete(p: Person): Boolean {
             if (p.sex != "m" && p.sex != "f") return false
             val a = p.age ?: return false; val h = p.height ?: return false; val w = p.weight ?: return false

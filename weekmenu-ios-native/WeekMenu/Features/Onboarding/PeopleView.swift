@@ -29,7 +29,10 @@ final class PeopleViewModel: StoreViewModel {
         if ppl.contains(where: { $0.name.isEmpty }) { return toast(t("Впиши имя каждому")) }
         if Set(ppl.map { $0.name.lowercased() }).count < ppl.count { return toast(t("Имена должны отличаться")) }
         if ppl.contains(where: { $0.sex != "m" && $0.sex != "f" }) { return toast(t("Выбери пол у каждого — от него зависит расчёт калорий")) }
-        if !ppl.allSatisfy(Planner.isComplete) { return toast(t("Заполни возраст, рост и вес у всех")) }
+        for p in ppl {
+            if let issue = Planner.rangeIssue(p) { return toast(p.name + ": " + issue) }
+        }
+        if let p = ppl.first(where: { !Planner.isComplete($0) }) { return toast(p.name + ": " + t("Заполни возраст, рост и вес у всех")) }
         onNext()
     }
 }
@@ -85,9 +88,9 @@ private struct PersonCard: View {
             Segmented(options: [("f", t("Женщина")), ("m", t("Мужчина"))], selection: person.sex) { v in vm.edit(index) { $0.sex = v } }
                 .accessibilityLabel(t("Пол"))
             HStack(spacing: 10) {
-                NumberField(label: t("Возраст"), placeholder: t("лет"), value: person.age.map { Double($0) }, decimal: false) { v in vm.edit(index) { $0.age = v.map { Int($0) } } }
-                NumberField(label: t("Рост, см"), placeholder: t("см"), value: person.height, decimal: false) { v in vm.edit(index) { $0.height = v } }
-                NumberField(label: t("Вес, кг"), placeholder: t("кг"), value: person.weight, decimal: true) { v in vm.edit(index) { $0.weight = v } }
+                NumberField(label: t("Возраст"), placeholder: t("лет"), value: person.age.map { Double($0) }, decimal: false, invalid: Planner.ageIssue(person.age) != nil) { v in vm.edit(index) { $0.age = v.map { Int($0) } } }
+                NumberField(label: t("Рост, см"), placeholder: t("см"), value: person.height, decimal: false, invalid: Planner.heightIssue(person.height) != nil) { v in vm.edit(index) { $0.height = v } }
+                NumberField(label: t("Вес, кг"), placeholder: t("кг"), value: person.weight, decimal: true, invalid: Planner.weightIssue(person.weight) != nil) { v in vm.edit(index) { $0.weight = v } }
             }
             VStack(alignment: .leading, spacing: 6) {
                 Text(t("Активность в среднем за день")).font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
@@ -112,7 +115,9 @@ private struct PersonCard: View {
     }
 
     @ViewBuilder private var calcBox: some View {
-        if let c = vm.calories(person) {
+        if let issue = Planner.rangeIssue(person) {
+            Text(issue).font(Theme.body(14, .bold)).foregroundColor(Theme.cherry)
+        } else if let c = vm.calories(person) {
             HStack {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(t("Расход в день")).font(Theme.small)
@@ -138,6 +143,7 @@ private struct NumberField: View {
     let placeholder: String
     let value: Double?
     let decimal: Bool
+    var invalid: Bool = false
     let onChange: (Double?) -> Void
     @State private var text = ""
 
@@ -148,7 +154,7 @@ private struct NumberField: View {
                 .keyboardType(decimal ? .decimalPad : .numberPad)
                 .font(Theme.body(18, .bold)).foregroundColor(Theme.ink)
                 .padding(.horizontal, 10).frame(height: 46)
-                .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5)))
+                .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).stroke(invalid ? Theme.cherry : Theme.ink, lineWidth: invalid ? 2.5 : 1.5)))
                 .onChange(of: text) { s in
                     let v = Double(s.replacingOccurrences(of: ",", with: "."))
                     if v != value { onChange(v) }

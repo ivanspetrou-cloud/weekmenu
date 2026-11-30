@@ -181,7 +181,8 @@ class PeopleVM(private val env: AppEnv) {
             ppl.any { it.name.isEmpty() } -> env.toast(t("Впиши имя каждому"))
             ppl.map { it.name.lowercase() }.toSet().size < ppl.size -> env.toast(t("Имена должны отличаться"))
             ppl.any { it.sex != "m" && it.sex != "f" } -> env.toast(t("Выбери пол у каждого — от него зависит расчёт калорий"))
-            !ppl.all { Planner.isComplete(it) } -> env.toast(t("Заполни возраст, рост и вес у всех"))
+            ppl.any { Planner.rangeIssue(it) != null } -> ppl.first { Planner.rangeIssue(it) != null }.let { env.toast(it.name + ": " + Planner.rangeIssue(it)) }
+            !ppl.all { Planner.isComplete(it) } -> env.toast(ppl.first { !Planner.isComplete(it) }.name + ": " + t("Заполни возраст, рост и вес у всех"))
             else -> env.nav.next(Step.PEOPLE)
         }
     }
@@ -209,9 +210,9 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
         }
         Segmented(listOf("f" to t("Женщина"), "m" to t("Мужчина")), person.sex) { v -> vm.edit(index) { it.copy(sex = v) } }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            NumberField(t("Возраст"), t("лет"), person.age?.toDouble(), false, Modifier.weight(1f)) { v -> vm.edit(index) { it.copy(age = v?.toInt()) } }
-            NumberField(t("Рост, см"), t("см"), person.height, false, Modifier.weight(1f)) { v -> vm.edit(index) { it.copy(height = v) } }
-            NumberField(t("Вес, кг"), t("кг"), person.weight, true, Modifier.weight(1f)) { v -> vm.edit(index) { it.copy(weight = v) } }
+            NumberField(t("Возраст"), t("лет"), person.age?.toDouble(), false, Modifier.weight(1f), Planner.ageIssue(person.age) != null) { v -> vm.edit(index) { it.copy(age = v?.toInt()) } }
+            NumberField(t("Рост, см"), t("см"), person.height, false, Modifier.weight(1f), Planner.heightIssue(person.height) != null) { v -> vm.edit(index) { it.copy(height = v) } }
+            NumberField(t("Вес, кг"), t("кг"), person.weight, true, Modifier.weight(1f), Planner.weightIssue(person.weight) != null) { v -> vm.edit(index) { it.copy(weight = v) } }
         }
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(t("Активность в среднем за день"), style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft))
@@ -237,7 +238,10 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
             SmallText(Activity.of(person.activity).hint)
         }
         val c = Planner.calc(person)
-        if (c != null) {
+        val issue = Planner.rangeIssue(person)
+        if (issue != null) {
+            Text(issue, style = Theme.body(14f, FontWeight.Bold, Theme.cherry))
+        } else if (c != null) {
             Row(Modifier.fillMaxWidth().clip(FieldShape).background(Theme.lemon.copy(alpha = 0.5f)).padding(12.dp)) {
                 Column(Modifier.weight(1f)) {
                     Text(t("Расход в день"), style = Theme.small.copy(color = Theme.ink))
@@ -255,13 +259,13 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
 @Composable
 fun Field(
     value: String, placeholder: String, modifier: Modifier = Modifier, big: Boolean = false, capitalize: Boolean = false,
-    keyboard: KeyboardType = KeyboardType.Text, onChange: (String) -> Unit,
+    keyboard: KeyboardType = KeyboardType.Text, invalid: Boolean = false, onChange: (String) -> Unit,
 ) {
     val style = if (big) Theme.body(18f, FontWeight.Bold) else Theme.body(16f, FontWeight.SemiBold)
     BasicTextField(
         value, onChange, singleLine = true, textStyle = style, cursorBrush = SolidColor(Theme.cherry),
         keyboardOptions = KeyboardOptions(capitalization = if (capitalize) KeyboardCapitalization.Words else KeyboardCapitalization.None, keyboardType = keyboard, autoCorrectEnabled = false),
-        modifier = modifier.height(46.dp).clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(1.5.dp, Theme.ink, FieldShape),
+        modifier = modifier.height(46.dp).clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(if (invalid) 2.5.dp else 1.5.dp, if (invalid) Theme.cherry else Theme.ink, FieldShape),
         decorationBox = { inner ->
             Box(Modifier.fillMaxSize().padding(horizontal = 12.dp), contentAlignment = Alignment.CenterStart) {
                 if (value.isEmpty()) Text(placeholder, style = style.copy(color = Theme.inkSoft.copy(alpha = 0.55f)))
@@ -273,11 +277,11 @@ fun Field(
 
 /** Поле для числа: хранит набранный текст, наружу отдаёт число (или null). */
 @Composable
-private fun NumberField(label: String, placeholder: String, value: Double?, decimal: Boolean, modifier: Modifier, onChange: (Double?) -> Unit) {
+private fun NumberField(label: String, placeholder: String, value: Double?, decimal: Boolean, modifier: Modifier, invalid: Boolean = false, onChange: (Double?) -> Unit) {
     var text by rememberSaveable { mutableStateOf(value?.let { if (decimal) Loc.dec(it) else it.toInt().toString() } ?: "") }
     Column(modifier, verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(label, style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis)
-        Field(text, placeholder, Modifier.fillMaxWidth(), big = true, keyboard = if (decimal) KeyboardType.Decimal else KeyboardType.Number) { s ->
+        Field(text, placeholder, Modifier.fillMaxWidth(), big = true, keyboard = if (decimal) KeyboardType.Decimal else KeyboardType.Number, invalid = invalid) { s ->
             val clean = s.filter { it.isDigit() || it == ',' || it == '.' }.take(6)
             text = clean
             val v = clean.replace(',', '.').toDoubleOrNull()

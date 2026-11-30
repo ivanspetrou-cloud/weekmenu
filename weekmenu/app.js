@@ -130,6 +130,11 @@ function available(ignoreVotes){
 /* ───────── калории ───────── */
 const ACT = [[1.2,'Сидячий образ жизни','офис, почти без спорта'],[1.375,'Лёгкая активность','прогулки, 1–3 тренировки в неделю'],[1.55,'Средняя активность','3–5 тренировок или работа на ногах'],[1.725,'Высокая активность','6–7 тренировок или физический труд'],[1.9,'Очень высокая','спорт дважды в день']];
 const GOALS = [['intense','Интенсивное похудение',.75,'Быстрый результат, держать не дольше 4–6 недель'],['loss','Похудение',.82,'Стабильный темп, без жёстких ограничений'],['gentle','Похудение и баланс',.9,'Мягко, почти незаметно для режима'],['balance','Баланс',1,'Поддерживать вес и есть разнообразно']];
+const numOf = v => v===''||v==null ? null : +v;
+const ageIssue = v => { const a=numOf(v); return a==null||(a>=10&&a<=100) ? null : 'Возраст — от 10 до 100 лет'; };
+const hIssue = v => { const a=numOf(v); return a==null||(a>=120&&a<=230) ? null : 'Рост — от 120 до 230 см'; };
+const wIssue = v => { const a=numOf(v); return a==null||(a>=30&&a<=300) ? null : 'Вес — от 30 до 300 кг'; };
+const rangeIssue = p => ageIssue(p.age)||hIssue(p.h)||wIssue(p.w);
 const personOk = p => (p.sex==='m'||p.sex==='f') && p.age>=10 && p.age<=100 && p.h>=120 && p.h<=230 && p.w>=30 && p.w<=300;
 function calc(p, goalKey){
   if(!personOk(p)) return null;
@@ -477,11 +482,15 @@ function scPeople(){
         if(S.people.some(p=>!p.name)) return toast('Впиши имя каждому');
         if(new Set(S.people.map(p=>p.name.toLowerCase())).size<S.people.length) return toast('Имена должны отличаться');
         if(S.people.some(p=>p.sex!=='m'&&p.sex!=='f')) return toast('Выбери пол у каждого — от него зависит расчёт калорий');
-        if(!S.people.every(personOk)) return toast('Заполни возраст, рост и вес у всех');
+        const bad = S.people.find(p=>rangeIssue(p)); if(bad) return toast(bad.name+': '+T(rangeIssue(bad)));
+        const inc = S.people.find(p=>!personOk(p)); if(inc) return toast(inc.name+': '+T('Заполни возраст, рост и вес у всех'));
         save(); setStep('goals'); };
       S.people.forEach((_,i)=>upd(i));
     };
-    const upd = i => { const c = calc(S.people[i]); const box = el.querySelector('#calc'+i); if(box) box.innerHTML = c ? `<span>Расход в день<br><b class="num">${nf(c.tdee)}</b> ккал</span><span style="text-align:right">Базовый обмен<br><b class="num">${nf(c.bmr)}</b> ккал</span>` : '<span class="small">Заполни возраст, рост и вес — посчитаю расход калорий.</span>'; };
+    const upd = i => { const p = S.people[i];
+      [['a',ageIssue(p.age)],['h',hIssue(p.h)],['w',wIssue(p.w)]].forEach(([k,bad])=>{ const f=el.querySelector('#'+k+i); if(f) f.classList.toggle('bad',!!bad); });
+      const c = calc(p); const box = el.querySelector('#calc'+i); const issue = rangeIssue(p);
+      if(box) box.innerHTML = issue ? `<span class="badtxt">${esc(T(issue))}</span>` : c ? `<span>Расход в день<br><b class="num">${nf(c.tdee)}</b> ккал</span><span style="text-align:right">Базовый обмен<br><b class="num">${nf(c.bmr)}</b> ккал</span>` : '<span class="small">Заполни возраст, рост и вес — посчитаю расход калорий.</span>'; };
     draw();
   });
 }

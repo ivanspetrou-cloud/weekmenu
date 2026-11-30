@@ -77,8 +77,28 @@ struct Planner {
 
     static func isComplete(_ p: Person) -> Bool {
         guard p.sex == "m" || p.sex == "f", let a = p.age, let h = p.height, let w = p.weight else { return false }
-        return (10...100).contains(a) && (120...230).contains(h) && (30...300).contains(w)
+        return ageRange.contains(a) && heightRange.contains(h) && weightRange.contains(w)
     }
+
+    /// Допустимые значения: возраст, рост, вес.
+    static let ageRange: ClosedRange<Int> = 10...100
+    static let heightRange: ClosedRange<Double> = 120...230
+    static let weightRange: ClosedRange<Double> = 30...300
+
+    static func ageIssue(_ a: Int?) -> String? {
+        guard let a, !ageRange.contains(a) else { return nil }
+        return Loc.pick("Возраст — от 10 до 100 лет", "Age must be 10–100", "Alter: 10 bis 100 Jahre")
+    }
+    static func heightIssue(_ h: Double?) -> String? {
+        guard let h, !heightRange.contains(h) else { return nil }
+        return Loc.pick("Рост — от 120 до 230 см", "Height must be 120–230 cm", "Größe: 120 bis 230 cm")
+    }
+    static func weightIssue(_ w: Double?) -> String? {
+        guard let w, !weightRange.contains(w) else { return nil }
+        return Loc.pick("Вес — от 30 до 300 кг", "Weight must be 30–300 kg", "Gewicht: 30 bis 300 kg")
+    }
+    /// Что не так с введёнными числами (пустые поля не считаются ошибкой).
+    static func rangeIssue(_ p: Person) -> String? { ageIssue(p.age) ?? heightIssue(p.height) ?? weightIssue(p.weight) }
 
     static func calc(_ p: Person, goal: String? = nil) -> Calories? {
         guard isComplete(p), let age = p.age, let h = p.height, let w = p.weight else { return nil }
