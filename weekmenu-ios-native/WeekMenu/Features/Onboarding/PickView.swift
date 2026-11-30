@@ -76,7 +76,7 @@ private struct DeckView: View {
         let top = Array(deck.prefix(3))
         VStack(spacing: 12) {
             GeometryReader { g in
-                ZStack {
+                ZStack(alignment: .top) {
                     if top.isEmpty {
                         done.frame(width: g.size.width, height: g.size.height)
                     }
@@ -95,7 +95,8 @@ private struct DeckView: View {
         let dx = isTop ? drag.width : 0
         let progress = min(1, abs(dx) / 110)
         return DeckCard(recipe: r, planner: vm.planner, voter: vm.voter, likeOpacity: isTop && dx > 0 ? progress : 0, nopeOpacity: isTop && dx < 0 ? progress : 0)
-            .frame(width: size.width, height: size.height)
+            // нижние карточки выглядывают на 14/28 pt — оставляем им место, чтобы колода не наезжала на кнопки
+            .frame(width: size.width, height: max(0, size.height - 34))
             .scaleEffect(scale(isTop: isTop, depth: depth))
             .offset(x: isTop ? drag.width : 0, y: offsetY(isTop: isTop, depth: depth))
             .rotationEffect(.degrees(isTop ? Double(drag.width / 16) : 0), anchor: .bottom)
@@ -166,7 +167,7 @@ private struct DeckView: View {
             roundButton("heart.fill", color: Theme.cherry, fg: .white, label: t("Нравится")) { if let id = topId { fly(id, like: true, width: 400) } }
                 .disabled(topId == nil)
         }
-        .padding(.bottom, 4)
+        .padding(.bottom, 8)
     }
 
     private func roundButton(_ icon: String, color: Color, fg: Color, label: String, action: @escaping () -> Void) -> some View {
@@ -215,7 +216,7 @@ private struct DeckCard: View {
             .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Theme.paper).overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Theme.ink, lineWidth: 2)))
             .padding(12)
         }
-        .overlay(alignment: .topLeading) { others.padding(14) }
+        .overlay(alignment: .topLeading) { others.padding(14).opacity(1 - max(likeOpacity, nopeOpacity)) }
         .overlay(alignment: .topLeading) { stamp(t("ХОЧУ"), Theme.leaf, -14).opacity(likeOpacity).padding(22) }
         .overlay(alignment: .topTrailing) { stamp(t("НЕТ"), Theme.cherry, 14).opacity(nopeOpacity).padding(22) }
         .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous).stroke(Theme.ink, lineWidth: 2.5))

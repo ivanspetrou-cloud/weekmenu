@@ -92,6 +92,7 @@ import ru.weekmenu.app.ui.TimeTag
 import ru.weekmenu.app.ui.inkCard
 import ru.weekmenu.app.ui.pressable
 import kotlin.math.abs
+import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
@@ -245,7 +246,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                     Box(
                         Modifier
                             .fillMaxSize()
-                            .padding(bottom = 6.dp)
+                            // нижние карточки выглядывают на 14/28 dp — оставляем им место, чтобы колода не наезжала на кнопки
+                            .padding(bottom = 34.dp)
                             .offset { if (isTop) IntOffset(dx.value.roundToInt(), (dy.value * 0.25f).roundToInt()) else IntOffset(0, with(density) { ty.dp.roundToPx() }) }
                             .graphicsLayer {
                                 scaleX = sc; scaleY = sc
@@ -292,7 +294,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
         }
         // кнопки под колодой
         val topId = top.firstOrNull()?.id
-        Row(Modifier.fillMaxWidth().padding(bottom = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
+        Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
             RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topId != null) { topId?.let { fly(it, false, 1200f) } }
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(t("← не хочу · хочу →"), style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft))
@@ -346,7 +348,8 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
         }
         // как оценили другие
         val others = pl.people.filter { it.id != voter && pl.vote(it.id, recipe.id) != 0 }
-        if (others.isNotEmpty()) Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        // при свайпе плашки уступают место штампу «ХОЧУ»/«НЕТ»
+        if (others.isNotEmpty()) Column(Modifier.padding(14.dp).alpha(1f - max(likeAlpha, nopeAlpha)), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             others.forEach { p ->
                 val yes = pl.vote(p.id, recipe.id) == 1
                 Text(Txt.wants(p.name, yes), style = Theme.body(13f, FontWeight.Bold),
