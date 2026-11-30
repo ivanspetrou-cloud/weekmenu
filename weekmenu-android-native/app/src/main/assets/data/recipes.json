@@ -3354,6 +3354,10 @@
     "g": 20
    },
    {
+    "k": "oil",
+    "g": 5
+   },
+   {
     "k": "salt",
     "g": 0
    },
@@ -3377,22 +3381,22 @@
     "Отвари рис до полуготовности. {BOIL 8}",
     "Мелко нашинкуй капусту, натри морковь и лук.",
     "Смешай фарш, рис, овощи, соль и перец. Сформуй продолговатые котлеты.",
-    "Выложи в форму, залей томатами, смешанными со сметаной и 50 мл воды.",
-    "{BAKE 190 35}"
+    "Обжарь котлеты на масле с двух сторон. {FRY 6}",
+    "Залей томатами, смешанными со сметаной и 100 мл воды. {STEW 30}"
    ],
    "en": [
     "Parboil the rice. {BOIL 8}",
     "Finely shred the cabbage and grate the carrot and onion.",
     "Mix the mince, rice, vegetables, salt and pepper. Shape oblong patties.",
-    "Place in a dish and cover with tomatoes mixed with sour cream and 50 ml water.",
-    "{BAKE 190 35}"
+    "Brown the patties in oil on both sides. {FRY 6}",
+    "Pour over tomatoes mixed with sour cream and 100 ml water. {STEW 30}"
    ],
    "de": [
     "Reis halb gar kochen. {BOIL 8}",
     "Kohl fein hobeln, Karotte und Zwiebel reiben.",
     "Hackfleisch, Reis, Gemüse, Salz und Pfeffer mischen. Längliche Frikadellen formen.",
-    "In eine Form legen und mit Tomaten, gemischt mit saurer Sahne und 50 ml Wasser, übergießen.",
-    "{BAKE 190 35}"
+    "Die Frikadellen in Öl von beiden Seiten anbraten. {FRY 6}",
+    "Mit Tomaten, gemischt mit saurer Sahne und 100 ml Wasser, übergießen. {STEW 30}"
    ]
   }
  },

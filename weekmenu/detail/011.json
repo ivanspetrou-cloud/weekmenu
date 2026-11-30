@@ -2,57 +2,165 @@
  "buckwheat-beef": {
   "ru": {
    "prep": [
-    ["beef", "обсуши, нарежь кусочками 2 см поперёк волокон"],
-    ["onion", "нарежь кубиками"],
-    ["carrot", "натри на крупной тёрке"],
-    ["mushrooms", "протри и нарежь четвертинками"],
-    ["buckwheat", "промой"],
-    ["", "Вскипяти чайник."]
+    [
+     "beef",
+     "обсуши, нарежь кусочками 2 см поперёк волокон"
+    ],
+    [
+     "onion",
+     "нарежь кубиками"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "mushrooms",
+     "протри и нарежь четвертинками"
+    ],
+    [
+     "buckwheat",
+     "промой"
+    ],
+    [
+     "",
+     "Вскипяти чайник."
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в сотейнике с толстым дном, обжарь говядину ({Q beef}) в один слой. {FRY 8}", "fire": "high", "ok": "Мясо со всех сторон коричневое, сок выпарился.", "why": "Если мясо пускает сок — дай ему выкипеть, только потом пойдёт корочка."},
-    {"t": "Добавь лук, морковь ({Q carrot}) и грибы ({Q mushrooms}). {FRY 6}", "fire": "mid", "ok": "Грибы подрумянились, лук мягкий."},
-    {"t": "Вмешай томатную пасту ({Q tomatopaste}) и прогрей 1 минуту, посоли и поперчи.", "why": "Паста, прогретая в масле, теряет кислинку и даёт глубокий цвет."},
-    {"t": "Высыпь гречку ({Q buckwheat}) ровным слоем, залей кипятком ({ML 120}), не перемешивая. Доведи до кипения, убавь огонь до минимума и плотно накрой. {STEW 30}", "fire": "min", "ok": "Вода впиталась, гречка рассыпчатая, мясо мягкое."},
-    {"t": "Перемешай, накрой и дай постоять 10 минут."}
+    {
+     "t": "Разогрей масло ({Q oil}) в сотейнике с толстым дном, обжарь говядину ({Q beef}) в один слой. {FRY 8}",
+     "fire": "high",
+     "ok": "Мясо со всех сторон коричневое, сок выпарился.",
+     "why": "Если мясо пускает сок — дай ему выкипеть, только потом пойдёт корочка."
+    },
+    {
+     "t": "Добавь лук, морковь ({Q carrot}) и грибы ({Q mushrooms}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Грибы подрумянились, лук мягкий."
+    },
+    {
+     "t": "Вмешай томатную пасту ({Q tomatopaste}) и прогрей 1 минуту, посоли и поперчи.",
+     "why": "Паста, прогретая в масле, теряет кислинку и даёт глубокий цвет."
+    },
+    {
+     "t": "Высыпь гречку ({Q buckwheat}) ровным слоем, залей кипятком ({ML 120}), не перемешивая. Доведи до кипения, убавь огонь до минимума и плотно накрой. {STEW 30}",
+     "fire": "min",
+     "ok": "Вода впиталась, гречка рассыпчатая, мясо мягкое."
+    },
+    {
+     "t": "Перемешай, накрой и дай постоять 10 минут."
+    }
    ],
    "fix": "Гречка твёрдая, а воды нет — 3–4 ложки кипятка и ещё 10 минут. Мясо жёсткое — в следующий раз туши говядину 20 минут до гречки.",
    "swap": "Говядина — свининой или куриным бедром (бедро быстрее, мясо можно не предварительно тушить). Грибы — болгарским перцем."
   },
   "en": {
    "prep": [
-    ["beef", "pat dry and cut into 2 cm pieces across the grain"],
-    ["onion", "dice"],
-    ["carrot", "grate coarsely"],
-    ["mushrooms", "wipe and quarter"],
-    ["buckwheat", "rinse"],
-    ["", "Boil the kettle."]
+    [
+     "beef",
+     "pat dry and cut into 2 cm pieces across the grain"
+    ],
+    [
+     "onion",
+     "dice"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "mushrooms",
+     "wipe and quarter"
+    ],
+    [
+     "buckwheat",
+     "rinse"
+    ],
+    [
+     "",
+     "Boil the kettle."
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a heavy-based pan and brown the beef ({Q beef}) in a single layer. {FRY 8}", "fire": "high", "ok": "The meat is brown all over and the juices have evaporated.", "why": "If the meat releases juice, let it boil off — only then will it brown."},
-    {"t": "Add the onion, carrot ({Q carrot}) and mushrooms ({Q mushrooms}). {FRY 6}", "fire": "mid", "ok": "The mushrooms are browned and the onion soft."},
-    {"t": "Stir in the tomato paste ({Q tomatopaste}), cook for 1 minute and season.", "why": "Paste cooked in oil loses its sharpness and gives a deep colour."},
-    {"t": "Scatter the buckwheat ({Q buckwheat}) in an even layer and pour over boiling water ({ML 120}) without stirring. Bring to the boil, turn the heat right down and cover tightly. {STEW 30}", "fire": "min", "ok": "The water has been absorbed, the buckwheat is fluffy and the meat tender."},
-    {"t": "Stir, cover and leave for 10 minutes."}
+    {
+     "t": "Heat the oil ({Q oil}) in a heavy-based pan and brown the beef ({Q beef}) in a single layer. {FRY 8}",
+     "fire": "high",
+     "ok": "The meat is brown all over and the juices have evaporated.",
+     "why": "If the meat releases juice, let it boil off — only then will it brown."
+    },
+    {
+     "t": "Add the onion, carrot ({Q carrot}) and mushrooms ({Q mushrooms}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The mushrooms are browned and the onion soft."
+    },
+    {
+     "t": "Stir in the tomato paste ({Q tomatopaste}), cook for 1 minute and season.",
+     "why": "Paste cooked in oil loses its sharpness and gives a deep colour."
+    },
+    {
+     "t": "Scatter the buckwheat ({Q buckwheat}) in an even layer and pour over boiling water ({ML 120}) without stirring. Bring to the boil, turn the heat right down and cover tightly. {STEW 30}",
+     "fire": "min",
+     "ok": "The water has been absorbed, the buckwheat is fluffy and the meat tender."
+    },
+    {
+     "t": "Stir, cover and leave for 10 minutes."
+    }
    ],
    "fix": "Buckwheat hard but no water left — 3–4 spoonfuls of boiling water and 10 more minutes. Tough meat — next time simmer the beef for 20 minutes before adding the buckwheat.",
    "swap": "Beef — pork or chicken thigh (thigh is quicker). Mushrooms — bell pepper."
   },
   "de": {
    "prep": [
-    ["beef", "trocken tupfen und quer zur Faser in 2 cm große Stücke schneiden"],
-    ["onion", "würfeln"],
-    ["carrot", "grob reiben"],
-    ["mushrooms", "abreiben und vierteln"],
-    ["buckwheat", "waschen"],
-    ["", "Wasserkocher anstellen."]
+    [
+     "beef",
+     "trocken tupfen und quer zur Faser in 2 cm große Stücke schneiden"
+    ],
+    [
+     "onion",
+     "würfeln"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "mushrooms",
+     "abreiben und vierteln"
+    ],
+    [
+     "buckwheat",
+     "waschen"
+    ],
+    [
+     "",
+     "Wasserkocher anstellen."
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem Topf mit dickem Boden erhitzen und das Rindfleisch ({Q beef}) in einer Lage anbraten. {FRY 8}", "fire": "high", "ok": "Das Fleisch ist rundum braun, der Saft verdampft.", "why": "Tritt Saft aus, ihn verkochen lassen — erst dann bräunt das Fleisch."},
-    {"t": "Zwiebel, Karotte ({Q carrot}) und Pilze ({Q mushrooms}) dazugeben. {FRY 6}", "fire": "mid", "ok": "Die Pilze sind gebräunt, die Zwiebel weich."},
-    {"t": "Tomatenmark ({Q tomatopaste}) unterrühren, 1 Minute anrösten, salzen und pfeffern.", "why": "Im Öl angeröstetes Tomatenmark verliert die Säure und gibt eine tiefe Farbe."},
-    {"t": "Den Buchweizen ({Q buckwheat}) gleichmäßig darüberstreuen und ohne Rühren mit kochendem Wasser ({ML 120}) übergießen. Aufkochen, auf kleinste Stufe stellen und fest zudecken. {STEW 30}", "fire": "min", "ok": "Das Wasser ist aufgesogen, der Buchweizen locker, das Fleisch zart."},
-    {"t": "Umrühren, zudecken und 10 Minuten ziehen lassen."}
+    {
+     "t": "Das Öl ({Q oil}) in einem Topf mit dickem Boden erhitzen und das Rindfleisch ({Q beef}) in einer Lage anbraten. {FRY 8}",
+     "fire": "high",
+     "ok": "Das Fleisch ist rundum braun, der Saft verdampft.",
+     "why": "Tritt Saft aus, ihn verkochen lassen — erst dann bräunt das Fleisch."
+    },
+    {
+     "t": "Zwiebel, Karotte ({Q carrot}) und Pilze ({Q mushrooms}) dazugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Pilze sind gebräunt, die Zwiebel weich."
+    },
+    {
+     "t": "Tomatenmark ({Q tomatopaste}) unterrühren, 1 Minute anrösten, salzen und pfeffern.",
+     "why": "Im Öl angeröstetes Tomatenmark verliert die Säure und gibt eine tiefe Farbe."
+    },
+    {
+     "t": "Den Buchweizen ({Q buckwheat}) gleichmäßig darüberstreuen und ohne Rühren mit kochendem Wasser ({ML 120}) übergießen. Aufkochen, auf kleinste Stufe stellen und fest zudecken. {STEW 30}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, der Buchweizen locker, das Fleisch zart."
+    },
+    {
+     "t": "Umrühren, zudecken und 10 Minuten ziehen lassen."
+    }
    ],
    "fix": "Buchweizen hart, kein Wasser mehr — 3–4 Löffel kochendes Wasser und weitere 10 Minuten. Fleisch zäh — nächstes Mal das Rind 20 Minuten vor dem Buchweizen schmoren.",
    "swap": "Rind — Schwein oder Hähnchenschenkel (Schenkel geht schneller). Pilze — Paprika."
@@ -61,57 +169,171 @@
  "beef-broccoli": {
   "ru": {
    "prep": [
-    ["beef", "подморозь 15 минут в морозилке — так легче резать; нарежь тонкими полосками 3–4 мм поперёк волокон"],
-    ["broccoli", "разбери на небольшие соцветия"],
-    ["garlic", "натри"],
-    ["ginger", "натри"],
-    ["rice", "промой"],
-    ["", "Соус: смешай соевый соус, мёд, чеснок и имбирь."]
+    [
+     "beef",
+     "подморозь 15 минут в морозилке — так легче резать; нарежь тонкими полосками 3–4 мм поперёк волокон"
+    ],
+    [
+     "broccoli",
+     "разбери на небольшие соцветия"
+    ],
+    [
+     "garlic",
+     "натри"
+    ],
+    [
+     "ginger",
+     "натри"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "",
+     "Соус: смешай соевый соус, мёд, чеснок и имбирь."
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — приготовь брокколи и мясо."},
-    {"t": "Приготовь брокколи ({Q broccoli}) на пару. {STEAM 4}", "ok": "Ярко-зелёная и хрустит — дойдёт в сковороде."},
-    {"t": "Раскали сковороду с маслом ({Q oil}) почти до дыма, выложи говядину ({Q beef}) одним слоем. {FRY 4}", "fire": "high", "sub": ["Первую минуту не трогай, затем быстро перемешивай."], "ok": "Полоски коричневые снаружи, внутри ещё чуть розовые.", "why": "Тонкое мясо на сильном огне готовится за минуты — дольше станет резиновым."},
-    {"t": "Влей соус ({Q soy} соевого соуса, {Q honey} мёда), добавь брокколи и перемешивай 1 минуту.", "ok": "Соус обволок мясо и блестит."},
-    {"t": "Разложи рис, сверху говядину с брокколи, посыпь кунжутом ({Q sesame})."}
+    {
+     "t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}",
+     "fire": "min",
+     "par": "Пока варится рис — приготовь брокколи и мясо."
+    },
+    {
+     "t": "Приготовь брокколи ({Q broccoli}) на пару. {STEAM 4}",
+     "ok": "Ярко-зелёная и хрустит — дойдёт в сковороде."
+    },
+    {
+     "t": "Раскали сковороду с маслом ({Q oil}) почти до дыма, выложи говядину ({Q beef}) одним слоем. {FRY 4}",
+     "fire": "high",
+     "sub": [
+      "Первую минуту не трогай, затем быстро перемешивай."
+     ],
+     "ok": "Полоски коричневые снаружи, внутри ещё чуть розовые.",
+     "why": "Тонкое мясо на сильном огне готовится за минуты — дольше станет резиновым."
+    },
+    {
+     "t": "Влей соус ({Q soy} соевого соуса, {Q honey} мёда), добавь брокколи и перемешивай 1 минуту.",
+     "ok": "Соус обволок мясо и блестит."
+    },
+    {
+     "t": "Разложи рис, сверху говядину с брокколи, посыпь кунжутом ({Q sesame})."
+    }
    ],
    "fix": "Мясо жёсткое — резали вдоль волокон или жарили долго. Соус жидкий — щепотка крахмала в ложке воды, прогрей 30 секунд.",
    "swap": "Говядина — курицей или свининой. Мёд — сахаром. Рис — лапшой."
   },
   "en": {
    "prep": [
-    ["beef", "freeze for 15 minutes to make slicing easier; cut into thin 3–4 mm strips across the grain"],
-    ["broccoli", "break into small florets"],
-    ["garlic", "grate"],
-    ["ginger", "grate"],
-    ["rice", "rinse"],
-    ["", "Sauce: mix the soy sauce, honey, garlic and ginger."]
+    [
+     "beef",
+     "freeze for 15 minutes to make slicing easier; cut into thin 3–4 mm strips across the grain"
+    ],
+    [
+     "broccoli",
+     "break into small florets"
+    ],
+    [
+     "garlic",
+     "grate"
+    ],
+    [
+     "ginger",
+     "grate"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "",
+     "Sauce: mix the soy sauce, honey, garlic and ginger."
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, prepare the broccoli and beef."},
-    {"t": "Steam the broccoli ({Q broccoli}). {STEAM 4}", "ok": "Bright green and crunchy — it finishes in the pan."},
-    {"t": "Heat a pan with the oil ({Q oil}) until almost smoking and add the beef ({Q beef}) in a single layer. {FRY 4}", "fire": "high", "sub": ["Leave it for the first minute, then stir quickly."], "ok": "The strips are brown outside and still slightly pink inside.", "why": "Thin meat on high heat cooks in minutes — any longer and it goes rubbery."},
-    {"t": "Pour in the sauce ({Q soy} soy sauce, {Q honey} honey), add the broccoli and toss for 1 minute.", "ok": "The sauce coats the meat and looks glossy."},
-    {"t": "Spoon out the rice, top with the beef and broccoli and sprinkle with sesame ({Q sesame})."}
+    {
+     "t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "par": "While the rice cooks, prepare the broccoli and beef."
+    },
+    {
+     "t": "Steam the broccoli ({Q broccoli}). {STEAM 4}",
+     "ok": "Bright green and crunchy — it finishes in the pan."
+    },
+    {
+     "t": "Heat a pan with the oil ({Q oil}) until almost smoking and add the beef ({Q beef}) in a single layer. {FRY 4}",
+     "fire": "high",
+     "sub": [
+      "Leave it for the first minute, then stir quickly."
+     ],
+     "ok": "The strips are brown outside and still slightly pink inside.",
+     "why": "Thin meat on high heat cooks in minutes — any longer and it goes rubbery."
+    },
+    {
+     "t": "Pour in the sauce ({Q soy} soy sauce, {Q honey} honey), add the broccoli and toss for 1 minute.",
+     "ok": "The sauce coats the meat and looks glossy."
+    },
+    {
+     "t": "Spoon out the rice, top with the beef and broccoli and sprinkle with sesame ({Q sesame})."
+    }
    ],
    "fix": "Tough beef — cut along the grain or cooked too long. Thin sauce — a pinch of starch in a spoonful of water, heat for 30 seconds.",
    "swap": "Beef — chicken or pork. Honey — sugar. Rice — noodles."
   },
   "de": {
    "prep": [
-    ["beef", "15 Minuten anfrieren — dann lässt es sich leichter schneiden; quer zur Faser in dünne 3–4 mm Streifen schneiden"],
-    ["broccoli", "in kleine Röschen teilen"],
-    ["garlic", "reiben"],
-    ["ginger", "reiben"],
-    ["rice", "waschen"],
-    ["", "Soße: Sojasoße, Honig, Knoblauch und Ingwer verrühren."]
+    [
+     "beef",
+     "15 Minuten anfrieren — dann lässt es sich leichter schneiden; quer zur Faser in dünne 3–4 mm Streifen schneiden"
+    ],
+    [
+     "broccoli",
+     "in kleine Röschen teilen"
+    ],
+    [
+     "garlic",
+     "reiben"
+    ],
+    [
+     "ginger",
+     "reiben"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "",
+     "Soße: Sojasoße, Honig, Knoblauch und Ingwer verrühren."
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, Brokkoli und Fleisch vorbereiten."},
-    {"t": "Den Brokkoli ({Q broccoli}) dämpfen. {STEAM 4}", "ok": "Leuchtend grün und knackig — er gart in der Pfanne fertig."},
-    {"t": "Eine Pfanne mit dem Öl ({Q oil}) fast bis zum Rauchen erhitzen und das Rindfleisch ({Q beef}) in einer Lage hineingeben. {FRY 4}", "fire": "high", "sub": ["Die erste Minute nicht bewegen, dann schnell rühren."], "ok": "Die Streifen sind außen braun, innen noch leicht rosa.", "why": "Dünnes Fleisch gart bei starker Hitze in Minuten — länger wird es zäh."},
-    {"t": "Die Soße ({Q soy} Sojasoße, {Q honey} Honig) dazugießen, Brokkoli dazugeben und 1 Minute schwenken.", "ok": "Die Soße überzieht das Fleisch und glänzt."},
-    {"t": "Reis anrichten, Rind mit Brokkoli darauf und mit Sesam ({Q sesame}) bestreuen."}
+    {
+     "t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "par": "Während der Reis kocht, Brokkoli und Fleisch vorbereiten."
+    },
+    {
+     "t": "Den Brokkoli ({Q broccoli}) dämpfen. {STEAM 4}",
+     "ok": "Leuchtend grün und knackig — er gart in der Pfanne fertig."
+    },
+    {
+     "t": "Eine Pfanne mit dem Öl ({Q oil}) fast bis zum Rauchen erhitzen und das Rindfleisch ({Q beef}) in einer Lage hineingeben. {FRY 4}",
+     "fire": "high",
+     "sub": [
+      "Die erste Minute nicht bewegen, dann schnell rühren."
+     ],
+     "ok": "Die Streifen sind außen braun, innen noch leicht rosa.",
+     "why": "Dünnes Fleisch gart bei starker Hitze in Minuten — länger wird es zäh."
+    },
+    {
+     "t": "Die Soße ({Q soy} Sojasoße, {Q honey} Honig) dazugießen, Brokkoli dazugeben und 1 Minute schwenken.",
+     "ok": "Die Soße überzieht das Fleisch und glänzt."
+    },
+    {
+     "t": "Reis anrichten, Rind mit Brokkoli darauf und mit Sesam ({Q sesame}) bestreuen."
+    }
    ],
    "fix": "Fleisch zäh — längs zur Faser geschnitten oder zu lange gebraten. Soße zu dünn — eine Prise Stärke in einem Löffel Wasser, 30 Sekunden erhitzen.",
    "swap": "Rind — Hähnchen oder Schwein. Honig — Zucker. Reis — Nudeln."
@@ -120,51 +342,138 @@
  "pork-cabbage": {
   "ru": {
    "prep": [
-    ["pork", "обсуши, нарежь кусочками 2 см"],
-    ["cabbage", "тонко нашинкуй"],
-    ["carrot", "натри на крупной тёрке"],
-    ["onion", "нарежь кубиками"]
+    [
+     "pork",
+     "обсуши, нарежь кусочками 2 см"
+    ],
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "onion",
+     "нарежь кубиками"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь свинину ({Q pork}). {FRY 8}", "fire": "high", "ok": "Румяная со всех сторон."},
-    {"t": "Добавь лук и морковь ({Q carrot}), готовь 4 минуты, помешивая.", "fire": "mid"},
-    {"t": "Добавь капусту ({Q cabbage}), томатную пасту ({Q tomatopaste}), лавровый лист, соль и воду ({ML 100}). Перемешай.", "why": "Капусты кажется много — за 10 минут она уменьшится вдвое."},
-    {"t": "Накрой и туши, помешивая раз в 10 минут. {STEW 30}", "fire": "low", "ok": "Капуста мягкая и сладкая, свинина легко режется ложкой.", "why": "Если капуста пригорает — добавь пару ложек воды."},
-    {"t": "Убери лавровый лист, попробуй и досоли. Подавай с хлебом или картофелем."}
+    {
+     "t": "Разогрей масло ({Q oil}) в сотейнике, обжарь свинину ({Q pork}). {FRY 8}",
+     "fire": "high",
+     "ok": "Румяная со всех сторон."
+    },
+    {
+     "t": "Добавь лук и морковь ({Q carrot}), готовь 4 минуты, помешивая.",
+     "fire": "mid"
+    },
+    {
+     "t": "Добавь капусту ({Q cabbage}), томатную пасту ({Q tomatopaste}), лавровый лист, соль и воду ({ML 100}). Перемешай.",
+     "why": "Капусты кажется много — за 10 минут она уменьшится вдвое."
+    },
+    {
+     "t": "Накрой и туши, помешивая раз в 10 минут. {STEW 30}",
+     "fire": "low",
+     "ok": "Капуста мягкая и сладкая, свинина легко режется ложкой.",
+     "why": "Если капуста пригорает — добавь пару ложек воды."
+    },
+    {
+     "t": "Убери лавровый лист, попробуй и досоли. Подавай с хлебом или картофелем."
+    }
    ],
    "fix": "Кисло — щепотка сахара. Водянисто — 5 минут без крышки на среднем огне.",
    "swap": "Свинина — курицей или сосисками. Свежая капуста — наполовину квашеной (будет кислее)."
   },
   "en": {
    "prep": [
-    ["pork", "pat dry and cut into 2 cm pieces"],
-    ["cabbage", "shred finely"],
-    ["carrot", "grate coarsely"],
-    ["onion", "dice"]
+    [
+     "pork",
+     "pat dry and cut into 2 cm pieces"
+    ],
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "onion",
+     "dice"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a deep pan and brown the pork ({Q pork}). {FRY 8}", "fire": "high", "ok": "Golden on all sides."},
-    {"t": "Add the onion and carrot ({Q carrot}) and cook for 4 minutes, stirring.", "fire": "mid"},
-    {"t": "Add the cabbage ({Q cabbage}), tomato paste ({Q tomatopaste}), bay leaf, salt and water ({ML 100}). Stir.", "why": "It looks like a lot of cabbage — it halves within 10 minutes."},
-    {"t": "Cover and simmer, stirring every 10 minutes. {STEW 30}", "fire": "low", "ok": "The cabbage is soft and sweet and the pork cuts easily with a spoon.", "why": "If the cabbage catches, add a couple of spoonfuls of water."},
-    {"t": "Remove the bay leaf, taste and add salt. Serve with bread or potatoes."}
+    {
+     "t": "Heat the oil ({Q oil}) in a deep pan and brown the pork ({Q pork}). {FRY 8}",
+     "fire": "high",
+     "ok": "Golden on all sides."
+    },
+    {
+     "t": "Add the onion and carrot ({Q carrot}) and cook for 4 minutes, stirring.",
+     "fire": "mid"
+    },
+    {
+     "t": "Add the cabbage ({Q cabbage}), tomato paste ({Q tomatopaste}), bay leaf, salt and water ({ML 100}). Stir.",
+     "why": "It looks like a lot of cabbage — it halves within 10 minutes."
+    },
+    {
+     "t": "Cover and simmer, stirring every 10 minutes. {STEW 30}",
+     "fire": "low",
+     "ok": "The cabbage is soft and sweet and the pork cuts easily with a spoon.",
+     "why": "If the cabbage catches, add a couple of spoonfuls of water."
+    },
+    {
+     "t": "Remove the bay leaf, taste and add salt. Serve with bread or potatoes."
+    }
    ],
    "fix": "Too sour — a pinch of sugar. Watery — 5 minutes uncovered on medium heat.",
    "swap": "Pork — chicken or sausages. Fresh cabbage — half sauerkraut (more sour)."
   },
   "de": {
    "prep": [
-    ["pork", "trocken tupfen und in 2 cm große Stücke schneiden"],
-    ["cabbage", "fein hobeln"],
-    ["carrot", "grob reiben"],
-    ["onion", "würfeln"]
+    [
+     "pork",
+     "trocken tupfen und in 2 cm große Stücke schneiden"
+    ],
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "onion",
+     "würfeln"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und das Schweinefleisch ({Q pork}) anbraten. {FRY 8}", "fire": "high", "ok": "Rundum gebräunt."},
-    {"t": "Zwiebel und Karotte ({Q carrot}) dazugeben und 4 Minuten unter Rühren garen.", "fire": "mid"},
-    {"t": "Kohl ({Q cabbage}), Tomatenmark ({Q tomatopaste}), Lorbeerblatt, Salz und Wasser ({ML 100}) dazugeben. Umrühren.", "why": "Es scheint viel Kohl zu sein — in 10 Minuten halbiert er sich."},
-    {"t": "Zudecken und schmoren, alle 10 Minuten umrühren. {STEW 30}", "fire": "low", "ok": "Der Kohl ist weich und süß, das Fleisch lässt sich mit dem Löffel teilen.", "why": "Setzt der Kohl an, ein paar Löffel Wasser dazugeben."},
-    {"t": "Lorbeer entfernen, abschmecken und salzen. Mit Brot oder Kartoffeln servieren."}
+    {
+     "t": "Das Öl ({Q oil}) in einem Topf erhitzen und das Schweinefleisch ({Q pork}) anbraten. {FRY 8}",
+     "fire": "high",
+     "ok": "Rundum gebräunt."
+    },
+    {
+     "t": "Zwiebel und Karotte ({Q carrot}) dazugeben und 4 Minuten unter Rühren garen.",
+     "fire": "mid"
+    },
+    {
+     "t": "Kohl ({Q cabbage}), Tomatenmark ({Q tomatopaste}), Lorbeerblatt, Salz und Wasser ({ML 100}) dazugeben. Umrühren.",
+     "why": "Es scheint viel Kohl zu sein — in 10 Minuten halbiert er sich."
+    },
+    {
+     "t": "Zudecken und schmoren, alle 10 Minuten umrühren. {STEW 30}",
+     "fire": "low",
+     "ok": "Der Kohl ist weich und süß, das Fleisch lässt sich mit dem Löffel teilen.",
+     "why": "Setzt der Kohl an, ein paar Löffel Wasser dazugeben."
+    },
+    {
+     "t": "Lorbeer entfernen, abschmecken und salzen. Mit Brot oder Kartoffeln servieren."
+    }
    ],
    "fix": "Zu sauer — eine Prise Zucker. Wässrig — 5 Minuten ohne Deckel bei mittlerer Hitze.",
    "swap": "Schwein — Hähnchen oder Würstchen. Frischer Kohl — zur Hälfte Sauerkraut (säuerlicher)."
@@ -173,110 +482,293 @@
  "lazy-golubtsy": {
   "ru": {
    "prep": [
-    ["rice", "промой"],
-    ["cabbage", "очень мелко нашинкуй"],
-    ["carrot", "натри на мелкой тёрке"],
-    ["onion", "натри на мелкой тёрке"],
-    ["", "Смажь форму маслом и включи духовку."]
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "cabbage",
+     "очень мелко нашинкуй"
+    ],
+    [
+     "carrot",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "onion",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Отвари рис ({Q rice}) в подсоленной воде до полуготовности, слей. {BOIL 8}", "ok": "Рис снаружи мягкий, в центре твёрдый.", "why": "Дойдёт в духовке, впитав соус."},
-    {"t": "Смешай фарш ({Q turkeymince}), рис, капусту ({Q cabbage}), морковь ({Q carrot}), лук, соль и перец. Вымешай рукой 1 минуту.", "ok": "Масса однородная и держит форму."},
-    {"t": "Мокрыми руками сформуй продолговатые котлеты и выложи в форму плотно друг к другу."},
-    {"t": "Смешай томаты ({Q tomatoescan}) со сметаной ({Q sourcream}), водой ({ML 50}) и щепоткой соли, залей голубцы.", "why": "Соус должен покрывать их наполовину — верх подрумянится, низ протушится."},
-    {"t": "{BAKE 190 35}", "ok": "Сверху румяные, соус загустел и пузырится, внутри фарш белый.", "why": "Если верх темнеет слишком быстро — накрой фольгой."}
+    {
+     "t": "Отвари рис ({Q rice}) в подсоленной воде до полуготовности, слей. {BOIL 8}",
+     "ok": "Рис снаружи мягкий, в центре твёрдый.",
+     "why": "Дойдёт в соусе и впитает его."
+    },
+    {
+     "t": "Смешай фарш ({Q turkeymince}), рис, капусту ({Q cabbage}), морковь ({Q carrot}), лук, соль и перец. Вымешай рукой 1 минуту.",
+     "ok": "Масса однородная и держит форму."
+    },
+    {
+     "t": "Мокрыми руками сформуй продолговатые котлеты толщиной 2–3 см."
+    },
+    {
+     "t": "Разогрей масло ({Q oil}) и обжарь котлеты по 3 минуты с каждой стороны. {FRY 6}",
+     "fire": "mid",
+     "ok": "С обеих сторон румяная корочка.",
+     "why": "Корочка держит форму, и при тушении котлеты не развалятся."
+    },
+    {
+     "t": "Смешай томаты ({Q tomatoescan}) со сметаной ({Q sourcream}), водой ({ML 100}) и щепоткой соли, залей котлеты. {STEW 30}",
+     "fire": "low",
+     "ok": "Соус загустел, внутри фарш белый, капуста мягкая.",
+     "why": "Соус должен покрывать котлеты наполовину. Если выкипает — подлей немного воды."
+    }
    ],
-   "fix": "Разваливаются — капуста была крупной или фарш жидкий; добавь ложку манки. Сухо — больше соуса или воды.",
+   "fix": "Разваливаются — капуста была крупной или фарш жидкий; добавь ложку манки и не переворачивай, пока не схватится корочка. Сухо — больше соуса или воды.",
    "swap": "Индейка — смешанным фаршем. Рис — гречкой. Сметана — йогуртом."
   },
   "en": {
    "prep": [
-    ["rice", "rinse"],
-    ["cabbage", "shred very finely"],
-    ["carrot", "grate finely"],
-    ["onion", "grate finely"],
-    ["", "Grease a baking dish and preheat the oven."]
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "cabbage",
+     "shred very finely"
+    ],
+    [
+     "carrot",
+     "grate finely"
+    ],
+    [
+     "onion",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Boil the rice ({Q rice}) in salted water until half-cooked and drain. {BOIL 8}", "ok": "The rice is soft outside and firm in the centre.", "why": "It finishes in the oven, soaking up the sauce."},
-    {"t": "Mix the mince ({Q turkeymince}), rice, cabbage ({Q cabbage}), carrot ({Q carrot}), onion, salt and pepper. Knead with your hand for 1 minute.", "ok": "The mixture is even and holds its shape."},
-    {"t": "With wet hands shape oval patties and pack them tightly into the dish."},
-    {"t": "Mix the tomatoes ({Q tomatoescan}) with the sour cream ({Q sourcream}), water ({ML 50}) and a pinch of salt and pour over.", "why": "The sauce should come halfway up — the tops brown and the bottoms braise."},
-    {"t": "{BAKE 190 35}", "ok": "Browned on top, the sauce thick and bubbling, the meat white inside.", "why": "If the tops darken too fast, cover with foil."}
+    {
+     "t": "Boil the rice ({Q rice}) in salted water until half-cooked and drain. {BOIL 8}",
+     "ok": "The rice is soft outside and firm in the centre.",
+     "why": "It finishes in the sauce, soaking it up."
+    },
+    {
+     "t": "Mix the mince ({Q turkeymince}), rice, cabbage ({Q cabbage}), carrot ({Q carrot}), onion, salt and pepper. Knead with your hand for 1 minute.",
+     "ok": "The mixture is even and holds its shape."
+    },
+    {
+     "t": "With wet hands shape oval patties 2–3 cm thick."
+    },
+    {
+     "t": "Heat the oil ({Q oil}) and brown the patties for 3 minutes on each side. {FRY 6}",
+     "fire": "mid",
+     "ok": "A golden crust on both sides.",
+     "why": "The crust holds them together so they don't fall apart while braising."
+    },
+    {
+     "t": "Mix the tomatoes ({Q tomatoescan}) with the sour cream ({Q sourcream}), water ({ML 100}) and a pinch of salt and pour over the patties. {STEW 30}",
+     "fire": "low",
+     "ok": "The sauce has thickened, the meat is white inside and the cabbage is soft.",
+     "why": "The sauce should come halfway up. If it cooks away, add a splash of water."
+    }
    ],
-   "fix": "Falling apart — cabbage too coarse or mixture too wet; add a spoonful of semolina. Dry — more sauce or water.",
+   "fix": "Falling apart — cabbage too coarse or mixture too wet; add a spoonful of semolina and don't turn them until the crust sets. Dry — more sauce or water.",
    "swap": "Turkey — mixed mince. Rice — buckwheat. Sour cream — yogurt."
   },
   "de": {
    "prep": [
-    ["rice", "waschen"],
-    ["cabbage", "sehr fein hobeln"],
-    ["carrot", "fein reiben"],
-    ["onion", "fein reiben"],
-    ["", "Eine Auflaufform einfetten und den Ofen vorheizen."]
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "cabbage",
+     "sehr fein hobeln"
+    ],
+    [
+     "carrot",
+     "fein reiben"
+    ],
+    [
+     "onion",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) in Salzwasser halb gar kochen und abgießen. {BOIL 8}", "ok": "Der Reis ist außen weich und innen noch fest.", "why": "Er gart im Ofen fertig und nimmt dabei die Soße auf."},
-    {"t": "Hack ({Q turkeymince}), Reis, Kohl ({Q cabbage}), Karotte ({Q carrot}), Zwiebel, Salz und Pfeffer mischen. 1 Minute mit der Hand kneten.", "ok": "Die Masse ist gleichmäßig und hält die Form."},
-    {"t": "Mit nassen Händen längliche Frikadellen formen und dicht nebeneinander in die Form legen."},
-    {"t": "Tomaten ({Q tomatoescan}) mit saurer Sahne ({Q sourcream}), Wasser ({ML 50}) und einer Prise Salz verrühren und darübergießen.", "why": "Die Soße soll bis zur Hälfte reichen — oben bräunen sie, unten schmoren sie."},
-    {"t": "{BAKE 190 35}", "ok": "Oben gebräunt, die Soße dick und blubbernd, das Hack innen weiß.", "why": "Werden sie oben zu schnell dunkel, mit Folie abdecken."}
+    {
+     "t": "Den Reis ({Q rice}) in Salzwasser halb gar kochen und abgießen. {BOIL 8}",
+     "ok": "Der Reis ist außen weich und innen noch fest.",
+     "why": "Er gart in der Soße fertig und nimmt sie auf."
+    },
+    {
+     "t": "Hack ({Q turkeymince}), Reis, Kohl ({Q cabbage}), Karotte ({Q carrot}), Zwiebel, Salz und Pfeffer mischen. 1 Minute mit der Hand kneten.",
+     "ok": "Die Masse ist gleichmäßig und hält die Form."
+    },
+    {
+     "t": "Mit nassen Händen längliche Frikadellen von 2–3 cm Dicke formen."
+    },
+    {
+     "t": "Das Öl ({Q oil}) erhitzen und die Frikadellen von jeder Seite 3 Minuten anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Auf beiden Seiten eine goldene Kruste.",
+     "why": "Die Kruste hält sie zusammen, damit sie beim Schmoren nicht zerfallen."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}) mit saurer Sahne ({Q sourcream}), Wasser ({ML 100}) und einer Prise Salz verrühren und über die Frikadellen gießen. {STEW 30}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt, das Hack innen weiß, der Kohl weich.",
+     "why": "Die Soße soll bis zur Hälfte reichen. Kocht sie ein, etwas Wasser nachgießen."
+    }
    ],
-   "fix": "Zerfallen — Kohl zu grob oder Masse zu feucht; einen Löffel Grieß dazu. Trocken — mehr Soße oder Wasser.",
+   "fix": "Zerfallen — Kohl zu grob oder Masse zu feucht; einen Löffel Grieß dazu und erst wenden, wenn die Kruste fest ist. Trocken — mehr Soße oder Wasser.",
    "swap": "Pute — gemischtes Hack. Reis — Buchweizen. Saure Sahne — Joghurt."
   }
  },
  "stuffed-peppers": {
   "ru": {
    "prep": [
-    ["bellpepper", "срежь верхушки, удали семена и перегородки; выбирай перцы, которые стоят ровно"],
-    ["rice", "промой"],
-    ["onion", "натри на мелкой тёрке"],
-    ["carrot", "натри на мелкой тёрке"],
-    ["cheese", "натри"]
+    [
+     "bellpepper",
+     "срежь верхушки, удали семена и перегородки; выбирай перцы, которые стоят ровно"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "onion",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "carrot",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "cheese",
+     "натри"
+    ]
    ],
    "steps": [
-    {"t": "Отвари рис ({Q rice}) в подсоленной воде до полуготовности и слей. {BOIL 8}", "ok": "Мягкий снаружи, твёрдый в центре."},
-    {"t": "Смешай фарш ({Q turkeymince}), рис, лук, морковь ({Q carrot}), соль и перец.", "par": "Включи духовку."},
-    {"t": "Начини перцы ({Q bellpepper}) не до верха, оставив 1 см, и поставь в форму вертикально, плотно друг к другу.", "why": "Рис набухнет, и начинка поднимется."},
-    {"t": "Залей томатами ({Q tomatoescan}) с водой ({ML 50}) и солью, посыпь перцы сыром ({Q cheese}).", "why": "Если перцы падают — подложи между ними половинки луковицы."},
-    {"t": "{BAKE 190 35}", "ok": "Перцы мягкие и сморщились, сыр золотистый, начинка горячая и белая внутри.", "why": "Проверь ножом: нож должен входить в стенку перца легко."}
+    {
+     "t": "Отвари рис ({Q rice}) в подсоленной воде до полуготовности и слей. {BOIL 8}",
+     "ok": "Мягкий снаружи, твёрдый в центре."
+    },
+    {
+     "t": "Смешай фарш ({Q turkeymince}), рис, лук, морковь ({Q carrot}), соль и перец.",
+     "par": "Включи духовку."
+    },
+    {
+     "t": "Начини перцы ({Q bellpepper}) не до верха, оставив 1 см, и поставь в форму вертикально, плотно друг к другу.",
+     "why": "Рис набухнет, и начинка поднимется."
+    },
+    {
+     "t": "Залей томатами ({Q tomatoescan}) с водой ({ML 50}) и солью, посыпь перцы сыром ({Q cheese}).",
+     "why": "Если перцы падают — подложи между ними половинки луковицы."
+    },
+    {
+     "t": "{BAKE 190 35}",
+     "ok": "Перцы мягкие и сморщились, сыр золотистый, начинка горячая и белая внутри.",
+     "why": "Проверь ножом: нож должен входить в стенку перца легко."
+    }
    ],
    "fix": "Начинка сырая, а сыр уже тёмный — накрой фольгой и ещё 10–15 минут. Перцы твёрдые — в следующий раз бланшируй их 3 минуты в кипятке.",
    "swap": "Индейка — смешанным фаршем. Рис — булгуром. Сыр — сметаной сверху при подаче."
   },
   "en": {
    "prep": [
-    ["bellpepper", "cut off the tops and remove the seeds and membranes; choose peppers that stand upright"],
-    ["rice", "rinse"],
-    ["onion", "grate finely"],
-    ["carrot", "grate finely"],
-    ["cheese", "grate"]
+    [
+     "bellpepper",
+     "cut off the tops and remove the seeds and membranes; choose peppers that stand upright"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "onion",
+     "grate finely"
+    ],
+    [
+     "carrot",
+     "grate finely"
+    ],
+    [
+     "cheese",
+     "grate"
+    ]
    ],
    "steps": [
-    {"t": "Boil the rice ({Q rice}) in salted water until half-cooked and drain. {BOIL 8}", "ok": "Soft outside, firm in the centre."},
-    {"t": "Mix the mince ({Q turkeymince}), rice, onion, carrot ({Q carrot}), salt and pepper.", "par": "Preheat the oven."},
-    {"t": "Fill the peppers ({Q bellpepper}), leaving 1 cm at the top, and stand them upright in a dish, packed tightly.", "why": "The rice swells and the filling rises."},
-    {"t": "Pour over the tomatoes ({Q tomatoescan}) with water ({ML 50}) and salt and sprinkle the peppers with cheese ({Q cheese}).", "why": "If the peppers topple, wedge onion halves between them."},
-    {"t": "{BAKE 190 35}", "ok": "The peppers are soft and wrinkled, the cheese golden and the filling hot and white inside.", "why": "Test with a knife: it should slide easily into the pepper wall."}
+    {
+     "t": "Boil the rice ({Q rice}) in salted water until half-cooked and drain. {BOIL 8}",
+     "ok": "Soft outside, firm in the centre."
+    },
+    {
+     "t": "Mix the mince ({Q turkeymince}), rice, onion, carrot ({Q carrot}), salt and pepper.",
+     "par": "Preheat the oven."
+    },
+    {
+     "t": "Fill the peppers ({Q bellpepper}), leaving 1 cm at the top, and stand them upright in a dish, packed tightly.",
+     "why": "The rice swells and the filling rises."
+    },
+    {
+     "t": "Pour over the tomatoes ({Q tomatoescan}) with water ({ML 50}) and salt and sprinkle the peppers with cheese ({Q cheese}).",
+     "why": "If the peppers topple, wedge onion halves between them."
+    },
+    {
+     "t": "{BAKE 190 35}",
+     "ok": "The peppers are soft and wrinkled, the cheese golden and the filling hot and white inside.",
+     "why": "Test with a knife: it should slide easily into the pepper wall."
+    }
    ],
    "fix": "Filling raw but cheese already dark — cover with foil and give it 10–15 more minutes. Hard peppers — next time blanch them for 3 minutes.",
    "swap": "Turkey — mixed mince. Rice — bulgur. Cheese — sour cream on top when serving."
   },
   "de": {
    "prep": [
-    ["bellpepper", "Deckel abschneiden, Kerne und Trennwände entfernen; Paprika nehmen, die gerade stehen"],
-    ["rice", "waschen"],
-    ["onion", "fein reiben"],
-    ["carrot", "fein reiben"],
-    ["cheese", "reiben"]
+    [
+     "bellpepper",
+     "Deckel abschneiden, Kerne und Trennwände entfernen; Paprika nehmen, die gerade stehen"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "onion",
+     "fein reiben"
+    ],
+    [
+     "carrot",
+     "fein reiben"
+    ],
+    [
+     "cheese",
+     "reiben"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) in Salzwasser halb gar kochen und abgießen. {BOIL 8}", "ok": "Außen weich, innen fest."},
-    {"t": "Hack ({Q turkeymince}), Reis, Zwiebel, Karotte ({Q carrot}), Salz und Pfeffer mischen.", "par": "Den Ofen vorheizen."},
-    {"t": "Die Paprika ({Q bellpepper}) füllen, dabei 1 cm Rand lassen, und aufrecht dicht nebeneinander in eine Form stellen.", "why": "Der Reis quillt und die Füllung steigt."},
-    {"t": "Mit Tomaten ({Q tomatoescan}), Wasser ({ML 50}) und Salz übergießen und die Paprika mit Käse ({Q cheese}) bestreuen.", "why": "Fallen die Paprika um, Zwiebelhälften dazwischenklemmen."},
-    {"t": "{BAKE 190 35}", "ok": "Die Paprika sind weich und runzelig, der Käse goldbraun, die Füllung heiß und innen weiß.", "why": "Mit einem Messer prüfen: es soll leicht in die Paprikawand gleiten."}
+    {
+     "t": "Den Reis ({Q rice}) in Salzwasser halb gar kochen und abgießen. {BOIL 8}",
+     "ok": "Außen weich, innen fest."
+    },
+    {
+     "t": "Hack ({Q turkeymince}), Reis, Zwiebel, Karotte ({Q carrot}), Salz und Pfeffer mischen.",
+     "par": "Den Ofen vorheizen."
+    },
+    {
+     "t": "Die Paprika ({Q bellpepper}) füllen, dabei 1 cm Rand lassen, und aufrecht dicht nebeneinander in eine Form stellen.",
+     "why": "Der Reis quillt und die Füllung steigt."
+    },
+    {
+     "t": "Mit Tomaten ({Q tomatoescan}), Wasser ({ML 50}) und Salz übergießen und die Paprika mit Käse ({Q cheese}) bestreuen.",
+     "why": "Fallen die Paprika um, Zwiebelhälften dazwischenklemmen."
+    },
+    {
+     "t": "{BAKE 190 35}",
+     "ok": "Die Paprika sind weich und runzelig, der Käse goldbraun, die Füllung heiß und innen weiß.",
+     "why": "Mit einem Messer prüfen: es soll leicht in die Paprikawand gleiten."
+    }
    ],
    "fix": "Füllung roh, Käse schon dunkel — mit Folie abdecken und weitere 10–15 Minuten. Paprika hart — nächstes Mal 3 Minuten blanchieren.",
    "swap": "Pute — gemischtes Hack. Reis — Bulgur. Käse — beim Servieren saure Sahne darauf."
