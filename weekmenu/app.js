@@ -717,8 +717,11 @@ function scPick(){
     el.innerHTML = `<div class="ptop"><button class="icon-btn" data-back aria-label="Назад"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12.5 4 6.5 10l6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h2>Что хочется?</h2><button class="icon-btn" id="filt" aria-label="Фильтры">${FILTER_ICO}<i class="fdot"></i></button></div>
       ${voterBar()}
       <div id="pbody"></div>
-      <div class="foot"><button class="btn primary gobtn" id="next">Собрать меню<span class="cnt" id="fc"></span></button></div>`;
+      <div class="foot"><button class="btn primary gobtn" id="next">${UI.browse?'Готово':'Собрать меню'}<span class="cnt" id="fc"></span></button></div>`;
     bindBack(el,'pick');
+    // открыто из «Рецептов»: «Назад» и «Готово» просто возвращают в приложение, меню не пересобирается
+    const leave = () => { UI.browse=false; UI.refresh=null; route(); };
+    if(UI.browse) el.querySelector('[data-back]').onclick = leave;
     const body = el.querySelector('#pbody');
     const fc = () => { const n = two ? av.filter(isMatch).length : av.filter(r=>V(voterId(),r.id)===1).length;
       el.querySelector('#fc').textContent = n ? `${n} ${two?plural(n,['совпадение','совпадения','совпадений']):plural(n,['блюдо','блюда','блюд'])}` : '';
@@ -732,7 +735,7 @@ function scPick(){
     UI.refresh = draw;
     bindVoter(el, draw);
     el.querySelector('#filt').onclick = () => openPickFilters(two, draw);
-    el.querySelector('#next').onclick = () => { UI.variants=null; setStep('variants'); };
+    el.querySelector('#next').onclick = UI.browse ? leave : () => { UI.variants=null; setStep('variants'); };
     draw();
   });
 }
@@ -872,11 +875,12 @@ function tabCook(el){
 }
 function tabRecipes(el){
   const all = Object.values(RX).filter(r=>!r.out);
-  el.innerHTML = voterBar() + `<input class="in" id="q" type="search" placeholder="Найти рецепт" value="${esc(UI.rq)}" aria-label="Поиск рецепта" style="margin-bottom:12px">
+  el.innerHTML = `<button class="opt" id="browse" style="margin-bottom:12px"><span class="t"><b>Листать карточки</b><span>Вправо — хочу, влево — нет. Меню не изменится, оценки учтутся при следующей сборке.</span></span></button>` + voterBar() + `<input class="in" id="q" type="search" placeholder="Найти рецепт" value="${esc(UI.rq)}" aria-label="Поиск рецепта" style="margin-bottom:12px">
     <div class="chips scroll" style="margin-bottom:10px">${PF.map(f=>`<button class="chip" data-rf="${f[0]}" aria-pressed="${UI.rFilter===f[0]}">${f[1]}</button>`).join('')}</div>
     <div id="aiSlot"></div>
     <p class="small" id="rc" style="margin:4px 0 10px"></p><div class="rgrid" id="grid"></div>`;
   const grid = el.querySelector('#grid');
+  el.querySelector('#browse').onclick = () => { UI.browse = true; $('#tabs').hidden = true; scPick(); };
   const draw = () => { const l = filterList(all, UI.rFilter, '', UI.rq).sort((a,b)=>(missingDev(a,S.kitchen).length-missingDev(b,S.kitchen).length)||a.name.localeCompare(b.name,'ru')); el.querySelector('#rc').textContent = `${l.length} ${plural(l.length,['рецепт','рецепта','рецептов'])}`; grid.innerHTML = l.map(r=>rcard(r)).join('') || '<p class="empty">Ничего не нашлось.</p>'; bindCards(grid); };
   el.querySelector('#q').oninput = e => { UI.rq = e.target.value; draw(); };
   UI.refresh = draw; bindVoter(el, draw);

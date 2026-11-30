@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.onboarding
 
+import ru.weekmenu.app.core.Loc
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
@@ -192,7 +193,8 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
         }
         BottomBar {
             val c = pick.counter()
-            PrimaryButton(if (c.isEmpty()) t("Собрать меню") else t("Собрать меню") + "  ·  " + c) { env.nav.go(Step.VARIANTS) }
+            if (env.nav.browsing) PrimaryButton(if (c.isEmpty()) Loc.pick("Готово", "Done", "Fertig") else Loc.pick("Готово", "Done", "Fertig") + "  ·  " + c) { env.nav.showMain() }
+            else PrimaryButton(if (c.isEmpty()) t("Собрать меню") else t("Собрать меню") + "  ·  " + c) { env.nav.go(Step.VARIANTS) }
         }
     }
 }

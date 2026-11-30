@@ -34,7 +34,7 @@ struct PickView: View {
             BottomBar {
                 Button(action: vm.next) {
                     HStack(spacing: 8) {
-                        Text(t("Собрать меню"))
+                        Text(vm.browsing ? Loc.pick("Готово", "Done", "Fertig") : t("Собрать меню"))
                         if !vm.counter.isEmpty {
                             Text(vm.counter).font(Theme.body(13, .bold)).padding(.horizontal, 8).padding(.vertical, 3)
                                 .background(Capsule().fill(Color.white.opacity(0.25)))

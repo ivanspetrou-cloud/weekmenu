@@ -5,6 +5,8 @@ final class RecipesViewModel: StoreViewModel {
     @Published var filter: RecipeFilter = .all
     @Published var voter = ""
     var onOpenRecipe: ((String) -> Void)?
+    /// Листать карточки со свайпами.
+    var onBrowse: (() -> Void)?
 
     override init(env: AppEnvironment) {
         super.init(env: env)
@@ -40,6 +42,15 @@ struct RecipesView: View {
         let list = vm.recipes
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 10) {
+                OptionRow(
+                    title: Loc.pick("Листать карточки", "Swipe through dishes", "Gerichte durchwischen"),
+                    subtitle: Loc.pick("Вправо — хочу, влево — нет. Меню не изменится, оценки учтутся при следующей сборке.",
+                                       "Right — want it, left — no. The menu stays as is; ratings count next time you build one.",
+                                       "Rechts — will ich, links — nein. Das Menü bleibt, die Bewertungen zählen beim nächsten Mal."),
+                    action: { vm.onBrowse?() }
+                ) {
+                    Image(systemName: "chevron.right").font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink)
+                }
                 if vm.people.count > 1 {
                     VoterBar(people: vm.people, selected: vm.voter, likes: vm.likeCount) { vm.voter = $0 }
                 }

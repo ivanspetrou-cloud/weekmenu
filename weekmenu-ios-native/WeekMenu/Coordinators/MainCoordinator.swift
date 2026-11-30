@@ -31,6 +31,7 @@ final class MainCoordinator: Coordinator {
 
         let recipesVM = RecipesViewModel(env: env)
         recipesVM.onOpenRecipe = { [weak self] id in self?.router.showRecipe(id) }
+        recipesVM.onBrowse = { [weak self] in self?.showBrowse() }
 
         tabBar.viewControllers = [
             tab(MenuView(vm: menuVM), title: t("Меню на неделю"), tab: t("Меню"), icon: "list.bullet.rectangle"),
@@ -52,6 +53,31 @@ final class MainCoordinator: Coordinator {
         let nav = UINavigationController(rootViewController: vc)
         nav.tabBarItem = UITabBarItem(title: tab, image: UIImage(systemName: icon), selectedImage: UIImage(systemName: icon + ".fill") ?? UIImage(systemName: icon))
         return nav
+    }
+
+    // MARK: свайпы из «Рецептов»
+
+    /// Колода карточек поверх приложения; «Готово» и «Назад» просто закрывают её.
+    private func showBrowse() {
+        let vm = PickViewModel(env: env)
+        vm.browsing = true
+        let nav = UINavigationController()
+        let pickRouter = RecipeRouter(env: env, presenter: nav)
+        let close: () -> Void = { [weak nav] in nav?.dismiss(animated: true) }
+        vm.onNext = close
+        vm.onOpenRecipe = { id in pickRouter.showRecipe(id) }
+        vm.onOpenFilters = { [weak nav, weak vm] in
+            guard let nav, let vm else { return }
+            var closeSheet: (() -> Void)?
+            let sheet = HostingController(rootView: PickFiltersView(vm: vm, onDone: { closeSheet?() }))
+            closeSheet = { [weak sheet] in sheet?.dismiss(animated: true) }
+            nav.presentSheet(sheet, detents: [.medium(), .large()])
+        }
+        let vc = HostingController(rootView: PickView(vm: vm, header: WizardHeader(index: 0, total: 0, onBack: close)))
+        vc.hidesNavigationBar = true
+        nav.viewControllers = [vc]
+        nav.modalPresentationStyle = .fullScreen
+        tabBar.present(nav, animated: true)
     }
 
     // MARK: настройки

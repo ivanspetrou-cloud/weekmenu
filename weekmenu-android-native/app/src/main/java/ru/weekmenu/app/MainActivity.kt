@@ -228,7 +228,7 @@ private fun OnboardingHost(env: AppEnv, pick: PickState) {
         (slideInHorizontally(tween(320, easing = FastOutSlowInEasing)) { it * dir } + fadeIn(tween(200))) togetherWith
             (slideOutHorizontally(tween(320, easing = FastOutSlowInEasing)) { -it / 3 * dir } + fadeOut(tween(200)))
     }, label = "step") { s ->
-        val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), Step.wizard.size, nav::back) }
+        val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), if (nav.browsing) 0 else Step.wizard.size, nav::back) }
         when (s) {
             Step.WELCOME, Step.APP -> WelcomeScreen { nav.go(Step.PEOPLE) }
             Step.PEOPLE -> PeopleScreen(env, header)

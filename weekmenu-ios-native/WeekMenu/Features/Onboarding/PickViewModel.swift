@@ -10,6 +10,8 @@ final class PickViewModel: StoreViewModel {
     @Published var mode: Mode = .deck
 
     var onNext: (() -> Void)?
+    /// Открыто из «Рецептов»: кнопка «Готово» вместо «Собрать меню», меню не пересобирается.
+    var browsing = false
     var onOpenRecipe: ((String) -> Void)?
     var onOpenFilters: (() -> Void)?
 

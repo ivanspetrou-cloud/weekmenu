@@ -92,6 +92,9 @@ class Nav(private val env: AppEnv) {
     var editing by mutableStateOf(false)
         private set
     private var startStep = Step.WELCOME
+    /** Свайпы открыты из «Рецептов»: «Готово» и «Назад» возвращают в приложение, меню не пересобирается. */
+    var browsing by mutableStateOf(false)
+        private set
     var tab by mutableIntStateOf(0)
     val sheets = mutableStateListOf<Sheet>()
     /** Меняется при смене языка или сбросе — экраны пересоздаются. */
@@ -114,7 +117,14 @@ class Nav(private val env: AppEnv) {
         mode = Mode.ONBOARDING
     }
 
-    fun showMain() { editing = false; mode = Mode.MAIN }
+    fun showMain() { editing = false; browsing = false; mode = Mode.MAIN }
+
+    /** Листать карточки из «Рецептов». Шаг в сохранённом состоянии не меняем. */
+    fun browse() {
+        sheets.clear()
+        showOnboarding(Step.PICK, editing = true)
+        browsing = true
+    }
 
     /** Открыть шаг настройки для правки. */
     fun edit(step: Step) {
@@ -139,6 +149,7 @@ class Nav(private val env: AppEnv) {
 
     fun back() {
         val cur = steps.lastOrNull() ?: return
+        if (browsing) { showMain(); return }
         if (editing && env.state.plan != null && (steps.size <= 1 || cur == startStep)) {
             env.update { it.copy(step = Step.APP) }
             showMain()

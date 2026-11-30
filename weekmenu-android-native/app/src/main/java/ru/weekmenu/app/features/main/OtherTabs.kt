@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.main
 
+import ru.weekmenu.app.ui.OptionRow
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -286,6 +287,15 @@ fun RecipesTab(env: AppEnv) {
         .map { it.first }
 
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = Theme.gutter, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        item {
+            OptionRow(
+                Loc.pick("Листать карточки", "Swipe through dishes", "Gerichte durchwischen"),
+                Loc.pick("Вправо — хочу, влево — нет. Меню не изменится, оценки учтутся при следующей сборке.",
+                    "Right — want it, left — no. The menu stays as is; ratings count next time you build one.",
+                    "Rechts — will ich, links — nein. Das Menü bleibt, die Bewertungen zählen beim nächsten Mal."),
+                onClick = { env.nav.browse() },
+            ) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Theme.ink) }
+        }
         if (st.people.size > 1) item {
             VoterBar(st.people, voter, { pid -> (st.votes[pid] ?: emptyMap()).values.count { it == 1 } }) { voter = it }
         }
