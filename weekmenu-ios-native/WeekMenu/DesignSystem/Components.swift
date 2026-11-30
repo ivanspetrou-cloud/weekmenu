@@ -21,14 +21,18 @@ struct DishImage: View {
     var corner: CGFloat = 16
 
     var body: some View {
-        Group {
-            if let ui = DishImages.image(id) {
-                Image(uiImage: ui).resizable().scaledToFill()
-            } else {
-                ZStack { Theme.lemon; Image(systemName: "fork.knife").font(.title2).foregroundColor(Theme.ink) }
+        // Color.clear берёт ровно предложенный размер, а картинка заполняет его поверх —
+        // иначе scaledToFill раздувает ширину родителя (карточка вылезала за экран)
+        Color.clear
+            .overlay {
+                if let ui = DishImages.image(id) {
+                    Image(uiImage: ui).resizable().scaledToFill()
+                } else {
+                    ZStack { Theme.lemon; Image(systemName: "fork.knife").font(.title2).foregroundColor(Theme.ink) }
+                }
             }
-        }
-        .clipShape(RoundedRectangle(cornerRadius: corner, style: .continuous))
+            .clipped()
+            .clipShape(RoundedRectangle(cornerRadius: corner, style: .continuous))
         .accessibilityHidden(true)
     }
 }
