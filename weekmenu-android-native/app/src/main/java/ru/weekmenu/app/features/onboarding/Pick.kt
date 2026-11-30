@@ -67,6 +67,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
 import ru.weekmenu.app.AppEnv
 import ru.weekmenu.app.Sheet
@@ -363,10 +364,13 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
 
 @Composable
 private fun Stamp(text: String, c: Color, angle: Float, modifier: Modifier) {
-    Text(text, style = Theme.display(30f).copy(color = c),
+    // у шрифта заголовков буквы выше строки: даём строке запас и не обрезаем её, иначе рамка режет буквы
+    Text(text, style = Theme.display(28f).copy(color = c, lineHeight = 40.sp,
+        lineHeightStyle = androidx.compose.ui.text.style.LineHeightStyle(androidx.compose.ui.text.style.LineHeightStyle.Alignment.Center, androidx.compose.ui.text.style.LineHeightStyle.Trim.None),
+        platformStyle = androidx.compose.ui.text.PlatformTextStyle(includeFontPadding = true)),
         // без clip: у шрифта высокие буквы, обрезка по рамке срезала их сверху
         modifier = modifier.rotate(angle).background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
-            .padding(horizontal = 14.dp, vertical = 8.dp))
+            .padding(horizontal = 14.dp, vertical = 2.dp))
 }
 
 /** Шторка фильтров выбора блюд. */
