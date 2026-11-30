@@ -188,7 +188,7 @@ fun AppRoot(env: AppEnv) {
                         onDismissRequest = { nav.sheets.remove(sheet) }, sheetState = state, containerColor = Theme.butter,
                         // шторка не залезает под строку состояния и вырез камеры
                         modifier = Modifier.statusBarsPadding().padding(top = 12.dp),
-                        dragHandle = { Box(Modifier.padding(top = 10.dp, bottom = 6.dp).size(36.dp, 5.dp).clip(CircleShape).background(Theme.ink.copy(alpha = 0.25f))) },
+                        dragHandle = if (full) null else ({ Box(Modifier.padding(top = 10.dp, bottom = 6.dp).size(36.dp, 5.dp).clip(CircleShape).background(Theme.ink.copy(alpha = 0.25f))) }),
                         contentWindowInsets = { androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0) },
                     ) {
                         when (sheet) {

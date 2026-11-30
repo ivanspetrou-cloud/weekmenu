@@ -144,6 +144,11 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
     Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(rememberScrollState())) {
         Box(Modifier.fillMaxWidth().height(300.dp)) {
             DishImage(r.id, Modifier.fillMaxSize(), 0.dp)
+            // полоска, за которую тянуть шторку, — прямо на картинке
+            Box(
+                Modifier.align(Alignment.TopCenter).padding(top = 10.dp).size(42.dp, 5.dp).clip(CircleShape)
+                    .background(Color.White.copy(alpha = 0.9f)).border(1.dp, Theme.ink.copy(alpha = 0.35f), CircleShape)
+            )
             Box(
                 Modifier.align(Alignment.TopEnd).padding(16.dp).size(40.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper)
                     .border(2.dp, Theme.ink, CircleShape).semantics { contentDescription = t("Закрыть") },
