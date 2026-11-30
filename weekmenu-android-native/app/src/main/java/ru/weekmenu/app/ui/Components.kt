@@ -53,6 +53,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.StrokeCap
@@ -110,7 +111,8 @@ fun Modifier.inkBackground(fill: Color = Theme.paper, radius: Dp = Theme.cardRad
             val r = CornerRadius(radius.toPx())
             val sh = shadow.toPx()
             if (sh > 0) drawRoundRect(Theme.ink, topLeft = Offset(0f, sh), size = size, cornerRadius = r)
-            drawRoundRect(fill, size = size, cornerRadius = r)
+            // полупрозрачная заливка не должна пропускать тень — смешиваем с фоном экрана
+            drawRoundRect(if (fill.alpha < 1f) fill.compositeOver(Theme.butter) else fill, size = size, cornerRadius = r)
             val sw = stroke.toPx()
             drawRoundRect(Theme.ink, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
                 cornerRadius = CornerRadius(radius.toPx() - sw / 2), style = Stroke(sw))
