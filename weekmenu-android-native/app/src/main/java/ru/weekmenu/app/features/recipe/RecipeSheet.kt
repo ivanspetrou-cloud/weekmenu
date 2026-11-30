@@ -210,7 +210,7 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                     append(t("По мотивам рецепта") + " ")
                     withStyle(SpanStyle(textDecoration = TextDecoration.Underline)) { append(src.title ?: t("источник")) }
                     src.license?.let { append(" ($it)") }
-                }, style = Theme.small, modifier = Modifier.clickable {
+                }, style = Theme.small, modifier = Modifier.clip(RoundedCornerShape(6.dp)).clickable {
                     runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(src.url))) }
                 })
             }
@@ -298,10 +298,10 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
                 Text(if (inPlan) t("как в плане — всем на все приёмы") else t("граммы ниже пересчитаются"), style = Theme.small)
             }
             Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.ink, CircleShape), verticalAlignment = Alignment.CenterVertically) {
-                Box(Modifier.size(40.dp, 38.dp).clickable { env.vibrate(longArrayOf(0, 8)); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { env.vibrate(longArrayOf(0, 8)); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Remove, null, tint = Theme.ink) }
                 AnimatedContent(servings, label = "sv") { Text(Loc.dec(it), style = Theme.body(17f, FontWeight.ExtraBold), modifier = Modifier.widthIn(min = 40.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center) }
-                Box(Modifier.size(40.dp, 38.dp).clickable { env.vibrate(longArrayOf(0, 8)); change(0.5) }.semantics { contentDescription = t("Больше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { env.vibrate(longArrayOf(0, 8)); change(0.5) }.semantics { contentDescription = t("Больше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Add, null, tint = Theme.ink) }
             }
         }
@@ -358,7 +358,7 @@ private fun ShortSteps(env: AppEnv, r: Recipe, done: Set<Int>, toggle: (Int) -> 
         r.steps.forEachIndexed { i, s ->
             val st = StepRenderer.render(s, env.state.kitchen)
             val isDone = i in done
-            Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.5f else 1f).semantics { selected = isDone }.clickable { toggle(i) }.padding(vertical = 6.dp),
+            Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.5f else 1f).semantics { selected = isDone }.clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StepNumber(i + 1, isDone, 0f)
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -402,7 +402,7 @@ private fun DetailedSteps(
             val minutes = main.minutes + subs.sumOf { it.minutes }
             val isDone = i in done
             Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.55f else 1f).semantics(mergeDescendants = true) { selected = isDone }
-                .clickable { toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                .clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StepNumber(i + 1, isDone, timers.progress(i))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     RichText(main, strike = isDone)

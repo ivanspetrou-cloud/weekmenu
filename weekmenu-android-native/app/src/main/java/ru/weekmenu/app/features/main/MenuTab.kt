@@ -204,7 +204,7 @@ fun MenuTab(env: AppEnv) {
 @Composable
 private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, note: String?, portions: List<Triple<ru.weekmenu.app.core.Person, Int, Int>>) {
     Row(
-        Modifier.clickable { env.nav.open(Sheet.Recipe(r.id, batchId)) }.inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
+        Modifier.pressable { env.nav.open(Sheet.Recipe(r.id, batchId)) }.inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {

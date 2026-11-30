@@ -46,6 +46,7 @@ import ru.weekmenu.app.core.Recipe
 import ru.weekmenu.app.core.Satiety
 import ru.weekmenu.app.core.Txt
 import ru.weekmenu.app.core.t
+import ru.weekmenu.app.ui.pressable
 import ru.weekmenu.app.ui.Avatar
 import ru.weekmenu.app.ui.DishImage
 import ru.weekmenu.app.ui.Flow
@@ -111,7 +112,7 @@ fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onS
 fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = true, onOpen: () -> Unit, onVote: (Int) -> Unit) {
     val v = voter?.let { pl.vote(it, recipe.id) } ?: 0
     Row(
-        Modifier.alpha(if (v == -1) 0.6f else 1f).clickable(onClick = onOpen).inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
+        Modifier.alpha(if (v == -1) 0.6f else 1f).pressable(onClick = onOpen).inkCard(radius = 18.dp, padding = 10.dp, shadow = 3.dp),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

@@ -214,7 +214,7 @@ private fun GroupHeader(icon: String, title: String, done: Int, total: Int, coll
 @Composable
 private fun ShopRow(title: String, qty: String?, extra: String?, on: Boolean, onClick: () -> Unit) {
     val box by animateColorAsState(if (on) Theme.leaf else Theme.paper, label = "box")
-    Row(Modifier.fillMaxWidth().semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
+    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Box(Modifier.size(24.dp).clip(RoundedCornerShape(7.dp)).background(box).border(2.dp, Theme.ink, RoundedCornerShape(7.dp)), contentAlignment = Alignment.Center) {
             if (on) Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(15.dp))
