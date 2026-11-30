@@ -25,6 +25,8 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -173,7 +175,9 @@ fun AppRoot(env: AppEnv) {
     val nav = env.nav
     key(nav.generation, Loc.lang) {
         val pick = remember { PickState(env) }
-        Box(Modifier.fillMaxSize().background(Theme.butter)) {
+        val focus = androidx.compose.ui.platform.LocalFocusManager.current
+        // тап по пустому месту — убрать клавиатуру
+        Box(Modifier.fillMaxSize().background(Theme.butter).pointerInput(Unit) { detectTapGestures { focus.clearFocus() } }) {
             AnimatedContent(nav.mode, transitionSpec = { fadeIn(tween(300)) togetherWith fadeOut(tween(200)) }, label = "mode") { mode ->
                 if (mode == Nav.Mode.MAIN) MainHost(env) else OnboardingHost(env, pick)
             }
@@ -217,7 +221,8 @@ private fun OnboardingHost(env: AppEnv, pick: PickState) {
     val step = nav.steps.lastOrNull() ?: Step.WELCOME
     var prevDepth by remember { mutableStateOf(nav.steps.size) }
     val forward = nav.steps.size >= prevDepth
-    LaunchedEffect(nav.steps.size) { prevDepth = nav.steps.size }
+    val focus = androidx.compose.ui.platform.LocalFocusManager.current
+    LaunchedEffect(nav.steps.size) { prevDepth = nav.steps.size; focus.clearFocus() }
     AnimatedContent(step, transitionSpec = {
         val dir = if (forward) 1 else -1
         (slideInHorizontally(tween(320, easing = FastOutSlowInEasing)) { it * dir } + fadeIn(tween(200))) togetherWith

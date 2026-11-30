@@ -28,12 +28,32 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window.tintColor = Theme.uiCherry
         window.overrideUserInterfaceStyle = .light
         self.window = window
+        // тап по любому пустому месту убирает клавиатуру; нажатия на кнопки и поля проходят как обычно
+        let tap = UITapGestureRecognizer(target: self, action: #selector(hideKeyboard))
+        tap.cancelsTouchesInView = false
+        tap.delegate = self
+        window.addGestureRecognizer(tap)
         let c = AppCoordinator(window: window, env: app.env)
         coordinator = c
         c.start()
     }
 
+    @objc private func hideKeyboard() { window?.endEditing(true) }
+
     func sceneDidEnterBackground(_ scene: UIScene) {
         (UIApplication.shared.delegate as? AppDelegate)?.env.store.flush()
     }
+}
+
+extension SceneDelegate: UIGestureRecognizerDelegate {
+    /// Тап по самому полю ввода клавиатуру не прячет.
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+        var v = touch.view
+        while let cur = v {
+            if cur is UITextField || cur is UITextView { return false }
+            v = cur.superview
+        }
+        return true
+    }
+    func gestureRecognizer(_ g: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer) -> Bool { true }
 }
