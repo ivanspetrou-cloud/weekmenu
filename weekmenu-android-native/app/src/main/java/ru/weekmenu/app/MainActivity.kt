@@ -27,6 +27,9 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -70,6 +73,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.liveRegion
@@ -268,14 +272,24 @@ private fun MainHost(env: AppEnv) {
                 }
             }
         }
-        NavigationBar(containerColor = Theme.paper, tonalElevation = 0.dp, modifier = Modifier.border(width = 0.dp, color = Color.Transparent)) {
-            tabs.forEachIndexed { i, (_, label, icon) ->
-                NavigationBarItem(
-                    selected = nav.tab == i, onClick = { nav.tab = i },
-                    icon = { Icon(icon, null) }, label = { Text(label, style = Theme.body(12f, FontWeight.SemiBold)) },
-                    colors = NavigationBarItemDefaults.colors(selectedIconColor = Theme.paper, selectedTextColor = Theme.ink, indicatorColor = Theme.ink,
-                        unselectedIconColor = Theme.inkSoft, unselectedTextColor = Theme.inkSoft),
-                )
+        // нижняя панель: выбранная вкладка — тёмная плашка вокруг иконки и подписи
+        Column(Modifier.fillMaxWidth().background(Theme.paper).navigationBarsPadding()) {
+            Box(Modifier.fillMaxWidth().height(2.dp).background(Theme.ink.copy(alpha = 0.12f)))
+            Row(Modifier.fillMaxWidth().height(68.dp).padding(horizontal = 8.dp, vertical = 7.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                tabs.forEachIndexed { i, (_, label, icon) ->
+                    val on = nav.tab == i
+                    val bg by androidx.compose.animation.animateColorAsState(if (on) Theme.ink else Color.Transparent, tween(200), label = "tabBg")
+                    val fg by androidx.compose.animation.animateColorAsState(if (on) Theme.paper else Theme.inkSoft, tween(200), label = "tabFg")
+                    Column(
+                        Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(16.dp)).background(bg)
+                            .clickable(role = androidx.compose.ui.semantics.Role.Tab) { if (nav.tab != i) env.vibrate(longArrayOf(0, 8)); nav.tab = i }
+                            .semantics { selected = on },
+                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+                    ) {
+                        Icon(icon, null, tint = fg, modifier = Modifier.size(24.dp))
+                        Text(label, style = Theme.body(12f, FontWeight.Bold, fg), maxLines = 1)
+                    }
+                }
             }
         }
     }

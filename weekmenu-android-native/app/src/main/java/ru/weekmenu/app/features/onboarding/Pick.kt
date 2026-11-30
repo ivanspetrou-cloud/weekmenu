@@ -364,8 +364,9 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
 @Composable
 private fun Stamp(text: String, c: Color, angle: Float, modifier: Modifier) {
     Text(text, style = Theme.display(30f).copy(color = c),
-        modifier = modifier.rotate(angle).clip(RoundedCornerShape(10.dp)).background(Theme.paper.copy(alpha = 0.85f)).border(4.dp, c, RoundedCornerShape(10.dp))
-            .padding(horizontal = 12.dp, vertical = 4.dp))
+        // без clip: у шрифта высокие буквы, обрезка по рамке срезала их сверху
+        modifier = modifier.rotate(angle).background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
+            .padding(horizontal = 14.dp, vertical = 8.dp))
 }
 
 /** Шторка фильтров выбора блюд. */
