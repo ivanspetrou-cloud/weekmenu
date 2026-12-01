@@ -26,6 +26,7 @@
 		20F14ECFF2B216B6AB5442CE /* StepRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794E642230D83B9CFBC797F1 /* StepRenderer.swift */; };
 		B4485FAC9CEE9C83938A85CC /* Texts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F089E9475EC447BFAF1534 /* Texts.swift */; };
 		25CB4E7C9D52EF7B92B903AE /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E395A77A570F7116A0072CD /* Components.swift */; };
+		871CD44584752BD08F141235 /* DeviceIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955CF69E7AF75AD8AED5DB8A /* DeviceIcon.swift */; };
 		D5D21790E7844840C60AABFE /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354467F077B148BEA81170AF /* Theme.swift */; };
 		01BFD9D5E5EB0B3E5AF2EBE5 /* ToastPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA763B840ED1ABD63B5C53A1 /* ToastPresenter.swift */; };
 		9CF51F1CCA6CD716E8E6EF24 /* CookingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2D4E720247333BDB07A2C8 /* CookingView.swift */; };
@@ -72,6 +73,7 @@
 		794E642230D83B9CFBC797F1 /* StepRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepRenderer.swift; sourceTree = "<group>"; };
 		A9F089E9475EC447BFAF1534 /* Texts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Texts.swift; sourceTree = "<group>"; };
 		1E395A77A570F7116A0072CD /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		955CF69E7AF75AD8AED5DB8A /* DeviceIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIcon.swift; sourceTree = "<group>"; };
 		354467F077B148BEA81170AF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		EA763B840ED1ABD63B5C53A1 /* ToastPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastPresenter.swift; sourceTree = "<group>"; };
 		5D2D4E720247333BDB07A2C8 /* CookingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingView.swift; sourceTree = "<group>"; };
@@ -206,6 +208,7 @@
 			isa = PBXGroup;
 			children = (
 				1E395A77A570F7116A0072CD /* Components.swift */,
+				955CF69E7AF75AD8AED5DB8A /* DeviceIcon.swift */,
 				354467F077B148BEA81170AF /* Theme.swift */,
 				EA763B840ED1ABD63B5C53A1 /* ToastPresenter.swift */,
 			);
@@ -380,6 +383,7 @@
 				20F14ECFF2B216B6AB5442CE /* StepRenderer.swift in Sources */,
 				B4485FAC9CEE9C83938A85CC /* Texts.swift in Sources */,
 				25CB4E7C9D52EF7B92B903AE /* Components.swift in Sources */,
+				871CD44584752BD08F141235 /* DeviceIcon.swift in Sources */,
 				D5D21790E7844840C60AABFE /* Theme.swift in Sources */,
 				01BFD9D5E5EB0B3E5AF2EBE5 /* ToastPresenter.swift in Sources */,
 				9CF51F1CCA6CD716E8E6EF24 /* CookingView.swift in Sources */,

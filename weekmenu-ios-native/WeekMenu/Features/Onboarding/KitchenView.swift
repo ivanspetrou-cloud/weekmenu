@@ -52,7 +52,7 @@ struct KitchenView: View {
         } label: {
             VStack(alignment: .leading, spacing: 6) {
                 HStack {
-                    Image(systemName: d.symbol).font(.system(size: 26, weight: .semibold))
+                    DeviceIcon(id: d.id, size: 30)
                     Spacer()
                     ZStack {
                         Circle().fill(on ? Theme.leaf : Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2))

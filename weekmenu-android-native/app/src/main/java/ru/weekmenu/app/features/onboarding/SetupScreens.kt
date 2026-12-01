@@ -333,18 +333,6 @@ fun GoalsScreen(env: AppEnv, header: @Composable () -> Unit) {
 
 // ───────── Кухня ─────────
 
-private fun deviceIcon(id: String): ImageVector = when (id) {
-    "stove" -> Icons.Outlined.LocalFireDepartment
-    "oven" -> Icons.Outlined.Kitchen
-    "airfryer" -> Icons.Outlined.Air
-    "microwave" -> Icons.Outlined.Microwave
-    "multicooker" -> Icons.Outlined.SoupKitchen
-    "steamer" -> Icons.Outlined.Cloud
-    "blender" -> Icons.Outlined.Blender
-    "handblender" -> Icons.Outlined.AutoFixHigh
-    "grillpan" -> Icons.Outlined.OutdoorGrill
-    else -> Icons.Outlined.BreakfastDining
-}
 
 @Composable
 fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
@@ -372,7 +360,7 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
                         verticalArrangement = Arrangement.spacedBy(6.dp),
                     ) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(deviceIcon(d.id), null, tint = Theme.ink, modifier = Modifier.size(28.dp))
+                            ru.weekmenu.app.ui.DeviceIcon(d.id, 30.dp)
                             Box(Modifier.weight(1f))
                             Box(Modifier.size(24.dp).scale(sc).clip(CircleShape).background(if (on) Theme.leaf else Theme.paper).border(2.dp, Theme.ink, CircleShape),
                                 contentAlignment = Alignment.Center) {
