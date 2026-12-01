@@ -17,6 +17,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -142,7 +143,8 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
     fun toggleStep(i: Int) { done = if (i in done) done - i else done + i }
 
     Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(rememberScrollState())) {
-        Box(Modifier.fillMaxWidth().height(300.dp)) {
+        // квадрат, как сами рисунки, — блюдо целиком, без обрезанных краёв
+        Box(Modifier.fillMaxWidth().aspectRatio(1f)) {
             DishImage(r.id, Modifier.fillMaxSize(), 0.dp)
             // полоска, за которую тянуть шторку, — прямо на картинке
             Box(

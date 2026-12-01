@@ -178,7 +178,7 @@ struct RecipeDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 DishImage(id: r.id, corner: 0)
-                    .frame(height: 300).frame(maxWidth: .infinity).clipped()
+                    .aspectRatio(1, contentMode: .fit).frame(maxWidth: .infinity).clipped()  // квадрат, как сами рисунки
                     .overlay(alignment: .topTrailing) {
                         Button { vm.onClose?() } label: {
                             Image(systemName: "xmark").font(.system(size: 15, weight: .heavy)).foregroundColor(Theme.ink)
