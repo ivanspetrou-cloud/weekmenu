@@ -50,7 +50,9 @@ struct InkCard: ViewModifier {
             .padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(
+                // под полупрозрачной заливкой — цвет фона экрана, иначе сквозь неё просвечивает тёмная тень (карточка выглядела серой)
                 RoundedRectangle(cornerRadius: radius, style: .continuous).fill(fill)
+                    .background(RoundedRectangle(cornerRadius: radius, style: .continuous).fill(Theme.butter))
                     .overlay(RoundedRectangle(cornerRadius: radius, style: .continuous).stroke(Theme.ink, lineWidth: 2))
                     .background(RoundedRectangle(cornerRadius: radius, style: .continuous).fill(Theme.ink).offset(y: shadow))
             )
