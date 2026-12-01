@@ -192,7 +192,11 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                         ) { detailed = it; prefs.edit().putBoolean(DETAIL_KEY, it).apply() }
                     }
                     SmallText(t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
-                    AnimatedContent(detailed && detail != null, transitionSpec = { fadeIn(tween(250)) togetherWith fadeOut(tween(150)) }, label = "mode") { det ->
+                    AnimatedContent(detailed && detail != null, transitionSpec = {
+                        // старое гаснет быстро, новое проявляется чуть позже и подъезжает; высота меняется плавно
+                        (fadeIn(tween(250, delayMillis = 90)) + androidx.compose.animation.slideInVertically(tween(300, delayMillis = 90)) { 40 }) togetherWith
+                            fadeOut(tween(90)) using androidx.compose.animation.SizeTransform(clip = false) { _, _ -> tween(320, easing = androidx.compose.animation.core.FastOutSlowInEasing) }
+                    }, label = "mode") { det ->
                         if (det && detail != null) DetailedSteps(env, r, detail, servings, done, timers, ::render, ::toggleStep)
                         else ShortSteps(env, r, done, ::toggleStep)
                     }

@@ -327,18 +327,26 @@ struct RecipeDetailView: View {
                 Spacer()
                 if vm.detail != nil {
                     Segmented(options: [(false, Loc.pick("Кратко", "Short", "Kurz")), (true, Loc.pick("Подробно", "Detailed", "Ausführlich"))],
-                              selection: vm.detailed) { v in withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) { vm.detailed = v } }
+                              selection: vm.detailed) { v in withAnimation(.easeInOut(duration: 0.28)) { vm.detailed = v } }
                         .frame(width: 210)
                 }
             }
             SmallText(text: t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
             if vm.detailed, let d = vm.detail {
                 DetailedSteps(vm: vm, timers: vm.timers, detail: d)
-                    .transition(.opacity.combined(with: .move(edge: .top)))
+                    .transition(modeSwap)
             } else {
-                shortSteps(r).transition(.opacity)
+                shortSteps(r).transition(modeSwap)
             }
         }
+    }
+
+    /// Старый текст быстро гаснет, новый проявляется чуть позже и слегка подъезжает — без наложения двух списков.
+    private var modeSwap: AnyTransition {
+        .asymmetric(
+            insertion: .opacity.combined(with: .offset(y: 10)).animation(.easeOut(duration: 0.25).delay(0.1)),
+            removal: .opacity.animation(.easeIn(duration: 0.1))
+        )
     }
 
     private func shortSteps(_ r: Recipe) -> some View {

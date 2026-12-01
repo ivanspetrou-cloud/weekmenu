@@ -30,8 +30,19 @@ enum RecipeFilter: String, CaseIterable {
 struct VoterBar: View {
     let people: [Person]
     let selected: String
-    let likes: (String) -> Int
+    /// Числа, а не функция: SwiftUI сравнивает поля вида, и с одной лишь функцией
+    /// счётчики не перерисовывались после лайка.
+    let counts: [String: Int]
     let onSelect: (String) -> Void
+
+    init(people: [Person], selected: String, likes: (String) -> Int, onSelect: @escaping (String) -> Void) {
+        self.people = people
+        self.selected = selected
+        var c: [String: Int] = [:]
+        for p in people { c[p.id] = likes(p.id) }
+        self.counts = c
+        self.onSelect = onSelect
+    }
 
     var body: some View {
         HStack(spacing: 4) {
@@ -44,7 +55,7 @@ struct VoterBar: View {
                     HStack(spacing: 6) {
                         Avatar(name: p.name, index: i, size: 26)
                         Text(p.name).font(Theme.body(14.5, .bold)).lineLimit(1)
-                        Text("♥ \(likes(p.id))").font(Theme.body(12, .semibold)).opacity(0.75)
+                        Text("♥ \(counts[p.id] ?? 0)").contentTransition(.numericText()).font(Theme.body(12, .semibold)).opacity(0.75)
                     }
                     .foregroundColor(on ? Theme.paper : Theme.ink)
                     .padding(.vertical, 6).padding(.horizontal, 8)

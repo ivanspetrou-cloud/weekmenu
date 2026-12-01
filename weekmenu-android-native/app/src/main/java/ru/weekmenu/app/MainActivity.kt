@@ -131,7 +131,9 @@ class MainActivity : ComponentActivity() {
             statusBarStyle = SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
             navigationBarStyle = SystemBarStyle.light(Theme.butter.toArgb(), Theme.butter.toArgb()),
         )
-        if (savedInstanceState == null) startup()
+        // Не по savedInstanceState: если Андроид выгрузил процесс в фоне, активити восстанавливается
+        // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
+        if (!env.nav.started && !migrating) startup()
         setContent {
             MaterialTheme(colorScheme = lightColorScheme(primary = Theme.cherry, background = Theme.butter, surface = Theme.butter, onSurface = Theme.ink)) {
                 if (migrating) Migrating() else AppRoot(env)

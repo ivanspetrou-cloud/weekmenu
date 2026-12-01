@@ -101,7 +101,12 @@ class Nav(private val env: AppEnv) {
     var generation by mutableIntStateOf(0)
         private set
 
+    /** Экран выбран по сохранённому состоянию (после запуска процесса это ещё не сделано). */
+    var started = false
+        private set
+
     fun start() {
+        started = true
         sheets.clear()
         val s = env.state
         if (s.step == Step.APP && s.plan != null) showMain()

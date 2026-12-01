@@ -126,4 +126,20 @@ class CoreTest {
         val half = DetailRenderer.render("{Q oil 1/2}", emptyMap(), 1.0, false) { _, f -> "x$f" }
         assertEquals("x0.5", half.plain)
     }
+
+    /** Состояние с готовым меню сохраняется и читается обратно без потерь. */
+    @Test fun stateWithPlanRoundTrips() {
+        val people = listOf(
+            Person("a", "Миша", "m", 22, 182.0, 80.5, goal = "balance"),
+            Person("b", "Вика", "f", 22, 165.0, 55.0, goal = "loss"),
+        )
+        for (style in listOf("daily", "leftovers", "prep")) {
+            var st = AppState(people = people).let { it.copy(prefs = it.prefs.copy(style = style)) }
+            val plan = MenuGenerator.generate(Planner(catalog, st), "fast", 7)
+            st = st.copy(step = ru.weekmenu.app.core.Step.APP, plan = plan, votes = mapOf("a" to mapOf("oat-berry" to 1)), checked = mapOf("x:1" to true))
+            val text = json.encodeToString(AppState.serializer(), st)
+            val back = json.decodeFromString<AppState>(text)
+            assertEquals(st, back)
+        }
+    }
 }
