@@ -139,7 +139,7 @@ struct MenuView: View {
             ForEach(0..<7, id: \.self) { i in
                 let d = vm.date(i), on = vm.day == i, isToday = vm.todayIndex == i
                 Button {
-                    UISelectionFeedbackGenerator().selectionChanged()
+                    Haptics.select()
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(i) }
                 } label: {
                     VStack(spacing: 2) {

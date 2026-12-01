@@ -56,7 +56,7 @@ final class StepTimers: ObservableObject {
         finished.remove(step)
         let start = Date()
         running[step] = Running(start: start, end: start.addingTimeInterval(TimeInterval(minutes * 60)))
-        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        Haptics.tap()
         schedule(step, minutes: minutes, title: title)
     }
 
@@ -67,7 +67,7 @@ final class StepTimers: ObservableObject {
             running[step] = nil
             finished.insert(step)
             AudioServicesPlaySystemSound(1005)
-            UINotificationFeedbackGenerator().notificationOccurred(.success)
+            Haptics.success()
             onFinish?(step)
         }
     }

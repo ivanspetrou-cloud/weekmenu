@@ -137,7 +137,7 @@ private struct DeckView: View {
     private func fly(_ id: String, like: Bool, width: CGFloat) {
         guard flying == nil else { return }
         flying = id
-        UIImpactFeedbackGenerator(style: like ? .medium : .light).impactOccurred()
+        if like { Haptics.bump() } else { Haptics.tap() }
         let dir: CGFloat = like ? 1 : -1
         let target = CGSize(width: dir * (width + 200), height: drag.height + 40)
         withAnimation(.easeIn(duration: 0.25)) { drag = target }

@@ -47,7 +47,7 @@ struct KitchenView: View {
     private func tile(_ d: Device) -> some View {
         let on = vm.has(d.id)
         return Button {
-            UISelectionFeedbackGenerator().selectionChanged()
+            Haptics.select()
             withAnimation(.spring(response: 0.3, dampingFraction: 0.65)) { vm.toggle(d.id) }
         } label: {
             VStack(alignment: .leading, spacing: 6) {

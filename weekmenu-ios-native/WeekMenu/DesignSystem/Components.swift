@@ -88,6 +88,7 @@ struct PrimaryButtonStyle: ButtonStyle {
             .offset(y: configuration.isPressed ? 3 : 0)
             .padding(.bottom, 4)
             .animation(.spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)
+            .onChange(of: configuration.isPressed) { down in if down { Haptics.tap() } }
     }
 }
 
@@ -100,6 +101,7 @@ struct SecondaryButtonStyle: ButtonStyle {
             .background(Capsule().fill(Theme.paper).overlay(Capsule().stroke(Theme.ink, lineWidth: 2)))
             .scaleEffect(configuration.isPressed ? 0.96 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)
+            .onChange(of: configuration.isPressed) { down in if down { Haptics.tap() } }
     }
 }
 
@@ -109,6 +111,7 @@ struct PressableStyle: ButtonStyle {
         configuration.label
             .scaleEffect(configuration.isPressed ? 0.98 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
+            .onChange(of: configuration.isPressed) { down in if down { Haptics.tap() } }
     }
 }
 
@@ -132,7 +135,7 @@ struct Chip: View {
     let action: () -> Void
 
     var body: some View {
-        Button(action: action) {
+        Button(action: { Haptics.select(); action() }) {
             HStack(spacing: 6) {
                 if selected { Image(systemName: negative ? "xmark" : "checkmark").font(.system(size: 11, weight: .black)) }
                 Text(title).font(Theme.body(14.5, .semibold))
@@ -180,7 +183,7 @@ struct Segmented<T: Hashable>: View {
             ForEach(options.indices, id: \.self) { i in
                 let v = options[i].0
                 let title = options[i].1
-                Button { onSelect(v) } label: {
+                Button { if v != selection { Haptics.select() }; onSelect(v) } label: {
                     Text(title).font(Theme.body(14, .semibold)).lineLimit(1).minimumScaleFactor(0.75)
                         .foregroundColor(v == selection ? Theme.paper : Theme.ink)
                         .frame(maxWidth: .infinity, minHeight: 38)

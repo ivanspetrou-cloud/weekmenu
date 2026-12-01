@@ -64,7 +64,7 @@ extension ToastPresenter {
     func showMatch() {
         guard let window else { return }
         let text = Loc.pick("Совпадение", "It’s a match", "Treffer")
-        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        Haptics.success()
         UIAccessibility.post(notification: .announcement, argument: text)
 
         let heart = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 96, weight: .bold)))

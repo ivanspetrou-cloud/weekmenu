@@ -49,7 +49,7 @@ struct VoterBar: View {
             ForEach(Array(people.enumerated()), id: \.element.id) { i, p in
                 let on = p.id == selected
                 Button {
-                    UISelectionFeedbackGenerator().selectionChanged()
+                    Haptics.select()
                     onSelect(p.id)
                 } label: {
                     HStack(spacing: 6) {
@@ -141,7 +141,7 @@ struct VoteButton: View {
 
     var body: some View {
         Button {
-            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+            Haptics.tap()
             withAnimation(.spring(response: 0.18, dampingFraction: 0.5)) { bump = true }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.14) {
                 withAnimation(.spring(response: 0.3, dampingFraction: 0.45)) { bump = false }

@@ -35,7 +35,7 @@ final class ShoppingViewModel: StoreViewModel {
 
     func isChecked(_ k: String) -> Bool { state.checked[k] == true }
     func toggle(_ k: String) {
-        UISelectionFeedbackGenerator().selectionChanged()
+        Haptics.select()
         update { s in if s.checked[k] == true { s.checked[k] = nil } else { s.checked[k] = true } }
     }
     func toggleGroup(_ c: String) { if collapsed.contains(c) { collapsed.remove(c) } else { collapsed.insert(c) } }
@@ -62,7 +62,7 @@ final class ShoppingViewModel: StoreViewModel {
             if !lines.isEmpty { parts.append((g.cat == "pantry" ? t("Проверить дома") : g.title) + ":\n" + lines.joined(separator: "\n")) }
         }
         UIPasteboard.general.string = parts.joined(separator: "\n\n")
-        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        Haptics.success()
         toast(t("Список скопирован — вставь его в заметки или мессенджер"))
     }
 }

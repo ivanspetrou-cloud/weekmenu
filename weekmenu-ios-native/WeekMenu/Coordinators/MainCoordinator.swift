@@ -14,6 +14,7 @@ final class MainCoordinator: Coordinator {
     var onRestart: (() -> Void)?
 
     private let env: AppEnvironment
+    private let tabHaptics = TabHaptics()
     private lazy var router = RecipeRouter(env: env, presenter: tabBar)
 
     init(env: AppEnvironment) { self.env = env }
@@ -40,6 +41,7 @@ final class MainCoordinator: Coordinator {
             tab(RecipesView(vm: recipesVM), title: t("Рецепты"), tab: t("Рецепты"), icon: "book.closed"),
         ]
         tabBar.view.backgroundColor = Theme.uiButter
+        tabBar.delegate = tabHaptics
     }
 
     private func tab<V: View>(_ view: V, title: String, tab: String, icon: String) -> UINavigationController {
@@ -139,5 +141,13 @@ final class MainCoordinator: Coordinator {
         let vc = HostingController(rootView: view)
         dismiss = { [weak vc] in vc?.dismiss(animated: true) }
         tabBar.presentSheet(vc, detents: [.medium()])
+    }
+}
+
+/// Отклик при переключении вкладок — как на Андроиде.
+private final class TabHaptics: NSObject, UITabBarControllerDelegate {
+    func tabBarController(_ c: UITabBarController, shouldSelect vc: UIViewController) -> Bool {
+        if vc !== c.selectedViewController { Haptics.select() }
+        return true
     }
 }

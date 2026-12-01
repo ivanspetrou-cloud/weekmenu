@@ -311,7 +311,7 @@ struct RecipeDetailView: View {
 
     private func stepper(_ icon: String, _ label: String, _ action: @escaping () -> Void) -> some View {
         Button {
-            UISelectionFeedbackGenerator().selectionChanged()
+            Haptics.select()
             withAnimation(.spring(response: 0.3)) { action() }
         } label: {
             Image(systemName: icon).font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink).frame(width: 40, height: 38)
