@@ -357,19 +357,21 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
                     modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
             }
         }
-        Stamp(t("ХОЧУ"), Theme.leaf, -14f, Modifier.align(Alignment.TopStart).padding(22.dp).alpha(likeAlpha))
-        Stamp(t("НЕТ"), Theme.cherry, 14f, Modifier.align(Alignment.TopEnd).padding(22.dp).alpha(nopeAlpha))
+        Stamp(t("ХОЧУ"), Theme.leaf, -14f, likeAlpha, Modifier.align(Alignment.TopStart).padding(22.dp))
+        Stamp(t("НЕТ"), Theme.cherry, 14f, nopeAlpha, Modifier.align(Alignment.TopEnd).padding(22.dp))
     }
 }
 
 @Composable
-private fun Stamp(text: String, c: Color, angle: Float, modifier: Modifier) {
+private fun Stamp(text: String, c: Color, angle: Float, alpha: Float, modifier: Modifier) {
     // у шрифта заголовков буквы выше строки: даём строке запас и не обрезаем её, иначе рамка режет буквы
     Text(text, style = Theme.display(28f).copy(color = c, lineHeight = 40.sp,
         lineHeightStyle = androidx.compose.ui.text.style.LineHeightStyle(androidx.compose.ui.text.style.LineHeightStyle.Alignment.Center, androidx.compose.ui.text.style.LineHeightStyle.Trim.None),
         platformStyle = androidx.compose.ui.text.PlatformTextStyle(includeFontPadding = true)),
         // без clip: у шрифта высокие буквы, обрезка по рамке срезала их сверху
-        modifier = modifier.rotate(angle).background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
+        // поворот и прозрачность — в одном слое: если прозрачность снаружи, а поворот внутри,
+        // повёрнутый штамп рисуется в неповёрнутый прямоугольник и обрезается по углам
+        modifier = modifier.graphicsLayer { rotationZ = angle; this.alpha = alpha }.background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
             .padding(horizontal = 14.dp, vertical = 2.dp))
 }
 
