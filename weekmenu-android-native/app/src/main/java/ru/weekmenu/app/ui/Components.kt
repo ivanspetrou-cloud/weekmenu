@@ -260,7 +260,7 @@ fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Sch
 
 /** Сегментированный выбор в стиле приложения: плашка выбранного пункта переезжает к новому, а не перекрашивается на месте. */
 @Composable
-fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, haptic: Boolean = true, onSelect: (T) -> Unit) {
+fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, haptic: Boolean = true, compact: Boolean = false, onSelect: (T) -> Unit) {
     val n = options.size
     val sel = options.indexOfFirst { it.first == selection }
     // позиция плашки в «пунктах»: 0 — первый, n-1 — последний; дробная во время переезда
@@ -283,12 +283,12 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
             // цвет подписи следует за плашкой: светлеет, когда плашка под ней
             val k = (1f - kotlin.math.abs(pos - i)).coerceIn(0f, 1f)
             Box(
-                Modifier.weight(1f).heightIn(min = 38.dp).clip(CircleShape)
+                Modifier.weight(1f).heightIn(min = if (compact) 30.dp else 38.dp).clip(CircleShape)
                     .semantics { selected = on }
                     .clickable(role = Role.Tab) { if (v != selection && haptic) Haptics.play(Haptics.Kind.TICK); onSelect(v) },
                 contentAlignment = Alignment.Center,
             ) {
-                Text(title, style = Theme.body(14f, FontWeight.SemiBold, androidx.compose.ui.graphics.lerp(ink, onInk, if (sel < 0) 0f else k)),
+                Text(title, style = Theme.body(if (compact) 13f else 14f, FontWeight.SemiBold, androidx.compose.ui.graphics.lerp(ink, onInk, if (sel < 0) 0f else k)),
                     maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(horizontal = 6.dp))
             }
         }

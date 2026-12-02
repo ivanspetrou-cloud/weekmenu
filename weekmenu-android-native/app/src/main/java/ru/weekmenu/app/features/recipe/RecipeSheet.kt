@@ -211,11 +211,12 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                 Ingredients(env, r, servings, batch != null) { servings = (servings + it).coerceIn(0.5, 30.0) }
                 // как готовить
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(t("Как готовить"), style = Theme.title(20f), modifier = Modifier.weight(1f))
+                    // переключатель компактный и с отступом от заголовка: длинные заголовки (Zubereitung) не прилипают к нему
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Text(t("Как готовить"), style = Theme.title(20f), modifier = Modifier.weight(1f), maxLines = 1)
                         if (detail != null) Segmented(
                             listOf(false to Loc.pick("Кратко", "Short", "Kurz"), true to Loc.pick("Подробно", "Detailed", "Ausführlich")), detailed,
-                            Modifier.width(210.dp),
+                            Modifier.width(184.dp), compact = true,
                         ) { detailed = it; prefs.edit().putBoolean(DETAIL_KEY, it).apply() }
                     }
                     SmallText(t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
