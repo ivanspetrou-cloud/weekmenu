@@ -2,278 +2,854 @@
  "quinoa-bowl-b": {
   "ru": {
    "prep": [
-    ["quinoa", "промой в мелком сите под проточной водой 1–2 минуты, перетирая пальцами"],
-    ["avocado", "разрежь, достань косточку, нарежь ломтиками прямо в кожуре и вынь ложкой"],
-    ["cherry", "разрежь пополам"],
-    ["spinach", "промой, крупные листья порви"]
+    [
+     "quinoa",
+     "промой в мелком сите под проточной водой 1–2 мин, перетирая пальцами"
+    ],
+    [
+     "avocado",
+     "разрежь, вынь косточку, нарежь ломтиками прямо в кожуре и выними мякоть ложкой"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "spinach",
+     "промой, крупные листья порви руками"
+    ]
    ],
    "steps": [
-    {"t": "Залей киноа ({Q quinoa}) водой ({ML 90}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}", "fire": "low", "ok": "Вода впиталась, у зёрен появились белые «хвостики».", "why": "Без промывки киноа горчит — оболочка зёрен содержит сапонины.", "par": "Пока варится киноа — свари яйцо и нарежь овощи."},
-    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 8}", "sub": ["Сразу переложи в холодную воду на 2 минуты, очисти и разрежь пополам."], "ok": "Желток плотный, но ещё яркий и чуть влажный в центре."},
-    {"t": "Сними киноа с огня, вмешай шпинат ({Q spinach}) — он сам опадёт от тепла.", "why": "Шпинат не нужно готовить отдельно: 1 минуты в горячей крупе достаточно."},
-    {"t": "Выложи в миску, сверху авокадо ({Q avocado}), черри ({Q cherry}) и яйцо. Сбрызни лимоном ({Q lemon}) и маслом ({Q oil}), посоли и поперчи."}
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) водой ({ML 90}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "low",
+     "ok": "Вода впиталась, у зёрен появились белые колечки-ростки.",
+     "why": "Без промывки киноа горчит: оболочка зёрен содержит сапонины.",
+     "par": "Пока варится киноа, свари яйцо и нарежь овощи."
+    },
+    {
+     "tool": "Ковшик, миска с холодной водой",
+     "t": "Опусти яйцо ({Q egg}) ложкой в кипящую воду. {BOIL 8}",
+     "sub": [
+      "Сразу переложи его в холодную воду на 2 мин, очисти и разрежь пополам."
+     ],
+     "ok": "Желток плотный, но ещё яркий и слегка влажный в центре."
+    },
+    {
+     "t": "Сними киноа с огня и вмешай шпинат ({Q spinach}) — он осядет от тепла.",
+     "why": "Шпинат не нужно готовить отдельно: минуты в горячей крупе достаточно."
+    },
+    {
+     "tool": "Глубокая миска",
+     "t": "Выложи киноа в миску, сверху — авокадо ({Q avocado}), черри ({Q cherry}) и яйцо. Сбрызни лимоном ({Q lemon}) и маслом ({Q oil}), посоли и поперчи."
+    }
    ],
-   "fix": "Киноа разварилась — меньше воды в следующий раз. Осталась вода — слей через сито и подсуши на огне 1 минуту.",
+   "fix": "Киноа разварилась — в следующий раз налей меньше воды. Осталась вода — откинь на сито и подсуши на огне 1 мин.",
    "swap": "Киноа — булгуром или кускусом. Авокадо — фетой. Шпинат — руколой (добавь в самом конце)."
   },
   "en": {
    "prep": [
-    ["quinoa", "rinse in a fine sieve under running water for 1–2 minutes, rubbing with your fingers"],
-    ["avocado", "halve, remove the stone, slice inside the skin and scoop out with a spoon"],
-    ["cherry", "halve"],
-    ["spinach", "rinse and tear large leaves"]
+    [
+     "quinoa",
+     "rinse in a fine sieve under running water for 1–2 min, rubbing with your fingers"
+    ],
+    [
+     "avocado",
+     "halve, remove the pit, slice the flesh in the skin and scoop it out with a spoon"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "spinach",
+     "rinse; tear any large leaves"
+    ]
    ],
    "steps": [
-    {"t": "Cover the quinoa ({Q quinoa}) with water ({ML 90}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "low", "ok": "The water has been absorbed and the grains show little white tails.", "why": "Unrinsed quinoa tastes bitter — the seed coat contains saponins.", "par": "While the quinoa cooks, boil the egg and cut the vegetables."},
-    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 8}", "sub": ["Move it straight into cold water for 2 minutes, peel and halve."], "ok": "The yolk is set but still bright and slightly moist in the centre."},
-    {"t": "Take the quinoa off the heat and stir in the spinach ({Q spinach}) — the warmth will wilt it.", "why": "No need to cook the spinach separately: a minute in hot grains is enough."},
-    {"t": "Spoon into a bowl and top with the avocado ({Q avocado}), cherry tomatoes ({Q cherry}) and egg. Drizzle with lemon ({Q lemon}) and oil ({Q oil}) and season."}
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with the water ({ML 90}), add salt, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "low",
+     "ok": "The water is absorbed and the grains show little white rings.",
+     "why": "Unrinsed quinoa tastes bitter: its coating contains saponins.",
+     "par": "While the quinoa cooks, boil the egg and cut the vegetables."
+    },
+    {
+     "tool": "Small pot, bowl of cold water",
+     "t": "Lower the egg ({Q egg}) into boiling water with a spoon. {BOIL 8}",
+     "sub": [
+      "Move it straight into cold water for 2 min, then peel and halve."
+     ],
+     "ok": "The yolk is set but still bright and slightly moist in the center."
+    },
+    {
+     "t": "Take the quinoa off the heat and stir in the spinach ({Q spinach}) — it will wilt from the heat.",
+     "why": "No need to cook the spinach separately: a minute in the hot grain is enough."
+    },
+    {
+     "tool": "Deep bowl",
+     "t": "Spoon the quinoa into a bowl and top with the avocado ({Q avocado}), cherry tomatoes ({Q cherry}) and egg. Drizzle with lemon ({Q lemon}) and oil ({Q oil}) and season with salt and pepper."
+    }
    ],
-   "fix": "Quinoa mushy — less water next time. Water left over — drain through a sieve and dry over the heat for 1 minute.",
-   "swap": "Quinoa — bulgur or couscous. Avocado — feta. Spinach — rocket (add at the very end)."
+   "fix": "Quinoa mushy — use less water next time. Water left over — drain in a sieve and dry it over the heat for 1 min.",
+   "swap": "Quinoa — bulgur or couscous. Avocado — feta. Spinach — arugula (add at the very end)."
   },
   "de": {
    "prep": [
-    ["quinoa", "im feinen Sieb 1–2 Minuten unter fließendem Wasser waschen und mit den Fingern reiben"],
-    ["avocado", "halbieren, Kern entfernen, in der Schale in Scheiben schneiden und mit dem Löffel herauslösen"],
-    ["cherry", "halbieren"],
-    ["spinach", "waschen, große Blätter zerpflücken"]
+    [
+     "quinoa",
+     "in einem feinen Sieb 1–2 Min. unter fließendem Wasser waschen und dabei mit den Fingern reiben"
+    ],
+    [
+     "avocado",
+     "halbieren, den Kern entfernen, das Fruchtfleisch in der Schale in Scheiben schneiden und mit einem Löffel herauslösen"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "spinach",
+     "waschen, große Blätter zerzupfen"
+    ]
    ],
    "steps": [
-    {"t": "Quinoa ({Q quinoa}) mit Wasser ({ML 90}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "low", "ok": "Das Wasser ist aufgesogen, die Körner zeigen kleine weiße Schwänzchen.", "why": "Ungewaschen schmeckt Quinoa bitter — die Schale enthält Saponine.", "par": "Während die Quinoa kocht, das Ei kochen und das Gemüse schneiden."},
-    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 8}", "sub": ["Sofort 2 Minuten in kaltes Wasser legen, schälen und halbieren."], "ok": "Das Eigelb ist fest, aber noch leuchtend und in der Mitte leicht feucht."},
-    {"t": "Die Quinoa vom Herd nehmen und den Spinat ({Q spinach}) unterrühren — er fällt durch die Wärme zusammen.", "why": "Der Spinat muss nicht extra gegart werden: eine Minute im heißen Getreide reicht."},
-    {"t": "In eine Schale geben, Avocado ({Q avocado}), Kirschtomaten ({Q cherry}) und Ei darauflegen. Mit Zitrone ({Q lemon}) und Öl ({Q oil}) beträufeln, salzen und pfeffern."}
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Quinoa ({Q quinoa}) mit dem Wasser ({ML 90}) bedecken, salzen, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, die Körner zeigen kleine weiße Ringe.",
+     "why": "Ungewaschen schmeckt Quinoa bitter: Die Hülle enthält Saponine.",
+     "par": "Während die Quinoa gart, das Ei kochen und das Gemüse schneiden."
+    },
+    {
+     "tool": "Kleiner Topf, Schüssel mit kaltem Wasser",
+     "t": "Das Ei ({Q egg}) mit einem Löffel in kochendes Wasser geben. {BOIL 8}",
+     "sub": [
+      "Sofort 2 Min. in kaltes Wasser legen, schälen und halbieren."
+     ],
+     "ok": "Das Eigelb ist fest, aber noch leuchtend und in der Mitte leicht feucht."
+    },
+    {
+     "t": "Die Quinoa vom Herd nehmen und den Spinat ({Q spinach}) unterheben — er fällt durch die Wärme zusammen.",
+     "why": "Der Spinat muss nicht extra gegart werden: Eine Minute in der heißen Quinoa reicht."
+    },
+    {
+     "tool": "Tiefe Schale",
+     "t": "Die Quinoa in eine Schale geben, Avocado ({Q avocado}), Kirschtomaten ({Q cherry}) und Ei darauf verteilen. Mit Zitrone ({Q lemon}) und Öl ({Q oil}) beträufeln, salzen und pfeffern."
+    }
    ],
-   "fix": "Quinoa zerkocht — nächstes Mal weniger Wasser. Wasser übrig — durchs Sieb abgießen und 1 Minute auf dem Herd trocknen.",
-   "swap": "Quinoa — Bulgur oder Couscous. Avocado — Feta. Spinat — Rucola (ganz zum Schluss)."
+   "fix": "Quinoa zerkocht — beim nächsten Mal weniger Wasser. Wasser übrig — im Sieb abtropfen lassen und 1 Min. auf dem Herd trocknen.",
+   "swap": "Quinoa — Bulgur oder Couscous. Avocado — Feta. Spinat — Rucola (ganz zum Schluss zugeben)."
   }
  },
  "teriyaki": {
   "ru": {
    "prep": [
-    ["rice", "промой 3–4 раза до прозрачной воды"],
-    ["chicken", "обсуши и нарежь кубиками 2 см"],
-    ["carrot", "нарежь соломкой 4 мм"],
-    ["broccoli", "разбери на соцветия размером с ноготь большого пальца"],
-    ["", "Соус: смешай в чашке соевый соус, мёд, тёртые чеснок и имбирь."]
+    [
+     "rice",
+     "промой 3–4 раза до прозрачной воды"
+    ],
+    [
+     "chicken",
+     "обсуши и нарежь кубиками 2 см"
+    ],
+    [
+     "carrot",
+     "нарежь соломкой 4 мм"
+    ],
+    [
+     "broccoli",
+     "разбери на соцветия размером с фалангу большого пальца"
+    ],
+    [
+     "",
+     "Соус: смешай в чашке соевый соус, мёд, натёртые чеснок и имбирь."
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 100}), доведи до кипения, убавь огонь до минимума и накрой. {BOIL 15}", "fire": "min", "sub": ["Затем сними с огня и оставь под крышкой — дойдёт, пока готовишь остальное."], "ok": "Вода впиталась, на поверхности ямки.", "par": "Пока варится рис — обжарь курицу."},
-    {"t": "Разогрей сковороду с маслом ({Q oil}) 1–2 минуты, выложи курицу ({Q chicken}) одним слоем и первые 2 минуты не трогай. {FRY 6}", "fire": "high", "sub": ["Затем переворачивай кусочки, пока не подрумянятся со всех сторон."], "ok": "Золотистая корочка, сок прозрачный, внутри не розовое.", "why": "Если курица пускает сок и тушится — сковорода перегружена, жарь в две партии."},
-    {"t": "Добавь морковь ({Q carrot}) и соус ({Q soy} соевого, {Q honey} мёда), убавь огонь и помешивай 2–3 минуты.", "fire": "mid", "ok": "Соус загустел и блестит, обволакивает кусочки.", "why": "Мёд быстро пригорает — на этом этапе не уходи от плиты."},
-    {"t": "Приготовь брокколи ({Q broccoli}) на пару. {STEAM 6}", "ok": "Ярко-зелёная, вилка входит с небольшим усилием."},
-    {"t": "Разложи рис, сверху курицу с соусом, рядом брокколи. Посыпь кунжутом ({Q sesame})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 100}), доведи до кипения, убавь огонь до минимального и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Затем сними с огня и оставь под крышкой — рис дойдёт, пока готовишь остальное."
+     ],
+     "ok": "Вода впиталась, на поверхности появились углубления.",
+     "par": "Пока варится рис, обжарь курицу."
+    },
+    {
+     "tool": "Большая сковорода или вок, лопатка",
+     "t": "Разогрей сковороду с маслом ({Q oil}) 1–2 мин, выложи курицу ({Q chicken}) в один слой и не трогай первые 2 мин. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Затем переворачивай кусочки, пока они не зарумянятся со всех сторон."
+     ],
+     "ok": "Золотистая корочка, сок прозрачный, внутри нет розового.",
+     "warn": "Если курица пускает сок и тушится — сковорода переполнена: жарь в две партии."
+    },
+    {
+     "t": "Добавь морковь ({Q carrot}) и соус ({Q soy} соевого соуса и {Q honey} мёда), убавь огонь и помешивай 2–3 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел, блестит и обволакивает кусочки.",
+     "warn": "Мёд быстро пригорает — на этом этапе не отходи от плиты."
+    },
+    {
+     "tool": "Пароварка или дуршлаг над кастрюлей",
+     "t": "Приготовь брокколи ({Q broccoli}) на пару. {STEAM 6}",
+     "ok": "Брокколи ярко-зелёная, вилка входит с небольшим усилием."
+    },
+    {
+     "t": "Разложи рис, сверху — курицу с соусом, рядом — брокколи. Посыпь кунжутом ({Q sesame})."
+    }
    ],
-   "fix": "Соус жидкий — дай покипеть ещё минуту без крышки. Слишком солёно — добавь ложку воды и чуть мёда.",
-   "swap": "Курица — тофу (обжарь до корочки). Мёд — сахаром. Брокколи — стручковой фасолью."
+   "fix": "Соус жидкий — дай ему покипеть ещё минуту без крышки. Слишком солоно — добавь ложку воды и немного мёда.",
+   "swap": "Курицу — тофу (обжарь до корочки). Мёд — сахаром. Брокколи — стручковой фасолью."
   },
   "en": {
    "prep": [
-    ["rice", "rinse 3–4 times until the water runs clear"],
-    ["chicken", "pat dry and cut into 2 cm cubes"],
-    ["carrot", "cut into 4 mm matchsticks"],
-    ["broccoli", "break into thumbnail-sized florets"],
-    ["", "Sauce: mix the soy sauce, honey and grated garlic and ginger in a cup."]
+    [
+     "rice",
+     "rinse 3–4 times until the water runs clear"
+    ],
+    [
+     "chicken",
+     "pat dry and cut into 2 cm cubes"
+    ],
+    [
+     "carrot",
+     "cut into 4 mm matchsticks"
+    ],
+    [
+     "broccoli",
+     "break into florets about the size of your thumb tip"
+    ],
+    [
+     "",
+     "Sauce: in a cup, mix the soy sauce, honey and grated garlic and ginger."
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 100}), bring to the boil, turn the heat right down and cover. {BOIL 15}", "fire": "min", "sub": ["Then take off the heat and leave covered — it finishes while you cook the rest."], "ok": "The water has been absorbed and there are little craters on the surface.", "par": "While the rice cooks, fry the chicken."},
-    {"t": "Heat a pan with the oil ({Q oil}) for 1–2 minutes, add the chicken ({Q chicken}) in a single layer and leave it alone for the first 2 minutes. {FRY 6}", "fire": "high", "sub": ["Then turn the pieces until browned on all sides."], "ok": "Golden crust, clear juices, no pink inside.", "why": "If the chicken releases juice and stews, the pan is overcrowded — fry in two batches."},
-    {"t": "Add the carrot ({Q carrot}) and the sauce ({Q soy} soy sauce, {Q honey} honey), lower the heat and stir for 2–3 minutes.", "fire": "mid", "ok": "The sauce has thickened, looks glossy and coats the pieces.", "why": "Honey burns quickly — don’t leave the stove at this point."},
-    {"t": "Steam the broccoli ({Q broccoli}). {STEAM 6}", "ok": "Bright green; a fork goes in with slight resistance."},
-    {"t": "Spoon out the rice, top with the chicken and sauce, add the broccoli alongside and sprinkle with sesame ({Q sesame})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 100}), bring to a boil, turn the heat to the lowest setting and cover. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Then take it off the heat and leave it covered — it will finish while you cook the rest."
+     ],
+     "ok": "The water is absorbed and small craters appear on the surface.",
+     "par": "While the rice cooks, sear the chicken."
+    },
+    {
+     "tool": "Large skillet or wok, spatula",
+     "t": "Heat the oil ({Q oil}) in the skillet for 1–2 min, add the chicken ({Q chicken}) in a single layer and leave it alone for the first 2 min. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Then turn the pieces until browned on all sides."
+     ],
+     "ok": "Golden crust, clear juices, no pink inside.",
+     "warn": "If the chicken releases liquid and stews, the pan is overcrowded — cook in two batches."
+    },
+    {
+     "t": "Add the carrot ({Q carrot}) and the sauce ({Q soy} soy sauce and {Q honey} honey), lower the heat and stir for 2–3 min.",
+     "fire": "mid",
+     "ok": "The sauce has thickened, looks glossy and coats the pieces.",
+     "warn": "Honey burns quickly — don't leave the stove at this stage."
+    },
+    {
+     "tool": "Steamer or a colander over a pot",
+     "t": "Steam the broccoli ({Q broccoli}). {STEAM 6}",
+     "ok": "The broccoli is bright green and a fork goes in with slight resistance."
+    },
+    {
+     "t": "Serve the rice topped with the chicken and sauce, with the broccoli alongside. Sprinkle with sesame seeds ({Q sesame})."
+    }
    ],
-   "fix": "Sauce too thin — let it bubble for another minute uncovered. Too salty — add a spoonful of water and a little honey.",
-   "swap": "Chicken — tofu (fry until crisp). Honey — sugar. Broccoli — green beans."
+   "fix": "Sauce too thin — let it bubble 1 min more uncovered. Too salty — add a spoonful of water and a little honey.",
+   "swap": "Chicken — tofu (sear until crusty). Honey — sugar. Broccoli — green beans."
   },
   "de": {
    "prep": [
-    ["rice", "3–4 Mal waschen, bis das Wasser klar ist"],
-    ["chicken", "trocken tupfen und in 2 cm große Würfel schneiden"],
-    ["carrot", "in 4 mm dicke Stifte schneiden"],
-    ["broccoli", "in daumennagelgroße Röschen teilen"],
-    ["", "Soße: Sojasoße, Honig, geriebenen Knoblauch und Ingwer in einer Tasse verrühren."]
+    [
+     "rice",
+     "3–4-mal waschen, bis das Wasser klar ist"
+    ],
+    [
+     "chicken",
+     "trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 4 mm dünne Stifte schneiden"
+    ],
+    [
+     "broccoli",
+     "in daumenkuppengroße Röschen teilen"
+    ],
+    [
+     "",
+     "Soße: Sojasoße, Honig, geriebenen Knoblauch und Ingwer in einer Tasse verrühren."
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 100}) bedecken, aufkochen, auf kleinste Stufe stellen und zudecken. {BOIL 15}", "fire": "min", "sub": ["Dann vom Herd nehmen und zugedeckt stehen lassen — er gart nach, während du den Rest kochst."], "ok": "Das Wasser ist aufgesogen, an der Oberfläche sind Krater.", "par": "Während der Reis kocht, das Hähnchen braten."},
-    {"t": "Eine Pfanne mit dem Öl ({Q oil}) 1–2 Minuten erhitzen, das Hähnchen ({Q chicken}) in einer Lage hineingeben und die ersten 2 Minuten nicht bewegen. {FRY 6}", "fire": "high", "sub": ["Dann die Stücke wenden, bis sie rundum gebräunt sind."], "ok": "Goldbraune Kruste, klarer Saft, innen nicht mehr rosa.", "why": "Tritt Saft aus und das Fleisch schmort, ist die Pfanne zu voll — in zwei Portionen braten."},
-    {"t": "Karotte ({Q carrot}) und Soße ({Q soy} Sojasoße, {Q honey} Honig) dazugeben, Hitze reduzieren und 2–3 Minuten rühren.", "fire": "mid", "ok": "Die Soße ist eingedickt, glänzt und überzieht die Stücke.", "why": "Honig brennt schnell an — jetzt nicht vom Herd weggehen."},
-    {"t": "Den Brokkoli ({Q broccoli}) dämpfen. {STEAM 6}", "ok": "Leuchtend grün, eine Gabel geht mit leichtem Widerstand hinein."},
-    {"t": "Reis anrichten, Hähnchen mit Soße darauf, Brokkoli daneben und mit Sesam ({Q sesame}) bestreuen."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 100}) bedecken, aufkochen, die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Dann vom Herd nehmen und zugedeckt stehen lassen — er gart nach, während du den Rest zubereitest."
+     ],
+     "ok": "Das Wasser ist aufgesogen, an der Oberfläche zeigen sich kleine Mulden.",
+     "par": "Während der Reis gart, das Hähnchen anbraten."
+    },
+    {
+     "tool": "Große Pfanne oder Wok, Pfannenwender",
+     "t": "Das Öl ({Q oil}) in der Pfanne 1–2 Min. erhitzen, das Hähnchen ({Q chicken}) in einer Lage hineingeben und die ersten 2 Min. nicht bewegen. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Dann die Stücke wenden, bis sie rundum gebräunt sind."
+     ],
+     "ok": "Goldbraune Kruste, klarer Fleischsaft, innen nicht mehr rosa.",
+     "warn": "Gibt das Hähnchen Saft ab und schmort, ist die Pfanne zu voll — in zwei Portionen braten."
+    },
+    {
+     "t": "Karotte ({Q carrot}) und Soße ({Q soy} Sojasoße und {Q honey} Honig) zugeben, die Hitze reduzieren und 2–3 Min. rühren.",
+     "fire": "mid",
+     "ok": "Die Soße ist eingedickt, glänzt und überzieht die Stücke.",
+     "warn": "Honig brennt schnell an — in diesem Moment am Herd bleiben."
+    },
+    {
+     "tool": "Dampfgarer oder Sieb über einem Topf",
+     "t": "Den Brokkoli ({Q broccoli}) dämpfen. {STEAM 6}",
+     "ok": "Der Brokkoli ist leuchtend grün, eine Gabel lässt sich mit leichtem Widerstand einstechen."
+    },
+    {
+     "t": "Den Reis anrichten, Hähnchen mit Soße darauf geben, den Brokkoli daneben. Mit Sesam ({Q sesame}) bestreuen."
+    }
    ],
-   "fix": "Soße zu dünn — noch eine Minute ohne Deckel köcheln lassen. Zu salzig — einen Löffel Wasser und etwas Honig dazu.",
-   "swap": "Hähnchen — Tofu (knusprig braten). Honig — Zucker. Brokkoli — grüne Bohnen."
+   "fix": "Soße zu dünn — ohne Deckel noch 1 Min. köcheln lassen. Zu salzig — einen Löffel Wasser und etwas Honig zugeben.",
+   "swap": "Hähnchen — Tofu (knusprig anbraten). Honig — Zucker. Brokkoli — grüne Bohnen."
   }
  },
  "sheetpan-chicken": {
   "ru": {
    "prep": [
-    ["potato", "помой щёткой, нарежь дольками толщиной 1,5 см"],
-    ["zucchini", "нарежь полукругами 2 см"],
-    ["bellpepper", "удали семена, нарежь крупно, 3 см"],
-    ["redonion", "нарежь перьями"],
-    ["chicken", "обсуши, нарежь крупными кусками 4 см"],
-    ["garlic", "раздави плоской стороной ножа"],
-    ["", "Застели противень пергаментом."]
+    [
+     "potato",
+     "вымой щёткой и нарежь дольками толщиной 1,5 см"
+    ],
+    [
+     "zucchini",
+     "нарежь полукольцами толщиной 2 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь крупно, по 3 см"
+    ],
+    [
+     "redonion",
+     "нарежь перьями"
+    ],
+    [
+     "chicken",
+     "обсуши и нарежь крупными кусками по 4 см"
+    ],
+    [
+     "garlic",
+     "раздави плоской стороной ножа"
+    ],
+    [
+     "",
+     "Застели противень пергаментом и разогрей духовку до 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Сложи всё в большую миску, добавь масло ({Q oil}), чеснок, паприку, травы, соль и перец и перемешай руками.", "ok": "Каждый кусочек блестит от масла и покрыт специями.", "why": "Мешать удобнее в миске, а не на противне — специи лягут равномерно."},
-    {"t": "Выложи на противень в один слой с небольшими промежутками; картофель — к краям.", "why": "Если слой толстый, овощи потушатся и не подрумянятся; края противня горячее — картофелю как раз нужно."},
-    {"t": "{BAKE 200 30}", "sub": ["На середине времени перемешай лопаткой и переверни куски."], "ok": "Картофель мягкий и с корочкой, у курицы прозрачный сок, края овощей чуть подгорели.", "why": "Курицу проверь, надрезав самый толстый кусок: внутри не должно быть розового."},
-    {"t": "Дай постоять 3 минуты, перемешай с соком на противне и раскладывай."}
+    {
+     "tool": "Большая миска",
+     "t": "Сложи всё в миску, добавь масло ({Q oil}), чеснок, паприку, травы, соль и перец и перемешай руками.",
+     "ok": "Каждый кусочек блестит от масла и покрыт специями.",
+     "why": "В миске специи распределяются равномернее, чем на противне."
+    },
+    {
+     "tool": "Противень",
+     "t": "Выложи всё на противень в один слой с небольшими промежутками, картофель — ближе к краям.",
+     "why": "У краёв противня жарче, а картофелю нужно больше всего тепла.",
+     "warn": "Если слой толстый, овощи потушатся в собственном соку и не зарумянятся — возьми второй противень."
+    },
+    {
+     "tool": "Духовка, лопатка",
+     "t": "{BAKE 200 30}",
+     "sub": [
+      "На середине времени перемешай лопаткой и переверни куски."
+     ],
+     "ok": "Картофель мягкий и с корочкой, у курицы прозрачный сок, края овощей слегка подрумянились.",
+     "why": "Проверь курицу, надрезав самый толстый кусок: внутри не должно быть розового."
+    },
+    {
+     "t": "Дай постоять 3 мин, перемешай с соком на противне и разложи по тарелкам."
+    }
    ],
-   "fix": "Картофель ещё твёрдый, а курица готова — вынь курицу, а овощи допеки 5–10 минут. Нет корочки — противень был переполнен.",
-   "swap": "Куриная грудка — бёдрами (сочнее, +5 минут). Картофель — бататом. Кабачок — брокколи (добавь через 10 минут)."
+   "fix": "Картофель ещё твёрдый, а курица готова — переложи курицу на тарелку, а овощи допеки 5–10 мин. Нет корочки — противень был переполнен.",
+   "swap": "Куриную грудку — бёдрами (сочнее, на 5 мин дольше). Картофель — бататом. Кабачок — брокколи (добавь через 10 мин после начала)."
   },
   "en": {
    "prep": [
-    ["potato", "scrub and cut into 1.5 cm wedges"],
-    ["zucchini", "cut into 2 cm half-moons"],
-    ["bellpepper", "remove the seeds and cut into large 3 cm pieces"],
-    ["redonion", "cut into wedges"],
-    ["chicken", "pat dry and cut into large 4 cm pieces"],
-    ["garlic", "crush with the flat of a knife"],
-    ["", "Line a baking tray with baking paper."]
+    [
+     "potato",
+     "scrub and cut into 1.5 cm wedges"
+    ],
+    [
+     "zucchini",
+     "cut into 2 cm half-moons"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into large 3 cm pieces"
+    ],
+    [
+     "redonion",
+     "slice into thin wedges"
+    ],
+    [
+     "chicken",
+     "pat dry and cut into large 4 cm pieces"
+    ],
+    [
+     "garlic",
+     "crush with the flat of a knife"
+    ],
+    [
+     "",
+     "Line a sheet pan with parchment and preheat the oven to 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Put everything in a large bowl, add the oil ({Q oil}), garlic, paprika, herbs, salt and pepper and toss with your hands.", "ok": "Every piece is glossy with oil and coated in spices.", "why": "It’s easier to mix in a bowl than on the tray — the spices spread evenly."},
-    {"t": "Spread on the tray in a single layer with small gaps; put the potatoes towards the edges.", "why": "A thick layer steams instead of browning; the edges of the tray are hotter — just what the potatoes need."},
-    {"t": "{BAKE 200 30}", "sub": ["Halfway through, stir with a spatula and turn the pieces."], "ok": "The potatoes are soft with a crust, the chicken juices run clear and the vegetable edges are slightly charred.", "why": "Check the chicken by cutting the thickest piece: no pink inside."},
-    {"t": "Let it rest for 3 minutes, toss with the juices on the tray and serve."}
+    {
+     "tool": "Large bowl",
+     "t": "Put everything in the bowl, add the oil ({Q oil}), garlic, paprika, herbs, salt and pepper and toss with your hands.",
+     "ok": "Every piece is glossy with oil and coated in spices.",
+     "why": "Spices coat more evenly in a bowl than on the pan."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "Spread everything on the pan in a single layer with a little space between pieces, keeping the potatoes toward the edges.",
+     "why": "The edges of the pan are hotter, and the potatoes need the most heat.",
+     "warn": "A crowded pan steams the vegetables instead of browning them — use a second pan."
+    },
+    {
+     "tool": "Oven, spatula",
+     "t": "{BAKE 200 30}",
+     "sub": [
+      "Halfway through, stir with a spatula and turn the pieces."
+     ],
+     "ok": "The potatoes are tender and crisp outside, the chicken juices run clear and the vegetable edges are lightly charred.",
+     "why": "Check the chicken by cutting into the thickest piece: there should be no pink inside."
+    },
+    {
+     "t": "Let it rest for 3 min, toss with the juices on the pan and divide between plates."
+    }
    ],
-   "fix": "Potatoes still hard but chicken done — take out the chicken and give the vegetables 5–10 more minutes. No browning — the tray was overcrowded.",
-   "swap": "Chicken breast — thighs (juicier, +5 minutes). Potatoes — sweet potato. Courgette — broccoli (add after 10 minutes)."
+   "fix": "Potatoes still hard but the chicken is done — move the chicken to a plate and roast the vegetables 5–10 min more. No browning — the pan was overcrowded.",
+   "swap": "Chicken breast — thighs (juicier, 5 min longer). Potato — sweet potato. Zucchini — broccoli (add after 10 min)."
   },
   "de": {
    "prep": [
-    ["potato", "abbürsten und in 1,5 cm dicke Spalten schneiden"],
-    ["zucchini", "in 2 cm dicke Halbmonde schneiden"],
-    ["bellpepper", "entkernen und in große 3-cm-Stücke schneiden"],
-    ["redonion", "in Spalten schneiden"],
-    ["chicken", "trocken tupfen und in große 4-cm-Stücke schneiden"],
-    ["garlic", "mit der flachen Messerseite andrücken"],
-    ["", "Ein Backblech mit Backpapier auslegen."]
+    [
+     "potato",
+     "abbürsten und in 1,5 cm dicke Spalten schneiden"
+    ],
+    [
+     "zucchini",
+     "in 2 cm dicke Halbmonde schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und grob in 3 cm große Stücke schneiden"
+    ],
+    [
+     "redonion",
+     "in Streifen schneiden"
+    ],
+    [
+     "chicken",
+     "trocken tupfen und in große, 4 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "mit der flachen Messerseite andrücken"
+    ],
+    [
+     "",
+     "Ein Backblech mit Backpapier auslegen und den Ofen auf 200 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Alles in eine große Schüssel geben, Öl ({Q oil}), Knoblauch, Paprikapulver, Kräuter, Salz und Pfeffer dazu und mit den Händen mischen.", "ok": "Jedes Stück glänzt vom Öl und ist mit Gewürzen überzogen.", "why": "In der Schüssel lässt es sich besser mischen als auf dem Blech — die Gewürze verteilen sich gleichmäßig."},
-    {"t": "In einer Lage mit etwas Abstand auf dem Blech verteilen; die Kartoffeln an den Rand.", "why": "Eine dicke Schicht dämpft statt zu bräunen; am Rand ist es heißer — genau richtig für Kartoffeln."},
-    {"t": "{BAKE 200 30}", "sub": ["Nach der Hälfte mit einem Pfannenwender umrühren und die Stücke wenden."], "ok": "Kartoffeln weich mit Kruste, der Hähnchensaft ist klar, die Gemüseränder leicht angeröstet.", "why": "Das Hähnchen prüfen, indem man das dickste Stück einschneidet: innen nicht mehr rosa."},
-    {"t": "3 Minuten ruhen lassen, mit dem Saft auf dem Blech durchmischen und servieren."}
+    {
+     "tool": "Große Schüssel",
+     "t": "Alles in die Schüssel geben, Öl ({Q oil}), Knoblauch, Paprikapulver, Kräuter, Salz und Pfeffer zugeben und mit den Händen vermengen.",
+     "ok": "Jedes Stück glänzt vom Öl und ist mit Gewürzen überzogen.",
+     "why": "In der Schüssel verteilen sich die Gewürze gleichmäßiger als auf dem Blech."
+    },
+    {
+     "tool": "Backblech",
+     "t": "Alles in einer Lage mit etwas Abstand auf dem Blech verteilen, die Kartoffeln eher an den Rand.",
+     "why": "Am Rand ist es heißer, und die Kartoffeln brauchen die meiste Hitze.",
+     "warn": "Liegt alles zu dicht, schmort das Gemüse im eigenen Saft statt zu bräunen — ein zweites Blech nehmen."
+    },
+    {
+     "tool": "Backofen, Pfannenwender",
+     "t": "{BAKE 200 30}",
+     "sub": [
+      "Nach der Hälfte der Zeit mit dem Pfannenwender umrühren und die Stücke wenden."
+     ],
+     "ok": "Die Kartoffeln sind weich und knusprig, der Fleischsaft ist klar, die Gemüseränder leicht geröstet.",
+     "why": "Das Hähnchen am dicksten Stück anschneiden: Innen darf nichts mehr rosa sein."
+    },
+    {
+     "t": "3 Min. ruhen lassen, mit dem Bratensaft auf dem Blech vermengen und auf Teller verteilen."
+    }
    ],
-   "fix": "Kartoffeln noch hart, Hähnchen fertig — Hähnchen herausnehmen und das Gemüse 5–10 Minuten weiterbacken. Keine Kruste — das Blech war zu voll.",
-   "swap": "Hähnchenbrust — Schenkel (saftiger, +5 Minuten). Kartoffeln — Süßkartoffel. Zucchini — Brokkoli (nach 10 Minuten dazu)."
+   "fix": "Kartoffeln noch hart, Hähnchen fertig — das Hähnchen auf einen Teller legen und das Gemüse 5–10 Min. weiterrösten. Keine Bräunung — das Blech war zu voll.",
+   "swap": "Hähnchenbrust — Schenkel (saftiger, 5 Min. länger). Kartoffel — Süßkartoffel. Zucchini — Brokkoli (nach 10 Min. zugeben)."
   }
  },
  "paprika-thighs": {
   "ru": {
    "prep": [
-    ["chickenthigh", "обсуши бумажным полотенцем"],
-    ["tomato", "нарежь кубиками"],
-    ["cucumber", "нарежь кубиками"],
-    ["garlic", "раздави или натри на мелкой тёрке"]
+    [
+     "chickenthigh",
+     "обсуши бумажным полотенцем"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками"
+    ],
+    [
+     "garlic",
+     "раздави или натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Натри бёдра ({Q chickenthigh}) паприкой, зирой, солью и половиной масла ({Q oil 0.5}).", "why": "Масло помогает специям прилипнуть и не подгореть.", "par": "Пока маринуются хоть 5 минут — поставь булгур."},
-    {"t": "Выложи бёдра гладкой стороной вверх в один слой. {AIR 200 18}", "ok": "Корочка тёмно-красная, сок при проколе прозрачный.", "why": "Бёдра прощают лишние 2–3 минуты — они не пересыхают, как грудка."},
-    {"t": "Залей булгур ({Q bulgur}) водой ({ML 120}), посоли, доведи до кипения и накрой. {BOIL 12}", "fire": "low", "ok": "Вода впиталась, зёрна мягкие, но не разваренные."},
-    {"t": "Смешай помидор ({Q tomato}) и огурец ({Q cucumber}), заправь лимоном ({Q lemon}) и остатком масла ({Q oil 0.5}), посоли."},
-    {"t": "Соус: смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли.", "why": "Чеснок лучше дать постоять в йогурте 5 минут — вкус станет мягче."},
-    {"t": "Разложи булгур, сверху бёдра, рядом салат, полей соусом."}
+    {
+     "tool": "Миска",
+     "t": "Натри бёдра ({Q chickenthigh}) паприкой, зирой, солью и половиной масла ({Q oil 0.5}).",
+     "why": "Масло помогает специям прилипнуть и не подгореть.",
+     "par": "Пока бёдра маринуются хотя бы 5 мин, поставь вариться булгур — шаг 3."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи бёдра гладкой стороной вверх в один слой. {AIR 200 18}",
+     "ok": "Корочка тёмно-красная, сок при проколе прозрачный.",
+     "why": "Бёдра прощают лишние 2–3 мин и не пересыхают, в отличие от грудки.",
+     "warn": "Если корочка темнеет, а внутри ещё сыро, — убавь температуру на 20 °C и добавь 4–5 мин."
+    },
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей булгур ({Q bulgur}) водой ({ML 120}), посоли, доведи до кипения и накрой крышкой. {BOIL 12}",
+     "fire": "low",
+     "ok": "Вода впиталась, зёрна мягкие, но не разварились."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай помидор ({Q tomato}) и огурец ({Q cucumber}), заправь лимонным соком ({Q lemon}) и оставшимся маслом ({Q oil 0.5}), посоли."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Для соуса смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли.",
+     "why": "Дай чесноку постоять в йогурте 5 мин — вкус станет мягче."
+    },
+    {
+     "t": "Разложи булгур, сверху — бёдра, рядом — салат, полей соусом."
+    }
    ],
-   "fix": "Корочка пригорает, а внутри сыро — убавь температуру на 20 °C и добавь 4–5 минут.",
-   "swap": "Булгур — кускусом (залей кипятком на 5 минут). Йогурт — сметаной. Бёдра — грудкой (на 3–4 минуты меньше)."
+   "fix": "Корочка пригорает, а внутри сыро — убавь температуру на 20 °C и добавь 4–5 мин.",
+   "swap": "Булгур — кускусом (залей кипятком на 5 мин). Йогурт — сметаной. Бёдра — грудкой (на 3–4 мин меньше)."
   },
   "en": {
    "prep": [
-    ["chickenthigh", "pat dry with paper towel"],
-    ["tomato", "dice"],
-    ["cucumber", "dice"],
-    ["garlic", "crush or grate finely"]
+    [
+     "chickenthigh",
+     "pat dry with paper towels"
+    ],
+    [
+     "tomato",
+     "dice"
+    ],
+    [
+     "cucumber",
+     "dice"
+    ],
+    [
+     "garlic",
+     "crush or grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Rub the thighs ({Q chickenthigh}) with paprika, cumin, salt and half the oil ({Q oil 0.5}).", "why": "The oil helps the spices stick and stops them burning.", "par": "While they marinate for even 5 minutes, start the bulgur."},
-    {"t": "Lay the thighs smooth side up in a single layer. {AIR 200 18}", "ok": "The crust is deep red and the juices run clear when pierced.", "why": "Thighs forgive an extra 2–3 minutes — they don’t dry out like breast."},
-    {"t": "Cover the bulgur ({Q bulgur}) with water ({ML 120}), salt it, bring to the boil and cover. {BOIL 12}", "fire": "low", "ok": "The water has been absorbed; the grains are soft but not mushy."},
-    {"t": "Mix the tomato ({Q tomato}) and cucumber ({Q cucumber}), dress with the lemon ({Q lemon}) and the rest of the oil ({Q oil 0.5}) and salt."},
-    {"t": "Sauce: mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt.", "why": "Let the garlic sit in the yogurt for 5 minutes — the flavour mellows."},
-    {"t": "Serve the bulgur topped with the thighs, the salad alongside and the sauce drizzled over."}
+    {
+     "tool": "Bowl",
+     "t": "Rub the thighs ({Q chickenthigh}) with the paprika, cumin, salt and half the oil ({Q oil 0.5}).",
+     "why": "The oil helps the spices stick and keeps them from burning.",
+     "par": "While the thighs marinate for at least 5 min, start the bulgur (step 3)."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Arrange the thighs smooth side up in a single layer. {AIR 200 18}",
+     "ok": "The crust is deep red and the juices run clear when pierced.",
+     "why": "Thighs forgive an extra 2–3 min and don't dry out like breast meat.",
+     "warn": "If the crust darkens while the inside is still raw, lower the temperature by 20 °C and add 4–5 min."
+    },
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the bulgur ({Q bulgur}) with the water ({ML 120}), add salt, bring to a boil and cover. {BOIL 12}",
+     "fire": "low",
+     "ok": "The water is absorbed and the grains are tender but not mushy."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the tomato ({Q tomato}) and cucumber ({Q cucumber}), dress with the lemon juice ({Q lemon}) and the remaining oil ({Q oil 0.5}) and season with salt."
+    },
+    {
+     "tool": "Cup",
+     "t": "For the sauce, mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt.",
+     "why": "Let the garlic sit in the yogurt for 5 min to mellow."
+    },
+    {
+     "t": "Serve the bulgur topped with the thighs, the salad alongside and the sauce spooned over."
+    }
    ],
-   "fix": "Crust burning but raw inside — lower the temperature by 20 °C and add 4–5 minutes.",
-   "swap": "Bulgur — couscous (soak in boiling water for 5 minutes). Yogurt — sour cream. Thighs — breast (3–4 minutes less)."
+   "fix": "Crust burning while the inside is raw — lower the temperature by 20 °C and add 4–5 min.",
+   "swap": "Bulgur — couscous (soak in boiling water for 5 min). Yogurt — sour cream. Thighs — breast (3–4 min less)."
   },
   "de": {
    "prep": [
-    ["chickenthigh", "mit Küchenpapier trocken tupfen"],
-    ["tomato", "würfeln"],
-    ["cucumber", "würfeln"],
-    ["garlic", "andrücken oder fein reiben"]
+    [
+     "chickenthigh",
+     "mit Küchenpapier trocken tupfen"
+    ],
+    [
+     "tomato",
+     "würfeln"
+    ],
+    [
+     "cucumber",
+     "würfeln"
+    ],
+    [
+     "garlic",
+     "andrücken oder fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Die Schenkel ({Q chickenthigh}) mit Paprikapulver, Kreuzkümmel, Salz und der Hälfte des Öls ({Q oil 0.5}) einreiben.", "why": "Das Öl lässt die Gewürze haften und verhindert, dass sie verbrennen.", "par": "Während sie auch nur 5 Minuten marinieren, den Bulgur aufsetzen."},
-    {"t": "Die Schenkel mit der glatten Seite nach oben in einer Lage auslegen. {AIR 200 18}", "ok": "Die Kruste ist tiefrot, beim Einstechen tritt klarer Saft aus.", "why": "Schenkel verzeihen 2–3 Minuten mehr — sie trocknen nicht aus wie Brust."},
-    {"t": "Bulgur ({Q bulgur}) mit Wasser ({ML 120}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}", "fire": "low", "ok": "Das Wasser ist aufgesogen, die Körner sind weich, aber nicht matschig."},
-    {"t": "Tomate ({Q tomato}) und Gurke ({Q cucumber}) mischen, mit Zitrone ({Q lemon}) und dem restlichen Öl ({Q oil 0.5}) anmachen und salzen."},
-    {"t": "Soße: Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren.", "why": "Den Knoblauch 5 Minuten im Joghurt ziehen lassen — dann wird er milder."},
-    {"t": "Bulgur anrichten, Schenkel darauf, Salat daneben und mit Soße beträufeln."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Schenkel ({Q chickenthigh}) mit Paprikapulver, Kreuzkümmel, Salz und der Hälfte des Öls ({Q oil 0.5}) einreiben.",
+     "why": "Das Öl lässt die Gewürze haften und verhindert, dass sie verbrennen.",
+     "par": "Während die Schenkel mindestens 5 Min. marinieren, den Bulgur aufsetzen (Schritt 3)."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Schenkel mit der glatten Seite nach oben in einer Lage hineinlegen. {AIR 200 18}",
+     "ok": "Die Kruste ist dunkelrot, der Fleischsaft beim Einstechen klar.",
+     "why": "Schenkel verzeihen 2–3 Min. mehr und trocknen nicht aus wie Brustfleisch.",
+     "warn": "Wird die Kruste dunkel, während es innen noch roh ist, die Temperatur um 20 °C senken und 4–5 Min. verlängern."
+    },
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Bulgur ({Q bulgur}) mit dem Wasser ({ML 120}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, die Körner sind weich, aber nicht zerkocht."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Tomate ({Q tomato}) und Gurke ({Q cucumber}) mischen, mit Zitronensaft ({Q lemon}) und dem restlichen Öl ({Q oil 0.5}) anmachen und salzen."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Für die Soße den Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren.",
+     "why": "Den Knoblauch 5 Min. im Joghurt ziehen lassen — so wird er milder."
+    },
+    {
+     "t": "Den Bulgur anrichten, die Schenkel darauflegen, den Salat daneben und die Soße darüber geben."
+    }
    ],
-   "fix": "Kruste verbrennt, innen roh — Temperatur um 20 °C senken und 4–5 Minuten länger garen.",
-   "swap": "Bulgur — Couscous (5 Minuten mit kochendem Wasser quellen lassen). Joghurt — saure Sahne. Schenkel — Brust (3–4 Minuten kürzer)."
+   "fix": "Kruste verbrennt, innen roh — Temperatur um 20 °C senken und 4–5 Min. verlängern.",
+   "swap": "Bulgur — Couscous (5 Min. in kochendem Wasser quellen lassen). Joghurt — Schmand. Schenkel — Brust (3–4 Min. kürzer)."
   }
  },
  "chicken-curry": {
   "ru": {
    "prep": [
-    ["rice", "промой до прозрачной воды"],
-    ["onion", "нарежь мелкими кубиками"],
-    ["garlic", "натри на мелкой тёрке"],
-    ["ginger", "очисти ложкой и натри"],
-    ["chicken", "нарежь кубиками 2–3 см"]
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "onion",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "очисти ложкой и натри на мелкой тёрке"
+    ],
+    [
+     "chicken",
+     "нарежь кубиками 2–3 см"
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — готовь карри."},
-    {"t": "Разогрей масло ({Q oil}) в сотейнике, выложи лук ({Q onion}) и помешивай до мягкости. Добавь чеснок, имбирь и карри. {FRY 5}", "fire": "mid", "ok": "Лук мягкий и прозрачный, специи пахнут ярко, но не горят.", "why": "Специи прогревают в масле последние 1–2 минуты — так раскрывается аромат."},
-    {"t": "Добавь курицу ({Q chicken}) и помешивай 2–3 минуты, пока кусочки не побелеют со всех сторон. Влей томаты ({Q tomatoescan}) и кокосовое молоко ({Q coconutmilk}), посоли.", "fire": "midhigh"},
-    {"t": "Доведи до кипения и томи под приоткрытой крышкой, иногда помешивая. {STEW 15}", "fire": "low", "ok": "Соус загустел до консистенции густых сливок, курица мягкая.", "why": "Кокосовое молоко не должно бурно кипеть — может расслоиться."},
-    {"t": "Вмешай шпинат ({Q spinach}) и сними с огня через минуту. Попробуй и досоли. Подавай с рисом.", "ok": "Шпинат опал и стал ярко-зелёным."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 90}), доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "par": "Пока варится рис, готовь карри."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) в сотейнике, выложи лук ({Q onion}) и пассеруй, помешивая, до мягкости. Добавь чеснок, имбирь и карри. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный, специи дали яркий аромат, но не подгорели.",
+     "why": "Специи прогревают в масле последние 1–2 мин — так раскрывается их аромат."
+    },
+    {
+     "t": "Добавь курицу ({Q chicken}) и помешивай 2–3 мин, пока кусочки не побелеют со всех сторон. Влей томаты ({Q tomatoescan}) и кокосовое молоко ({Q coconutmilk}), посоли.",
+     "fire": "midhigh"
+    },
+    {
+     "tool": "Крышка",
+     "t": "Доведи до кипения и томи под приоткрытой крышкой, время от времени помешивая. {STEW 15}",
+     "fire": "low",
+     "ok": "Соус загустел до консистенции густых сливок, курица мягкая.",
+     "warn": "Не давай кокосовому молоку бурно кипеть — оно может расслоиться."
+    },
+    {
+     "t": "Вмешай шпинат ({Q spinach}) и через минуту сними с огня. Попробуй и досоли. Подавай с рисом.",
+     "ok": "Шпинат осел и стал ярко-зелёным."
+    }
    ],
-   "fix": "Соус жидкий — ещё 5 минут без крышки. Слишком остро — добавь ложку йогурта при подаче.",
-   "swap": "Курица — нутом (на 5 минут меньше тушить). Кокосовое молоко — сливками 10 %. Шпинат — горошком."
+   "fix": "Соус жидкий — томи ещё 5 мин без крышки. Слишком остро — добавь ложку йогурта при подаче.",
+   "swap": "Курицу — нутом (томи на 5 мин меньше). Кокосовое молоко — сливками 10 %. Шпинат — зелёным горошком."
   },
   "en": {
    "prep": [
-    ["rice", "rinse until the water runs clear"],
-    ["onion", "dice finely"],
-    ["garlic", "grate finely"],
-    ["ginger", "peel with a spoon and grate"],
-    ["chicken", "cut into 2–3 cm cubes"]
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "onion",
+     "dice finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "peel with a spoon and grate finely"
+    ],
+    [
+     "chicken",
+     "cut into 2–3 cm cubes"
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 90}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the curry."},
-    {"t": "Heat the oil ({Q oil}) in a deep pan, add the onion ({Q onion}) and stir until soft. Add the garlic, ginger and curry powder. {FRY 5}", "fire": "mid", "ok": "The onion is soft and translucent; the spices smell strong but aren’t burning.", "why": "Warm the spices in oil for the last 1–2 minutes — that’s what releases their aroma."},
-    {"t": "Add the chicken ({Q chicken}) and stir for 2–3 minutes until the pieces are white all over. Pour in the tomatoes ({Q tomatoescan}) and coconut milk ({Q coconutmilk}) and season with salt.", "fire": "midhigh"},
-    {"t": "Bring to the boil and simmer with the lid ajar, stirring now and then. {STEW 15}", "fire": "low", "ok": "The sauce has thickened to double-cream consistency and the chicken is tender.", "why": "Coconut milk shouldn’t boil hard — it can split."},
-    {"t": "Stir in the spinach ({Q spinach}) and take off the heat after a minute. Taste and adjust the salt. Serve with the rice.", "ok": "The spinach has wilted and turned bright green."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 90}), bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "par": "While the rice cooks, make the curry."
+    },
+    {
+     "tool": "Deep pan, spatula",
+     "t": "Heat the oil ({Q oil}) in the pan, add the onion ({Q onion}) and sauté, stirring, until soft. Add the garlic, ginger and curry powder. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent and the spices are fragrant but not scorched.",
+     "why": "Spices go into the oil for the last 1–2 min — that's when they release their aroma."
+    },
+    {
+     "t": "Add the chicken ({Q chicken}) and stir for 2–3 min until the pieces turn white on all sides. Pour in the tomatoes ({Q tomatoescan}) and coconut milk ({Q coconutmilk}) and season with salt.",
+     "fire": "midhigh"
+    },
+    {
+     "tool": "Lid",
+     "t": "Bring to a boil, then simmer with the lid ajar, stirring now and then. {STEW 15}",
+     "fire": "low",
+     "ok": "The sauce has thickened to the consistency of heavy cream and the chicken is tender.",
+     "warn": "Don't let the coconut milk boil hard — it can split."
+    },
+    {
+     "t": "Stir in the spinach ({Q spinach}) and take off the heat after a minute. Taste and adjust the salt. Serve with the rice.",
+     "ok": "The spinach has wilted and turned bright green."
+    }
    ],
-   "fix": "Sauce too thin — another 5 minutes uncovered. Too hot — add a spoonful of yogurt when serving.",
-   "swap": "Chicken — chickpeas (simmer 5 minutes less). Coconut milk — single cream. Spinach — peas."
+   "fix": "Sauce too thin — simmer 5 min more uncovered. Too spicy — add a spoonful of yogurt when serving.",
+   "swap": "Chicken — chickpeas (simmer 5 min less). Coconut milk — light cream. Spinach — green peas."
   },
   "de": {
    "prep": [
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["onion", "fein würfeln"],
-    ["garlic", "fein reiben"],
-    ["ginger", "mit einem Löffel schälen und reiben"],
-    ["chicken", "in 2–3 cm große Würfel schneiden"]
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "mit einem Löffel schälen und fein reiben"
+    ],
+    [
+     "chicken",
+     "in 2–3 cm große Würfel schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, das Curry zubereiten."},
-    {"t": "Öl ({Q oil}) in einer tiefen Pfanne erhitzen, Zwiebel ({Q onion}) darin weich rühren. Knoblauch, Ingwer und Curry dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich und glasig, die Gewürze duften kräftig, brennen aber nicht.", "why": "Die Gewürze in den letzten 1–2 Minuten im Öl anrösten — so entfalten sie ihr Aroma."},
-    {"t": "Hähnchen ({Q chicken}) dazugeben und 2–3 Minuten rühren, bis die Stücke rundum weiß sind. Tomaten ({Q tomatoescan}) und Kokosmilch ({Q coconutmilk}) angießen und salzen.", "fire": "midhigh"},
-    {"t": "Aufkochen und mit leicht geöffnetem Deckel unter gelegentlichem Rühren köcheln lassen. {STEW 15}", "fire": "low", "ok": "Die Soße ist sämig wie dicke Sahne, das Hähnchen zart.", "why": "Kokosmilch soll nicht sprudelnd kochen — sie kann ausflocken."},
-    {"t": "Den Spinat ({Q spinach}) unterrühren und nach einer Minute vom Herd nehmen. Abschmecken und salzen. Mit dem Reis servieren.", "ok": "Der Spinat ist zusammengefallen und leuchtend grün."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 90}) bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "par": "Während der Reis gart, das Curry zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) in der Pfanne erhitzen, die Zwiebel ({Q onion}) hineingeben und unter Rühren weich andünsten. Knoblauch, Ingwer und Currypulver zugeben. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, die Gewürze duften, sind aber nicht angebrannt.",
+     "why": "Die Gewürze kommen für die letzten 1–2 Min. ins Öl — dann entfalten sie ihr Aroma."
+    },
+    {
+     "t": "Das Hähnchen ({Q chicken}) zugeben und 2–3 Min. rühren, bis die Stücke rundum weiß sind. Tomaten ({Q tomatoescan}) und Kokosmilch ({Q coconutmilk}) angießen und salzen.",
+     "fire": "midhigh"
+    },
+    {
+     "tool": "Deckel",
+     "t": "Aufkochen und mit leicht geöffnetem Deckel köcheln lassen, gelegentlich umrühren. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Soße ist sämig wie dicke Sahne, das Hähnchen zart.",
+     "warn": "Die Kokosmilch nicht stark kochen lassen — sie kann ausflocken."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) unterrühren und nach einer Minute vom Herd nehmen. Abschmecken und mit Reis servieren.",
+     "ok": "Der Spinat ist zusammengefallen und leuchtend grün."
+    }
    ],
-   "fix": "Soße zu dünn — noch 5 Minuten ohne Deckel. Zu scharf — beim Servieren einen Löffel Joghurt dazu.",
-   "swap": "Hähnchen — Kichererbsen (5 Minuten kürzer köcheln). Kokosmilch — Kochsahne. Spinat — Erbsen."
+   "fix": "Soße zu dünn — ohne Deckel noch 5 Min. köcheln lassen. Zu scharf — beim Servieren einen Löffel Joghurt dazugeben.",
+   "swap": "Hähnchen — Kichererbsen (5 Min. kürzer köcheln). Kokosmilch — Kochsahne. Spinat — Erbsen."
   }
  }
 }

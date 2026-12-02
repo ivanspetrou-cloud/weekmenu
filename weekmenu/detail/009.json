@@ -2,287 +2,884 @@
  "creamy-mushroom-pasta": {
   "ru": {
    "prep": [
-    ["", "Поставь кастрюлю с водой на сильный огонь — 1 литр на порцию, посоли, когда закипит."],
-    ["chicken", "обсуши, нарежь полосками 1 см"],
-    ["mushrooms", "протри влажной салфеткой (не мой — наберут воды), нарежь пластинами 5 мм"],
-    ["onion", "мелко порежь"],
-    ["garlic", "тонко нарежь"],
-    ["parmesan", "натри"]
+    [
+     "",
+     "Поставь кастрюлю с водой на сильный огонь, по 1 л на порцию; когда закипит, посоли."
+    ],
+    [
+     "chicken",
+     "обсуши и нарежь полосками шириной 1 см"
+    ],
+    [
+     "mushrooms",
+     "протри влажной салфеткой (не мой — грибы впитают воду) и нарежь пластинами 5 мм"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Брось пасту ({Q pasta}) в кипящую подсоленную воду, помешай первую минуту. {BOIL 10}", "sub": ["Перед тем как слить, зачерпни полстакана воды от пасты — пригодится для соуса."], "ok": "Паста мягкая, но в центре чуть упругая (аль денте).", "par": "Пока варится паста — обжарь курицу и грибы."},
-    {"t": "Разогрей сковороду с половиной масла ({Q oil 0.5}), обжарь курицу ({Q chicken}) и переложи на тарелку. {FRY 6}", "fire": "high", "ok": "Корочка со всех сторон, внутри без розового."},
-    {"t": "На той же сковороде с остатком масла ({Q oil 0.5}) обжарь лук и грибы ({Q mushrooms}), не мешая первые 2 минуты. {FRY 6}", "fire": "high", "ok": "Грибы отдали жидкость, она выпарилась, и они подрумянились.", "why": "Грибы солят в конце — соль вытягивает воду, и они тушатся, а не жарятся."},
-    {"t": "Добавь чеснок, через 30 секунд влей сливки ({Q cream}), верни курицу, положи шпинат ({Q spinach}). Посоли, поперчи и прогрей 2 минуты.", "fire": "mid", "ok": "Соус слегка загустел, шпинат опал."},
-    {"t": "Вмешай пасту и посыпь пармезаном ({Q parmesan}). Если соус густой — добавь 2–3 ложки воды от пасты и перемешай.", "why": "Крахмалистая вода связывает соус с пастой — он становится гладким и облегает каждую макаронину."}
+    {
+     "tool": "Большая кастрюля, дуршлаг, кружка",
+     "t": "Опусти пасту ({Q pasta}) в кипящую подсоленную воду и помешивай первую минуту. {BOIL 10}",
+     "sub": [
+      "Перед тем как откинуть пасту, зачерпни кружкой полстакана воды — она пригодится для соуса."
+     ],
+     "ok": "Паста мягкая, но в центре упругая — аль денте.",
+     "par": "Пока варится паста, обжарь курицу и грибы."
+    },
+    {
+     "tool": "Большая сковорода, лопатка, тарелка",
+     "t": "Разогрей сковороду с половиной масла ({Q oil 0.5}), обжарь курицу ({Q chicken}) до золотистой корочки и переложи на тарелку. {FRY 6}",
+     "fire": "high",
+     "ok": "Корочка со всех сторон, внутри нет розового."
+    },
+    {
+     "t": "На той же сковороде с оставшимся маслом ({Q oil 0.5}) обжарь лук и грибы ({Q mushrooms}), не помешивая первые 2 мин. {FRY 6}",
+     "fire": "high",
+     "ok": "Грибы отдали сок, он выпарился, и они зарумянились.",
+     "warn": "Не соли грибы до конца обжаривания: соль вытягивает влагу, и грибы тушатся вместо того, чтобы жариться."
+    },
+    {
+     "t": "Добавь чеснок, через 30 секунд влей сливки ({Q cream}), верни курицу и положи шпинат ({Q spinach}). Посоли, поперчи и прогрей 2 мин.",
+     "fire": "mid",
+     "ok": "Соус слегка загустел, шпинат осел.",
+     "warn": "Если соус начал сворачиваться — огонь слишком сильный: сними с огня и вмешай ложку воды от пасты."
+    },
+    {
+     "t": "Вмешай пасту и посыпь пармезаном ({Q parmesan}). Если соус густой, добавь 2–3 ложки воды от пасты и перемешай.",
+     "why": "Крахмалистая вода связывает соус с пастой: он становится гладким и обволакивает каждую макаронину."
+    }
    ],
-   "fix": "Соус свернулся — огонь был слишком сильный; добавь ложку воды от пасты и перемешай вне огня. Паста слиплась — промешай с соусом сразу после слива.",
-   "swap": "Сливки — сметаной 15 % (добавь вне огня). Курица — креветками. Пасту — цельнозерновой."
+   "fix": "Паста слиплась — сразу после того, как откинула её, перемешай с соусом.",
+   "swap": "Сливки — сметаной 15 % (добавляй вне огня). Курицу — креветками. Пасту — цельнозерновой."
   },
   "en": {
    "prep": [
-    ["", "Put a pot of water on high heat — 1 litre per serving — and salt it once it boils."],
-    ["chicken", "pat dry and cut into 1 cm strips"],
-    ["mushrooms", "wipe with a damp cloth (don’t wash — they soak up water) and slice 5 mm thick"],
-    ["onion", "chop finely"],
-    ["garlic", "slice thinly"],
-    ["parmesan", "grate"]
+    [
+     "",
+     "Put a pot of water on high heat, 1 liter per serving; salt it once it boils."
+    ],
+    [
+     "chicken",
+     "pat dry and cut into 1 cm strips"
+    ],
+    [
+     "mushrooms",
+     "wipe with a damp cloth (don't wash — they soak up water) and slice 5 mm thick"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Add the pasta ({Q pasta}) to the boiling salted water and stir for the first minute. {BOIL 10}", "sub": ["Before draining, scoop out half a glass of the pasta water — you’ll need it for the sauce."], "ok": "The pasta is soft but slightly firm in the centre (al dente).", "par": "While the pasta cooks, fry the chicken and mushrooms."},
-    {"t": "Heat a pan with half the oil ({Q oil 0.5}), fry the chicken ({Q chicken}) and transfer to a plate. {FRY 6}", "fire": "high", "ok": "Browned all over, no pink inside."},
-    {"t": "In the same pan with the rest of the oil ({Q oil 0.5}) fry the onion and mushrooms ({Q mushrooms}), without stirring for the first 2 minutes. {FRY 6}", "fire": "high", "ok": "The mushrooms released their liquid, it evaporated and they browned.", "why": "Salt mushrooms at the end — salt draws out water and they stew instead of frying."},
-    {"t": "Add the garlic, after 30 seconds pour in the cream ({Q cream}), return the chicken and add the spinach ({Q spinach}). Season and heat for 2 minutes.", "fire": "mid", "ok": "The sauce has thickened slightly and the spinach has wilted."},
-    {"t": "Toss in the pasta and sprinkle with the parmesan ({Q parmesan}). If the sauce is thick, add 2–3 spoonfuls of pasta water and toss.", "why": "Starchy water binds the sauce to the pasta — it turns silky and coats every piece."}
+    {
+     "tool": "Large pot, colander, mug",
+     "t": "Drop the pasta ({Q pasta}) into the boiling salted water and stir for the first minute. {BOIL 10}",
+     "sub": [
+      "Before draining, scoop out half a cup of the pasta water with a mug — you'll need it for the sauce."
+     ],
+     "ok": "The pasta is tender but still firm in the center — al dente.",
+     "par": "While the pasta cooks, sear the chicken and mushrooms."
+    },
+    {
+     "tool": "Large skillet, spatula, plate",
+     "t": "Heat half the oil ({Q oil 0.5}) in the skillet, sear the chicken ({Q chicken}) until golden brown and transfer to a plate. {FRY 6}",
+     "fire": "high",
+     "ok": "Browned on all sides, no pink inside."
+    },
+    {
+     "t": "In the same skillet with the remaining oil ({Q oil 0.5}), cook the onion and mushrooms ({Q mushrooms}) without stirring for the first 2 min. {FRY 6}",
+     "fire": "high",
+     "ok": "The mushrooms have released their liquid, it has cooked off and they are browned.",
+     "warn": "Don't salt the mushrooms until they're browned: salt draws out water and they stew instead of searing."
+    },
+    {
+     "t": "Add the garlic, after 30 seconds pour in the cream ({Q cream}), return the chicken and add the spinach ({Q spinach}). Season with salt and pepper and heat through for 2 min.",
+     "fire": "mid",
+     "ok": "The sauce has thickened slightly and the spinach has wilted.",
+     "warn": "If the sauce starts to curdle, the heat is too high: take it off the heat and stir in a spoonful of pasta water."
+    },
+    {
+     "t": "Stir in the pasta and sprinkle with the parmesan ({Q parmesan}). If the sauce is thick, add 2–3 tablespoons of pasta water and toss.",
+     "why": "Starchy water binds the sauce to the pasta, making it silky so it coats every piece."
+    }
    ],
-   "fix": "Sauce split — the heat was too high; add a spoonful of pasta water and stir off the heat. Pasta stuck together — toss with the sauce straight after draining.",
-   "swap": "Cream — sour cream (add off the heat). Chicken — prawns. Pasta — wholewheat."
+   "fix": "Pasta clumped — toss it with the sauce right after draining.",
+   "swap": "Cream — sour cream (15 % fat; add off the heat). Chicken — shrimp. Pasta — whole-wheat."
   },
   "de": {
    "prep": [
-    ["", "Einen Topf Wasser auf starke Hitze stellen — 1 Liter pro Portion — und salzen, sobald es kocht."],
-    ["chicken", "trocken tupfen und in 1 cm breite Streifen schneiden"],
-    ["mushrooms", "mit einem feuchten Tuch abreiben (nicht waschen — sie saugen Wasser) und in 5 mm dicke Scheiben schneiden"],
-    ["onion", "fein hacken"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["parmesan", "reiben"]
+    [
+     "",
+     "Einen Topf Wasser auf hohe Hitze stellen, 1 Liter pro Portion; sobald es kocht, salzen."
+    ],
+    [
+     "chicken",
+     "trocken tupfen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "mushrooms",
+     "mit einem feuchten Tuch abreiben (nicht waschen — sie saugen Wasser) und in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Die Nudeln ({Q pasta}) ins kochende Salzwasser geben und in der ersten Minute umrühren. {BOIL 10}", "sub": ["Vor dem Abgießen ein halbes Glas Nudelwasser abschöpfen — das braucht man für die Soße."], "ok": "Die Nudeln sind weich, in der Mitte aber noch bissfest (al dente).", "par": "Während die Nudeln kochen, Hähnchen und Pilze braten."},
-    {"t": "Eine Pfanne mit der Hälfte des Öls ({Q oil 0.5}) erhitzen, das Hähnchen ({Q chicken}) braten und auf einen Teller legen. {FRY 6}", "fire": "high", "ok": "Rundum gebräunt, innen nicht mehr rosa."},
-    {"t": "In derselben Pfanne mit dem restlichen Öl ({Q oil 0.5}) Zwiebel und Pilze ({Q mushrooms}) braten, die ersten 2 Minuten nicht rühren. {FRY 6}", "fire": "high", "ok": "Die Pilze haben Flüssigkeit abgegeben, sie ist verdampft und die Pilze sind gebräunt.", "why": "Pilze erst am Ende salzen — Salz zieht Wasser, und sie schmoren statt zu braten."},
-    {"t": "Knoblauch dazugeben, nach 30 Sekunden die Sahne ({Q cream}) angießen, das Hähnchen zurückgeben und den Spinat ({Q spinach}) dazu. Salzen, pfeffern und 2 Minuten erhitzen.", "fire": "mid", "ok": "Die Soße ist leicht eingedickt, der Spinat zusammengefallen."},
-    {"t": "Die Nudeln unterheben und mit Parmesan ({Q parmesan}) bestreuen. Ist die Soße dick, 2–3 Löffel Nudelwasser dazugeben und durchschwenken.", "why": "Das stärkehaltige Wasser bindet die Soße an die Nudeln — sie wird glatt und umhüllt jede Nudel."}
+    {
+     "tool": "Großer Topf, Sieb, Tasse",
+     "t": "Die Nudeln ({Q pasta}) ins kochende Salzwasser geben und in der ersten Minute umrühren. {BOIL 10}",
+     "sub": [
+      "Vor dem Abgießen eine halbe Tasse Nudelwasser abschöpfen — es wird für die Soße gebraucht."
+     ],
+     "ok": "Die Nudeln sind weich, im Kern aber noch bissfest — al dente.",
+     "par": "Während die Nudeln kochen, Hähnchen und Pilze anbraten."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender, Teller",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) in der Pfanne erhitzen, das Hähnchen ({Q chicken}) goldbraun anbraten und auf einen Teller legen. {FRY 6}",
+     "fire": "high",
+     "ok": "Rundum gebräunt, innen nicht mehr rosa."
+    },
+    {
+     "t": "Im restlichen Öl ({Q oil 0.5}) in derselben Pfanne Zwiebel und Pilze ({Q mushrooms}) braten, die ersten 2 Min. nicht umrühren. {FRY 6}",
+     "fire": "high",
+     "ok": "Die Pilze haben Flüssigkeit abgegeben, diese ist verdampft und sie sind gebräunt.",
+     "warn": "Pilze erst nach dem Anbraten salzen: Salz zieht Wasser, und sie schmoren statt zu braten."
+    },
+    {
+     "t": "Knoblauch zugeben, nach 30 Sekunden die Sahne ({Q cream}) angießen, das Hähnchen zurückgeben und den Spinat ({Q spinach}) dazugeben. Salzen, pfeffern und 2 Min. erhitzen.",
+     "fire": "mid",
+     "ok": "Die Soße ist leicht eingedickt, der Spinat zusammengefallen.",
+     "warn": "Beginnt die Soße zu gerinnen, ist die Hitze zu hoch: vom Herd nehmen und einen Löffel Nudelwasser unterrühren."
+    },
+    {
+     "t": "Die Nudeln unterheben und mit Parmesan ({Q parmesan}) bestreuen. Ist die Soße zu dick, 2–3 Esslöffel Nudelwasser zugeben und durchschwenken.",
+     "why": "Das stärkehaltige Wasser bindet die Soße an die Nudeln — sie wird seidig und umhüllt jede Nudel."
+    }
    ],
-   "fix": "Soße geronnen — die Hitze war zu stark; einen Löffel Nudelwasser dazu und neben dem Herd rühren. Nudeln verklebt — direkt nach dem Abgießen mit der Soße mischen.",
-   "swap": "Sahne — saure Sahne (neben dem Herd unterrühren). Hähnchen — Garnelen. Nudeln — Vollkornnudeln."
+   "fix": "Nudeln verklebt — direkt nach dem Abgießen mit der Soße vermengen.",
+   "swap": "Sahne — saure Sahne 15 % (vom Herd genommen unterrühren). Hähnchen — Garnelen. Nudeln — Vollkornnudeln."
   }
  },
  "chicken-plov": {
   "ru": {
    "prep": [
-    ["rice", "промой 5–6 раз до прозрачной воды"],
-    ["chickenthigh", "нарежь кусками 3–4 см"],
-    ["onion", "нарежь полукольцами"],
-    ["carrot", "нарежь соломкой 5 мм — не тёркой, иначе разварится"],
-    ["garlic", "сними верхнюю шелуху, головку оставь целой"],
-    ["", "Вскипяти чайник."]
+    [
+     "rice",
+     "промой 5–6 раз до прозрачной воды"
+    ],
+    [
+     "chickenthigh",
+     "нарежь кусками 3–4 см"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "carrot",
+     "нарежь соломкой 5 мм — не на тёрке, иначе разварится"
+    ],
+    [
+     "garlic",
+     "сними верхнюю шелуху, головку оставь целой"
+    ],
+    [
+     "",
+     "Вскипяти чайник."
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в кастрюле с толстым дном, обжарь курицу ({Q chickenthigh}). {FRY 6}", "fire": "high", "ok": "Румяная корочка со всех сторон."},
-    {"t": "Добавь лук и морковь ({Q carrot}), обжаривай 6 минут, помешивая. Посоли, добавь зиру и перец.", "fire": "mid", "ok": "Морковь мягкая, лук золотистый.", "why": "Эта основа (зирвак) даёт плову цвет и вкус — не торопись."},
-    {"t": "Разровняй, сверху ровным слоем выложи рис ({Q rice}), в центр вдави головку чеснока. Аккуратно по ложке влей кипяток на 1,5 см выше риса.", "why": "Лей на ложку, чтобы не размыть слой риса; мешать нельзя."},
-    {"t": "Дай закипеть на сильном огне, пока вода не уйдёт под рис, затем убавь до минимума и плотно накрой. {STEW 25}", "fire": "min", "sub": ["Сделай палочкой 4–5 проколов до дна — через них выйдет пар."], "ok": "Рис мягкий и рассыпчатый, воды на дне нет."},
-    {"t": "Перемешай снизу вверх, накрой и дай постоять 10 минут. Подавай с чесноком — его можно выдавить из зубчиков."}
+    {
+     "tool": "Кастрюля с толстым дном или казан, лопатка",
+     "t": "Разогрей масло ({Q oil}) в кастрюле и обжарь курицу ({Q chickenthigh}) до золотистой корочки. {FRY 6}",
+     "fire": "high",
+     "ok": "Румяная корочка со всех сторон."
+    },
+    {
+     "t": "Добавь лук и морковь ({Q carrot}) и обжаривай 6 мин, помешивая. Посоли, добавь зиру и перец.",
+     "fire": "mid",
+     "ok": "Морковь мягкая, лук золотистый.",
+     "why": "Эта основа — зирвак — даёт плову цвет и вкус, не торопись с ней."
+    },
+    {
+     "tool": "Половник или большая ложка",
+     "t": "Разровняй зирвак, сверху ровным слоем выложи рис ({Q rice}) и вдави в центр головку чеснока. Аккуратно влей кипяток по ложке так, чтобы он покрыл рис на 1,5 см.",
+     "why": "Лей кипяток на ложку, чтобы не размыть слой риса.",
+     "warn": "С этого момента плов не перемешивай — рис разварится и слипнется."
+    },
+    {
+     "tool": "Деревянная палочка, крышка",
+     "t": "Дай закипеть на сильном огне, пока вода не уйдёт под рис, затем убавь огонь до минимального и плотно накрой крышкой. {STEW 25}",
+     "fire": "min",
+     "sub": [
+      "Сделай палочкой 4–5 проколов до дна — через них будет выходить пар."
+     ],
+     "ok": "Рис мягкий и рассыпчатый, воды на дне не осталось."
+    },
+    {
+     "t": "Перемешай плов снизу вверх, накрой и дай постоять 10 мин. Подавай с чесноком — его можно выдавить из зубчиков."
+    }
    ],
-   "fix": "Рис твёрдый, а вода ушла — влей 3–4 ложки кипятка и ещё 5 минут под крышкой. Рис разварился — в следующий раз меньше воды и не мешать.",
-   "swap": "Бёдра — грудкой (меньше обжаривай). Добавь горсть изюма или нута вместе с рисом."
+   "fix": "Рис твёрдый, а вода ушла — влей 3–4 ложки кипятка и подержи под крышкой ещё 5 мин. Рис разварился — в следующий раз влей меньше воды и не мешай.",
+   "swap": "Бёдра — грудкой (обжаривай меньше). Вместе с рисом можно добавить горсть изюма или нута."
   },
   "en": {
    "prep": [
-    ["rice", "rinse 5–6 times until the water runs clear"],
-    ["chickenthigh", "cut into 3–4 cm pieces"],
-    ["onion", "slice into half-rings"],
-    ["carrot", "cut into 5 mm matchsticks — not grated, or it will turn to mush"],
-    ["garlic", "remove the papery outer skin and leave the head whole"],
-    ["", "Boil the kettle."]
+    [
+     "rice",
+     "rinse 5–6 times until the water runs clear"
+    ],
+    [
+     "chickenthigh",
+     "cut into 3–4 cm pieces"
+    ],
+    [
+     "onion",
+     "slice into half-moons"
+    ],
+    [
+     "carrot",
+     "cut into 5 mm matchsticks — not grated, or it turns to mush"
+    ],
+    [
+     "garlic",
+     "remove the papery outer skin and leave the head whole"
+    ],
+    [
+     "",
+     "Boil the kettle."
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a heavy-based pot and fry the chicken ({Q chickenthigh}). {FRY 6}", "fire": "high", "ok": "Browned on all sides."},
-    {"t": "Add the onion and carrot ({Q carrot}) and fry for 6 minutes, stirring. Season with salt, cumin and pepper.", "fire": "mid", "ok": "The carrot is soft and the onion golden.", "why": "This base (zirvak) gives the plov its colour and flavour — don’t rush it."},
-    {"t": "Level it, spread the rice ({Q rice}) over in an even layer and press the garlic head into the centre. Carefully pour boiling water over a spoon until it is 1.5 cm above the rice.", "why": "Pour over a spoon so you don’t disturb the rice layer; don’t stir."},
-    {"t": "Boil on high heat until the water sinks below the rice, then turn the heat right down and cover tightly. {STEW 25}", "fire": "min", "sub": ["Poke 4–5 holes to the bottom with a chopstick — steam escapes through them."], "ok": "The rice is soft and fluffy with no water at the bottom."},
-    {"t": "Stir from the bottom up, cover and leave for 10 minutes. Serve with the garlic — squeeze it out of the cloves."}
+    {
+     "tool": "Heavy-bottomed pot or Dutch oven, spatula",
+     "t": "Heat the oil ({Q oil}) in the pot and sear the chicken ({Q chickenthigh}) until golden brown. {FRY 6}",
+     "fire": "high",
+     "ok": "A golden crust on all sides."
+    },
+    {
+     "t": "Add the onion and carrot ({Q carrot}) and cook for 6 min, stirring. Season with salt, cumin and pepper.",
+     "fire": "mid",
+     "ok": "The carrot is soft and the onion golden.",
+     "why": "This base, called zirvak, gives the pilaf its color and flavor — take your time with it."
+    },
+    {
+     "tool": "Ladle or large spoon",
+     "t": "Level the base, spread the rice ({Q rice}) evenly on top and press the garlic head into the center. Carefully pour boiling water over the back of a spoon until it covers the rice by 1.5 cm.",
+     "why": "Pouring over a spoon keeps the rice layer from being washed out.",
+     "warn": "From now on, don't stir — the rice would turn mushy and sticky."
+    },
+    {
+     "tool": "Wooden skewer, lid",
+     "t": "Boil on high heat until the water sinks below the rice, then turn the heat to the lowest setting and cover tightly. {STEW 25}",
+     "fire": "min",
+     "sub": [
+      "Poke 4–5 holes down to the bottom with the skewer so steam can escape."
+     ],
+     "ok": "The rice is tender and separate, with no water left at the bottom."
+    },
+    {
+     "t": "Mix from the bottom up, cover and let stand for 10 min. Serve with the garlic — squeeze the cloves out of their skins."
+    }
    ],
-   "fix": "Rice hard and water gone — add 3–4 spoonfuls of boiling water and give it 5 more minutes covered. Rice mushy — less water next time and no stirring.",
-   "swap": "Thighs — breast (fry for less time). Add a handful of raisins or chickpeas with the rice."
+   "fix": "Rice still hard but the water is gone — add 3–4 tablespoons of boiling water and leave covered 5 min more. Rice mushy — use less water next time and don't stir.",
+   "swap": "Thighs — breast (sear for less time). A handful of raisins or chickpeas can go in with the rice."
   },
   "de": {
    "prep": [
-    ["rice", "5–6 Mal waschen, bis das Wasser klar ist"],
-    ["chickenthigh", "in 3–4 cm große Stücke schneiden"],
-    ["onion", "in Halbringe schneiden"],
-    ["carrot", "in 5 mm dicke Stifte schneiden — nicht reiben, sonst zerkocht sie"],
-    ["garlic", "die äußere Schale entfernen, die Knolle ganz lassen"],
-    ["", "Wasserkocher anstellen."]
+    [
+     "rice",
+     "5–6-mal waschen, bis das Wasser klar ist"
+    ],
+    [
+     "chickenthigh",
+     "in 3–4 cm große Stücke schneiden"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "carrot",
+     "in 5 mm dicke Stifte schneiden — nicht reiben, sonst zerkocht sie"
+    ],
+    [
+     "garlic",
+     "die äußere Haut entfernen, die Knolle ganz lassen"
+    ],
+    [
+     "",
+     "Den Wasserkocher anstellen."
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem Topf mit dickem Boden erhitzen und das Hähnchen ({Q chickenthigh}) anbraten. {FRY 6}", "fire": "high", "ok": "Rundum gebräunt."},
-    {"t": "Zwiebel und Karotte ({Q carrot}) dazugeben und 6 Minuten unter Rühren braten. Mit Salz, Kreuzkümmel und Pfeffer würzen.", "fire": "mid", "ok": "Die Karotte ist weich, die Zwiebel goldbraun.", "why": "Diese Basis (Sirwak) gibt dem Plov Farbe und Geschmack — nicht hetzen."},
-    {"t": "Glatt streichen, den Reis ({Q rice}) gleichmäßig darauf verteilen und die Knoblauchknolle in die Mitte drücken. Vorsichtig über einen Löffel kochendes Wasser angießen, bis es 1,5 cm über dem Reis steht.", "why": "Über einen Löffel gießen, damit die Reisschicht nicht verrutscht; nicht umrühren."},
-    {"t": "Bei starker Hitze kochen, bis das Wasser unter den Reis sinkt, dann auf kleinste Stufe stellen und fest zudecken. {STEW 25}", "fire": "min", "sub": ["Mit einem Stäbchen 4–5 Löcher bis zum Boden stechen — dort entweicht der Dampf."], "ok": "Der Reis ist weich und locker, am Boden kein Wasser mehr."},
-    {"t": "Von unten nach oben umrühren, zudecken und 10 Minuten ziehen lassen. Mit dem Knoblauch servieren — die Zehen ausdrücken."}
+    {
+     "tool": "Topf mit dickem Boden oder Bräter, Pfannenwender",
+     "t": "Das Öl ({Q oil}) im Topf erhitzen und das Hähnchen ({Q chickenthigh}) goldbraun anbraten. {FRY 6}",
+     "fire": "high",
+     "ok": "Rundum eine goldbraune Kruste."
+    },
+    {
+     "t": "Zwiebel und Karotte ({Q carrot}) zugeben und unter Rühren 6 Min. braten. Mit Salz, Kreuzkümmel und Pfeffer würzen.",
+     "fire": "mid",
+     "ok": "Die Karotte ist weich, die Zwiebel goldgelb.",
+     "why": "Diese Grundlage, Sirwak genannt, gibt dem Pilaw Farbe und Geschmack — Zeit lassen."
+    },
+    {
+     "tool": "Schöpfkelle oder großer Löffel",
+     "t": "Die Grundlage glatt streichen, den Reis ({Q rice}) gleichmäßig darauf verteilen und die Knoblauchknolle in die Mitte drücken. Kochendes Wasser vorsichtig über einen Löffel angießen, bis der Reis 1,5 cm bedeckt ist.",
+     "why": "Über den Löffel gegossen, wird die Reisschicht nicht aufgewirbelt.",
+     "warn": "Ab jetzt nicht mehr umrühren — der Reis würde matschig und klebrig."
+    },
+    {
+     "tool": "Holzstäbchen, Deckel",
+     "t": "Bei starker Hitze kochen, bis das Wasser unter den Reis gesunken ist, dann auf kleinste Stufe stellen und fest zudecken. {STEW 25}",
+     "fire": "min",
+     "sub": [
+      "Mit dem Stäbchen 4–5 Löcher bis zum Boden stechen, damit der Dampf entweichen kann."
+     ],
+     "ok": "Der Reis ist weich und locker, am Boden ist kein Wasser mehr."
+    },
+    {
+     "t": "Von unten nach oben durchmischen, zudecken und 10 Min. ruhen lassen. Mit dem Knoblauch servieren — die Zehen aus der Schale drücken."
+    }
    ],
-   "fix": "Reis hart, Wasser weg — 3–4 Löffel kochendes Wasser dazu und noch 5 Minuten zugedeckt. Reis matschig — nächstes Mal weniger Wasser und nicht rühren.",
-   "swap": "Schenkel — Brust (kürzer anbraten). Mit dem Reis eine Handvoll Rosinen oder Kichererbsen dazugeben."
+   "fix": "Reis noch hart, aber das Wasser ist weg — 3–4 Esslöffel kochendes Wasser zugeben und noch 5 Min. zugedeckt lassen. Reis zerkocht — beim nächsten Mal weniger Wasser und nicht umrühren.",
+   "swap": "Schenkel — Brust (kürzer anbraten). Mit dem Reis kann eine Handvoll Rosinen oder Kichererbsen hinein."
   }
  },
  "meatballs-mash": {
   "ru": {
    "prep": [
-    ["onion", "натри на мелкой тёрке"],
-    ["potato", "очисти, нарежь на 4 части"],
-    ["parsley", "мелко порежь"]
+    [
+     "onion",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "potato",
+     "очисти и разрежь на 4 части"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смешай фарш ({Q chickenmince}) с луком, яйцом ({Q egg}), солью и перцем. Мокрыми руками скатай шарики размером с грецкий орех.", "ok": "Шарики гладкие, без трещин."},
-    {"t": "Сложи тефтели в сотейник одним слоем, залей томатами ({Q tomatoescan}), добавь {ML 50} воды, посоли. Доведи до кипения и накрой. {STEW 20}", "fire": "low", "sub": ["Через 10 минут аккуратно переверни тефтели ложкой."], "ok": "Тефтели упругие, внутри белые, соус загустел.", "par": "Пока тушатся тефтели — свари картофель."},
-    {"t": "Залей картофель ({Q potato}) горячей водой, посоли. {BOIL 20}", "ok": "Нож входит без сопротивления."},
-    {"t": "Слей воду, добавь горячее молоко ({Q milk}) и масло ({Q butter}), разомни толкушкой до гладкости.", "why": "Холодное молоко делает пюре серым и клейким — подогрей его 30 секунд."},
-    {"t": "Выложи пюре, сверху тефтели с соусом, посыпь петрушкой."}
+    {
+     "tool": "Миска, миска с водой",
+     "t": "Смешай фарш ({Q chickenmince}) с луком, яйцом ({Q egg}), солью и перцем. Мокрыми руками скатай шарики размером с грецкий орех.",
+     "ok": "Шарики гладкие, без трещин."
+    },
+    {
+     "tool": "Сотейник с крышкой",
+     "t": "Выложи тефтели в сотейник в один слой, залей томатами ({Q tomatoescan}), добавь {ML 50} воды и посоли. Доведи до кипения и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Через 10 мин аккуратно переверни тефтели ложкой."
+     ],
+     "ok": "Тефтели упругие, внутри белые, соус загустел.",
+     "par": "Пока тушатся тефтели, свари картофель — шаг 3.",
+     "warn": "Не мешай тефтели первые 10 мин — пока они не схватились, они легко разваливаются."
+    },
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) горячей водой и посоли. {BOIL 20}",
+     "ok": "Нож входит в картофель без сопротивления."
+    },
+    {
+     "tool": "Толкушка",
+     "t": "Слей воду, добавь горячее молоко ({Q milk}) и сливочное масло ({Q butter}) и разомни толкушкой до гладкости.",
+     "why": "От холодного молока пюре становится серым и клейким — прогрей молоко 30 секунд."
+    },
+    {
+     "t": "Выложи пюре, сверху — тефтели с соусом, посыпь петрушкой."
+    }
    ],
-   "fix": "Тефтели разваливаются — не мешай их первые 10 минут. Пюре жидкое — подсуши на огне 1 минуту, помешивая.",
-   "swap": "Курица — индейкой. Пюре — гречкой или рисом. Томаты — томатной пастой с водой."
+   "fix": "Пюре жидкое — подсуши его на огне 1 мин, помешивая.",
+   "swap": "Курицу — индейкой. Пюре — гречкой или рисом. Томаты — томатной пастой, разведённой водой."
   },
   "en": {
    "prep": [
-    ["onion", "grate finely"],
-    ["potato", "peel and quarter"],
-    ["parsley", "chop finely"]
+    [
+     "onion",
+     "grate finely"
+    ],
+    [
+     "potato",
+     "peel and cut into quarters"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Mix the mince ({Q chickenmince}) with the onion, egg ({Q egg}), salt and pepper. With wet hands roll into walnut-sized balls.", "ok": "The balls are smooth with no cracks."},
-    {"t": "Put the meatballs in a deep pan in one layer, pour over the tomatoes ({Q tomatoescan}), add {ML 50} of water and salt. Bring to the boil and cover. {STEW 20}", "fire": "low", "sub": ["After 10 minutes gently turn the meatballs with a spoon."], "ok": "The meatballs are firm and white inside and the sauce has thickened.", "par": "While the meatballs simmer, boil the potatoes."},
-    {"t": "Cover the potatoes ({Q potato}) with hot water and salt. {BOIL 20}", "ok": "A knife goes in without resistance."},
-    {"t": "Drain, add the hot milk ({Q milk}) and butter ({Q butter}) and mash until smooth.", "why": "Cold milk makes mash grey and gluey — warm it for 30 seconds."},
-    {"t": "Spoon out the mash, top with the meatballs and sauce and sprinkle with parsley."}
+    {
+     "tool": "Bowl, bowl of water",
+     "t": "Mix the ground chicken ({Q chickenmince}) with the onion, egg ({Q egg}), salt and pepper. With wet hands roll into walnut-sized balls.",
+     "ok": "The balls are smooth, with no cracks."
+    },
+    {
+     "tool": "Deep pan with a lid",
+     "t": "Arrange the meatballs in the pan in a single layer, pour over the tomatoes ({Q tomatoescan}), add {ML 50} water and season with salt. Bring to a boil and cover. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "After 10 min, gently turn the meatballs with a spoon."
+     ],
+     "ok": "The meatballs are firm and white inside and the sauce has thickened.",
+     "par": "While the meatballs simmer, boil the potatoes (step 3).",
+     "warn": "Don't stir for the first 10 min — until they set, the meatballs break apart easily."
+    },
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with hot water and add salt. {BOIL 20}",
+     "ok": "A knife slides in with no resistance."
+    },
+    {
+     "tool": "Potato masher",
+     "t": "Drain, add the hot milk ({Q milk}) and butter ({Q butter}) and mash until smooth.",
+     "why": "Cold milk makes mash grey and gluey — warm it for 30 seconds."
+    },
+    {
+     "t": "Spoon out the mash, top with the meatballs and sauce and sprinkle with parsley."
+    }
    ],
-   "fix": "Meatballs falling apart — don’t stir them for the first 10 minutes. Runny mash — dry it over the heat for 1 minute, stirring.",
-   "swap": "Chicken — turkey. Mash — buckwheat or rice. Tomatoes — tomato paste with water."
+   "fix": "Mash too loose — dry it over the heat for 1 min, stirring.",
+   "swap": "Chicken — turkey. Mash — buckwheat or rice. Canned tomatoes — tomato paste thinned with water."
   },
   "de": {
    "prep": [
-    ["onion", "fein reiben"],
-    ["potato", "schälen und vierteln"],
-    ["parsley", "fein hacken"]
+    [
+     "onion",
+     "fein reiben"
+    ],
+    [
+     "potato",
+     "schälen und vierteln"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Hack ({Q chickenmince}) mit Zwiebel, Ei ({Q egg}), Salz und Pfeffer mischen. Mit nassen Händen walnussgroße Bällchen formen.", "ok": "Die Bällchen sind glatt, ohne Risse."},
-    {"t": "Die Bällchen in einer Lage in eine tiefe Pfanne legen, mit den Tomaten ({Q tomatoescan}) übergießen, {ML 50} Wasser dazugeben und salzen. Aufkochen und zudecken. {STEW 20}", "fire": "low", "sub": ["Nach 10 Minuten die Bällchen vorsichtig mit einem Löffel wenden."], "ok": "Die Bällchen sind fest und innen weiß, die Soße ist eingedickt.", "par": "Während die Bällchen schmoren, die Kartoffeln kochen."},
-    {"t": "Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}", "ok": "Ein Messer gleitet ohne Widerstand hinein."},
-    {"t": "Abgießen, heiße Milch ({Q milk}) und Butter ({Q butter}) dazugeben und glatt stampfen.", "why": "Kalte Milch macht das Püree grau und klebrig — 30 Sekunden erwärmen."},
-    {"t": "Püree anrichten, Bällchen mit Soße darauf und mit Petersilie bestreuen."}
+    {
+     "tool": "Schüssel, Schüssel mit Wasser",
+     "t": "Hähnchenhack ({Q chickenmince}) mit Zwiebel, Ei ({Q egg}), Salz und Pfeffer mischen. Mit nassen Händen walnussgroße Bällchen formen.",
+     "ok": "Die Bällchen sind glatt, ohne Risse."
+    },
+    {
+     "tool": "Schmorpfanne mit Deckel",
+     "t": "Die Bällchen in einer Lage in die Pfanne legen, die Tomaten ({Q tomatoescan}) darübergießen, {ML 50} Wasser zugeben und salzen. Aufkochen und zudecken. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Nach 10 Min. die Bällchen vorsichtig mit einem Löffel wenden."
+     ],
+     "ok": "Die Bällchen sind fest und innen weiß, die Soße ist eingedickt.",
+     "par": "Während die Bällchen schmoren, die Kartoffeln kochen (Schritt 3).",
+     "warn": "In den ersten 10 Min. nicht umrühren — bevor sie fest sind, zerfallen die Bällchen leicht."
+    },
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}",
+     "ok": "Ein Messer gleitet ohne Widerstand hinein."
+    },
+    {
+     "tool": "Kartoffelstampfer",
+     "t": "Abgießen, heiße Milch ({Q milk}) und Butter ({Q butter}) zugeben und glatt stampfen.",
+     "why": "Kalte Milch macht das Püree grau und klebrig — die Milch 30 Sekunden erwärmen."
+    },
+    {
+     "t": "Das Püree anrichten, die Bällchen mit Soße darauf geben und mit Petersilie bestreuen."
+    }
    ],
-   "fix": "Bällchen zerfallen — in den ersten 10 Minuten nicht rühren. Püree zu flüssig — 1 Minute unter Rühren auf dem Herd trocknen.",
-   "swap": "Hähnchen — Pute. Püree — Buchweizen oder Reis. Tomaten — Tomatenmark mit Wasser."
+   "fix": "Püree zu flüssig — unter Rühren 1 Min. auf dem Herd abdampfen lassen.",
+   "swap": "Hähnchen — Pute. Püree — Buchweizen oder Reis. Dosentomaten — mit Wasser verdünntes Tomatenmark."
   }
  },
  "stuffed-chicken": {
   "ru": {
    "prep": [
-    ["spinach", "мелко порежь"],
-    ["feta", "раскроши вилкой"],
-    ["garlic", "натри"],
-    ["cucumber", "нарежь кубиками"],
-    ["tomato", "нарежь кубиками"],
-    ["", "Приготовь 2–3 зубочистки на каждую грудку."]
+    [
+     "spinach",
+     "мелко наруби"
+    ],
+    [
+     "feta",
+     "раскроши вилкой"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками"
+    ],
+    [
+     "",
+     "Приготовь 2–3 зубочистки на каждую грудку и разогрей духовку до 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Положи грудку ({Q chicken}) на доску и острым ножом сделай вдоль толстого края глубокий надрез-кармашек, не прорезая насквозь.", "why": "Чем шире кармашек, тем больше начинки поместится и тем ровнее пропечётся мясо."},
-    {"t": "Смешай шпинат ({Q spinach}), фету ({Q feta}) и чеснок, плотно начини грудку и сколи края зубочистками."},
-    {"t": "Натри грудку паприкой, солью и половиной масла ({Q oil 0.5}). {BAKE 200 22}", "ok": "Сок прозрачный, в самой толстой части не розовое; начинка горячая.", "why": "Дай полежать 5 минут перед нарезкой — сок останется внутри.", "par": "Пока грудка в духовке — свари булгур."},
-    {"t": "Залей булгур ({Q bulgur}) водой ({ML 90}), посоли, доведи до кипения и накрой. {BOIL 12}", "fire": "low"},
-    {"t": "Смешай огурец ({Q cucumber}) и помидор ({Q tomato}), заправь лимоном ({Q lemon}) и остатком масла ({Q oil 0.5}), посоли."},
-    {"t": "Вынь зубочистки, нарежь грудку кружками 1,5 см и подавай с булгуром и салатом."}
+    {
+     "tool": "Разделочная доска, острый нож",
+     "t": "Положи грудку ({Q chicken}) на доску и сделай вдоль толстого края глубокий надрез-кармашек, не прорезая насквозь.",
+     "why": "Чем шире кармашек, тем больше начинки поместится и тем равномернее пропечётся мясо.",
+     "warn": "Если прорезать насквозь, начинка вытечет при запекании — режь медленно, придерживая грудку ладонью."
+    },
+    {
+     "tool": "Миска, зубочистки",
+     "t": "Смешай шпинат ({Q spinach}), фету ({Q feta}) и чеснок, плотно начини грудку и сколи края зубочистками."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Натри грудку паприкой, солью и половиной масла ({Q oil 0.5}). {BAKE 200 22}",
+     "ok": "Сок прозрачный, в самой толстой части нет розового, начинка горячая.",
+     "why": "Перед нарезкой дай мясу полежать 5 мин — сок останется внутри.",
+     "par": "Пока грудка запекается, свари булгур — шаг 4."
+    },
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей булгур ({Q bulgur}) водой ({ML 90}), посоли, доведи до кипения и накрой крышкой. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай огурец ({Q cucumber}) и помидор ({Q tomato}), заправь лимонным соком ({Q lemon}) и оставшимся маслом ({Q oil 0.5}), посоли."
+    },
+    {
+     "tool": "Нож",
+     "t": "Вынь зубочистки, нарежь грудку кружками толщиной 1,5 см и подавай с булгуром и салатом."
+    }
    ],
-   "fix": "Начинка вытекла — кармашек был прорезан насквозь; в следующий раз закрепляй больше зубочисток. Грудка сухая — на 3–4 минуты меньше.",
-   "swap": "Фета — моцареллой. Шпинат — вялеными томатами. Булгур — киноа или рисом."
+   "fix": "Грудка сухая — в следующий раз запекай на 3–4 мин меньше.",
+   "swap": "Фету — моцареллой. Шпинат — вялеными томатами. Булгур — киноа или рисом."
   },
   "en": {
    "prep": [
-    ["spinach", "chop finely"],
-    ["feta", "crumble with a fork"],
-    ["garlic", "grate"],
-    ["cucumber", "dice"],
-    ["tomato", "dice"],
-    ["", "Have 2–3 toothpicks ready per breast."]
+    [
+     "spinach",
+     "chop finely"
+    ],
+    [
+     "feta",
+     "crumble with a fork"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "cucumber",
+     "dice"
+    ],
+    [
+     "tomato",
+     "dice"
+    ],
+    [
+     "",
+     "Have 2–3 toothpicks ready per breast and preheat the oven to 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Lay the breast ({Q chicken}) on a board and with a sharp knife cut a deep pocket along the thick side without cutting through.", "why": "The wider the pocket, the more filling fits and the more evenly the meat cooks."},
-    {"t": "Mix the spinach ({Q spinach}), feta ({Q feta}) and garlic, stuff the breast firmly and pin the edges with toothpicks."},
-    {"t": "Rub the breast with paprika, salt and half the oil ({Q oil 0.5}). {BAKE 200 22}", "ok": "Clear juices, no pink in the thickest part; the filling is hot.", "why": "Rest it for 5 minutes before slicing — the juices stay inside.", "par": "While the chicken is in the oven, cook the bulgur."},
-    {"t": "Cover the bulgur ({Q bulgur}) with water ({ML 90}), salt it, bring to the boil and cover. {BOIL 12}", "fire": "low"},
-    {"t": "Mix the cucumber ({Q cucumber}) and tomato ({Q tomato}), dress with the lemon ({Q lemon}) and the rest of the oil ({Q oil 0.5}) and salt."},
-    {"t": "Remove the toothpicks, slice the breast into 1.5 cm rounds and serve with the bulgur and salad."}
+    {
+     "tool": "Cutting board, sharp knife",
+     "t": "Lay the chicken breast ({Q chicken}) on the board and cut a deep pocket along the thick side without cutting all the way through.",
+     "why": "The wider the pocket, the more filling fits and the more evenly the meat cooks.",
+     "warn": "If you cut right through, the filling leaks out in the oven — cut slowly, holding the breast flat with your palm."
+    },
+    {
+     "tool": "Bowl, toothpicks",
+     "t": "Mix the spinach ({Q spinach}), feta ({Q feta}) and garlic, stuff the breast firmly and pin the edges with toothpicks."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Rub the breast with paprika, salt and half the oil ({Q oil 0.5}). {BAKE 200 22}",
+     "ok": "Clear juices, no pink in the thickest part, and the filling is hot.",
+     "why": "Let the meat rest 5 min before slicing so the juices stay inside.",
+     "par": "While the chicken bakes, cook the bulgur (step 4)."
+    },
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the bulgur ({Q bulgur}) with the water ({ML 90}), add salt, bring to a boil and cover. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the cucumber ({Q cucumber}) and tomato ({Q tomato}), dress with the lemon juice ({Q lemon}) and remaining oil ({Q oil 0.5}) and season with salt."
+    },
+    {
+     "tool": "Knife",
+     "t": "Remove the toothpicks, slice the chicken into 1.5 cm rounds and serve with the bulgur and salad."
+    }
    ],
-   "fix": "Filling leaked — the pocket was cut through; use more toothpicks next time. Dry chicken — 3–4 minutes less.",
+   "fix": "Dry chicken — bake 3–4 min less next time.",
    "swap": "Feta — mozzarella. Spinach — sun-dried tomatoes. Bulgur — quinoa or rice."
   },
   "de": {
    "prep": [
-    ["spinach", "fein hacken"],
-    ["feta", "mit einer Gabel zerbröseln"],
-    ["garlic", "reiben"],
-    ["cucumber", "würfeln"],
-    ["tomato", "würfeln"],
-    ["", "Pro Brust 2–3 Zahnstocher bereitlegen."]
+    [
+     "spinach",
+     "fein hacken"
+    ],
+    [
+     "feta",
+     "mit der Gabel zerbröseln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "cucumber",
+     "würfeln"
+    ],
+    [
+     "tomato",
+     "würfeln"
+    ],
+    [
+     "",
+     "Pro Brust 2–3 Zahnstocher bereitlegen und den Ofen auf 200 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Die Brust ({Q chicken}) auf ein Brett legen und mit einem scharfen Messer an der dicken Seite eine tiefe Tasche einschneiden, ohne durchzuschneiden.", "why": "Je breiter die Tasche, desto mehr Füllung passt hinein und desto gleichmäßiger gart das Fleisch."},
-    {"t": "Spinat ({Q spinach}), Feta ({Q feta}) und Knoblauch mischen, die Brust fest füllen und die Ränder mit Zahnstochern verschließen."},
-    {"t": "Die Brust mit Paprikapulver, Salz und der Hälfte des Öls ({Q oil 0.5}) einreiben. {BAKE 200 22}", "ok": "Klarer Saft, an der dicksten Stelle nicht mehr rosa; die Füllung ist heiß.", "why": "Vor dem Schneiden 5 Minuten ruhen lassen — der Saft bleibt drin.", "par": "Während das Hähnchen im Ofen ist, den Bulgur kochen."},
-    {"t": "Bulgur ({Q bulgur}) mit Wasser ({ML 90}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}", "fire": "low"},
-    {"t": "Gurke ({Q cucumber}) und Tomate ({Q tomato}) mischen, mit Zitrone ({Q lemon}) und dem restlichen Öl ({Q oil 0.5}) anmachen und salzen."},
-    {"t": "Zahnstocher entfernen, die Brust in 1,5 cm dicke Scheiben schneiden und mit Bulgur und Salat servieren."}
+    {
+     "tool": "Schneidebrett, scharfes Messer",
+     "t": "Die Hähnchenbrust ({Q chicken}) aufs Brett legen und an der dicken Seite eine tiefe Tasche einschneiden, ohne ganz durchzuschneiden.",
+     "why": "Je breiter die Tasche, desto mehr Füllung passt hinein und desto gleichmäßiger gart das Fleisch.",
+     "warn": "Wird durchgeschnitten, läuft die Füllung im Ofen aus — langsam schneiden und die Brust mit der Handfläche flach halten."
+    },
+    {
+     "tool": "Schüssel, Zahnstocher",
+     "t": "Spinat ({Q spinach}), Feta ({Q feta}) und Knoblauch mischen, die Brust fest füllen und die Ränder mit Zahnstochern verschließen."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Brust mit Paprikapulver, Salz und der Hälfte des Öls ({Q oil 0.5}) einreiben. {BAKE 200 22}",
+     "ok": "Klarer Saft, an der dicksten Stelle nicht mehr rosa, die Füllung ist heiß.",
+     "why": "Vor dem Aufschneiden 5 Min. ruhen lassen — so bleibt der Saft im Fleisch.",
+     "par": "Während die Brust im Ofen ist, den Bulgur kochen (Schritt 4)."
+    },
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Bulgur ({Q bulgur}) mit dem Wasser ({ML 90}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Gurke ({Q cucumber}) und Tomate ({Q tomato}) mischen, mit Zitronensaft ({Q lemon}) und dem restlichen Öl ({Q oil 0.5}) anmachen und salzen."
+    },
+    {
+     "tool": "Messer",
+     "t": "Die Zahnstocher entfernen, die Brust in 1,5 cm dicke Scheiben schneiden und mit Bulgur und Salat servieren."
+    }
    ],
-   "fix": "Füllung ausgelaufen — die Tasche war durchgeschnitten; nächstes Mal mehr Zahnstocher. Hähnchen trocken — 3–4 Minuten kürzer.",
+   "fix": "Brust trocken — beim nächsten Mal 3–4 Min. kürzer backen.",
    "swap": "Feta — Mozzarella. Spinat — getrocknete Tomaten. Bulgur — Quinoa oder Reis."
   }
  },
  "cauliflower-chicken": {
   "ru": {
    "prep": [
-    ["cauliflower", "разбери на соцветия размером с грецкий орех"],
-    ["chicken", "нарежь кубиками 2 см, посоли и поперчи"],
-    ["garlic", "натри"],
-    ["cheese", "натри"],
-    ["", "Смажь форму маслом и включи духовку."]
+    [
+     "cauliflower",
+     "разбери на соцветия размером с грецкий орех"
+    ],
+    [
+     "chicken",
+     "нарежь кубиками 2 см, посоли и поперчи"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "",
+     "Смажь форму маслом и разогрей духовку до 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Опусти капусту ({Q cauliflower}) в кипящую подсоленную воду. {BOIL 5}", "sub": ["Откинь на дуршлаг и дай стечь 2–3 минуты."], "ok": "Нож входит с усилием — капуста дойдёт в духовке.", "why": "Мокрая капуста даст воду, и запеканка станет жидкой — хорошо слей."},
-    {"t": "Выложи в форму капусту и курицу ({Q chicken}) вперемешку одним слоем."},
-    {"t": "Взбей яйцо ({Q egg}) с молоком ({Q milk}), чесноком и щепоткой соли, залей форму и посыпь сыром ({Q cheese}).", "why": "Заливка должна покрывать дно, а не всё целиком — так верх подрумянится."},
-    {"t": "{BAKE 190 30}", "ok": "Сыр с золотистыми пятнами, заливка схватилась, курица белая внутри."},
-    {"t": "Дай постоять 5 минут и раскладывай."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Опусти капусту ({Q cauliflower}) в кипящую подсоленную воду. {BOIL 5}",
+     "sub": [
+      "Откинь на дуршлаг и дай стечь 2–3 мин."
+     ],
+     "ok": "Нож входит с усилием — капуста дойдёт в духовке.",
+     "warn": "Мокрая капуста даст воду, и запеканка получится жидкой — дай ей хорошо стечь или промокни полотенцем."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи в форму капусту и курицу ({Q chicken}) вперемешку в один слой."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйцо ({Q egg}) с молоком ({Q milk}), чесноком и щепоткой соли, залей содержимое формы и посыпь сыром ({Q cheese}).",
+     "why": "Заливка должна покрывать дно, а не всё целиком — так верх зарумянится."
+    },
+    {
+     "tool": "Духовка",
+     "t": "{BAKE 190 30}",
+     "ok": "Сыр местами зарумянился, заливка схватилась, курица внутри белая.",
+     "warn": "Если сыр темнеет слишком быстро — накрой форму фольгой на последние 10 мин."
+    },
+    {
+     "t": "Дай постоять 5 мин и разложи по тарелкам."
+    }
    ],
-   "fix": "Внизу жидко — капуста была мокрой; в следующий раз обсуши её полотенцем. Сыр подгорает — накрой фольгой на последние 10 минут.",
-   "swap": "Цветная капуста — брокколи (варить 3 минуты). Курица — индейкой. Сыр — моцареллой."
+   "fix": "Внизу жидко — капуста была мокрой: в следующий раз обсуши её полотенцем.",
+   "swap": "Цветную капусту — брокколи (варить 3 мин). Курицу — индейкой. Сыр — моцареллой."
   },
   "en": {
    "prep": [
-    ["cauliflower", "break into walnut-sized florets"],
-    ["chicken", "cut into 2 cm cubes and season with salt and pepper"],
-    ["garlic", "grate"],
-    ["cheese", "grate"],
-    ["", "Grease a baking dish with oil and preheat the oven."]
+    [
+     "cauliflower",
+     "break into walnut-sized florets"
+    ],
+    [
+     "chicken",
+     "cut into 2 cm cubes and season with salt and pepper"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "",
+     "Grease a baking dish with oil and preheat the oven to 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Drop the cauliflower ({Q cauliflower}) into boiling salted water. {BOIL 5}", "sub": ["Drain in a colander and let it drip for 2–3 minutes."], "ok": "A knife goes in with effort — it finishes in the oven.", "why": "Wet cauliflower releases water and the bake turns runny — drain it well."},
-    {"t": "Spread the cauliflower and chicken ({Q chicken}) mixed together in the dish in one layer."},
-    {"t": "Beat the egg ({Q egg}) with the milk ({Q milk}), garlic and a pinch of salt, pour into the dish and sprinkle with the cheese ({Q cheese}).", "why": "The custard should cover the bottom, not everything — that way the top browns."},
-    {"t": "{BAKE 190 30}", "ok": "The cheese has golden spots, the custard has set and the chicken is white inside."},
-    {"t": "Let it stand for 5 minutes, then serve."}
+    {
+     "tool": "Saucepan, colander",
+     "t": "Drop the cauliflower ({Q cauliflower}) into boiling salted water. {BOIL 5}",
+     "sub": [
+      "Drain in a colander and let it drip for 2–3 min."
+     ],
+     "ok": "A knife goes in with some effort — it will finish in the oven.",
+     "warn": "Wet cauliflower releases water and makes the bake soggy — drain it well or pat dry with a towel."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Spread the cauliflower and chicken ({Q chicken}) mixed together in a single layer in the dish."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Whisk the egg ({Q egg}) with the milk ({Q milk}), garlic and a pinch of salt, pour over the dish and sprinkle with the cheese ({Q cheese}).",
+     "why": "The custard should cover the bottom, not everything — that way the top browns."
+    },
+    {
+     "tool": "Oven",
+     "t": "{BAKE 190 30}",
+     "ok": "The cheese has browned in spots, the custard has set and the chicken is white inside.",
+     "warn": "If the cheese browns too fast, cover with foil for the last 10 min."
+    },
+    {
+     "t": "Let stand 5 min, then serve."
+    }
    ],
-   "fix": "Runny at the bottom — the cauliflower was wet; pat it dry with a towel next time. Cheese burning — cover with foil for the last 10 minutes.",
-   "swap": "Cauliflower — broccoli (boil 3 minutes). Chicken — turkey. Cheese — mozzarella."
+   "fix": "Watery at the bottom — the cauliflower was wet: pat it dry with a towel next time.",
+   "swap": "Cauliflower — broccoli (boil 3 min). Chicken — turkey. Cheese — mozzarella."
   },
   "de": {
    "prep": [
-    ["cauliflower", "in walnussgroße Röschen teilen"],
-    ["chicken", "in 2 cm große Würfel schneiden, salzen und pfeffern"],
-    ["garlic", "reiben"],
-    ["cheese", "reiben"],
-    ["", "Eine Auflaufform einfetten und den Ofen vorheizen."]
+    [
+     "cauliflower",
+     "in walnussgroße Röschen teilen"
+    ],
+    [
+     "chicken",
+     "in 2 cm große Würfel schneiden, salzen und pfeffern"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "",
+     "Eine Auflaufform einfetten und den Ofen auf 190 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Den Blumenkohl ({Q cauliflower}) in kochendes Salzwasser geben. {BOIL 5}", "sub": ["In ein Sieb abgießen und 2–3 Minuten abtropfen lassen."], "ok": "Ein Messer geht nur mit Kraft hinein — er gart im Ofen fertig.", "why": "Nasser Blumenkohl gibt Wasser ab und der Auflauf wird flüssig — gut abtropfen lassen."},
-    {"t": "Blumenkohl und Hähnchen ({Q chicken}) gemischt in einer Lage in die Form geben."},
-    {"t": "Das Ei ({Q egg}) mit Milch ({Q milk}), Knoblauch und einer Prise Salz verquirlen, in die Form gießen und mit Käse ({Q cheese}) bestreuen.", "why": "Der Guss soll den Boden bedecken, nicht alles — so bräunt die Oberfläche."},
-    {"t": "{BAKE 190 30}", "ok": "Der Käse hat goldene Flecken, der Guss ist gestockt, das Hähnchen innen weiß."},
-    {"t": "5 Minuten ruhen lassen und servieren."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Den Blumenkohl ({Q cauliflower}) in kochendes Salzwasser geben. {BOIL 5}",
+     "sub": [
+      "Im Sieb 2–3 Min. abtropfen lassen."
+     ],
+     "ok": "Ein Messer lässt sich nur mit etwas Druck einstechen — im Ofen gart er fertig.",
+     "warn": "Nasser Blumenkohl gibt Wasser ab und der Auflauf wird wässrig — gut abtropfen lassen oder mit einem Tuch trocken tupfen."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Blumenkohl und Hähnchen ({Q chicken}) gemischt in einer Lage in der Form verteilen."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Das Ei ({Q egg}) mit Milch ({Q milk}), Knoblauch und einer Prise Salz verquirlen, über den Inhalt der Form gießen und mit Käse ({Q cheese}) bestreuen.",
+     "why": "Der Guss soll den Boden bedecken, nicht alles — so bräunt die Oberfläche."
+    },
+    {
+     "tool": "Backofen",
+     "t": "{BAKE 190 30}",
+     "ok": "Der Käse ist stellenweise gebräunt, der Guss gestockt, das Hähnchen innen weiß.",
+     "warn": "Bräunt der Käse zu schnell, für die letzten 10 Min. mit Folie abdecken."
+    },
+    {
+     "t": "5 Min. ruhen lassen und auf Teller verteilen."
+    }
    ],
-   "fix": "Unten flüssig — der Blumenkohl war nass; nächstes Mal mit einem Tuch trocken tupfen. Käse verbrennt — die letzten 10 Minuten mit Folie abdecken.",
-   "swap": "Blumenkohl — Brokkoli (3 Minuten kochen). Hähnchen — Pute. Käse — Mozzarella."
+   "fix": "Unten wässrig — der Blumenkohl war nass: beim nächsten Mal mit einem Tuch trocken tupfen.",
+   "swap": "Blumenkohl — Brokkoli (3 Min. kochen). Hähnchen — Pute. Käse — Mozzarella."
   }
  }
 }
