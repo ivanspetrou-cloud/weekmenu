@@ -36,6 +36,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.text.font.FontStyle
@@ -103,6 +106,7 @@ fun CookMode(
             Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 val i = stepOf(page)
+                if (i >= 0) StepPicture(r.id, i)
                 if (i < 0 && d != null) PrepPage(env, r, d, servings, render)
                 else if (d != null) DetailedPage(d.steps[i], i, timers, render)
                 else {
@@ -175,4 +179,17 @@ private fun DetailedPage(s: RecipeDetail.DStep, i: Int, timers: StepTimers, rend
     s.warn?.let { w -> LeadRow(17f, 8.dp, { Icon(Icons.Outlined.ReportProblem, null, tint = Theme.cherry, modifier = Modifier.size(19.dp)) }) { RichText(render(w, true), 17f, Theme.cherry, modifier = it) } }
     s.why?.let { RichText(render(it, true), 16f, Theme.inkSoft, italic = true) }
     s.par?.let { RichText(render(it, true), 16f, modifier = Modifier.clip(RoundedCornerShape(14.dp)).background(Theme.lilac).padding(horizontal = 12.dp, vertical = 9.dp)) }
+}
+
+/** Картинка шага (assets/steps/<рецепт>-<номер>.webp), если она есть. */
+@Composable
+private fun StepPicture(rid: String, i: Int) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val img = androidx.compose.runtime.remember(rid, i) {
+        runCatching { ctx.assets.open("steps/$rid-${i + 1}.webp").use { android.graphics.BitmapFactory.decodeStream(it) }.asImageBitmap() }.getOrNull()
+    } ?: return
+    val shape = RoundedCornerShape(22.dp)
+    androidx.compose.foundation.Image(img, null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+        filterQuality = androidx.compose.ui.graphics.FilterQuality.High,
+        modifier = Modifier.fillMaxWidth().aspectRatio(1f).inked(null, shape, 2.dp))
 }
