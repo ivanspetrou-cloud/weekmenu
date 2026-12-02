@@ -397,8 +397,11 @@ private fun Deck(env: AppEnv, pick: PickState) {
             RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topCard != null) { topCard?.let { fly(it, false) } }
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(t("← не хочу · хочу →"), style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft))
-                AnimatedVisibility(pick.canUndo, enter = fadeIn(), exit = fadeOut()) {
-                    Row(Modifier.clip(CircleShape).clickable(enabled = flyers.isEmpty()) {
+                // место под «вернуть» есть всегда — появляется только прозрачностью;
+                // иначе при первой оценке блок становился выше и подпись над ним подпрыгивала
+                val undoAlpha by animateFloatAsState(if (pick.canUndo) 1f else 0f, tween(180), label = "undo")
+                run {
+                    Row(Modifier.graphicsLayer { alpha = undoAlpha }.clip(CircleShape).clickable(enabled = pick.canUndo && flyers.isEmpty()) {
                         // вернувшаяся карточка прилетает с той стороны, куда улетела, сразу наверх стопки
                         val dir = if (pick.undoTarget()?.let { wentRight[it] } == false) -1f else 1f
                         val rid = pick.undo() ?: return@clickable

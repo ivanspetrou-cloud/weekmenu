@@ -172,7 +172,12 @@ fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Th
             .clickable(src, null, enabled = enabled, role = Role.Button, onClick = onClick)
             .padding(horizontal = 16.dp, vertical = 14.dp),
         contentAlignment = Alignment.Center,
-    ) { Text(text, style = Theme.body(17f, FontWeight.Bold, textColor), textAlign = TextAlign.Center) }
+    ) {
+        // подпись меняется плавно (например, счётчик «· 51 совпадение»), а не скачком
+        androidx.compose.animation.Crossfade(text, animationSpec = androidx.compose.animation.core.tween(180), label = "label") { t ->
+            Text(t, style = Theme.body(17f, FontWeight.Bold, textColor), textAlign = TextAlign.Center)
+        }
+    }
 }
 
 @Composable
