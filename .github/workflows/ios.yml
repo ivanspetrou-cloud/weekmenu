@@ -1,0 +1,68 @@
+name: iOS build and screenshots
+
+# Сборка iOS-версии на macOS и снимки экранов в симуляторе.
+# Запускается вручную или при изменениях в weekmenu-ios-native.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'weekmenu-ios-native/**'
+      - 'weekmenu-ios-native/tools/shots/**'
+      - '.github/workflows/ios.yml'
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode_16.4.app || sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | tail -1)"
+          xcodebuild -version
+
+      - name: Build for simulator
+        working-directory: weekmenu-ios-native
+        run: |
+          set -o pipefail
+          xcodebuild -project WeekMenu.xcodeproj -scheme WeekMenu -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log | grep -E "error:|warning: unre|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: weekmenu-ios-native/build.log
+
+      - name: Run in simulator and take screenshots
+        run: |
+          set -x
+          DEV=$(xcrun simctl list devices available | grep -E "iPhone 16 \(" | head -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl boot "$DEV"
+          xcrun simctl bootstatus "$DEV" -b
+          xcrun simctl ui "$DEV" appearance dark
+          APP=$(find weekmenu-ios-native/build -name "WeekMenu.app" -path "*iphonesimulator*" | head -1)
+          xcrun simctl install "$DEV" "$APP"
+          mkdir -p shots
+          for f in weekmenu-ios-native/tools/shots/*.json; do
+            name=$(basename "$f" .json)
+            xcrun simctl terminate "$DEV" ru.weekmenu.app || true
+            DATA=$(xcrun simctl get_app_container "$DEV" ru.weekmenu.app data)
+            mkdir -p "$DATA/Library/Application Support"
+            cp "$f" "$DATA/Library/Application Support/state.json"
+            ARGS=$(cat "weekmenu-ios-native/tools/shots/$name.args" 2>/dev/null || true)
+            xcrun simctl launch "$DEV" ru.weekmenu.app $ARGS
+            sleep 6
+            xcrun simctl io "$DEV" screenshot "shots/$name.png"
+          done
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shots
+          path: shots

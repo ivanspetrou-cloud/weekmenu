@@ -1304,7 +1304,7 @@
   "de": "Sammlungen"
  },
  "Собирай рецепты в свои подборки: «Быстрые ужины», «На праздник». Они появятся во вкладке «Рецепты».": {
-  "en": "Gather recipes into your own collections, like “Quick dinners” or “For the holidays”. They show up in the Recipes tab.",
+  "en": "Save recipes to your own collections, like “Quick dinners” or “Holiday meals.” They’ll appear in the Recipes tab.",
   "de": "Sammle Rezepte in eigenen Sammlungen, etwa „Schnelle Abendessen“ oder „Für Feiertage“. Sie erscheinen im Tab „Rezepte“."
  },
  "Отметь, в какие подборки положить рецепт.": {
@@ -1324,12 +1324,12 @@
   "de": "Sammlung anlegen"
  },
  "Что есть дома": {
-  "en": "At home",
+  "en": "What’s at home",
   "de": "Schon zu Hause"
  },
  "Отметь продукты, которые уже лежат дома. Их не будет в списке покупок, а при следующей сборке меню блюда из них пойдут первыми.": {
   "en": "Mark what you already have at home. It won’t be on the shopping list, and the next menu will use it first.",
-  "de": "Markiere, was du schon zu Hause hast. Es fehlt dann auf der Einkaufsliste, und das nächste Menü verwendet es zuerst."
+  "de": "Markiere, was du schon zu Hause hast. Es kommt nicht auf die Einkaufsliste, und das nächste Menü verwendet es zuerst."
  },
  "Найти продукт": {
   "en": "Find a product",
@@ -1337,7 +1337,7 @@
  },
  "Уже дома": {
   "en": "Already at home",
-  "de": "Schon da"
+  "de": "Schon zu Hause"
  },
  "Специи и прочее": {
   "en": "Spices and more",
@@ -1352,8 +1352,8 @@
   "de": "Einkaufsliste senden"
  },
  "Отметь продукты из холодильника — их не будет в списке, а меню соберётся с ними": {
-  "en": "Mark what’s in your fridge: it leaves the list, and the menu uses it",
-  "de": "Markiere, was im Kühlschrank ist: Es fällt von der Liste, und das Menü verwendet es"
+  "en": "Mark what’s already in your fridge: it comes off the list, and the next menu uses it",
+  "de": "Markiere, was schon im Kühlschrank ist: Es kommt von der Liste, und das nächste Menü verwendet es"
  },
  "Уже есть дома": {
   "en": "Already at home",
@@ -1369,7 +1369,7 @@
  },
  "В подборку": {
   "en": "Add to collection",
-  "de": "Zur Sammlung"
+  "de": "Zur Sammlung hinzufügen"
  },
  "В подборках": {
   "en": "In collections",
@@ -1393,7 +1393,7 @@
  },
  "Не гасить экран при готовке": {
   "en": "Keep screen on while cooking",
-  "de": "Bildschirm beim Kochen anlassen"
+  "de": "Display beim Kochen eingeschaltet lassen"
  },
  "Пока открыт рецепт, экран не выключается — не нужно трогать телефон грязными руками.": {
   "en": "While a recipe is open, the screen stays on, so you don’t have to touch the phone with messy hands.",
@@ -1432,8 +1432,8 @@
   "de": "Aus"
  },
  "Слабая": {
-  "en": "Soft",
-  "de": "Sanft"
+  "en": "Light",
+  "de": "Leicht"
  },
  "Средняя": {
   "en": "Medium",

@@ -7,6 +7,7 @@
 !/weekmenu-ios-native/
 !/weekmenu-android-native/
 !/Открыть на ПК.bat
+!/.github/
 
 # Android: зависимости, сборка, локальные пути
 weekmenu-android/node_modules/
