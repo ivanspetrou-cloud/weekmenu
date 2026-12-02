@@ -319,8 +319,19 @@ fun ToggleRow(title: String, hint: String?, checked: Boolean, onChange: (Boolean
             Text(title, style = Theme.body(15f, FontWeight.SemiBold))
             if (hint != null) Text(hint, style = Theme.small)
         }
-        Box(Modifier.size(52.dp, 32.dp).clip(CircleShape).background(track).border(2.dp, Theme.edge, CircleShape)) {
-            Box(Modifier.padding(4.dp).offset(x = 20.dp * pos).size(20.dp).clip(CircleShape).background(knob))
+        // рисуем целиком со сглаживанием: дорожка, обводка и кружок строго по центру с равными зазорами
+        val edge = Theme.edge
+        androidx.compose.foundation.Canvas(Modifier.size(52.dp, 32.dp)) {
+            val sw = 2.dp.toPx()
+            val r = size.height / 2
+            drawRoundRect(track, cornerRadius = CornerRadius(r))
+            drawRoundRect(edge, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
+                cornerRadius = CornerRadius(r - sw / 2), style = androidx.compose.ui.graphics.drawscope.Stroke(sw))
+            val gap = 4.dp.toPx()
+            val kr = r - sw - gap
+            val x0 = sw + gap + kr
+            val x1 = size.width - sw - gap - kr
+            drawCircle(knob, kr, Offset(x0 + (x1 - x0) * pos, size.height / 2))
         }
     }
 }
