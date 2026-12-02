@@ -167,7 +167,7 @@ fun ShoppingTab(env: AppEnv) {
                                     .border(1.5.dp, Theme.ink, RoundedCornerShape(12.dp)),
                                 decorationBox = { inner ->
                                     Box(Modifier.fillMaxSize().padding(horizontal = 12.dp), contentAlignment = Alignment.CenterStart) {
-                                        if (newItem.isEmpty()) Text(t("Добавить своё, например кофе"), style = Theme.body(15.5f, color = Theme.inkSoft.copy(alpha = 0.6f)))
+                                        if (newItem.isEmpty()) Text(t("Например, кофе"), style = Theme.body(15.5f, color = Theme.inkSoft.copy(alpha = 0.6f)), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                                         inner()
                                     }
                                 })

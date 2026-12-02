@@ -1295,9 +1295,9 @@
   "en": "No suitable swaps — try loosening the filters in settings.",
   "de": "Keine passenden Alternativen — lockere die Filter in den Einstellungen."
  },
- "Добавить своё, например кофе": {
-  "en": "Add your own, e.g. coffee",
-  "de": "Eigenes hinzufügen, z. B. Kaffee"
+ "Например, кофе": {
+  "en": "E.g. coffee",
+  "de": "Z. B. Kaffee"
  },
  "Удалить": {
   "en": "Delete",

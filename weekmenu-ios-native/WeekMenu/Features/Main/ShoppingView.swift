@@ -139,7 +139,7 @@ struct ShoppingView: View {
                         Divider().overlay(Theme.line)
                     }
                     HStack(spacing: 8) {
-                        TextField(t("Добавить своё, например кофе"), text: $vm.newItem)
+                        TextField(t("Например, кофе"), text: $vm.newItem)
                             .focused($adding)
                             .submitLabel(.done)
                             .onSubmit { vm.addExtra(); adding = true }
