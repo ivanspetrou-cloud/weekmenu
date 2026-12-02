@@ -30,6 +30,8 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -349,6 +351,35 @@ fun StepNumber(n: Int, done: Boolean, progress: Float) {
     }
 }
 
+/**
+ * Значок слева от текста — по центру первой строки этого текста, а не «на глаз» отступом.
+ * Высота блока равна высоте строки, значок крупнее строки выступает поровну вверх и вниз.
+ */
+@Composable
+fun LineLead(textSize: Float, width: androidx.compose.ui.unit.Dp, top: androidx.compose.ui.unit.Dp = 0.dp, content: @Composable () -> Unit) {
+    val dens = androidx.compose.ui.platform.LocalDensity.current
+    val line = with(dens) { (textSize * 1.35f).sp.toDp() }
+    // у строки шрифта снизу запас больше, чем сверху: середина букв выше середины строки — поднимаем значок на эту разницу
+    val optical = with(dens) { (textSize * 0.055f).sp.toDp() }
+    Box(
+        Modifier.padding(top = top).width(width).height(line).offset(y = -optical).wrapContentHeight(unbounded = true),
+        contentAlignment = Alignment.Center,
+    ) { content() }
+}
+
+/**
+ * Строка «значок + текст»: центр значка ставится на середину строчных букв первой строки
+ * (базовая линия минус половина высоты строчных), а не на глаз отступом сверху.
+ */
+@Composable
+fun LeadRow(textSize: Float, gap: androidx.compose.ui.unit.Dp, lead: @Composable () -> Unit, text: @Composable (Modifier) -> Unit) {
+    val half = with(androidx.compose.ui.platform.LocalDensity.current) { (textSize * 0.265f).sp.roundToPx() }
+    Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
+        Box(Modifier.alignBy { it.measuredHeight / 2 + half }) { lead() }
+        text(Modifier.weight(1f).alignByBaseline())
+    }
+}
+
 /** Текст с выделенными количествами: «залей **200 мл** воды». */
 @Composable
 fun RichText(rendered: DetailRenderer.Rendered, size: Float = 15.5f, color: Color = Theme.ink, italic: Boolean = false, strike: Boolean = false, modifier: Modifier = Modifier) {
@@ -368,7 +399,7 @@ private fun ShortSteps(env: AppEnv, r: Recipe, done: Set<Int>, toggle: (Int) -> 
             val isDone = i in done
             Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.5f else 1f).semantics { selected = isDone }.clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                StepNumber(i + 1, isDone, 0f)
+                LineLead(15.5f, 34.dp) { StepNumber(i + 1, isDone, 0f) }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(st.text, style = Theme.body(15.5f).copy(textDecoration = if (isDone) TextDecoration.LineThrough else null))
                     if (st.substitutions.isNotEmpty()) Flow(5.dp) { st.substitutions.forEach { Pill(it, Theme.sky) } }
@@ -411,10 +442,13 @@ private fun DetailedSteps(
             val isDone = i in done
             Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.55f else 1f).semantics(mergeDescendants = true) { selected = isDone }
                 .clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                StepNumber(i + 1, isDone, timers.progress(i))
+                // номер стоит напротив первой строки действия, а не строки с посудой над ним
+                var toolH by remember(i) { androidx.compose.runtime.mutableIntStateOf(0) }
+                val toolTop = with(androidx.compose.ui.platform.LocalDensity.current) { if (s.tool != null && toolH > 0) toolH.toDp() + 7.dp else 0.dp }
+                LineLead(15.5f, 34.dp, toolTop) { StepNumber(i + 1, isDone, timers.progress(i)) }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(7.dp)) {
                     s.tool?.let { tool ->
-                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Row(Modifier.onSizeChanged { toolH = it.height }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                             Icon(Icons.Outlined.SoupKitchen, null, tint = Theme.inkSoft, modifier = Modifier.size(15.dp))
                             Text(tool, style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft).copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic))
                         }
@@ -422,10 +456,7 @@ private fun DetailedSteps(
                     RichText(main, strike = isDone)
                     if (subs.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         subs.forEach { sub ->
-                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                Box(Modifier.padding(top = 9.dp).size(5.dp).clip(CircleShape).background(Theme.ink))
-                                RichText(sub, 15f)
-                            }
+                            LeadRow(15f, 8.dp, { Box(Modifier.size(5.dp).clip(CircleShape).background(Theme.ink)) }) { RichText(sub, 15f, modifier = it) }
                         }
                     }
                     val chips = main.substitutions + subs.flatMap { it.substitutions }
@@ -435,15 +466,13 @@ private fun DetailedSteps(
                         chips.forEach { Pill(it, Theme.sky) }
                     }
                     s.ok?.let { ok ->
-                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                            Icon(Icons.Filled.CheckCircle, null, tint = Theme.leaf, modifier = Modifier.padding(top = 2.dp).size(15.dp))
-                            RichText(render(ok, true), 13.5f, Theme.leaf)
+                        LeadRow(13.5f, 6.dp, { Icon(Icons.Filled.CheckCircle, null, tint = Theme.leaf, modifier = Modifier.size(15.dp)) }) {
+                            RichText(render(ok, true), 13.5f, Theme.leaf, modifier = it)
                         }
                     }
                     s.warn?.let { warn ->
-                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                            Icon(Icons.Outlined.ReportProblem, null, tint = Theme.cherry, modifier = Modifier.padding(top = 2.dp).size(15.dp))
-                            RichText(render(warn, true), 13.5f, Theme.cherry)
+                        LeadRow(13.5f, 6.dp, { Icon(Icons.Outlined.ReportProblem, null, tint = Theme.cherry, modifier = Modifier.size(15.dp)) }) {
+                            RichText(render(warn, true), 13.5f, Theme.cherry, modifier = it)
                         }
                     }
                     s.why?.let { RichText(render(it, true), 13.5f, Theme.inkSoft, italic = true) }

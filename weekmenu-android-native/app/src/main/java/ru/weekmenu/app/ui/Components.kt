@@ -242,24 +242,38 @@ fun Pill(text: String, fill: Color = Theme.paper, icon: ImageVector? = null) {
 @Composable
 fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Schedule)
 
-/** Сегментированный выбор в стиле приложения. */
+/** Сегментированный выбор в стиле приложения: плашка выбранного пункта переезжает к новому, а не перекрашивается на месте. */
 @Composable
 fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, onSelect: (T) -> Unit) {
+    val n = options.size
+    val sel = options.indexOfFirst { it.first == selection }
+    // позиция плашки в «пунктах»: 0 — первый, n-1 — последний; дробная во время переезда
+    val pos by animateFloatAsState(sel.coerceAtLeast(0).toFloat(), spring(dampingRatio = 0.82f, stiffness = 520f), label = "seg")
+    val ink = Theme.ink; val onInk = Theme.onInk
     Row(
-        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape).padding(4.dp),
+        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+            .drawBehind {
+                if (sel < 0 || n == 0) return@drawBehind
+                val pad = 4.dp.toPx(); val gap = 4.dp.toPx()
+                val w = (size.width - pad * 2 - gap * (n - 1)) / n
+                val h = size.height - pad * 2
+                drawRoundRect(ink, topLeft = Offset(pad + pos * (w + gap), pad), size = Size(w, h), cornerRadius = CornerRadius(h / 2))
+            }
+            .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
-        options.forEach { (v, title) ->
+        options.forEachIndexed { i, (v, title) ->
             val on = v == selection
-            val bg by animateColorAsState(if (on) Theme.ink else Color.Transparent, label = "seg")
+            // цвет подписи следует за плашкой: светлеет, когда плашка под ней
+            val k = (1f - kotlin.math.abs(pos - i)).coerceIn(0f, 1f)
             Box(
-                Modifier.weight(1f).heightIn(min = 38.dp).clip(CircleShape).background(bg)
+                Modifier.weight(1f).heightIn(min = 38.dp).clip(CircleShape)
                     .semantics { selected = on }
                     .clickable(role = Role.Tab) { onSelect(v) },
                 contentAlignment = Alignment.Center,
             ) {
-                Text(title, style = Theme.body(14f, FontWeight.SemiBold, if (on) Theme.onInk else Theme.ink), maxLines = 1, overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.padding(horizontal = 6.dp))
+                Text(title, style = Theme.body(14f, FontWeight.SemiBold, androidx.compose.ui.graphics.lerp(ink, onInk, if (sel < 0) 0f else k)),
+                    maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(horizontal = 6.dp))
             }
         }
     }

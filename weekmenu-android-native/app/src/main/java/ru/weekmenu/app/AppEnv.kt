@@ -122,8 +122,11 @@ class Nav(private val env: AppEnv) {
         started = true
         sheets.clear()
         val s = env.state
-        if (s.step == Step.APP && s.plan != null) showMain()
-        else showOnboarding(if (s.step == Step.APP) Step.VARIANTS else s.step, editing = false)
+        // приветствие при готовом меню — след старой ошибки «Назад»; показываем приложение
+        if ((s.step == Step.APP || s.step == Step.WELCOME) && s.plan != null) { env.update { it.copy(step = Step.APP) }; showMain() }
+        // меню уже есть — значит, шаг открыли из настроек для правки; после перезапуска процесса
+        // остаёмся в режиме правки, иначе «Назад» уводил по всей настройке до приветствия
+        else showOnboarding(if (s.step == Step.APP) Step.VARIANTS else s.step, editing = s.plan != null)
     }
 
     fun restart() { generation++; start() }
