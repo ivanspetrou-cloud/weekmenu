@@ -53,6 +53,19 @@ const OPS = {
 };
 const OP_RE = /\{([A-Z]+)([^}]*)\}/g;
 function devFor(op, kit){ const o=OPS[op]; return o ? o.dev.find(d=>kit[d]) : null; }
+/* Если шаг уже называет действие («Обжарь лук. {FRY 5}») и прибор основной, фраза прибора его не повторяет:
+   вместо неё короткая подпись «— 5 мин» («— 190 °C, 35 мин» для духовки). */
+const ACT_ROOTS = {FRY:['обжар','жар','fry','brown','sear','sauté','saute','brat','röst'],BOIL:['вари','отвар','кипят','boil','simmer','cook','koch','gar','köchel'],
+  STEW:['туши','томи','simmer','braise','stew','schmor','köchel','dünst'],BAKE:['запек','выпек','bake','roast','back'],AIR:['аэрогрил','запек','air fr','airfr','heißluft','bake','back'],
+  STEAM:['пару','steam','dampf','dämpf'],GRILL:['гриль','обжар','grill'],BLEND:['измельч','пюрир','блендер','blend','purée','puree','pürier','mix'],
+  PUREE:['пюрир','блендер','измельч','blend','purée','puree','pürier','mix'],TOAST:['подсуш','тост','toast','röst']};
+function opRedundant(op, d, text){ const o=OPS[op]; if(!o || o.dev[0]!==d) return false;
+  const p = text.replace(/\{[A-Z]+[^}]*\}/g,' ').toLowerCase(); return (ACT_ROOTS[op]||[]).some(x=>p.includes(x)); }
+function opCompact(op, a){ const a0=+a[0]||0, a1=+a[1]||0;
+  if(op==='BAKE'||op==='AIR') return a0&&a1 ? `${a0}\u00A0°C, ${a1}\u00A0мин` : '';
+  if(['FRY','BOIL','STEW','STEAM','GRILL'].includes(op)) return a0 ? `${a0}\u00A0мин` : '';
+  return ''; }
+const attachCompact = (html, c) => html.replace(/\s*\.?\s*$/, '') + (c ? ' — ' + c : '');
 function renderStep(text, kit){
   let html = '', last = 0, m; const chips = []; OP_RE.lastIndex = 0;
   while((m = OP_RE.exec(text))){
@@ -60,6 +73,7 @@ function renderStep(text, kit){
     const op = OPS[m[1]], args = m[2].trim().split(/\s+/).filter(Boolean);
     const d = devFor(m[1], kit) || (op && op.dev[0]);
     const fl = window.OPS_L && OPS_L[m[1]] && OPS_L[m[1]][d];
+    if(op && opRedundant(m[1], d, text)){ html = attachCompact(html, opCompact(m[1], args)); last = m.index + m[0].length; continue; }
     let t = op ? (fl || op.t[d])(...args) : '';
     const before = text.slice(0, m.index).trim();
     if(!before || /[.!?]$/.test(before)) t = t.charAt(0).toUpperCase() + t.slice(1);
@@ -973,6 +987,12 @@ function effMin(op, d, a){ const m=+a[0]||0, t=+a[1]||0;
     case 'GRILL': return d==='airfryer'?m+2:d==='oven'?m+5:m; case 'FRY': return d==='stove'?m:m+2; case 'BOIL': return d==='stove'?m:m+5;
     case 'STEW': return d==='stove'?m:m+10; case 'STEAM': return d==='stove'?m+2:m; default: return 0; } }
 /* текст подробного шага: количества на выбранные порции выделены, приборы подставлены; минуты — для таймера */
+/* фраза сковороды говорит «на среднем огне», а у шага свой огонь — берём огонь шага */
+const FIRE_IN = (()=>{ const lang=(document.documentElement.lang||'ru').slice(0,2);
+  if(lang==='en') return {min:'over the lowest heat',low:'over low heat',mid:'over medium heat',midhigh:'over medium-high heat',high:'over high heat'};
+  if(lang==='de') return {min:'bei kleinster Hitze',low:'bei schwacher Hitze',mid:'bei mittlerer Hitze',midhigh:'bei mittlerer bis starker Hitze',high:'bei starker Hitze'};
+  return {min:'на минимальном огне',low:'на слабом огне',mid:'на среднем огне',midhigh:'на огне выше среднего',high:'на сильном огне'}; })();
+const withFire = (x, f) => (f && f!=='mid' && FIRE_IN[f]) ? Object.assign({}, x, {html: x.html.split(FIRE_IN.mid).join(FIRE_IN[f])}) : x;
 function detText(text, r, sv, kit, sentence){
   let html='', last=0, m, min=0; const chips=[]; const re=/\{([A-Z]+)([^}]*)\}/g;
   while((m=re.exec(text))){
@@ -981,6 +1001,7 @@ function detText(text, r, sv, kit, sentence){
     if(op==='Q'){ const it=r.I.find(x=>x.k===a[0]); html += `<span class="am">${it&&it.g ? fmtQtyPlain(a[0], it.g*sv*fracOf(a[1])).replace(/\s*\(.*\)$/,'') : 'по вкусу'}</span>`; }
     else if(op==='ML'||op==='G'){ const b=(+a[0]||0)*sv, v=Math.max(5, b<50?Math.round(b/5)*5:Math.round(b/10)*10);
       html += `<span class="am">${v>=1000 ? String(Math.round(v/100)/10).replace('.',DEC)+(op==='ML'?' л':' кг') : v+(op==='ML'?' мл':' г')}</span>`; }
+    else if(OPS[op] && opRedundant(op, devFor(op,kit)||OPS[op].dev[0], text)){ const d=devFor(op,kit)||OPS[op].dev[0]; html = attachCompact(html, opCompact(op, a)); min += effMin(op,d,a); }
     else if(OPS[op]){ const o=OPS[op], d=devFor(op,kit)||o.dev[0]; const fl=window.OPS_L&&OPS_L[op]&&OPS_L[op][d];
       let t=(fl||o.t[d])(...a); const before=html.replace(/<[^>]+>/g,'').trim(); if(!before||/[.!?]$/.test(before)) t=t.charAt(0).toUpperCase()+t.slice(1);
       html += esc(t); min += effMin(op,d,a); if(d!==o.dev[0]) chips.push(`<span class="dev">вместо ${DEV_GEN[o.dev[0]]}</span>`); }
@@ -998,7 +1019,7 @@ function howHtml(r, sv, kit){
   const T = x => detText(x, r, sv, kit);
   const prep = (d.prep||[]).length ? `<div class="card dprep"><div class="dph"><b>Перед началом</b><span class="small">≈ ${Math.max(5,Math.round((d.prep.length*2+2)/5)*5)} мин</span></div>${d.prep.map(([k,how])=>{ const it=k&&r.I.find(x=>x.k===k);
       return `<div class="dpr">${k?`<div class="dpn"><b>${esc(ING[k][0])}</b>${it&&it.g?`<span class="am">${fmtQty(k, it.g*sv)}</span>`:''}</div>`:''}<div class="${k?'small':''}">${T(how).html}</div></div>`; }).join('')}</div>` : '';
-  const steps = d.steps.map((s,i)=>{ const main=T(s.t), subs=(s.sub||[]).map(T), min=main.min+subs.reduce((a,x)=>a+x.min,0), chips=main.chips.concat(...subs.map(x=>x.chips));
+  const steps = d.steps.map((s,i)=>{ const main=withFire(T(s.t), s.fire), subs=(s.sub||[]).map(T), min=main.min+subs.reduce((a,x)=>a+x.min,0), chips=main.chips.concat(...subs.map(x=>x.chips));
     const key = r.id+':'+i, run = TIMERS[key];
     return `<div class="dst" data-dst="${i}" role="button" tabindex="0"><span class="dn" data-ring="${esc(key)}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="rgba(43,27,85,.12)" stroke-width="3"/><circle class="rg" cx="18" cy="18" r="16" fill="none" stroke="#D91E46" stroke-width="3" stroke-linecap="round" stroke-dasharray="100.5" stroke-dashoffset="${run?100.5*(1-tProg(run)):100.5}" transform="rotate(-90 18 18)"/></svg><i>${i+1}</i></span>
       <div class="dtx"><p>${main.html}</p>${subs.length?`<ul>${subs.map(x=>`<li>${x.html}</li>`).join('')}</ul>`:''}

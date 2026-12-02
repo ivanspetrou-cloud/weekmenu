@@ -150,4 +150,20 @@ class CoreTest {
         assertEquals("Timer 15${n}Min.", ru.weekmenu.app.core.nb("Timer 15 Min."))
         assertEquals("2 гостя", ru.weekmenu.app.core.nb("2 гостя"))
     }
+
+    /** Действие, уже названное в шаге, фраза прибора не повторяет. */
+    @Test fun noRepeatedAction() {
+        val k = mapOf("stove" to true, "oven" to true)
+        val a = StepRenderer.render("Обжарь лук на масле. {FRY 5}", k).text
+        assertEquals("Обжарь лук на масле — 5 мин.", a)
+        val b = StepRenderer.render("Запекай под фольгой. {BAKE 190 35}", k).text
+        assertEquals("Запекай под фольгой — 190 °C, 35 мин.", b)
+        // нет плиты — полная фраза про мультиварку остаётся
+        val c = StepRenderer.render("Обжарь лук на масле. {FRY 5}", mapOf("multicooker" to true)).text
+        assertTrue(c, c.contains("мультиварк"))
+        val d = DetailRenderer.render("Обжарь лук ({Q onion}). {FRY 5}", k, 2.0, true) { _, _ -> "40 г" }.plain
+        assertEquals("Обжарь лук (40 г) — 5 мин.", d)
+        // шаг из одной метки — полная фраза
+        assertTrue(StepRenderer.render("{BAKE 190 35}", k).text.contains("духовк"))
+    }
 }

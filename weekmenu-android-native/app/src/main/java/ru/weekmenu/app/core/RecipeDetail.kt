@@ -31,6 +31,24 @@ data class RecipeDetail(
     )
 
     companion object {
+        /** «на сильном огне» — для подстановки во фразу сковороды вместо «на среднем огне». */
+        fun fireInPhrase(f: String) = when (f) {
+            "min" -> Loc.pick("на минимальном огне", "over the lowest heat", "bei kleinster Hitze")
+            "low" -> Loc.pick("на слабом огне", "over low heat", "bei schwacher Hitze")
+            "mid" -> Loc.pick("на среднем огне", "over medium heat", "bei mittlerer Hitze")
+            "midhigh" -> Loc.pick("на огне выше среднего", "over medium-high heat", "bei mittlerer bis starker Hitze")
+            else -> Loc.pick("на сильном огне", "over high heat", "bei starker Hitze")
+        }
+
+        /** Фраза прибора говорит «на среднем огне», а у шага свой огонь — берём огонь шага, чтобы не было противоречия. */
+        fun withFire(r: DetailRenderer.Rendered, fire: String?): DetailRenderer.Rendered {
+            if (fire == null) return r
+            val mid = fireInPhrase("mid")
+            val want = fireInPhrase(fire)
+            if (mid == want) return r
+            return r.copy(segments = r.segments.map { if (it.amount) it else it.copy(text = it.text.replace(mid, want)) })
+        }
+
         fun fireTitle(f: String) = when (f) {
             "min" -> Loc.pick("минимальный огонь", "lowest heat", "kleinste Stufe")
             "low" -> Loc.pick("слабый огонь", "low heat", "schwache Hitze")

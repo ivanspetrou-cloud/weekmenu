@@ -41,7 +41,10 @@ object StepRenderer {
             last = tag.range.last + 1
             val list = devices[tag.op] ?: continue
             val dev = device(tag.op, kitchen) ?: list[0]
-            out.append(capitalizeIfSentenceStart(out.toString(), phrase(tag.op, dev, tag.args)))
+            if (redundant(tag.op, dev, text)) {
+                val (cut, add) = attachCompact(out.toString(), compact(tag.op, tag.args))
+                out.setLength(0); out.append(cut).append(add)
+            } else out.append(capitalizeIfSentenceStart(out.toString(), phrase(tag.op, dev, tag.args)))
             if (dev != list[0]) Device.byId(list[0])?.let { chips += it.insteadOf }
         }
         out.append(text.substring(last))
@@ -60,6 +63,45 @@ object StepRenderer {
     }
 
     private fun r(v: Double) = v.roundToInt()
+
+    /** Корни глаголов: если шаг уже называет действие, фраза прибора его не повторяет. */
+    private val actionRoots = mapOf(
+        "FRY" to listOf("обжар", "жар", "fry", "brown", "sear", "sauté", "saute", "brat", "röst"),
+        "BOIL" to listOf("вари", "отвар", "кипят", "boil", "simmer", "cook", "koch", "gar", "köchel"),
+        "STEW" to listOf("туши", "томи", "simmer", "braise", "stew", "schmor", "köchel", "dünst"),
+        "BAKE" to listOf("запек", "выпек", "bake", "roast", "back"),
+        "AIR" to listOf("аэрогрил", "запек", "air fr", "airfr", "heißluft", "bake", "back"),
+        "STEAM" to listOf("пару", "steam", "dampf", "dämpf"),
+        "GRILL" to listOf("гриль", "обжар", "grill"),
+        "BLEND" to listOf("измельч", "пюрир", "блендер", "blend", "purée", "puree", "pürier", "mix"),
+        "PUREE" to listOf("пюрир", "блендер", "измельч", "blend", "purée", "puree", "pürier", "mix"),
+        "TOAST" to listOf("подсуш", "тост", "toast", "röst"),
+    )
+
+    /** Шаг уже говорит, что делать, и прибор основной — полная фраза была бы повтором. */
+    fun redundant(op: String, dev: String, text: String): Boolean {
+        if (devices[op]?.firstOrNull() != dev) return false
+        val plainText = re.replace(text, " ").lowercase()
+        return actionRoots[op]?.any { plainText.contains(it) } == true
+    }
+
+    /** Короткая подпись вместо повтора: «5 мин», «190 °C, 35 мин»; null — подпись не нужна. */
+    fun compact(op: String, a: List<Int>): String? {
+        val a0 = a.getOrElse(0) { 0 }; val a1 = a.getOrElse(1) { 0 }
+        val min = Loc.unit("мин")
+        return when (op) {
+            "BAKE", "AIR" -> if (a0 > 0 && a1 > 0) "$a0\u00A0°C, $a1\u00A0$min" else null
+            "FRY", "BOIL", "STEW", "STEAM", "GRILL" -> if (a0 > 0) "$a0\u00A0$min" else null
+            else -> null
+        }
+    }
+
+    /** Подпись присоединяется к предыдущей фразе: «Обжарь лук. {FRY 5}» → «Обжарь лук — 5 мин.» */
+    fun attachCompact(before: String, short: String?): Pair<String, String> {
+        val b = before.trimEnd()
+        val cut = if (b.endsWith(".")) b.dropLast(1) else b
+        return if (short == null) cut to "" else cut to " — $short"
+    }
 
     /** Фраза операции на текущем языке. Аргументы: температура и/или минуты. */
     fun phrase(op: String, dev: String, a: List<Int>): String {
@@ -156,7 +198,15 @@ object DetailRenderer {
                         val ints = args.mapNotNull { it.toIntOrNull() }
                         val dev = StepRenderer.device(op, kitchen) ?: list[0]
                         val before = segs.joinToString("") { it.text }
-                        plain(StepRenderer.capitalizeIfSentenceStart(before, StepRenderer.phrase(op, dev, ints)))
+                        if (StepRenderer.redundant(op, dev, text)) {
+                            // убираем точку в конце предыдущего куска и добавляем короткую подпись
+                            val lastSeg = segs.lastOrNull()
+                            if (lastSeg != null && !lastSeg.amount) {
+                                val (cut, add) = StepRenderer.attachCompact(lastSeg.text, StepRenderer.compact(op, ints))
+                                segs[segs.lastIndex] = Segment(cut, false)
+                                plain(add)
+                            } else StepRenderer.compact(op, ints)?.let { plain(" — $it") }
+                        } else plain(StepRenderer.capitalizeIfSentenceStart(before, StepRenderer.phrase(op, dev, ints)))
                         minutes += effectiveMinutes(op, dev, ints)
                         if (dev != list[0]) Device.byId(list[0])?.let { subs += it.insteadOf }
                     }

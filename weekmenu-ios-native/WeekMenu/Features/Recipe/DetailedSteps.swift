@@ -86,7 +86,7 @@ struct DetailedSteps: View {
     }
 
     private func step(_ i: Int, _ s: RecipeDetail.Step) -> some View {
-        let main = vm.render(s.t)
+        let main = DetailRenderer.withFire(vm.render(s.t), s.fire)
         let subs = (s.sub ?? []).map { vm.render($0) }
         let minutes = main.minutes + subs.reduce(0) { $0 + $1.minutes }
         let done = vm.doneSteps.contains(i)

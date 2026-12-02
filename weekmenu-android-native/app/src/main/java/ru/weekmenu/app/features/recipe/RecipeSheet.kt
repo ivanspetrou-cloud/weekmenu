@@ -403,7 +403,7 @@ private fun DetailedSteps(
             }
         }
         d.steps.forEachIndexed { i, s ->
-            val main = render(s.t, true)
+            val main = RecipeDetail.withFire(render(s.t, true), s.fire)
             val subs = (s.sub ?: emptyList()).map { render(it, true) }
             val minutes = main.minutes + subs.sumOf { it.minutes }
             val isDone = i in done

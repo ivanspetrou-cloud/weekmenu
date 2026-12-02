@@ -46,6 +46,13 @@ enum StepRenderer {
             out += ns.substring(with: NSRange(location: last, length: tag.range.location - last))
             guard let list = devices[tag.op] else { last = tag.range.location + tag.range.length; continue }
             let dev = device(for: tag.op, kitchen: kitchen) ?? list[0]
+            if redundant(tag.op, dev, text) {
+                let (cut, add) = attachCompact(out, compact(tag.op, tag.args))
+                out = cut + add
+                if dev != list[0], let d = Device.byId(list[0]) { chips.append(d.insteadOf) }
+                last = tag.range.location + tag.range.length
+                continue
+            }
             var phrase = self.phrase(tag.op, dev, tag.args)
             let before = ns.substring(to: tag.range.location).trimmingCharacters(in: .whitespaces)
             if before.isEmpty || ".!?".contains(before.last!) { phrase = phrase.prefix(1).uppercased() + phrase.dropFirst() }
@@ -57,6 +64,48 @@ enum StepRenderer {
         out = out.trimmingCharacters(in: .whitespaces)
         if let l = out.last, !".!?…»)".contains(l) { out += "." }
         return Rendered(text: nb(out), substitutions: chips)
+    }
+
+    /// Корни глаголов: если шаг уже называет действие, фраза прибора его не повторяет.
+    private static let actionRoots: [String: [String]] = [
+        "FRY": ["обжар", "жар", "fry", "brown", "sear", "sauté", "saute", "brat", "röst"],
+        "BOIL": ["вари", "отвар", "кипят", "boil", "simmer", "cook", "koch", "gar", "köchel"],
+        "STEW": ["туши", "томи", "simmer", "braise", "stew", "schmor", "köchel", "dünst"],
+        "BAKE": ["запек", "выпек", "bake", "roast", "back"],
+        "AIR": ["аэрогрил", "запек", "air fr", "airfr", "heißluft", "bake", "back"],
+        "STEAM": ["пару", "steam", "dampf", "dämpf"],
+        "GRILL": ["гриль", "обжар", "grill"],
+        "BLEND": ["измельч", "пюрир", "блендер", "blend", "purée", "puree", "pürier", "mix"],
+        "PUREE": ["пюрир", "блендер", "измельч", "blend", "purée", "puree", "pürier", "mix"],
+        "TOAST": ["подсуш", "тост", "toast", "röst"],
+    ]
+
+    /// Шаг уже говорит, что делать, и прибор основной — полная фраза была бы повтором.
+    static func redundant(_ op: String, _ dev: String, _ text: String) -> Bool {
+        guard devices[op]?.first == dev else { return false }
+        let ns = text as NSString
+        let plain = re.stringByReplacingMatches(in: text, range: NSRange(location: 0, length: ns.length), withTemplate: " ").lowercased()
+        return (actionRoots[op] ?? []).contains { plain.contains($0) }
+    }
+
+    /// Короткая подпись вместо повтора: «5 мин», «190 °C, 35 мин»; nil — подпись не нужна.
+    static func compact(_ op: String, _ a: [Int]) -> String? {
+        let a0 = a.count > 0 ? a[0] : 0
+        let a1 = a.count > 1 ? a[1] : 0
+        let min = Loc.unit("мин")
+        switch op {
+        case "BAKE", "AIR": return a0 > 0 && a1 > 0 ? "\(a0)\u{00A0}°C, \(a1)\u{00A0}\(min)" : nil
+        case "FRY", "BOIL", "STEW", "STEAM", "GRILL": return a0 > 0 ? "\(a0)\u{00A0}\(min)" : nil
+        default: return nil
+        }
+    }
+
+    /// Подпись присоединяется к предыдущей фразе: «Обжарь лук. {FRY 5}» → «Обжарь лук — 5 мин.»
+    static func attachCompact(_ before: String, _ short: String?) -> (String, String) {
+        var b = before
+        while let l = b.last, l == " " { b.removeLast() }
+        if b.hasSuffix(".") { b.removeLast() }
+        return (b, short.map { " — \($0)" } ?? "")
     }
 
     /// Как разогреть еду из контейнера тем, что есть.

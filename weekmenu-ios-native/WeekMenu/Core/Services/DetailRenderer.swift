@@ -46,11 +46,22 @@ enum DetailRenderer {
                 guard let list = StepRenderer.devices[op] else { break }
                 let ints = args.compactMap { Int($0) }
                 let dev = StepRenderer.device(for: op, kitchen: kitchen) ?? list[0]
+                minutes += effectiveMinutes(op, dev, ints)
+                if StepRenderer.redundant(op, dev, text) {
+                    // убираем точку в конце предыдущего куска и добавляем короткую подпись
+                    if let lastSeg = segs.last, !lastSeg.amount {
+                        let (cut, add) = StepRenderer.attachCompact(lastSeg.text, StepRenderer.compact(op, ints))
+                        segs[segs.count - 1] = Segment(text: cut, amount: false)
+                        plain(add)
+                    } else if let c = StepRenderer.compact(op, ints) {
+                        plain(" — " + c)
+                    }
+                    break
+                }
                 var phrase = StepRenderer.phrase(op, dev, ints)
                 let before = segs.map(\.text).joined().trimmingCharacters(in: .whitespaces)
                 if before.isEmpty || ".!?".contains(before.last!) { phrase = phrase.prefix(1).uppercased() + phrase.dropFirst() }
                 plain(phrase)
-                minutes += effectiveMinutes(op, dev, ints)
                 if dev != list[0], let d = Device.byId(list[0]) { subs.append(d.insteadOf) }
             }
             last = m.range.location + m.range.length
@@ -92,4 +103,25 @@ enum DetailRenderer {
         default: return 0
         }
     }
+
+    /// «на сильном огне» — для подстановки во фразу сковороды вместо «на среднем огне».
+    static func fireInPhrase(_ f: String) -> String {
+        switch f {
+        case "min": return Loc.pick("на минимальном огне", "over the lowest heat", "bei kleinster Hitze")
+        case "low": return Loc.pick("на слабом огне", "over low heat", "bei schwacher Hitze")
+        case "mid": return Loc.pick("на среднем огне", "over medium heat", "bei mittlerer Hitze")
+        case "midhigh": return Loc.pick("на огне выше среднего", "over medium-high heat", "bei mittlerer bis starker Hitze")
+        default: return Loc.pick("на сильном огне", "over high heat", "bei starker Hitze")
+        }
+    }
+
+    /// Фраза прибора говорит «на среднем огне», а у шага свой огонь — берём огонь шага, чтобы не было противоречия.
+    static func withFire(_ r: Rendered, _ fire: String?) -> Rendered {
+        guard let fire else { return r }
+        let mid = fireInPhrase("mid"), want = fireInPhrase(fire)
+        if mid == want { return r }
+        let segs = r.segments.map { $0.amount ? $0 : Segment(text: $0.text.replacingOccurrences(of: mid, with: want), amount: false) }
+        return Rendered(segments: segs, minutes: r.minutes, substitutions: r.substitutions)
+    }
 }
+
