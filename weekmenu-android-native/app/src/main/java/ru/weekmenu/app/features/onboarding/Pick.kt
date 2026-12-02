@@ -213,6 +213,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
     val dx = remember { Animatable(0f) }
     val dy = remember { Animatable(0f) }
     var flying by remember { mutableStateOf<String?>(null) }
+    var gone by remember { mutableStateOf<String?>(null) }
     val density = LocalDensity.current
     val threshold = with(density) { 100.dp.toPx() }
 
@@ -230,9 +231,14 @@ private fun Deck(env: AppEnv, pick: PickState) {
             val dist = abs(dir * edge - dx.value)
             val ms = (dist / abs(v) * 1000f).toInt().coerceIn(200, 320)
             dx.animateTo(dir * edge, tween(ms, easing = androidx.compose.animation.core.LinearEasing))
+            // улетевшая карточка невидима, пока сбрасывается её смещение: иначе на кадр «прилетала» обратно в центр
+            gone = id
             pick.swipe(id, like)
             dx.snapTo(0f); dy.snapTo(0f)
             flying = null
+            androidx.compose.runtime.withFrameNanos { }
+            androidx.compose.runtime.withFrameNanos { }
+            if (gone == id) gone = null
         }
     }
 
@@ -275,7 +281,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
                             .graphicsLayer {
                                 val sc = if (isTop) 1f else 1f - 0.05f * (depth - np())
                                 scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
-                                alpha = appear.value
+                                alpha = if (r.id == gone) 0f else appear.value
                                 rotationZ = if (isTop && moving) dx.value / with(density) { 16.dp.toPx() } else 0f
                                 transformOrigin = TransformOrigin(0.5f, 1f)
                             }
