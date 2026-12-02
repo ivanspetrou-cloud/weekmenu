@@ -2,208 +2,604 @@
  "wb-soft-eggs": {
   "ru": {
    "prep": [
-    ["egg", "достань из холодильника за 10 минут, чтобы скорлупа не треснула в кипятке"],
-    ["cucumber", "нарежь брусочками"],
-    ["", "Вскипяти воду в небольшой кастрюле и приготовь миску холодной воды."]
+    [
+     "egg",
+     "достань из холодильника за 10 мин, чтобы скорлупа не треснула в кипятке"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ],
+    [
+     "",
+     "Вскипяти воду в небольшой кастрюле и приготовь миску холодной воды."
+    ]
    ],
    "steps": [
-    {"t": "Аккуратно опусти яйца ({Q egg}) ложкой в кипящую воду. {BOIL 6}", "fire": "mid", "why": "6 минут — белок схватился, желток жидкий. 5 — совсем текучий, 7 — кремовый."},
-    {"t": "Сразу переложи яйца в холодную воду на минуту.", "why": "Холод останавливает приготовление, иначе желток загустеет."},
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread})."]},
-    {"t": "Смажь хлеб маслом ({Q butter}) и нарежь полосками шириной в палец."},
-    {"t": "Поставь яйцо в подставку, срежь верхушку ножом, посоли.", "ok": "Желток жидкий и блестит."},
-    {"t": "Макай полоски хлеба в желток. Огурец ({Q cucumber}) — рядом."}
+    {
+     "tool": "Небольшая кастрюля, ложка",
+     "t": "Аккуратно опусти яйца ({Q egg}) ложкой в кипящую воду. {BOIL 6}",
+     "fire": "mid",
+     "why": "За 6 мин белок схватывается, а желток остаётся жидким. За 5 мин он совсем текучий, за 7 — кремовый.",
+     "warn": "Если яйцо треснуло — добавь в воду щепотку соли или 1 ст. л. уксуса: белок быстро запечатает трещину."
+    },
+    {
+     "tool": "Миска с холодной водой",
+     "t": "Сразу переложи яйца в холодную воду на 1 мин.",
+     "why": "Холод останавливает варку, иначе желток загустеет."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Смажь хлеб маслом ({Q butter}) и нарежь полосками шириной в палец."
+    },
+    {
+     "tool": "Подставка для яиц, нож",
+     "t": "Поставь яйцо в подставку, срежь ножом верхушку и посоли.",
+     "ok": "Желток жидкий и блестит."
+    },
+    {
+     "t": "Макай полоски хлеба в желток. Подавай с огурцом ({Q cucumber})."
+    }
    ],
-   "fix": "Яйцо треснуло в воде — добавь щепотку соли или ложку уксуса, белок быстро «запечатает» трещину.",
    "swap": "Хлеб — ржаным. Огурец — редисом."
   },
   "en": {
    "prep": [
-    ["egg", "take out of the fridge 10 minutes ahead so the shells don’t crack in boiling water"],
-    ["cucumber", "cut into sticks"],
-    ["", "Bring water to the boil in a small pan and have a bowl of cold water ready."]
+    [
+     "egg",
+     "take out of the fridge 10 min ahead so the shells don't crack in the boiling water"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "",
+     "Bring water to a boil in a small pot and have a bowl of cold water ready."
+    ]
    ],
    "steps": [
-    {"t": "Lower the eggs ({Q egg}) into the boiling water with a spoon. {BOIL 6}", "fire": "mid", "why": "6 minutes — white set, yolk runny. 5 — very runny, 7 — jammy."},
-    {"t": "Move the eggs straight into the cold water for a minute.", "why": "The cold stops the cooking, otherwise the yolk thickens."},
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread})."]},
-    {"t": "Butter the toast ({Q butter}) and cut into finger-wide strips."},
-    {"t": "Put an egg in a cup, slice off the top and season with salt.", "ok": "The yolk is runny and glossy."},
-    {"t": "Dip the toast strips into the yolk. Serve the cucumber ({Q cucumber}) alongside."}
+    {
+     "tool": "Small pot, spoon",
+     "t": "Gently lower the eggs ({Q egg}) into the boiling water with a spoon. {BOIL 6}",
+     "fire": "mid",
+     "why": "At 6 min the white is set and the yolk runny. At 5 it's very runny, at 7 jammy.",
+     "warn": "If an egg cracks, add a pinch of salt or 1 tbsp vinegar to the water: the white seals the crack quickly."
+    },
+    {
+     "tool": "Bowl of cold water",
+     "t": "Move the eggs straight into the cold water for 1 min.",
+     "why": "The cold stops the cooking, or the yolk thickens."
+    },
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Butter the toast ({Q butter}) and cut into finger-wide soldiers."
+    },
+    {
+     "tool": "Egg cup, knife",
+     "t": "Set an egg in an egg cup, slice off the top with a knife and sprinkle with salt.",
+     "ok": "The yolk is runny and glossy."
+    },
+    {
+     "t": "Dip the soldiers into the yolk. Serve with the cucumber ({Q cucumber})."
+    }
    ],
-   "fix": "An egg cracked in the water — add a pinch of salt or a spoon of vinegar; the white quickly seals the crack.",
    "swap": "Bread — rye. Cucumber — radishes."
   },
   "de": {
    "prep": [
-    ["egg", "10 Minuten vorher aus dem Kühlschrank nehmen, damit die Schale im kochenden Wasser nicht platzt"],
-    ["cucumber", "in Stifte schneiden"],
-    ["", "Wasser in einem kleinen Topf aufkochen und eine Schüssel kaltes Wasser bereitstellen."]
+    [
+     "egg",
+     "10 Min. vorher aus dem Kühlschrank nehmen, damit die Schale im kochenden Wasser nicht platzt"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ],
+    [
+     "",
+     "In einem kleinen Topf Wasser aufkochen und eine Schüssel mit kaltem Wasser bereitstellen."
+    ]
    ],
    "steps": [
-    {"t": "Die Eier ({Q egg}) mit einem Löffel ins kochende Wasser legen. {BOIL 6}", "fire": "mid", "why": "6 Minuten — Eiweiß fest, Eigelb flüssig. 5 — sehr flüssig, 7 — cremig."},
-    {"t": "Die Eier sofort für eine Minute ins kalte Wasser legen.", "why": "Die Kälte stoppt das Garen, sonst wird das Eigelb fest."},
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten."]},
-    {"t": "Toast mit Butter ({Q butter}) bestreichen und in fingerbreite Streifen schneiden."},
-    {"t": "Ein Ei in den Eierbecher stellen, oben abschneiden und salzen.", "ok": "Das Eigelb ist flüssig und glänzt."},
-    {"t": "Die Brotstreifen ins Eigelb tunken. Gurke ({Q cucumber}) dazu reichen."}
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Die Eier ({Q egg}) mit einem Löffel vorsichtig ins kochende Wasser legen. {BOIL 6}",
+     "fire": "mid",
+     "why": "Nach 6 Min. ist das Eiweiß fest und das Eigelb flüssig. Nach 5 Min. ist es ganz flüssig, nach 7 cremig.",
+     "warn": "Platzt ein Ei, eine Prise Salz oder 1 EL Essig ins Wasser geben: Das Eiweiß verschließt den Riss schnell."
+    },
+    {
+     "tool": "Schüssel mit kaltem Wasser",
+     "t": "Die Eier sofort 1 Min. ins kalte Wasser legen.",
+     "why": "Die Kälte stoppt das Garen, sonst wird das Eigelb fest."
+    },
+    {
+     "t": "Das Brot ({Q bread}) rösten. {TOAST}"
+    },
+    {
+     "t": "Das Brot mit Butter ({Q butter}) bestreichen und in fingerbreite Streifen schneiden."
+    },
+    {
+     "tool": "Eierbecher, Messer",
+     "t": "Ein Ei in den Eierbecher stellen, oben mit dem Messer köpfen und salzen.",
+     "ok": "Das Eigelb ist flüssig und glänzt."
+    },
+    {
+     "t": "Die Brotstreifen ins Eigelb tunken. Mit der Gurke ({Q cucumber}) servieren."
+    }
    ],
-   "fix": "Ein Ei ist im Wasser geplatzt — eine Prise Salz oder einen Löffel Essig dazugeben, das Eiweiß verschließt den Riss schnell.",
    "swap": "Brot — Roggenbrot. Gurke — Radieschen."
   }
  },
  "wb-tortilla-espanola": {
   "ru": {
    "prep": [
-    ["potato", "очисти, разрежь пополам и нарежь тонкими ломтиками 3 мм"],
-    ["onion", "нарежь тонкими полукольцами"],
-    ["egg", "взбей в большой миске с солью"],
-    ["parsley", "порежь"],
-    ["", "Нужна сковорода с антипригарным покрытием диаметром 20–22 см и тарелка больше сковороды."]
+    [
+     "potato",
+     "очисти, разрежь пополам и нарежь тонкими ломтиками 3 мм"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "egg",
+     "взбей с солью в большой миске"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Нужна антипригарная сковорода 20–22 см с крышкой и тарелка больше сковороды."
+    ]
    ],
    "steps": [
-    {"t": "Разогрей большую часть масла ({Q oil} 3/4), выложи картофель ({Q potato}) и лук ({Q onion}), посоли. {FRY 15}", "fire": "low", "sub": ["Накрой крышкой.", "Помешивай каждые 3–4 минуты."], "ok": "Картофель мягкий и разламывается лопаткой, но почти не зарумянился.", "why": "Картофель не жарят, а томят — так он становится нежным."},
-    {"t": "Слей лишнее масло и переложи картофель в миску с яйцами ({Q egg}). Перемешай и оставь на 5 минут.", "why": "Картофель впитывает яйцо — тортилья получается сочной и цельной."},
-    {"t": "Разогрей оставшееся масло, вылей смесь и разровняй. {FRY 6}", "fire": "low", "sub": ["Накрой крышкой.", "Первую минуту проведи лопаткой по краям, чтобы бока стали ровными."], "ok": "Края схватились, центр ещё слегка дрожит."},
-    {"t": "Накрой сковороду тарелкой, уверенным движением переверни, затем сдвинь тортилью обратно сырой стороной вниз. {FRY 3}", "fire": "low", "ok": "При нажатии в центре тортилья пружинит."},
-    {"t": "Дай постоять 5 минут, посыпь петрушкой ({Q parsley}) и нарежь клиньями.", "par": "Хороша и тёплой, и холодной — берите с собой на следующий день."}
+    {
+     "tool": "Антипригарная сковорода с крышкой, лопатка",
+     "t": "Разогрей большую часть масла ({Q oil 0.75}), выложи картофель ({Q potato}) и лук ({Q onion}), посоли и накрой крышкой. {FRY 15}",
+     "fire": "low",
+     "sub": [
+      "Помешивай каждые 3–4 мин."
+     ],
+     "ok": "Картофель мягкий и разламывается лопаткой, но почти не зарумянился.",
+     "why": "Картофель для тортильи не жарят, а томят в масле — так он становится нежным."
+    },
+    {
+     "tool": "Большая миска",
+     "t": "Слей лишнее масло, переложи картофель в миску с яйцами ({Q egg}), перемешай и оставь на 5 мин.",
+     "why": "Картофель впитывает яйцо, и тортилья получается сочной и цельной."
+    },
+    {
+     "t": "Разогрей оставшееся масло ({Q oil 0.25}), вылей смесь, разровняй и накрой крышкой. {FRY 6}",
+     "fire": "low",
+     "sub": [
+      "В первую минуту проведи лопаткой по краям, чтобы бока получились ровными."
+     ],
+     "ok": "Края схватились, центр ещё слегка дрожит."
+    },
+    {
+     "tool": "Большая тарелка",
+     "t": "Накрой сковороду тарелкой и уверенным движением переверни. Сдвинь тортилью обратно сырой стороной вниз. {FRY 3}",
+     "fire": "low",
+     "ok": "Тортилья пружинит, если нажать на центр.",
+     "warn": "Если боишься переворачивать — допеки верх под грилем духовки 3–4 мин."
+    },
+    {
+     "t": "Дай постоять 5 мин, посыпь петрушкой ({Q parsley}) и нарежь клиньями.",
+     "par": "Тортилья хороша и тёплой, и холодной — её можно взять с собой на следующий день."
+    }
    ],
-   "fix": "Боишься переворачивать — допеки сверху под грилем духовки 3–4 минуты.",
-   "swap": "Добавь сладкий перец или шпинат к картофелю."
+   "swap": "Добавь к картофелю болгарский перец или шпинат."
   },
   "en": {
    "prep": [
-    ["potato", "peel, halve and slice thinly (3 mm)"],
-    ["onion", "slice thinly"],
-    ["egg", "beat in a large bowl with salt"],
-    ["parsley", "chop"],
-    ["", "You need a 20–22 cm non-stick pan and a plate larger than the pan."]
+    [
+     "potato",
+     "peel, halve and slice thinly, 3 mm"
+    ],
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "egg",
+     "beat with salt in a large bowl"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "You need a 20–22 cm nonstick skillet with a lid and a plate larger than the skillet."
+    ]
    ],
    "steps": [
-    {"t": "Heat most of the oil ({Q oil 3/4}), add the potato ({Q potato}) and onion ({Q onion}) and salt. {FRY 15}", "fire": "low", "sub": ["Cover with a lid.", "Stir every 3–4 minutes."], "ok": "The potato is soft and breaks with a spatula but has hardly browned.", "why": "The potato is poached in oil, not fried — that’s what makes it tender."},
-    {"t": "Drain the excess oil and tip the potato into the bowl of eggs ({Q egg}). Mix and leave for 5 minutes.", "why": "The potato soaks up the egg — the tortilla turns out juicy and holds together."},
-    {"t": "Heat the remaining oil, pour in the mixture and level it. {FRY 6}", "fire": "low", "sub": ["Cover with a lid.", "For the first minute run the spatula round the edge so the sides are neat."], "ok": "The edges are set and the centre still wobbles slightly."},
-    {"t": "Cover the pan with the plate, flip confidently, then slide the tortilla back in, raw side down. {FRY 3}", "fire": "low", "ok": "The tortilla springs back when pressed in the centre."},
-    {"t": "Rest for 5 minutes, sprinkle with parsley ({Q parsley}) and cut into wedges.", "par": "Good warm or cold — take some along the next day."}
+    {
+     "tool": "Nonstick skillet with a lid, spatula",
+     "t": "Heat most of the oil ({Q oil 0.75}), add the potato ({Q potato}) and onion ({Q onion}), season with salt and cover. {FRY 15}",
+     "fire": "low",
+     "sub": [
+      "Stir every 3–4 min."
+     ],
+     "ok": "The potato is soft and breaks under the spatula but has hardly browned.",
+     "why": "For tortilla the potato isn't fried but gently poached in oil, which makes it tender."
+    },
+    {
+     "tool": "Large bowl",
+     "t": "Drain off the excess oil, tip the potato into the bowl with the eggs ({Q egg}), stir and leave for 5 min.",
+     "why": "The potato soaks up the egg, so the tortilla is juicy and holds together."
+    },
+    {
+     "t": "Heat the remaining oil ({Q oil 0.25}), pour in the mixture, level it and cover. {FRY 6}",
+     "fire": "low",
+     "sub": [
+      "In the first minute, run the spatula around the edge to keep the sides neat."
+     ],
+     "ok": "The edges are set and the center still jiggles slightly."
+    },
+    {
+     "tool": "Large plate",
+     "t": "Cover the skillet with the plate and flip it in one confident move. Slide the tortilla back in, uncooked side down. {FRY 3}",
+     "fire": "low",
+     "ok": "The tortilla springs back when pressed in the center.",
+     "warn": "If flipping makes you nervous, finish the top under the oven broiler for 3–4 min."
+    },
+    {
+     "t": "Let it stand for 5 min, sprinkle with parsley ({Q parsley}) and cut into wedges.",
+     "par": "It's good warm or cold — pack it for lunch the next day."
+    }
    ],
-   "fix": "Afraid to flip — finish the top under the oven grill for 3–4 minutes.",
-   "swap": "Add pepper or spinach to the potato."
+   "swap": "Add bell pepper or spinach to the potato."
   },
   "de": {
    "prep": [
-    ["potato", "schälen, halbieren und in dünne Scheiben (3 mm) schneiden"],
-    ["onion", "in dünne Halbringe schneiden"],
-    ["egg", "in einer großen Schüssel mit Salz verquirlen"],
-    ["parsley", "hacken"],
-    ["", "Du brauchst eine beschichtete Pfanne (20–22 cm) und einen Teller, der größer als die Pfanne ist."]
+    [
+     "potato",
+     "schälen, halbieren und in 3 mm dünne Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "egg",
+     "in einer großen Schüssel mit Salz verquirlen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Es braucht eine beschichtete Pfanne (20–22 cm) mit Deckel und einen Teller, der größer ist als die Pfanne."
+    ]
    ],
    "steps": [
-    {"t": "Den Großteil des Öls ({Q oil 3/4}) erhitzen, Kartoffeln ({Q potato}) und Zwiebel ({Q onion}) dazugeben und salzen. {FRY 15}", "fire": "low", "sub": ["Mit Deckel garen.", "Alle 3–4 Minuten umrühren."], "ok": "Die Kartoffeln sind weich und zerfallen mit dem Wender, aber kaum gebräunt.", "why": "Die Kartoffeln werden im Öl gegart, nicht gebraten — so werden sie zart."},
-    {"t": "Überschüssiges Öl abgießen, die Kartoffeln zu den Eiern ({Q egg}) geben, mischen und 5 Minuten ziehen lassen.", "why": "Die Kartoffeln saugen das Ei auf — die Tortilla wird saftig und hält zusammen."},
-    {"t": "Restliches Öl erhitzen, die Masse hineingießen und glatt streichen. {FRY 6}", "fire": "low", "sub": ["Mit Deckel garen.", "In der ersten Minute mit dem Wender am Rand entlangfahren, damit die Seiten glatt werden."], "ok": "Die Ränder sind gestockt, die Mitte wackelt noch leicht."},
-    {"t": "Den Teller auf die Pfanne legen, entschlossen wenden und die Tortilla mit der rohen Seite nach unten zurückgleiten lassen. {FRY 3}", "fire": "low", "ok": "Die Tortilla federt in der Mitte auf Druck zurück."},
-    {"t": "5 Minuten ruhen lassen, mit Petersilie ({Q parsley}) bestreuen und in Stücke schneiden.", "par": "Schmeckt warm und kalt — gut zum Mitnehmen am nächsten Tag."}
+    {
+     "tool": "Beschichtete Pfanne mit Deckel, Pfannenwender",
+     "t": "Den Großteil des Öls ({Q oil 0.75}) erhitzen, Kartoffel ({Q potato}) und Zwiebel ({Q onion}) hineingeben, salzen und zudecken. {FRY 15}",
+     "fire": "low",
+     "sub": [
+      "Alle 3–4 Min. umrühren."
+     ],
+     "ok": "Die Kartoffel ist weich und zerfällt unter dem Pfannenwender, hat aber kaum Farbe.",
+     "why": "Für Tortilla werden die Kartoffeln nicht gebraten, sondern im Öl sanft gegart — so werden sie zart."
+    },
+    {
+     "tool": "Große Schüssel",
+     "t": "Überschüssiges Öl abgießen, die Kartoffel zu den Eiern ({Q egg}) in die Schüssel geben, mischen und 5 Min. ziehen lassen.",
+     "why": "Die Kartoffel saugt das Ei auf, die Tortilla wird saftig und hält zusammen."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.25}) erhitzen, die Masse hineingießen, glatt streichen und zudecken. {FRY 6}",
+     "fire": "low",
+     "sub": [
+      "In der ersten Minute mit dem Pfannenwender am Rand entlangfahren, damit die Seiten glatt werden."
+     ],
+     "ok": "Der Rand ist gestockt, die Mitte wackelt noch leicht."
+    },
+    {
+     "tool": "Großer Teller",
+     "t": "Den Teller auf die Pfanne legen und mit einer entschlossenen Bewegung wenden. Die Tortilla mit der rohen Seite nach unten zurückgleiten lassen. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Tortilla federt, wenn man auf die Mitte drückt.",
+     "warn": "Wer sich nicht ans Wenden traut, gart die Oberseite 3–4 Min. unter dem Backofengrill."
+    },
+    {
+     "t": "5 Min. ruhen lassen, mit Petersilie ({Q parsley}) bestreuen und in Stücke schneiden.",
+     "par": "Sie schmeckt warm und kalt — gut zum Mitnehmen am nächsten Tag."
+    }
    ],
-   "fix": "Angst vorm Wenden — die Oberseite 3–4 Minuten unter dem Ofengrill fertig garen.",
    "swap": "Paprika oder Spinat zu den Kartoffeln geben."
   }
  },
  "wb-latino-scramble": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["tomato", "нарежь кубиками"],
-    ["turkeyham", "нарежь полосками"],
-    ["corn", "слей жидкость"],
-    ["egg", "взбей с солью и перцем"],
-    ["cilantro", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "turkeyham",
+     "нарежь полосками"
+    ],
+    [
+     "corn",
+     "слей жидкость"
+    ],
+    [
+     "egg",
+     "взбей с солью и перцем"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Растопи масло ({Q butter}), обжарь лук ({Q onion}) 2 минуты, добавь помидор ({Q tomato}), ветчину ({Q turkeyham}) и кукурузу ({Q corn}). {FRY 4}", "fire": "mid", "ok": "Сок помидора почти выпарился."},
-    {"t": "Убавь огонь, влей яйца ({Q egg}) и медленно помешивай лопаткой от краёв к центру. {FRY 3}", "fire": "low", "ok": "Яйца схватились крупными мягкими хлопьями, но ещё влажные.", "why": "На слабом огне болтунья кремовая, на сильном — резиновая."},
-    {"t": "Посыпь моцареллой ({Q mozzarella}) и накрой крышкой на минуту, сняв с огня."},
-    {"t": "Посыпь кинзой ({Q cilantro}) и подавай сразу."}
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и пассеруй лук ({Q onion}) 2 мин. Добавь помидор ({Q tomato}), ветчину ({Q turkeyham}) и кукурузу ({Q corn}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Сок помидора почти выпарился."
+    },
+    {
+     "t": "Убавь огонь, влей яйца ({Q egg}) и медленно веди лопаткой от краёв к центру. {FRY 3}",
+     "fire": "low",
+     "ok": "Яйца схватились крупными мягкими хлопьями, но ещё влажные.",
+     "why": "На слабом огне болтунья получается кремовой, на сильном — резиновой."
+    },
+    {
+     "t": "Сними с огня, посыпь моцареллой ({Q mozzarella}) и накрой крышкой на 1 мин.",
+     "ok": "Моцарелла расплавилась."
+    },
+    {
+     "t": "Посыпь кинзой ({Q cilantro}) и сразу подавай."
+    }
    ],
-   "swap": "Ветчина — фасолью. Добавь острый перец или сальсу."
+   "swap": "Ветчину — фасолью. Добавь острый перец или сальсу."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["tomato", "dice"],
-    ["turkeyham", "cut into strips"],
-    ["corn", "drain"],
-    ["egg", "beat with salt and pepper"],
-    ["cilantro", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "turkeyham",
+     "cut into strips"
+    ],
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "egg",
+     "beat with salt and pepper"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Melt the butter ({Q butter}), fry the onion ({Q onion}) for 2 minutes, then add the tomato ({Q tomato}), ham ({Q turkeyham}) and corn ({Q corn}). {FRY 4}", "fire": "mid", "ok": "The tomato juice has almost evaporated."},
-    {"t": "Turn down the heat, pour in the eggs ({Q egg}) and slowly push them from the edges to the centre. {FRY 3}", "fire": "low", "ok": "The eggs have set in large soft curds but are still moist.", "why": "Low heat makes scrambled eggs creamy; high heat makes them rubbery."},
-    {"t": "Sprinkle with the mozzarella ({Q mozzarella}), take off the heat and cover for a minute."},
-    {"t": "Sprinkle with the cilantro ({Q cilantro}) and serve at once."}
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Melt the butter ({Q butter}) and sauté the onion ({Q onion}) for 2 min. Add the tomato ({Q tomato}), ham ({Q turkeyham}) and corn ({Q corn}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The tomato juices have nearly cooked off."
+    },
+    {
+     "t": "Lower the heat, pour in the eggs ({Q egg}) and slowly push them from the edges to the center. {FRY 3}",
+     "fire": "low",
+     "ok": "The eggs have set into large soft curds but are still moist.",
+     "why": "Over low heat scrambled eggs turn out creamy; over high heat, rubbery."
+    },
+    {
+     "t": "Take off the heat, scatter over the mozzarella ({Q mozzarella}) and cover for 1 min.",
+     "ok": "The mozzarella has melted."
+    },
+    {
+     "t": "Sprinkle with cilantro ({Q cilantro}) and serve right away."
+    }
    ],
-   "swap": "Ham — beans. Add chilli or salsa."
+   "swap": "Ham — beans. Add hot pepper or salsa."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["tomato", "würfeln"],
-    ["turkeyham", "in Streifen schneiden"],
-    ["corn", "abtropfen lassen"],
-    ["egg", "mit Salz und Pfeffer verquirlen"],
-    ["cilantro", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "turkeyham",
+     "in Streifen schneiden"
+    ],
+    [
+     "corn",
+     "abtropfen lassen"
+    ],
+    [
+     "egg",
+     "mit Salz und Pfeffer verquirlen"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Butter ({Q butter}) zerlassen, Zwiebel ({Q onion}) 2 Minuten braten, dann Tomate ({Q tomato}), Schinken ({Q turkeyham}) und Mais ({Q corn}) dazugeben. {FRY 4}", "fire": "mid", "ok": "Der Tomatensaft ist fast verdampft."},
-    {"t": "Hitze reduzieren, die Eier ({Q egg}) hineingießen und langsam vom Rand zur Mitte schieben. {FRY 3}", "fire": "low", "ok": "Die Eier sind in großen weichen Flocken gestockt, aber noch feucht.", "why": "Bei schwacher Hitze wird Rührei cremig, bei starker gummiartig."},
-    {"t": "Mit Mozzarella ({Q mozzarella}) bestreuen, vom Herd nehmen und eine Minute zudecken."},
-    {"t": "Mit Koriander ({Q cilantro}) bestreuen und sofort servieren."}
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und die Zwiebel ({Q onion}) 2 Min. andünsten. Tomate ({Q tomato}), Schinken ({Q turkeyham}) und Mais ({Q corn}) zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Der Tomatensaft ist fast verkocht."
+    },
+    {
+     "t": "Die Hitze reduzieren, die Eier ({Q egg}) angießen und langsam vom Rand zur Mitte schieben. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Eier sind zu großen, weichen Flocken gestockt, aber noch feucht.",
+     "why": "Bei schwacher Hitze wird Rührei cremig, bei starker gummiartig."
+    },
+    {
+     "t": "Vom Herd nehmen, den Mozzarella ({Q mozzarella}) darüberstreuen und 1 Min. zudecken.",
+     "ok": "Der Mozzarella ist geschmolzen."
+    },
+    {
+     "t": "Mit Koriander ({Q cilantro}) bestreuen und sofort servieren."
+    }
    ],
-   "swap": "Schinken — Bohnen. Chili oder Salsa dazu."
+   "swap": "Schinken — Bohnen. Mit Chili oder Salsa schärfer machen."
   }
  },
  "wb-breadcrumb-omelette": {
   "ru": {
    "prep": [
-    ["garlic", "натри"],
-    ["parsley", "мелко порежь"],
-    ["tomato", "нарежь дольками"]
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ]
    ],
    "steps": [
-    {"t": "Взбей яйца ({Q egg}) с солью и перцем, вмешай сухари ({Q breadcrumbs}), чеснок и петрушку ({Q parsley})."},
-    {"t": "Оставь на 5 минут.", "why": "Сухари набухают — омлет становится пышным, как маленькая фриттата."},
-    {"t": "Разогрей масло ({Q oil}), вылей смесь и разровняй. {FRY 3}", "fire": "mid", "ok": "Низ золотистый, верх почти схватился."},
-    {"t": "Переверни лопаткой или с помощью тарелки. {FRY 2}", "fire": "mid"},
-    {"t": "Подавай с помидором ({Q tomato}), посоленным и сбрызнутым маслом."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) с солью и перцем и вмешай сухари ({Q breadcrumbs}), чеснок и петрушку ({Q parsley})."
+    },
+    {
+     "t": "Оставь смесь на 5 мин.",
+     "why": "Сухари набухнут, и омлет получится пышным, как маленькая фриттата."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), вылей смесь и разровняй. {FRY 3}",
+     "fire": "mid",
+     "ok": "Низ золотистый, верх почти схватился."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Переверни омлет лопаткой или с помощью тарелки. {FRY 2}",
+     "fire": "mid",
+     "ok": "Обе стороны золотистые, внутри омлет схватился.",
+     "warn": "Если омлет рвётся при переворачивании — подожди ещё 1 мин, пока верх схватится."
+    },
+    {
+     "t": "Подавай с помидором ({Q tomato}), посоленным и сбрызнутым маслом."
+    }
    ],
-   "swap": "Добавь тёртый пармезан в смесь. Петрушка — базиликом."
+   "swap": "Добавь в смесь тёртый пармезан. Петрушку — базиликом."
   },
   "en": {
    "prep": [
-    ["garlic", "grate"],
-    ["parsley", "chop finely"],
-    ["tomato", "cut into wedges"]
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ]
    ],
    "steps": [
-    {"t": "Beat the eggs ({Q egg}) with salt and pepper and stir in the breadcrumbs ({Q breadcrumbs}), garlic and parsley ({Q parsley})."},
-    {"t": "Leave for 5 minutes.", "why": "The crumbs swell, so the omelette turns out fluffy, like a small frittata."},
-    {"t": "Heat the oil ({Q oil}), pour in the mixture and level it. {FRY 3}", "fire": "mid", "ok": "The underside is golden and the top almost set."},
-    {"t": "Flip with a spatula or using a plate. {FRY 2}", "fire": "mid"},
-    {"t": "Serve with the tomato ({Q tomato}), salted and drizzled with oil."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Beat the eggs ({Q egg}) with salt and pepper and stir in the breadcrumbs ({Q breadcrumbs}), garlic and parsley ({Q parsley})."
+    },
+    {
+     "t": "Leave the mixture for 5 min.",
+     "why": "The breadcrumbs swell, making the omelet puffy, like a small frittata."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}), pour in the mixture and level it. {FRY 3}",
+     "fire": "mid",
+     "ok": "The underside is golden and the top almost set."
+    },
+    {
+     "tool": "Plate",
+     "t": "Flip the omelet with the spatula or with a plate. {FRY 2}",
+     "fire": "mid",
+     "ok": "Golden on both sides and set inside.",
+     "warn": "If it tears when you flip it, wait 1 min more for the top to set."
+    },
+    {
+     "t": "Serve with the tomato ({Q tomato}), salted and drizzled with oil."
+    }
    ],
-   "swap": "Add grated parmesan to the mix. Parsley — basil."
+   "swap": "Add grated parmesan to the mixture. Parsley — basil."
   },
   "de": {
    "prep": [
-    ["garlic", "reiben"],
-    ["parsley", "fein hacken"],
-    ["tomato", "in Spalten schneiden"]
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Eier ({Q egg}) mit Salz und Pfeffer verquirlen, Semmelbrösel ({Q breadcrumbs}), Knoblauch und Petersilie ({Q parsley}) unterrühren."},
-    {"t": "5 Minuten stehen lassen.", "why": "Die Brösel quellen auf — das Omelett wird luftig wie eine kleine Frittata."},
-    {"t": "Öl ({Q oil}) erhitzen, die Masse hineingießen und glatt streichen. {FRY 3}", "fire": "mid", "ok": "Unten goldbraun, oben fast gestockt."},
-    {"t": "Mit dem Wender oder mithilfe eines Tellers wenden. {FRY 2}", "fire": "mid"},
-    {"t": "Mit Tomate ({Q tomato}) servieren, gesalzen und mit Öl beträufelt."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Salz und Pfeffer verquirlen und Semmelbrösel ({Q breadcrumbs}), Knoblauch und Petersilie ({Q parsley}) unterrühren."
+    },
+    {
+     "t": "Die Masse 5 Min. quellen lassen.",
+     "why": "Die Brösel quellen auf, das Omelett wird luftig wie eine kleine Frittata."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, die Masse hineingießen und glatt streichen. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Unterseite ist goldbraun, die Oberseite fast gestockt."
+    },
+    {
+     "tool": "Teller",
+     "t": "Das Omelett mit dem Pfannenwender oder mithilfe eines Tellers wenden. {FRY 2}",
+     "fire": "mid",
+     "ok": "Beidseitig goldbraun und innen gestockt.",
+     "warn": "Reißt es beim Wenden, 1 Min. länger warten, bis die Oberseite fest ist."
+    },
+    {
+     "t": "Mit der Tomate ({Q tomato}) servieren, gesalzen und mit Öl beträufelt."
+    }
    ],
    "swap": "Geriebenen Parmesan in die Masse geben. Petersilie — Basilikum."
   }
@@ -211,98 +607,275 @@
  "wb-egg-cloud": {
   "ru": {
    "prep": [
-    ["egg", "аккуратно отдели белки в чистую сухую миску, каждый желток оставь в половинке скорлупы"],
-    ["cheese", "натри мелко"],
-    ["greenonion", "порежь"],
-    ["", "Застели противень пергаментом и разогрей духовку."]
+    [
+     "egg",
+     "аккуратно отдели белки в чистую сухую миску, каждый желток оставь в половинке скорлупы"
+    ],
+    [
+     "cheese",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Застели противень пергаментом и включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Взбей белки с щепоткой соли миксером в крепкую пену.", "ok": "Пена держит острые пики и не выпадает из перевёрнутой миски.", "why": "Капля желтка или жира на миске не даст белкам взбиться."},
-    {"t": "Аккуратно вмешай лопаткой сыр ({Q cheese}), чтобы не осадить пену."},
-    {"t": "Выложи белок горками на пергамент и сделай ложкой ямку в каждой. {BAKE 200 3}", "why": "Белок подпекается первым, иначе желток пересохнет."},
-    {"t": "Положи в каждую ямку желток. {BAKE 200 5}", "ok": "Облака золотистые, желток блестит и ещё жидкий."},
-    {"t": "Подавай на тосте ({Q bread}) с маслом ({Q butter}), посыпь зелёным луком ({Q greenonion}) и перцем."}
+    {
+     "tool": "Миксер",
+     "t": "Взбей белки со щепоткой соли в крепкую пену.",
+     "ok": "Пена держит острые пики и не выпадает из перевёрнутой миски.",
+     "warn": "Капля желтка или жира в миске не даст белкам взбиться — начни с чистой сухой миски."
+    },
+    {
+     "tool": "Лопатка",
+     "t": "Аккуратно вмешай сыр ({Q cheese}) движениями снизу вверх, чтобы не осадить пену."
+    },
+    {
+     "tool": "Противень, ложка",
+     "t": "Выложи белок горками на пергамент, сделай ложкой ямку в каждой горке и запекай. {BAKE 200 3}",
+     "why": "Белок подпекают первым, иначе желток пересохнет."
+    },
+    {
+     "t": "Положи в каждую ямку желток и запекай дальше. {BAKE 200 5}",
+     "ok": "Облака золотистые, желток блестит и ещё жидкий."
+    },
+    {
+     "t": "Подавай на тосте ({Q bread}) с маслом ({Q butter}), посыпь зелёным луком ({Q greenonion}) и перцем."
+    }
    ],
    "swap": "Добавь в белки нарезанную ветчину или травы."
   },
   "en": {
    "prep": [
-    ["egg", "carefully separate the whites into a clean, dry bowl and keep each yolk in a half shell"],
-    ["cheese", "grate finely"],
-    ["greenonion", "chop"],
-    ["", "Line a tray with baking paper and preheat the oven."]
+    [
+     "egg",
+     "carefully separate the whites into a clean, dry bowl and keep each yolk in a half shell"
+    ],
+    [
+     "cheese",
+     "grate finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Line a sheet pan with parchment and preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Whisk the whites with a pinch of salt to stiff peaks.", "ok": "The foam holds sharp peaks and doesn’t slide out of an upturned bowl.", "why": "A drop of yolk or grease in the bowl stops whites from whipping."},
-    {"t": "Gently fold in the cheese ({Q cheese}) with a spatula so the foam doesn’t collapse."},
-    {"t": "Spoon the whites into mounds on the paper and make a hollow in each. {BAKE 200 3}", "why": "The whites go in first, otherwise the yolk dries out."},
-    {"t": "Drop a yolk into each hollow. {BAKE 200 5}", "ok": "The clouds are golden and the yolk glossy and still runny."},
-    {"t": "Serve on buttered ({Q butter}) toast ({Q bread}), sprinkled with green onion ({Q greenonion}) and pepper."}
+    {
+     "tool": "Mixer",
+     "t": "Beat the whites with a pinch of salt to stiff peaks.",
+     "ok": "The foam holds sharp peaks and stays put when you tip the bowl upside down.",
+     "warn": "A speck of yolk or grease stops whites from whipping — start with a clean, dry bowl."
+    },
+    {
+     "tool": "Spatula",
+     "t": "Gently fold in the cheese ({Q cheese}) so the foam doesn't deflate."
+    },
+    {
+     "tool": "Sheet pan, spoon",
+     "t": "Spoon the whites into mounds on the parchment, make a well in each and bake. {BAKE 200 3}",
+     "why": "The whites go in first, or the yolk would overcook."
+    },
+    {
+     "t": "Drop a yolk into each well and bake again. {BAKE 200 5}",
+     "ok": "The clouds are golden and the yolks glossy and still runny."
+    },
+    {
+     "t": "Serve on buttered toast ({Q bread}, {Q butter}), sprinkled with green onion ({Q greenonion}) and pepper."
+    }
    ],
    "swap": "Fold chopped ham or herbs into the whites."
   },
   "de": {
    "prep": [
-    ["egg", "vorsichtig trennen: Eiweiß in eine saubere, trockene Schüssel, jedes Eigelb in einer halben Schale lassen"],
-    ["cheese", "fein reiben"],
-    ["greenonion", "hacken"],
-    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+    [
+     "egg",
+     "vorsichtig trennen, das Eiweiß in eine saubere, trockene Schüssel geben und jedes Eigelb in einer Schalenhälfte lassen"
+    ],
+    [
+     "cheese",
+     "fein reiben"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Ein Backblech mit Backpapier auslegen und den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Eiweiß mit einer Prise Salz steif schlagen.", "ok": "Der Schaum bildet feste Spitzen und rutscht aus der umgedrehten Schüssel nicht heraus.", "why": "Ein Tropfen Eigelb oder Fett in der Schüssel verhindert das Aufschlagen."},
-    {"t": "Den Käse ({Q cheese}) vorsichtig mit dem Teigschaber unterheben, damit der Schaum nicht zusammenfällt."},
-    {"t": "Eischnee als Häufchen auf das Papier setzen und in jedes eine Mulde drücken. {BAKE 200 3}", "why": "Das Eiweiß kommt zuerst hinein, sonst trocknet das Eigelb aus."},
-    {"t": "In jede Mulde ein Eigelb geben. {BAKE 200 5}", "ok": "Die Wolken sind goldbraun, das Eigelb glänzt und ist noch flüssig."},
-    {"t": "Auf Toast ({Q bread}) mit Butter ({Q butter}) servieren, mit Frühlingszwiebel ({Q greenonion}) und Pfeffer bestreuen."}
+    {
+     "tool": "Handrührgerät",
+     "t": "Das Eiweiß mit einer Prise Salz steif schlagen.",
+     "ok": "Der Schnee bildet spitze Zacken und bleibt in der umgedrehten Schüssel.",
+     "warn": "Schon ein Tropfen Eigelb oder Fett verhindert, dass Eiweiß steif wird — mit einer sauberen, trockenen Schüssel beginnen."
+    },
+    {
+     "tool": "Teigschaber",
+     "t": "Den Käse ({Q cheese}) vorsichtig unterheben, damit der Schnee nicht zusammenfällt."
+    },
+    {
+     "tool": "Backblech, Löffel",
+     "t": "Den Eischnee in Häufchen aufs Backpapier setzen, in jedes eine Mulde drücken und backen. {BAKE 200 3}",
+     "why": "Das Eiweiß kommt zuerst in den Ofen, sonst wird das Eigelb zu fest."
+    },
+    {
+     "t": "In jede Mulde ein Eigelb geben und weiterbacken. {BAKE 200 5}",
+     "ok": "Die Wolken sind goldbraun, das Eigelb glänzt und ist noch flüssig."
+    },
+    {
+     "t": "Auf gebuttertem Toast ({Q bread}, {Q butter}) servieren und mit Frühlingszwiebel ({Q greenonion}) und Pfeffer bestreuen."
+    }
    ],
-   "swap": "Gehackten Schinken oder Kräuter unter das Eiweiß heben."
+   "swap": "Gehackten Schinken oder Kräuter unter den Eischnee heben."
   }
  },
  "wb-salmon-burrito": {
   "ru": {
    "prep": [
-    ["egg", "взбей с молоком ({Q milk}), каплей лимонного сока ({Q lemon}) и перцем"],
-    ["smokedsalmon", "нарежь полосками"],
-    ["dill", "порежь"]
+    [
+     "egg",
+     "взбей с молоком ({Q milk}), каплей лимонного сока ({Q lemon}) и перцем"
+    ],
+    [
+     "smokedsalmon",
+     "нарежь полосками"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}), вылей яйца и помешивай лопаткой. {FRY 3}", "fire": "low", "ok": "Яйца мягкие, кремовые, без жидкости.", "why": "Солить не нужно — лосось уже солёный."},
-    {"t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны.", "why": "Тёплая тортилья гнётся и не рвётся."},
-    {"t": "Смажь тортилью творожным сыром ({Q curdcheese})."},
-    {"t": "Выложи полосой омлет, лосось ({Q smokedsalmon}) и укроп ({Q dill}).", "sub": ["Подогни нижний край на начинку.", "Загни бока.", "Плотно сверни."]},
-    {"t": "Разрежь наискосок и подавай."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), влей яйца и помешивай лопаткой. {FRY 3}",
+     "fire": "low",
+     "ok": "Яйца мягкие и кремовые, жидкости не осталось.",
+     "why": "Солить не нужно: лосось уже солёный."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны.",
+     "why": "Тёплая тортилья гнётся и не рвётся."
+    },
+    {
+     "t": "Смажь тортилью творожным сыром ({Q curdcheese})."
+    },
+    {
+     "t": "Выложи полосой яйца, лосось ({Q smokedsalmon}) и укроп ({Q dill}).",
+     "sub": [
+      "Подогни нижний край на начинку.",
+      "Загни боковые края.",
+      "Плотно сверни."
+     ]
+    },
+    {
+     "t": "Разрежь наискосок и подавай."
+    }
    ],
    "swap": "Лосось — ветчиной или авокадо. Добавь листья шпината."
   },
   "en": {
    "prep": [
-    ["egg", "beat with the milk ({Q milk}), a drop of lemon juice ({Q lemon}) and pepper"],
-    ["smokedsalmon", "cut into strips"],
-    ["dill", "chop"]
+    [
+     "egg",
+     "beat with the milk ({Q milk}), a drop of lemon juice ({Q lemon}) and pepper"
+    ],
+    [
+     "smokedsalmon",
+     "cut into strips"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}), pour in the eggs and stir with a spatula. {FRY 3}", "fire": "low", "ok": "The eggs are soft and creamy with no liquid left.", "why": "No salt needed — the salmon is already salty."},
-    {"t": "Warm the tortilla ({Q tortilla}) in a dry pan for 20 seconds each side.", "why": "A warm tortilla bends without tearing."},
-    {"t": "Spread the tortilla with the cream cheese ({Q curdcheese})."},
-    {"t": "Lay the egg, salmon ({Q smokedsalmon}) and dill ({Q dill}) in a line.", "sub": ["Fold the bottom edge over the filling.", "Fold in the sides.", "Roll up tightly."]},
-    {"t": "Cut diagonally and serve."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}), pour in the eggs and stir with the spatula. {FRY 3}",
+     "fire": "low",
+     "ok": "The eggs are soft and creamy with no liquid left.",
+     "why": "No salt needed: the salmon is salty already."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortilla ({Q tortilla}) in a dry skillet for 20 seconds per side.",
+     "why": "A warm tortilla bends without tearing."
+    },
+    {
+     "t": "Spread the tortilla with the cream cheese ({Q curdcheese})."
+    },
+    {
+     "t": "Lay the eggs, salmon ({Q smokedsalmon}) and dill ({Q dill}) in a strip.",
+     "sub": [
+      "Fold the bottom edge over the filling.",
+      "Fold in the sides.",
+      "Roll up tightly."
+     ]
+    },
+    {
+     "t": "Cut diagonally and serve."
+    }
    ],
    "swap": "Salmon — ham or avocado. Add spinach leaves."
   },
   "de": {
    "prep": [
-    ["egg", "mit Milch ({Q milk}), einem Tropfen Zitronensaft ({Q lemon}) und Pfeffer verquirlen"],
-    ["smokedsalmon", "in Streifen schneiden"],
-    ["dill", "hacken"]
+    [
+     "egg",
+     "mit der Milch ({Q milk}), einem Spritzer Zitronensaft ({Q lemon}) und Pfeffer verquirlen"
+    ],
+    [
+     "smokedsalmon",
+     "in Streifen schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Öl ({Q oil}) erhitzen, die Eier hineingießen und mit dem Wender rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind weich und cremig, ohne Flüssigkeit.", "why": "Kein Salz nötig — der Lachs ist schon salzig."},
-    {"t": "Die Tortilla ({Q tortilla}) in einer trockenen Pfanne je Seite 20 Sekunden erwärmen.", "why": "Eine warme Tortilla lässt sich biegen, ohne zu reißen."},
-    {"t": "Die Tortilla mit Frischkäse ({Q curdcheese}) bestreichen."},
-    {"t": "Ei, Lachs ({Q smokedsalmon}) und Dill ({Q dill}) als Streifen darauflegen.", "sub": ["Den unteren Rand über die Füllung schlagen.", "Die Seiten einschlagen.", "Fest aufrollen."]},
-    {"t": "Schräg halbieren und servieren."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, die Eier angießen und mit dem Pfannenwender rühren. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Eier sind weich und cremig, ohne Flüssigkeit.",
+     "why": "Salz ist nicht nötig: Der Lachs ist schon salzig."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortilla ({Q tortilla}) in einer trockenen Pfanne pro Seite 20 Sekunden erwärmen.",
+     "why": "Eine warme Tortilla lässt sich biegen, ohne zu reißen."
+    },
+    {
+     "t": "Die Tortilla mit dem Frischkäse ({Q curdcheese}) bestreichen."
+    },
+    {
+     "t": "Eier, Lachs ({Q smokedsalmon}) und Dill ({Q dill}) als Streifen darauflegen.",
+     "sub": [
+      "Den unteren Rand über die Füllung klappen.",
+      "Die Seiten einschlagen.",
+      "Fest aufrollen."
+     ]
+    },
+    {
+     "t": "Schräg halbieren und servieren."
+    }
    ],
-   "swap": "Lachs — Schinken oder Avocado. Spinatblätter dazu."
+   "swap": "Lachs — Schinken oder Avocado. Spinatblätter dazugeben."
   }
  }
 }

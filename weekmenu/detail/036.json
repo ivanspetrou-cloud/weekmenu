@@ -2,175 +2,475 @@
  "wb-machacado": {
   "ru": {
    "prep": [
-    ["beef", "возьми отварную говядину (удобно оставить от супа) и разбери вилками на тонкие волокна"],
-    ["onion", "нарежь мелко"],
-    ["chili", "удали семена и порежь"],
-    ["tomato", "нарежь кубиками"],
-    ["egg", "взбей с солью и перцем"]
+    [
+     "beef",
+     "возьми отварную говядину (её удобно оставить от супа) и разбери вилками на тонкие волокна"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "chili",
+     "удали семена и мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "egg",
+     "взбей с солью и перцем"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}), обжарь лук ({Q onion}) и чили ({Q chili}) 2 минуты."},
-    {"t": "Добавь говядину ({Q beef}) и помидор ({Q tomato}). {FRY 5}", "fire": "midhigh", "ok": "Волокна говядины подрумянились по краям, жидкость выпарилась.", "why": "Хрустящие волокна — главное в мачакадо: так готовят сушёное мясо на севере Мексики."},
-    {"t": "Убавь огонь, влей яйца ({Q egg}) и помешивай. {FRY 3}", "fire": "low", "ok": "Яйца схватились, но остались мягкими."},
-    {"t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде и подавай с начинкой и кинзой ({Q cilantro})."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с чили ({Q chili}). {FRY 2}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным."
+    },
+    {
+     "t": "Добавь говядину ({Q beef}) и помидор ({Q tomato}). {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Волокна говядины зарумянились по краям, жидкость выпарилась.",
+     "why": "Хрустящие волокна — главное в мачакадо: так на севере Мексики готовят вяленое мясо."
+    },
+    {
+     "t": "Убавь огонь, влей яйца ({Q egg}) и помешивай. {FRY 3}",
+     "fire": "low",
+     "ok": "Яйца схватились, но остались мягкими."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде и подавай с начинкой и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Говядина — курицей из бульона. Чили — сладким перцем для детей."
+   "swap": "Говядину — курицей из бульона. Чили — болгарским перцем, если готовишь для детей."
   },
   "en": {
    "prep": [
-    ["beef", "use boiled beef (handy to save from soup) and pull it into thin shreds with two forks"],
-    ["onion", "chop finely"],
-    ["chili", "deseed and chop"],
-    ["tomato", "dice"],
-    ["egg", "beat with salt and pepper"]
+    [
+     "beef",
+     "use cooked beef (handy leftovers from soup) and shred it with forks into thin strands"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "egg",
+     "beat with salt and pepper"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) and fry the onion ({Q onion}) and chilli ({Q chili}) for 2 minutes."},
-    {"t": "Add the beef ({Q beef}) and tomato ({Q tomato}). {FRY 5}", "fire": "midhigh", "ok": "The beef shreds are browned at the edges and the liquid has evaporated.", "why": "Crispy shreds are the point of machacado — it’s made from dried beef in northern Mexico."},
-    {"t": "Turn down the heat, pour in the eggs ({Q egg}) and stir. {FRY 3}", "fire": "low", "ok": "The eggs have set but are still soft."},
-    {"t": "Warm the tortillas ({Q tortilla}) in a dry pan and serve with the filling and cilantro ({Q cilantro})."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) and chili ({Q chili}). {FRY 2}",
+     "fire": "mid",
+     "ok": "The onion is translucent."
+    },
+    {
+     "t": "Add the beef ({Q beef}) and tomato ({Q tomato}). {FRY 5}",
+     "fire": "midhigh",
+     "ok": "The beef strands are browned at the edges and the liquid has cooked off.",
+     "why": "Crispy strands are the heart of machacado — in northern Mexico it's made with dried beef."
+    },
+    {
+     "t": "Lower the heat, pour in the eggs ({Q egg}) and stir. {FRY 3}",
+     "fire": "low",
+     "ok": "The eggs are set but still soft."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortillas ({Q tortilla}) in a dry skillet and serve with the filling and cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Beef — chicken from stock. Chilli — sweet pepper for kids."
+   "swap": "Beef — chicken from stock. Chili — bell pepper if you're cooking for kids."
   },
   "de": {
    "prep": [
-    ["beef", "gekochtes Rindfleisch nehmen (praktisch aus der Suppe) und mit zwei Gabeln in dünne Fasern zupfen"],
-    ["onion", "fein hacken"],
-    ["chili", "entkernen und hacken"],
-    ["tomato", "würfeln"],
-    ["egg", "mit Salz und Pfeffer verquirlen"]
+    [
+     "beef",
+     "gekochtes Rindfleisch (praktisch als Rest von der Suppe) mit zwei Gabeln in dünne Fasern zupfen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "egg",
+     "mit Salz und Pfeffer verquirlen"
+    ]
    ],
    "steps": [
-    {"t": "Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) mit Chili ({Q chili}) 2 Minuten braten."},
-    {"t": "Rindfleisch ({Q beef}) und Tomate ({Q tomato}) dazugeben. {FRY 5}", "fire": "midhigh", "ok": "Die Fleischfasern sind an den Rändern gebräunt, die Flüssigkeit verdampft.", "why": "Knusprige Fasern sind das Wichtigste — im Norden Mexikos nimmt man dafür Trockenfleisch."},
-    {"t": "Hitze reduzieren, die Eier ({Q egg}) hineingießen und rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind gestockt, aber noch weich."},
-    {"t": "Tortillas ({Q tortilla}) in einer trockenen Pfanne erwärmen und mit der Füllung und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Chili ({Q chili}) andünsten. {FRY 2}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig."
+    },
+    {
+     "t": "Rindfleisch ({Q beef}) und Tomate ({Q tomato}) zugeben. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Die Fleischfasern sind an den Rändern gebräunt, die Flüssigkeit ist verdampft.",
+     "why": "Knusprige Fasern sind das Wichtigste an Machacado — im Norden Mexikos nimmt man dafür Trockenfleisch."
+    },
+    {
+     "t": "Die Hitze reduzieren, die Eier ({Q egg}) angießen und rühren. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Eier sind gestockt, aber noch weich."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortillas ({Q tortilla}) in einer trockenen Pfanne erwärmen und mit der Füllung und Koriander ({Q cilantro}) servieren."
+    }
    ],
-   "swap": "Rind — Hähnchen aus der Brühe. Chili — Paprika für Kinder."
+   "swap": "Rindfleisch — Hähnchen aus der Brühe. Chili — Paprika, wenn Kinder mitessen."
   }
  },
  "wb-cachapa": {
   "ru": {
    "prep": [
-    ["corn", "слей жидкость"],
-    ["butter", "растопи"],
-    ["cheese", "нарежь толстыми ломтиками; лучше всего мягкий солоноватый сыр"]
+    [
+     "corn",
+     "слей жидкость"
+    ],
+    [
+     "butter",
+     "растопи"
+    ],
+    [
+     "cheese",
+     "нарежь толстыми ломтиками; лучше всего подойдёт мягкий солоноватый сыр"
+    ]
    ],
    "steps": [
-    {"t": "Пробей кукурузу ({Q corn}) с яйцом ({Q egg}), сахаром ({Q sugar}) и щепоткой соли. {BLEND}", "ok": "Получилась густая кашица с мелкими кусочками зёрен."},
-    {"t": "Вмешай муку ({Q flour}) и растопленное масло ({Q butter}).", "ok": "Тесто густое, медленно стекает с ложки, как на оладьи.", "why": "Если тесто жидкое — добавь ложку муки, иначе лепёшки порвутся при перевороте."},
-    {"t": "Выкладывай тесто на сухую или чуть смазанную сковороду лепёшками толщиной 1 см. {FRY 8}", "fire": "low", "sub": ["Жарь 4–5 минут, пока края не станут сухими.", "Переверни широкой лопаткой и жарь ещё 3–4 минуты."], "ok": "Обе стороны золотисто-коричневые."},
-    {"t": "Положи на горячую лепёшку сыр ({Q cheese}) и сложи пополам.", "ok": "Сыр плавится от тепла лепёшки."}
+    {
+     "tool": "Блендер",
+     "t": "Пробей кукурузу ({Q corn}) с яйцом ({Q egg}), сахаром ({Q sugar}) и щепоткой соли. {BLEND}",
+     "ok": "Получилась густая кашица с мелкими кусочками зёрен."
+    },
+    {
+     "tool": "Миска, ложка",
+     "t": "Вмешай муку ({Q flour}) и растопленное масло ({Q butter}).",
+     "ok": "Тесто густое и медленно стекает с ложки, как на оладьи.",
+     "warn": "Если тесто жидкое — добавь 1 ст. л. муки, иначе лепёшки порвутся при переворачивании."
+    },
+    {
+     "tool": "Сковорода, широкая лопатка",
+     "t": "Выкладывай тесто на сухую или слегка смазанную сковороду лепёшками толщиной 1 см. {FRY 8}",
+     "fire": "low",
+     "sub": [
+      "Жарь 4–5 мин, пока края не станут сухими.",
+      "Переверни широкой лопаткой и жарь ещё 3–4 мин."
+     ],
+     "ok": "Обе стороны золотисто-коричневые.",
+     "warn": "Если лепёшка прилипает — сковорода недостаточно разогрета или тесто слишком жидкое."
+    },
+    {
+     "t": "Положи на горячую лепёшку сыр ({Q cheese}) и сложи её пополам.",
+     "ok": "Сыр плавится от тепла лепёшки."
+    }
    ],
-   "fix": "Лепёшка прилипает — сковорода недостаточно разогрета или тесто слишком жидкое.",
    "swap": "Добавь к сыру ветчину. Сахар можно уменьшить вдвое."
   },
   "en": {
    "prep": [
-    ["corn", "drain"],
-    ["butter", "melt"],
-    ["cheese", "cut into thick slices; a soft, slightly salty cheese is best"]
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "butter",
+     "melt"
+    ],
+    [
+     "cheese",
+     "cut into thick slices; a soft, slightly salty cheese is best"
+    ]
    ],
    "steps": [
-    {"t": "Blend the corn ({Q corn}) with the egg ({Q egg}), sugar ({Q sugar}) and a pinch of salt. {BLEND}", "ok": "You have a thick mash with small bits of kernel."},
-    {"t": "Stir in the flour ({Q flour}) and melted butter ({Q butter}).", "ok": "The batter is thick and drops slowly from a spoon, like pancake batter.", "why": "If it’s runny, add a spoon of flour or the cakes will tear when flipped."},
-    {"t": "Spoon the batter into a dry or lightly greased pan in 1 cm thick rounds. {FRY 8}", "fire": "low", "sub": ["Cook for 4–5 minutes until the edges look dry.", "Flip with a wide spatula and cook for 3–4 minutes more."], "ok": "Both sides are golden brown."},
-    {"t": "Lay the cheese ({Q cheese}) on the hot cake and fold it in half.", "ok": "The cheese melts from the heat of the cake."}
+    {
+     "tool": "Blender",
+     "t": "Blend the corn ({Q corn}) with the egg ({Q egg}), sugar ({Q sugar}) and a pinch of salt. {BLEND}",
+     "ok": "You have a thick purée with small bits of kernel."
+    },
+    {
+     "tool": "Bowl, spoon",
+     "t": "Stir in the flour ({Q flour}) and melted butter ({Q butter}).",
+     "ok": "The batter is thick and slowly drops off the spoon, like pancake batter.",
+     "warn": "If the batter is runny, add 1 tbsp flour, or the cachapas will tear when flipped."
+    },
+    {
+     "tool": "Skillet, wide spatula",
+     "t": "Spoon the batter into a dry or lightly greased skillet in 1 cm thick rounds. {FRY 8}",
+     "fire": "low",
+     "sub": [
+      "Cook for 4–5 min, until the edges look dry.",
+      "Flip with a wide spatula and cook 3–4 min more."
+     ],
+     "ok": "Both sides are golden brown.",
+     "warn": "If it sticks, the pan isn't hot enough or the batter is too thin."
+    },
+    {
+     "t": "Lay the cheese ({Q cheese}) on the hot cachapa and fold it in half.",
+     "ok": "The cheese melts from the heat of the cachapa."
+    }
    ],
-   "fix": "Cake sticks — the pan isn’t hot enough or the batter is too runny.",
-   "swap": "Add ham to the cheese. You can halve the sugar."
+   "swap": "Add ham with the cheese. You can halve the sugar."
   },
   "de": {
    "prep": [
-    ["corn", "abtropfen lassen"],
-    ["butter", "zerlassen"],
-    ["cheese", "in dicke Scheiben schneiden; am besten ein weicher, leicht salziger Käse"]
+    [
+     "corn",
+     "abtropfen lassen"
+    ],
+    [
+     "butter",
+     "schmelzen"
+    ],
+    [
+     "cheese",
+     "in dicke Scheiben schneiden; am besten ein weicher, leicht salziger Käse"
+    ]
    ],
    "steps": [
-    {"t": "Mais ({Q corn}) mit Ei ({Q egg}), Zucker ({Q sugar}) und einer Prise Salz pürieren. {BLEND}", "ok": "Es ist ein dicker Brei mit kleinen Maisstückchen."},
-    {"t": "Mehl ({Q flour}) und zerlassene Butter ({Q butter}) unterrühren.", "ok": "Der Teig ist dick und fällt langsam vom Löffel, wie Pfannkuchenteig.", "why": "Ist er zu flüssig, einen Löffel Mehl dazugeben, sonst reißen die Fladen beim Wenden."},
-    {"t": "Den Teig in 1 cm dicken Fladen in eine trockene oder leicht gefettete Pfanne geben. {FRY 8}", "fire": "low", "sub": ["4–5 Minuten braten, bis die Ränder trocken aussehen.", "Mit einem breiten Wender wenden und weitere 3–4 Minuten braten."], "ok": "Beide Seiten sind goldbraun."},
-    {"t": "Käse ({Q cheese}) auf den heißen Fladen legen und zusammenklappen.", "ok": "Der Käse schmilzt durch die Wärme des Fladens."}
+    {
+     "tool": "Mixer",
+     "t": "Mais ({Q corn}) mit Ei ({Q egg}), Zucker ({Q sugar}) und einer Prise Salz pürieren. {BLEND}",
+     "ok": "Es entsteht ein dicker Brei mit kleinen Maisstückchen."
+    },
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Mehl ({Q flour}) und geschmolzene Butter ({Q butter}) unterrühren.",
+     "ok": "Der Teig ist dick und fließt langsam vom Löffel, wie Pfannkuchenteig.",
+     "warn": "Ist der Teig zu flüssig, 1 EL Mehl zugeben, sonst reißen die Fladen beim Wenden."
+    },
+    {
+     "tool": "Pfanne, breiter Pfannenwender",
+     "t": "Den Teig in einer trockenen oder leicht gefetteten Pfanne zu 1 cm dicken Fladen ausstreichen. {FRY 8}",
+     "fire": "low",
+     "sub": [
+      "4–5 Min. braten, bis die Ränder trocken aussehen.",
+      "Mit einem breiten Pfannenwender wenden und weitere 3–4 Min. braten."
+     ],
+     "ok": "Beide Seiten sind goldbraun.",
+     "warn": "Klebt der Fladen, ist die Pfanne nicht heiß genug oder der Teig zu flüssig."
+    },
+    {
+     "t": "Den Käse ({Q cheese}) auf den heißen Fladen legen und ihn zusammenklappen.",
+     "ok": "Der Käse schmilzt durch die Hitze des Fladens."
+    }
    ],
-   "fix": "Der Fladen klebt — die Pfanne ist nicht heiß genug oder der Teig zu flüssig.",
    "swap": "Schinken zum Käse geben. Den Zucker kann man halbieren."
   }
  },
  "wb-green-eggs": {
   "ru": {
    "prep": [
-    ["spinach", "промой и обсуши"],
-    ["parmesan", "натри"],
-    ["turkeyham", "нарежь полосками"]
+    [
+     "spinach",
+     "промой и обсуши"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "turkeyham",
+     "нарежь полосками"
+    ]
    ],
    "steps": [
-    {"t": "Пробей яйца ({Q egg}) со шпинатом ({Q spinach}), базиликом ({Q basil}), пармезаном ({Q parmesan}) и щепоткой соли. {BLEND}", "ok": "Смесь однородная, ярко-зелёная, без кусочков листьев."},
-    {"t": "Разогрей масло ({Q oil}) и обжарь ветчину ({Q turkeyham}). {FRY 2}", "fire": "mid"},
-    {"t": "Убавь огонь, влей зелёную смесь и медленно помешивай. {FRY 3}", "fire": "low", "ok": "Яйца схватились мягкими хлопьями.", "why": "На сильном огне зелень темнеет, и цвет становится болотным."},
-    {"t": "Поперчи и подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Блендер",
+     "t": "Пробей яйца ({Q egg}) со шпинатом ({Q spinach}), базиликом ({Q basil}), пармезаном ({Q parmesan}) и щепоткой соли. {BLEND}",
+     "ok": "Смесь однородная, ярко-зелёная, без кусочков листьев."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь ветчину ({Q turkeyham}). {FRY 2}",
+     "fire": "mid",
+     "ok": "Ветчина слегка зарумянилась по краям."
+    },
+    {
+     "t": "Убавь огонь, влей зелёную смесь и медленно помешивай. {FRY 3}",
+     "fire": "low",
+     "ok": "Яйца схватились мягкими хлопьями и остались ярко-зелёными.",
+     "warn": "На сильном огне зелень темнеет, и цвет становится болотным."
+    },
+    {
+     "t": "Поперчи и подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Шпинат — мангольдом или зелёным горошком. Ветчина — беконом."
+   "swap": "Шпинат — мангольдом или зелёным горошком. Ветчину — беконом."
   },
   "en": {
    "prep": [
-    ["spinach", "rinse and dry"],
-    ["parmesan", "grate"],
-    ["turkeyham", "cut into strips"]
+    [
+     "spinach",
+     "wash and dry"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "turkeyham",
+     "cut into strips"
+    ]
    ],
    "steps": [
-    {"t": "Blend the eggs ({Q egg}) with the spinach ({Q spinach}), basil ({Q basil}), parmesan ({Q parmesan}) and a pinch of salt. {BLEND}", "ok": "The mix is smooth and bright green with no bits of leaf."},
-    {"t": "Heat the oil ({Q oil}) and fry the ham ({Q turkeyham}). {FRY 2}", "fire": "mid"},
-    {"t": "Turn down the heat, pour in the green mixture and stir slowly. {FRY 3}", "fire": "low", "ok": "The eggs have set in soft curds.", "why": "Over high heat the greens darken and the colour turns murky."},
-    {"t": "Season with pepper and serve with the bread ({Q bread})."}
+    {
+     "tool": "Blender",
+     "t": "Blend the eggs ({Q egg}) with the spinach ({Q spinach}), basil ({Q basil}), parmesan ({Q parmesan}) and a pinch of salt. {BLEND}",
+     "ok": "The mixture is smooth and bright green, with no bits of leaf."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and fry the ham ({Q turkeyham}). {FRY 2}",
+     "fire": "mid",
+     "ok": "The ham is lightly browned at the edges."
+    },
+    {
+     "t": "Lower the heat, pour in the green mixture and stir slowly. {FRY 3}",
+     "fire": "low",
+     "ok": "The eggs have set into soft curds and are still bright green.",
+     "warn": "Over high heat the greens darken and the color turns murky."
+    },
+    {
+     "t": "Season with pepper and serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Spinach — chard or green peas. Ham — bacon."
   },
   "de": {
    "prep": [
-    ["spinach", "waschen und trocknen"],
-    ["parmesan", "reiben"],
-    ["turkeyham", "in Streifen schneiden"]
+    [
+     "spinach",
+     "waschen und trocken schleudern"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "turkeyham",
+     "in Streifen schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Eier ({Q egg}) mit Spinat ({Q spinach}), Basilikum ({Q basil}), Parmesan ({Q parmesan}) und einer Prise Salz pürieren. {BLEND}", "ok": "Die Masse ist glatt und leuchtend grün, ohne Blattstücke."},
-    {"t": "Öl ({Q oil}) erhitzen und den Schinken ({Q turkeyham}) braten. {FRY 2}", "fire": "mid"},
-    {"t": "Hitze reduzieren, die grüne Masse hineingießen und langsam rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind in weichen Flocken gestockt.", "why": "Bei starker Hitze wird das Grün dunkel und die Farbe trüb."},
-    {"t": "Pfeffern und mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Mixer",
+     "t": "Die Eier ({Q egg}) mit Spinat ({Q spinach}), Basilikum ({Q basil}), Parmesan ({Q parmesan}) und einer Prise Salz pürieren. {BLEND}",
+     "ok": "Die Masse ist glatt und leuchtend grün, ohne Blattstückchen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Schinken ({Q turkeyham}) anbraten. {FRY 2}",
+     "fire": "mid",
+     "ok": "Der Schinken ist an den Rändern leicht gebräunt."
+    },
+    {
+     "t": "Die Hitze reduzieren, die grüne Masse angießen und langsam rühren. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Eier sind zu weichen Flocken gestockt und noch leuchtend grün.",
+     "warn": "Bei starker Hitze dunkelt das Grün nach und die Farbe wird trüb."
+    },
+    {
+     "t": "Pfeffern und mit dem Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Spinat — Mangold oder Erbsen. Schinken — Speck."
+   "swap": "Spinat — Mangold oder grüne Erbsen. Schinken — Bacon."
   }
  },
  "wb-ants-on-log": {
   "ru": {
    "prep": [
-    ["celery", "вымой, срежь жёсткие концы; если стебли волокнистые, сними волокна овощечисткой"]
+    [
+     "celery",
+     "вымой и срежь жёсткие концы; если стебли волокнистые, сними волокна овощечисткой"
+    ]
    ],
    "steps": [
-    {"t": "Нарежь сельдерей ({Q celery}) кусками по 8–10 см и обсуши.", "why": "На мокром стебле паста не держится."},
-    {"t": "Заполни желобок каждого кусочка арахисовой пастой ({Q peanutbutter}) с помощью чайной ложки или ножа."},
-    {"t": "Выложи сверху изюм ({Q raisins}) дорожкой — это «муравьи на бревне».", "par": "Отличная задача для детей — пусть собирают сами."}
+    {
+     "tool": "Доска, нож, полотенце",
+     "t": "Нарежь сельдерей ({Q celery}) кусками по 8–10 см и обсуши.",
+     "why": "На мокром стебле паста не держится."
+    },
+    {
+     "tool": "Чайная ложка",
+     "t": "Заполни желобок каждого куска арахисовой пастой ({Q peanutbutter})."
+    },
+    {
+     "t": "Выложи сверху изюм ({Q raisins}) дорожкой — это и есть «муравьи на бревне».",
+     "par": "Отличное занятие для детей: пусть собирают сами."
+    }
    ],
-   "swap": "Арахисовая паста — творожным сыром или хумусом. Изюм — клюквой."
+   "swap": "Арахисовую пасту — творожным сыром или хумусом. Изюм — клюквой."
   },
   "en": {
    "prep": [
-    ["celery", "wash and trim the tough ends; if the stalks are stringy, peel the strings off with a peeler"]
+    [
+     "celery",
+     "wash and trim the tough ends; if the stalks are stringy, peel off the strings with a vegetable peeler"
+    ]
    ],
    "steps": [
-    {"t": "Cut the celery ({Q celery}) into 8–10 cm pieces and pat dry.", "why": "The spread won’t stick to wet celery."},
-    {"t": "Fill the groove of each piece with the peanut butter ({Q peanutbutter}) using a teaspoon or knife."},
-    {"t": "Line the raisins ({Q raisins}) along the top — the “ants on a log”.", "par": "A great job for kids — let them build their own."}
+    {
+     "tool": "Cutting board, knife, towel",
+     "t": "Cut the celery ({Q celery}) into 8–10 cm pieces and pat dry.",
+     "why": "The peanut butter won't stick to wet celery."
+    },
+    {
+     "tool": "Teaspoon",
+     "t": "Fill the groove of each piece with the peanut butter ({Q peanutbutter})."
+    },
+    {
+     "t": "Dot the raisins ({Q raisins}) along the top — those are the ants on the log.",
+     "par": "A great job for kids: let them make their own."
+    }
    ],
-   "swap": "Peanut butter — cream cheese or hummus. Raisins — cranberries."
+   "swap": "Peanut butter — cream cheese or hummus. Raisins — dried cranberries."
   },
   "de": {
    "prep": [
-    ["celery", "waschen und die harten Enden abschneiden; faserige Stangen mit dem Sparschäler entfädeln"]
+    [
+     "celery",
+     "waschen und die harten Enden abschneiden; sind die Stangen faserig, die Fäden mit dem Sparschäler abziehen"
+    ]
    ],
    "steps": [
-    {"t": "Den Sellerie ({Q celery}) in 8–10 cm lange Stücke schneiden und trocken tupfen.", "why": "Auf nassem Sellerie hält der Aufstrich nicht."},
-    {"t": "Die Rinne jedes Stücks mit einem Teelöffel oder Messer mit Erdnussbutter ({Q peanutbutter}) füllen."},
-    {"t": "Die Rosinen ({Q raisins}) als Reihe darauflegen — die „Ameisen auf dem Baumstamm“.", "par": "Eine tolle Aufgabe für Kinder — sie bauen selbst."}
+    {
+     "tool": "Brett, Messer, Küchentuch",
+     "t": "Den Sellerie ({Q celery}) in 8–10 cm lange Stücke schneiden und trocken tupfen.",
+     "why": "Auf nassem Sellerie hält die Erdnussbutter nicht."
+    },
+    {
+     "tool": "Teelöffel",
+     "t": "Die Rinne jedes Stücks mit Erdnussbutter ({Q peanutbutter}) füllen."
+    },
+    {
+     "t": "Die Rosinen ({Q raisins}) in einer Reihe daraufsetzen — das sind die „Ameisen auf dem Baumstamm“.",
+     "par": "Ideal für Kinder: Sie können sie selbst belegen."
+    }
    ],
    "swap": "Erdnussbutter — Frischkäse oder Hummus. Rosinen — Cranberrys."
   }
@@ -178,40 +478,124 @@
  "wb-popcorn-herbs": {
   "ru": {
    "prep": [
-    ["rosemary", "оборви листья и очень мелко поруби"],
-    ["", "Нужна кастрюля с толстым дном и плотной крышкой."]
+    [
+     "rosemary",
+     "оборви листья и очень мелко наруби"
+    ],
+    [
+     "",
+     "Нужна кастрюля с толстым дном и плотной крышкой."
+    ]
    ],
    "steps": [
-    {"t": "Растопи половину масла ({Q butter 1/2}) в кастрюле, положи 3 зерна и жди, пока они лопнут.", "fire": "midhigh", "why": "Так понятно, что масло достаточно горячее."},
-    {"t": "Всыпь остальные зёрна ({Q popcorn}) в один слой и накрой крышкой. {FRY 4}", "fire": "midhigh", "sub": ["Встряхивай кастрюлю каждые 20–30 секунд.", "Сними с огня, когда между хлопками пройдёт 2–3 секунды."], "ok": "Хлопки почти прекратились.", "why": "Если ждать последних зёрен, попкорн подгорит."},
-    {"t": "В маленькой кастрюльке растопи оставшееся масло с розмарином ({Q rosemary}).", "fire": "low"},
-    {"t": "Полей попкорн, посыпь паприкой ({Q paprika}) и солью и перемешай, встряхивая в закрытой миске."}
+    {
+     "tool": "Кастрюля с толстым дном и крышкой",
+     "t": "Растопи половину масла ({Q butter 0.5}), положи 3 зерна и подожди, пока они лопнут.",
+     "fire": "midhigh",
+     "why": "Так ты поймёшь, что масло достаточно разогрелось."
+    },
+    {
+     "t": "Всыпь остальные зёрна ({Q popcorn}) в один слой и накрой крышкой. {FRY 4}",
+     "fire": "midhigh",
+     "sub": [
+      "Встряхивай кастрюлю каждые 20–30 секунд.",
+      "Сними с огня, когда между хлопками будет проходить 2–3 секунды."
+     ],
+     "ok": "Хлопки почти прекратились.",
+     "warn": "Не жди, пока лопнут последние зёрна, — попкорн подгорит."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "Растопи оставшееся масло ({Q butter 0.5}) с розмарином ({Q rosemary}).",
+     "fire": "low",
+     "ok": "Розмарин дал аромат."
+    },
+    {
+     "tool": "Большая миска с крышкой",
+     "t": "Переложи попкорн в миску, полей ароматным маслом, посыпь паприкой ({Q paprika}) и солью, накрой и встряхни."
+    }
    ],
-   "swap": "Розмарин — тёртым пармезаном. Паприка — карри."
+   "swap": "Розмарин — тёртым пармезаном. Паприку — карри."
   },
   "en": {
    "prep": [
-    ["rosemary", "strip the leaves and chop very finely"],
-    ["", "You need a heavy pan with a tight lid."]
+    [
+     "rosemary",
+     "strip the leaves and chop very finely"
+    ],
+    [
+     "",
+     "You need a heavy-bottomed pot with a tight-fitting lid."
+    ]
    ],
    "steps": [
-    {"t": "Melt half the butter ({Q butter 1/2}) in the pan, add 3 kernels and wait for them to pop.", "fire": "midhigh", "why": "That tells you the fat is hot enough."},
-    {"t": "Add the rest of the kernels ({Q popcorn}) in a single layer and cover. {FRY 4}", "fire": "midhigh", "sub": ["Shake the pan every 20–30 seconds.", "Take off the heat when there are 2–3 seconds between pops."], "ok": "The popping has almost stopped.", "why": "Wait for the last kernels and the popcorn burns."},
-    {"t": "Melt the remaining butter with the rosemary ({Q rosemary}) in a small pan.", "fire": "low"},
-    {"t": "Pour over the popcorn, sprinkle with paprika ({Q paprika}) and salt and shake together in a covered bowl."}
+    {
+     "tool": "Heavy-bottomed pot with a lid",
+     "t": "Melt half the butter ({Q butter 0.5}), add 3 kernels and wait for them to pop.",
+     "fire": "midhigh",
+     "why": "That tells you the fat is hot enough."
+    },
+    {
+     "t": "Add the rest of the kernels ({Q popcorn}) in a single layer and cover. {FRY 4}",
+     "fire": "midhigh",
+     "sub": [
+      "Shake the pot every 20–30 seconds.",
+      "Take off the heat when there are 2–3 seconds between pops."
+     ],
+     "ok": "The popping has almost stopped.",
+     "warn": "Don't wait for the last kernels to pop, or the popcorn will burn."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Melt the remaining butter ({Q butter 0.5}) with the rosemary ({Q rosemary}).",
+     "fire": "low",
+     "ok": "The rosemary is fragrant."
+    },
+    {
+     "tool": "Large bowl with a lid",
+     "t": "Tip the popcorn into the bowl, drizzle with the herb butter, sprinkle with the paprika ({Q paprika}) and salt, cover and shake."
+    }
    ],
    "swap": "Rosemary — grated parmesan. Paprika — curry powder."
   },
   "de": {
    "prep": [
-    ["rosemary", "Nadeln abzupfen und sehr fein hacken"],
-    ["", "Du brauchst einen Topf mit dickem Boden und dicht schließendem Deckel."]
+    [
+     "rosemary",
+     "die Nadeln abstreifen und sehr fein hacken"
+    ],
+    [
+     "",
+     "Es braucht einen Topf mit dickem Boden und gut schließendem Deckel."
+    ]
    ],
    "steps": [
-    {"t": "Die Hälfte der Butter ({Q butter 1/2}) im Topf zerlassen, 3 Körner hineingeben und warten, bis sie aufplatzen.", "fire": "midhigh", "why": "So weißt du, dass das Fett heiß genug ist."},
-    {"t": "Die restlichen Körner ({Q popcorn}) in einer Lage hineingeben und zudecken. {FRY 4}", "fire": "midhigh", "sub": ["Den Topf alle 20–30 Sekunden schütteln.", "Vom Herd nehmen, wenn zwischen dem Ploppen 2–3 Sekunden liegen."], "ok": "Das Ploppen hat fast aufgehört.", "why": "Wartet man auf die letzten Körner, brennt das Popcorn an."},
-    {"t": "Restliche Butter mit dem Rosmarin ({Q rosemary}) in einem kleinen Topf zerlassen.", "fire": "low"},
-    {"t": "Über das Popcorn gießen, mit Paprikapulver ({Q paprika}) und Salz bestreuen und in einer abgedeckten Schüssel durchschütteln."}
+    {
+     "tool": "Topf mit dickem Boden und Deckel",
+     "t": "Die Hälfte der Butter ({Q butter 0.5}) schmelzen, 3 Maiskörner hineingeben und warten, bis sie aufplatzen.",
+     "fire": "midhigh",
+     "why": "Daran erkennt man, dass das Fett heiß genug ist."
+    },
+    {
+     "t": "Die restlichen Körner ({Q popcorn}) in einer Schicht hineingeben und zudecken. {FRY 4}",
+     "fire": "midhigh",
+     "sub": [
+      "Den Topf alle 20–30 Sekunden rütteln.",
+      "Vom Herd nehmen, wenn zwischen dem Ploppen 2–3 Sekunden vergehen."
+     ],
+     "ok": "Das Ploppen hat fast aufgehört.",
+     "warn": "Nicht auf die letzten Körner warten, sonst brennt das Popcorn an."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Die restliche Butter ({Q butter 0.5}) mit dem Rosmarin ({Q rosemary}) schmelzen.",
+     "fire": "low",
+     "ok": "Der Rosmarin duftet."
+    },
+    {
+     "tool": "Große Schüssel mit Deckel",
+     "t": "Das Popcorn in die Schüssel geben, mit der Kräuterbutter beträufeln, mit Paprika ({Q paprika}) und Salz bestreuen, zudecken und schütteln."
+    }
    ],
    "swap": "Rosmarin — geriebener Parmesan. Paprika — Currypulver."
   }
@@ -219,49 +603,145 @@
  "wb-baba-ganoush": {
   "ru": {
    "prep": [
-    ["eggplant", "вымой и наколи вилкой в нескольких местах"],
-    ["garlic", "натри"],
-    ["parsley", "порежь"],
-    ["", "Застели противень фольгой и разогрей духовку."]
+    [
+     "eggplant",
+     "вымой и наколи вилкой в нескольких местах"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Застели противень фольгой и включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Запеки баклажан ({Q eggplant}) целиком. {BAKE 220 35}", "sub": ["Переверни на середине."], "ok": "Кожица сморщилась и потемнела, баклажан опал и стал совсем мягким.", "why": "Чем темнее кожица, тем сильнее дымный вкус. Можно обжарить над газовой конфоркой."},
-    {"t": "Остуди 10 минут, разрежь вдоль и выскобли мякоть ложкой. Дай ей стечь в сите 5 минут.", "why": "Лишняя горьковатая жидкость сделает пасту водянистой."},
-    {"t": "Разомни мякоть вилкой с тахини ({Q tahini}), лимонным соком ({Q lemon}), чесноком ({Q garlic}) и солью.", "ok": "Паста густая, с волокнами, но без крупных кусков."},
-    {"t": "Выложи в миску, сделай ложкой волну, полей маслом ({Q oil}), посыпь паприкой и петрушкой ({Q parsley})."},
-    {"t": "Подавай с ломтиками тёплой питы ({Q pita})."}
+    {
+     "tool": "Противень",
+     "t": "Запекай баклажан ({Q eggplant}) целиком. {BAKE 220 35}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Кожица сморщилась и потемнела, баклажан опал и стал совсем мягким.",
+     "why": "Чем темнее кожица, тем сильнее дымный вкус. Баклажан можно и обжечь над газовой конфоркой."
+    },
+    {
+     "tool": "Ложка, сито",
+     "t": "Остуди баклажан 10 мин, разрежь вдоль и выскобли мякоть ложкой. Дай ей стечь в сите 5 мин.",
+     "why": "Горьковатая жидкость сделает пасту водянистой."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни мякоть вилкой с тахини ({Q tahini}), лимонным соком ({Q lemon}), чесноком ({Q garlic}) и солью.",
+     "ok": "Паста густая, с волокнами, но без крупных кусков."
+    },
+    {
+     "t": "Выложи в миску, сделай ложкой волну, полей маслом ({Q oil}) и посыпь паприкой и петрушкой ({Q parsley})."
+    },
+    {
+     "t": "Подавай с ломтиками тёплой питы ({Q pita})."
+    }
    ],
-   "swap": "Тахини — йогуртом. Пита — овощными палочками."
+   "swap": "Тахини — йогуртом. Питу — овощными палочками."
   },
   "en": {
    "prep": [
-    ["eggplant", "wash and prick with a fork in several places"],
-    ["garlic", "grate"],
-    ["parsley", "chop"],
-    ["", "Line a tray with foil and preheat the oven."]
+    [
+     "eggplant",
+     "wash and prick in several places with a fork"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Line a sheet pan with foil and preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Roast the eggplant ({Q eggplant}) whole. {BAKE 220 35}", "sub": ["Turn halfway through."], "ok": "The skin is wrinkled and dark and the eggplant has collapsed and is very soft.", "why": "The darker the skin, the smokier the flavour. You can also char it over a gas flame."},
-    {"t": "Cool for 10 minutes, split lengthways and scoop out the flesh. Let it drain in a sieve for 5 minutes.", "why": "The bitter liquid would make the dip watery."},
-    {"t": "Mash the flesh with a fork with the tahini ({Q tahini}), lemon juice ({Q lemon}), garlic ({Q garlic}) and salt.", "ok": "The dip is thick and stringy with no big lumps."},
-    {"t": "Spread in a bowl, swirl with a spoon, drizzle with the oil ({Q oil}) and sprinkle with paprika and parsley ({Q parsley})."},
-    {"t": "Serve with slices of warm pita ({Q pita})."}
+    {
+     "tool": "Sheet pan",
+     "t": "Roast the eggplant ({Q eggplant}) whole. {BAKE 220 35}",
+     "sub": [
+      "Turn it halfway through."
+     ],
+     "ok": "The skin is wrinkled and charred and the eggplant has collapsed and is very soft.",
+     "why": "The darker the skin, the smokier the flavor. You can also char it over a gas flame."
+    },
+    {
+     "tool": "Spoon, sieve",
+     "t": "Let it cool for 10 min, split lengthwise and scoop out the flesh. Let it drain in a sieve for 5 min.",
+     "why": "The bitter liquid would make the dip watery."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the flesh with a fork together with the tahini ({Q tahini}), lemon juice ({Q lemon}), garlic ({Q garlic}) and salt.",
+     "ok": "The dip is thick and stringy but has no large chunks."
+    },
+    {
+     "t": "Spoon into a bowl, make a swirl with the spoon, drizzle with the oil ({Q oil}) and sprinkle with paprika and parsley ({Q parsley})."
+    },
+    {
+     "t": "Serve with slices of warm pita ({Q pita})."
+    }
    ],
    "swap": "Tahini — yogurt. Pita — vegetable sticks."
   },
   "de": {
    "prep": [
-    ["eggplant", "waschen und mit einer Gabel mehrmals einstechen"],
-    ["garlic", "reiben"],
-    ["parsley", "hacken"],
-    ["", "Ein Blech mit Alufolie auslegen und den Ofen vorheizen."]
+    [
+     "eggplant",
+     "waschen und mit einer Gabel mehrmals einstechen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Ein Backblech mit Alufolie auslegen und den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Die Aubergine ({Q eggplant}) im Ganzen rösten. {BAKE 220 35}", "sub": ["Nach der Hälfte der Zeit wenden."], "ok": "Die Haut ist runzlig und dunkel, die Aubergine zusammengefallen und ganz weich.", "why": "Je dunkler die Haut, desto rauchiger der Geschmack. Man kann sie auch über der Gasflamme rösten."},
-    {"t": "10 Minuten abkühlen lassen, längs aufschneiden und das Fruchtfleisch herauslöffeln. 5 Minuten im Sieb abtropfen lassen.", "why": "Die bittere Flüssigkeit macht den Dip sonst wässrig."},
-    {"t": "Das Fruchtfleisch mit Tahini ({Q tahini}), Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}) und Salz mit der Gabel zerdrücken.", "ok": "Der Dip ist dick und faserig, ohne große Stücke."},
-    {"t": "In eine Schale streichen, mit dem Löffel Wellen ziehen, mit Öl ({Q oil}) beträufeln und mit Paprikapulver und Petersilie ({Q parsley}) bestreuen."},
-    {"t": "Mit warmen Pitastücken ({Q pita}) servieren."}
+    {
+     "tool": "Backblech",
+     "t": "Die Aubergine ({Q eggplant}) im Ganzen rösten. {BAKE 220 35}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Die Haut ist runzlig und dunkel, die Aubergine ist zusammengefallen und ganz weich.",
+     "why": "Je dunkler die Haut, desto rauchiger der Geschmack. Man kann sie auch über der Gasflamme rösten."
+    },
+    {
+     "tool": "Löffel, Sieb",
+     "t": "10 Min. abkühlen lassen, längs aufschneiden und das Fruchtfleisch herauslöffeln. 5 Min. im Sieb abtropfen lassen.",
+     "why": "Die bittere Flüssigkeit würde die Creme wässrig machen."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Das Fruchtfleisch mit Tahini ({Q tahini}), Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}) und Salz mit einer Gabel zerdrücken.",
+     "ok": "Die Creme ist dick und faserig, aber ohne große Stücke."
+    },
+    {
+     "t": "In eine Schale geben, mit dem Löffel eine Welle ziehen, mit dem Öl ({Q oil}) beträufeln und mit Paprika und Petersilie ({Q parsley}) bestreuen."
+    },
+    {
+     "t": "Mit warmem Pita ({Q pita}) in Streifen servieren."
+    }
    ],
    "swap": "Tahini — Joghurt. Pita — Gemüsesticks."
   }
