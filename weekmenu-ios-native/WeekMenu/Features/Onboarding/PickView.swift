@@ -203,8 +203,8 @@ private struct DeckCard: View {
         ZStack(alignment: .bottom) {
             DishImage(id: recipe.id, corner: 26)
             VStack(alignment: .leading, spacing: 6) {
-                Text(recipe.name).font(Theme.title(20)).foregroundColor(Theme.ink).lineLimit(2)
-                Text(recipe.desc).font(Theme.body(13.5)).foregroundColor(Theme.inkSoft).lineLimit(2)
+                Text(recipe.name).font(Theme.title(20)).foregroundColor(Theme.ink).lineLimit(2).minimumScaleFactor(0.85)
+                Text(recipe.desc).font(Theme.body(13.5)).foregroundColor(Theme.inkSoft).lineLimit(1)
                 HStack(spacing: 6) {
                     Pill(text: recipe.isSoup ? t("Суп") : recipe.isMain ? t("Обед и ужин") : recipe.isBreakfast ? t("Завтрак") : t("Перекус"))
                     TimeTag(minutes: recipe.time)

@@ -403,6 +403,14 @@
   "en": "Next: goals",
   "de": "Weiter: Ziele"
  },
+ "Листать карточки": {
+  "en": "Swipe through dishes",
+  "de": "Gerichte durchwischen"
+ },
+ "Вправо — хочу, влево — нет. Меню не изменится, оценки учтутся при следующей сборке.": {
+  "en": "Right — want it, left — no. The menu stays as is; ratings count next time you build one.",
+  "de": "Rechts — will ich, links — nein. Das Menü bleibt, die Bewertungen zählen beim nächsten Mal."
+ },
  "Впиши имя каждому": {
   "en": "Enter a name for everyone",
   "de": "Gib jedem einen Namen"
@@ -418,6 +426,18 @@
  "Заполни возраст, рост и вес у всех": {
   "en": "Fill in age, height and weight for everyone",
   "de": "Trage Alter, Größe und Gewicht für alle ein"
+ },
+ "Возраст — от 10 до 100 лет": {
+  "en": "Age must be 10–100",
+  "de": "Alter: 10 bis 100 Jahre"
+ },
+ "Рост — от 120 до 230 см": {
+  "en": "Height must be 120–230 cm",
+  "de": "Größe: 120 bis 230 cm"
+ },
+ "Вес — от 30 до 300 кг": {
+  "en": "Weight must be 30–300 kg",
+  "de": "Gewicht: 30 bis 300 kg"
  },
  "Расход в день": {
   "en": "Daily burn",
@@ -716,8 +736,8 @@
   "de": "Suppe"
  },
  "Обед и ужин": {
-  "en": "Lunch and dinner",
-  "de": "Mittag- und Abendessen"
+  "en": "Main meal",
+  "de": "Hauptgericht"
  },
  "Кто сейчас выбирает": {
   "en": "Who’s choosing now",

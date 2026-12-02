@@ -325,6 +325,7 @@ private fun RoundButton(icon: androidx.compose.ui.graphics.vector.ImageVector, c
 }
 
 @Composable
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Float, nopeAlpha: Float) {
     val pl = env.planner
     val shape = RoundedCornerShape(26.dp)
@@ -340,8 +341,9 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(recipe.name, style = Theme.title(20f), maxLines = 2, overflow = TextOverflow.Ellipsis)
-            Text(recipe.desc, style = Theme.body(13.5f, color = Theme.inkSoft), maxLines = 2, overflow = TextOverflow.Ellipsis)
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(recipe.desc, style = Theme.body(13.5f, color = Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis)
+            // метки переносятся на вторую строку, а не обрезаются
+            androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Pill(if (recipe.isSoup) t("Суп") else if (recipe.isMain) t("Обед и ужин") else if (recipe.isBreakfast) t("Завтрак") else t("Перекус"))
                 TimeTag(recipe.time)
                 Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
