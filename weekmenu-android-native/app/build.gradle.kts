@@ -37,6 +37,8 @@ android {
     // в отладочной сборке — прямо в APK, чтобы проверять на эмуляторе
     assetPacks += listOf(":steps_pack")
     sourceSets.getByName("debug").assets.srcDir("../steps_pack/src/main/assets")
+    // полный APK для ручной установки: ./gradlew assembleRelease -PwithSteps
+    if (project.hasProperty("withSteps")) sourceSets.getByName("release").assets.srcDir("../steps_pack/src/main/assets")
 }
 
 dependencies {
