@@ -2,180 +2,435 @@
  "hummus-veg": {
   "ru": {
    "prep": [
-    ["chickpeas", "откинь на сито, сохрани жидкость из банки, промой"],
-    ["carrot", "очисти, нарежь палочками 8 см"],
-    ["cucumber", "нарежь палочками"],
-    ["bellpepper", "удали семена, нарежь полосками"]
+    [
+     "chickpeas",
+     "откинь на сито, сохрани жидкость из банки и промой"
+    ],
+    [
+     "carrot",
+     "очисти и нарежь палочками длиной 8 см"
+    ],
+    [
+     "cucumber",
+     "нарежь палочками"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь полосками"
+    ]
    ],
    "steps": [
-    {"t": "Сложи в чашу нут ({Q chickpeas}), масло ({Q oil}), лимонный сок ({Q lemon}), чеснок, соль и 2 ст. л. холодной воды или жидкости из банки. {BLEND}", "sub": ["Взбивай 2–3 минуты, счищая со стенок."], "ok": "Хумус гладкий и воздушный, без зёрен.", "why": "Чем дольше взбиваешь, тем нежнее; холодная вода делает его светлее."},
-    {"t": "Попробуй: досоли или добавь лимона. Выложи в пиалу, сделай ложкой углубление, полей каплей масла и посыпь паприкой."},
-    {"t": "Подавай с овощными палочками ({Q carrot} моркови, {Q cucumber} огурца, {Q bellpepper} перца).", "why": "В закрытом контейнере хумус хранится до 4 дней."}
+    {
+     "tool": "Блендер или кухонный комбайн, лопатка",
+     "t": "Сложи в чашу нут ({Q chickpeas}), масло ({Q oil}), лимонный сок ({Q lemon}), чеснок, соль и 2 ст. л. холодной воды или жидкости из банки. {BLEND}",
+     "sub": [
+      "Взбивай 2–3 мин, счищая массу со стенок."
+     ],
+     "ok": "Хумус гладкий и воздушный, без зёрен.",
+     "why": "Чем дольше взбиваешь, тем нежнее хумус; холодная вода делает его светлее.",
+     "warn": "Если ножи крутятся вхолостую — добавь ещё ложку воды."
+    },
+    {
+     "tool": "Пиала, ложка",
+     "t": "Попробуй и при необходимости досоли или добавь лимонного сока. Выложи хумус в пиалу, сделай ложкой углубление, полей каплей масла и посыпь паприкой."
+    },
+    {
+     "t": "Подавай с овощными палочками: {Q carrot} моркови, {Q cucumber} огурца и {Q bellpepper} перца.",
+     "why": "В закрытом контейнере хумус хранится до 4 дней."
+    }
    ],
    "swap": "Добавь ложку тахини — вкус станет классическим. Овощи — хлебцами или питой."
   },
   "en": {
    "prep": [
-    ["chickpeas", "drain, keep the liquid from the can, rinse"],
-    ["carrot", "peel and cut into 8 cm sticks"],
-    ["cucumber", "cut into sticks"],
-    ["bellpepper", "remove the seeds and cut into strips"]
+    [
+     "chickpeas",
+     "drain in a sieve, saving the liquid from the can, and rinse"
+    ],
+    [
+     "carrot",
+     "peel and cut into 8 cm sticks"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into strips"
+    ]
    ],
    "steps": [
-    {"t": "Put the chickpeas ({Q chickpeas}), oil ({Q oil}), lemon juice ({Q lemon}), garlic, salt and 2 tbsp cold water or can liquid in the jug. {BLEND}", "sub": ["Blend for 2–3 minutes, scraping down the sides."], "ok": "The hummus is smooth and fluffy with no grainy bits.", "why": "The longer you blend, the silkier it gets; cold water makes it paler."},
-    {"t": "Taste: add salt or lemon. Spoon into a bowl, make a swirl with the spoon, drizzle with a drop of oil and sprinkle with paprika."},
-    {"t": "Serve with the vegetable sticks ({Q carrot} carrot, {Q cucumber} cucumber, {Q bellpepper} pepper).", "why": "Hummus keeps up to 4 days in a closed container."}
+    {
+     "tool": "Blender or food processor, spatula",
+     "t": "Put the chickpeas ({Q chickpeas}), oil ({Q oil}), lemon juice ({Q lemon}), garlic, salt and 2 tablespoons of cold water or the liquid from the can in the bowl. {BLEND}",
+     "sub": [
+      "Blend for 2–3 min, scraping down the sides."
+     ],
+     "ok": "The hummus is smooth and airy with no grainy bits.",
+     "why": "The longer you blend, the silkier it gets; cold water makes it paler.",
+     "warn": "If the blades spin without catching, add another spoonful of water."
+    },
+    {
+     "tool": "Small bowl, spoon",
+     "t": "Taste and add salt or lemon juice if needed. Spoon into a bowl, make a swirl with the spoon, drizzle with a drop of oil and dust with paprika."
+    },
+    {
+     "t": "Serve with the vegetable sticks: {Q carrot} carrot, {Q cucumber} cucumber and {Q bellpepper} pepper.",
+     "why": "In a sealed container, hummus keeps for up to 4 days."
+    }
    ],
-   "swap": "Add a spoonful of tahini for the classic taste. Vegetables — crispbread or pita."
+   "swap": "Add a spoonful of tahini for the classic flavor. Vegetables — crispbread or pita."
   },
   "de": {
    "prep": [
-    ["chickpeas", "abtropfen lassen, die Flüssigkeit aus der Dose aufheben, abspülen"],
-    ["carrot", "schälen und in 8 cm lange Stifte schneiden"],
-    ["cucumber", "in Stifte schneiden"],
-    ["bellpepper", "entkernen und in Streifen schneiden"]
+    [
+     "chickpeas",
+     "im Sieb abtropfen lassen, die Flüssigkeit aus der Dose aufheben und abspülen"
+    ],
+    [
+     "carrot",
+     "schälen und in 8 cm lange Stifte schneiden"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in Streifen schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Kichererbsen ({Q chickpeas}), Öl ({Q oil}), Zitronensaft ({Q lemon}), Knoblauch, Salz und 2 EL kaltes Wasser oder Dosenflüssigkeit in den Becher geben. {BLEND}", "sub": ["2–3 Minuten mixen, dabei von den Wänden abschaben."], "ok": "Der Hummus ist glatt und luftig, ohne Körner.", "why": "Je länger man mixt, desto cremiger; kaltes Wasser macht ihn heller."},
-    {"t": "Abschmecken: salzen oder Zitrone dazu. In eine Schale geben, mit dem Löffel eine Mulde ziehen, mit etwas Öl beträufeln und mit Paprikapulver bestreuen."},
-    {"t": "Mit den Gemüsesticks ({Q carrot} Karotte, {Q cucumber} Gurke, {Q bellpepper} Paprika) servieren.", "why": "Im geschlossenen Behälter hält Hummus bis zu 4 Tage."}
+    {
+     "tool": "Mixer oder Küchenmaschine, Teigschaber",
+     "t": "Kichererbsen ({Q chickpeas}), Öl ({Q oil}), Zitronensaft ({Q lemon}), Knoblauch, Salz und 2 Esslöffel kaltes Wasser oder Flüssigkeit aus der Dose in den Behälter geben. {BLEND}",
+     "sub": [
+      "2–3 Min. mixen und die Masse dabei von den Wänden schaben."
+     ],
+     "ok": "Der Hummus ist glatt und luftig, ohne Körnchen.",
+     "why": "Je länger gemixt, desto cremiger; kaltes Wasser macht ihn heller.",
+     "warn": "Drehen die Messer leer, noch einen Löffel Wasser zugeben."
+    },
+    {
+     "tool": "Schälchen, Löffel",
+     "t": "Abschmecken und bei Bedarf nachsalzen oder Zitronensaft zugeben. In ein Schälchen füllen, mit dem Löffel eine Mulde formen, mit einem Tropfen Öl beträufeln und mit Paprikapulver bestäuben."
+    },
+    {
+     "t": "Mit den Gemüsesticks servieren: {Q carrot} Karotte, {Q cucumber} Gurke und {Q bellpepper} Paprika.",
+     "why": "In einer verschlossenen Dose hält sich Hummus bis zu 4 Tage."
+    }
    ],
-   "swap": "Einen Löffel Tahin dazu — dann schmeckt er klassisch. Gemüse — Knäckebrot oder Pita."
+   "swap": "Mit einem Löffel Tahin schmeckt er klassisch. Gemüse — Knäckebrot oder Fladenbrot."
   }
  },
  "yogurt-berries": {
   "ru": {
    "prep": [
-    ["berries", "свежие промой и обсуши; замороженные подержи 30 секунд в микроволновке"]
+    [
+     "berries",
+     "свежие промой и обсуши; замороженные прогрей 30 секунд в микроволновке"
+    ]
    ],
    "steps": [
-    {"t": "Выложи йогурт ({Q yogurt}) в миску.", "why": "Греческий йогурт густой и сытный — то, что нужно для перекуса."},
-    {"t": "Сверху ягоды ({Q berries}) и мёд ({Q honey}) тонкой струйкой."}
+    {
+     "tool": "Миска",
+     "t": "Выложи йогурт ({Q yogurt}) в миску.",
+     "why": "Греческий йогурт густой и сытный — то, что нужно для перекуса."
+    },
+    {
+     "t": "Выложи сверху ягоды ({Q berries}) и полей мёдом ({Q honey}) тонкой струйкой."
+    }
    ],
-   "swap": "Добавь горсть орехов или ложку хлопьев для хруста. Мёд — кленовым сиропом."
+   "swap": "Для хруста добавь горсть орехов или ложку хлопьев. Мёд — кленовым сиропом."
   },
   "en": {
    "prep": [
-    ["berries", "rinse and dry fresh berries; give frozen ones 30 seconds in the microwave"]
+    [
+     "berries",
+     "rinse and dry fresh berries; microwave frozen ones for 30 seconds"
+    ]
    ],
    "steps": [
-    {"t": "Spoon the yogurt ({Q yogurt}) into a bowl.", "why": "Greek yogurt is thick and filling — just right for a snack."},
-    {"t": "Top with the berries ({Q berries}) and drizzle the honey ({Q honey}) in a thin stream."}
+    {
+     "tool": "Bowl",
+     "t": "Spoon the yogurt ({Q yogurt}) into a bowl.",
+     "why": "Greek yogurt is thick and filling — just right for a snack."
+    },
+    {
+     "t": "Top with the berries ({Q berries}) and drizzle with the honey ({Q honey}) in a thin stream."
+    }
    ],
    "swap": "Add a handful of nuts or a spoonful of oats for crunch. Honey — maple syrup."
   },
   "de": {
    "prep": [
-    ["berries", "frische waschen und trocknen; TK-Beeren 30 Sekunden in die Mikrowelle"]
+    [
+     "berries",
+     "frische waschen und trocken tupfen; TK-Beeren 30 Sekunden in der Mikrowelle antauen"
+    ]
    ],
    "steps": [
-    {"t": "Den Joghurt ({Q yogurt}) in eine Schale geben.", "why": "Griechischer Joghurt ist dick und sättigend — genau richtig für einen Snack."},
-    {"t": "Beeren ({Q berries}) darauf verteilen und den Honig ({Q honey}) in dünnem Strahl darübergeben."}
+    {
+     "tool": "Schüssel",
+     "t": "Den Joghurt ({Q yogurt}) in eine Schüssel geben.",
+     "why": "Griechischer Joghurt ist dick und sättigend — genau richtig als Snack."
+    },
+    {
+     "t": "Die Beeren ({Q berries}) darauf verteilen und den Honig ({Q honey}) in einem dünnen Faden darüberträufeln."
+    }
    ],
-   "swap": "Eine Handvoll Nüsse oder einen Löffel Flocken für Biss dazu. Honig — Ahornsirup."
+   "swap": "Für Biss eine Handvoll Nüsse oder einen Löffel Haferflocken zugeben. Honig — Ahornsirup."
   }
  },
  "cottage-herbs": {
   "ru": {
    "prep": [
-    ["greenonion", "мелко порежь"],
-    ["dill", "мелко порежь"],
-    ["cucumber", "нарежь тонкими кружками"]
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкими кружками"
+    ]
    ],
    "steps": [
-    {"t": "Смешай творог ({Q cottage}) с зеленью и щепоткой соли, разминая вилкой.", "ok": "Масса однородная, зелень распределилась."},
-    {"t": "Намажь толстым слоем на хлеб ({Q bread}), сверху выложи огурец ({Q cucumber}) и поперчи.", "why": "Хлеб можно подсушить в тостере — будет хрустеть."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Смешай творог ({Q cottage}) с зеленью и щепоткой соли, разминая вилкой.",
+     "ok": "Масса однородная, зелень распределилась равномерно."
+    },
+    {
+     "tool": "Нож для масла",
+     "t": "Намажь творог толстым слоем на хлеб ({Q bread}), сверху выложи огурец ({Q cucumber}) и поперчи.",
+     "why": "Если подсушить хлеб в тостере, он будет хрустеть."
+    }
    ],
-   "swap": "Творог — творожным сыром. Огурец — редисом или помидором. Добавь каплю чеснока."
+   "swap": "Творог — творожным сыром. Огурец — редисом или помидором. Можно добавить немного чеснока."
   },
   "en": {
    "prep": [
-    ["greenonion", "chop finely"],
-    ["dill", "chop finely"],
-    ["cucumber", "slice thinly"]
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "cucumber",
+     "slice into thin rounds"
+    ]
    ],
    "steps": [
-    {"t": "Mix the cottage cheese ({Q cottage}) with the herbs and a pinch of salt, mashing with a fork.", "ok": "The mixture is even and the herbs spread through."},
-    {"t": "Spread thickly on the bread ({Q bread}), top with the cucumber ({Q cucumber}) and add pepper.", "why": "Toast the bread for crunch."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the cottage cheese ({Q cottage}) with the herbs and a pinch of salt using a fork.",
+     "ok": "The mixture is even and the herbs are well distributed."
+    },
+    {
+     "tool": "Butter knife",
+     "t": "Spread it thickly on the bread ({Q bread}), top with the cucumber ({Q cucumber}) and season with pepper.",
+     "why": "Toast the bread first if you want it crunchy."
+    }
    ],
-   "swap": "Cottage cheese — cream cheese. Cucumber — radish or tomato. Add a touch of garlic."
+   "swap": "Cottage cheese — cream cheese. Cucumber — radish or tomato. A little garlic is a good addition."
   },
   "de": {
    "prep": [
-    ["greenonion", "fein schneiden"],
-    ["dill", "fein hacken"],
-    ["cucumber", "in dünne Scheiben schneiden"]
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "cucumber",
+     "in dünne Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Den Quark ({Q cottage}) mit den Kräutern und einer Prise Salz mit der Gabel verrühren.", "ok": "Die Masse ist gleichmäßig, die Kräuter sind verteilt."},
-    {"t": "Dick aufs Brot ({Q bread}) streichen, Gurke ({Q cucumber}) darauflegen und pfeffern.", "why": "Das Brot kann man toasten — dann knuspert es."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Den Hüttenkäse ({Q cottage}) mit den Kräutern und einer Prise Salz mit der Gabel zerdrücken.",
+     "ok": "Die Masse ist gleichmäßig, die Kräuter sind gut verteilt."
+    },
+    {
+     "tool": "Buttermesser",
+     "t": "Dick auf das Brot ({Q bread}) streichen, mit Gurke ({Q cucumber}) belegen und pfeffern.",
+     "why": "Im Toaster geröstet wird das Brot knusprig."
+    }
    ],
-   "swap": "Quark — Frischkäse. Gurke — Radieschen oder Tomate. Etwas Knoblauch dazugeben."
+   "swap": "Hüttenkäse — Frischkäse. Gurke — Radieschen oder Tomate. Etwas Knoblauch passt gut."
   }
  },
  "eggs-cucumber": {
   "ru": {
    "prep": [
-    ["egg", "достань заранее — холодные яйца трескаются в кипятке"],
-    ["cucumber", "нарежь брусочками"]
+    [
+     "egg",
+     "достань заранее — холодные яйца трескаются в кипятке"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ]
    ],
    "steps": [
-    {"t": "Опусти яйца ({Q egg}) ложкой в кипящую воду. {BOIL 9}", "sub": ["Сразу переложи в холодную воду на 3 минуты."], "ok": "Желток плотный, ярко-жёлтый, без серого ободка.", "why": "Серый ободок — признак переваренного яйца."},
-    {"t": "Очисти, разрежь пополам, посоли. Подавай с огурцом ({Q cucumber}).", "why": "Неочищенные яйца хранятся в холодильнике до 3 дней — можно сварить сразу на несколько дней."}
+    {
+     "tool": "Ковшик, ложка, миска с холодной водой",
+     "t": "Опусти яйца ({Q egg}) ложкой в кипящую воду. {BOIL 9}",
+     "sub": [
+      "Сразу переложи их в холодную воду на 3 мин."
+     ],
+     "ok": "Желток плотный и ярко-жёлтый, без серой каймы.",
+     "why": "Серая кайма вокруг желтка — признак того, что яйцо переварено."
+    },
+    {
+     "tool": "Нож",
+     "t": "Очисти яйца, разрежь пополам и посоли. Подавай с огурцом ({Q cucumber}).",
+     "why": "Неочищенные варёные яйца хранятся в холодильнике до 3 дней — можно сварить сразу на несколько перекусов."
+    }
    ],
-   "swap": "Огурец — помидором черри. Соль — щепоткой паприки или соевым соусом."
+   "swap": "Огурец — помидорами черри. Соль — щепоткой паприки или соевым соусом."
   },
   "en": {
    "prep": [
-    ["egg", "take out ahead — cold eggs crack in boiling water"],
-    ["cucumber", "cut into sticks"]
+    [
+     "egg",
+     "take out of the fridge ahead of time — cold eggs crack in boiling water"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ]
    ],
    "steps": [
-    {"t": "Lower the eggs ({Q egg}) into boiling water with a spoon. {BOIL 9}", "sub": ["Move them straight into cold water for 3 minutes."], "ok": "The yolk is firm and bright yellow with no grey ring.", "why": "A grey ring means overcooked."},
-    {"t": "Peel, halve and salt. Serve with the cucumber ({Q cucumber}).", "why": "Unpeeled eggs keep up to 3 days in the fridge — boil several days’ worth at once."}
+    {
+     "tool": "Small pot, spoon, bowl of cold water",
+     "t": "Lower the eggs ({Q egg}) into boiling water with a spoon. {BOIL 9}",
+     "sub": [
+      "Move them straight into cold water for 3 min."
+     ],
+     "ok": "The yolk is firm and bright yellow with no grey ring.",
+     "why": "A grey ring around the yolk is a sign the egg is overcooked."
+    },
+    {
+     "tool": "Knife",
+     "t": "Peel, halve and salt the eggs. Serve with the cucumber ({Q cucumber}).",
+     "why": "Unpeeled hard-boiled eggs keep in the fridge for up to 3 days — boil several snacks' worth at once."
+    }
    ],
-   "swap": "Cucumber — cherry tomatoes. Salt — a pinch of paprika or soy sauce."
+   "swap": "Cucumber — cherry tomatoes. Salt — a pinch of paprika or a little soy sauce."
   },
   "de": {
    "prep": [
-    ["egg", "vorher herausnehmen — kalte Eier platzen im kochenden Wasser"],
-    ["cucumber", "in Stifte schneiden"]
+    [
+     "egg",
+     "rechtzeitig aus dem Kühlschrank nehmen — kalte Eier platzen im kochenden Wasser"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Die Eier ({Q egg}) mit einem Löffel in kochendes Wasser legen. {BOIL 9}", "sub": ["Sofort 3 Minuten in kaltes Wasser legen."], "ok": "Das Eigelb ist fest und leuchtend gelb, ohne grauen Rand.", "why": "Ein grauer Rand bedeutet: zu lange gekocht."},
-    {"t": "Schälen, halbieren und salzen. Mit der Gurke ({Q cucumber}) servieren.", "why": "Ungeschält halten Eier bis zu 3 Tage im Kühlschrank — gleich für mehrere Tage kochen."}
+    {
+     "tool": "Kleiner Topf, Löffel, Schüssel mit kaltem Wasser",
+     "t": "Die Eier ({Q egg}) mit einem Löffel in kochendes Wasser geben. {BOIL 9}",
+     "sub": [
+      "Sofort 3 Min. in kaltes Wasser legen."
+     ],
+     "ok": "Das Eigelb ist fest und leuchtend gelb, ohne grauen Rand.",
+     "why": "Ein grauer Rand um das Eigelb zeigt, dass das Ei zu lange gekocht wurde."
+    },
+    {
+     "tool": "Messer",
+     "t": "Die Eier schälen, halbieren und salzen. Mit der Gurke ({Q cucumber}) servieren.",
+     "why": "Ungeschälte gekochte Eier halten sich im Kühlschrank bis zu 3 Tage — gleich für mehrere Snacks kochen."
+    }
    ],
-   "swap": "Gurke — Kirschtomaten. Salz — eine Prise Paprikapulver oder Sojasoße."
+   "swap": "Gurke — Kirschtomaten. Salz — eine Prise Paprikapulver oder etwas Sojasoße."
   }
  },
  "banana-shake": {
   "ru": {
    "prep": [
-    ["banana", "для густого холодного коктейля нарежь и заморозь заранее"]
+    [
+     "banana",
+     "для густого холодного коктейля заранее нарежь и заморозь"
+    ]
    ],
    "steps": [
-    {"t": "Влей молоко ({Q milk}) в чашу, добавь банан ({Q banana}), арахисовую пасту ({Q peanutbutter}) и хлопья ({Q oats}). {BLEND}", "sub": ["Взбивай 40–60 секунд на максимальной скорости."], "ok": "Однородный, густой, без кусочков хлопьев.", "why": "Хлопья делают коктейль сытным, как полноценный перекус."},
-    {"t": "Перелей в стакан и пей сразу."}
+    {
+     "tool": "Блендер",
+     "t": "Влей молоко ({Q milk}) в чашу блендера, добавь банан ({Q banana}), арахисовую пасту ({Q peanutbutter}) и хлопья ({Q oats}). {BLEND}",
+     "sub": [
+      "Взбивай 40–60 секунд на максимальной скорости."
+     ],
+     "ok": "Коктейль однородный и густой, без кусочков хлопьев.",
+     "why": "Хлопья делают коктейль сытным, как полноценный перекус."
+    },
+    {
+     "tool": "Стакан",
+     "t": "Перелей в стакан и пей сразу."
+    }
    ],
-   "swap": "Молоко — кефиром или растительным. Арахисовая паста — ложкой какао."
+   "swap": "Молоко — кефиром или растительным напитком. Арахисовую пасту — ложкой какао."
   },
   "en": {
    "prep": [
-    ["banana", "for a thick cold shake, slice and freeze it ahead"]
+    [
+     "banana",
+     "for a thick, cold shake, slice and freeze it ahead of time"
+    ]
    ],
    "steps": [
-    {"t": "Pour the milk ({Q milk}) into the jug and add the banana ({Q banana}), peanut butter ({Q peanutbutter}) and oats ({Q oats}). {BLEND}", "sub": ["Blend for 40–60 seconds on maximum."], "ok": "Smooth and thick with no bits of oats.", "why": "The oats make the shake as filling as a proper snack."},
-    {"t": "Pour into a glass and drink straight away."}
+    {
+     "tool": "Blender",
+     "t": "Pour the milk ({Q milk}) into the blender jar and add the banana ({Q banana}), peanut butter ({Q peanutbutter}) and oats ({Q oats}). {BLEND}",
+     "sub": [
+      "Blend on high for 40–60 seconds."
+     ],
+     "ok": "Smooth and thick, with no bits of oats.",
+     "why": "The oats make the shake filling enough to count as a proper snack."
+    },
+    {
+     "tool": "Glass",
+     "t": "Pour into a glass and drink right away."
+    }
    ],
    "swap": "Milk — kefir or plant milk. Peanut butter — a spoonful of cocoa."
   },
   "de": {
    "prep": [
-    ["banana", "für einen dicken, kalten Shake vorher in Stücke schneiden und einfrieren"]
+    [
+     "banana",
+     "für einen dicken, kalten Shake vorher in Stücke schneiden und einfrieren"
+    ]
    ],
    "steps": [
-    {"t": "Die Milch ({Q milk}) in den Becher gießen, Banane ({Q banana}), Erdnussbutter ({Q peanutbutter}) und Haferflocken ({Q oats}) dazugeben. {BLEND}", "sub": ["40–60 Sekunden auf höchster Stufe mixen."], "ok": "Glatt und dick, ohne Flockenstücke.", "why": "Die Flocken machen den Shake so sättigend wie einen richtigen Snack."},
-    {"t": "In ein Glas füllen und sofort trinken."}
+    {
+     "tool": "Standmixer",
+     "t": "Die Milch ({Q milk}) in den Mixbecher gießen, Banane ({Q banana}), Erdnussbutter ({Q peanutbutter}) und Haferflocken ({Q oats}) zugeben. {BLEND}",
+     "sub": [
+      "40–60 Sekunden auf höchster Stufe mixen."
+     ],
+     "ok": "Glatt und dick, ohne Haferstückchen.",
+     "why": "Die Haferflocken machen den Shake so sättigend wie einen richtigen Snack."
+    },
+    {
+     "tool": "Glas",
+     "t": "In ein Glas füllen und sofort trinken."
+    }
    ],
    "swap": "Milch — Kefir oder Pflanzendrink. Erdnussbutter — ein Löffel Kakao."
   }
@@ -183,33 +438,69 @@
  "almonds-berries": {
   "ru": {
    "prep": [
-    ["berries", "свежие промой и обсуши"]
+    [
+     "berries",
+     "свежие промой и обсуши"
+    ]
    ],
    "steps": [
-    {"t": "Если есть 3 минуты — подсуши миндаль ({Q almonds}) на сухой сковороде, помешивая, пока не запахнет.", "fire": "mid", "why": "Прогретый миндаль ароматнее и хрустит сильнее."},
-    {"t": "Выложи в миску ягоды ({Q berries}) и миндаль."}
+    {
+     "tool": "Сухая сковорода, лопатка",
+     "t": "Если есть 3 мин, обжарь миндаль ({Q almonds}) на сухой сковороде, помешивая, пока он не даст аромат.",
+     "fire": "mid",
+     "why": "Обжаренный миндаль ароматнее и сильнее хрустит.",
+     "warn": "Миндаль быстро подгорает — сними его с огня, как только он слегка потемнеет."
+    },
+    {
+     "tool": "Миска",
+     "t": "Выложи в миску ягоды ({Q berries}) и миндаль."
+    }
    ],
    "swap": "Миндаль — грецкими орехами или кешью. Ягоды — нарезанным яблоком."
   },
   "en": {
    "prep": [
-    ["berries", "rinse and dry fresh berries"]
+    [
+     "berries",
+     "rinse and dry fresh berries"
+    ]
    ],
    "steps": [
-    {"t": "If you have 3 minutes, toast the almonds ({Q almonds}) in a dry pan, stirring, until fragrant.", "fire": "mid", "why": "Warm almonds are more aromatic and crunchier."},
-    {"t": "Put the berries ({Q berries}) and almonds in a bowl."}
+    {
+     "tool": "Dry skillet, spatula",
+     "t": "If you have 3 min, toast the almonds ({Q almonds}) in a dry skillet, stirring, until fragrant.",
+     "fire": "mid",
+     "why": "Toasted almonds are more aromatic and crunchier.",
+     "warn": "Almonds burn quickly — take them off the heat as soon as they darken slightly."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Put the berries ({Q berries}) and almonds in a bowl."
+    }
    ],
    "swap": "Almonds — walnuts or cashews. Berries — sliced apple."
   },
   "de": {
    "prep": [
-    ["berries", "frische Beeren waschen und trocknen"]
+    [
+     "berries",
+     "frische Beeren waschen und trocken tupfen"
+    ]
    ],
    "steps": [
-    {"t": "Wer 3 Minuten hat, röstet die Mandeln ({Q almonds}) unter Rühren in einer trockenen Pfanne, bis sie duften.", "fire": "mid", "why": "Geröstete Mandeln sind aromatischer und knuspriger."},
-    {"t": "Beeren ({Q berries}) und Mandeln in eine Schale geben."}
+    {
+     "tool": "Trockene Pfanne, Pfannenwender",
+     "t": "Wenn 3 Min. Zeit sind, die Mandeln ({Q almonds}) in einer trockenen Pfanne unter Rühren rösten, bis sie duften.",
+     "fire": "mid",
+     "why": "Geröstete Mandeln sind aromatischer und knuspriger.",
+     "warn": "Mandeln verbrennen schnell — vom Herd nehmen, sobald sie leicht dunkler werden."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Beeren ({Q berries}) und Mandeln in eine Schüssel geben."
+    }
    ],
-   "swap": "Mandeln — Walnüsse oder Cashews. Beeren — Apfelstücke."
+   "swap": "Mandeln — Walnüsse oder Cashews. Beeren — Apfelscheiben."
   }
  }
 }

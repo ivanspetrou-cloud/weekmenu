@@ -2,249 +2,717 @@
  "frittata": {
   "ru": {
    "prep": [
-    ["zucchini", "нарежь кубиками 1 см"],
-    ["bellpepper", "удали семена, нарежь кубиками"],
-    ["spinach", "крупно порежь"],
-    ["cheese", "натри"],
-    ["", "Нужна сковорода, которую можно ставить в духовку (без пластиковой ручки), или форма."]
+    [
+     "zucchini",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь кубиками"
+    ],
+    [
+     "spinach",
+     "крупно нарежь"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "",
+     "Нужна сковорода, которую можно ставить в духовку (без пластиковой ручки), или форма для запекания."
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в сковороде, обжарь кабачок ({Q zucchini}) и перец ({Q bellpepper}). {FRY 5}", "fire": "midhigh", "ok": "Овощи подрумянились и отдали влагу.", "why": "Сырые кабачки дадут воду, и фриттата станет мокрой."},
-    {"t": "Добавь шпинат ({Q spinach}) и помешивай 30 секунд, пока не опадёт. Разровняй овощи по дну.", "par": "Включи духовку."},
-    {"t": "Взбей яйца ({Q egg}) с солью и перцем, залей овощи, посыпь сыром ({Q cheese}). Подержи на огне 1 минуту, пока края не схватятся.", "fire": "low"},
-    {"t": "Переставь сковороду в духовку. {BAKE 180 15}", "ok": "Центр не дрожит, верх золотистый и упругий.", "why": "Если сковорода не для духовки — переложи всё в смазанную форму."},
-    {"t": "Дай постоять 3 минуты, пройди ножом по краю и нарежь на куски. Вкусно и горячей, и холодной."}
+    {
+     "tool": "Сковорода для духовки, лопатка",
+     "t": "Разогрей масло ({Q oil}) в сковороде и обжарь кабачок ({Q zucchini}) и перец ({Q bellpepper}). {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Овощи зарумянились и отдали влагу.",
+     "why": "Сырые кабачки дадут воду, и фриттата получится мокрой."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}) и помешивай 30 секунд, пока он не осядет. Разровняй овощи по дну.",
+     "par": "Разогрей духовку до 180 °C."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) с солью и перцем, залей овощи и посыпь сыром ({Q cheese}). Подержи на огне 1 мин, пока края не схватятся.",
+     "fire": "low"
+    },
+    {
+     "tool": "Духовка, прихватки",
+     "t": "Переставь сковороду в духовку. {BAKE 180 15}",
+     "ok": "Центр не дрожит, верх золотистый и упругий.",
+     "warn": "Если сковорода не подходит для духовки — переложи всё в смазанную маслом форму."
+    },
+    {
+     "tool": "Нож",
+     "t": "Дай постоять 3 мин, проведи ножом по краю и нарежь на куски.",
+     "why": "Фриттата вкусна и горячей, и холодной."
+    }
    ],
    "swap": "Кабачок — картофелем (предварительно отвари). Сыр — фетой. Шпинат — зелёным горошком."
   },
   "en": {
    "prep": [
-    ["zucchini", "cut into 1 cm dice"],
-    ["bellpepper", "remove the seeds and dice"],
-    ["spinach", "chop roughly"],
-    ["cheese", "grate"],
-    ["", "You need an ovenproof frying pan (no plastic handle) or a baking dish."]
+    [
+     "zucchini",
+     "cut into 1 cm dice"
+    ],
+    [
+     "bellpepper",
+     "seed and dice"
+    ],
+    [
+     "spinach",
+     "chop roughly"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "",
+     "You need an ovenproof skillet (no plastic handle) or a baking dish."
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in the pan and fry the courgette ({Q zucchini}) and pepper ({Q bellpepper}). {FRY 5}", "fire": "midhigh", "ok": "The vegetables are browned and have given off their moisture.", "why": "Raw courgette releases water and the frittata turns soggy."},
-    {"t": "Add the spinach ({Q spinach}) and stir for 30 seconds until wilted. Spread the vegetables over the bottom.", "par": "Preheat the oven."},
-    {"t": "Beat the eggs ({Q egg}) with salt and pepper, pour over the vegetables and sprinkle with the cheese ({Q cheese}). Keep on the heat for 1 minute until the edges set.", "fire": "low"},
-    {"t": "Move the pan into the oven. {BAKE 180 15}", "ok": "The centre doesn’t wobble and the top is golden and springy.", "why": "If the pan isn’t ovenproof, transfer everything to a greased dish."},
-    {"t": "Let it stand for 3 minutes, run a knife round the edge and cut into wedges. Good hot or cold."}
+    {
+     "tool": "Ovenproof skillet, spatula",
+     "t": "Heat the oil ({Q oil}) in the skillet and cook the zucchini ({Q zucchini}) and pepper ({Q bellpepper}). {FRY 5}",
+     "fire": "midhigh",
+     "ok": "The vegetables are browned and have given up their moisture.",
+     "why": "Raw zucchini releases water and makes the frittata soggy."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}) and stir for 30 seconds until wilted. Spread the vegetables evenly over the bottom.",
+     "par": "Preheat the oven to 180 °C."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Whisk the eggs ({Q egg}) with salt and pepper, pour over the vegetables and sprinkle with the cheese ({Q cheese}). Leave on the heat for 1 min until the edges set.",
+     "fire": "low"
+    },
+    {
+     "tool": "Oven, oven mitts",
+     "t": "Move the skillet to the oven. {BAKE 180 15}",
+     "ok": "The center no longer wobbles and the top is golden and springy.",
+     "warn": "If your skillet isn't ovenproof, transfer everything to a greased baking dish."
+    },
+    {
+     "tool": "Knife",
+     "t": "Let stand for 3 min, run a knife around the edge and cut into wedges.",
+     "why": "Frittata is good hot or cold."
+    }
    ],
-   "swap": "Courgette — potatoes (boil first). Cheese — feta. Spinach — peas."
+   "swap": "Zucchini — potato (boil it first). Cheese — feta. Spinach — green peas."
   },
   "de": {
    "prep": [
-    ["zucchini", "in 1 cm große Würfel schneiden"],
-    ["bellpepper", "entkernen und würfeln"],
-    ["spinach", "grob hacken"],
-    ["cheese", "reiben"],
-    ["", "Eine ofenfeste Pfanne (ohne Plastikgriff) oder eine Form bereitstellen."]
+    [
+     "zucchini",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und würfeln"
+    ],
+    [
+     "spinach",
+     "grob hacken"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "",
+     "Es braucht eine ofenfeste Pfanne (ohne Kunststoffgriff) oder eine Auflaufform."
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in der Pfanne erhitzen und Zucchini ({Q zucchini}) und Paprika ({Q bellpepper}) anbraten. {FRY 5}", "fire": "midhigh", "ok": "Das Gemüse ist gebräunt und hat Feuchtigkeit abgegeben.", "why": "Rohe Zucchini geben Wasser ab, und die Frittata wird nass."},
-    {"t": "Spinat ({Q spinach}) dazugeben und 30 Sekunden rühren, bis er zusammenfällt. Das Gemüse auf dem Boden verteilen.", "par": "Den Ofen vorheizen."},
-    {"t": "Die Eier ({Q egg}) mit Salz und Pfeffer verquirlen, über das Gemüse gießen und mit Käse ({Q cheese}) bestreuen. 1 Minute auf dem Herd lassen, bis die Ränder stocken.", "fire": "low"},
-    {"t": "Die Pfanne in den Ofen stellen. {BAKE 180 15}", "ok": "Die Mitte wackelt nicht mehr, die Oberfläche ist goldbraun und elastisch.", "why": "Ist die Pfanne nicht ofenfest, alles in eine gefettete Form geben."},
-    {"t": "3 Minuten ruhen lassen, mit einem Messer am Rand entlangfahren und in Stücke schneiden. Schmeckt warm und kalt."}
+    {
+     "tool": "Ofenfeste Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) in der Pfanne erhitzen und Zucchini ({Q zucchini}) und Paprika ({Q bellpepper}) anbraten. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Das Gemüse ist gebräunt und hat Flüssigkeit abgegeben.",
+     "why": "Rohe Zucchini geben Wasser ab, und die Frittata wird nass."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) zugeben und 30 Sekunden rühren, bis er zusammenfällt. Das Gemüse gleichmäßig auf dem Boden verteilen.",
+     "par": "Den Ofen auf 180 °C vorheizen."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Salz und Pfeffer verquirlen, über das Gemüse gießen und mit Käse ({Q cheese}) bestreuen. 1 Min. auf dem Herd lassen, bis die Ränder stocken.",
+     "fire": "low"
+    },
+    {
+     "tool": "Backofen, Ofenhandschuhe",
+     "t": "Die Pfanne in den Ofen stellen. {BAKE 180 15}",
+     "ok": "Die Mitte wackelt nicht mehr, die Oberfläche ist goldbraun und fest.",
+     "warn": "Ist die Pfanne nicht ofenfest, alles in eine gefettete Auflaufform umfüllen."
+    },
+    {
+     "tool": "Messer",
+     "t": "3 Min. ruhen lassen, mit einem Messer am Rand entlangfahren und in Stücke schneiden.",
+     "why": "Frittata schmeckt warm und kalt."
+    }
    ],
-   "swap": "Zucchini — Kartoffeln (vorher kochen). Käse — Feta. Spinat — Erbsen."
+   "swap": "Zucchini — Kartoffel (vorher kochen). Käse — Feta. Spinat — Erbsen."
   }
  },
  "lobio": {
   "ru": {
    "prep": [
-    ["beans", "откинь на сито, сохрани 2–3 ложки жидкости из банки"],
-    ["onion", "нарежь мелкими кубиками"],
-    ["nuts", "мелко поруби или растолки"],
-    ["cilantro", "мелко порежь"],
-    ["garlic", "раздави"]
+    [
+     "beans",
+     "откинь на сито; сохрани 2–3 ложки жидкости из банки"
+    ],
+    [
+     "onion",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "nuts",
+     "мелко наруби или растолки в ступке"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "раздави"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}), обжарь лук до золотистого. {FRY 5}", "fire": "mid", "ok": "Лук мягкий и золотистый."},
-    {"t": "Добавь фасоль ({Q beans}), томатную пасту ({Q tomatopaste}), паприку и воду ({ML 50}), посоли. Доведи до кипения. {STEW 10}", "fire": "low", "ok": "Фасоль прогрелась, соус слегка загустел."},
-    {"t": "Сними с огня и разомни толкушкой примерно половину фасоли.", "why": "Лобио должно быть не супом и не пюре — часть фасоли целая."},
-    {"t": "Вмешай орехи ({Q nuts}), чеснок и кинзу ({Q cilantro}). Попробуй и досоли.", "why": "Орехи и кинза — сердце лобио, добавляй в конце, чтобы сохранить аромат."},
-    {"t": "Подавай тёплым или комнатной температуры с хлебом ({Q bread})."}
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук до золотистого цвета. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Добавь фасоль ({Q beans}), томатную пасту ({Q tomatopaste}), паприку и воду ({ML 50}), посоли и доведи до кипения. {STEW 10}",
+     "fire": "low",
+     "ok": "Фасоль прогрелась, соус слегка загустел."
+    },
+    {
+     "tool": "Толкушка",
+     "t": "Сними с огня и разомни толкушкой примерно половину фасоли.",
+     "why": "Лобио — не суп и не пюре: часть фасоли должна остаться целой."
+    },
+    {
+     "t": "Вмешай орехи ({Q nuts}), чеснок и кинзу ({Q cilantro}). Попробуй и досоли.",
+     "why": "Орехи и кинза — главный аромат лобио; их добавляют в конце, чтобы он не пропал."
+    },
+    {
+     "t": "Подавай тёплым или комнатной температуры с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Кинза — петрушкой с базиликом. Грецкие орехи — фундуком. Можно добавить каплю винного уксуса."
+   "fix": "Получилось слишком густо — добавь сохранённую жидкость из банки или немного горячей воды.",
+   "swap": "Кинзу — петрушкой с базиликом. Грецкие орехи — фундуком. Можно добавить каплю винного уксуса."
   },
   "en": {
    "prep": [
-    ["beans", "drain, keeping 2–3 spoonfuls of liquid from the can"],
-    ["onion", "dice finely"],
-    ["nuts", "chop finely or crush"],
-    ["cilantro", "chop finely"],
-    ["garlic", "crush"]
+    [
+     "beans",
+     "drain in a sieve, keeping 2–3 tablespoons of the liquid from the can"
+    ],
+    [
+     "onion",
+     "dice finely"
+    ],
+    [
+     "nuts",
+     "chop finely or crush in a mortar"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "crush"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) and fry the onion until golden. {FRY 5}", "fire": "mid", "ok": "The onion is soft and golden."},
-    {"t": "Add the beans ({Q beans}), tomato paste ({Q tomatopaste}), paprika and water ({ML 50}) and salt. Bring to the boil. {STEW 10}", "fire": "low", "ok": "The beans are heated through and the sauce has thickened slightly."},
-    {"t": "Take off the heat and mash about half the beans with a masher.", "why": "Lobio is neither soup nor purée — some beans stay whole."},
-    {"t": "Stir in the nuts ({Q nuts}), garlic and coriander ({Q cilantro}). Taste and add salt.", "why": "Nuts and coriander are the heart of lobio — add them last to keep their aroma."},
-    {"t": "Serve warm or at room temperature with bread ({Q bread})."}
+    {
+     "tool": "Deep pan, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion until golden. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Add the beans ({Q beans}), tomato paste ({Q tomatopaste}), paprika and water ({ML 50}), season with salt and bring to a boil. {STEW 10}",
+     "fire": "low",
+     "ok": "The beans are heated through and the sauce has thickened slightly."
+    },
+    {
+     "tool": "Potato masher",
+     "t": "Take off the heat and mash about half the beans.",
+     "why": "Lobio isn't a soup or a purée — some beans should stay whole."
+    },
+    {
+     "t": "Stir in the nuts ({Q nuts}), garlic and cilantro ({Q cilantro}). Taste and adjust the salt.",
+     "why": "Walnuts and cilantro are the soul of lobio; they go in at the end so their aroma stays bright."
+    },
+    {
+     "t": "Serve warm or at room temperature with bread ({Q bread})."
+    }
    ],
-   "swap": "Coriander — parsley with basil. Walnuts — hazelnuts. A drop of wine vinegar works too."
+   "fix": "Too thick — add the reserved bean liquid or a little hot water.",
+   "swap": "Cilantro — parsley with basil. Walnuts — hazelnuts. A drop of wine vinegar is a good addition."
   },
   "de": {
    "prep": [
-    ["beans", "abtropfen lassen, 2–3 Löffel Flüssigkeit aus der Dose aufheben"],
-    ["onion", "fein würfeln"],
-    ["nuts", "fein hacken oder zerstoßen"],
-    ["cilantro", "fein hacken"],
-    ["garlic", "andrücken"]
+    [
+     "beans",
+     "im Sieb abtropfen lassen, dabei 2–3 Esslöffel Flüssigkeit aus der Dose aufheben"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "nuts",
+     "fein hacken oder im Mörser zerstoßen"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "andrücken"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) erhitzen und die Zwiebel goldgelb braten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich und goldgelb."},
-    {"t": "Bohnen ({Q beans}), Tomatenmark ({Q tomatopaste}), Paprikapulver und Wasser ({ML 50}) dazugeben und salzen. Aufkochen. {STEW 10}", "fire": "low", "ok": "Die Bohnen sind durchgewärmt, die Soße ist leicht eingedickt."},
-    {"t": "Vom Herd nehmen und etwa die Hälfte der Bohnen mit dem Stampfer zerdrücken.", "why": "Lobio ist weder Suppe noch Püree — ein Teil der Bohnen bleibt ganz."},
-    {"t": "Nüsse ({Q nuts}), Knoblauch und Koriander ({Q cilantro}) unterrühren. Abschmecken und salzen.", "why": "Nüsse und Koriander sind das Herz des Lobio — zuletzt dazugeben, damit das Aroma bleibt."},
-    {"t": "Warm oder zimmerwarm mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel goldgelb braten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldgelb."
+    },
+    {
+     "t": "Bohnen ({Q beans}), Tomatenmark ({Q tomatopaste}), Paprikapulver und Wasser ({ML 50}) zugeben, salzen und aufkochen. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Bohnen sind heiß, die Soße ist leicht eingedickt."
+    },
+    {
+     "tool": "Kartoffelstampfer",
+     "t": "Vom Herd nehmen und etwa die Hälfte der Bohnen zerstampfen.",
+     "why": "Lobio ist weder Suppe noch Püree — ein Teil der Bohnen bleibt ganz."
+    },
+    {
+     "t": "Nüsse ({Q nuts}), Knoblauch und Koriandergrün ({Q cilantro}) unterrühren. Abschmecken und nachsalzen.",
+     "why": "Walnüsse und Koriander sind das Herz des Lobio; sie kommen zum Schluss dazu, damit ihr Aroma frisch bleibt."
+    },
+    {
+     "t": "Warm oder zimmerwarm mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Koriander — Petersilie mit Basilikum. Walnüsse — Haselnüsse. Ein Tropfen Weinessig passt auch."
+   "fix": "Zu dick — die aufgehobene Bohnenflüssigkeit oder etwas heißes Wasser zugeben.",
+   "swap": "Koriandergrün — Petersilie mit Basilikum. Walnüsse — Haselnüsse. Ein Tropfen Weinessig passt gut."
   }
  },
  "zucchini-fritters": {
   "ru": {
    "prep": [
-    ["zucchini", "натри на крупной тёрке"],
-    ["dill", "мелко порежь"],
-    ["garlic", "натри"],
-    ["", "Застели противень или корзину аэрогриля пергаментом."]
+    [
+     "zucchini",
+     "натри на крупной тёрке"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Застели противень или корзину аэрогриля пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Посоли кабачок ({Q zucchini}), перемешай и оставь на 10 минут. Затем отожми руками как можно сильнее.", "ok": "Из кабачка ушло почти полстакана воды.", "why": "Это главное: мокрая масса растечётся, и оладьи не схватятся."},
-    {"t": "Смешай кабачок с яйцом ({Q egg}), мукой ({Q flour}), укропом и перцем.", "ok": "Тесто густое, ложкой выкладывается горкой."},
-    {"t": "Выкладывай по столовой ложке на пергамент и приплюсни до 1 см. Сбрызни маслом ({Q oil}).", "why": "Тонкие оладьи хрустят, толстые — сырые внутри."},
-    {"t": "{AIR 190 14}", "sub": ["На середине переверни."], "ok": "Золотистые с двух сторон, края хрустят."},
-    {"t": "Смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли. Подавай оладьи с соусом."}
+    {
+     "tool": "Миска",
+     "t": "Посоли кабачок ({Q zucchini}), перемешай и оставь на 10 мин. Затем отожми его руками как можно сильнее.",
+     "ok": "Из кабачка вышло почти полстакана жидкости.",
+     "warn": "Это главный шаг: из мокрой массы оладьи растекутся и не схватятся."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай кабачок с яйцом ({Q egg}), мукой ({Q flour}), укропом и перцем.",
+     "ok": "Тесто густое и выкладывается ложкой горкой."
+    },
+    {
+     "tool": "Столовая ложка",
+     "t": "Выкладывай тесто по столовой ложке на пергамент и приплюсни до толщины 1 см. Сбрызни маслом ({Q oil}).",
+     "why": "Тонкие оладьи хрустят, а толстые остаются сырыми внутри."
+    },
+    {
+     "tool": "Аэрогриль или духовка, лопатка",
+     "t": "{AIR 190 14}",
+     "sub": [
+      "На середине времени переверни."
+     ],
+     "ok": "Оладьи золотистые с двух сторон, края хрустят."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Смешай йогурт ({Q yogurt}) с чесноком и щепоткой соли и подавай оладьи с этим соусом."
+    }
    ],
-   "fix": "Расплываются — плохо отжат кабачок; добавь ложку муки. Сырые внутри — тоньше или +3 минуты.",
-   "swap": "Мука — овсяными хлопьями, смолотыми в муку. Укроп — зелёным луком. Добавь тёртый сыр."
+   "fix": "Оладьи расплываются — кабачок плохо отжат: добавь ложку муки. Сырые внутри — делай их тоньше или готовь на 3 мин дольше.",
+   "swap": "Муку — овсяными хлопьями, смолотыми в муку. Укроп — зелёным луком. Можно добавить тёртый сыр."
   },
   "en": {
    "prep": [
-    ["zucchini", "grate coarsely"],
-    ["dill", "chop finely"],
-    ["garlic", "grate"],
-    ["", "Line a tray or the air fryer basket with baking paper."]
+    [
+     "zucchini",
+     "grate coarsely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "",
+     "Line a sheet pan or the air fryer basket with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Salt the courgette ({Q zucchini}), mix and leave for 10 minutes. Then squeeze it out by hand as hard as you can.", "ok": "Almost half a glass of water has come out.", "why": "This is the key: a wet mixture spreads and the fritters won’t hold together."},
-    {"t": "Mix the courgette with the egg ({Q egg}), flour ({Q flour}), dill and pepper.", "ok": "The batter is thick and sits in a mound on a spoon."},
-    {"t": "Drop tablespoons onto the paper and flatten to 1 cm. Drizzle with the oil ({Q oil}).", "why": "Thin fritters crisp up; thick ones stay raw inside."},
-    {"t": "{AIR 190 14}", "sub": ["Turn halfway."], "ok": "Golden on both sides with crisp edges."},
-    {"t": "Mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt. Serve the fritters with the sauce."}
+    {
+     "tool": "Bowl",
+     "t": "Salt the zucchini ({Q zucchini}), mix and leave for 10 min. Then squeeze it out with your hands as hard as you can.",
+     "ok": "Almost half a cup of liquid has come out.",
+     "warn": "This is the key step: a wet mixture spreads and the fritters won't hold together."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the zucchini with the egg ({Q egg}), flour ({Q flour}), dill and pepper.",
+     "ok": "The batter is thick and holds a mound on a spoon."
+    },
+    {
+     "tool": "Tablespoon",
+     "t": "Drop the batter onto the parchment a tablespoon at a time and flatten to 1 cm. Drizzle with the oil ({Q oil}).",
+     "why": "Thin fritters turn crisp; thick ones stay raw inside."
+    },
+    {
+     "tool": "Air fryer or oven, spatula",
+     "t": "{AIR 190 14}",
+     "sub": [
+      "Turn them halfway through."
+     ],
+     "ok": "Golden on both sides with crisp edges."
+    },
+    {
+     "tool": "Cup",
+     "t": "Mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt and serve with the fritters."
+    }
    ],
-   "fix": "Spreading — the courgette wasn’t squeezed enough; add a spoonful of flour. Raw inside — make them thinner or add 3 minutes.",
-   "swap": "Flour — oats ground to flour. Dill — spring onion. Add grated cheese."
+   "fix": "They spread — the zucchini wasn't squeezed enough: add a spoonful of flour. Raw inside — make them thinner or cook 3 min longer.",
+   "swap": "Flour — oats ground into flour. Dill — green onion. Grated cheese is a good addition."
   },
   "de": {
    "prep": [
-    ["zucchini", "grob reiben"],
-    ["dill", "fein hacken"],
-    ["garlic", "reiben"],
-    ["", "Ein Blech oder den Korb der Heißluftfritteuse mit Backpapier auslegen."]
+    [
+     "zucchini",
+     "grob reiben"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Ein Backblech oder den Korb der Heißluftfritteuse mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Die Zucchini ({Q zucchini}) salzen, mischen und 10 Minuten ziehen lassen. Dann so kräftig wie möglich mit den Händen ausdrücken.", "ok": "Fast ein halbes Glas Wasser ist herausgekommen.", "why": "Das ist das Wichtigste: Eine nasse Masse läuft auseinander und die Puffer halten nicht."},
-    {"t": "Die Zucchini mit Ei ({Q egg}), Mehl ({Q flour}), Dill und Pfeffer mischen.", "ok": "Der Teig ist dick und bleibt auf dem Löffel als Häufchen."},
-    {"t": "Esslöffelweise aufs Papier setzen und auf 1 cm flach drücken. Mit dem Öl ({Q oil}) beträufeln.", "why": "Dünne Puffer werden knusprig, dicke bleiben innen roh."},
-    {"t": "{AIR 190 14}", "sub": ["Nach der Hälfte wenden."], "ok": "Beidseitig goldbraun mit knusprigen Rändern."},
-    {"t": "Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren. Die Puffer mit der Soße servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Zucchini ({Q zucchini}) salzen, vermengen und 10 Min. ziehen lassen. Dann mit den Händen so kräftig wie möglich ausdrücken.",
+     "ok": "Fast eine halbe Tasse Flüssigkeit ist herausgekommen.",
+     "warn": "Das ist der wichtigste Schritt: Aus nasser Masse laufen die Puffer auseinander und halten nicht."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Zucchini mit Ei ({Q egg}), Mehl ({Q flour}), Dill und Pfeffer vermengen.",
+     "ok": "Der Teig ist dick und bleibt auf dem Löffel als Häufchen stehen."
+    },
+    {
+     "tool": "Esslöffel",
+     "t": "Den Teig esslöffelweise auf das Backpapier setzen und auf 1 cm flach drücken. Mit dem Öl ({Q oil}) beträufeln.",
+     "why": "Dünne Puffer werden knusprig, dicke bleiben innen roh."
+    },
+    {
+     "tool": "Heißluftfritteuse oder Backofen, Pfannenwender",
+     "t": "{AIR 190 14}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Beidseitig goldbraun mit knusprigen Rändern."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Den Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren und zu den Puffern servieren."
+    }
    ],
-   "fix": "Laufen auseinander — die Zucchini war nicht gut ausgedrückt; einen Löffel Mehl dazu. Innen roh — dünner formen oder 3 Minuten länger.",
-   "swap": "Mehl — zu Mehl gemahlene Haferflocken. Dill — Frühlingszwiebeln. Geriebenen Käse dazugeben."
+   "fix": "Sie laufen auseinander — die Zucchini war nicht gut ausgedrückt: einen Löffel Mehl zugeben. Innen roh — dünner formen oder 3 Min. länger garen.",
+   "swap": "Mehl — zu Mehl gemahlene Haferflocken. Dill — Frühlingszwiebel. Geriebener Käse passt auch."
   }
  },
  "turkey-pumpkin": {
   "ru": {
    "prep": [
-    ["turkey", "нарежь кубиками 3 см"],
-    ["pumpkin", "очисти, нарежь кубиками 2 см"],
-    ["redonion", "нарежь дольками"],
-    ["quinoa", "промой"],
-    ["feta", "раскроши"],
-    ["", "Застели противень пергаментом."]
+    [
+     "turkey",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "pumpkin",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "redonion",
+     "нарежь крупными перьями"
+    ],
+    [
+     "quinoa",
+     "промой"
+    ],
+    [
+     "feta",
+     "раскроши"
+    ],
+    [
+     "",
+     "Застели противень пергаментом и разогрей духовку до 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Перемешай индейку ({Q turkey}), тыкву ({Q pumpkin}) и лук с маслом ({Q oil}), мёдом ({Q honey}), солью и перцем.", "why": "Мёд карамелизуется — у тыквы и индейки будут сладкие подрумяненные края."},
-    {"t": "Разложи в один слой. {BAKE 200 25}", "sub": ["На середине перемешай."], "ok": "Тыква мягкая с тёмными краями, индейка с прозрачным соком.", "par": "Пока всё запекается — свари киноа."},
-    {"t": "Залей киноа ({Q quinoa}) водой ({ML 100}), посоли, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "low"},
-    {"t": "Смешай тёплую киноа с рукколой ({Q arugula}), сверху выложи индейку с тыквой и посыпь фетой ({Q feta})."}
+    {
+     "tool": "Большая миска",
+     "t": "Перемешай индейку ({Q turkey}), тыкву ({Q pumpkin}) и лук с маслом ({Q oil}), мёдом ({Q honey}), солью и перцем.",
+     "why": "Мёд карамелизуется, и у тыквы и индейки появятся сладковатые румяные края."
+    },
+    {
+     "tool": "Противень, лопатка",
+     "t": "Разложи всё в один слой. {BAKE 200 25}",
+     "sub": [
+      "На середине времени перемешай."
+     ],
+     "ok": "Тыква мягкая, с тёмными краями, сок индейки прозрачный.",
+     "par": "Пока всё запекается, свари киноа.",
+     "warn": "Если мёд начинает подгорать — переставь противень на уровень ниже или накрой фольгой на последние 10 мин."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) водой ({ML 100}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай тёплую киноа с рукколой ({Q arugula}), сверху выложи индейку с тыквой и посыпь фетой ({Q feta})."
+    }
    ],
-   "fix": "Мёд подгорает — опусти противень на уровень ниже или накрой фольгой на последние 10 минут.",
-   "swap": "Индейка — курицей. Тыква — бататом. Киноа — булгуром или кускусом."
+   "swap": "Индейку — курицей. Тыкву — бататом. Киноа — булгуром или кускусом."
   },
   "en": {
    "prep": [
-    ["turkey", "cut into 3 cm cubes"],
-    ["pumpkin", "peel and cut into 2 cm cubes"],
-    ["redonion", "cut into wedges"],
-    ["quinoa", "rinse"],
-    ["feta", "crumble"],
-    ["", "Line a tray with baking paper."]
+    [
+     "turkey",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "pumpkin",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "redonion",
+     "cut into thick wedges"
+    ],
+    [
+     "quinoa",
+     "rinse"
+    ],
+    [
+     "feta",
+     "crumble"
+    ],
+    [
+     "",
+     "Line a sheet pan with parchment and preheat the oven to 200 °C."
+    ]
    ],
    "steps": [
-    {"t": "Toss the turkey ({Q turkey}), pumpkin ({Q pumpkin}) and onion with the oil ({Q oil}), honey ({Q honey}), salt and pepper.", "why": "The honey caramelises — sweet browned edges on the pumpkin and turkey."},
-    {"t": "Spread in a single layer. {BAKE 200 25}", "sub": ["Stir halfway."], "ok": "The pumpkin is soft with dark edges and the turkey juices run clear.", "par": "While everything roasts, cook the quinoa."},
-    {"t": "Cover the quinoa ({Q quinoa}) with water ({ML 100}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "low"},
-    {"t": "Mix the warm quinoa with the rocket ({Q arugula}), top with the turkey and pumpkin and sprinkle with feta ({Q feta})."}
+    {
+     "tool": "Large bowl",
+     "t": "Toss the turkey ({Q turkey}), pumpkin ({Q pumpkin}) and onion with the oil ({Q oil}), honey ({Q honey}), salt and pepper.",
+     "why": "The honey caramelizes, giving the pumpkin and turkey sweet, browned edges."
+    },
+    {
+     "tool": "Sheet pan, spatula",
+     "t": "Spread everything in a single layer. {BAKE 200 25}",
+     "sub": [
+      "Stir halfway through."
+     ],
+     "ok": "The pumpkin is tender with dark edges and the turkey juices run clear.",
+     "par": "While it roasts, cook the quinoa.",
+     "warn": "If the honey starts to burn, move the pan down a rack or cover with foil for the last 10 min."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with the water ({ML 100}), add salt, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the warm quinoa with the arugula ({Q arugula}), top with the turkey and pumpkin and sprinkle with the feta ({Q feta})."
+    }
    ],
-   "fix": "Honey burning — move the tray down a shelf or cover with foil for the last 10 minutes.",
    "swap": "Turkey — chicken. Pumpkin — sweet potato. Quinoa — bulgur or couscous."
   },
   "de": {
    "prep": [
-    ["turkey", "in 3 cm große Würfel schneiden"],
-    ["pumpkin", "schälen und in 2 cm große Würfel schneiden"],
-    ["redonion", "in Spalten schneiden"],
-    ["quinoa", "waschen"],
-    ["feta", "zerbröseln"],
-    ["", "Ein Blech mit Backpapier auslegen."]
+    [
+     "turkey",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "pumpkin",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "in grobe Spalten schneiden"
+    ],
+    [
+     "quinoa",
+     "waschen"
+    ],
+    [
+     "feta",
+     "zerbröseln"
+    ],
+    [
+     "",
+     "Ein Backblech mit Backpapier auslegen und den Ofen auf 200 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Pute ({Q turkey}), Kürbis ({Q pumpkin}) und Zwiebel mit Öl ({Q oil}), Honig ({Q honey}), Salz und Pfeffer mischen.", "why": "Der Honig karamellisiert — Kürbis und Pute bekommen süße, gebräunte Ränder."},
-    {"t": "In einer Lage verteilen. {BAKE 200 25}", "sub": ["Nach der Hälfte umrühren."], "ok": "Der Kürbis ist weich mit dunklen Rändern, der Putensaft klar.", "par": "Während alles röstet, die Quinoa kochen."},
-    {"t": "Quinoa ({Q quinoa}) mit Wasser ({ML 100}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "low"},
-    {"t": "Die warme Quinoa mit Rucola ({Q arugula}) mischen, Pute und Kürbis darauf verteilen und mit Feta ({Q feta}) bestreuen."}
+    {
+     "tool": "Große Schüssel",
+     "t": "Pute ({Q turkey}), Kürbis ({Q pumpkin}) und Zwiebel mit Öl ({Q oil}), Honig ({Q honey}), Salz und Pfeffer vermengen.",
+     "why": "Der Honig karamellisiert — Kürbis und Pute bekommen süßlich gebräunte Ränder."
+    },
+    {
+     "tool": "Backblech, Pfannenwender",
+     "t": "Alles in einer Lage verteilen. {BAKE 200 25}",
+     "sub": [
+      "Nach der Hälfte der Zeit umrühren."
+     ],
+     "ok": "Der Kürbis ist weich mit dunklen Rändern, der Saft der Pute ist klar.",
+     "par": "Während alles röstet, die Quinoa kochen.",
+     "warn": "Beginnt der Honig zu verbrennen, das Blech eine Schiene tiefer schieben oder für die letzten 10 Min. mit Folie abdecken."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Quinoa ({Q quinoa}) mit dem Wasser ({ML 100}) bedecken, salzen, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die warme Quinoa mit Rucola ({Q arugula}) mischen, Pute und Kürbis darauf geben und mit Feta ({Q feta}) bestreuen."
+    }
    ],
-   "fix": "Honig verbrennt — das Blech eine Schiene tiefer schieben oder die letzten 10 Minuten mit Folie abdecken.",
    "swap": "Pute — Hähnchen. Kürbis — Süßkartoffel. Quinoa — Bulgur oder Couscous."
   }
  },
  "apple-pb": {
   "ru": {
    "prep": [
-    ["apple", "помой; если яблоко большое — возьми половину"]
+    [
+     "apple",
+     "вымой; если яблоко большое — возьми половину"
+    ]
    ],
    "steps": [
-    {"t": "Разрежь яблоко ({Q apple}) на 4 части, вырежь сердцевину и нарежь каждую четверть на 2–3 дольки.", "why": "Если готовишь заранее — сбрызни дольки лимоном, иначе потемнеют."},
-    {"t": "Выложи арахисовую пасту ({Q peanutbutter}) в маленькую пиалу.", "why": "Если паста густая — размешай с чайной ложкой тёплой воды, станет удобнее макать."},
-    {"t": "Макай дольки в пасту. По желанию посыпь корицей."}
+    {
+     "tool": "Нож, разделочная доска",
+     "t": "Разрежь яблоко ({Q apple}) на 4 части, вырежи сердцевину и нарежь каждую четвертинку на 2–3 дольки.",
+     "warn": "Если готовишь заранее — сбрызни дольки лимонным соком, иначе они потемнеют."
+    },
+    {
+     "tool": "Маленькая пиала",
+     "t": "Выложи арахисовую пасту ({Q peanutbutter}) в пиалу.",
+     "why": "Густую пасту размешай с чайной ложкой тёплой воды — в неё станет удобнее макать."
+    },
+    {
+     "t": "Макай дольки в пасту. По желанию посыпь корицей."
+    }
    ],
-   "swap": "Яблоко — грушей или бананом. Арахисовая паста — миндальной или йогуртом с мёдом."
+   "swap": "Яблоко — грушей или бананом. Арахисовую пасту — миндальной или йогуртом с мёдом."
   },
   "en": {
    "prep": [
-    ["apple", "wash; if it’s large, use half"]
+    [
+     "apple",
+     "wash; if it's a large apple, use half"
+    ]
    ],
    "steps": [
-    {"t": "Quarter the apple ({Q apple}), cut out the core and slice each quarter into 2–3 wedges.", "why": "If making ahead, sprinkle with lemon or they’ll brown."},
-    {"t": "Spoon the peanut butter ({Q peanutbutter}) into a small bowl.", "why": "If it’s thick, stir in a teaspoon of warm water — easier for dipping."},
-    {"t": "Dip the wedges into the peanut butter. Sprinkle with cinnamon if you like."}
+    {
+     "tool": "Knife, cutting board",
+     "t": "Cut the apple ({Q apple}) into quarters, cut out the core and slice each quarter into 2–3 wedges.",
+     "warn": "If you're making it ahead, sprinkle the slices with lemon juice or they'll brown."
+    },
+    {
+     "tool": "Small bowl",
+     "t": "Spoon the peanut butter ({Q peanutbutter}) into the bowl.",
+     "why": "If it's thick, stir in a teaspoon of warm water — it makes dipping easier."
+    },
+    {
+     "t": "Dip the apple slices into the peanut butter. Dust with cinnamon if you like."
+    }
    ],
-   "swap": "Apple — pear or banana. Peanut butter — almond butter or yogurt with honey."
+   "swap": "Apple — pear or banana. Peanut butter — almond butter, or yogurt with honey."
   },
   "de": {
    "prep": [
-    ["apple", "waschen; ist er groß, die Hälfte nehmen"]
+    [
+     "apple",
+     "waschen; bei einem großen Apfel die Hälfte nehmen"
+    ]
    ],
    "steps": [
-    {"t": "Den Apfel ({Q apple}) vierteln, das Kerngehäuse entfernen und jedes Viertel in 2–3 Spalten schneiden.", "why": "Wenn vorbereitet, mit Zitrone beträufeln, sonst werden sie braun."},
-    {"t": "Die Erdnussbutter ({Q peanutbutter}) in ein kleines Schälchen geben.", "why": "Ist sie fest, einen Teelöffel warmes Wasser unterrühren — so lässt sie sich besser dippen."},
-    {"t": "Die Spalten in die Erdnussbutter tunken. Nach Belieben mit Zimt bestreuen."}
+    {
+     "tool": "Messer, Schneidebrett",
+     "t": "Den Apfel ({Q apple}) vierteln, das Kerngehäuse herausschneiden und jedes Viertel in 2–3 Spalten schneiden.",
+     "warn": "Beim Vorbereiten die Spalten mit Zitronensaft beträufeln, sonst werden sie braun."
+    },
+    {
+     "tool": "Kleine Schale",
+     "t": "Die Erdnussbutter ({Q peanutbutter}) in die Schale geben.",
+     "why": "Feste Erdnussbutter mit einem Teelöffel warmem Wasser verrühren — so lässt sich besser dippen."
+    },
+    {
+     "t": "Die Apfelspalten in die Erdnussbutter dippen. Nach Belieben mit Zimt bestäuben."
+    }
    ],
    "swap": "Apfel — Birne oder Banane. Erdnussbutter — Mandelmus oder Joghurt mit Honig."
   }
