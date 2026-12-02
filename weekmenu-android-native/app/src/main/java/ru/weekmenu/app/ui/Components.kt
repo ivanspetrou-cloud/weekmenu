@@ -258,7 +258,7 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
                     .clickable(role = Role.Tab) { onSelect(v) },
                 contentAlignment = Alignment.Center,
             ) {
-                Text(title, style = Theme.body(14f, FontWeight.SemiBold, if (on) Theme.paper else Theme.ink), maxLines = 1, overflow = TextOverflow.Ellipsis,
+                Text(title, style = Theme.body(14f, FontWeight.SemiBold, if (on) Theme.onInk else Theme.ink), maxLines = 1, overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.padding(horizontal = 6.dp))
             }
         }

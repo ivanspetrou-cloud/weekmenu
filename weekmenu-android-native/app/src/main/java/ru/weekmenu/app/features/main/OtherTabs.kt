@@ -218,7 +218,7 @@ private fun ShopRow(title: String, qty: String?, extra: String?, on: Boolean, on
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Box(Modifier.size(24.dp).clip(RoundedCornerShape(7.dp)).background(box).border(2.dp, Theme.edge, RoundedCornerShape(7.dp)), contentAlignment = Alignment.Center) {
-            if (on) Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(15.dp))
+            if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(15.dp))
         }
         Text(title, style = Theme.body(15.5f, FontWeight.Medium).copy(textDecoration = if (on) TextDecoration.LineThrough else null),
             modifier = Modifier.weight(1f).alpha(if (on) 0.5f else 1f))
@@ -261,7 +261,6 @@ fun CookingTab(env: AppEnv) {
                             Text(r.name, style = Theme.body(15f, FontWeight.Bold))
                             Text(Txt.cookLine(pl.servings(b), forWho, r.time, whenTxt), style = Theme.body(12.5f, color = Theme.inkSoft))
                         }
-                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Theme.inkSoft)
                     }
                 }
                 if (big) SmallText(Txt.prepAdvice(StepRenderer.reheat(st.kitchen)))

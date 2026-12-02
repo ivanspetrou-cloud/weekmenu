@@ -381,7 +381,7 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
                             Box(Modifier.weight(1f))
                             Box(Modifier.size(24.dp).scale(sc).clip(CircleShape).background(if (on) Theme.leaf else Theme.paper).border(2.dp, Theme.edge, CircleShape),
                                 contentAlignment = Alignment.Center) {
-                                if (on) Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(14.dp))
+                                if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(14.dp))
                             }
                         }
                         Text(d.title, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 1, overflow = TextOverflow.Ellipsis)

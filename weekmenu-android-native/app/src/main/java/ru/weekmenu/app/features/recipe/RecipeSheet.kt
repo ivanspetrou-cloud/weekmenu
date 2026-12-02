@@ -343,8 +343,8 @@ fun StepNumber(n: Int, done: Boolean, progress: Float) {
                 size = androidx.compose.ui.geometry.Size(size.width - sw, size.height - sw))
         }
         Box(Modifier.size(26.dp).clip(CircleShape).background(fill), contentAlignment = Alignment.Center) {
-            if (done) Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(15.dp))
-            else Text("$n", style = Theme.body(13f, FontWeight.ExtraBold, Color.White))
+            if (done) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(15.dp))
+            else Text("$n", style = Theme.body(13f, FontWeight.ExtraBold, Theme.onInk))
         }
     }
 }

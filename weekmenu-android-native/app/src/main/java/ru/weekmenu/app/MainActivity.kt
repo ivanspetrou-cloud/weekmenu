@@ -311,7 +311,7 @@ private fun MainHost(env: AppEnv) {
                 tabs.forEachIndexed { i, (_, label, icon) ->
                     val on = nav.tab == i
                     val bg by androidx.compose.animation.animateColorAsState(if (on) Theme.ink else Color.Transparent, tween(200), label = "tabBg")
-                    val fg by androidx.compose.animation.animateColorAsState(if (on) Theme.paper else Theme.inkSoft, tween(200), label = "tabFg")
+                    val fg by androidx.compose.animation.animateColorAsState(if (on) Theme.onInk else Theme.inkSoft, tween(200), label = "tabFg")
                     Column(
                         Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(16.dp)).background(bg)
                             .clickable(role = androidx.compose.ui.semantics.Role.Tab) { if (nav.tab != i) env.vibrate(longArrayOf(0, 8)); nav.tab = i }
@@ -337,7 +337,7 @@ private fun ToastOverlay(toasts: Toasts) {
         AnimatedVisibility(msg != null, enter = slideInVertically(spring(dampingRatio = 0.75f)) { it / 2 } + fadeIn(), exit = slideOutVertically { it / 2 } + fadeOut()) {
             var last by remember { mutableStateOf("") }
             if (msg != null) last = msg.text
-            Text(last, style = Theme.body(15f, FontWeight.SemiBold, Theme.paper), textAlign = TextAlign.Center,
+            Text(last, style = Theme.body(15f, FontWeight.SemiBold, Theme.onInk), textAlign = TextAlign.Center,
                 modifier = Modifier.clip(RoundedCornerShape(18.dp)).background(Theme.ink).padding(horizontal = 16.dp, vertical = 12.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite })
         }

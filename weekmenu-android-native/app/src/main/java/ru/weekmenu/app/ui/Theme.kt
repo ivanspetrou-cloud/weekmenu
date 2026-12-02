@@ -19,7 +19,11 @@ object Theme {
     val ink get() = if (d) Color(0xFFFFF0C4) else Color(0xFF2B1B55)
     /** Обводки и «тени» карточек — в тёмной теме остаются тёмными. */
     val edge get() = if (d) Color(0xFF0E0A1C) else Color(0xFF2B1B55)
-    val inkSoft get() = if (d) Color(0xFFB9AEDB) else Color(0xFF5C4F86)
+    val inkSoft get() = if (d) Color(0xFFD2C9EE) else Color(0xFF5C4F86)
+    /** Текст и значки поверх заливки ink (выбранная вкладка, номер шага, тост): в тёмной теме ink светлый — поверх него тёмное. */
+    val onInk get() = if (d) Color(0xFF1A1330) else Color.White
+    /** Текст и значки поверх заливки leaf (галочки «готово»/«куплено»): в тёмной теме leaf светло-зелёный — поверх него тёмное. */
+    val onLeaf get() = if (d) Color(0xFF0E2A1E) else Color.White
     val line get() = if (d) Color(0x29FFF0C4) else Color(0x242B1B55)
     val cherry get() = if (d) Color(0xFFE8455F) else Color(0xFFD91E46)
     val leaf get() = if (d) Color(0xFF5ED3A0) else Color(0xFF137A55)

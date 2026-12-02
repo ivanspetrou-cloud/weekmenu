@@ -92,7 +92,7 @@ fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onS
         people.forEachIndexed { i, p ->
             val on = p.id == selected
             val bg = animateColorAsState(if (on) Theme.ink else Color.Transparent, label = "voter").value
-            val fg = if (on) Theme.paper else Theme.ink
+            val fg = if (on) Theme.onInk else Theme.ink
             Row(
                 Modifier.weight(1f).clip(CircleShape).background(bg).semantics { this.selected = on }
                     .clickable(role = Role.Tab) { onSelect(p.id) }.padding(vertical = 6.dp, horizontal = 8.dp),

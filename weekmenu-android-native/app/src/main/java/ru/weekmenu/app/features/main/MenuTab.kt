@@ -149,8 +149,8 @@ fun MenuTab(env: AppEnv) {
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(2.dp),
                 ) {
-                    Text(Loc.weekdayShort(d), style = Theme.body(12.5f, FontWeight.Bold, if (on) Theme.paper else Theme.ink))
-                    Text("${d.dayOfMonth}", style = Theme.body(17f, FontWeight.ExtraBold, if (on) Theme.paper else if (isToday) Theme.cherry else Theme.ink))
+                    Text(Loc.weekdayShort(d), style = Theme.body(12.5f, FontWeight.Bold, if (on) Theme.onInk else Theme.ink))
+                    Text("${d.dayOfMonth}", style = Theme.body(17f, FontWeight.ExtraBold, if (on) Theme.onInk else if (isToday) Theme.cherry else Theme.ink))
                     Box(Modifier.size(5.dp).clip(CircleShape).background(if (i in cookDays) (if (on) Theme.lemon else Theme.cherry) else Color.Transparent))
                 }
             }
