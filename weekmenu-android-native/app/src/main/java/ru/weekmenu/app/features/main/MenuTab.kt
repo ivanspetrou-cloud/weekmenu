@@ -38,6 +38,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -212,20 +216,30 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Box(Modifier.size(70.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(70.dp), 14.dp) }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp) }
+        // та же высота, что у карточек в «Рецептах»: название, порции по людям, строка «время · пометка»
+        Column(Modifier.weight(1f).heightIn(min = ru.weekmenu.app.ui.DishCardContent), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
             Text(r.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
-            if (note != null) Text(note, style = Theme.body(12.5f, FontWeight.SemiBold, Theme.leaf))
+            // двоим — «477 ккал», троим и больше — только числа, чтобы влезало в строку
+            val compact = portions.size > 2
             Flow(5.dp) {
                 portions.forEach { (p, i, kcal) ->
                     Row(Modifier.clip(CircleShape).background(Theme.butter).border(1.dp, Theme.edge, CircleShape).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Avatar(p.name, i, 18.dp)
-                        Text(Txt.kcal(kcal), style = Theme.body(12f, FontWeight.SemiBold))
+                        Text(if (compact) Loc.nf(kcal) else Txt.kcal(kcal), style = Theme.body(12f, FontWeight.SemiBold))
                     }
                 }
-                if (!r.isTakeaway) TimeTag(r.time)
             }
+            val time = if (r.isTakeaway) null else Txt.minutes(r.time)
+            val line = listOfNotNull(time, note).joinToString(" · ")
+            if (line.isNotEmpty()) Text(buildAnnotatedString {
+                if (time != null) append(time)
+                if (note != null) {
+                    if (time != null) append(" · ")
+                    withStyle(SpanStyle(color = Theme.leaf)) { append(note) }
+                }
+            }, style = Theme.body(12.5f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
         Box(
             Modifier.size(38.dp).pressable { env.nav.open(Sheet.Swap(batchId)) }.clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.edge, CircleShape)

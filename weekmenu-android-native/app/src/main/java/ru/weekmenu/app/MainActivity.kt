@@ -206,29 +206,7 @@ fun AppRoot(env: AppEnv) {
             // шторки
             nav.sheets.toList().forEach { sheet ->
                 key(sheet) {
-                    val full = sheet is Sheet.Recipe
-                    // без «полуоткрытого» состояния: иначе низ короткой шторки (кнопка «Готово») уезжал под системную панель
-                    val state = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-                    val scope = androidx.compose.runtime.rememberCoroutineScope()
-                    val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { nav.sheets.remove(sheet) } }
-                    // у шторки своё окно, и значки его системных панелей Material берёт из системной темы, а не из нашей:
-                    // подменяем ночной режим, чтобы в тёмной теме приложения не было светлой полосы снизу и тёмных значков сверху
-                    val baseConf = androidx.compose.ui.platform.LocalConfiguration.current
-                    val dark = ru.weekmenu.app.ui.Look.dark
-                    val conf = remember(baseConf, dark) {
-                        android.content.res.Configuration(baseConf).apply {
-                            uiMode = (uiMode and android.content.res.Configuration.UI_MODE_NIGHT_MASK.inv()) or
-                                (if (dark) android.content.res.Configuration.UI_MODE_NIGHT_YES else android.content.res.Configuration.UI_MODE_NIGHT_NO)
-                        }
-                    }
-                    androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalConfiguration provides conf) {
-                    ModalBottomSheet(
-                        onDismissRequest = { nav.sheets.remove(sheet) }, sheetState = state, containerColor = Theme.butter,
-                        // шторка не залезает под строку состояния и вырез камеры
-                        modifier = Modifier.statusBarsPadding().padding(top = 12.dp),
-                        dragHandle = if (full) null else ({ Box(Modifier.padding(top = 10.dp, bottom = 6.dp).size(36.dp, 5.dp).clip(CircleShape).background(Theme.ink.copy(alpha = 0.25f))) }),
-                        contentWindowInsets = { androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0) },
-                    ) {
+                    ru.weekmenu.app.ui.AppSheet(handle = sheet !is Sheet.Recipe, onClosed = { nav.sheets.remove(sheet) }) { close ->
                         when (sheet) {
                             is Sheet.Recipe -> RecipeSheet(env, sheet.id, sheet.batch, close)
                             is Sheet.Swap -> SwapSheet(env, sheet.batch, close)
@@ -238,13 +216,12 @@ fun AppRoot(env: AppEnv) {
                             Sheet.PickFilters -> PickFiltersSheet(pick, close)
                         }
                     }
-                    }
                 }
             }
             ToastOverlay(env.toasts)
             MatchBanner(env.toasts)
         }
-        BackHandler(enabled = nav.mode == Nav.Mode.ONBOARDING && (nav.steps.size > 1 || nav.editing || (nav.steps.lastOrNull() ?: Step.WELCOME) != Step.WELCOME)) {
+        BackHandler(enabled = nav.sheets.isEmpty() && nav.mode == Nav.Mode.ONBOARDING && (nav.steps.size > 1 || nav.editing || (nav.steps.lastOrNull() ?: Step.WELCOME) != Step.WELCOME)) {
             nav.back()
         }
     }

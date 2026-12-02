@@ -198,7 +198,7 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
         }
         Column(Modifier.padding(horizontal = Theme.gutter).padding(bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(t("Что хочется?"), style = Theme.display(26f))
-            if (pick.twoOrMore) VoterBar(pick.people, pick.voter, pick::likeCount) { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); pick.voter = it }
+            if (pick.twoOrMore) VoterBar(pick.people, pick.voter, pick::likeCount) { pick.voter = it }
         }
         Box(Modifier.weight(1f)) {
             if (pick.mode == PickState.Mode.DECK) Deck(env, pick) else {

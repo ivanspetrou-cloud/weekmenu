@@ -239,6 +239,11 @@ fun Pill(text: String, fill: Color = Theme.paper, icon: ImageVector? = null) {
     }
 }
 
+/** Высота содержимого карточки блюда (меню и рецепты): все карточки в списках одной высоты. */
+val DishCardContent = 96.dp
+/** Размер картинки в карточке блюда. */
+val DishCardImage = 74.dp
+
 @Composable
 fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Schedule)
 

@@ -27,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
@@ -95,7 +96,7 @@ fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onS
             val fg = if (on) Theme.onInk else Theme.ink
             Row(
                 Modifier.weight(1f).clip(CircleShape).background(bg).semantics { this.selected = on }
-                    .clickable(role = Role.Tab) { onSelect(p.id) }.padding(vertical = 6.dp, horizontal = 8.dp),
+                    .clickable(role = Role.Tab) { if (!on) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); onSelect(p.id) }.padding(vertical = 6.dp, horizontal = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
             ) {
@@ -116,21 +117,23 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(74.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) {
-            DishImage(recipe.id, Modifier.size(74.dp), 14.dp)
+        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) {
+            DishImage(recipe.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp)
         }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        // одна высота у всех карточек: название до 2 строк, строка с калориями и временем, строка пометок
+        Column(Modifier.weight(1f).heightIn(min = ru.weekmenu.app.ui.DishCardContent), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
             Text(recipe.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
-            Flow(5.dp) {
+            Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
                 TimeTag(recipe.time)
-                if (pl.people.size > 1 && pl.isMatch(recipe)) Pill("♥ " + Loc.pick("совпадение", "match", "Treffer"), Theme.pink)
-                val cant = pl.whoCant(recipe)
-                if (cant.isNotEmpty() && cant.size < pl.people.size) Pill(Txt.doesntEat(cant.map { it.name }), Theme.pink)
             }
+            val match = pl.people.size > 1 && pl.isMatch(recipe)
+            val cant = pl.whoCant(recipe).takeIf { it.isNotEmpty() && it.size < pl.people.size }
             val others = pl.people.withIndex().filter { it.value.id != voter && pl.vote(it.value.id, recipe.id) != 0 }
-            if (others.isNotEmpty()) Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                others.forEach { (i, p) ->
+            if (match || cant != null || others.isNotEmpty()) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (match) Text("♥ " + Loc.pick("совпадение", "match", "Treffer"), style = Theme.body(12.5f, FontWeight.Bold, Theme.cherry), maxLines = 1)
+                else if (cant != null) Text(Txt.doesntEat(cant.map { it.name }), style = Theme.body(12.5f, FontWeight.Bold, Theme.cherry), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                if (!match) others.forEach { (i, p) ->
                     val yes = pl.vote(p.id, recipe.id) == 1
                     Row(Modifier.semantics(mergeDescendants = true) { contentDescription = Txt.wants(p.name, yes) },
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(3.dp)) {
@@ -157,6 +160,7 @@ fun VoteButton(like: Boolean, on: Boolean, onClick: () -> Unit) {
         Modifier.size(38.dp).scale(bump.value).clip(CircleShape).background(bg).border(2.dp, Theme.edge, CircleShape)
             .semantics { contentDescription = if (like) t("Нравится") else t("Не нравится"); selected = on }
             .clickable(role = Role.Button) {
+                ru.weekmenu.app.ui.Haptics.play(if (on) ru.weekmenu.app.ui.Haptics.Kind.OFF else if (like) ru.weekmenu.app.ui.Haptics.Kind.LIKE else ru.weekmenu.app.ui.Haptics.Kind.NOPE)
                 scope.launch {
                     bump.animateTo(1.25f, spring(dampingRatio = 0.5f, stiffness = Spring.StiffnessHigh))
                     bump.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessMedium))
