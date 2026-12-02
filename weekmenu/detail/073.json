@@ -2,67 +2,223 @@
  "wb-paneer-masala": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["ginger", "натри"],
-    ["garlic", "натри"],
-    ["bellpepper", "нарежь квадратами"],
-    ["tomato", "нарежь мелко"],
-    ["paneer", "нарежь кубиками 2 см"],
-    ["yogurt", "достань заранее, чтобы был комнатной температуры"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "bellpepper",
+     "нарежь квадратами 2 см"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "paneer",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "yogurt",
+     "достань заранее, чтобы он нагрелся до комнатной температуры"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь лук ({Q onion}), имбирь ({Q ginger}) и чеснок на масле ({Q butter}). {FRY 5}", "fire": "mid", "ok": "Лук золотистый."},
-    {"t": "Добавь перец ({Q bellpepper}), помидоры ({Q tomato}), куркуму, гарам масалу, зиру и хлопья чили. {STEW 8}", "fire": "low", "ok": "Помидоры превратились в густой соус."},
-    {"t": "Убавь огонь до минимума и вмешай йогурт ({Q yogurt}) по ложке.", "fire": "min", "why": "Холодный йогурт на сильном огне сворачивается хлопьями."},
-    {"t": "Положи панир ({Q paneer}), посоли и прогрей. {STEW 5}", "fire": "low", "ok": "Сыр мягкий, но держит форму."},
-    {"t": "Сбрызни лимоном ({Q lemon}), подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь панир."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь лук ({Q onion}), имбирь ({Q ginger}) и чеснок. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук золотистый."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}), помидоры ({Q tomato}), куркуму, гарам масалу, зиру и хлопья чили. {STEW 8}",
+     "fire": "low",
+     "ok": "Помидоры превратились в густой соус."
+    },
+    {
+     "t": "Убавь огонь до минимума и вмешай йогурт ({Q yogurt}) по ложке.",
+     "fire": "min",
+     "warn": "Холодный йогурт на сильном огне сворачивается хлопьями."
+    },
+    {
+     "t": "Положи панир ({Q paneer}), посоли и прогрей. {STEW 5}",
+     "fire": "low",
+     "ok": "Сыр мягкий, но держит форму."
+    },
+    {
+     "t": "Сбрызни лимонным соком ({Q lemon}) и подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
    "swap": "Панир — адыгейским сыром или тофу."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["ginger", "grate"],
-    ["garlic", "grate"],
-    ["bellpepper", "cut into squares"],
-    ["tomato", "chop finely"],
-    ["paneer", "cut into 2 cm cubes"],
-    ["yogurt", "take out ahead to reach room temperature"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "bellpepper",
+     "cut into 2 cm squares"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "paneer",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "yogurt",
+     "take out ahead so it comes to room temperature"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the onion ({Q onion}), ginger ({Q ginger}) and garlic in the butter ({Q butter}). {FRY 5}", "fire": "mid", "ok": "The onion is golden."},
-    {"t": "Add the pepper ({Q bellpepper}), tomatoes ({Q tomato}), turmeric, garam masala, cumin and chilli flakes. {STEW 8}", "fire": "low", "ok": "The tomatoes have become a thick sauce."},
-    {"t": "Turn the heat right down and stir in the yogurt ({Q yogurt}) a spoon at a time.", "fire": "min", "why": "Cold yogurt over high heat curdles."},
-    {"t": "Add the paneer ({Q paneer}), salt and heat through. {STEW 5}", "fire": "low", "ok": "The cheese is soft but holds its shape."},
-    {"t": "Squeeze over the lemon ({Q lemon}) and serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the paneer."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}), ginger ({Q ginger}) and garlic. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is golden."
+    },
+    {
+     "t": "Add the bell pepper ({Q bellpepper}), tomatoes ({Q tomato}), turmeric, garam masala, cumin and chili flakes. {STEW 8}",
+     "fire": "low",
+     "ok": "The tomatoes have become a thick sauce."
+    },
+    {
+     "t": "Turn the heat right down and stir in the yogurt ({Q yogurt}) a spoonful at a time.",
+     "fire": "min",
+     "warn": "Cold yogurt curdles over high heat."
+    },
+    {
+     "t": "Add the paneer ({Q paneer}), salt and heat through. {STEW 5}",
+     "fire": "low",
+     "ok": "The cheese is soft but holds its shape."
+    },
+    {
+     "t": "Squeeze over the lemon juice ({Q lemon}) and serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Paneer — halloumi or tofu."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["ginger", "reiben"],
-    ["garlic", "reiben"],
-    ["bellpepper", "in Quadrate schneiden"],
-    ["tomato", "fein hacken"],
-    ["paneer", "in 2 cm große Würfel schneiden"],
-    ["yogurt", "rechtzeitig herausnehmen, damit er Zimmertemperatur hat"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "bellpepper",
+     "in 2 cm große Quadrate schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "paneer",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "yogurt",
+     "rechtzeitig herausnehmen, damit er Zimmertemperatur hat"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Zwiebel ({Q onion}), Ingwer ({Q ginger}) und Knoblauch in Butter ({Q butter}) braten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist goldgelb."},
-    {"t": "Paprika ({Q bellpepper}), Tomaten ({Q tomato}), Kurkuma, Garam Masala, Kreuzkümmel und Chiliflocken dazugeben. {STEW 8}", "fire": "low", "ok": "Die Tomaten sind zu einer dicken Soße geworden."},
-    {"t": "Hitze ganz herunterdrehen und den Joghurt ({Q yogurt}) löffelweise einrühren.", "fire": "min", "why": "Kalter Joghurt flockt bei starker Hitze aus."},
-    {"t": "Paneer ({Q paneer}) dazugeben, salzen und erwärmen. {STEW 5}", "fire": "low", "ok": "Der Käse ist weich, behält aber die Form."},
-    {"t": "Mit Zitrone ({Q lemon}) beträufeln und mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, den Paneer zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und Zwiebel ({Q onion}), Ingwer ({Q ginger}) und Knoblauch anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldgelb."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}), Tomaten ({Q tomato}), Kurkuma, Garam Masala, Kreuzkümmel und Chiliflocken zugeben. {STEW 8}",
+     "fire": "low",
+     "ok": "Die Tomaten sind zu einer dicken Soße geworden."
+    },
+    {
+     "t": "Die Hitze ganz herunterschalten und den Joghurt ({Q yogurt}) löffelweise einrühren.",
+     "fire": "min",
+     "warn": "Kalter Joghurt gerinnt bei starker Hitze."
+    },
+    {
+     "t": "Den Paneer ({Q paneer}) zugeben, salzen und erwärmen. {STEW 5}",
+     "fire": "low",
+     "ok": "Der Käse ist weich, behält aber seine Form."
+    },
+    {
+     "t": "Mit Zitronensaft ({Q lemon}) beträufeln und mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
    "swap": "Paneer — Halloumi oder Tofu."
   }
@@ -70,278 +226,848 @@
  "wb-keralan-veg-stew": {
   "ru": {
    "prep": [
-    ["onion", "нарежь тонко"],
-    ["ginger", "нарежь соломкой"],
-    ["chili", "разрежь вдоль"],
-    ["potato", "нарежь кубиками 2 см"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "ginger",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "chili",
+     "разрежь вдоль"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь лук ({Q onion}), имбирь ({Q ginger}), чили ({Q chili}) и щепотку корицы на масле ({Q oil}). {FRY 4}", "fire": "mid", "ok": "Лук мягкий, но не подрумянился.", "why": "Это мягкое белое рагу — лук и специи не должны темнеть."},
-    {"t": "Добавь картофель ({Q potato}) и воду ({ML 100}). {STEW 10}", "fire": "low", "sub": ["Под крышкой."]},
-    {"t": "Положи овощную смесь ({Q frozenmix}) и кокосовое молоко ({Q coconutmilk}), посоли. {STEW 8}", "fire": "low", "ok": "Картофель мягкий, соус кремовый и светлый."},
-    {"t": "Добавь каплю уксуса и молотый перец, подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь рагу."
+    },
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), имбирь ({Q ginger}), чили ({Q chili}) и щепотку корицы. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий, но не зарумянился.",
+     "why": "Это мягкое светлое рагу, поэтому лук и специи не должны темнеть."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и воду ({ML 100}) и накрой крышкой. {STEW 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Положи овощную смесь ({Q frozenmix}), влей кокосовое молоко ({Q coconutmilk}) и посоли. {STEW 8}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко, соус кремовый и светлый."
+    },
+    {
+     "t": "Добавь каплю уксуса и молотый перец и подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь курицу или креветки. Рис — лепёшками."
+   "swap": "Можно добавить курицу или креветки. Рис — лепёшками."
   },
   "en": {
    "prep": [
-    ["onion", "slice thinly"],
-    ["ginger", "cut into matchsticks"],
-    ["chili", "split lengthways"],
-    ["potato", "cut into 2 cm cubes"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "ginger",
+     "cut into thin matchsticks"
+    ],
+    [
+     "chili",
+     "slit lengthwise"
+    ],
+    [
+     "potato",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the onion ({Q onion}), ginger ({Q ginger}), chilli ({Q chili}) and a pinch of cinnamon in the oil ({Q oil}). {FRY 4}", "fire": "mid", "ok": "The onion is soft but not browned.", "why": "This is a mild white stew — the onion and spices shouldn’t darken."},
-    {"t": "Add the potatoes ({Q potato}) and water ({ML 100}). {STEW 10}", "fire": "low", "sub": ["Covered."]},
-    {"t": "Add the mixed vegetables ({Q frozenmix}) and coconut milk ({Q coconutmilk}) and salt. {STEW 8}", "fire": "low", "ok": "The potatoes are soft and the sauce creamy and pale."},
-    {"t": "Add a drop of vinegar and ground pepper and serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the stew."
+    },
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), ginger ({Q ginger}), chili ({Q chili}) and a pinch of cinnamon. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft but not browned.",
+     "why": "This is a mild, pale stew, so the onion and spices shouldn't color."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}) and water ({ML 100}) and cover. {STEW 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Add the mixed vegetables ({Q frozenmix}), pour in the coconut milk ({Q coconutmilk}) and salt. {STEW 8}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced and the sauce creamy and pale."
+    },
+    {
+     "t": "Add a drop of vinegar and ground pepper and serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Add chicken or shrimp. Rice — flatbreads."
+   "swap": "Add chicken or shrimp. Rice — flatbread."
   },
   "de": {
    "prep": [
-    ["onion", "in dünne Scheiben schneiden"],
-    ["ginger", "in Stifte schneiden"],
-    ["chili", "längs halbieren"],
-    ["potato", "in 2 cm große Würfel schneiden"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "ginger",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "chili",
+     "längs aufschlitzen"
+    ],
+    [
+     "potato",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Zwiebel ({Q onion}), Ingwer ({Q ginger}), Chili ({Q chili}) und eine Prise Zimt im Öl ({Q oil}) braten. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich, aber nicht gebräunt.", "why": "Das ist ein milder, heller Eintopf — Zwiebel und Gewürze sollen nicht dunkel werden."},
-    {"t": "Kartoffeln ({Q potato}) und Wasser ({ML 100}) dazugeben. {STEW 10}", "fire": "low", "sub": ["Mit Deckel."]},
-    {"t": "Gemüsemischung ({Q frozenmix}) und Kokosmilch ({Q coconutmilk}) dazugeben und salzen. {STEW 8}", "fire": "low", "ok": "Die Kartoffeln sind weich, die Soße cremig und hell."},
-    {"t": "Einen Tropfen Essig und gemahlenen Pfeffer dazugeben und mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, den Eintopf zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Ingwer ({Q ginger}), Chili ({Q chili}) und eine Prise Zimt anschwitzen. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, aber nicht gebräunt.",
+     "why": "Das ist ein milder, heller Eintopf, Zwiebel und Gewürze sollen keine Farbe nehmen."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}) und Wasser ({ML 100}) zugeben und zudecken. {STEW 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Das Mischgemüse ({Q frozenmix}) zugeben, die Kokosmilch ({Q coconutmilk}) angießen und salzen. {STEW 8}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen, die Soße ist cremig und hell."
+    },
+    {
+     "t": "Einen Spritzer Essig und gemahlenen Pfeffer zugeben und mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
-   "swap": "Hähnchen oder Garnelen dazu. Reis — Fladenbrot."
+   "swap": "Hähnchen oder Garnelen dazugeben. Reis — Fladenbrot."
   }
  },
  "wb-sesame-noodle-salad": {
   "ru": {
    "prep": [
-    ["carrot", "нарежь тонкой соломкой"],
-    ["cucumber", "нарежь тонкой соломкой"],
-    ["tofu", "промокни и нарежь кубиками"],
-    ["cilantro", "порежь"],
-    ["greenonion", "порежь"]
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "tofu",
+     "промокни и нарежь кубиками 1,5 см"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Отвари тонкую лапшу ({Q noodles}). {BOIL 6}", "fire": "high", "sub": ["Промой холодной водой и слей."], "why": "Холодная вода смывает крахмал — лапша не слипнется в салате."},
-    {"t": "Смешай масло ({Q oil}), соевый соус ({Q soy}) и сок лайма ({Q lime})."},
-    {"t": "Перемешай лапшу с морковью ({Q carrot}), огурцом ({Q cucumber}), тофу ({Q tofu}) и заправкой."},
-    {"t": "Посыпь кинзой ({Q cilantro}), зелёным луком ({Q greenonion}) и кунжутом ({Q sesame}).", "par": "Хорошо берётся с собой — заправку можно залить утром."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари тонкую лапшу ({Q noodles}). {BOIL 6}",
+     "fire": "high",
+     "sub": [
+      "Промой холодной водой и слей."
+     ],
+     "why": "Холодная вода смывает крахмал, и лапша не слипнется в салате."
+    },
+    {
+     "tool": "Небольшая миска",
+     "t": "Смешай масло ({Q oil}), соевый соус ({Q soy}) и сок лайма ({Q lime})."
+    },
+    {
+     "tool": "Большая миска",
+     "t": "Перемешай лапшу с морковью ({Q carrot}), огурцом ({Q cucumber}), тофу ({Q tofu}) и заправкой."
+    },
+    {
+     "t": "Посыпь кинзой ({Q cilantro}), зелёным луком ({Q greenonion}) и кунжутом ({Q sesame}).",
+     "par": "Салат удобно брать с собой — заправить его можно утром."
+    }
    ],
-   "swap": "Добавь ложку арахисовой пасты в заправку. Тофу — курицей."
+   "swap": "Добавь в заправку 1 ст. л. арахисовой пасты. Тофу — курицей."
   },
   "en": {
    "prep": [
-    ["carrot", "cut into thin matchsticks"],
-    ["cucumber", "cut into thin matchsticks"],
-    ["tofu", "pat dry and cube"],
-    ["cilantro", "chop"],
-    ["greenonion", "chop"]
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "cucumber",
+     "cut into thin matchsticks"
+    ],
+    [
+     "tofu",
+     "pat dry and cut into 1.5 cm cubes"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Boil the thin noodles ({Q noodles}). {BOIL 6}", "fire": "high", "sub": ["Rinse in cold water and drain."], "why": "Cold water washes off starch so the noodles don’t clump in the salad."},
-    {"t": "Mix the oil ({Q oil}), soy sauce ({Q soy}) and lime juice ({Q lime})."},
-    {"t": "Toss the noodles with the carrot ({Q carrot}), cucumber ({Q cucumber}), tofu ({Q tofu}) and dressing."},
-    {"t": "Sprinkle with the cilantro ({Q cilantro}), green onion ({Q greenonion}) and sesame ({Q sesame}).", "par": "Packs well — you can dress it in the morning."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the thin noodles ({Q noodles}). {BOIL 6}",
+     "fire": "high",
+     "sub": [
+      "Rinse under cold water and drain."
+     ],
+     "why": "Cold water washes off the starch so the noodles don't clump in the salad."
+    },
+    {
+     "tool": "Small bowl",
+     "t": "Whisk the oil ({Q oil}), soy sauce ({Q soy}) and lime juice ({Q lime})."
+    },
+    {
+     "tool": "Large bowl",
+     "t": "Toss the noodles with the carrot ({Q carrot}), cucumber ({Q cucumber}), tofu ({Q tofu}) and dressing."
+    },
+    {
+     "t": "Sprinkle with cilantro ({Q cilantro}), green onion ({Q greenonion}) and sesame seeds ({Q sesame}).",
+     "par": "Packs well for lunch — dress it in the morning."
+    }
    ],
-   "swap": "Add a spoon of peanut butter to the dressing. Tofu — chicken."
+   "swap": "Add 1 tbsp peanut butter to the dressing. Tofu — chicken."
   },
   "de": {
    "prep": [
-    ["carrot", "in feine Stifte schneiden"],
-    ["cucumber", "in feine Stifte schneiden"],
-    ["tofu", "trocken tupfen und würfeln"],
-    ["cilantro", "hacken"],
-    ["greenonion", "hacken"]
+    [
+     "carrot",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "cucumber",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "tofu",
+     "trocken tupfen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Dünne Nudeln ({Q noodles}) kochen. {BOIL 6}", "fire": "high", "sub": ["Kalt abspülen und abtropfen lassen."], "why": "Kaltes Wasser spült die Stärke ab, damit die Nudeln im Salat nicht kleben."},
-    {"t": "Öl ({Q oil}), Sojasoße ({Q soy}) und Limettensaft ({Q lime}) verrühren."},
-    {"t": "Nudeln mit Karotte ({Q carrot}), Gurke ({Q cucumber}), Tofu ({Q tofu}) und Dressing mischen."},
-    {"t": "Mit Koriander ({Q cilantro}), Frühlingszwiebel ({Q greenonion}) und Sesam ({Q sesame}) bestreuen.", "par": "Gut zum Mitnehmen — das Dressing kann morgens dazu."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die dünnen Nudeln ({Q noodles}) kochen. {BOIL 6}",
+     "fire": "high",
+     "sub": [
+      "Kalt abspülen und abtropfen lassen."
+     ],
+     "why": "Kaltes Wasser spült die Stärke ab, so kleben die Nudeln im Salat nicht."
+    },
+    {
+     "tool": "Kleine Schüssel",
+     "t": "Öl ({Q oil}), Sojasoße ({Q soy}) und Limettensaft ({Q lime}) verrühren."
+    },
+    {
+     "tool": "Große Schüssel",
+     "t": "Die Nudeln mit Karotte ({Q carrot}), Gurke ({Q cucumber}), Tofu ({Q tofu}) und Dressing mischen."
+    },
+    {
+     "t": "Mit Koriander ({Q cilantro}), Frühlingszwiebel ({Q greenonion}) und Sesam ({Q sesame}) bestreuen.",
+     "par": "Lässt sich gut mitnehmen — morgens anmachen."
+    }
    ],
-   "swap": "Einen Löffel Erdnussbutter ins Dressing. Tofu — Hähnchen."
+   "swap": "1 EL Erdnussbutter ins Dressing geben. Tofu — Hähnchen."
   }
  },
  "wb-beanburger": {
   "ru": {
    "prep": [
-    ["beans", "слей, промой и хорошо обсуши"],
-    ["carrot", "натри мелко"],
-    ["onion", "нарежь очень мелко"],
-    ["bellpepper", "нарежь очень мелко"],
-    ["egg", "взбей"],
-    ["bun", "разрежь пополам"],
-    ["tomato", "нарежь кружками"],
-    ["lettuce", "промой"]
+    [
+     "beans",
+     "слей, промой и хорошо обсуши"
+    ],
+    [
+     "carrot",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "bellpepper",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "egg",
+     "взбей"
+    ],
+    [
+     "bun",
+     "разрежь пополам"
+    ],
+    [
+     "tomato",
+     "нарежь кружками"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ]
    ],
    "steps": [
-    {"t": "Разомни фасоль ({Q beans}) вилкой, оставив немного целых бобов.", "why": "Если пробить в пюре, котлеты станут липкими и вязкими."},
-    {"t": "Вмешай морковь ({Q carrot}), лук ({Q onion}), перец ({Q bellpepper}), хлопья ({Q oats}), яйцо ({Q egg}), зиру, кориандр, соль и перец. Дай постоять 10 минут.", "ok": "Масса держит форму, не липнет к мокрым рукам.", "why": "Хлопья впитывают влагу и связывают котлету."},
-    {"t": "Сформуй котлеты толщиной 2 см и смажь маслом ({Q oil}). {AIR 200 14}", "sub": ["Переверни аккуратно на середине."], "ok": "Котлеты с корочкой и держат форму."},
-    {"t": "{TOAST}", "sub": ["Подсуши булочки ({Q bun}) срезом."]},
-    {"t": "Собери бургер: йогурт ({Q yogurt}), салат ({Q lettuce}), котлета, помидор ({Q tomato})."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни фасоль ({Q beans}) вилкой, оставив часть бобов целыми.",
+     "why": "Если пробить фасоль в пюре, котлеты станут липкими и вязкими."
+    },
+    {
+     "t": "Вмешай морковь ({Q carrot}), лук ({Q onion}), перец ({Q bellpepper}), хлопья ({Q oats}), яйцо ({Q egg}), зиру, кориандр, соль и перец и дай постоять 10 мин.",
+     "ok": "Масса держит форму и не липнет к мокрым рукам.",
+     "why": "Хлопья впитывают влагу и связывают котлету."
+    },
+    {
+     "tool": "Аэрогриль, кисточка",
+     "t": "Сформуй котлеты толщиной 2 см, смажь маслом ({Q oil}) и выложи в корзину. {AIR 200 14}",
+     "sub": [
+      "На середине аккуратно переверни."
+     ],
+     "ok": "У котлет корочка, они держат форму.",
+     "warn": "Нет аэрогриля — жарь на сковороде по 4 мин с каждой стороны."
+    },
+    {
+     "t": "Подсуши булочки ({Q bun}) срезом. {TOAST}"
+    },
+    {
+     "t": "Собери бургер: йогурт ({Q yogurt}), салат ({Q lettuce}), котлета, помидор ({Q tomato})."
+    }
    ],
-   "swap": "Аэрогриль — сковорода, по 4 минуты с каждой стороны. Фасоль — нутом."
+   "swap": "Фасоль — нутом."
   },
   "en": {
    "prep": [
-    ["beans", "drain, rinse and dry well"],
-    ["carrot", "grate finely"],
-    ["onion", "chop very finely"],
-    ["bellpepper", "chop very finely"],
-    ["egg", "beat"],
-    ["bun", "split"],
-    ["tomato", "slice"],
-    ["lettuce", "rinse"]
+    [
+     "beans",
+     "drain, rinse and dry well"
+    ],
+    [
+     "carrot",
+     "grate finely"
+    ],
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "bellpepper",
+     "dice very finely"
+    ],
+    [
+     "egg",
+     "beat"
+    ],
+    [
+     "bun",
+     "split"
+    ],
+    [
+     "tomato",
+     "slice into rounds"
+    ],
+    [
+     "lettuce",
+     "wash and dry"
+    ]
    ],
    "steps": [
-    {"t": "Mash the beans ({Q beans}) with a fork, leaving a few whole.", "why": "Blitzed smooth, the patties turn sticky and gummy."},
-    {"t": "Mix in the carrot ({Q carrot}), onion ({Q onion}), pepper ({Q bellpepper}), oats ({Q oats}), egg ({Q egg}), cumin, coriander, salt and pepper. Rest for 10 minutes.", "ok": "The mix holds its shape and doesn’t stick to wet hands.", "why": "The oats soak up moisture and bind the patty."},
-    {"t": "Shape 2 cm thick patties and brush with the oil ({Q oil}). {AIR 200 14}", "sub": ["Turn carefully halfway."], "ok": "The patties are crusted and hold together."},
-    {"t": "{TOAST}", "sub": ["Toast the cut sides of the buns ({Q bun})."]},
-    {"t": "Build the burger: yogurt ({Q yogurt}), lettuce ({Q lettuce}), patty, tomato ({Q tomato})."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the beans ({Q beans}) with a fork, leaving some whole.",
+     "why": "Puréed beans make the patties gluey and sticky."
+    },
+    {
+     "t": "Stir in the carrot ({Q carrot}), onion ({Q onion}), bell pepper ({Q bellpepper}), oats ({Q oats}), egg ({Q egg}), cumin, coriander, salt and pepper and let stand for 10 min.",
+     "ok": "The mixture holds its shape and doesn't stick to wet hands.",
+     "why": "The oats absorb moisture and bind the patties."
+    },
+    {
+     "tool": "Air fryer, pastry brush",
+     "t": "Shape into 2 cm thick patties, brush with the oil ({Q oil}) and put in the basket. {AIR 200 14}",
+     "sub": [
+      "Flip carefully halfway through."
+     ],
+     "ok": "The patties are crusty and hold their shape.",
+     "warn": "No air fryer? Pan-fry 4 min per side."
+    },
+    {
+     "t": "Toast the cut sides of the buns ({Q bun}). {TOAST}"
+    },
+    {
+     "t": "Build the burgers: yogurt ({Q yogurt}), lettuce ({Q lettuce}), patty, tomato ({Q tomato})."
+    }
    ],
-   "swap": "No air fryer — a pan, 4 minutes each side. Beans — chickpeas."
+   "swap": "Beans — chickpeas."
   },
   "de": {
    "prep": [
-    ["beans", "abgießen, abspülen und gut trocknen"],
-    ["carrot", "fein reiben"],
-    ["onion", "sehr fein hacken"],
-    ["bellpepper", "sehr fein hacken"],
-    ["egg", "verquirlen"],
-    ["bun", "aufschneiden"],
-    ["tomato", "in Scheiben schneiden"],
-    ["lettuce", "waschen"]
+    [
+     "beans",
+     "abgießen, abspülen und gut trocknen"
+    ],
+    [
+     "carrot",
+     "fein reiben"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "bellpepper",
+     "sehr fein würfeln"
+    ],
+    [
+     "egg",
+     "verquirlen"
+    ],
+    [
+     "bun",
+     "aufschneiden"
+    ],
+    [
+     "tomato",
+     "in Scheiben schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen und trocken schleudern"
+    ]
    ],
    "steps": [
-    {"t": "Bohnen ({Q beans}) mit der Gabel zerdrücken, einige ganz lassen.", "why": "Ganz püriert werden die Patties klebrig und zäh."},
-    {"t": "Karotte ({Q carrot}), Zwiebel ({Q onion}), Paprika ({Q bellpepper}), Haferflocken ({Q oats}), Ei ({Q egg}), Kreuzkümmel, Koriander, Salz und Pfeffer untermischen. 10 Minuten ruhen lassen.", "ok": "Die Masse hält die Form und klebt nicht an nassen Händen.", "why": "Die Haferflocken nehmen Feuchtigkeit auf und binden das Patty."},
-    {"t": "2 cm dicke Patties formen und mit Öl ({Q oil}) bestreichen. {AIR 200 14}", "sub": ["Nach der Hälfte vorsichtig wenden."], "ok": "Die Patties haben eine Kruste und halten zusammen."},
-    {"t": "{TOAST}", "sub": ["Die Brötchen ({Q bun}) auf der Schnittfläche rösten."]},
-    {"t": "Burger zusammensetzen: Joghurt ({Q yogurt}), Salat ({Q lettuce}), Patty, Tomate ({Q tomato})."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Bohnen ({Q beans}) mit der Gabel zerdrücken, einige ganz lassen.",
+     "why": "Püriert werden die Bratlinge klebrig und zäh."
+    },
+    {
+     "t": "Karotte ({Q carrot}), Zwiebel ({Q onion}), Paprika ({Q bellpepper}), Haferflocken ({Q oats}), Ei ({Q egg}), Kreuzkümmel, Koriander, Salz und Pfeffer unterrühren und 10 Min. ruhen lassen.",
+     "ok": "Die Masse hält die Form und klebt nicht an nassen Händen.",
+     "why": "Die Flocken nehmen Feuchtigkeit auf und binden die Bratlinge."
+    },
+    {
+     "tool": "Heißluftfritteuse, Pinsel",
+     "t": "2 cm dicke Bratlinge formen, mit Öl ({Q oil}) bestreichen und in den Korb legen. {AIR 200 14}",
+     "sub": [
+      "Nach der Hälfte vorsichtig wenden."
+     ],
+     "ok": "Die Bratlinge haben eine Kruste und halten die Form.",
+     "warn": "Ohne Heißluftfritteuse in der Pfanne pro Seite 4 Min. braten."
+    },
+    {
+     "t": "Die Brötchen ({Q bun}) auf der Schnittfläche rösten. {TOAST}"
+    },
+    {
+     "t": "Burger zusammensetzen: Joghurt ({Q yogurt}), Salat ({Q lettuce}), Bratling, Tomate ({Q tomato})."
+    }
    ],
-   "swap": "Ohne Heißluftfritteuse — Pfanne, je Seite 4 Minuten. Bohnen — Kichererbsen."
+   "swap": "Bohnen — Kichererbsen."
   }
  },
  "wb-sabich": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кружками 1 см, посоли"],
-    ["tomato", "нарежь мелкими кубиками"],
-    ["cucumber", "нарежь мелкими кубиками"],
-    ["onion", "нарежь очень мелко"],
-    ["parsley", "порежь"]
+    [
+     "eggplant",
+     "нарежь кружками 1 см и посоли"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смажь баклажан ({Q eggplant}) маслом ({Q oil}). {AIR 200 12}", "ok": "Кружки мягкие и золотистые."},
-    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди, очисти и нарежь кружками."]},
-    {"t": "Смешай помидор ({Q tomato}), огурец ({Q cucumber}), лук ({Q onion}) и петрушку ({Q parsley}), заправь половиной лимонного сока ({Q lemon 1/2}) и солью.", "why": "Это израильский салат — мелкая нарезка, чтобы удобно было в пите."},
-    {"t": "Разведи тахини ({Q tahini}) водой и оставшимся лимонным соком до консистенции жидкой сметаны.", "ok": "Соус светлый и гладкий.", "why": "Сначала тахини загустеет, потом с водой станет жидким — продолжай мешать."},
-    {"t": "Прогрей питу ({Q pita}), наполни баклажаном, яйцом и салатом, полей тахини."}
+    {
+     "tool": "Кисточка, аэрогриль",
+     "t": "Смажь баклажан ({Q eggplant}) маслом ({Q oil}) и выложи в корзину. {AIR 200 12}",
+     "ok": "Кружки мягкие и золотистые.",
+     "par": "Пока готовится баклажан, свари яйцо."
+    },
+    {
+     "tool": "Ковшик",
+     "t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Остуди, очисти и нарежь кружками."
+     ]
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай помидор ({Q tomato}), огурец ({Q cucumber}), лук ({Q onion}) и петрушку ({Q parsley}) и заправь половиной лимонного сока ({Q lemon 0.5}) и солью.",
+     "why": "Это израильский салат: овощи режут мелко, чтобы их было удобно класть в питу."
+    },
+    {
+     "tool": "Миска, ложка",
+     "t": "Разведи тахини ({Q tahini}) водой и оставшимся лимонным соком ({Q lemon 0.5}) до консистенции жидкой сметаны.",
+     "ok": "Соус светлый и гладкий.",
+     "why": "Сначала тахини загустеет, а с водой станет жидким — продолжай мешать."
+    },
+    {
+     "t": "Прогрей питу ({Q pita}), наполни её баклажаном, яйцом и салатом и полей тахини."
+    }
    ],
-   "swap": "Добавь хумус или маринованные огурцы. Пита — лавашом."
+   "swap": "Можно добавить хумус или маринованные огурцы. Питу — лавашом."
   },
   "en": {
    "prep": [
-    ["eggplant", "slice 1 cm thick and salt"],
-    ["tomato", "dice small"],
-    ["cucumber", "dice small"],
-    ["onion", "chop very finely"],
-    ["parsley", "chop"]
+    [
+     "eggplant",
+     "slice into 1 cm rounds and salt"
+    ],
+    [
+     "tomato",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "cucumber",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Brush the eggplant ({Q eggplant}) with the oil ({Q oil}). {AIR 200 12}", "ok": "The slices are soft and golden."},
-    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool, peel and slice."]},
-    {"t": "Mix the tomato ({Q tomato}), cucumber ({Q cucumber}), onion ({Q onion}) and parsley ({Q parsley}) and dress with half the lemon juice ({Q lemon 1/2}) and salt.", "why": "This is Israeli salad — finely diced so it fits in the pita."},
-    {"t": "Thin the tahini ({Q tahini}) with water and the rest of the lemon juice to the thickness of thin sour cream.", "ok": "The sauce is pale and smooth.", "why": "Tahini seizes up first, then loosens with water — keep stirring."},
-    {"t": "Warm the pita ({Q pita}), fill with eggplant, egg and salad and drizzle with tahini."}
+    {
+     "tool": "Pastry brush, air fryer",
+     "t": "Brush the eggplant ({Q eggplant}) with the oil ({Q oil}) and put in the basket. {AIR 200 12}",
+     "ok": "The slices are soft and golden.",
+     "par": "While the eggplant cooks, boil the egg."
+    },
+    {
+     "tool": "Small pot",
+     "t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Cool, peel and slice."
+     ]
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the tomato ({Q tomato}), cucumber ({Q cucumber}), onion ({Q onion}) and parsley ({Q parsley}) and dress with half the lemon juice ({Q lemon 0.5}) and salt.",
+     "why": "This is Israeli salad: diced small so it fits easily into pita."
+    },
+    {
+     "tool": "Bowl, spoon",
+     "t": "Thin the tahini ({Q tahini}) with water and the remaining lemon juice ({Q lemon 0.5}) to the consistency of runny yogurt.",
+     "ok": "The sauce is pale and smooth.",
+     "why": "Tahini thickens at first, then loosens as you add water — keep stirring."
+    },
+    {
+     "t": "Warm the pita ({Q pita}), fill it with the eggplant, egg and salad and drizzle with the tahini."
+    }
    ],
    "swap": "Add hummus or pickles. Pita — lavash."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 1 cm dicke Scheiben schneiden und salzen"],
-    ["tomato", "klein würfeln"],
-    ["cucumber", "klein würfeln"],
-    ["onion", "sehr fein hacken"],
-    ["parsley", "hacken"]
+    [
+     "eggplant",
+     "in 1 cm dicke Scheiben schneiden und salzen"
+    ],
+    [
+     "tomato",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "cucumber",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Aubergine ({Q eggplant}) mit Öl ({Q oil}) bestreichen. {AIR 200 12}", "ok": "Die Scheiben sind weich und goldbraun."},
-    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen, schälen und in Scheiben schneiden."]},
-    {"t": "Tomate ({Q tomato}), Gurke ({Q cucumber}), Zwiebel ({Q onion}) und Petersilie ({Q parsley}) mischen und mit der Hälfte des Zitronensafts ({Q lemon 1/2}) und Salz anmachen.", "why": "Das ist israelischer Salat — fein gewürfelt, damit er in die Pita passt."},
-    {"t": "Tahini ({Q tahini}) mit Wasser und dem restlichen Zitronensaft zu einer Soße wie dünner Schmand verrühren.", "ok": "Die Soße ist hell und glatt.", "why": "Tahini wird erst fest und dann mit Wasser flüssig — weiterrühren."},
-    {"t": "Pita ({Q pita}) erwärmen, mit Aubergine, Ei und Salat füllen und mit Tahini beträufeln."}
+    {
+     "tool": "Pinsel, Heißluftfritteuse",
+     "t": "Die Aubergine ({Q eggplant}) mit Öl ({Q oil}) bestreichen und in den Korb legen. {AIR 200 12}",
+     "ok": "Die Scheiben sind weich und goldbraun.",
+     "par": "Während die Aubergine gart, das Ei kochen."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Abschrecken, schälen und in Scheiben schneiden."
+     ]
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Tomate ({Q tomato}), Gurke ({Q cucumber}), Zwiebel ({Q onion}) und Petersilie ({Q parsley}) mischen und mit der Hälfte des Zitronensafts ({Q lemon 0.5}) und Salz anmachen.",
+     "why": "Das ist israelischer Salat: fein geschnitten, damit er gut in die Pita passt."
+    },
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Tahini ({Q tahini}) mit Wasser und dem restlichen Zitronensaft ({Q lemon 0.5}) zu einer flüssigen Soße verrühren.",
+     "ok": "Die Soße ist hell und glatt.",
+     "why": "Tahini wird erst dick und mit mehr Wasser wieder flüssig — weiterrühren."
+    },
+    {
+     "t": "Die Pita ({Q pita}) erwärmen, mit Aubergine, Ei und Salat füllen und mit Tahini beträufeln."
+    }
    ],
-   "swap": "Hummus oder Gewürzgurken dazu. Pita — Lavasch."
+   "swap": "Hummus oder Gewürzgurken dazugeben. Pita — Lavasch."
   }
  },
  "wb-garden-bulgur": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["celery", "нарежь мелко"],
-    ["mushrooms", "нарежь"],
-    ["chickpeas", "промой"],
-    ["dill", "порежь"],
-    ["", "Разведи бульон: {ML 160} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "celery",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 160} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), сельдерей ({Q celery}) и грибы ({Q mushrooms}) на масле ({Q butter}). {FRY 6}", "fire": "midhigh", "ok": "Грибы подрумянились."},
-    {"t": "Всыпь булгур ({Q bulgur}) и прогрей минуту, помешивая.", "why": "Обжаренный булгур остаётся рассыпчатым и пахнет орехом."},
-    {"t": "Влей бульон, добавь травы. {STEW 15}", "fire": "min", "sub": ["Под крышкой, не мешай."], "ok": "Бульон впитался, булгур мягкий."},
-    {"t": "Вмешай нут ({Q chickpeas}), посоли, поперчи и прогрей 2 минуты."},
-    {"t": "Посыпь укропом ({Q dill})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь лук ({Q onion}), сельдерей ({Q celery}) и грибы ({Q mushrooms}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Грибы зарумянились."
+    },
+    {
+     "t": "Всыпь булгур ({Q bulgur}) и прогрей, помешивая, 1 мин.",
+     "why": "Обжаренный булгур остаётся рассыпчатым и пахнет орехом."
+    },
+    {
+     "t": "Влей бульон, добавь травы, доведи до кипения, убавь огонь и накрой крышкой. {STEW 15}",
+     "fire": "min",
+     "sub": [
+      "Не мешай."
+     ],
+     "ok": "Бульон впитался, булгур мягкий."
+    },
+    {
+     "t": "Вмешай нут ({Q chickpeas}), посоли, поперчи и прогрей 2 мин."
+    },
+    {
+     "t": "Посыпь укропом ({Q dill})."
+    }
    ],
-   "swap": "Булгур — гречкой. Добавь фету или йогурт."
+   "swap": "Булгур — гречкой. Можно добавить фету или йогурт."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["celery", "chop finely"],
-    ["mushrooms", "chop"],
-    ["chickpeas", "rinse"],
-    ["dill", "chop"],
-    ["", "Make the stock: {ML 160} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "celery",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 160} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), celery ({Q celery}) and mushrooms ({Q mushrooms}) in the butter ({Q butter}). {FRY 6}", "fire": "midhigh", "ok": "The mushrooms are browned."},
-    {"t": "Add the bulgur ({Q bulgur}) and stir for a minute.", "why": "Toasted bulgur stays fluffy and smells nutty."},
-    {"t": "Pour in the stock and add herbs. {STEW 15}", "fire": "min", "sub": ["Covered, without stirring."], "ok": "The stock is absorbed and the bulgur tender."},
-    {"t": "Stir in the chickpeas ({Q chickpeas}), season and heat for 2 minutes."},
-    {"t": "Sprinkle with the dill ({Q dill})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}), celery ({Q celery}) and mushrooms ({Q mushrooms}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The mushrooms are browned."
+    },
+    {
+     "t": "Add the bulgur ({Q bulgur}) and toast for 1 min, stirring.",
+     "why": "Toasted bulgur stays fluffy and smells nutty."
+    },
+    {
+     "t": "Pour in the stock, add the herbs, bring to a boil, lower the heat and cover. {STEW 15}",
+     "fire": "min",
+     "sub": [
+      "Don't stir."
+     ],
+     "ok": "The stock has been absorbed and the bulgur is tender."
+    },
+    {
+     "t": "Stir in the chickpeas ({Q chickpeas}), season with salt and pepper and heat for 2 min."
+    },
+    {
+     "t": "Sprinkle with dill ({Q dill})."
+    }
    ],
    "swap": "Bulgur — buckwheat. Add feta or yogurt."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["celery", "fein hacken"],
-    ["mushrooms", "hacken"],
-    ["chickpeas", "abspülen"],
-    ["dill", "hacken"],
-    ["", "Brühe ansetzen: {ML 160} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 160} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Sellerie ({Q celery}) und Pilze ({Q mushrooms}) in Butter ({Q butter}) braten. {FRY 6}", "fire": "midhigh", "ok": "Die Pilze sind gebräunt."},
-    {"t": "Bulgur ({Q bulgur}) dazugeben und eine Minute rühren.", "why": "Angerösteter Bulgur bleibt locker und duftet nussig."},
-    {"t": "Brühe angießen und Kräuter dazugeben. {STEW 15}", "fire": "min", "sub": ["Mit Deckel, nicht rühren."], "ok": "Die Brühe ist aufgesogen, der Bulgur weich."},
-    {"t": "Kichererbsen ({Q chickpeas}) unterrühren, würzen und 2 Minuten erwärmen."},
-    {"t": "Mit Dill ({Q dill}) bestreuen."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und Zwiebel ({Q onion}), Sellerie ({Q celery}) und Pilze ({Q mushrooms}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Pilze sind gebräunt."
+    },
+    {
+     "t": "Den Bulgur ({Q bulgur}) zugeben und 1 Min. unter Rühren anrösten.",
+     "why": "Angerösteter Bulgur bleibt körnig und duftet nussig."
+    },
+    {
+     "t": "Die Brühe angießen, Kräuter zugeben, aufkochen, die Hitze reduzieren und zudecken. {STEW 15}",
+     "fire": "min",
+     "sub": [
+      "Nicht rühren."
+     ],
+     "ok": "Die Brühe ist aufgesogen, der Bulgur weich."
+    },
+    {
+     "t": "Die Kichererbsen ({Q chickpeas}) unterrühren, salzen, pfeffern und 2 Min. erwärmen."
+    },
+    {
+     "t": "Mit Dill ({Q dill}) bestreuen."
+    }
    ],
-   "swap": "Bulgur — Buchweizen. Feta oder Joghurt dazu."
+   "swap": "Bulgur — Buchweizen. Feta oder Joghurt dazugeben."
   }
  }
 }
