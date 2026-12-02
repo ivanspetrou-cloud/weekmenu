@@ -37,6 +37,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -90,10 +91,10 @@ fun CookMode(
             val s = stepOf(pager.currentPage)
             Text(if (s < 0) t("Подготовка") else "${s + 1} / $stepCount", style = Theme.body(14f, FontWeight.Bold, Theme.inkSoft).copy(fontFeatureSettings = "tnum"))
         }
-        // прогресс: сделанные и текущий шаг — красные
+        // прогресс — где ты сейчас: до текущего шага включительно; назад — полоска укорачивается
         Row(Modifier.fillMaxWidth().padding(horizontal = Theme.gutter, vertical = 14.dp), horizontalArrangement = Arrangement.spacedBy(5.dp)) {
             for (i in 0 until stepCount) {
-                val on = i in done || i <= stepOf(pager.currentPage)
+                val on = i <= stepOf(pager.currentPage)
                 val c by animateColorAsState(if (on) Theme.cherry else Theme.ink.copy(alpha = 0.15f), label = "seg")
                 Box(Modifier.weight(1f).height(6.dp).clip(CircleShape).background(c))
             }
@@ -116,7 +117,8 @@ fun CookMode(
         val i = stepOf(pager.currentPage)
         val last = pager.currentPage == pages - 1
         Row(Modifier.fillMaxWidth().padding(start = Theme.gutter, end = Theme.gutter, top = 8.dp, bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            PrimaryButton("← " + t("Назад"), Modifier.weight(0.38f), color = Theme.paper, textColor = Theme.ink, enabled = pager.currentPage > 0) {
+            // на первом экране «Назад» некуда — кнопка заметно приглушена
+            PrimaryButton("← " + t("Назад"), Modifier.weight(0.38f).alpha(if (pager.currentPage > 0) 1f else 0.35f), color = Theme.paper, textColor = Theme.ink, enabled = pager.currentPage > 0) {
                 scope.launch { pager.animateScrollToPage(pager.currentPage - 1) }
             }
             val label = when {
