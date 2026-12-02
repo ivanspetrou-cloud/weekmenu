@@ -241,13 +241,13 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
                         val sel = a.factor == Activity.of(person.activity).factor
                         Row(
                             Modifier.fillMaxWidth().padding(vertical = 2.dp).clip(RoundedCornerShape(12.dp))
-                                .background(if (sel) Theme.mint else Color.Transparent)
+                                .background(if (sel) Theme.selected else Color.Transparent)
                                 .pressable { open = false; vm.edit(index) { it.copy(activity = a.factor) } }
                                 .padding(horizontal = 12.dp, vertical = 9.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Column(Modifier.weight(1f)) { Text(a.title, style = Theme.body(15f, FontWeight.SemiBold)); Text(a.hint, style = Theme.small) }
-                            if (sel) Icon(Icons.Filled.Check, null, tint = Theme.ink, modifier = Modifier.size(20.dp))
+                            Column(Modifier.weight(1f)) { Text(a.title, style = Theme.body(15f, FontWeight.SemiBold, Theme.fg(sel))); Text(a.hint, style = Theme.small.copy(color = Theme.fgSoft(sel))) }
+                            if (sel) Icon(Icons.Filled.Check, null, tint = Theme.fg(sel), modifier = Modifier.size(20.dp))
                         }
                     }
                 }
@@ -326,8 +326,9 @@ fun GoalsScreen(env: AppEnv, header: @Composable () -> Unit) {
                     OptionRow(g.title, g.hint, selected = p.goal == g.id, disabled = (c0?.minor ?: false) && g.id != "balance",
                         onClick = { env.update { s -> s.copy(people = s.people.toMutableList().also { it[i] = it[i].copy(goal = g.id) }) } }) {
                         Column(horizontalAlignment = Alignment.End) {
-                            Text(c?.let { Loc.nf(it.kcal) } ?: "—", style = Theme.body(17f, FontWeight.ExtraBold))
-                            Text(Loc.pick("ккал", "kcal", "kcal"), style = Theme.small)
+                            val sel = p.goal == g.id
+                            Text(c?.let { Loc.nf(it.kcal) } ?: "—", style = Theme.body(17f, FontWeight.ExtraBold, Theme.fg(sel)))
+                            Text(Loc.pick("ккал", "kcal", "kcal"), style = Theme.small.copy(color = Theme.fgSoft(sel)))
                         }
                     }
                 }
@@ -367,7 +368,9 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 row.forEach { d ->
                     val on = env.state.has(d.id)
-                    val fill = androidx.compose.animation.animateColorAsState(if (on) Theme.mint else Theme.paper, label = "dev").value
+                    val fill = androidx.compose.animation.animateColorAsState(if (on) Theme.selected else Theme.paper, label = "dev").value
+                    val fg = androidx.compose.animation.animateColorAsState(Theme.fg(on), label = "devFg").value
+                    val soft = androidx.compose.animation.animateColorAsState(Theme.fgSoft(on), label = "devSoft").value
                     val sc by animateFloatAsState(if (on) 1f else 0.85f, spring(dampingRatio = 0.6f), label = "chk")
                     Column(
                         Modifier.weight(1f)
@@ -377,15 +380,15 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
                         verticalArrangement = Arrangement.spacedBy(6.dp),
                     ) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            ru.weekmenu.app.ui.DeviceIcon(d.id, 30.dp)
+                            ru.weekmenu.app.ui.DeviceIcon(d.id, 30.dp, fg)
                             Box(Modifier.weight(1f))
                             Box(Modifier.size(24.dp).scale(sc).clip(CircleShape).background(if (on) Theme.leaf else Theme.paper).border(2.dp, Theme.edge, CircleShape),
                                 contentAlignment = Alignment.Center) {
                                 if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(14.dp))
                             }
                         }
-                        Text(d.title, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        Text(d.subtitle, style = Theme.body(12.5f, color = Theme.inkSoft), maxLines = 2)
+                        Text(d.title, style = Theme.body(15.5f, FontWeight.Bold, fg), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(d.subtitle, style = Theme.body(12.5f, color = soft), maxLines = 2)
                     }
                 }
                 if (row.size == 1) Box(Modifier.weight(1f))

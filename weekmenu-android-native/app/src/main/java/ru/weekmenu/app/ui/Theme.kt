@@ -35,6 +35,16 @@ object Theme {
     val sky get() = if (d) Color(0xFF1F3C5A) else Color(0xFFC6E6FF)
     val money get() = if (d) Color(0xFF1F4732) else Color(0xFFCFEBD6)
 
+    /**
+     * Выбранный вариант (карточка, чип, пункт списка). В светлой теме — мятный, в тёмной — та же кремовая
+     * подсветка, что у переключателей, чтобы «выбрано» везде выглядело одинаково.
+     */
+    val selected get() = if (d) ink else mint
+    /** Текст и значки на выбранном варианте. */
+    fun fg(sel: Boolean) = if (sel && d) onInk else ink
+    /** Второстепенный текст на выбранном варианте. */
+    fun fgSoft(sel: Boolean) = if (sel && d) Color(0xFF5C4F86) else inkSoft
+
     /** Цвета аватаров людей по порядку. */
     private val personColors get() = listOf(peach, sky, mint, pink, lilac, lemon)
     fun personColor(i: Int) = personColors[((i % 6) + 6) % 6]

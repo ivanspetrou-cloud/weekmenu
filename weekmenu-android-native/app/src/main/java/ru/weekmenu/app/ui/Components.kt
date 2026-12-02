@@ -209,8 +209,8 @@ fun LinkButton(text: String, color: Color = Theme.cherry, modifier: Modifier = M
 
 @Composable
 fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: () -> Unit) {
-    val bg by animateColorAsState(if (selected) (if (negative) Theme.cherry else Theme.mint) else Theme.paper, label = "chip")
-    val fg = if (selected && negative) Color.White else Theme.ink
+    val bg by animateColorAsState(if (selected) (if (negative) Theme.cherry else Theme.selected) else Theme.paper, label = "chip")
+    val fg by animateColorAsState(if (selected && negative) Color.White else Theme.fg(selected), label = "chipFg")
     Row(
         Modifier
             .semantics { this.selected = selected }
@@ -348,7 +348,9 @@ fun OptionRow(
     title: String, subtitle: String? = null, selected: Boolean = false, disabled: Boolean = false,
     onClick: () -> Unit, trailing: @Composable RowScope.() -> Unit = {},
 ) {
-    val fill by animateColorAsState(if (selected) Theme.mint else Theme.paper, label = "opt")
+    val fill by animateColorAsState(if (selected) Theme.selected else Theme.paper, label = "opt")
+    val fg by animateColorAsState(Theme.fg(selected), label = "optFg")
+    val soft by animateColorAsState(Theme.fgSoft(selected), label = "optSoft")
     Row(
         Modifier
             .semantics { this.selected = selected }
@@ -359,8 +361,8 @@ fun OptionRow(
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            Text(title, style = Theme.body(16f, FontWeight.Bold, if (disabled) Theme.ink.copy(alpha = 0.45f) else Theme.ink))
-            if (subtitle != null) Text(subtitle, style = Theme.body(13.5f, color = Theme.inkSoft.copy(alpha = if (disabled) 0.45f else 1f)))
+            Text(title, style = Theme.body(16f, FontWeight.Bold, if (disabled) fg.copy(alpha = 0.45f) else fg))
+            if (subtitle != null) Text(subtitle, style = Theme.body(13.5f, color = soft.copy(alpha = if (disabled) 0.45f else 1f)))
         }
         trailing()
     }
