@@ -2,46 +2,136 @@
  "quesadilla": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь полосками"],
-    ["cheese", "натри"],
-    ["bellpepper", "нарежь мелкими кубиками"],
-    ["corn", "слей жидкость"]
+    [
+     "chicken",
+     "нарежь полосками"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "bellpepper",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "corn",
+     "слей жидкость"
+    ]
    ],
    "steps": [
-    {"t": "Посыпь курицу ({Q chicken}) паприкой и солью и обжарь на капле масла. {FRY 8}", "fire": "high", "ok": "Курица подрумянилась, внутри белая.", "why": "Мелко нарежь готовую курицу — кесадилья будет ровной."},
-    {"t": "На одну половину тортильи ({Q tortilla}) выложи половину сыра ({Q cheese}), курицу, перец ({Q bellpepper}), кукурузу ({Q corn}) и остаток сыра. Накрой второй половиной.", "why": "Сыр снизу и сверху «склеит» начинку."},
-    {"t": "Обжарь с двух сторон, слегка прижимая лопаткой. {GRILL 4}", "fire": "mid", "ok": "Тортилья золотистая и хрустит, сыр расплавился."},
-    {"t": "Разрежь на треугольники, подавай с йогуртом ({Q yogurt})."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Посыпь курицу ({Q chicken}) паприкой и солью и обжарь на капле масла. {FRY 8}",
+     "fire": "high",
+     "ok": "Курица зарумянилась, внутри белая.",
+     "why": "Готовую курицу мелко нарежь — так кесадилья получится ровной."
+    },
+    {
+     "t": "На одну половину тортильи ({Q tortilla}) выложи половину сыра ({Q cheese}), курицу, перец ({Q bellpepper}), кукурузу ({Q corn}) и оставшийся сыр. Накрой второй половиной.",
+     "why": "Сыр снизу и сверху склеивает начинку."
+    },
+    {
+     "tool": "Сухая сковорода, лопатка",
+     "t": "Обжарь кесадилью с двух сторон, слегка прижимая лопаткой. {GRILL 4}",
+     "fire": "mid",
+     "ok": "Тортилья золотистая и хрустит, сыр расплавился.",
+     "warn": "Если тортилья темнеет быстрее, чем плавится сыр, — убавь огонь и накрой крышкой."
+    },
+    {
+     "tool": "Нож",
+     "t": "Разрежь на треугольники и подавай с йогуртом ({Q yogurt})."
+    }
    ],
-   "swap": "Курица — фасолью или грибами. Йогурт — сальсой или гуакамоле."
+   "swap": "Курицу — фасолью или грибами. Йогурт — сальсой или гуакамоле."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into strips"],
-    ["cheese", "grate"],
-    ["bellpepper", "dice finely"],
-    ["corn", "drain"]
+    [
+     "chicken",
+     "cut into strips"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "bellpepper",
+     "dice finely"
+    ],
+    [
+     "corn",
+     "drain"
+    ]
    ],
    "steps": [
-    {"t": "Sprinkle the chicken ({Q chicken}) with paprika and salt and fry in a drop of oil. {FRY 8}", "fire": "high", "ok": "The chicken is browned and white inside.", "why": "Chop the cooked chicken small — the quesadilla will be even."},
-    {"t": "On one half of the tortilla ({Q tortilla}) put half the cheese ({Q cheese}), the chicken, pepper ({Q bellpepper}), corn ({Q corn}) and the rest of the cheese. Fold over the other half.", "why": "Cheese top and bottom glues the filling together."},
-    {"t": "Cook on both sides, pressing lightly with a spatula. {GRILL 4}", "fire": "mid", "ok": "The tortilla is golden and crisp and the cheese melted."},
-    {"t": "Cut into triangles and serve with yogurt ({Q yogurt})."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Sprinkle the chicken ({Q chicken}) with paprika and salt and cook it in a drop of oil. {FRY 8}",
+     "fire": "high",
+     "ok": "The chicken is browned and white inside.",
+     "why": "Chop the cooked chicken finely so the quesadilla lies flat."
+    },
+    {
+     "t": "On one half of the tortilla ({Q tortilla}), layer half the cheese ({Q cheese}), the chicken, pepper ({Q bellpepper}), corn ({Q corn}) and the rest of the cheese. Fold the other half over.",
+     "why": "Cheese above and below glues the filling together."
+    },
+    {
+     "tool": "Dry skillet, spatula",
+     "t": "Cook the quesadilla on both sides, pressing lightly with the spatula. {GRILL 4}",
+     "fire": "mid",
+     "ok": "The tortilla is golden and crisp and the cheese has melted.",
+     "warn": "If the tortilla browns before the cheese melts, lower the heat and cover."
+    },
+    {
+     "tool": "Knife",
+     "t": "Cut into wedges and serve with yogurt ({Q yogurt})."
+    }
    ],
    "swap": "Chicken — beans or mushrooms. Yogurt — salsa or guacamole."
   },
   "de": {
    "prep": [
-    ["chicken", "in Streifen schneiden"],
-    ["cheese", "reiben"],
-    ["bellpepper", "fein würfeln"],
-    ["corn", "abtropfen lassen"]
+    [
+     "chicken",
+     "in Streifen schneiden"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "bellpepper",
+     "fein würfeln"
+    ],
+    [
+     "corn",
+     "abgießen"
+    ]
    ],
    "steps": [
-    {"t": "Das Hähnchen ({Q chicken}) mit Paprikapulver und Salz bestreuen und in etwas Öl braten. {FRY 8}", "fire": "high", "ok": "Das Hähnchen ist gebräunt und innen weiß.", "why": "Das gegarte Hähnchen klein schneiden — dann wird die Quesadilla gleichmäßig."},
-    {"t": "Auf eine Hälfte der Tortilla ({Q tortilla}) die Hälfte des Käses ({Q cheese}), Hähnchen, Paprika ({Q bellpepper}), Mais ({Q corn}) und den restlichen Käse geben. Die andere Hälfte darüberklappen.", "why": "Käse oben und unten klebt die Füllung zusammen."},
-    {"t": "Beidseitig braten und dabei leicht mit dem Pfannenwender andrücken. {GRILL 4}", "fire": "mid", "ok": "Die Tortilla ist goldbraun und knusprig, der Käse geschmolzen."},
-    {"t": "In Dreiecke schneiden und mit Joghurt ({Q yogurt}) servieren."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Hähnchen ({Q chicken}) mit Paprikapulver und Salz bestreuen und in einem Tropfen Öl braten. {FRY 8}",
+     "fire": "high",
+     "ok": "Das Hähnchen ist gebräunt und innen weiß.",
+     "why": "Das gegarte Hähnchen klein schneiden — so liegt die Quesadilla flach."
+    },
+    {
+     "t": "Auf eine Hälfte der Tortilla ({Q tortilla}) die Hälfte des Käses ({Q cheese}), Hähnchen, Paprika ({Q bellpepper}), Mais ({Q corn}) und den restlichen Käse schichten. Die andere Hälfte darüberklappen.",
+     "why": "Käse oben und unten klebt die Füllung zusammen."
+    },
+    {
+     "tool": "Trockene Pfanne, Pfannenwender",
+     "t": "Die Quesadilla von beiden Seiten braten und dabei leicht mit dem Pfannenwender andrücken. {GRILL 4}",
+     "fire": "mid",
+     "ok": "Die Tortilla ist goldbraun und knusprig, der Käse geschmolzen.",
+     "warn": "Bräunt die Tortilla, bevor der Käse schmilzt, die Hitze reduzieren und zudecken."
+    },
+    {
+     "tool": "Messer",
+     "t": "In Dreiecke schneiden und mit Joghurt ({Q yogurt}) servieren."
+    }
    ],
    "swap": "Hähnchen — Bohnen oder Pilze. Joghurt — Salsa oder Guacamole."
   }
@@ -49,255 +139,735 @@
  "paella": {
   "ru": {
    "prep": [
-    ["rice", "не промывай — крахмал сделает паэлью сочнее"],
-    ["chicken", "нарежь кусочками 2 см"],
-    ["shrimp", "разморозь и обсуши"],
-    ["bellpepper", "нарежь полосками"],
-    ["onion", "нарежь мелко"],
-    ["tomato", "разрежь пополам и натри срезом на тёрке, кожицу выброси"],
-    ["garlic", "мелко порежь"],
-    ["lemon", "нарежь дольками"],
-    ["", "Вскипяти чайник; нужна широкая сковорода."]
+    [
+     "rice",
+     "не промывай — крахмал сделает паэлью сочнее"
+    ],
+    [
+     "chicken",
+     "нарежь кусочками 2 см"
+    ],
+    [
+     "shrimp",
+     "разморозь и обсуши"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "разрежь пополам и натри срезом на тёрке, кожицу выброси"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "нарежь дольками"
+    ],
+    [
+     "",
+     "Вскипяти чайник. Нужна широкая сковорода."
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в широкой сковороде, обжарь курицу ({Q chicken}), лук и перец ({Q bellpepper}). {FRY 6}", "fire": "high", "ok": "Курица подрумянилась, перец мягкий."},
-    {"t": "Добавь тёртые помидоры ({Q tomato}), чеснок и паприку, помешивай 2 минуты.", "fire": "mid", "ok": "Соус загустел и потемнел."},
-    {"t": "Всыпь рис ({Q rice}) ровным слоем, влей кипяток ({ML 130}), посоли. Больше не перемешивай. {STEW 18}", "fire": "low", "why": "Паэлью не мешают — на дне образуется вкусная корочка."},
-    {"t": "Утопи в рисе креветки ({Q shrimp}), посыпь горошком ({Q peas}), накрой фольгой или крышкой. {STEW 5}", "fire": "low", "ok": "Креветки розовые, рис мягкий, воды не осталось, снизу слышно лёгкое потрескивание."},
-    {"t": "Сними с огня, накрой полотенцем на 5 минут. Подавай с лимоном ({Q lemon})."}
+    {
+     "tool": "Широкая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) в сковороде и обжарь курицу ({Q chicken}), лук и перец ({Q bellpepper}). {FRY 6}",
+     "fire": "high",
+     "ok": "Курица зарумянилась, перец мягкий."
+    },
+    {
+     "t": "Добавь тёртые помидоры ({Q tomato}), чеснок и паприку и помешивай 2 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел и потемнел."
+    },
+    {
+     "t": "Всыпь рис ({Q rice}) ровным слоем, влей кипяток ({ML 130}) и посоли. {STEW 18}",
+     "fire": "low",
+     "why": "На дне образуется вкусная корочка — сокаррат.",
+     "warn": "С этого момента паэлью не перемешивай."
+    },
+    {
+     "tool": "Фольга или крышка",
+     "t": "Утопи в рисе креветки ({Q shrimp}), посыпь горошком ({Q peas}) и накрой фольгой или крышкой. {STEW 5}",
+     "fire": "low",
+     "ok": "Креветки порозовели, рис мягкий, воды не осталось, снизу слышно лёгкое потрескивание."
+    },
+    {
+     "tool": "Полотенце",
+     "t": "Сними с огня, накрой полотенцем на 5 мин. Подавай с дольками лимона ({Q lemon})."
+    }
    ],
-   "fix": "Рис твёрдый, а вода ушла — сбрызни 3–4 ложками кипятка, накрой на 5 минут. Пригорело — в следующий раз огонь ниже.",
-   "swap": "Креветки — мидиями или кальмаром. Курица — только морепродукты. Паприка — с щепоткой куркумы для цвета."
+   "fix": "Рис твёрдый, а вода ушла — сбрызни 3–4 ложками кипятка и накрой на 5 мин. Пригорело — в следующий раз держи огонь ниже.",
+   "swap": "Креветки — мидиями или кальмаром. Можно приготовить только с морепродуктами, без курицы. К паприке добавь щепотку куркумы для цвета."
   },
   "en": {
    "prep": [
-    ["rice", "don’t rinse — the starch makes the paella juicier"],
-    ["chicken", "cut into 2 cm pieces"],
-    ["shrimp", "thaw and pat dry"],
-    ["bellpepper", "cut into strips"],
-    ["onion", "chop finely"],
-    ["tomato", "halve and grate the cut side, discarding the skin"],
-    ["garlic", "chop finely"],
-    ["lemon", "cut into wedges"],
-    ["", "Boil the kettle; you need a wide frying pan."]
+    [
+     "rice",
+     "don't rinse — the starch makes the paella creamier"
+    ],
+    [
+     "chicken",
+     "cut into 2 cm pieces"
+    ],
+    [
+     "shrimp",
+     "thaw and pat dry"
+    ],
+    [
+     "bellpepper",
+     "cut into strips"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "halve and grate the cut side on a box grater, discarding the skin"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "cut into wedges"
+    ],
+    [
+     "",
+     "Boil the kettle. You need a wide skillet."
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a wide pan and fry the chicken ({Q chicken}), onion and pepper ({Q bellpepper}). {FRY 6}", "fire": "high", "ok": "The chicken is browned and the pepper soft."},
-    {"t": "Add the grated tomatoes ({Q tomato}), garlic and paprika and stir for 2 minutes.", "fire": "mid", "ok": "The sauce has thickened and darkened."},
-    {"t": "Scatter in the rice ({Q rice}) evenly, pour in boiling water ({ML 130}) and salt. Don’t stir again. {STEW 18}", "fire": "low", "why": "Paella isn’t stirred — a tasty crust forms on the bottom."},
-    {"t": "Press the prawns ({Q shrimp}) into the rice, scatter over the peas ({Q peas}) and cover with foil or a lid. {STEW 5}", "fire": "low", "ok": "The prawns are pink, the rice is soft, no water is left and there’s a gentle crackling from below."},
-    {"t": "Take off the heat and cover with a towel for 5 minutes. Serve with lemon ({Q lemon})."}
+    {
+     "tool": "Wide skillet, spatula",
+     "t": "Heat the oil ({Q oil}) in the skillet and cook the chicken ({Q chicken}), onion and pepper ({Q bellpepper}). {FRY 6}",
+     "fire": "high",
+     "ok": "The chicken is browned and the pepper soft."
+    },
+    {
+     "t": "Add the grated tomato ({Q tomato}), garlic and paprika and stir for 2 min.",
+     "fire": "mid",
+     "ok": "The sauce has thickened and darkened."
+    },
+    {
+     "t": "Scatter the rice ({Q rice}) in an even layer, pour in the boiling water ({ML 130}) and season with salt. {STEW 18}",
+     "fire": "low",
+     "why": "A tasty crust forms on the bottom — the socarrat.",
+     "warn": "From now on, don't stir the paella."
+    },
+    {
+     "tool": "Foil or lid",
+     "t": "Press the shrimp ({Q shrimp}) into the rice, scatter over the peas ({Q peas}) and cover with foil or a lid. {STEW 5}",
+     "fire": "low",
+     "ok": "The shrimp are pink, the rice is tender, no liquid is left and you can hear a faint crackle from the bottom."
+    },
+    {
+     "tool": "Kitchen towel",
+     "t": "Take off the heat and cover with a towel for 5 min. Serve with lemon wedges ({Q lemon})."
+    }
    ],
-   "fix": "Rice hard but water gone — sprinkle with 3–4 spoonfuls of boiling water and cover for 5 minutes. Burnt — lower heat next time.",
-   "swap": "Prawns — mussels or squid. Chicken — seafood only. Add a pinch of turmeric with the paprika for colour."
+   "fix": "Rice still hard but the liquid is gone — sprinkle over 3–4 tablespoons of boiling water and cover for 5 min. Burnt — use lower heat next time.",
+   "swap": "Shrimp — mussels or squid. You can make it seafood-only, without chicken. Add a pinch of turmeric to the paprika for color."
   },
   "de": {
    "prep": [
-    ["rice", "nicht waschen — die Stärke macht die Paella saftiger"],
-    ["chicken", "in 2 cm große Stücke schneiden"],
-    ["shrimp", "auftauen und trocken tupfen"],
-    ["bellpepper", "in Streifen schneiden"],
-    ["onion", "fein hacken"],
-    ["tomato", "halbieren und mit der Schnittfläche reiben, die Haut wegwerfen"],
-    ["garlic", "fein hacken"],
-    ["lemon", "in Spalten schneiden"],
-    ["", "Wasserkocher anstellen; eine breite Pfanne bereitstellen."]
+    [
+     "rice",
+     "nicht waschen — die Stärke macht die Paella saftiger"
+    ],
+    [
+     "chicken",
+     "in 2 cm große Stücke schneiden"
+    ],
+    [
+     "shrimp",
+     "auftauen und trocken tupfen"
+    ],
+    [
+     "bellpepper",
+     "in Streifen schneiden"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "halbieren und mit der Schnittfläche auf der Reibe reiben, die Haut wegwerfen"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "in Spalten schneiden"
+    ],
+    [
+     "",
+     "Den Wasserkocher anstellen. Es braucht eine breite Pfanne."
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einer breiten Pfanne erhitzen und Hähnchen ({Q chicken}), Zwiebel und Paprika ({Q bellpepper}) braten. {FRY 6}", "fire": "high", "ok": "Das Hähnchen ist gebräunt, die Paprika weich."},
-    {"t": "Die geriebenen Tomaten ({Q tomato}), Knoblauch und Paprikapulver dazugeben und 2 Minuten rühren.", "fire": "mid", "ok": "Die Soße ist eingedickt und dunkler."},
-    {"t": "Den Reis ({Q rice}) gleichmäßig einstreuen, kochendes Wasser ({ML 130}) angießen und salzen. Nicht mehr umrühren. {STEW 18}", "fire": "low", "why": "Paella wird nicht gerührt — am Boden bildet sich eine leckere Kruste."},
-    {"t": "Die Garnelen ({Q shrimp}) in den Reis drücken, Erbsen ({Q peas}) darüberstreuen und mit Folie oder Deckel abdecken. {STEW 5}", "fire": "low", "ok": "Die Garnelen sind rosa, der Reis weich, kein Wasser mehr und von unten hört man leises Knistern."},
-    {"t": "Vom Herd nehmen und 5 Minuten mit einem Tuch abdecken. Mit Zitrone ({Q lemon}) servieren."}
+    {
+     "tool": "Breite Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) in der Pfanne erhitzen und Hähnchen ({Q chicken}), Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 6}",
+     "fire": "high",
+     "ok": "Das Hähnchen ist gebräunt, die Paprika weich."
+    },
+    {
+     "t": "Die geriebenen Tomaten ({Q tomato}), Knoblauch und Paprikapulver zugeben und 2 Min. rühren.",
+     "fire": "mid",
+     "ok": "Die Soße ist eingedickt und dunkler geworden."
+    },
+    {
+     "t": "Den Reis ({Q rice}) gleichmäßig einstreuen, das kochende Wasser ({ML 130}) angießen und salzen. {STEW 18}",
+     "fire": "low",
+     "why": "Am Boden bildet sich eine aromatische Kruste — der Socarrat.",
+     "warn": "Ab jetzt die Paella nicht mehr umrühren."
+    },
+    {
+     "tool": "Alufolie oder Deckel",
+     "t": "Die Garnelen ({Q shrimp}) in den Reis drücken, die Erbsen ({Q peas}) darüberstreuen und mit Folie oder Deckel abdecken. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa, der Reis weich, keine Flüssigkeit mehr, und vom Boden hört man ein leises Knistern."
+    },
+    {
+     "tool": "Küchentuch",
+     "t": "Vom Herd nehmen und 5 Min. mit einem Tuch abdecken. Mit Zitronenspalten ({Q lemon}) servieren."
+    }
    ],
-   "fix": "Reis hart, Wasser weg — mit 3–4 Löffeln kochendem Wasser beträufeln und 5 Minuten zudecken. Angebrannt — nächstes Mal weniger Hitze.",
-   "swap": "Garnelen — Muscheln oder Tintenfisch. Hähnchen — nur Meeresfrüchte. Für Farbe eine Prise Kurkuma zum Paprikapulver."
+   "fix": "Reis noch hart, aber kein Wasser mehr — 3–4 Esslöffel kochendes Wasser darüberträufeln und 5 Min. abdecken. Angebrannt — beim nächsten Mal weniger Hitze.",
+   "swap": "Garnelen — Miesmuscheln oder Tintenfisch. Sie geht auch nur mit Meeresfrüchten, ohne Hähnchen. Für die Farbe eine Prise Kurkuma zum Paprikapulver."
   }
  },
  "pumpkin-feta": {
   "ru": {
    "prep": [
-    ["pumpkin", "очисти от кожуры и семян, нарежь кубиками 2 см"],
-    ["quinoa", "промой"],
-    ["feta", "раскроши"]
+    [
+     "pumpkin",
+     "очисти от кожуры и семян и нарежь кубиками 2 см"
+    ],
+    [
+     "quinoa",
+     "промой"
+    ],
+    [
+     "feta",
+     "раскроши"
+    ]
    ],
    "steps": [
-    {"t": "Перемешай тыкву ({Q pumpkin}) с маслом ({Q oil}), мёдом ({Q honey}) и солью, разложи в один слой. {AIR 200 18}", "sub": ["Встряхни на середине."], "ok": "Тыква мягкая, края карамельные.", "par": "Пока готовится тыква — свари киноа."},
-    {"t": "Залей киноа ({Q quinoa}) водой ({ML 100}), посоли, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "low"},
-    {"t": "Подсуши семечки ({Q seeds}) на сухой сковороде 2 минуты.", "fire": "mid", "ok": "Семечки начали потрескивать."},
-    {"t": "Смешай тёплую киноа с рукколой ({Q arugula}) и тыквой, сверху фета ({Q feta}) и семечки. Поперчи."}
+    {
+     "tool": "Миска, аэрогриль",
+     "t": "Перемешай тыкву ({Q pumpkin}) с маслом ({Q oil}), мёдом ({Q honey}) и солью и разложи в один слой. {AIR 200 18}",
+     "sub": [
+      "На середине времени встряхни корзину."
+     ],
+     "ok": "Тыква мягкая, края карамелизовались.",
+     "par": "Пока готовится тыква, свари киноа."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) водой ({ML 100}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Подсуши семечки ({Q seeds}) на сухой сковороде 2 мин.",
+     "fire": "mid",
+     "ok": "Семечки начали потрескивать.",
+     "warn": "Сними семечки сразу, как они начнут потрескивать, — через минуту они подгорят."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай тёплую киноа с рукколой ({Q arugula}) и тыквой, сверху выложи фету ({Q feta}) и семечки. Поперчи."
+    }
    ],
-   "swap": "Тыква — бататом. Фета — козьим сыром. Добавь нут для белка."
+   "swap": "Тыкву — бататом. Фету — козьим сыром. Для белка добавь нут."
   },
   "en": {
    "prep": [
-    ["pumpkin", "peel, remove the seeds and cut into 2 cm cubes"],
-    ["quinoa", "rinse"],
-    ["feta", "crumble"]
+    [
+     "pumpkin",
+     "peel, scoop out the seeds and cut into 2 cm cubes"
+    ],
+    [
+     "quinoa",
+     "rinse"
+    ],
+    [
+     "feta",
+     "crumble"
+    ]
    ],
    "steps": [
-    {"t": "Toss the pumpkin ({Q pumpkin}) with the oil ({Q oil}), honey ({Q honey}) and salt and spread in a single layer. {AIR 200 18}", "sub": ["Shake halfway."], "ok": "The pumpkin is soft with caramelised edges.", "par": "While the pumpkin cooks, make the quinoa."},
-    {"t": "Cover the quinoa ({Q quinoa}) with water ({ML 100}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "low"},
-    {"t": "Toast the seeds ({Q seeds}) in a dry pan for 2 minutes.", "fire": "mid", "ok": "The seeds have started to pop."},
-    {"t": "Mix the warm quinoa with the rocket ({Q arugula}) and pumpkin, top with the feta ({Q feta}) and seeds and add pepper."}
+    {
+     "tool": "Bowl, air fryer",
+     "t": "Toss the pumpkin ({Q pumpkin}) with the oil ({Q oil}), honey ({Q honey}) and salt and spread in a single layer. {AIR 200 18}",
+     "sub": [
+      "Shake the basket halfway through."
+     ],
+     "ok": "The pumpkin is tender with caramelized edges.",
+     "par": "While the pumpkin cooks, make the quinoa."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with the water ({ML 100}), add salt, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Toast the seeds ({Q seeds}) in a dry skillet for 2 min.",
+     "fire": "mid",
+     "ok": "The seeds have started to pop.",
+     "warn": "Take them off as soon as they pop — a minute later they burn."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the warm quinoa with the arugula ({Q arugula}) and pumpkin and top with the feta ({Q feta}) and seeds. Season with pepper."
+    }
    ],
-   "swap": "Pumpkin — sweet potato. Feta — goat’s cheese. Add chickpeas for protein."
+   "swap": "Pumpkin — sweet potato. Feta — goat cheese. Add chickpeas for protein."
   },
   "de": {
    "prep": [
-    ["pumpkin", "schälen, entkernen und in 2 cm große Würfel schneiden"],
-    ["quinoa", "waschen"],
-    ["feta", "zerbröseln"]
+    [
+     "pumpkin",
+     "schälen, entkernen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "quinoa",
+     "waschen"
+    ],
+    [
+     "feta",
+     "zerbröseln"
+    ]
    ],
    "steps": [
-    {"t": "Kürbis ({Q pumpkin}) mit Öl ({Q oil}), Honig ({Q honey}) und Salz mischen und in einer Lage verteilen. {AIR 200 18}", "sub": ["Nach der Hälfte schütteln."], "ok": "Der Kürbis ist weich mit karamellisierten Rändern.", "par": "Während der Kürbis gart, die Quinoa kochen."},
-    {"t": "Quinoa ({Q quinoa}) mit Wasser ({ML 100}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "low"},
-    {"t": "Die Kerne ({Q seeds}) 2 Minuten in einer trockenen Pfanne rösten.", "fire": "mid", "ok": "Die Kerne fangen an zu knacken."},
-    {"t": "Die warme Quinoa mit Rucola ({Q arugula}) und Kürbis mischen, Feta ({Q feta}) und Kerne darauf und pfeffern."}
+    {
+     "tool": "Schüssel, Heißluftfritteuse",
+     "t": "Den Kürbis ({Q pumpkin}) mit Öl ({Q oil}), Honig ({Q honey}) und Salz vermengen und in einer Lage verteilen. {AIR 200 18}",
+     "sub": [
+      "Nach der Hälfte der Zeit den Korb schütteln."
+     ],
+     "ok": "Der Kürbis ist weich mit karamellisierten Rändern.",
+     "par": "Während der Kürbis gart, die Quinoa kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Quinoa ({Q quinoa}) mit dem Wasser ({ML 100}) bedecken, salzen, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Kerne ({Q seeds}) 2 Min. in einer trockenen Pfanne rösten.",
+     "fire": "mid",
+     "ok": "Die Kerne beginnen zu knacken.",
+     "warn": "Vom Herd nehmen, sobald sie knacken — eine Minute später verbrennen sie."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die warme Quinoa mit Rucola ({Q arugula}) und Kürbis mischen, Feta ({Q feta}) und Kerne darauf verteilen. Pfeffern."
+    }
    ],
-   "swap": "Kürbis — Süßkartoffel. Feta — Ziegenkäse. Für Eiweiß Kichererbsen dazu."
+   "swap": "Kürbis — Süßkartoffel. Feta — Ziegenkäse. Für mehr Eiweiß Kichererbsen zugeben."
   }
  },
  "draniki": {
   "ru": {
    "prep": [
-    ["potato", "очисти"],
-    ["onion", "очисти"],
-    ["dill", "мелко порежь"],
-    ["", "Застели противень или корзину аэрогриля пергаментом."]
+    [
+     "potato",
+     "очисти"
+    ],
+    [
+     "onion",
+     "очисти"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Застели противень или корзину аэрогриля пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Натри картофель ({Q potato}) и лук на мелкой тёрке — лук вперемешку с картофелем.", "why": "Лук не даёт картофелю потемнеть."},
-    {"t": "Отожми массу руками или через марлю, сливая сок.", "ok": "Масса влажная, но не течёт.", "why": "Лишний сок — главная причина, по которой драники не хрустят."},
-    {"t": "Вмешай яйцо ({Q egg}), муку ({Q flour}), соль и перец."},
-    {"t": "Выкладывай по столовой ложке на пергамент и разравнивай в тонкие лепёшки 5–7 мм. Сбрызни маслом ({Q oil}). {AIR 200 18}", "sub": ["На середине переверни."], "ok": "Золотистые, края хрустят, внутри мягкие."},
-    {"t": "Подавай горячими со сметаной ({Q sourcream}) и укропом."}
+    {
+     "tool": "Мелкая тёрка, миска",
+     "t": "Натри картофель ({Q potato}) и лук на мелкой тёрке, чередуя их.",
+     "why": "Лук не даёт тёртому картофелю потемнеть."
+    },
+    {
+     "tool": "Марля или сито",
+     "t": "Отожми массу руками или через марлю и слей сок.",
+     "ok": "Масса влажная, но не течёт.",
+     "warn": "Лишний сок — главная причина, по которой драники не хрустят: отжимай как следует."
+    },
+    {
+     "t": "Вмешай яйцо ({Q egg}), муку ({Q flour}), соль и перец."
+    },
+    {
+     "tool": "Аэрогриль, лопатка",
+     "t": "Выкладывай массу по столовой ложке на пергамент и разравнивай в тонкие лепёшки толщиной 5–7 мм. Сбрызни маслом ({Q oil}). {AIR 200 18}",
+     "sub": [
+      "На середине времени переверни."
+     ],
+     "ok": "Драники золотистые, края хрустят, внутри мягкие."
+    },
+    {
+     "t": "Подавай горячими со сметаной ({Q sourcream}) и укропом."
+    }
    ],
-   "fix": "Драники бледные — сбрызни маслом сильнее. Разваливаются — плохо отжата масса или мало муки.",
-   "swap": "Добавь в тесто тёртый кабачок или сыр. Сметана — йогуртом с чесноком."
+   "fix": "Драники бледные — сбрызни их маслом сильнее. Разваливаются — масса плохо отжата или в ней мало муки.",
+   "swap": "В тесто можно добавить тёртый кабачок или сыр. Сметану — йогуртом с чесноком."
   },
   "en": {
    "prep": [
-    ["potato", "peel"],
-    ["onion", "peel"],
-    ["dill", "chop finely"],
-    ["", "Line a tray or the air fryer basket with baking paper."]
+    [
+     "potato",
+     "peel"
+    ],
+    [
+     "onion",
+     "peel"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "",
+     "Line a sheet pan or the air fryer basket with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Grate the potatoes ({Q potato}) and onion finely, alternating the onion with the potato.", "why": "The onion stops the potato going brown."},
-    {"t": "Squeeze the mixture by hand or through muslin, discarding the juice.", "ok": "The mixture is moist but not runny.", "why": "Excess juice is the main reason potato pancakes don’t crisp."},
-    {"t": "Stir in the egg ({Q egg}), flour ({Q flour}), salt and pepper."},
-    {"t": "Drop tablespoons onto the paper and spread into thin 5–7 mm pancakes. Drizzle with the oil ({Q oil}). {AIR 200 18}", "sub": ["Turn halfway."], "ok": "Golden with crisp edges and soft inside."},
-    {"t": "Serve hot with sour cream ({Q sourcream}) and dill."}
+    {
+     "tool": "Fine grater, bowl",
+     "t": "Grate the potatoes ({Q potato}) and onion on the fine side of the grater, alternating between them.",
+     "why": "The onion stops the grated potato from turning grey."
+    },
+    {
+     "tool": "Cheesecloth or sieve",
+     "t": "Squeeze the mixture with your hands or in cheesecloth and pour off the liquid.",
+     "ok": "The mixture is damp but not runny.",
+     "warn": "Excess liquid is the main reason potato pancakes don't crisp — squeeze it well."
+    },
+    {
+     "t": "Mix in the egg ({Q egg}), flour ({Q flour}), salt and pepper."
+    },
+    {
+     "tool": "Air fryer, spatula",
+     "t": "Drop the mixture onto the parchment a tablespoon at a time and spread into thin 5–7 mm pancakes. Drizzle with the oil ({Q oil}). {AIR 200 18}",
+     "sub": [
+      "Turn halfway through."
+     ],
+     "ok": "Golden with crisp edges and soft centers."
+    },
+    {
+     "t": "Serve hot with sour cream ({Q sourcream}) and dill."
+    }
    ],
-   "fix": "Pale — drizzle with more oil. Falling apart — not squeezed enough or too little flour.",
-   "swap": "Add grated courgette or cheese to the batter. Sour cream — yogurt with garlic."
+   "fix": "Pale pancakes — drizzle with more oil. Falling apart — the mixture wasn't squeezed enough or needs more flour.",
+   "swap": "Add grated zucchini or cheese to the batter. Sour cream — yogurt with garlic."
   },
   "de": {
    "prep": [
-    ["potato", "schälen"],
-    ["onion", "schälen"],
-    ["dill", "fein hacken"],
-    ["", "Ein Blech oder den Korb der Heißluftfritteuse mit Backpapier auslegen."]
+    [
+     "potato",
+     "schälen"
+    ],
+    [
+     "onion",
+     "schälen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Ein Backblech oder den Korb der Heißluftfritteuse mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) und Zwiebel fein reiben, die Zwiebel abwechselnd mit den Kartoffeln.", "why": "Die Zwiebel verhindert, dass die Kartoffeln braun werden."},
-    {"t": "Die Masse mit den Händen oder durch ein Tuch ausdrücken und den Saft weggießen.", "ok": "Die Masse ist feucht, aber nicht flüssig.", "why": "Zu viel Saft ist der Hauptgrund, warum Reibekuchen nicht knusprig werden."},
-    {"t": "Ei ({Q egg}), Mehl ({Q flour}), Salz und Pfeffer unterrühren."},
-    {"t": "Esslöffelweise aufs Papier setzen und zu dünnen 5–7 mm Puffern verstreichen. Mit dem Öl ({Q oil}) beträufeln. {AIR 200 18}", "sub": ["Nach der Hälfte wenden."], "ok": "Goldbraun mit knusprigem Rand, innen weich."},
-    {"t": "Heiß mit saurer Sahne ({Q sourcream}) und Dill servieren."}
+    {
+     "tool": "Feine Reibe, Schüssel",
+     "t": "Kartoffeln ({Q potato}) und Zwiebel abwechselnd fein reiben.",
+     "why": "Die Zwiebel verhindert, dass die geriebenen Kartoffeln grau werden."
+    },
+    {
+     "tool": "Tuch oder Sieb",
+     "t": "Die Masse mit den Händen oder in einem Tuch ausdrücken und den Saft abgießen.",
+     "ok": "Die Masse ist feucht, läuft aber nicht.",
+     "warn": "Zu viel Saft ist der Hauptgrund, warum Reibekuchen nicht knusprig werden — gut ausdrücken."
+    },
+    {
+     "t": "Ei ({Q egg}), Mehl ({Q flour}), Salz und Pfeffer unterrühren."
+    },
+    {
+     "tool": "Heißluftfritteuse, Pfannenwender",
+     "t": "Die Masse esslöffelweise auf das Backpapier setzen und zu dünnen, 5–7 mm dicken Puffern verstreichen. Mit dem Öl ({Q oil}) beträufeln. {AIR 200 18}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Goldbraun mit knusprigen Rändern und weichem Inneren."
+    },
+    {
+     "t": "Heiß mit saurer Sahne ({Q sourcream}) und Dill servieren."
+    }
    ],
-   "fix": "Blass — mehr Öl. Zerfallen — nicht genug ausgedrückt oder zu wenig Mehl.",
-   "swap": "Geriebene Zucchini oder Käse in den Teig. Saure Sahne — Joghurt mit Knoblauch."
+   "fix": "Blass — stärker mit Öl beträufeln. Zerfallen — die Masse war nicht gut ausgedrückt oder es fehlt Mehl.",
+   "swap": "Geriebene Zucchini oder Käse in den Teig geben. Saure Sahne — Joghurt mit Knoblauch."
   }
  },
  "beef-salad": {
   "ru": {
    "prep": [
-    ["beef", "обсуши, нарежь тонкими полосками 5 мм поперёк волокон"],
-    ["lettuce", "промой, обсуши, порви"],
-    ["cucumber", "нарежь брусочками"],
-    ["cherry", "разрежь пополам"],
-    ["bellpepper", "нарежь полосками"],
-    ["", "Заправка: смешай соевый соус, мёд, лимонный сок и масло."]
+    [
+     "beef",
+     "обсуши и нарежь тонкими полосками 5 мм поперёк волокон"
+    ],
+    [
+     "lettuce",
+     "промой, обсуши и порви руками"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками"
+    ],
+    [
+     "",
+     "Для заправки смешай соевый соус, мёд, лимонный сок и масло."
+    ]
    ],
    "steps": [
-    {"t": "Раскали сковороду, обжарь говядину ({Q beef}) в один слой. {GRILL 6}", "fire": "high", "ok": "Снаружи подрумянилась, внутри чуть розовая.", "why": "Тонкая говядина за минуты становится жёсткой — снимай вовремя."},
-    {"t": "Выложи на тарелку салат ({Q lettuce}), огурец ({Q cucumber}), черри ({Q cherry}) и перец ({Q bellpepper})."},
-    {"t": "Сверху тёплую говядину, полей заправкой ({Q soy} соевого, {Q honey} мёда, {Q lemon} лимона, {Q oil} масла) и посыпь кунжутом ({Q sesame}).", "why": "Тёплое мясо на холодных овощах — в этом весь смысл, подавай сразу."}
+    {
+     "tool": "Сковорода-гриль, щипцы",
+     "t": "Раскали сковороду и обжарь говядину ({Q beef}) в один слой. {GRILL 6}",
+     "fire": "high",
+     "ok": "Мясо зарумянилось снаружи и осталось слегка розовым внутри.",
+     "warn": "Тонкая говядина за пару минут становится жёсткой — снимай её вовремя."
+    },
+    {
+     "tool": "Большое блюдо",
+     "t": "Выложи на блюдо салат ({Q lettuce}), огурец ({Q cucumber}), черри ({Q cherry}) и перец ({Q bellpepper})."
+    },
+    {
+     "t": "Сверху выложи тёплую говядину, полей заправкой ({Q soy} соевого соуса, {Q honey} мёда, {Q lemon} лимонного сока и {Q oil} масла) и посыпь кунжутом ({Q sesame}).",
+     "why": "Весь смысл салата — тёплое мясо на холодных овощах, поэтому подавай его сразу."
+    }
    ],
-   "swap": "Говядина — курицей или креветками. Добавь кинзу и чили для тайского вкуса."
+   "swap": "Говядину — курицей или креветками. Для тайского вкуса добавь кинзу и чили."
   },
   "en": {
    "prep": [
-    ["beef", "pat dry and cut into thin 5 mm strips across the grain"],
-    ["lettuce", "rinse, dry and tear"],
-    ["cucumber", "cut into sticks"],
-    ["cherry", "halve"],
-    ["bellpepper", "cut into strips"],
-    ["", "Dressing: mix the soy sauce, honey, lemon juice and oil."]
+    [
+     "beef",
+     "pat dry and cut into thin 5 mm strips across the grain"
+    ],
+    [
+     "lettuce",
+     "rinse, dry and tear by hand"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "bellpepper",
+     "cut into strips"
+    ],
+    [
+     "",
+     "For the dressing, mix the soy sauce, honey, lemon juice and oil."
+    ]
    ],
    "steps": [
-    {"t": "Heat a pan until very hot and sear the beef ({Q beef}) in a single layer. {GRILL 6}", "fire": "high", "ok": "Browned outside, slightly pink inside.", "why": "Thin beef turns tough within minutes — take it off in time."},
-    {"t": "Arrange the lettuce ({Q lettuce}), cucumber ({Q cucumber}), cherry tomatoes ({Q cherry}) and pepper ({Q bellpepper}) on a plate."},
-    {"t": "Top with the warm beef, pour over the dressing ({Q soy} soy sauce, {Q honey} honey, {Q lemon} lemon, {Q oil} oil) and sprinkle with sesame ({Q sesame}).", "why": "Warm meat on cold vegetables is the whole point — serve straight away."}
+    {
+     "tool": "Grill pan, tongs",
+     "t": "Heat the pan until very hot and sear the beef ({Q beef}) in a single layer. {GRILL 6}",
+     "fire": "high",
+     "ok": "Browned outside and still slightly pink inside.",
+     "warn": "Thin beef turns tough within minutes — take it off in time."
+    },
+    {
+     "tool": "Large platter",
+     "t": "Arrange the lettuce ({Q lettuce}), cucumber ({Q cucumber}), cherry tomatoes ({Q cherry}) and pepper ({Q bellpepper}) on the platter."
+    },
+    {
+     "t": "Top with the warm beef, drizzle with the dressing ({Q soy} soy sauce, {Q honey} honey, {Q lemon} lemon juice and {Q oil} oil) and sprinkle with sesame seeds ({Q sesame}).",
+     "why": "The point is warm meat on cool vegetables, so serve right away."
+    }
    ],
-   "swap": "Beef — chicken or prawns. Add coriander and chilli for a Thai flavour."
+   "swap": "Beef — chicken or shrimp. Add cilantro and chili for a Thai flavor."
   },
   "de": {
    "prep": [
-    ["beef", "trocken tupfen und quer zur Faser in dünne 5 mm Streifen schneiden"],
-    ["lettuce", "waschen, trocknen und zupfen"],
-    ["cucumber", "in Stifte schneiden"],
-    ["cherry", "halbieren"],
-    ["bellpepper", "in Streifen schneiden"],
-    ["", "Dressing: Sojasoße, Honig, Zitronensaft und Öl verrühren."]
+    [
+     "beef",
+     "trocken tupfen und quer zur Faser in 5 mm dünne Streifen schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen, trocken tupfen und mit den Händen zerzupfen"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "bellpepper",
+     "in Streifen schneiden"
+    ],
+    [
+     "",
+     "Für das Dressing Sojasoße, Honig, Zitronensaft und Öl verrühren."
+    ]
    ],
    "steps": [
-    {"t": "Eine Pfanne sehr heiß werden lassen und das Rindfleisch ({Q beef}) in einer Lage scharf anbraten. {GRILL 6}", "fire": "high", "ok": "Außen gebräunt, innen leicht rosa.", "why": "Dünnes Rind wird in Minuten zäh — rechtzeitig herunternehmen."},
-    {"t": "Salat ({Q lettuce}), Gurke ({Q cucumber}), Kirschtomaten ({Q cherry}) und Paprika ({Q bellpepper}) auf einem Teller anrichten."},
-    {"t": "Das warme Fleisch darauflegen, mit dem Dressing ({Q soy} Sojasoße, {Q honey} Honig, {Q lemon} Zitrone, {Q oil} Öl) beträufeln und mit Sesam ({Q sesame}) bestreuen.", "why": "Warmes Fleisch auf kaltem Gemüse — darum geht es, sofort servieren."}
+    {
+     "tool": "Grillpfanne, Zange",
+     "t": "Die Pfanne stark erhitzen und das Rindfleisch ({Q beef}) in einer Lage scharf anbraten. {GRILL 6}",
+     "fire": "high",
+     "ok": "Außen gebräunt, innen noch leicht rosa.",
+     "warn": "Dünnes Rindfleisch wird in Minuten zäh — rechtzeitig herausnehmen."
+    },
+    {
+     "tool": "Große Platte",
+     "t": "Salat ({Q lettuce}), Gurke ({Q cucumber}), Kirschtomaten ({Q cherry}) und Paprika ({Q bellpepper}) auf der Platte anrichten."
+    },
+    {
+     "t": "Das warme Fleisch darauflegen, mit dem Dressing ({Q soy} Sojasoße, {Q honey} Honig, {Q lemon} Zitronensaft und {Q oil} Öl) beträufeln und mit Sesam ({Q sesame}) bestreuen.",
+     "why": "Der Reiz ist warmes Fleisch auf kühlem Gemüse — deshalb sofort servieren."
+    }
    ],
-   "swap": "Rind — Hähnchen oder Garnelen. Für Thai-Geschmack Koriander und Chili dazu."
+   "swap": "Rind — Hähnchen oder Garnelen. Für Thai-Geschmack Koriander und Chili zugeben."
   }
  },
  "cucumber-rolls": {
   "ru": {
    "prep": [
-    ["cucumber", "нарежь вдоль тонкими лентами овощечисткой, промокни салфеткой"],
-    ["smokedsalmon", "нарежь полосками по ширине ленты"],
-    ["dill", "мелко порежь"]
+    [
+     "cucumber",
+     "нарежь вдоль тонкими лентами овощечисткой и промокни салфеткой"
+    ],
+    [
+     "smokedsalmon",
+     "нарежь полосками по ширине огуречной ленты"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Намажь каждую ленту огурца ({Q cucumber}) тонким слоем творожного сыра ({Q curdcheese}).", "why": "Сухой огурец лучше держит сыр — не пропускай салфетку."},
-    {"t": "Положи на край полоску лосося ({Q smokedsalmon}) и плотно сверни рулетиком.", "why": "Если разворачиваются — закрепи зубочисткой."},
-    {"t": "Поставь рулетики на тарелку, посыпь укропом и молотым перцем."}
+    {
+     "tool": "Нож для масла",
+     "t": "Намажь каждую ленту огурца ({Q cucumber}) тонким слоем творожного сыра ({Q curdcheese}).",
+     "why": "Сухой огурец лучше держит сыр — не пропускай салфетку."
+    },
+    {
+     "t": "Положи на край полоску лосося ({Q smokedsalmon}) и плотно сверни рулетиком.",
+     "warn": "Если рулетики разворачиваются — закрепи их зубочисткой."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Поставь рулетики на тарелку и посыпь укропом и молотым перцем."
+    }
    ],
-   "swap": "Лосось — индейкой-ветчиной или тунцом. Творожный сыр — хумусом."
+   "swap": "Лосось — ветчиной из индейки или тунцом. Творожный сыр — хумусом."
   },
   "en": {
    "prep": [
-    ["cucumber", "slice lengthways into thin ribbons with a peeler and pat dry"],
-    ["smokedsalmon", "cut into strips the width of the ribbons"],
-    ["dill", "chop finely"]
+    [
+     "cucumber",
+     "cut lengthwise into thin ribbons with a vegetable peeler and pat dry with a paper towel"
+    ],
+    [
+     "smokedsalmon",
+     "cut into strips the width of the cucumber ribbons"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Spread each cucumber ribbon ({Q cucumber}) with a thin layer of cream cheese ({Q curdcheese}).", "why": "Dry cucumber holds the cheese better — don’t skip patting it dry."},
-    {"t": "Lay a strip of salmon ({Q smokedsalmon}) at one end and roll up tightly.", "why": "If they unroll, secure with a toothpick."},
-    {"t": "Stand the rolls on a plate and sprinkle with dill and black pepper."}
+    {
+     "tool": "Butter knife",
+     "t": "Spread each cucumber ribbon ({Q cucumber}) with a thin layer of cream cheese ({Q curdcheese}).",
+     "why": "Dry cucumber holds the cheese better — don't skip the paper towel."
+    },
+    {
+     "t": "Lay a strip of salmon ({Q smokedsalmon}) at one end and roll up tightly.",
+     "warn": "If the rolls unravel, secure them with a toothpick."
+    },
+    {
+     "tool": "Plate",
+     "t": "Stand the rolls on a plate and sprinkle with dill and black pepper."
+    }
    ],
    "swap": "Salmon — turkey ham or tuna. Cream cheese — hummus."
   },
   "de": {
    "prep": [
-    ["cucumber", "mit dem Sparschäler längs in dünne Streifen schneiden und trocken tupfen"],
-    ["smokedsalmon", "in Streifen in der Breite der Gurkenstreifen schneiden"],
-    ["dill", "fein hacken"]
+    [
+     "cucumber",
+     "mit dem Sparschäler längs in dünne Bänder schneiden und mit Küchenpapier trocken tupfen"
+    ],
+    [
+     "smokedsalmon",
+     "in Streifen so breit wie die Gurkenbänder schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Jeden Gurkenstreifen ({Q cucumber}) dünn mit Frischkäse ({Q curdcheese}) bestreichen.", "why": "Trockene Gurke hält den Käse besser — das Abtupfen nicht weglassen."},
-    {"t": "Einen Streifen Lachs ({Q smokedsalmon}) an ein Ende legen und fest aufrollen.", "why": "Rollen sie sich auf, mit einem Zahnstocher feststecken."},
-    {"t": "Die Röllchen auf einen Teller stellen und mit Dill und Pfeffer bestreuen."}
+    {
+     "tool": "Buttermesser",
+     "t": "Jedes Gurkenband ({Q cucumber}) dünn mit Frischkäse ({Q curdcheese}) bestreichen.",
+     "why": "Trockene Gurke hält den Käse besser — das Küchenpapier nicht weglassen."
+    },
+    {
+     "t": "An ein Ende einen Streifen Lachs ({Q smokedsalmon}) legen und fest aufrollen.",
+     "warn": "Gehen die Röllchen auf, mit einem Zahnstocher feststecken."
+    },
+    {
+     "tool": "Teller",
+     "t": "Die Röllchen aufrecht auf einen Teller stellen und mit Dill und schwarzem Pfeffer bestreuen."
+    }
    ],
    "swap": "Lachs — Putenschinken oder Thunfisch. Frischkäse — Hummus."
   }

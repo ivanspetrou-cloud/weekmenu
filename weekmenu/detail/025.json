@@ -2,273 +2,822 @@
  "shchi": {
   "ru": {
    "prep": [
-    ["cabbage", "тонко нашинкуй"],
-    ["potato", "очисти, нарежь кубиками"],
-    ["carrot", "натри на крупной тёрке"],
-    ["onion", "нарежь мелко"],
-    ["dill", "мелко порежь"]
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей курицу ({Q chicken}) холодной водой ({ML 400}), доведи до кипения, сними пену, посоли. {BOIL 20}", "fire": "low", "ok": "Курица сварилась, бульон прозрачный."},
-    {"t": "Достань курицу, положи в бульон картофель ({Q potato}) и капусту ({Q cabbage}). {BOIL 10}", "fire": "mid", "par": "Пока варятся овощи — сделай зажарку и нарежь курицу."},
-    {"t": "Обжарь на капле масла лук и морковь ({Q carrot}), в конце добавь томатную пасту ({Q tomatopaste}) и прогрей минуту. Переложи в суп и добавь лавровый лист. {BOIL 5}", "fire": "low", "ok": "Капуста мягкая, суп стал золотисто-оранжевым."},
-    {"t": "Нарежь курицу, верни в суп, попробуй и досоли. Дай постоять 10 минут.", "why": "Щи настаиваются и становятся вкуснее — на второй день особенно."},
-    {"t": "Подавай со сметаной ({Q sourcream}) и укропом."}
+    {
+     "tool": "Кастрюля 2 л, шумовка",
+     "t": "Залей курицу ({Q chicken}) холодной водой ({ML 400}), доведи до кипения, сними пену и посоли. {BOIL 20}",
+     "fire": "low",
+     "ok": "Курица сварилась, бульон прозрачный."
+    },
+    {
+     "t": "Достань курицу и положи в бульон картофель ({Q potato}) и капусту ({Q cabbage}). {BOIL 10}",
+     "fire": "mid",
+     "par": "Пока варятся овощи, приготовь зажарку и нарежь курицу."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Обжарь на капле масла лук и морковь ({Q carrot}), в конце добавь томатную пасту ({Q tomatopaste}) и прогрей 1 мин. Переложи зажарку в суп и добавь лавровый лист. {BOIL 5}",
+     "fire": "low",
+     "ok": "Капуста мягкая, суп стал золотисто-оранжевым."
+    },
+    {
+     "tool": "Крышка",
+     "t": "Нарежь курицу, верни её в суп, попробуй и досоли. Дай постоять 10 мин под крышкой.",
+     "why": "Щи настаиваются и становятся вкуснее — особенно на второй день."
+    },
+    {
+     "t": "Подавай со сметаной ({Q sourcream}) и укропом."
+    }
    ],
-   "swap": "Курица — говядиной (варить 60 минут). Свежая капуста — квашеной (кислые щи)."
+   "swap": "Курицу — говядиной (вари 60 мин). Свежую капусту — квашеной: получатся кислые щи."
   },
   "en": {
    "prep": [
-    ["cabbage", "shred finely"],
-    ["potato", "peel and dice"],
-    ["carrot", "grate coarsely"],
-    ["onion", "chop finely"],
-    ["dill", "chop finely"]
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "potato",
+     "peel and dice"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the chicken ({Q chicken}) with cold water ({ML 400}), bring to the boil, skim off the foam and salt. {BOIL 20}", "fire": "low", "ok": "The chicken is cooked and the broth clear."},
-    {"t": "Take out the chicken and add the potatoes ({Q potato}) and cabbage ({Q cabbage}) to the broth. {BOIL 10}", "fire": "mid", "par": "While the vegetables cook, fry the soup base and cut up the chicken."},
-    {"t": "Fry the onion and carrot ({Q carrot}) in a drop of oil, adding the tomato paste ({Q tomatopaste}) at the end for a minute. Add to the soup with the bay leaf. {BOIL 5}", "fire": "low", "ok": "The cabbage is soft and the soup golden orange."},
-    {"t": "Cut up the chicken, return it to the soup, taste and add salt. Leave for 10 minutes.", "why": "Shchi improves as it stands — especially the next day."},
-    {"t": "Serve with sour cream ({Q sourcream}) and dill."}
+    {
+     "tool": "2-liter pot, skimmer",
+     "t": "Cover the chicken ({Q chicken}) with cold water ({ML 400}), bring to a boil, skim off the foam and add salt. {BOIL 20}",
+     "fire": "low",
+     "ok": "The chicken is cooked and the broth clear."
+    },
+    {
+     "t": "Lift out the chicken and add the potato ({Q potato}) and cabbage ({Q cabbage}) to the broth. {BOIL 10}",
+     "fire": "mid",
+     "par": "While the vegetables cook, make the onion-carrot base and cut up the chicken."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Cook the onion and carrot ({Q carrot}) in a drop of oil, add the tomato paste ({Q tomatopaste}) at the end and cook for 1 min. Stir it into the soup and add the bay leaf. {BOIL 5}",
+     "fire": "low",
+     "ok": "The cabbage is soft and the soup has turned golden orange."
+    },
+    {
+     "tool": "Lid",
+     "t": "Cut up the chicken, return it to the soup, taste and adjust the salt. Let stand covered for 10 min.",
+     "why": "Shchi improves as it stands — especially on the second day."
+    },
+    {
+     "t": "Serve with sour cream ({Q sourcream}) and dill."
+    }
    ],
-   "swap": "Chicken — beef (simmer 60 minutes). Fresh cabbage — sauerkraut (sour shchi)."
+   "swap": "Chicken — beef (simmer 60 min). Fresh cabbage — sauerkraut for a tangy shchi."
   },
   "de": {
    "prep": [
-    ["cabbage", "fein hobeln"],
-    ["potato", "schälen und würfeln"],
-    ["carrot", "grob reiben"],
-    ["onion", "fein hacken"],
-    ["dill", "fein hacken"]
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "potato",
+     "schälen und würfeln"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Hähnchen ({Q chicken}) mit kaltem Wasser ({ML 400}) bedecken, aufkochen, Schaum abschöpfen und salzen. {BOIL 20}", "fire": "low", "ok": "Das Hähnchen ist gar, die Brühe klar."},
-    {"t": "Das Hähnchen herausnehmen und Kartoffeln ({Q potato}) und Kohl ({Q cabbage}) in die Brühe geben. {BOIL 10}", "fire": "mid", "par": "Während das Gemüse kocht, die Basis anbraten und das Hähnchen schneiden."},
-    {"t": "Zwiebel und Karotte ({Q carrot}) in etwas Öl anbraten, zum Schluss das Tomatenmark ({Q tomatopaste}) eine Minute mitrösten. In die Suppe geben, Lorbeer dazu. {BOIL 5}", "fire": "low", "ok": "Der Kohl ist weich, die Suppe goldorange."},
-    {"t": "Das Hähnchen schneiden, zurückgeben, abschmecken und salzen. 10 Minuten ziehen lassen.", "why": "Schtschi wird beim Ziehen besser — besonders am nächsten Tag."},
-    {"t": "Mit saurer Sahne ({Q sourcream}) und Dill servieren."}
+    {
+     "tool": "2-Liter-Topf, Schaumlöffel",
+     "t": "Das Hähnchen ({Q chicken}) mit kaltem Wasser ({ML 400}) bedecken, aufkochen, den Schaum abschöpfen und salzen. {BOIL 20}",
+     "fire": "low",
+     "ok": "Das Hähnchen ist gar, die Brühe klar."
+    },
+    {
+     "t": "Das Hähnchen herausnehmen, Kartoffel ({Q potato}) und Kohl ({Q cabbage}) in die Brühe geben. {BOIL 10}",
+     "fire": "mid",
+     "par": "Während das Gemüse kocht, die Zwiebel-Karotten-Basis zubereiten und das Hähnchen schneiden."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Zwiebel und Karotte ({Q carrot}) in einem Tropfen Öl anbraten, zum Schluss das Tomatenmark ({Q tomatopaste}) zugeben und 1 Min. anrösten. In die Suppe geben und das Lorbeerblatt zufügen. {BOIL 5}",
+     "fire": "low",
+     "ok": "Der Kohl ist weich, die Suppe goldorange."
+    },
+    {
+     "tool": "Deckel",
+     "t": "Das Hähnchen klein schneiden, zurück in die Suppe geben, abschmecken und nachsalzen. Zugedeckt 10 Min. ziehen lassen.",
+     "why": "Schtschi wird durchs Ziehen besser — am zweiten Tag besonders."
+    },
+    {
+     "t": "Mit saurer Sahne ({Q sourcream}) und Dill servieren."
+    }
    ],
-   "swap": "Hähnchen — Rind (60 Minuten köcheln). Frischer Kohl — Sauerkraut (saure Schtschi)."
+   "swap": "Hähnchen — Rind (60 Min. kochen). Frischer Kohl — Sauerkraut für eine säuerliche Schtschi."
   }
  },
  "cheese-soup": {
   "ru": {
    "prep": [
-    ["potato", "очисти, нарежь кубиками"],
-    ["carrot", "натри на крупной тёрке"],
-    ["onion", "нарежь мелко"],
-    ["cheese", "натри на мелкой тёрке"],
-    ["dill", "мелко порежь"]
+    [
+     "potato",
+     "очисти и нарежь кубиками"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "cheese",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей курицу ({Q chicken}) водой ({ML 400}), доведи до кипения, сними пену, посоли. {BOIL 15}", "fire": "low"},
-    {"t": "Достань курицу, положи в бульон картофель ({Q potato}), морковь ({Q carrot}), лук и лавровый лист. {BOIL 12}", "fire": "mid", "ok": "Картофель мягкий."},
-    {"t": "Убавь огонь до минимума и вмешивай тёртый сыр ({Q cheese}) по горсти, пока не растворится.", "fire": "min", "ok": "Суп стал однородным и слегка кремовым.", "why": "При кипении сыр свернётся нитками — держи огонь минимальным."},
-    {"t": "Нарежь курицу, верни в суп, посыпь укропом."}
+    {
+     "tool": "Кастрюля 2 л, шумовка",
+     "t": "Залей курицу ({Q chicken}) водой ({ML 400}), доведи до кипения, сними пену и посоли. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Достань курицу, положи в бульон картофель ({Q potato}), морковь ({Q carrot}), лук и лавровый лист. {BOIL 12}",
+     "fire": "mid",
+     "ok": "Картофель мягкий."
+    },
+    {
+     "t": "Убавь огонь до минимального и вмешивай тёртый сыр ({Q cheese}) по горсти, пока он не растворится.",
+     "fire": "min",
+     "ok": "Суп стал однородным и слегка кремовым.",
+     "warn": "При кипении сыр сворачивается нитками — держи огонь минимальным."
+    },
+    {
+     "t": "Нарежь курицу, верни её в суп и посыпь укропом."
+    }
    ],
-   "swap": "Твёрдый сыр — плавленым (растворяется легче). Добавь вермишель или гренки при подаче."
+   "swap": "Твёрдый сыр — плавленым (растворяется легче). При подаче можно добавить вермишель или гренки."
   },
   "en": {
    "prep": [
-    ["potato", "peel and dice"],
-    ["carrot", "grate coarsely"],
-    ["onion", "chop finely"],
-    ["cheese", "grate finely"],
-    ["dill", "chop finely"]
+    [
+     "potato",
+     "peel and dice"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "cheese",
+     "grate finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the chicken ({Q chicken}) with water ({ML 400}), bring to the boil, skim and salt. {BOIL 15}", "fire": "low"},
-    {"t": "Take out the chicken and add the potatoes ({Q potato}), carrot ({Q carrot}), onion and bay leaf. {BOIL 12}", "fire": "mid", "ok": "The potatoes are soft."},
-    {"t": "Turn the heat right down and stir in the grated cheese ({Q cheese}) a handful at a time until melted.", "fire": "min", "ok": "The soup is smooth and slightly creamy.", "why": "If it boils, the cheese turns stringy — keep the heat at minimum."},
-    {"t": "Cut up the chicken, return it to the soup and sprinkle with dill."}
+    {
+     "tool": "2-liter pot, skimmer",
+     "t": "Cover the chicken ({Q chicken}) with the water ({ML 400}), bring to a boil, skim off the foam and add salt. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Lift out the chicken and add the potato ({Q potato}), carrot ({Q carrot}), onion and bay leaf to the broth. {BOIL 12}",
+     "fire": "mid",
+     "ok": "The potato is tender."
+    },
+    {
+     "t": "Turn the heat to the lowest setting and stir in the grated cheese ({Q cheese}) a handful at a time until it melts.",
+     "fire": "min",
+     "ok": "The soup is smooth and slightly creamy.",
+     "warn": "If it boils, the cheese turns stringy — keep the heat at the lowest setting."
+    },
+    {
+     "t": "Cut up the chicken, return it to the soup and sprinkle with dill."
+    }
    ],
    "swap": "Hard cheese — processed cheese (melts more easily). Add vermicelli or croutons when serving."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und würfeln"],
-    ["carrot", "grob reiben"],
-    ["onion", "fein hacken"],
-    ["cheese", "fein reiben"],
-    ["dill", "fein hacken"]
+    [
+     "potato",
+     "schälen und würfeln"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "cheese",
+     "fein reiben"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Hähnchen ({Q chicken}) mit Wasser ({ML 400}) bedecken, aufkochen, Schaum abschöpfen und salzen. {BOIL 15}", "fire": "low"},
-    {"t": "Das Hähnchen herausnehmen, Kartoffeln ({Q potato}), Karotte ({Q carrot}), Zwiebel und Lorbeer in die Brühe geben. {BOIL 12}", "fire": "mid", "ok": "Die Kartoffeln sind weich."},
-    {"t": "Die Hitze auf die kleinste Stufe stellen und den geriebenen Käse ({Q cheese}) handvollweise einrühren, bis er geschmolzen ist.", "fire": "min", "ok": "Die Suppe ist gleichmäßig und leicht cremig.", "why": "Kocht sie, wird der Käse fädig — Hitze ganz klein halten."},
-    {"t": "Das Hähnchen schneiden, zurückgeben und mit Dill bestreuen."}
+    {
+     "tool": "2-Liter-Topf, Schaumlöffel",
+     "t": "Das Hähnchen ({Q chicken}) mit dem Wasser ({ML 400}) bedecken, aufkochen, den Schaum abschöpfen und salzen. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Das Hähnchen herausnehmen, Kartoffel ({Q potato}), Karotte ({Q carrot}), Zwiebel und Lorbeerblatt in die Brühe geben. {BOIL 12}",
+     "fire": "mid",
+     "ok": "Die Kartoffel ist weich."
+    },
+    {
+     "t": "Die Hitze auf kleinste Stufe stellen und den geriebenen Käse ({Q cheese}) handvollweise einrühren, bis er geschmolzen ist.",
+     "fire": "min",
+     "ok": "Die Suppe ist glatt und leicht cremig.",
+     "warn": "Kocht sie, zieht der Käse Fäden — auf kleinster Stufe bleiben."
+    },
+    {
+     "t": "Das Hähnchen klein schneiden, zurück in die Suppe geben und mit Dill bestreuen."
+    }
    ],
-   "swap": "Hartkäse — Schmelzkäse (löst sich leichter). Beim Servieren Fadennudeln oder Croûtons dazu."
+   "swap": "Hartkäse — Schmelzkäse (löst sich leichter). Beim Servieren Fadennudeln oder Croûtons zugeben."
   }
  },
  "kharcho": {
   "ru": {
    "prep": [
-    ["beef", "нарежь кусками 3 см"],
-    ["rice", "промой"],
-    ["onion", "нарежь мелко"],
-    ["garlic", "раздави"],
-    ["nuts", "мелко поруби"],
-    ["chili", "мелко порежь"],
-    ["cilantro", "мелко порежь"]
+    [
+     "beef",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "раздави"
+    ],
+    [
+     "nuts",
+     "мелко наруби"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей говядину ({Q beef}) холодной водой ({ML 400}), доведи до кипения, сними пену и посоли. Вари на слабом огне. {BOIL 40}", "fire": "low", "ok": "Мясо мягкое."},
-    {"t": "Добавь рис ({Q rice}). {BOIL 12}", "fire": "mid", "ok": "Рис мягкий.", "par": "Пока варится рис — обжарь лук."},
-    {"t": "На капле масла обжарь лук, затем добавь томатную пасту ({Q tomatopaste}). {FRY 5}", "fire": "mid", "ok": "Лук мягкий, паста потемнела."},
-    {"t": "Переложи в суп вместе с орехами ({Q nuts}), чесноком, чили и лавровым листом. {BOIL 5}", "fire": "low", "why": "Орехи загущают харчо и дают ему характерный вкус."},
-    {"t": "Выключи, добавь кинзу ({Q cilantro}), накрой и дай постоять 10 минут."}
+    {
+     "tool": "Кастрюля 2 л, шумовка",
+     "t": "Залей говядину ({Q beef}) холодной водой ({ML 400}), доведи до кипения, сними пену и посоли. Вари на слабом огне. {BOIL 40}",
+     "fire": "low",
+     "ok": "Мясо мягкое."
+    },
+    {
+     "t": "Добавь рис ({Q rice}). {BOIL 12}",
+     "fire": "mid",
+     "ok": "Рис мягкий.",
+     "par": "Пока варится рис, обжарь лук."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Обжарь на капле масла лук, затем добавь томатную пасту ({Q tomatopaste}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий, паста потемнела."
+    },
+    {
+     "t": "Переложи зажарку в суп вместе с орехами ({Q nuts}), чесноком, чили и лавровым листом. {BOIL 5}",
+     "fire": "low",
+     "why": "Грецкие орехи загущают харчо и дают ему характерный вкус."
+    },
+    {
+     "tool": "Крышка",
+     "t": "Выключи огонь, добавь кинзу ({Q cilantro}), накрой крышкой и дай постоять 10 мин."
+    }
    ],
-   "swap": "Говядина — бараниной. Чили — щепоткой хлопьев. Можно добавить ткемали или лимонный сок для кислинки."
+   "swap": "Говядину — бараниной. Свежий чили — щепоткой хлопьев. Для кислинки добавь ткемали или лимонный сок."
   },
   "en": {
    "prep": [
-    ["beef", "cut into 3 cm pieces"],
-    ["rice", "rinse"],
-    ["onion", "chop finely"],
-    ["garlic", "crush"],
-    ["nuts", "chop finely"],
-    ["chili", "chop finely"],
-    ["cilantro", "chop finely"]
+    [
+     "beef",
+     "cut into 3 cm pieces"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "crush"
+    ],
+    [
+     "nuts",
+     "chop finely"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the beef ({Q beef}) with cold water ({ML 400}), bring to the boil, skim and salt. Simmer on low heat. {BOIL 40}", "fire": "low", "ok": "The meat is tender."},
-    {"t": "Add the rice ({Q rice}). {BOIL 12}", "fire": "mid", "ok": "The rice is soft.", "par": "While the rice cooks, fry the onion."},
-    {"t": "Fry the onion in a drop of oil, then add the tomato paste ({Q tomatopaste}). {FRY 5}", "fire": "mid", "ok": "The onion is soft and the paste has darkened."},
-    {"t": "Add to the soup with the nuts ({Q nuts}), garlic, chilli and bay leaf. {BOIL 5}", "fire": "low", "why": "The nuts thicken kharcho and give its characteristic taste."},
-    {"t": "Switch off, add the coriander ({Q cilantro}), cover and leave for 10 minutes."}
+    {
+     "tool": "2-liter pot, skimmer",
+     "t": "Cover the beef ({Q beef}) with cold water ({ML 400}), bring to a boil, skim off the foam and add salt. Simmer over low heat. {BOIL 40}",
+     "fire": "low",
+     "ok": "The meat is tender."
+    },
+    {
+     "t": "Add the rice ({Q rice}). {BOIL 12}",
+     "fire": "mid",
+     "ok": "The rice is tender.",
+     "par": "While the rice cooks, fry the onion."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Cook the onion in a drop of oil, then add the tomato paste ({Q tomatopaste}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and the paste has darkened."
+    },
+    {
+     "t": "Stir this into the soup with the walnuts ({Q nuts}), garlic, chili and bay leaf. {BOIL 5}",
+     "fire": "low",
+     "why": "Walnuts thicken kharcho and give it its signature flavor."
+    },
+    {
+     "tool": "Lid",
+     "t": "Turn off the heat, add the cilantro ({Q cilantro}), cover and let stand for 10 min."
+    }
    ],
-   "swap": "Beef — lamb. Chilli — a pinch of flakes. Add tkemali or lemon juice for sourness."
+   "swap": "Beef — lamb. Fresh chili — a pinch of flakes. For tang, add tkemali plum sauce or lemon juice."
   },
   "de": {
    "prep": [
-    ["beef", "in 3 cm große Stücke schneiden"],
-    ["rice", "waschen"],
-    ["onion", "fein hacken"],
-    ["garlic", "andrücken"],
-    ["nuts", "fein hacken"],
-    ["chili", "fein hacken"],
-    ["cilantro", "fein hacken"]
+    [
+     "beef",
+     "in 3 cm große Stücke schneiden"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "andrücken"
+    ],
+    [
+     "nuts",
+     "fein hacken"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Rindfleisch ({Q beef}) mit kaltem Wasser ({ML 400}) bedecken, aufkochen, Schaum abschöpfen und salzen. Bei schwacher Hitze köcheln. {BOIL 40}", "fire": "low", "ok": "Das Fleisch ist weich."},
-    {"t": "Den Reis ({Q rice}) dazugeben. {BOIL 12}", "fire": "mid", "ok": "Der Reis ist weich.", "par": "Während der Reis kocht, die Zwiebel braten."},
-    {"t": "Die Zwiebel in etwas Öl braten, dann das Tomatenmark ({Q tomatopaste}) dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich, das Mark dunkler."},
-    {"t": "Mit den Nüssen ({Q nuts}), Knoblauch, Chili und Lorbeer in die Suppe geben. {BOIL 5}", "fire": "low", "why": "Die Nüsse binden die Charcho und geben ihr den typischen Geschmack."},
-    {"t": "Ausschalten, Koriander ({Q cilantro}) dazugeben, zudecken und 10 Minuten ziehen lassen."}
+    {
+     "tool": "2-Liter-Topf, Schaumlöffel",
+     "t": "Das Rindfleisch ({Q beef}) mit kaltem Wasser ({ML 400}) bedecken, aufkochen, den Schaum abschöpfen und salzen. Bei schwacher Hitze köcheln lassen. {BOIL 40}",
+     "fire": "low",
+     "ok": "Das Fleisch ist zart."
+    },
+    {
+     "t": "Den Reis ({Q rice}) zugeben. {BOIL 12}",
+     "fire": "mid",
+     "ok": "Der Reis ist weich.",
+     "par": "Während der Reis gart, die Zwiebel anbraten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Zwiebel in einem Tropfen Öl anbraten, dann das Tomatenmark ({Q tomatopaste}) zugeben. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, das Tomatenmark dunkler geworden."
+    },
+    {
+     "t": "In die Suppe geben, dazu Walnüsse ({Q nuts}), Knoblauch, Chili und Lorbeerblatt. {BOIL 5}",
+     "fire": "low",
+     "why": "Walnüsse binden Charcho und geben ihm seinen typischen Geschmack."
+    },
+    {
+     "tool": "Deckel",
+     "t": "Den Herd ausschalten, Koriandergrün ({Q cilantro}) zugeben, zudecken und 10 Min. ziehen lassen."
+    }
    ],
-   "swap": "Rind — Lamm. Chili — eine Prise Flocken. Für Säure Tkemali oder Zitronensaft dazu."
+   "swap": "Rind — Lamm. Frische Chili — eine Prise Chiliflocken. Für Säure Tkemali-Pflaumensoße oder Zitronensaft."
   }
  },
  "lagman": {
   "ru": {
    "prep": [
-    ["beef", "нарежь соломкой поперёк волокон"],
-    ["bellpepper", "нарежь соломкой"],
-    ["carrot", "нарежь соломкой"],
-    ["onion", "нарежь полукольцами"],
-    ["tomato", "нарежь кубиками"],
-    ["garlic", "мелко порежь"]
+    [
+     "beef",
+     "нарежь соломкой поперёк волокон"
+    ],
+    [
+     "bellpepper",
+     "нарежь соломкой"
+    ],
+    [
+     "carrot",
+     "нарежь соломкой"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в казане или сотейнике, обжарь говядину ({Q beef}). {FRY 8}", "fire": "high", "ok": "Мясо подрумянилось, сок выпарился."},
-    {"t": "Добавь лук, морковь ({Q carrot}) и перец ({Q bellpepper}). {FRY 5}", "fire": "mid"},
-    {"t": "Добавь помидоры ({Q tomato}), чеснок, зиру, соль и воду ({ML 200}). Доведи до кипения и накрой. {STEW 20}", "fire": "low", "ok": "Мясо мягкое, соус густой, как подлива.", "par": "За 10 минут до конца поставь воду для лапши."},
-    {"t": "Отвари лапшу ({Q noodles}) в подсоленной воде и откинь. {BOIL 6}"},
-    {"t": "Разложи лапшу по глубоким тарелкам и щедро полей соусом с мясом и овощами."}
+    {
+     "tool": "Казан или сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь говядину ({Q beef}). {FRY 8}",
+     "fire": "high",
+     "ok": "Мясо зарумянилось, сок выпарился."
+    },
+    {
+     "t": "Добавь лук, морковь ({Q carrot}) и перец ({Q bellpepper}). {FRY 5}",
+     "fire": "mid"
+    },
+    {
+     "t": "Добавь помидоры ({Q tomato}), чеснок, зиру, соль и воду ({ML 200}). Доведи до кипения и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "ok": "Мясо мягкое, соус густой, как подлива.",
+     "par": "За 10 мин до конца поставь воду для лапши."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари лапшу ({Q noodles}) в подсоленной воде и откинь на дуршлаг. {BOIL 6}"
+    },
+    {
+     "tool": "Глубокие тарелки",
+     "t": "Разложи лапшу по тарелкам и щедро полей соусом с мясом и овощами."
+    }
    ],
-   "swap": "Говядина — бараниной или курицей (курица — 10 минут тушения). Лапша — спагетти."
+   "swap": "Говядину — бараниной или курицей (курицу туши 10 мин). Лапшу — спагетти."
   },
   "en": {
    "prep": [
-    ["beef", "cut into strips across the grain"],
-    ["bellpepper", "cut into strips"],
-    ["carrot", "cut into matchsticks"],
-    ["onion", "slice into half-rings"],
-    ["tomato", "dice"],
-    ["garlic", "chop finely"]
+    [
+     "beef",
+     "cut into thin strips across the grain"
+    ],
+    [
+     "bellpepper",
+     "cut into thin strips"
+    ],
+    [
+     "carrot",
+     "cut into thin strips"
+    ],
+    [
+     "onion",
+     "slice into half-moons"
+    ],
+    [
+     "tomato",
+     "dice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a heavy pot and fry the beef ({Q beef}). {FRY 8}", "fire": "high", "ok": "The meat is browned and the juices have evaporated."},
-    {"t": "Add the onion, carrot ({Q carrot}) and pepper ({Q bellpepper}). {FRY 5}", "fire": "mid"},
-    {"t": "Add the tomatoes ({Q tomato}), garlic, cumin, salt and water ({ML 200}). Bring to the boil and cover. {STEW 20}", "fire": "low", "ok": "The meat is tender and the sauce thick like gravy.", "par": "10 minutes before the end, put the noodle water on."},
-    {"t": "Cook the noodles ({Q noodles}) in salted water and drain. {BOIL 6}"},
-    {"t": "Divide the noodles between deep plates and ladle over plenty of the sauce with meat and vegetables."}
+    {
+     "tool": "Dutch oven or deep pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and sear the beef ({Q beef}). {FRY 8}",
+     "fire": "high",
+     "ok": "The meat is browned and the juices have cooked off."
+    },
+    {
+     "t": "Add the onion, carrot ({Q carrot}) and pepper ({Q bellpepper}). {FRY 5}",
+     "fire": "mid"
+    },
+    {
+     "t": "Add the tomatoes ({Q tomato}), garlic, cumin, salt and water ({ML 200}). Bring to a boil and cover. {STEW 20}",
+     "fire": "low",
+     "ok": "The meat is tender and the sauce thick like gravy.",
+     "par": "10 min before the end, put water on for the noodles."
+    },
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the noodles ({Q noodles}) in salted water and drain. {BOIL 6}"
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Divide the noodles between bowls and ladle over plenty of the sauce with the meat and vegetables."
+    }
    ],
-   "swap": "Beef — lamb or chicken (chicken simmers 10 minutes). Noodles — spaghetti."
+   "swap": "Beef — lamb or chicken (simmer chicken 10 min). Noodles — spaghetti."
   },
   "de": {
    "prep": [
-    ["beef", "quer zur Faser in Streifen schneiden"],
-    ["bellpepper", "in Streifen schneiden"],
-    ["carrot", "in Stifte schneiden"],
-    ["onion", "in Halbringe schneiden"],
-    ["tomato", "würfeln"],
-    ["garlic", "fein hacken"]
+    [
+     "beef",
+     "quer zur Faser in feine Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "tomato",
+     "würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem schweren Topf erhitzen und das Rindfleisch ({Q beef}) braten. {FRY 8}", "fire": "high", "ok": "Das Fleisch ist gebräunt, der Saft verdampft."},
-    {"t": "Zwiebel, Karotte ({Q carrot}) und Paprika ({Q bellpepper}) dazugeben. {FRY 5}", "fire": "mid"},
-    {"t": "Tomaten ({Q tomato}), Knoblauch, Kreuzkümmel, Salz und Wasser ({ML 200}) dazugeben. Aufkochen und zudecken. {STEW 20}", "fire": "low", "ok": "Das Fleisch ist zart, die Soße dick wie Bratensoße.", "par": "10 Minuten vor Ende das Nudelwasser aufsetzen."},
-    {"t": "Die Nudeln ({Q noodles}) in Salzwasser kochen und abgießen. {BOIL 6}"},
-    {"t": "Die Nudeln auf tiefe Teller verteilen und reichlich Soße mit Fleisch und Gemüse darübergeben."}
+    {
+     "tool": "Bräter oder Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Rindfleisch ({Q beef}) anbraten. {FRY 8}",
+     "fire": "high",
+     "ok": "Das Fleisch ist gebräunt, der Saft verdampft."
+    },
+    {
+     "t": "Zwiebel, Karotte ({Q carrot}) und Paprika ({Q bellpepper}) zugeben. {FRY 5}",
+     "fire": "mid"
+    },
+    {
+     "t": "Tomaten ({Q tomato}), Knoblauch, Kreuzkümmel, Salz und Wasser ({ML 200}) zugeben. Aufkochen und zudecken. {STEW 20}",
+     "fire": "low",
+     "ok": "Das Fleisch ist zart, die Soße dick wie eine Bratensoße.",
+     "par": "10 Min. vor Ende Wasser für die Nudeln aufsetzen."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Nudeln ({Q noodles}) in Salzwasser kochen und abgießen. {BOIL 6}"
+    },
+    {
+     "tool": "Tiefe Teller",
+     "t": "Die Nudeln auf Teller verteilen und reichlich Soße mit Fleisch und Gemüse darübergeben."
+    }
    ],
-   "swap": "Rind — Lamm oder Hähnchen (Hähnchen 10 Minuten schmoren). Nudeln — Spaghetti."
+   "swap": "Rind — Lamm oder Hähnchen (Hähnchen 10 Min. schmoren). Nudeln — Spaghetti."
   }
  },
  "dal": {
   "ru": {
    "prep": [
-    ["lentils", "промой до прозрачной воды"],
-    ["onion", "нарежь мелко"],
-    ["tomato", "нарежь кубиками"],
-    ["ginger", "натри"],
-    ["garlic", "натри"],
-    ["rice", "промой"]
+    [
+     "lentils",
+     "промой до прозрачной воды"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "rice",
+     "промой"
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 70}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — готовь дал."},
-    {"t": "Разогрей масло ({Q oil}), обжарь лук, затем чеснок, имбирь и карри. {FRY 4}", "fire": "mid", "ok": "Лук мягкий, специи пахнут."},
-    {"t": "Добавь чечевицу ({Q lentils}), помидоры ({Q tomato}) и воду ({ML 300}), посоли. Вари, помешивая. {BOIL 18}", "fire": "low", "ok": "Чечевица разварилась, дал густой, как жидкое пюре."},
-    {"t": "Влей кокосовое молоко ({Q coconutmilk}), вмешай шпинат ({Q spinach}) и прогрей минуту. Попробуй и досоли.", "why": "Если густо — добавь горячей воды."},
-    {"t": "Подавай с рисом."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 70}), доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "par": "Пока варится рис, готовь дал."
+    },
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук, затем добавь чеснок, имбирь и карри. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий, специи дали аромат."
+    },
+    {
+     "t": "Добавь чечевицу ({Q lentils}), помидоры ({Q tomato}) и воду ({ML 300}), посоли и вари, помешивая. {BOIL 18}",
+     "fire": "low",
+     "ok": "Чечевица разварилась, дал густой, как жидкое пюре.",
+     "warn": "Чечевица прилипает ко дну — помешивай каждые 3–4 мин."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}), вмешай шпинат ({Q spinach}) и прогрей минуту. Попробуй и досоли.",
+     "why": "Если дал слишком густой — добавь горячей воды."
+    },
+    {
+     "t": "Подавай с рисом."
+    }
    ],
-   "swap": "Кокосовое молоко — сливочным маслом. Шпинат — горошком. Рис — лепёшкой."
+   "swap": "Кокосовое молоко — сливочным маслом. Шпинат — зелёным горошком. Рис — лепёшкой."
   },
   "en": {
    "prep": [
-    ["lentils", "rinse until the water runs clear"],
-    ["onion", "chop finely"],
-    ["tomato", "dice"],
-    ["ginger", "grate"],
-    ["garlic", "grate"],
-    ["rice", "rinse"]
+    [
+     "lentils",
+     "rinse until the water runs clear"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "rice",
+     "rinse"
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 70}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the dal."},
-    {"t": "Heat the oil ({Q oil}), fry the onion, then the garlic, ginger and curry powder. {FRY 4}", "fire": "mid", "ok": "The onion is soft and the spices fragrant."},
-    {"t": "Add the lentils ({Q lentils}), tomatoes ({Q tomato}) and water ({ML 300}) and salt. Cook, stirring. {BOIL 18}", "fire": "low", "ok": "The lentils have broken down and the dal is thick like a loose purée."},
-    {"t": "Pour in the coconut milk ({Q coconutmilk}), stir in the spinach ({Q spinach}) and heat for a minute. Taste and add salt.", "why": "If too thick, add hot water."},
-    {"t": "Serve with the rice."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 70}), bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "par": "While the rice cooks, make the dal."
+    },
+    {
+     "tool": "Heavy-bottomed pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion, then add the garlic, ginger and curry powder. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft and the spices fragrant."
+    },
+    {
+     "t": "Add the lentils ({Q lentils}), tomatoes ({Q tomato}) and water ({ML 300}), season with salt and cook, stirring. {BOIL 18}",
+     "fire": "low",
+     "ok": "The lentils have broken down and the dal is thick like a loose purée.",
+     "warn": "Lentils stick to the bottom — stir every 3–4 min."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}), stir in the spinach ({Q spinach}) and heat for a minute. Taste and adjust the salt.",
+     "why": "If the dal is too thick, add some hot water."
+    },
+    {
+     "t": "Serve with the rice."
+    }
    ],
-   "swap": "Coconut milk — butter. Spinach — peas. Rice — flatbread."
+   "swap": "Coconut milk — butter. Spinach — green peas. Rice — flatbread."
   },
   "de": {
    "prep": [
-    ["lentils", "waschen, bis das Wasser klar ist"],
-    ["onion", "fein hacken"],
-    ["tomato", "würfeln"],
-    ["ginger", "reiben"],
-    ["garlic", "reiben"],
-    ["rice", "waschen"]
+    [
+     "lentils",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "würfeln"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "rice",
+     "waschen"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 70}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, das Dal zubereiten."},
-    {"t": "Das Öl ({Q oil}) erhitzen, die Zwiebel anbraten, dann Knoblauch, Ingwer und Curry. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich, die Gewürze duften."},
-    {"t": "Linsen ({Q lentils}), Tomaten ({Q tomato}) und Wasser ({ML 300}) dazugeben und salzen. Unter Rühren kochen. {BOIL 18}", "fire": "low", "ok": "Die Linsen sind zerfallen, das Dal ist dick wie ein flüssiges Püree."},
-    {"t": "Kokosmilch ({Q coconutmilk}) angießen, Spinat ({Q spinach}) unterrühren und eine Minute erhitzen. Abschmecken und salzen.", "why": "Zu dick — heißes Wasser dazu."},
-    {"t": "Mit dem Reis servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 70}) bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "par": "Während der Reis gart, das Dal zubereiten."
+    },
+    {
+     "tool": "Topf mit dickem Boden, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel anbraten, dann Knoblauch, Ingwer und Currypulver zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, die Gewürze duften."
+    },
+    {
+     "t": "Linsen ({Q lentils}), Tomaten ({Q tomato}) und Wasser ({ML 300}) zugeben, salzen und unter Rühren garen. {BOIL 18}",
+     "fire": "low",
+     "ok": "Die Linsen sind zerfallen, das Dal ist dick wie ein flüssiges Püree.",
+     "warn": "Linsen setzen am Boden an — alle 3–4 Min. umrühren."
+    },
+    {
+     "t": "Die Kokosmilch ({Q coconutmilk}) angießen, den Spinat ({Q spinach}) unterrühren und eine Minute erhitzen. Abschmecken und nachsalzen.",
+     "why": "Ist das Dal zu dick, heißes Wasser zugeben."
+    },
+    {
+     "t": "Mit Reis servieren."
+    }
    ],
    "swap": "Kokosmilch — Butter. Spinat — Erbsen. Reis — Fladenbrot."
   }
@@ -276,49 +825,154 @@
  "satay-chicken": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь полосками 2 см или кубиками"],
-    ["rice", "промой"],
-    ["cucumber", "нарежь брусочками"],
-    ["carrot", "нарежь соломкой"],
-    ["garlic", "натри"]
+    [
+     "chicken",
+     "нарежь полосками шириной 2 см или кубиками"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ],
+    [
+     "carrot",
+     "нарежь соломкой"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 80}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "par": "Пока варится рис — сделай соус и курицу."},
-    {"t": "Соус: смешай арахисовую пасту ({Q peanutbutter}), соевый соус ({Q soy}), лимонный сок ({Q lemon}), мёд ({Q honey}), чеснок и 2 ст. л. горячей воды.", "ok": "Соус гладкий и густой, как сметана."},
-    {"t": "Смажь курицу ({Q chicken}) половиной соуса. {GRILL 10}", "fire": "midhigh", "sub": ["Переворачивай каждые 2–3 минуты — соус с мёдом быстро темнеет."], "ok": "Курица с карамельной корочкой, сок прозрачный."},
-    {"t": "Подавай с рисом, огурцом ({Q cucumber}) и морковью ({Q carrot}), полив оставшимся соусом."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 80}), доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "par": "Пока варится рис, приготовь соус и курицу."
+    },
+    {
+     "tool": "Чашка, вилка",
+     "t": "Для соуса смешай арахисовую пасту ({Q peanutbutter}), соевый соус ({Q soy}), лимонный сок ({Q lemon}), мёд ({Q honey}), чеснок и 2 ст. л. горячей воды.",
+     "ok": "Соус гладкий и густой, как сметана."
+    },
+    {
+     "tool": "Сковорода-гриль, щипцы",
+     "t": "Смажь курицу ({Q chicken}) половиной соуса. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Переворачивай каждые 2–3 мин."
+     ],
+     "ok": "У курицы карамельная корочка, сок прозрачный.",
+     "warn": "Соус с мёдом быстро темнеет — если корочка начала подгорать, убавь огонь."
+    },
+    {
+     "t": "Подавай с рисом, огурцом ({Q cucumber}) и морковью ({Q carrot}), полив оставшимся соусом."
+    }
    ],
-   "swap": "Курица — тофу или креветками. Арахисовая паста — кешью-пастой."
+   "swap": "Курицу — тофу или креветками. Арахисовую пасту — пастой из кешью."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into 2 cm strips or cubes"],
-    ["rice", "rinse"],
-    ["cucumber", "cut into sticks"],
-    ["carrot", "cut into matchsticks"],
-    ["garlic", "grate"]
+    [
+     "chicken",
+     "cut into 2 cm strips or cubes"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "carrot",
+     "cut into thin strips"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 80}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "par": "While the rice cooks, make the sauce and chicken."},
-    {"t": "Sauce: mix the peanut butter ({Q peanutbutter}), soy sauce ({Q soy}), lemon juice ({Q lemon}), honey ({Q honey}), garlic and 2 tbsp hot water.", "ok": "The sauce is smooth and thick like sour cream."},
-    {"t": "Brush the chicken ({Q chicken}) with half the sauce. {GRILL 10}", "fire": "midhigh", "sub": ["Turn every 2–3 minutes — the honey sauce darkens quickly."], "ok": "The chicken has a caramelised crust and clear juices."},
-    {"t": "Serve with the rice, cucumber ({Q cucumber}) and carrot ({Q carrot}) and drizzle with the rest of the sauce."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 80}), bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "par": "While the rice cooks, make the sauce and chicken."
+    },
+    {
+     "tool": "Cup, fork",
+     "t": "For the sauce, mix the peanut butter ({Q peanutbutter}), soy sauce ({Q soy}), lemon juice ({Q lemon}), honey ({Q honey}), garlic and 2 tablespoons of hot water.",
+     "ok": "The sauce is smooth and thick like sour cream."
+    },
+    {
+     "tool": "Grill pan, tongs",
+     "t": "Brush the chicken ({Q chicken}) with half the sauce. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Turn every 2–3 min."
+     ],
+     "ok": "The chicken has a caramelized crust and the juices run clear.",
+     "warn": "Honey sauce darkens fast — if the crust starts to burn, lower the heat."
+    },
+    {
+     "t": "Serve with the rice, cucumber ({Q cucumber}) and carrot ({Q carrot}), drizzled with the remaining sauce."
+    }
    ],
-   "swap": "Chicken — tofu or prawns. Peanut butter — cashew butter."
+   "swap": "Chicken — tofu or shrimp. Peanut butter — cashew butter."
   },
   "de": {
    "prep": [
-    ["chicken", "in 2 cm breite Streifen oder Würfel schneiden"],
-    ["rice", "waschen"],
-    ["cucumber", "in Stifte schneiden"],
-    ["carrot", "in Stifte schneiden"],
-    ["garlic", "reiben"]
+    [
+     "chicken",
+     "in 2 cm breite Streifen oder Würfel schneiden"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 80}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "par": "Während der Reis kocht, Soße und Hähnchen zubereiten."},
-    {"t": "Soße: Erdnussbutter ({Q peanutbutter}), Sojasoße ({Q soy}), Zitronensaft ({Q lemon}), Honig ({Q honey}), Knoblauch und 2 EL heißes Wasser verrühren.", "ok": "Die Soße ist glatt und dick wie saure Sahne."},
-    {"t": "Das Hähnchen ({Q chicken}) mit der Hälfte der Soße bestreichen. {GRILL 10}", "fire": "midhigh", "sub": ["Alle 2–3 Minuten wenden — die Honigsoße wird schnell dunkel."], "ok": "Das Hähnchen hat eine karamellisierte Kruste und klaren Saft."},
-    {"t": "Mit Reis, Gurke ({Q cucumber}) und Karotte ({Q carrot}) servieren und mit der restlichen Soße beträufeln."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 80}) bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "par": "Während der Reis gart, Soße und Hähnchen zubereiten."
+    },
+    {
+     "tool": "Tasse, Gabel",
+     "t": "Für die Soße Erdnussbutter ({Q peanutbutter}), Sojasoße ({Q soy}), Zitronensaft ({Q lemon}), Honig ({Q honey}), Knoblauch und 2 Esslöffel heißes Wasser verrühren.",
+     "ok": "Die Soße ist glatt und dick wie Schmand."
+    },
+    {
+     "tool": "Grillpfanne, Zange",
+     "t": "Das Hähnchen ({Q chicken}) mit der Hälfte der Soße bestreichen. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Alle 2–3 Min. wenden."
+     ],
+     "ok": "Das Hähnchen hat eine karamellisierte Kruste, der Saft ist klar.",
+     "warn": "Honigsoße bräunt schnell — beginnt die Kruste zu verbrennen, die Hitze reduzieren."
+    },
+    {
+     "t": "Mit Reis, Gurke ({Q cucumber}) und Karotte ({Q carrot}) servieren und mit der restlichen Soße beträufeln."
+    }
    ],
    "swap": "Hähnchen — Tofu oder Garnelen. Erdnussbutter — Cashewmus."
   }
