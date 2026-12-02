@@ -39,6 +39,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -205,7 +206,8 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
 /** Колода карточек: свайп вправо — хочу, влево — нет. */
 @Composable
 private fun Deck(env: AppEnv, pick: PickState) {
-    val deck = pick.deck()
+    // колоду пересчитываем только при смене оценок/фильтров, а не на каждом кадре перетаскивания
+    val deck by remember(pick) { derivedStateOf { pick.deck() } }
     val top = deck.take(3)
     val scope = rememberCoroutineScope()
     val dx = remember { Animatable(0f) }
@@ -256,7 +258,12 @@ private fun Deck(env: AppEnv, pick: PickState) {
                             .fillMaxSize()
                             // нижние карточки выглядывают на 14/28 dp — оставляем им место, чтобы колода не наезжала на кнопки
                             .padding(bottom = 34.dp)
-                            .offset { if (isTop && moving) IntOffset(dx.value.roundToInt(), (dy.value * 0.25f).roundToInt()) else IntOffset(0, with(density) { ty.dp.roundToPx() }) }
+                            // ty у новой верхней плавно доходит с 14 dp до 0 — без скачка в момент смены карточки
+                            .offset {
+                                val base = with(density) { ty.dp.toPx() }
+                                if (isTop && moving) IntOffset(dx.value.roundToInt(), (base + dy.value * 0.25f).roundToInt())
+                                else IntOffset(0, base.roundToInt())
+                            }
                             .graphicsLayer {
                                 scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
                                 alpha = appear.value
