@@ -38,6 +38,13 @@ import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import kotlinx.coroutines.Job
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animate
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
@@ -160,14 +167,19 @@ class PickState(private val env: AppEnv) {
         env.setVote(voter, rid, if (like) 1 else -1)
     }
 
-    fun undo() {
-        val u = undoStack.removeLastOrNull() ?: return
+    /** Возвращает id карточки, которую вернули (чтобы колода показала, как она прилетает обратно). */
+    fun undo(): String? {
+        val u = undoStack.removeLastOrNull() ?: return null
         canUndo = undoStack.isNotEmpty()
         voter = u.pid
         env.setVote(u.pid, u.rid, u.prev)
+        return u.rid
     }
 
     fun vote(rid: String, v: Int) = env.setVote(voter, rid, v)
+
+    /** Какую карточку вернёт «вернуть». */
+    fun undoTarget(): String? = undoStack.lastOrNull()?.rid
 }
 
 @Composable
@@ -208,148 +220,200 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
     }
 }
 
-/** Колода карточек: свайп вправо — хочу, влево — нет. */
+/** Карточка, которую уже бросили: летит отдельным слоем, и пересчёт колоды её больше не касается. */
+private class Flyer(val recipe: Recipe, val like: Boolean, x: Float, y: Float) {
+    val x = Animatable(x)
+    val y = Animatable(y)
+}
+
+/** Глубина карточки в стопке (0 — верхняя). Меняется плавно и с того места, где карточка сейчас нарисована. */
+private class Depth(v: Float) {
+    var v by mutableFloatStateOf(v)
+}
+
+/**
+ * Колода карточек: свайп вправо — хочу, влево — нет.
+ *
+ * Как устроено (чтобы ничего не прыгало):
+ *  - брошенная карточка сразу уходит из стопки в отдельный слой «улетающих» и летит до конца сама;
+ *  - стопка сдвигается на ступень в момент броска, плавно, от того положения, где была во время свайпа;
+ *  - оценка записывается, когда карточка уже за экраном, — на картинку это не влияет:
+ *    улетевшая карточка к этому времени уже исключена из стопки.
+ * Все смещения читаются только при отрисовке (graphicsLayer), поэтому кадр свайпа ничего не пересобирает.
+ */
 @Composable
 private fun Deck(env: AppEnv, pick: PickState) {
-    // колоду пересчитываем только при смене оценок/фильтров, а не на каждом кадре перетаскивания
     val deck by remember(pick) { derivedStateOf { pick.deck() } }
-    val top = deck.take(3)
+    val flyers = remember { mutableStateListOf<Flyer>() }
+    val shown by remember(pick) {
+        derivedStateOf {
+            val away = flyers.mapTo(HashSet()) { it.recipe.id }
+            deck.asSequence().filter { it.id !in away }.take(3).toList()
+        }
+    }
     // картинки следующих карточек разжимаем заранее в фоне
-    ru.weekmenu.app.ui.PrefetchDishImages(deck.take(7).map { it.id })
+    ru.weekmenu.app.ui.PrefetchDishImages(deck.take(8).map { it.id })
+
     val scope = rememberCoroutineScope()
-    val dx = remember { Animatable(0f) }
-    val dy = remember { Animatable(0f) }
-    var flying by remember { mutableStateOf<String?>(null) }
-    var gone by remember { mutableStateOf<String?>(null) }
+    var dragX by remember { mutableFloatStateOf(0f) }
+    var dragY by remember { mutableFloatStateOf(0f) }
+    val back = remember { arrayOfNulls<Job>(1) }
+    val depths = remember { HashMap<String, Depth>() }
+    var started by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) { started = true }
     val density = LocalDensity.current
     val threshold = with(density) { 100.dp.toPx() }
+    val tiltPx = with(density) { 16.dp.toPx() }
     val maxTilt = 14f
-    var areaW by remember { mutableStateOf(1080f) }
-    var areaH by remember { mutableStateOf(1600f) }
+    val area = remember { floatArrayOf(1080f, 1600f) }
+    // куда улетала карточка — оттуда она и прилетит обратно по «вернуть»
+    val wentRight = remember { HashMap<String, Boolean>() }
+    val enterX = remember { HashMap<String, Animatable<Float, androidx.compose.animation.core.AnimationVector1D>>() }
+    fun edge() = area[0] * 1.05f + area[1] * kotlin.math.sin(Math.toRadians(maxTilt.toDouble())).toFloat()
 
-    /** Бросок карточки: продолжает скорость пальца и останавливается сразу за краем экрана — без «телепорта». */
-    fun fly(id: String, like: Boolean, velocity: Float = 0f) {
-        if (flying != null) return
-        flying = id
+    fun tilt(x: Float) = (x / tiltPx).coerceIn(-maxTilt, maxTilt)
+
+    fun fly(r: Recipe, like: Boolean, velocity: Float = 0f) {
+        if (flyers.any { it.recipe.id == r.id }) return
+        back[0]?.cancel()
         env.vibrate(if (like) longArrayOf(0, 25) else longArrayOf(0, 12))
+        // нижние карточки начинают подъём с того места, где они нарисованы сейчас (во время свайпа они уже приподнялись)
+        val np = min(1f, abs(dragX) / threshold)
+        shown.drop(1).forEach { s -> depths[s.id]?.let { it.v = max(0f, it.v - np) } }
+        val f = Flyer(r, like, dragX, dragY)
+        wentRight[r.id] = like
+        flyers.add(f)
+        dragX = 0f; dragY = 0f
         val dir = if (like) 1f else -1f
         // за край целиком: ширина плюс то, на что выступает верхний угол при наклоне
-        val edge = areaW * 1.05f + areaH * kotlin.math.sin(Math.toRadians(maxTilt.toDouble())).toFloat()
-        val v = dir * max(abs(velocity), 2200f)
+        val edge = edge()
+        val speed = max(abs(velocity), 2400f)
+        val ms = (abs(dir * edge - f.x.value) / speed * 1000f).toInt().coerceIn(170, 280)
         scope.launch {
-            launch { dy.animateTo(dy.value + 60f, tween(320)) }
-            // ровное движение со скоростью броска: время = оставшийся путь / скорость, 200–320 мс
-            val dist = abs(dir * edge - dx.value)
-            val ms = (dist / abs(v) * 1000f).toInt().coerceIn(180, 300)
-            dx.animateTo(dir * edge, tween(ms, easing = androidx.compose.animation.core.LinearEasing))
-            // улетевшая карточка невидима, пока сбрасывается её смещение: иначе на кадр «прилетала» обратно в центр
-            gone = id
-            pick.swipe(id, like)
-            dx.snapTo(0f); dy.snapTo(0f)
-            flying = null
-            androidx.compose.runtime.withFrameNanos { }
-            androidx.compose.runtime.withFrameNanos { }
-            if (gone == id) gone = null
+            launch { f.y.animateTo(f.y.value + 60f, tween(ms)) }
+            f.x.animateTo(dir * edge, tween(ms, easing = LinearEasing))
+            // карточка за экраном: записываем оценку и убираем слой — в одном кадре, стопку это не трогает
+            pick.swipe(r.id, like)
+            flyers.remove(f)
         }
     }
 
     Column(Modifier.fillMaxSize().padding(horizontal = Theme.gutter), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            areaW = with(density) { maxWidth.toPx() }
-            areaH = with(density) { maxHeight.toPx() }
-            if (top.isEmpty()) {
+            area[0] = constraints.maxWidth.toFloat(); area[1] = constraints.maxHeight.toFloat()
+            val cards = shown
+            if (cards.isEmpty() && flyers.isEmpty()) {
                 Column(Modifier.align(Alignment.Center).inkCard().padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("🎉", style = Theme.body(44f))
                     Text(Txt.allRated(pick.currentVoter?.name ?: ""), style = Theme.title(20f), textAlign = TextAlign.Center)
                     Text(Txt.allRatedHint(pick.twoOrMore), style = Theme.body(14.5f, color = Theme.inkSoft), textAlign = TextAlign.Center)
                 }
             }
-            top.withIndex().reversed().forEach { (depth, r) ->
+            // забываем глубины карточек, которых больше нет
+            SideEffect { depths.keys.retainAll(cards.mapTo(HashSet()) { it.id }) }
+            cards.withIndex().reversed().forEach { (i, r) ->
                 key(r.id) {
-                    val isTop = depth == 0
-                    // смещение — только у карточки, которую тянут или которая улетает
-                    val moving = r.id == (flying ?: top.firstOrNull()?.id)
-                    val topId = top.firstOrNull()?.id
-                    // ВАЖНО: dx/dy читаем только внутри offset/graphicsLayer (фаза отрисовки), а не при компоновке.
-                    // Иначе на каждом кадре свайпа заново собирались все карточки (с планировщиком и оценками) —
-                    // телефон не успевал, карточка ползла рывками и пропадала.
-                    fun np() = if (flying != null && flying != topId) 1f else min(1f, abs(dx.value) / threshold)
-                    // новая карточка в конце стопки проявляется плавно
-                    val appear = remember(r.id) { Animatable(if (depth == 2) 0f else 1f) }
-                    LaunchedEffect(r.id) { appear.animateTo(1f, tween(260)) }
+                    // новая карточка выезжает из-под стопки (с глубины на ступень больше) и проявляется
+                    val dep = remember { depths[r.id] ?: Depth(if (started) i + 1f else i.toFloat()) }
+                    depths[r.id] = dep
+                    LaunchedEffect(i) {
+                        animate(dep.v, i.toFloat(), animationSpec = tween(240, easing = FastOutSlowInEasing)) { v, _ -> dep.v = v }
+                    }
+                    val isTop = i == 0
                     Box(
                         Modifier
                             .fillMaxSize()
                             // нижние карточки выглядывают на 14/28 dp — оставляем им место, чтобы колода не наезжала на кнопки
                             .padding(bottom = 34.dp)
-                            // нижние карточки поднимаются на ступень уже во время свайпа — к моменту записи оценки
-                            // они на своих местах, и при сдвиге стопки прыгать нечему
-                            .offset {
-                                val lift = if (isTop) 0f else 14f * (depth - np())
-                                val base = with(density) { lift.dp.toPx() }
-                                if (isTop && moving) IntOffset(dx.value.roundToInt(), (base + dy.value * 0.25f).roundToInt())
-                                else IntOffset(0, base.roundToInt())
-                            }
                             .graphicsLayer {
-                                val sc = if (isTop) 1f else 1f - 0.05f * (depth - np())
-                                scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
-                                alpha = if (r.id == gone) 0f else appear.value
-                                rotationZ = if (isTop && moving) (dx.value / with(density) { 16.dp.toPx() }).coerceIn(-maxTilt, maxTilt) else 0f
+                                // во время свайпа нижние карточки приподнимаются навстречу
+                                val d = if (isTop) dep.v else max(0f, dep.v - min(1f, abs(dragX) / threshold))
+                                val ex = enterX[r.id]?.value ?: 0f
+                                translationX = if (isTop) dragX + ex else ex
+                                translationY = 14.dp.toPx() * d + if (isTop) dragY * 0.25f else 0f
+                                rotationZ = if (isTop) tilt(dragX + ex) else 0f
+                                val sc = 1f - 0.05f * d
+                                scaleX = sc; scaleY = sc
+                                alpha = (3f - d).coerceIn(0f, 1f)
                                 transformOrigin = TransformOrigin(0.5f, 1f)
                             }
-                            .then(if (isTop && flying == null) Modifier.pointerInput(r.id) {
+                            .then(if (isTop) Modifier.pointerInput(r.id) {
                                 val tracker = VelocityTracker()
                                 detectDragGestures(
-                                    onDragStart = { tracker.resetTracking() },
+                                    onDragStart = { tracker.resetTracking(); back[0]?.cancel() },
                                     onDragEnd = {
                                         val vx = tracker.calculateVelocity().x
-                                        val predicted = dx.value + vx * 0.25f
+                                        val predicted = dragX + vx * 0.25f
                                         when {
-                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, vx)
-                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, vx)
-                                            else -> scope.launch {
-                                                launch { dy.animateTo(0f, spring(dampingRatio = 0.6f)) }
-                                                dx.animateTo(0f, spring(dampingRatio = 0.6f))
+                                            abs(dragX) > threshold -> fly(r, dragX > 0, vx)
+                                            abs(predicted) > threshold * 2.6f -> fly(r, predicted > 0, vx)
+                                            else -> back[0] = scope.launch {
+                                                launch { animate(dragY, 0f, animationSpec = spring(dampingRatio = 0.7f)) { v, _ -> dragY = v } }
+                                                animate(dragX, 0f, animationSpec = spring(dampingRatio = 0.7f)) { v, _ -> dragX = v }
                                             }
                                         }
                                     },
-                                    onDragCancel = { scope.launch { dx.animateTo(0f); dy.animateTo(0f) } },
+                                    onDragCancel = {
+                                        back[0] = scope.launch {
+                                            launch { animate(dragY, 0f) { v, _ -> dragY = v } }
+                                            animate(dragX, 0f) { v, _ -> dragX = v }
+                                        }
+                                    },
                                 ) { change, amount ->
                                     change.consume()
                                     tracker.addPosition(change.uptimeMillis, change.position)
-                                    // запоздавшие события пальца не должны перебивать бросок
-                                    if (flying == null) scope.launch { dx.snapTo(dx.value + amount.x); dy.snapTo(dy.value + amount.y) }
+                                    dragX += amount.x; dragY += amount.y
                                 }
-                            } else Modifier)
-                            .clickable(enabled = isTop && flying == null) { env.nav.open(Sheet.Recipe(r.id)) }
-                            .semantics {
-                                customActions = listOf(
-                                    CustomAccessibilityAction(t("Нравится")) { fly(r.id, true); true },
-                                    CustomAccessibilityAction(t("Не нравится")) { fly(r.id, false); true },
-                                )
-                            },
+                            }.clickable { env.nav.open(Sheet.Recipe(r.id)) }
+                                .semantics {
+                                    customActions = listOf(
+                                        CustomAccessibilityAction(t("Нравится")) { fly(r, true); true },
+                                        CustomAccessibilityAction(t("Не нравится")) { fly(r, false); true },
+                                    )
+                                } else Modifier),
                     ) {
                         // штамп «ХОЧУ»/«НЕТ»: знак — направление, модуль — насколько дотянули; читается в отрисовке
-                        DeckCard(env, r, pick.voter) { if (isTop && moving) (dx.value / threshold).coerceIn(-1f, 1f) else 0f }
+                        DeckCard(env, r, pick.voter) { if (isTop) (dragX / threshold).coerceIn(-1f, 1f) else 0f }
                     }
+                }
+            }
+            // улетающие — поверх стопки, каждая со своей анимацией
+            flyers.forEach { f ->
+                key("fly", f.recipe.id) {
+                    Box(
+                        Modifier.fillMaxSize().padding(bottom = 34.dp).graphicsLayer {
+                            translationX = f.x.value
+                            translationY = f.y.value * 0.25f
+                            rotationZ = tilt(f.x.value)
+                            transformOrigin = TransformOrigin(0.5f, 1f)
+                        },
+                    ) { DeckCard(env, f.recipe, pick.voter) { (f.x.value / threshold).coerceIn(-1f, 1f) } }
                 }
             }
         }
         // кнопки под колодой
-        val topId = top.firstOrNull()?.id
+        val topCard = shown.firstOrNull()
         Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
-            RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topId != null) { topId?.let { fly(it, false) } }
+            RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topCard != null) { topCard?.let { fly(it, false) } }
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(t("← не хочу · хочу →"), style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft))
                 AnimatedVisibility(pick.canUndo, enter = fadeIn(), exit = fadeOut()) {
-                    Row(Modifier.clip(CircleShape).clickable { pick.undo() }.padding(horizontal = 6.dp, vertical = 2.dp),
+                    Row(Modifier.clip(CircleShape).clickable(enabled = flyers.isEmpty()) {
+                        // вернувшаяся карточка прилетает с той стороны, куда улетела, сразу наверх стопки
+                        val dir = if (pick.undoTarget()?.let { wentRight[it] } == false) -1f else 1f
+                        val rid = pick.undo() ?: return@clickable
+                        depths[rid] = Depth(0f)
+                        val a = Animatable(dir * edge())
+                        enterX[rid] = a
+                        scope.launch { a.animateTo(0f, tween(280, easing = FastOutSlowInEasing)); enterX.remove(rid) }
+                    }.padding(horizontal = 6.dp, vertical = 2.dp),
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Icon(Icons.AutoMirrored.Filled.Undo, null, tint = Theme.cherry, modifier = Modifier.size(16.dp))
                         Text(t("↶ вернуть").removePrefix("↶ "), style = Theme.body(13.5f, FontWeight.Bold, Theme.cherry))
                     }
                 }
             }
-            RoundButton(Icons.Filled.Favorite, Theme.cherry, Color.White, t("Нравится"), enabled = topId != null) { topId?.let { fly(it, true) } }
+            RoundButton(Icons.Filled.Favorite, Theme.cherry, Color.White, t("Нравится"), enabled = topCard != null) { topCard?.let { fly(it, true) } }
         }
     }
 }

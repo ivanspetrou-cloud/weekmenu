@@ -100,7 +100,8 @@ fun SwapSheet(env: AppEnv, batchId: Int, onClose: () -> Unit) {
     SheetColumn {
         SheetHeader(t("Чем заменить?"), onClose)
         SmallText(t("Похожие по калориям и БЖУ — сверху. Цифры на 1 базовую порцию, порции каждому пересчитаются сами."))
-        Box(Modifier.inkCard(Theme.lemon.copy(alpha = 0.45f), 18.dp, 10.dp, 3.dp)) { SwapRow(cur, cur, now, false) }
+        // в тёмной теме полупрозрачная подсветка сливалась с карточками — там она сплошная
+        Box(Modifier.inkCard(Theme.lemon.copy(alpha = if (ru.weekmenu.app.ui.Look.dark) 1f else 0.45f), 18.dp, 10.dp, 3.dp)) { SwapRow(cur, cur, now, false) }
         if (alts.isEmpty()) Note(t("Подходящих замен нет — попробуй ослабить фильтры в настройках."))
         alts.forEach { r ->
             Box(Modifier.pressable {
