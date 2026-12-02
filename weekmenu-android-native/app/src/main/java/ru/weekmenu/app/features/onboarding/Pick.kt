@@ -242,32 +242,31 @@ private fun Deck(env: AppEnv, pick: PickState) {
             top.withIndex().reversed().forEach { (depth, r) ->
                 key(r.id) {
                     val isTop = depth == 0
-                    // смещение — только у карточки, которую тянут или которая улетает; после свайпа новая верхняя
-                    // не должна на кадр получить чужое смещение (раньше из-за этого колода «дёргалась»)
+                    // смещение — только у карточки, которую тянут или которая улетает
                     val moving = r.id == (flying ?: top.firstOrNull()?.id)
-                    val progress = if (isTop && moving) min(1f, abs(dx.value) / threshold) else 0f
-                    val nextProgress = if (flying != null && flying != top.firstOrNull()?.id) 1f else min(1f, abs(dx.value) / threshold)
+                    val topId = top.firstOrNull()?.id
+                    // ВАЖНО: dx/dy читаем только внутри offset/graphicsLayer (фаза отрисовки), а не при компоновке.
+                    // Иначе на каждом кадре свайпа заново собирались все карточки (с планировщиком и оценками) —
+                    // телефон не успевал, карточка ползла рывками и пропадала.
+                    fun np() = if (flying != null && flying != topId) 1f else min(1f, abs(dx.value) / threshold)
                     // новая карточка в конце стопки проявляется плавно
                     val appear = remember(r.id) { Animatable(if (depth == 2) 0f else 1f) }
                     LaunchedEffect(r.id) { appear.animateTo(1f, tween(260)) }
-                    // нижние карточки поднимаются на одну ступень уже во время перетаскивания/улёта верхней —
-                    // к моменту, когда оценка записана и стопка сдвигается, они уже на своих местах, рывка нет
-                    val targetScale = if (isTop) 1f else 1f - 0.05f * (depth - nextProgress)
-                    val targetY = if (isTop) 0f else 14f * (depth - nextProgress)
-                    val sc by animateFloatAsState(targetScale, spring(dampingRatio = 0.85f, stiffness = 600f), label = "deckScale")
-                    val ty by animateFloatAsState(targetY, spring(dampingRatio = 0.85f, stiffness = 600f), label = "deckY")
                     Box(
                         Modifier
                             .fillMaxSize()
                             // нижние карточки выглядывают на 14/28 dp — оставляем им место, чтобы колода не наезжала на кнопки
                             .padding(bottom = 34.dp)
-                            // ty у новой верхней плавно доходит с 14 dp до 0 — без скачка в момент смены карточки
+                            // нижние карточки поднимаются на ступень уже во время свайпа — к моменту записи оценки
+                            // они на своих местах, и при сдвиге стопки прыгать нечему
                             .offset {
-                                val base = with(density) { ty.dp.toPx() }
+                                val lift = if (isTop) 0f else 14f * (depth - np())
+                                val base = with(density) { lift.dp.toPx() }
                                 if (isTop && moving) IntOffset(dx.value.roundToInt(), (base + dy.value * 0.25f).roundToInt())
                                 else IntOffset(0, base.roundToInt())
                             }
                             .graphicsLayer {
+                                val sc = if (isTop) 1f else 1f - 0.05f * (depth - np())
                                 scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
                                 alpha = appear.value
                                 rotationZ = if (isTop && moving) dx.value / with(density) { 16.dp.toPx() } else 0f
@@ -304,9 +303,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                 )
                             },
                     ) {
-                        DeckCard(env, r, pick.voter,
-                            likeAlpha = if (isTop && moving && dx.value > 0) progress else 0f,
-                            nopeAlpha = if (isTop && moving && dx.value < 0) progress else 0f)
+                        // штамп «ХОЧУ»/«НЕТ»: знак — направление, модуль — насколько дотянули; читается в отрисовке
+                        DeckCard(env, r, pick.voter) { if (isTop && moving) (dx.value / threshold).coerceIn(-1f, 1f) else 0f }
                     }
                 }
             }
@@ -344,8 +342,12 @@ private fun RoundButton(icon: androidx.compose.ui.graphics.vector.ImageVector, c
 
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Float, nopeAlpha: Float) {
-    val pl = env.planner
+private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, swipe: () -> Float) {
+    val st = env.state
+    // кто как оценил — пересчитываем только при смене оценок, а не на каждом кадре
+    val others = remember(recipe.id, voter, st.votes, st.people) {
+        st.people.filter { it.id != voter && (st.votes[it.id]?.get(recipe.id) ?: 0) != 0 }.map { it.name to (st.votes[it.id]?.get(recipe.id) == 1) }
+    }
     val shape = RoundedCornerShape(26.dp)
     Box(
         Modifier.fillMaxSize()
@@ -367,23 +369,20 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
                 Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
             }
         }
-        // как оценили другие
-        val others = pl.people.filter { it.id != voter && pl.vote(it.id, recipe.id) != 0 }
-        // при свайпе плашки уступают место штампу «ХОЧУ»/«НЕТ»
-        if (others.isNotEmpty()) Column(Modifier.padding(14.dp).alpha(1f - max(likeAlpha, nopeAlpha)), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            others.forEach { p ->
-                val yes = pl.vote(p.id, recipe.id) == 1
-                Text(Txt.wants(p.name, yes), style = Theme.body(13f, FontWeight.Bold),
+        // как оценили другие; при свайпе плашки уступают место штампу
+        if (others.isNotEmpty()) Column(Modifier.padding(14.dp).graphicsLayer { alpha = 1f - abs(swipe()) }, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            others.forEach { (name, yes) ->
+                Text(Txt.wants(name, yes), style = Theme.body(13f, FontWeight.Bold),
                     modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
             }
         }
-        Stamp(t("ХОЧУ"), Theme.leaf, -14f, likeAlpha, Modifier.align(Alignment.TopStart).padding(22.dp))
-        Stamp(t("НЕТ"), Theme.cherry, 14f, nopeAlpha, Modifier.align(Alignment.TopEnd).padding(22.dp))
+        Stamp(t("ХОЧУ"), Theme.leaf, -14f, { swipe().coerceAtLeast(0f) }, Modifier.align(Alignment.TopStart).padding(22.dp))
+        Stamp(t("НЕТ"), Theme.cherry, 14f, { (-swipe()).coerceAtLeast(0f) }, Modifier.align(Alignment.TopEnd).padding(22.dp))
     }
 }
 
 @Composable
-private fun Stamp(text: String, c: Color, angle: Float, alpha: Float, modifier: Modifier) {
+private fun Stamp(text: String, c: Color, angle: Float, alpha: () -> Float, modifier: Modifier) {
     // у шрифта заголовков буквы выше строки: даём строке запас и не обрезаем её, иначе рамка режет буквы
     Text(text, style = Theme.display(28f).copy(color = c, lineHeight = 40.sp,
         lineHeightStyle = androidx.compose.ui.text.style.LineHeightStyle(androidx.compose.ui.text.style.LineHeightStyle.Alignment.Center, androidx.compose.ui.text.style.LineHeightStyle.Trim.None),
@@ -391,7 +390,7 @@ private fun Stamp(text: String, c: Color, angle: Float, alpha: Float, modifier: 
         // без clip: у шрифта высокие буквы, обрезка по рамке срезала их сверху
         // поворот и прозрачность — в одном слое: если прозрачность снаружи, а поворот внутри,
         // повёрнутый штамп рисуется в неповёрнутый прямоугольник и обрезается по углам
-        modifier = modifier.graphicsLayer { rotationZ = angle; this.alpha = alpha }.background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
+        modifier = modifier.graphicsLayer { rotationZ = angle; this.alpha = alpha() }.background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
             .padding(horizontal = 14.dp, vertical = 2.dp))
 }
 

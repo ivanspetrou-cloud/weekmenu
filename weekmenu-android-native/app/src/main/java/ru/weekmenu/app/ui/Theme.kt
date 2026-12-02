@@ -25,9 +25,9 @@ object Theme {
     val leaf get() = if (d) Color(0xFF5ED3A0) else Color(0xFF137A55)
     val pink get() = if (d) Color(0xFF5A2638) else Color(0xFFFFC6D5)
     val mint get() = if (d) Color(0xFF1F4A3A) else Color(0xFFA6E6C8)
-    val lemon get() = if (d) Color(0xFF5C4A14) else Color(0xFFFFE27A)
+    val lemon get() = if (d) Color(0xFF4A3A86) else Color(0xFFFFE27A)
     val lilac get() = if (d) Color(0xFF3B2F68) else Color(0xFFDCD0FF)
-    val peach get() = if (d) Color(0xFF5C3A26) else Color(0xFFFFCDA8)
+    val peach get() = if (d) Color(0xFF6A2E45) else Color(0xFFFFCDA8)
     val sky get() = if (d) Color(0xFF1F3C5A) else Color(0xFFC6E6FF)
     val money get() = if (d) Color(0xFF1F4732) else Color(0xFFCFEBD6)
 
