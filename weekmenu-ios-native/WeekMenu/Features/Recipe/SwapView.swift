@@ -70,12 +70,7 @@ struct SwapView: View {
                 HStack {
                     Text(t("Чем заменить?")).font(Theme.display(24)).foregroundColor(Theme.ink)
                     Spacer()
-                    Button { vm.onClose?() } label: {
-                        Image(systemName: "xmark").font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink)
-                            .frame(width: 38, height: 38).background(Circle().fill(Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel(t("Закрыть"))
+                    CircleIconButton(systemName: "xmark", label: t("Закрыть")) { vm.onClose?() }
                 }
                 .padding(.top, 20)
                 SmallText(text: t("Похожие по калориям и БЖУ — сверху. Цифры на 1 базовую порцию, порции каждому пересчитаются сами."))
@@ -98,7 +93,7 @@ struct SwapView: View {
 
     private func row(_ r: Recipe, cur: Recipe, header: String?) -> some View {
         HStack(spacing: 12) {
-            DishImage(id: r.id, corner: 12).frame(width: 64, height: 64).overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.ink, lineWidth: 1.5))
+            DishImage(id: r.id, corner: 12).frame(width: 64, height: 64).overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.edge, lineWidth: 1.5))
             VStack(alignment: .leading, spacing: 4) {
                 if let header { Text(header).font(Theme.body(12, .bold)).foregroundColor(Theme.inkSoft) }
                 Text(r.name).font(Theme.body(15, .bold)).foregroundColor(Theme.ink).multilineTextAlignment(.leading).lineLimit(2)

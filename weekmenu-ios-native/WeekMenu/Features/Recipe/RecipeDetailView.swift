@@ -165,6 +165,9 @@ final class RecipeDetailViewModel: StoreViewModel {
         return nil
     }
 
+    /// Подборки, в которых уже лежит это блюдо.
+    var folderNames: [String] { state.folders.filter { $0.rids.contains(recipeId) }.map(\.name) }
+
     var people: [Person] { state.people }
     func vote(_ pid: String) -> Int { state.vote(pid, recipeId) }
     func setVote(_ pid: String, _ v: Int) { setVote(person: pid, recipe: recipeId, value: vote(pid) == v ? 0 : v) }
@@ -172,6 +175,9 @@ final class RecipeDetailViewModel: StoreViewModel {
 
 struct RecipeDetailView: View {
     @ObservedObject var vm: RecipeDetailViewModel
+    /// Пошаговый режим поверх рецепта; отметки, таймеры и прокрутка рецепта сохраняются.
+    @State private var cooking = false
+    @State private var collecting = false
 
     var body: some View {
         let r = vm.recipe
@@ -180,12 +186,8 @@ struct RecipeDetailView: View {
                 DishImage(id: r.id, corner: 0)
                     .aspectRatio(1, contentMode: .fit).frame(maxWidth: .infinity).clipped()  // квадрат, как сами рисунки
                     .overlay(alignment: .topTrailing) {
-                        Button { vm.onClose?() } label: {
-                            Image(systemName: "xmark").font(.system(size: 15, weight: .heavy)).foregroundColor(Theme.ink)
-                                .frame(width: 40, height: 40).background(Circle().fill(Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
-                        }
-                        .padding(16)
-                        .accessibilityLabel(t("Закрыть"))
+                        CircleIconButton(systemName: "xmark", label: t("Закрыть"), size: 40) { vm.onClose?() }
+                            .padding(16)
                     }
                 VStack(alignment: .leading, spacing: 16) {
                     Text(r.name).font(Theme.display(26)).foregroundColor(Theme.ink).fixedSize(horizontal: false, vertical: true)
@@ -198,7 +200,11 @@ struct RecipeDetailView: View {
                         if r.keeps > 0 { Pill(text: Txt.keeps(r.keeps)) }
                     }
                     if let m = vm.missing { Note(text: m) }
-                    macros(r)
+                    // Group: больше 10 элементов в одном ViewBuilder до iOS 17 не собирается
+                    Group {
+                        macros(r)
+                        collectButton
+                    }
                     if !r.isTakeaway { SmallText(text: vm.perBaseNote) }
                     if let p = vm.portions { portionBlock(p) }
                     if r.isTakeaway {
@@ -221,6 +227,27 @@ struct RecipeDetailView: View {
         }
         .ignoresSafeArea(edges: .top)
         .screenBackground()
+        .keepScreenAwake()
+        .fullScreenCover(isPresented: $cooking) {
+            CookModeView(vm: vm) { cooking = false }
+        }
+        .sheet(isPresented: $collecting) {
+            CollectSheet(rid: vm.recipeId, store: vm.env.store, onClose: { collecting = false })
+        }
+    }
+
+    /// «В подборку» / «В подборках: …» — открывает список подборок.
+    private var collectButton: some View {
+        let names = vm.folderNames
+        return Button { collecting = true } label: {
+            Label {
+                Text(names.isEmpty ? t("В подборку") : t("В подборках") + ": " + names.joined(separator: ", "))
+                    .lineLimit(2).multilineTextAlignment(.leading)
+            } icon: {
+                Image(systemName: names.isEmpty ? "bookmark" : "bookmark.fill").font(.system(size: 14, weight: .bold))
+            }
+        }
+        .buttonStyle(SecondaryButtonStyle())
     }
 
     private func sourceLabel(title: String, license: String?) -> Text {
@@ -245,7 +272,7 @@ struct RecipeDetailView: View {
             Text(label).font(Theme.body(11.5, .semibold)).foregroundColor(Theme.inkSoft).lineLimit(1).minimumScaleFactor(0.8)
         }
         .frame(maxWidth: .infinity).padding(.vertical, 10)
-        .background(RoundedRectangle(cornerRadius: 14).fill(c).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5)))
+        .background(RoundedRectangle(cornerRadius: 14).fill(c).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 1.5)))
     }
 
     private func portionBlock(_ p: (rows: [RecipeDetailViewModel.PortionRow], total: String?, hint: String?)) -> some View {
@@ -285,10 +312,10 @@ struct RecipeDetailView: View {
                         .contentTransition(.numericText())
                     stepper("plus", t("Больше порций")) { vm.changeServings(0.5) }
                 }
-                .background(Capsule().fill(Theme.butter).overlay(Capsule().stroke(Theme.ink, lineWidth: 2)))
+                .background(Capsule().fill(Theme.butter).overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 2)))
             }
             .padding(.vertical, 10).padding(.leading, 16).padding(.trailing, 10)
-            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Theme.paper).overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Theme.ink, lineWidth: 2)))
+            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Theme.paper).overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(Theme.edge, lineWidth: 2)))
             VStack(spacing: 0) {
                 let list = vm.ingredients()
                 ForEach(list.indices, id: \.self) { i in
@@ -311,27 +338,31 @@ struct RecipeDetailView: View {
 
     private func stepper(_ icon: String, _ label: String, _ action: @escaping () -> Void) -> some View {
         Button {
-            Haptics.select()
             withAnimation(.spring(response: 0.3)) { action() }
         } label: {
             Image(systemName: icon).font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink).frame(width: 40, height: 38)
+                .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(PressableStyle())
         .accessibilityLabel(label)
     }
 
     private func stepsBlock(_ r: Recipe) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .center) {
-                Text(t("Как готовить")).font(Theme.title(20)).foregroundColor(Theme.ink)
-                Spacer()
+            // переключатель компактный и с отступом от заголовка: длинные заголовки (Zubereitung) не прилипают к нему
+            HStack(alignment: .center, spacing: 12) {
+                Text(t("Как готовить")).font(Theme.title(20)).foregroundColor(Theme.ink).lineLimit(1).minimumScaleFactor(0.8)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 if vm.detail != nil {
                     Segmented(options: [(false, Loc.pick("Кратко", "Short", "Kurz")), (true, Loc.pick("Подробно", "Detailed", "Ausführlich"))],
-                              selection: vm.detailed) { v in withAnimation(.easeInOut(duration: 0.28)) { vm.detailed = v } }
-                        .frame(width: 210)
+                              selection: vm.detailed, compact: true) { v in withAnimation(.easeInOut(duration: 0.28)) { vm.detailed = v } }
                 }
             }
             SmallText(text: t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
+            Button { cooking = true } label: {
+                Label(t("Готовить по шагам"), systemImage: "play.fill")
+            }
+            .buttonStyle(SecondaryButtonStyle())
             if vm.detailed, let d = vm.detail {
                 DetailedSteps(vm: vm, timers: vm.timers, detail: d)
                     .transition(modeSwap)
@@ -353,9 +384,13 @@ struct RecipeDetailView: View {
         VStack(alignment: .leading, spacing: 10) {
             ForEach(r.steps.indices, id: \.self) { i in
                 let st = vm.step(i), done = vm.doneSteps.contains(i)
-                Button { withAnimation(.spring(response: 0.35, dampingFraction: 0.75)) { vm.toggleStep(i) } } label: {
-                    HStack(alignment: .top, spacing: 12) {
-                        StepNumber(n: i + 1, done: done, progress: 0)
+                Button {
+                    Haptics.play(done ? .off : .on)
+                    withAnimation(.spring(response: 0.35, dampingFraction: 0.75)) { vm.toggleStep(i) }
+                } label: {
+                    // номер — напротив первой строки текста
+                    HStack(alignment: .firstTextBaseline, spacing: 12) {
+                        StepNumber(n: i + 1, done: done, progress: 0).leadOnFirstLine(15.5)
                         VStack(alignment: .leading, spacing: 6) {
                             Text(st.text).font(Theme.body(15.5)).foregroundColor(Theme.ink).multilineTextAlignment(.leading)
                                 .fixedSize(horizontal: false, vertical: true)
@@ -370,7 +405,7 @@ struct RecipeDetailView: View {
                     .padding(.vertical, 6)
                     .contentShape(Rectangle())
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(PressableStyle(haptic: false))
                 .accessibilityAddTraits(done ? .isSelected : [])
             }
         }

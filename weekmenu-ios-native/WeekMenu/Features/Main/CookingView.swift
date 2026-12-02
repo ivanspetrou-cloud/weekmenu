@@ -56,20 +56,19 @@ struct CookingView: View {
                     VStack(alignment: .leading, spacing: 10) {
                         HStack(alignment: .firstTextBaseline) {
                             Text(s.title).font(Theme.title(18)).foregroundColor(Theme.ink)
-                            Spacer()
+                            Spacer(minLength: 8)
                             Text(s.duration).font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
                         }
                         ForEach(s.items) { item in
                             Button { vm.onOpenRecipe?(item.recipe.id, item.batch.id) } label: {
                                 HStack(spacing: 12) {
                                     DishImage(id: item.recipe.id, corner: 12).frame(width: 56, height: 56)
-                                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.ink, lineWidth: 1.5))
+                                        .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.edge, lineWidth: 1.5))
                                     VStack(alignment: .leading, spacing: 3) {
                                         Text(item.recipe.name).font(Theme.body(15, .bold)).foregroundColor(Theme.ink).multilineTextAlignment(.leading)
                                         Text(item.line).font(Theme.body(12.5)).foregroundColor(Theme.inkSoft).multilineTextAlignment(.leading)
                                     }
                                     Spacer(minLength: 0)
-                                    Image(systemName: "chevron.right").font(.system(size: 13, weight: .bold)).foregroundColor(Theme.inkSoft)
                                 }
                                 .contentShape(Rectangle())
                             }

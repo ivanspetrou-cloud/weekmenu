@@ -26,7 +26,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let window = UIWindow(windowScene: ws)
         window.backgroundColor = Theme.uiButter
         window.tintColor = Theme.uiCherry
-        window.overrideUserInterfaceStyle = .light
+        window.overrideUserInterfaceStyle = Look.shared.style
         self.window = window
         // тап по любому пустому месту убирает клавиатуру; нажатия на кнопки и поля проходят как обычно
         let tap = UITapGestureRecognizer(target: self, action: #selector(hideKeyboard))

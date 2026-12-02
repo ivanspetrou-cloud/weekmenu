@@ -25,6 +25,8 @@ struct DayTotal {
     let kcal: Int
     let protein: Int
     let target: Int
+    var fat: Int = 0
+    var carbs: Int = 0
 }
 
 struct PlanStats {
@@ -165,15 +167,18 @@ struct Planner {
 
     func dayTotals(_ plan: Plan, day d: Int) -> [DayTotal] {
         people.map { p in
-            var k = 0.0, pr = 0.0
+            var k = 0.0, pr = 0.0, fa = 0.0, ca = 0.0
             for s in Slot.allCases {
                 guard let b = plan.ids(day: d, slot: s).map({ plan.batches[$0] }).first(where: { $0.who.contains(p.id) }),
                       let r = catalog[b.rid] else { continue }
                 let m = mult(p, r, s, plan: plan)
                 k += Double(r.kcal) * m
                 pr += Double(r.p) * m
+                fa += Double(r.f) * m
+                ca += Double(r.c) * m
             }
-            return DayTotal(person: p, kcal: Int(k.rounded()), protein: Int(pr.rounded()), target: Planner.calc(p)?.kcal ?? 0)
+            return DayTotal(person: p, kcal: Int(k.rounded()), protein: Int(pr.rounded()), target: Planner.calc(p)?.kcal ?? 0,
+                            fat: Int(fa.rounded()), carbs: Int(ca.rounded()))
         }
     }
 

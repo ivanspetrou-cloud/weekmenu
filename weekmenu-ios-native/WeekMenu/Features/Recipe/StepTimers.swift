@@ -49,6 +49,7 @@ final class StepTimers: ObservableObject {
 
     func toggle(_ step: Int, minutes: Int, title: String) {
         if running[step] != nil {
+            Haptics.play(.off)
             running[step] = nil
             UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [id(step)])
             return
@@ -56,7 +57,7 @@ final class StepTimers: ObservableObject {
         finished.remove(step)
         let start = Date()
         running[step] = Running(start: start, end: start.addingTimeInterval(TimeInterval(minutes * 60)))
-        Haptics.tap()
+        Haptics.play(.on)
         schedule(step, minutes: minutes, title: title)
     }
 

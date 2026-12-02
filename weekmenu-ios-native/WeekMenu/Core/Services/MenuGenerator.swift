@@ -28,6 +28,8 @@ final class MenuGenerator {
     private let kAvg: Double
     private let sh: [Slot: Double]
     private let costRef: Double
+    /// Продукты, которые уже лежат дома.
+    private let home: Set<String>
 
     init(planner: Planner, key: String, seed: Int) {
         pl = planner
@@ -43,6 +45,7 @@ final class MenuGenerator {
         } / n
         kAvg = people.reduce(0) { $0 + Double(Planner.calc($1)?.kcal ?? 1800) } / n
         sh = planner.shares()
+        home = Set(planner.state.home)
         let av = planner.available()
         costRef = av.reduce(0) { $0 + planner.costPortion($1) / Double(max(60, $1.kcal)) } / Double(max(1, av.count))
         plan = Plan(key: key, seed: seed, start: planner.state.prefs.start, days: Array(repeating: [:], count: 7), batches: [])
@@ -98,6 +101,11 @@ final class MenuGenerator {
         if ctx.minKeeps > 0 && x.keeps < ctx.minKeeps { s -= 60 }
         if ctx.avoid.contains(x.id) { s -= 25 }
         if let g = ctx.grp, g.allSatisfy({ pl.okId(x, $0) }) { s += 0.5 }
+        // продукты, которые уже лежат дома, — в дело (за каждый до трёх)
+        if !home.isEmpty {
+            let atHome = x.ingredients.filter { $0.g > 0 && home.contains($0.k) }.count
+            s += Double(min(3, atHome)) * 1.4
+        }
         return s
     }
 

@@ -79,6 +79,13 @@ struct ExtraItem: Codable, Identifiable, Equatable {
     var text: String
 }
 
+/// Своя подборка рецептов: «Быстрые ужины», «На праздник».
+struct Folder: Codable, Identifiable, Equatable {
+    var id: String
+    var name: String
+    var rids: [String] = []
+}
+
 struct AppState: Codable, Equatable {
     var version = 2
     var step: Step = .welcome
@@ -92,9 +99,52 @@ struct AppState: Codable, Equatable {
     /// Отмеченное в списке покупок: ключ продукта или "x:<id>" для своих пунктов.
     var checked: [String: Bool] = [:]
     var extra: [ExtraItem] = []
+    /// Подборки рецептов.
+    var folders: [Folder] = []
+    /// Что уже есть дома: ключи продуктов. Не попадают в список покупок, блюда из них идут в меню первыми.
+    var home: [String] = []
 
     func vote(_ pid: String, _ rid: String) -> Int { votes[pid]?[rid] ?? 0 }
     func has(_ device: String) -> Bool { kitchen[device] ?? false }
+}
+
+extension AppState {
+    private enum Keys: String, CodingKey { case version, step, people, kitchen, prefs, votes, plan, checked, extra, folders, home }
+
+    /// Ручное чтение: поля, которых нет в старом сохранении (folders, home), берутся по умолчанию,
+    /// иначе синтезированный декодер падает и сохранённое меню теряется.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: Keys.self)
+        let d = AppState.blank
+        version = try c.decodeIfPresent(Int.self, forKey: .version) ?? d.version
+        step = try c.decodeIfPresent(Step.self, forKey: .step) ?? d.step
+        people = try c.decodeIfPresent([Person].self, forKey: .people) ?? d.people
+        kitchen = try c.decodeIfPresent([String: Bool].self, forKey: .kitchen) ?? d.kitchen
+        prefs = try c.decodeIfPresent(Prefs.self, forKey: .prefs) ?? d.prefs
+        votes = try c.decodeIfPresent([String: [String: Int]].self, forKey: .votes) ?? d.votes
+        plan = try c.decodeIfPresent(Plan.self, forKey: .plan)
+        checked = try c.decodeIfPresent([String: Bool].self, forKey: .checked) ?? d.checked
+        extra = try c.decodeIfPresent([ExtraItem].self, forKey: .extra) ?? d.extra
+        folders = (try? c.decodeIfPresent([Folder].self, forKey: .folders)) ?? []
+        home = (try? c.decodeIfPresent([String].self, forKey: .home)) ?? []
+    }
+
+    func encode(to encoder: Encoder) throws {
+        var c = encoder.container(keyedBy: Keys.self)
+        try c.encode(version, forKey: .version)
+        try c.encode(step, forKey: .step)
+        try c.encode(people, forKey: .people)
+        try c.encode(kitchen, forKey: .kitchen)
+        try c.encode(prefs, forKey: .prefs)
+        try c.encode(votes, forKey: .votes)
+        try c.encodeIfPresent(plan, forKey: .plan)
+        try c.encode(checked, forKey: .checked)
+        try c.encode(extra, forKey: .extra)
+        try c.encode(folders, forKey: .folders)
+        try c.encode(home, forKey: .home)
+    }
+
+    private static var blank: AppState { AppState() }
 }
 
 enum DateUtil {

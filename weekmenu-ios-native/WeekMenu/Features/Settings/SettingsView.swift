@@ -24,6 +24,7 @@ final class SettingsViewModel: StoreViewModel {
 
 struct SettingsView: View {
     @ObservedObject var vm: SettingsViewModel
+    @ObservedObject private var look = Look.shared
 
     var body: some View {
         ScrollView {
@@ -31,12 +32,7 @@ struct SettingsView: View {
                 HStack {
                     Text(t("Настройки")).font(Theme.display(24)).foregroundColor(Theme.ink)
                     Spacer()
-                    Button { vm.onClose?() } label: {
-                        Image(systemName: "xmark").font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink)
-                            .frame(width: 38, height: 38).background(Circle().fill(Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel(t("Закрыть"))
+                    CircleIconButton(systemName: "xmark", label: t("Закрыть")) { vm.onClose?() }
                 }
                 .padding(.top, 20)
                 SmallText(text: t("После изменений меню соберётся заново.")).padding(.bottom, 6)
@@ -45,8 +41,28 @@ struct SettingsView: View {
                 OptionRow(title: t("Кухня"), subtitle: vm.kitchenLine, action: { vm.onEdit?(.kitchen) })
                 OptionRow(title: t("Предпочтения"), subtitle: vm.prefsLine, action: { vm.onEdit?(.prefs) })
                 OptionRow(title: t("Оценить блюда"), subtitle: vm.matchesLine, action: { vm.onEdit?(.pick) })
-                OptionRow(title: "Язык · Language · Sprache", subtitle: Loc.lang.title, action: { vm.onLanguage?() })
-                OptionRow(title: t("Страна для цен"), subtitle: vm.countryLine, action: { vm.onCountry?() })
+                // Group: больше 10 элементов в одном ViewBuilder до iOS 17 не собирается
+                Group {
+                    OptionRow(title: "Язык · Language · Sprache", subtitle: Loc.lang.title, action: { vm.onLanguage?() })
+                    OptionRow(title: t("Страна для цен"), subtitle: vm.countryLine, action: { vm.onCountry?() })
+                }
+                // оформление — только для этого устройства, меню не пересобирает
+                VStack(alignment: .leading, spacing: 8) {
+                    SectionLabel(text: t("Оформление"))
+                    Text(t("Тема")).font(Theme.body(15, .semibold)).foregroundColor(Theme.ink)
+                    Segmented(options: [("system", t("Система")), ("light", t("Светлая")), ("dark", t("Тёмная"))], selection: look.theme) { look.chooseTheme($0) }
+                    Text(t("Вибрация")).font(Theme.body(15, .semibold)).foregroundColor(Theme.ink).padding(.top, 6)
+                    Segmented(options: [(0, t("Выкл")), (1, t("Слабая")), (2, t("Средняя")), (3, t("Сильная"))], selection: look.haptics, haptic: false) {
+                        // показываем выбранную силу тем же откликом, что при лайке
+                        look.chooseHaptics($0)
+                        Haptics.play(.like)
+                    }
+                    SmallText(text: t("При выборе телефон коротко вибрирует — так сразу понятна сила."))
+                    ToggleRow(title: t("Не гасить экран при готовке"),
+                              hint: t("Пока открыт рецепт, экран не выключается — не нужно трогать телефон грязными руками."),
+                              isOn: look.keepAwake) { look.chooseKeepAwake($0) }
+                }
+                .padding(.top, 10)
                 HStack {
                     Spacer()
                     LinkButton(title: vm.resetArmed ? t("Точно? Нажми ещё раз — всё сотрётся") : t("Начать всё с нуля")) { vm.reset() }
@@ -80,12 +96,7 @@ struct ChoiceListView: View {
                 HStack {
                     Text(title).font(Theme.display(22)).foregroundColor(Theme.ink)
                     Spacer()
-                    Button(action: onClose) {
-                        Image(systemName: "xmark").font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink)
-                            .frame(width: 38, height: 38).background(Circle().fill(Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel(t("Закрыть"))
+                    CircleIconButton(systemName: "xmark", label: t("Закрыть"), action: onClose)
                 }
                 .padding(.top, 20)
                 if let subtitle { SmallText(text: subtitle).padding(.bottom, 6) }

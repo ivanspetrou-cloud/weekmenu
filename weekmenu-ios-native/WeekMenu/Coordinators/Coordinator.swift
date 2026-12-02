@@ -63,13 +63,17 @@ enum NavigationStyle {
         UINavigationBar.appearance().compactAppearance = nav
         UINavigationBar.appearance().tintColor = Theme.uiInk
 
+        // таб-бар: фон как у карточек, невыбранное — приглушённым цветом текста, выбранное — вишнёвым;
+        // все цвета динамические, чтобы в тёмной теме не оставались светлыми
+        let soft = UIColor { tc in Theme.uiInk.resolvedColor(with: tc).withAlphaComponent(0.6) }
+        let hairline = UIColor { tc in Theme.uiInk.resolvedColor(with: tc).withAlphaComponent(0.12) }
         let tab = UITabBarAppearance()
         tab.configureWithOpaqueBackground()
         tab.backgroundColor = Theme.uiPaper
-        tab.shadowColor = Theme.uiInk.withAlphaComponent(0.25)
+        tab.shadowColor = hairline
         let item = UITabBarItemAppearance()
-        item.normal.iconColor = Theme.uiInk.withAlphaComponent(0.55)
-        item.normal.titleTextAttributes = [.foregroundColor: Theme.uiInk.withAlphaComponent(0.55), .font: UIFont.systemFont(ofSize: 11, weight: .semibold).rounded()]
+        item.normal.iconColor = soft
+        item.normal.titleTextAttributes = [.foregroundColor: soft, .font: UIFont.systemFont(ofSize: 11, weight: .semibold).rounded()]
         item.selected.iconColor = Theme.uiCherry
         item.selected.titleTextAttributes = [.foregroundColor: Theme.uiCherry, .font: UIFont.systemFont(ofSize: 11, weight: .bold).rounded()]
         tab.stackedLayoutAppearance = item

@@ -1,7 +1,10 @@
 import SwiftUI
 
 final class MenuViewModel: StoreViewModel {
-    @Published var day = 0
+    /// Выбранный день вместе с ключом «план|начало|сегодня». Ключ сменился (новый план, наступил новый день) —
+    /// снова показываем сегодня. День вычисляется сразу, без первого кадра с понедельником.
+    @Published private var chosen: (key: String, day: Int)?
+    @Published private var today = DateUtil.todayISO
     var onOpenRecipe: ((String, Int?) -> Void)?
     var onSwap: ((Int) -> Void)?
     var onRebuild: (() -> Void)?
@@ -45,21 +48,26 @@ final class MenuViewModel: StoreViewModel {
         }
     }
 
-    func setDay(_ d: Int) { day = max(0, min(6, d)) }
-
     // MARK: Календарь
     var todayIndex: Int? { plan.map { DateUtil.todayIndex(start: $0.start) } }
     var weekOver: Bool { (todayIndex ?? 0) > 6 }
     var notStarted: Bool { (todayIndex ?? 0) < 0 }
-    private var autoKey: String?
 
-    /// При первом показе за день открываем сегодняшний день плана.
-    func syncToday() {
-        guard let plan else { return }
-        let key = "\(plan.key)|\(plan.start)|\(DateUtil.todayISO)"
-        guard autoKey != key else { return }
-        autoKey = key
-        if let ti = todayIndex, (0...6).contains(ti) { day = ti } else { day = 0 }
+    private var dayKey: String { plan.map { "\($0.key)|\($0.start)|\(today)" } ?? "" }
+
+    /// Показанный день: выбранный вручную или сегодняшний (если неделя идёт), иначе первый.
+    var day: Int {
+        if let c = chosen, c.key == dayKey { return c.day }
+        if let ti = todayIndex, (0...6).contains(ti) { return ti }
+        return 0
+    }
+
+    func setDay(_ d: Int) { chosen = (key: dayKey, day: max(0, min(6, d))) }
+
+    /// При возврате в приложение проверяем дату снова.
+    func refreshToday() {
+        let now = DateUtil.todayISO
+        if now != today { today = now }
     }
 
     /// Новые даты начала для кнопок «неделя закончилась».
@@ -71,7 +79,7 @@ final class MenuViewModel: StoreViewModel {
     }
 
     func startNewWeek(_ start: String) {
-        autoKey = nil
+        chosen = nil
         update { $0.prefs.start = start }
         onRebuild?()
     }
@@ -99,12 +107,14 @@ struct MenuView: View {
             .padding(.horizontal, Theme.gutter).padding(.vertical, 10)
         }
         .screenBackground()
-        .onAppear { vm.syncToday() }
-        .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in vm.syncToday() }
-        .onChange(of: vm.plan?.start) { _ in vm.syncToday() }
+        .onAppear { vm.refreshToday() }
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in vm.refreshToday() }
         .simultaneousGesture(DragGesture(minimumDistance: 30).onEnded { v in
             guard abs(v.translation.width) > 70, abs(v.translation.width) > abs(v.translation.height) * 1.5 else { return }
-            withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(vm.day + (v.translation.width < 0 ? 1 : -1)) }
+            let next = max(0, min(6, vm.day + (v.translation.width < 0 ? 1 : -1)))
+            guard next != vm.day else { return }
+            Haptics.play(.tick)
+            withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(next) }
         })
     }
 
@@ -120,7 +130,7 @@ struct MenuView: View {
                         Button { vm.startNewWeek(opt.0) } label: {
                             Text(opt.1).font(Theme.body(14, .semibold)).foregroundColor(Theme.ink)
                                 .padding(.horizontal, 14).padding(.vertical, 8)
-                                .background(Capsule().fill(Theme.lemon).overlay(Capsule().stroke(Theme.ink, lineWidth: 1.5)))
+                                .background(Capsule().fill(Theme.lemon).overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 1.5)))
                         }
                         .buttonStyle(PressableStyle())
                     }
@@ -139,25 +149,30 @@ struct MenuView: View {
             ForEach(0..<7, id: \.self) { i in
                 let d = vm.date(i), on = vm.day == i, isToday = vm.todayIndex == i
                 Button {
-                    Haptics.select()
+                    guard !on else { return }
+                    Haptics.play(.tick)
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.85)) { vm.setDay(i) }
                 } label: {
                     VStack(spacing: 2) {
                         Text(Loc.weekdayShort(d)).font(Theme.body(12.5, .bold))
+                            .foregroundColor(on ? Theme.onInk : Theme.ink)
                         Text("\(Loc.calendar.component(.day, from: d))").font(Theme.body(17, .heavy))
-                            .foregroundColor(on ? Theme.paper : (isToday ? Theme.cherry : Theme.ink))
+                            .foregroundColor(on ? Theme.onInk : (isToday ? Theme.cherry : Theme.ink))
                         Circle().fill(vm.cookDays.contains(i) ? (on ? Theme.lemon : Theme.cherry) : Color.clear).frame(width: 5, height: 5)
                     }
-                    .foregroundColor(on ? Theme.paper : Theme.ink)
                     .frame(maxWidth: .infinity).padding(.vertical, 8)
                     .background {
                         if on {
-                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(isToday ? Theme.cherry : Theme.ink).matchedGeometryEffect(id: "day", in: ns)
+                            RoundedRectangle(cornerRadius: 14, style: .continuous).fill(isToday ? Theme.cherry : Theme.ink)
+                                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Theme.edge, lineWidth: 1.5))
+                                .matchedGeometryEffect(id: "day", in: ns)
                         } else {
                             RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.paper)
-                                .overlay(RoundedRectangle(cornerRadius: 14).stroke(isToday ? Theme.cherry : Theme.ink, lineWidth: isToday ? 2.5 : 1.5))
+                                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                                    .strokeBorder(isToday ? Theme.cherry : Theme.edge, lineWidth: isToday ? 2.5 : 1.5))
                         }
                     }
+                    .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(isToday ? Txt.dayTitle(d) + ", " + Loc.pick("сегодня", "today", "heute") : Txt.dayTitle(d))
@@ -183,60 +198,101 @@ struct MenuView: View {
         }
     }
 
+    // MARK: Итоги дня
+
+    /// Итоги дня: по двое в ряд, между колонками и рядами — тонкие линии;
+    /// один человек — во всю ширину, нечётный последний — в левой колонке.
     private var summary: some View {
-        VStack(spacing: 12) {
-            ForEach(vm.totals, id: \.person.id) { tot in
-                let fr = Double(tot.kcal) / Double(max(1, tot.target))
-                let ok = abs(1 - fr) <= 0.08
-                HStack(spacing: 12) {
-                    ZStack {
-                        Ring(fraction: fr, color: ok ? Theme.leaf : Theme.cherry)
-                        Avatar(name: tot.person.name, index: vm.state.people.firstIndex(of: tot.person) ?? 0, size: 28)
+        let totals = vm.totals
+        let rows: [[DayTotal]] = stride(from: 0, to: totals.count, by: 2).map { Array(totals[$0..<min($0 + 2, totals.count)]) }
+        return VStack(spacing: 0) {
+            ForEach(Array(rows.enumerated()), id: \.offset) { ri, pair in
+                if ri > 0 { Rectangle().fill(Theme.line).frame(height: 1.5).padding(.horizontal, 16) }
+                HStack(spacing: 0) {
+                    ForEach(Array(pair.enumerated()), id: \.offset) { ci, tot in
+                        if ci > 0 { Rectangle().fill(Theme.line).frame(width: 1.5).frame(maxHeight: .infinity).padding(.vertical, 14) }
+                        dayPerson(tot)
                     }
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(tot.person.name).font(Theme.body(14, .semibold)).foregroundColor(Theme.inkSoft)
-                        Text(Loc.nf(tot.kcal)).font(Theme.body(22, .heavy)).foregroundColor(Theme.ink)
-                        Text(Txt.ofWithProtein(tot.target, tot.protein)).font(Theme.small).foregroundColor(Theme.inkSoft)
-                    }
-                    Spacer()
+                    if pair.count == 1 && totals.count > 1 { Color.clear.frame(maxWidth: .infinity) }
                 }
+                .fixedSize(horizontal: false, vertical: true)
             }
         }
-        .inkCard()
+        .inkCard(padding: 0)
     }
 
+    /// Итог дня одного человека: имя, калории крупно, норма, БЖУ. Если день далеко от нормы — норма красным.
+    private func dayPerson(_ tot: DayTotal) -> some View {
+        let fr = Double(tot.kcal) / Double(max(1, tot.target))
+        let ok = abs(1 - fr) <= 0.08
+        let target = Loc.pick("из \(Loc.nf(tot.target)) ккал", "of \(Loc.nf(tot.target)) kcal", "von \(Loc.nf(tot.target)) kcal")
+        let macros = "\(t("Б")) \(tot.protein) · \(t("Ж")) \(tot.fat) · \(t("У")) \(tot.carbs)"
+        return VStack(alignment: .leading, spacing: 2) {
+            HStack(spacing: 8) {
+                Avatar(name: tot.person.name, index: vm.state.people.firstIndex(of: tot.person) ?? 0, size: 26)
+                Text(tot.person.name).font(Theme.body(14.5, .semibold)).foregroundColor(Theme.ink).lineLimit(1)
+            }
+            Text(Loc.nf(tot.kcal)).font(Theme.body(28, .heavy)).foregroundColor(Theme.ink)
+                .lineLimit(1).minimumScaleFactor(0.7)
+                .padding(.top, 6)
+            Text(target).font(Theme.small).foregroundColor(ok ? Theme.inkSoft : Theme.cherry)
+                .lineLimit(1).minimumScaleFactor(0.8)
+            Text(macros)
+                .font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
+                .lineLimit(1).minimumScaleFactor(0.75)
+                .padding(.top, 6)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .accessibilityElement(children: .combine)
+    }
+
+    // MARK: Карточка блюда
+
+    /// Та же высота, что у карточек в «Рецептах»: картинка 74, текстовая часть не ниже 96.
     private func mealCard(_ row: MenuViewModel.MealRow, slot: Slot) -> some View {
-        HStack(spacing: 12) {
-            DishImage(id: row.recipe.id, corner: 14).frame(width: 70, height: 70)
-                .overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5))
-            VStack(alignment: .leading, spacing: 5) {
+        // двоим — «477 ккал», троим и больше — только числа, чтобы влезало в строку
+        let compact = row.portions.count > 2
+        let time: String? = row.recipe.isTakeaway ? nil : Txt.minutes(row.recipe.time)
+        return HStack(spacing: 12) {
+            DishImage(id: row.recipe.id, corner: 14).frame(width: 74, height: 74)
+                .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 1.5))
+            VStack(alignment: .leading, spacing: 6) {
                 Text(row.recipe.name).font(Theme.body(15.5, .bold)).foregroundColor(Theme.ink).lineLimit(2).multilineTextAlignment(.leading)
-                if let n = row.note { Text(n).font(Theme.body(12.5, .semibold)).foregroundColor(Theme.leaf) }
                 FlowLayout(spacing: 5) {
                     ForEach(row.portions, id: \.person.id) { p in
                         HStack(spacing: 4) {
                             Avatar(name: p.person.name, index: p.index, size: 18)
-                            Text(Txt.kcal(p.kcal)).font(Theme.body(12, .semibold))
+                            Text(compact ? Loc.nf(p.kcal) : Txt.kcal(p.kcal)).font(Theme.body(12, .semibold))
                         }
                         .foregroundColor(Theme.ink)
                         .padding(.trailing, 6).padding(.leading, 2).padding(.vertical, 2)
-                        .background(Capsule().fill(Theme.butter).overlay(Capsule().stroke(Theme.ink, lineWidth: 1)))
+                        .background(Capsule().fill(Theme.butter).overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 1)))
                     }
-                    if !row.recipe.isTakeaway { TimeTag(minutes: row.recipe.time) }
+                }
+                if time != nil || row.note != nil {
+                    noteLine(time: time, note: row.note)
+                        .font(Theme.body(12.5, .semibold)).lineLimit(1)
                 }
             }
-            Spacer(minLength: 0)
-            Button { vm.onSwap?(row.batch.id) } label: {
-                Image(systemName: "arrow.left.arrow.right").font(.system(size: 14, weight: .heavy)).foregroundColor(Theme.ink)
-                    .frame(width: 38, height: 38)
-                    .background(Circle().fill(Theme.lemon).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
+            .frame(maxWidth: .infinity, minHeight: 96, alignment: .leading)
+            CircleIconButton(systemName: "arrow.left.arrow.right", label: t("Заменить блюдо"), size: 40, fill: Theme.lemon) {
+                vm.onSwap?(row.batch.id)
             }
-            .buttonStyle(PressableStyle())
-            .accessibilityLabel(t("Заменить блюдо"))
         }
         .contentShape(Rectangle())
-        .onTapGesture { vm.onOpenRecipe?(row.recipe.id, row.batch.id) }
+        .onTapGesture { Haptics.play(.tick); vm.onOpenRecipe?(row.recipe.id, row.batch.id) }
         .inkCard(radius: 18, padding: 10, shadow: 3)
         .accessibilityElement(children: .contain)
+    }
+
+    /// «25 мин · Приготовлено в пн»: время серым, пометка зелёным.
+    private func noteLine(time: String?, note: String?) -> Text {
+        var out = Text(time ?? "").foregroundColor(Theme.inkSoft)
+        if let note {
+            if time != nil { out = out + Text(" · ").foregroundColor(Theme.inkSoft) }
+            out = out + Text(note).foregroundColor(Theme.leaf)
+        }
+        return out
     }
 }

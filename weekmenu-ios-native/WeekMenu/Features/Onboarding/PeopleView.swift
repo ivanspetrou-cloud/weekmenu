@@ -80,7 +80,7 @@ private struct PersonCard: View {
                     .font(Theme.body(18, .bold)).foregroundColor(Theme.ink)
                     .textInputAutocapitalization(.words).autocorrectionDisabled()
                     .padding(.horizontal, 12).frame(height: 46)
-                    .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5)))
+                    .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 1.5)))
                 if vm.canRemove {
                     LinkButton(title: t("Убрать")) { withAnimation(.spring()) { vm.remove(index) } }
                 }
@@ -95,8 +95,18 @@ private struct PersonCard: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text(t("Активность в среднем за день")).font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
                 Menu {
+                    // выбранный пункт отмечен галочкой
                     ForEach(Activity.all, id: \.factor) { a in
-                        Button(a.title) { vm.edit(index) { $0.activity = a.factor } }
+                        Button {
+                            Haptics.play(.tick)
+                            vm.edit(index) { $0.activity = a.factor }
+                        } label: {
+                            if a.factor == Activity.of(person.activity).factor {
+                                Label(a.title, systemImage: "checkmark")
+                            } else {
+                                Text(a.title)
+                            }
+                        }
                     }
                 } label: {
                     HStack {
@@ -105,7 +115,7 @@ private struct PersonCard: View {
                         Image(systemName: "chevron.up.chevron.down").font(.system(size: 13, weight: .bold))
                     }
                     .foregroundColor(Theme.ink).padding(.horizontal, 12).frame(height: 46)
-                    .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5)))
+                    .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 1.5)))
                 }
                 SmallText(text: Activity.of(person.activity).hint)
             }
@@ -154,7 +164,7 @@ private struct NumberField: View {
                 .keyboardType(decimal ? .decimalPad : .numberPad)
                 .font(Theme.body(18, .bold)).foregroundColor(Theme.ink)
                 .padding(.horizontal, 10).frame(height: 46)
-                .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).stroke(invalid ? Theme.cherry : Theme.ink, lineWidth: invalid ? 2.5 : 1.5)))
+                .background(RoundedRectangle(cornerRadius: 14).fill(Theme.butter.opacity(0.6)).overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(invalid ? Theme.cherry : Theme.edge, lineWidth: invalid ? 2.5 : 1.5)))
                 .onChange(of: text) { s in
                     let v = Double(s.replacingOccurrences(of: ",", with: "."))
                     if v != value { onChange(v) }

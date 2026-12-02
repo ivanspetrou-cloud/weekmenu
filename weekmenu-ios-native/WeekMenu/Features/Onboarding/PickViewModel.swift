@@ -76,19 +76,29 @@ final class PickViewModel: StoreViewModel {
     func selectVoter(_ id: String) { voter = id }
 
     /// Оценка из колоды — с возможностью вернуть.
-    func swipe(_ rid: String, like: Bool) {
-        undoStack.append(Undo(pid: voter, rid: rid, prev: state.vote(voter, rid)))
+    /// person — кому засчитать: колода записывает оценку, когда карточка уже за экраном,
+    /// и передаёт того, кому карточку показывали в момент броска.
+    func swipe(_ rid: String, like: Bool, person: String? = nil) {
+        let pid = person.flatMap { id in people.first { $0.id == id }?.id } ?? voter
+        guard !pid.isEmpty else { return }
+        undoStack.append(Undo(pid: pid, rid: rid, prev: state.vote(pid, rid)))
         if undoStack.count > 30 { undoStack.removeFirst() }
         canUndo = true
-        setVote(person: voter, recipe: rid, value: like ? 1 : -1)
+        setVote(person: pid, recipe: rid, value: like ? 1 : -1)
     }
 
-    func undo() {
-        guard let u = undoStack.popLast() else { return }
+    /// Возвращает id карточки, которую вернули (чтобы колода показала, как она прилетает обратно).
+    @discardableResult
+    func undo() -> String? {
+        guard let u = undoStack.popLast() else { return nil }
         canUndo = !undoStack.isEmpty
         voter = u.pid
         setVote(person: u.pid, recipe: u.rid, value: u.prev)
+        return u.rid
     }
+
+    /// Какую карточку вернёт «вернуть».
+    var undoTarget: String? { undoStack.last?.rid }
 
     func vote(_ rid: String, _ v: Int) { setVote(person: voter, recipe: rid, value: v) }
 

@@ -57,9 +57,10 @@ struct GoalsView: View {
                 OptionRow(title: g.title, subtitle: g.hint, selected: p.goal == g.id, disabled: (c0?.minor ?? false) && g.id != "balance",
                           action: { withAnimation(.spring(response: 0.35)) { vm.setGoal(i, g.id) } },
                           trailing: {
+                              // на выбранной (подсвеченной) карточке — цвета текста выбранного
                               VStack(alignment: .trailing, spacing: 0) {
-                                  Text(c.map { Loc.nf($0.kcal) } ?? "—").font(Theme.body(17, .heavy)).foregroundColor(Theme.ink)
-                                  Text(Loc.pick("ккал", "kcal", "kcal")).font(Theme.small).foregroundColor(Theme.inkSoft)
+                                  Text(c.map { Loc.nf($0.kcal) } ?? "—").font(Theme.body(17, .heavy)).foregroundColor(Theme.fg(p.goal == g.id))
+                                  Text(Loc.pick("ккал", "kcal", "kcal")).font(Theme.small).foregroundColor(Theme.fgSoft(p.goal == g.id))
                               }
                           })
             }

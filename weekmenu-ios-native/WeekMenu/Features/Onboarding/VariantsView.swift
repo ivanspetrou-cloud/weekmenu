@@ -110,7 +110,7 @@ struct VariantsView: View {
                 HStack(spacing: -10) {
                     ForEach(item.images, id: \.self) { id in
                         DishImage(id: id, corner: 14).frame(width: 64, height: 64)
-                            .overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 2))
+                            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 2))
                     }
                 }
                 .padding(.leading, 2)

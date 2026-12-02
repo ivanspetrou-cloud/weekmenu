@@ -53,8 +53,8 @@ struct InkCard: ViewModifier {
                 // под полупрозрачной заливкой — цвет фона экрана, иначе сквозь неё просвечивает тёмная тень (карточка выглядела серой)
                 RoundedRectangle(cornerRadius: radius, style: .continuous).fill(fill)
                     .background(RoundedRectangle(cornerRadius: radius, style: .continuous).fill(Theme.butter))
-                    .overlay(RoundedRectangle(cornerRadius: radius, style: .continuous).stroke(Theme.ink, lineWidth: 2))
-                    .background(RoundedRectangle(cornerRadius: radius, style: .continuous).fill(Theme.ink).offset(y: shadow))
+                    .overlay(RoundedRectangle(cornerRadius: radius, style: .continuous).strokeBorder(Theme.edge, lineWidth: 2))
+                    .background(RoundedRectangle(cornerRadius: radius, style: .continuous).fill(Theme.edge).offset(y: shadow))
             )
             .padding(.bottom, shadow)
     }
@@ -82,8 +82,8 @@ struct PrimaryButtonStyle: ButtonStyle {
             .frame(maxWidth: .infinity, minHeight: 56)
             .background(
                 RoundedRectangle(cornerRadius: 18, style: .continuous).fill(color)
-                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Theme.ink, lineWidth: 2))
-                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Theme.ink).offset(y: configuration.isPressed ? 1 : 4))
+                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(Theme.edge, lineWidth: 2))
+                    .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Theme.edge).offset(y: configuration.isPressed ? 1 : 4))
             )
             .offset(y: configuration.isPressed ? 3 : 0)
             .padding(.bottom, 4)
@@ -98,7 +98,7 @@ struct SecondaryButtonStyle: ButtonStyle {
             .font(Theme.body(15, .semibold))
             .foregroundColor(Theme.ink)
             .padding(.horizontal, 16).padding(.vertical, 10)
-            .background(Capsule().fill(Theme.paper).overlay(Capsule().stroke(Theme.ink, lineWidth: 2)))
+            .background(Capsule().fill(Theme.paper).overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 2)))
             .scaleEffect(configuration.isPressed ? 0.96 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)
             .onChange(of: configuration.isPressed) { down in if down { Haptics.tap() } }
@@ -107,11 +107,13 @@ struct SecondaryButtonStyle: ButtonStyle {
 
 /// Нажатие с лёгким сжатием — для карточек-кнопок.
 struct PressableStyle: ButtonStyle {
+    /// false — отклик играет само действие (например, «отметили» или «сняли»).
+    var haptic = true
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .scaleEffect(configuration.isPressed ? 0.97 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
-            .onChange(of: configuration.isPressed) { down in if down { Haptics.tap() } }
+            .onChange(of: configuration.isPressed) { down in if down && haptic { Haptics.tap() } }
     }
 }
 
@@ -135,17 +137,18 @@ struct Chip: View {
     let action: () -> Void
 
     var body: some View {
-        Button(action: { Haptics.select(); action() }) {
+        Button(action: { Haptics.play(selected ? .off : .on); action() }) {
             HStack(spacing: 6) {
                 if selected { Image(systemName: negative ? "xmark" : "checkmark").font(.system(size: 11, weight: .black)) }
                 Text(title).font(Theme.body(14.5, .semibold))
             }
-            .foregroundColor(selected ? (negative ? .white : Theme.ink) : Theme.ink)
+            .foregroundColor(selected ? (negative ? .white : Theme.fg(true)) : Theme.ink)
             .padding(.horizontal, 13).padding(.vertical, 8)
-            .background(Capsule().fill(selected ? (negative ? Theme.cherry : Theme.mint) : Theme.paper))
-            .overlay(Capsule().stroke(Theme.ink, lineWidth: 2))
+            .background(Capsule().fill(selected ? (negative ? Theme.cherry : Theme.selected) : Theme.paper))
+            .overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 2))
+            .animation(.easeOut(duration: 0.18), value: selected)
         }
-        .buttonStyle(PressableStyle())
+        .buttonStyle(PressableStyle(haptic: false))
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 }
@@ -163,7 +166,7 @@ struct Pill: View {
         .foregroundColor(Theme.ink)
         .padding(.horizontal, 8).padding(.vertical, 3)
         .background(Capsule().fill(fill))
-        .overlay(Capsule().stroke(Theme.ink, lineWidth: 1.5))
+        .overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 1.5))
     }
 }
 
@@ -172,29 +175,105 @@ struct TimeTag: View {
     var body: some View { Pill(text: Txt.minutes(minutes), icon: "clock") }
 }
 
-/// Сегментированный выбор в стиле приложения.
+/// Сегментированный выбор в стиле приложения: выбранная «пилюля» плавно переезжает к новому пункту.
+/// compact — ниже и с мелким шрифтом (переключатель «Кратко/Подробно» рядом с заголовком).
 struct Segmented<T: Hashable>: View {
     let options: [(T, String)]
     let selection: T
+    var compact = false
+    var haptic = true
     let onSelect: (T) -> Void
+    @Namespace private var pill
+
+    init(options: [(T, String)], selection: T, compact: Bool = false, haptic: Bool = true, onSelect: @escaping (T) -> Void) {
+        self.options = options
+        self.selection = selection
+        self.compact = compact
+        self.haptic = haptic
+        self.onSelect = onSelect
+    }
 
     var body: some View {
-        HStack(spacing: 4) {
+        HStack(spacing: compact ? 2 : 4) {
             ForEach(options.indices, id: \.self) { i in
                 let v = options[i].0
                 let title = options[i].1
-                Button { if v != selection { Haptics.select() }; onSelect(v) } label: {
-                    Text(title).font(Theme.body(14, .semibold)).lineLimit(1).minimumScaleFactor(0.75)
-                        .foregroundColor(v == selection ? Theme.paper : Theme.ink)
-                        .frame(maxWidth: .infinity, minHeight: 38)
-                        .background(Capsule().fill(v == selection ? Theme.ink : Color.clear))
+                let on = v == selection
+                Button {
+                    if !on && haptic { Haptics.play(.tick) }
+                    withAnimation(.spring(response: 0.32, dampingFraction: 0.82)) { onSelect(v) }
+                } label: {
+                    Text(title).font(Theme.body(compact ? 12.5 : 14, .semibold)).lineLimit(1).minimumScaleFactor(0.75)
+                        .foregroundColor(on ? Theme.onInk : Theme.ink)
+                        .padding(.horizontal, compact ? 10 : 0)
+                        .frame(maxWidth: compact ? nil : .infinity, minHeight: compact ? 28 : 38)
+                        .background {
+                            if on { Capsule().fill(Theme.ink).matchedGeometryEffect(id: "pill", in: pill) }
+                        }
+                        .contentShape(Capsule())
                 }
                 .buttonStyle(.plain)
+                .accessibilityAddTraits(on ? .isSelected : [])
             }
         }
-        .padding(4)
-        .background(Capsule().fill(Theme.paper).overlay(Capsule().stroke(Theme.ink, lineWidth: 2)))
-        .animation(.spring(response: 0.3, dampingFraction: 0.8), value: selection)
+        .padding(compact ? 3 : 4)
+        .background(Capsule().fill(Theme.paper).overlay(Capsule().strokeBorder(Theme.edge, lineWidth: 2)))
+        .fixedSize(horizontal: compact, vertical: false)
+    }
+}
+
+/// Строка с переключателем: заголовок, подсказка и сглаженный тумблер в цветах приложения.
+struct ToggleRow: View {
+    let title: String
+    var hint: String?
+    let isOn: Bool
+    let onChange: (Bool) -> Void
+
+    var body: some View {
+        Button {
+            Haptics.play(isOn ? .off : .on)
+            withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) { onChange(!isOn) }
+        } label: {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(Theme.body(15, .semibold)).foregroundColor(Theme.ink)
+                    if let hint { Text(hint).font(Theme.small).foregroundColor(Theme.inkSoft).fixedSize(horizontal: false, vertical: true) }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                ZStack(alignment: isOn ? .trailing : .leading) {
+                    Capsule().fill(Theme.edge)
+                    Capsule().fill(isOn ? Theme.ink : Theme.paper).padding(2)
+                    Circle().fill(isOn ? Theme.onInk : Theme.ink).padding(6)
+                }
+                .frame(width: 52, height: 32)
+            }
+            .padding(.vertical, 4)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressableStyle(haptic: false))
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(isOn ? [.isSelected, .isButton] : .isButton)
+    }
+}
+
+/// Круглая кнопка со значком: закрыть, назад, поделиться — везде одна и та же.
+struct CircleIconButton: View {
+    let systemName: String
+    let label: String
+    var size: CGFloat = 38
+    var fill: Color = Theme.paper
+    var foreground: Color = Theme.ink
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: systemName).font(.system(size: size * 0.37, weight: .heavy)).foregroundColor(foreground)
+                .frame(width: size, height: size)
+                .background(Circle().fill(fill).overlay(Circle().strokeBorder(Theme.edge, lineWidth: 2)))
+                .contentShape(Circle())
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityLabel(label)
     }
 }
 
@@ -240,7 +319,7 @@ struct Avatar: View {
             .foregroundColor(Theme.ink)
             .frame(width: size, height: size)
             .background(Circle().fill(Theme.personColor(index)))
-            .overlay(Circle().stroke(Theme.ink, lineWidth: 2))
+            .overlay(Circle().strokeBorder(Theme.edge, lineWidth: 2))
             .accessibilityHidden(true)
     }
 }
@@ -300,7 +379,7 @@ struct Note: View {
         Text(text).font(Theme.body(14)).foregroundColor(Theme.ink)
             .padding(12).frame(maxWidth: .infinity, alignment: .leading)
             .background(RoundedRectangle(cornerRadius: 14).fill(Theme.pink.opacity(0.6)))
-            .overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.ink, lineWidth: 1.5))
+            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.edge, lineWidth: 1.5))
     }
 }
 
@@ -325,13 +404,13 @@ struct OptionRow<Trailing: View>: View {
         Button(action: action) {
             HStack(alignment: .center, spacing: 12) {
                 VStack(alignment: .leading, spacing: 3) {
-                    Text(title).font(Theme.body(16, .bold)).foregroundColor(Theme.ink)
-                    if let subtitle { Text(subtitle).font(Theme.body(13.5)).foregroundColor(Theme.inkSoft).multilineTextAlignment(.leading) }
+                    Text(title).font(Theme.body(16, .bold)).foregroundColor(Theme.fg(selected))
+                    if let subtitle { Text(subtitle).font(Theme.body(13.5)).foregroundColor(Theme.fgSoft(selected)).multilineTextAlignment(.leading) }
                 }
                 Spacer(minLength: 8)
                 trailing()
             }
-            .inkCard(fill: selected ? Theme.mint : Theme.paper, radius: 18, padding: 14, shadow: selected ? 4 : 3)
+            .inkCard(fill: selected ? Theme.selected : Theme.paper, radius: 18, padding: 14, shadow: selected ? 4 : 3)
         }
         .buttonStyle(PressableStyle())
         .disabled(disabled)

@@ -26,6 +26,7 @@ final class MainCoordinator: Coordinator {
         menuVM.onRebuild = { [weak self] in self?.onRebuild?() }
 
         let shopVM = ShoppingViewModel(env: env)
+        shopVM.onOpenHome = { [weak self] in self?.showHome() }
 
         let cookVM = CookingViewModel(env: env)
         cookVM.onOpenRecipe = { [weak self] id, batch in self?.router.showRecipe(id, batch: batch) }
@@ -80,6 +81,15 @@ final class MainCoordinator: Coordinator {
         nav.viewControllers = [vc]
         nav.modalPresentationStyle = .fullScreen
         tabBar.present(nav, animated: true)
+    }
+
+    // MARK: что есть дома
+
+    private func showHome() {
+        var dismiss: (() -> Void)?
+        let vc = HostingController(rootView: HomeSheet(env: env, onClose: { dismiss?() }))
+        dismiss = { [weak vc] in vc?.dismiss(animated: true) }
+        tabBar.presentSheet(vc, detents: [.medium(), .large()])
     }
 
     // MARK: настройки
@@ -147,7 +157,7 @@ final class MainCoordinator: Coordinator {
 /// Отклик при переключении вкладок — как на Андроиде.
 private final class TabHaptics: NSObject, UITabBarControllerDelegate {
     func tabBarController(_ c: UITabBarController, shouldSelect vc: UIViewController) -> Bool {
-        if vc !== c.selectedViewController { Haptics.select() }
+        if vc !== c.selectedViewController { Haptics.play(.tick) }
         return true
     }
 }

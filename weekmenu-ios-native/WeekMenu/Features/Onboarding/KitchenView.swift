@@ -47,7 +47,8 @@ struct KitchenView: View {
     private func tile(_ d: Device) -> some View {
         let on = vm.has(d.id)
         return Button {
-            Haptics.select()
+            // переключатель: отклик «отметили» / «сняли», без общего щелчка кнопки
+            Haptics.play(on ? .off : .on)
             withAnimation(.spring(response: 0.3, dampingFraction: 0.65)) { vm.toggle(d.id) }
         } label: {
             VStack(alignment: .leading, spacing: 6) {
@@ -55,20 +56,21 @@ struct KitchenView: View {
                     DeviceIcon(id: d.id, size: 30)
                     Spacer()
                     ZStack {
-                        Circle().fill(on ? Theme.leaf : Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2))
-                        if on { Image(systemName: "checkmark").font(.system(size: 11, weight: .black)).foregroundColor(.white) }
+                        Circle().fill(on ? Theme.leaf : Theme.paper).overlay(Circle().strokeBorder(Theme.edge, lineWidth: 2))
+                        if on { Image(systemName: "checkmark").font(.system(size: 11, weight: .black)).foregroundColor(Theme.onLeaf) }
                     }
                     .frame(width: 24, height: 24)
                     .scaleEffect(on ? 1 : 0.85)
                 }
                 Text(d.title).font(Theme.body(15.5, .bold)).lineLimit(1).minimumScaleFactor(0.8)
-                Text(d.subtitle).font(Theme.body(12.5)).foregroundColor(Theme.inkSoft).lineLimit(2).multilineTextAlignment(.leading)
+                Text(d.subtitle).font(Theme.body(12.5)).foregroundColor(Theme.fgSoft(on)).lineLimit(2).multilineTextAlignment(.leading)
             }
-            .foregroundColor(Theme.ink)
+            // на выбранной плитке (в тёмной теме — кремовая подсветка) текст и значок тёмные
+            .foregroundColor(Theme.fg(on))
             .frame(maxWidth: .infinity, minHeight: 118, alignment: .topLeading)
-            .inkCard(fill: on ? Theme.mint : Theme.paper, radius: 18, padding: 12, shadow: on ? 4 : 2)
+            .inkCard(fill: on ? Theme.selected : Theme.paper, radius: 18, padding: 12, shadow: on ? 4 : 2)
         }
-        .buttonStyle(PressableStyle())
+        .buttonStyle(PressableStyle(haptic: false))
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 }

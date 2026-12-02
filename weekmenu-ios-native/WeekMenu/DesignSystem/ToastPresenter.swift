@@ -16,7 +16,7 @@ final class ToastPresenter {
         label.text = text
         label.numberOfLines = 0
         label.textAlignment = .center
-        label.textColor = Theme.uiPaper
+        label.textColor = Theme.uiOnInk
         label.font = UIFont.systemFont(ofSize: 15, weight: .semibold).rounded()
 
         let box = UIView()
@@ -66,7 +66,7 @@ extension ToastPresenter {
         current?.removeFromSuperview()
         hideWork?.cancel()
         let title = Loc.pick("Совпадение!", "It’s a match!", "Treffer!")
-        Haptics.success()
+        Haptics.play(.match)
         UIAccessibility.post(notification: .announcement, argument: title)
 
         let heart = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 17, weight: .bold)))
@@ -87,8 +87,10 @@ extension ToastPresenter {
         box.backgroundColor = Theme.uiPaper
         box.layer.cornerRadius = 22
         box.layer.borderWidth = 2
-        box.layer.borderColor = Theme.uiInk.cgColor
-        box.layer.shadowColor = Theme.uiInk.cgColor
+        // слоям нужен уже готовый цвет — берём его для текущей темы окна
+        let edge = Theme.uiEdge.resolvedColor(with: window.traitCollection).cgColor
+        box.layer.borderColor = edge
+        box.layer.shadowColor = edge
         box.layer.shadowOpacity = 1
         box.layer.shadowRadius = 0
         box.layer.shadowOffset = CGSize(width: 0, height: 3)

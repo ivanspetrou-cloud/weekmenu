@@ -8,14 +8,7 @@ struct WizardHeader: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            Button(action: onBack) {
-                Image(systemName: "chevron.left").font(.system(size: 17, weight: .heavy))
-                    .foregroundColor(Theme.ink)
-                    .frame(width: 44, height: 44)
-                    .background(Circle().fill(Theme.paper).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
-            }
-            .buttonStyle(PressableStyle())
-            .accessibilityLabel(t("Назад"))
+            CircleIconButton(systemName: "chevron.left", label: t("Назад"), size: 44, action: onBack)
             HStack(spacing: 5) {
                 ForEach(0..<total, id: \.self) { k in
                     Capsule().fill(k <= index ? Theme.cherry : Theme.ink.opacity(0.15)).frame(height: 6)
@@ -88,14 +81,14 @@ struct WelcomeView: View {
     private func card(_ id: String, _ w: CGFloat) -> some View {
         DishImage(id: id, corner: 22)
             .frame(width: w, height: w)
-            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.ink, lineWidth: 2.5))
-            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Theme.ink).offset(y: 5))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(Theme.edge, lineWidth: 2.5))
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Theme.edge).offset(y: 5))
     }
 
     private func bullet(_ n: Int, _ text: String) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Text("\(n)").font(Theme.body(14, .heavy)).foregroundColor(Theme.ink)
-                .frame(width: 28, height: 28).background(Circle().fill(Theme.lemon).overlay(Circle().stroke(Theme.ink, lineWidth: 2)))
+                .frame(width: 28, height: 28).background(Circle().fill(Theme.lemon).overlay(Circle().strokeBorder(Theme.edge, lineWidth: 2)))
             Text(t(text)).font(Theme.body(15.5)).foregroundColor(Theme.ink).fixedSize(horizontal: false, vertical: true)
         }
     }
