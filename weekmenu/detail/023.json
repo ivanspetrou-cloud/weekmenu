@@ -2,54 +2,162 @@
  "tuna-patties": {
   "ru": {
    "prep": [
-    ["tuna", "хорошо отожми жидкость"],
-    ["greenonion", "мелко порежь"],
-    ["lettuce", "промой и порви"],
-    ["cucumber", "нарежь"],
-    ["tomato", "нарежь"],
-    ["", "Застели корзину аэрогриля пергаментом."]
+    [
+     "tuna",
+     "тщательно отожми жидкость"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "lettuce",
+     "промой и порви руками"
+    ],
+    [
+     "cucumber",
+     "нарежь"
+    ],
+    [
+     "tomato",
+     "нарежь"
+    ],
+    [
+     "",
+     "Застели корзину аэрогриля пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Смешай тунец ({Q tuna}), яйцо ({Q egg}), хлопья ({Q oats}) и зелёный лук, посоли и поперчи. Дай постоять 5 минут.", "ok": "Масса липкая и держит форму.", "why": "Хлопья впитают влагу — котлеты не развалятся."},
-    {"t": "Мокрыми руками сформуй котлеты толщиной 2 см, сбрызни маслом ({Q oil}). {AIR 190 12}", "sub": ["Переверни на середине."], "ok": "Румяные с двух сторон, упругие."},
-    {"t": "Смешай салат ({Q lettuce}), огурец ({Q cucumber}) и помидор ({Q tomato}), заправь лимонным соком ({Q lemon}) и солью."},
-    {"t": "Подавай котлеты с салатом и йогуртом ({Q yogurt})."}
+    {
+     "tool": "Миска",
+     "t": "Смешай тунец ({Q tuna}), яйцо ({Q egg}), хлопья ({Q oats}) и зелёный лук, посоли и поперчи. Дай постоять 5 мин.",
+     "ok": "Масса липкая и держит форму.",
+     "why": "Хлопья впитают влагу, и котлеты не развалятся.",
+     "warn": "Если масса слишком жидкая — тунец был плохо отжат: добавь ложку хлопьев."
+    },
+    {
+     "tool": "Аэрогриль, миска с водой",
+     "t": "Мокрыми руками сформуй котлеты толщиной 2 см и сбрызни маслом ({Q oil}). {AIR 190 12}",
+     "sub": [
+      "На середине времени переверни."
+     ],
+     "ok": "Котлеты зарумянились с двух сторон и упругие."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай салат ({Q lettuce}), огурец ({Q cucumber}) и помидор ({Q tomato}), заправь лимонным соком ({Q lemon}) и посоли."
+    },
+    {
+     "t": "Подавай котлеты с салатом и йогуртом ({Q yogurt})."
+    }
    ],
-   "swap": "Тунец — консервированным лососем. Хлопья — сухарями. Йогурт — смешай с укропом и чесноком."
+   "swap": "Тунец — консервированным лососем. Хлопья — сухарями. Йогурт можно смешать с укропом и чесноком."
   },
   "en": {
    "prep": [
-    ["tuna", "drain thoroughly"],
-    ["greenonion", "chop finely"],
-    ["lettuce", "rinse and tear"],
-    ["cucumber", "chop"],
-    ["tomato", "chop"],
-    ["", "Line the air fryer basket with baking paper."]
+    [
+     "tuna",
+     "squeeze out the liquid thoroughly"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "lettuce",
+     "rinse and tear by hand"
+    ],
+    [
+     "cucumber",
+     "slice"
+    ],
+    [
+     "tomato",
+     "slice"
+    ],
+    [
+     "",
+     "Line the air fryer basket with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Mix the tuna ({Q tuna}), egg ({Q egg}), oats ({Q oats}) and spring onion and season. Leave for 5 minutes.", "ok": "The mixture is sticky and holds its shape.", "why": "The oats absorb moisture so the patties don’t fall apart."},
-    {"t": "With wet hands shape 2 cm thick patties and drizzle with the oil ({Q oil}). {AIR 190 12}", "sub": ["Turn halfway."], "ok": "Browned on both sides and springy."},
-    {"t": "Mix the lettuce ({Q lettuce}), cucumber ({Q cucumber}) and tomato ({Q tomato}) and dress with lemon juice ({Q lemon}) and salt."},
-    {"t": "Serve the patties with the salad and yogurt ({Q yogurt})."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the tuna ({Q tuna}), egg ({Q egg}), oats ({Q oats}) and green onion and season with salt and pepper. Let stand for 5 min.",
+     "ok": "The mixture is sticky and holds its shape.",
+     "why": "The oats soak up moisture so the patties don't fall apart.",
+     "warn": "If the mixture is too wet, the tuna wasn't squeezed enough: add a spoonful of oats."
+    },
+    {
+     "tool": "Air fryer, bowl of water",
+     "t": "With wet hands shape 2 cm thick patties and drizzle with the oil ({Q oil}). {AIR 190 12}",
+     "sub": [
+      "Turn them halfway through."
+     ],
+     "ok": "Browned on both sides and springy."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the lettuce ({Q lettuce}), cucumber ({Q cucumber}) and tomato ({Q tomato}) with the lemon juice ({Q lemon}) and salt."
+    },
+    {
+     "t": "Serve the patties with the salad and yogurt ({Q yogurt})."
+    }
    ],
-   "swap": "Tuna — canned salmon. Oats — breadcrumbs. Mix the yogurt with dill and garlic."
+   "swap": "Tuna — canned salmon. Oats — breadcrumbs. Mix the yogurt with dill and garlic if you like."
   },
   "de": {
    "prep": [
-    ["tuna", "gut abtropfen lassen"],
-    ["greenonion", "fein schneiden"],
-    ["lettuce", "waschen und zupfen"],
-    ["cucumber", "schneiden"],
-    ["tomato", "schneiden"],
-    ["", "Den Korb der Heißluftfritteuse mit Backpapier auslegen."]
+    [
+     "tuna",
+     "die Flüssigkeit gründlich ausdrücken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "lettuce",
+     "waschen und mit den Händen zerzupfen"
+    ],
+    [
+     "cucumber",
+     "schneiden"
+    ],
+    [
+     "tomato",
+     "schneiden"
+    ],
+    [
+     "",
+     "Den Korb der Heißluftfritteuse mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Thunfisch ({Q tuna}), Ei ({Q egg}), Haferflocken ({Q oats}) und Frühlingszwiebeln mischen, salzen und pfeffern. 5 Minuten ruhen lassen.", "ok": "Die Masse ist klebrig und hält die Form.", "why": "Die Flocken nehmen Feuchtigkeit auf — die Frikadellen zerfallen nicht."},
-    {"t": "Mit nassen Händen 2 cm dicke Frikadellen formen und mit dem Öl ({Q oil}) beträufeln. {AIR 190 12}", "sub": ["Nach der Hälfte wenden."], "ok": "Beidseitig gebräunt und elastisch."},
-    {"t": "Salat ({Q lettuce}), Gurke ({Q cucumber}) und Tomate ({Q tomato}) mischen und mit Zitronensaft ({Q lemon}) und Salz anmachen."},
-    {"t": "Die Frikadellen mit Salat und Joghurt ({Q yogurt}) servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Thunfisch ({Q tuna}), Ei ({Q egg}), Haferflocken ({Q oats}) und Frühlingszwiebel mischen, salzen und pfeffern. 5 Min. ruhen lassen.",
+     "ok": "Die Masse ist klebrig und hält die Form.",
+     "why": "Die Haferflocken binden die Feuchtigkeit, so zerfallen die Frikadellen nicht.",
+     "warn": "Ist die Masse zu feucht, war der Thunfisch nicht gut ausgedrückt: einen Löffel Haferflocken zugeben."
+    },
+    {
+     "tool": "Heißluftfritteuse, Schüssel mit Wasser",
+     "t": "Mit nassen Händen 2 cm dicke Frikadellen formen und mit dem Öl ({Q oil}) beträufeln. {AIR 190 12}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Beidseitig gebräunt und federnd."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Salat ({Q lettuce}), Gurke ({Q cucumber}) und Tomate ({Q tomato}) mischen, mit Zitronensaft ({Q lemon}) und Salz anmachen."
+    },
+    {
+     "t": "Die Frikadellen mit dem Salat und Joghurt ({Q yogurt}) servieren."
+    }
    ],
-   "swap": "Thunfisch — Lachs aus der Dose. Haferflocken — Paniermehl. Joghurt mit Dill und Knoblauch verrühren."
+   "swap": "Thunfisch — Lachs aus der Dose. Haferflocken — Paniermehl. Den Joghurt nach Belieben mit Dill und Knoblauch verrühren."
   }
  }
 }

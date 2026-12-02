@@ -2,155 +2,470 @@
  "lentil-bolognese": {
   "ru": {
    "prep": [
-    ["lentils", "промой"],
-    ["onion", "нарежь мелко"],
-    ["carrot", "натри на мелкой тёрке"],
-    ["garlic", "мелко порежь"],
-    ["parmesan", "натри"]
+    [
+     "lentils",
+     "промой"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "carrot",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в сотейнике, обжарь лук и морковь ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие и сладкие."},
-    {"t": "Добавь чечевицу ({Q lentils}), томаты ({Q tomatoescan}), чеснок, травы и воду ({ML 150}), посоли. Доведи до кипения и накрой. {STEW 20}", "fire": "low", "sub": ["Помешивай раз в 5 минут — чечевица любит прилипать."], "ok": "Чечевица мягкая, соус густой, как мясной болоньезе.", "par": "За 10 минут до готовности соуса поставь вариться пасту."},
-    {"t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "sub": ["Сохрани полстакана воды от пасты."]},
-    {"t": "Смешай пасту с соусом и парой ложек воды от пасты, посыпь пармезаном ({Q parmesan})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) в сотейнике и пассеруй лук и морковь ({Q carrot}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Овощи мягкие и сладковатые."
+    },
+    {
+     "t": "Добавь чечевицу ({Q lentils}), томаты ({Q tomatoescan}), чеснок, травы и воду ({ML 150}), посоли. Доведи до кипения и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Помешивай раз в 5 мин — чечевица легко прилипает ко дну."
+     ],
+     "ok": "Чечевица мягкая, соус густой, как мясной болоньезе.",
+     "par": "За 10 мин до готовности соуса поставь вариться пасту."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг, кружка",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "sub": [
+      "Перед тем как откинуть пасту, сохрани полстакана воды."
+     ]
+    },
+    {
+     "t": "Перемешай пасту с соусом и парой ложек воды от пасты, посыпь пармезаном ({Q parmesan})."
+    }
    ],
-   "swap": "Красная чечевица — зелёной (+15 минут тушения). Пармезан — тёртым твёрдым сыром."
+   "fix": "Соус слишком густой — добавь пару ложек воды от пасты.",
+   "swap": "Красную чечевицу — зелёной (туши на 15 мин дольше). Пармезан — любым твёрдым сыром."
   },
   "en": {
    "prep": [
-    ["lentils", "rinse"],
-    ["onion", "chop finely"],
-    ["carrot", "grate finely"],
-    ["garlic", "chop finely"],
-    ["parmesan", "grate"]
+    [
+     "lentils",
+     "rinse"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "carrot",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a deep pan and fry the onion and carrot ({Q carrot}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft and sweet."},
-    {"t": "Add the lentils ({Q lentils}), tomatoes ({Q tomatoescan}), garlic, herbs and water ({ML 150}) and salt. Bring to the boil and cover. {STEW 20}", "fire": "low", "sub": ["Stir every 5 minutes — lentils like to stick."], "ok": "The lentils are soft and the sauce thick like a meat bolognese.", "par": "10 minutes before the sauce is ready, put the pasta on."},
-    {"t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}", "sub": ["Save half a glass of the pasta water."]},
-    {"t": "Toss the pasta with the sauce and a couple of spoonfuls of pasta water and sprinkle with parmesan ({Q parmesan})."}
+    {
+     "tool": "Deep pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) in the pan and sauté the onion and carrot ({Q carrot}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The vegetables are soft and sweet."
+    },
+    {
+     "t": "Add the lentils ({Q lentils}), tomatoes ({Q tomatoescan}), garlic, herbs and water ({ML 150}) and season with salt. Bring to a boil and cover. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Stir every 5 min — lentils like to stick to the bottom."
+     ],
+     "ok": "The lentils are tender and the sauce thick, like a meat bolognese.",
+     "par": "10 min before the sauce is ready, put the pasta on."
+    },
+    {
+     "tool": "Pot, colander, mug",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "sub": [
+      "Save half a cup of the water before draining."
+     ]
+    },
+    {
+     "t": "Toss the pasta with the sauce and a couple of spoonfuls of the pasta water and sprinkle with parmesan ({Q parmesan})."
+    }
    ],
-   "swap": "Red lentils — green (+15 minutes simmering). Parmesan — any grated hard cheese."
+   "fix": "Sauce too thick — loosen with a couple of spoonfuls of pasta water.",
+   "swap": "Red lentils — green lentils (simmer 15 min longer). Parmesan — any hard cheese."
   },
   "de": {
    "prep": [
-    ["lentils", "waschen"],
-    ["onion", "fein hacken"],
-    ["carrot", "fein reiben"],
-    ["garlic", "fein hacken"],
-    ["parmesan", "reiben"]
+    [
+     "lentils",
+     "waschen"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "carrot",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem Topf erhitzen und Zwiebel und Karotte ({Q carrot}) anbraten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich und süß."},
-    {"t": "Linsen ({Q lentils}), Tomaten ({Q tomatoescan}), Knoblauch, Kräuter und Wasser ({ML 150}) dazugeben und salzen. Aufkochen und zudecken. {STEW 20}", "fire": "low", "sub": ["Alle 5 Minuten umrühren — Linsen setzen gern an."], "ok": "Die Linsen sind weich, die Soße dick wie eine Fleisch-Bolognese.", "par": "10 Minuten bevor die Soße fertig ist, die Nudeln aufsetzen."},
-    {"t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}", "sub": ["Ein halbes Glas Nudelwasser aufheben."]},
-    {"t": "Die Nudeln mit der Soße und ein paar Löffeln Nudelwasser mischen und mit Parmesan ({Q parmesan}) bestreuen."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) in der Pfanne erhitzen und Zwiebel und Karotte ({Q carrot}) andünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich und süßlich."
+    },
+    {
+     "t": "Linsen ({Q lentils}), Tomaten ({Q tomatoescan}), Knoblauch, Kräuter und Wasser ({ML 150}) zugeben und salzen. Aufkochen und zudecken. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Alle 5 Min. umrühren — Linsen setzen gern am Boden an."
+     ],
+     "ok": "Die Linsen sind weich, die Soße ist dick wie eine Fleisch-Bolognese.",
+     "par": "10 Min. bevor die Soße fertig ist, die Nudeln aufsetzen."
+    },
+    {
+     "tool": "Topf, Sieb, Tasse",
+     "t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "sub": [
+      "Vor dem Abgießen eine halbe Tasse Kochwasser aufheben."
+     ]
+    },
+    {
+     "t": "Die Nudeln mit der Soße und ein paar Löffeln Kochwasser vermengen und mit Parmesan ({Q parmesan}) bestreuen."
+    }
    ],
-   "swap": "Rote Linsen — grüne (+15 Minuten schmoren). Parmesan — jeder geriebene Hartkäse."
+   "fix": "Soße zu dick — mit ein paar Löffeln Nudelwasser lockern.",
+   "swap": "Rote Linsen — grüne Linsen (15 Min. länger schmoren). Parmesan — beliebiger Hartkäse."
   }
  },
  "buddha-bowl": {
   "ru": {
    "prep": [
-    ["sweetpotato", "помой, нарежь кубиками 2 см"],
-    ["chickpeas", "откинь, промой и обсуши"],
-    ["quinoa", "промой"],
-    ["avocado", "нарежь ломтиками"],
-    ["spinach", "промой"]
+    [
+     "sweetpotato",
+     "вымой и нарежь кубиками 2 см"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито, промой и обсуши"
+    ],
+    [
+     "quinoa",
+     "промой"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "spinach",
+     "промой"
+    ]
    ],
    "steps": [
-    {"t": "Перемешай батат ({Q sweetpotato}) и нут ({Q chickpeas}) с маслом ({Q oil}), паприкой и солью.", "why": "Обсушенный нут станет хрустящим."},
-    {"t": "Разложи в один слой. {AIR 200 18}", "sub": ["Встряхни через 9 минут."], "ok": "Батат мягкий с румяными краями, нут хрустит.", "par": "Пока всё готовится — свари киноа."},
-    {"t": "Залей киноа ({Q quinoa}) водой ({ML 90}), посоли, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "low"},
-    {"t": "Соус: смешай йогурт ({Q yogurt}) с лимонным соком ({Q lemon}) и щепоткой соли."},
-    {"t": "Собери миску: киноа, шпинат ({Q spinach}), батат с нутом, авокадо ({Q avocado}). Полей соусом."}
+    {
+     "tool": "Миска",
+     "t": "Перемешай батат ({Q sweetpotato}) и нут ({Q chickpeas}) с маслом ({Q oil}), паприкой и солью.",
+     "why": "Обсушенный нут станет хрустящим."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Разложи всё в один слой. {AIR 200 18}",
+     "sub": [
+      "Через 9 мин встряхни корзину."
+     ],
+     "ok": "Батат мягкий, с румяными краями, нут хрустит.",
+     "par": "Пока всё готовится, свари киноа."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) водой ({ML 90}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Чашка",
+     "t": "Для соуса смешай йогурт ({Q yogurt}) с лимонным соком ({Q lemon}) и щепоткой соли."
+    },
+    {
+     "tool": "Глубокая миска",
+     "t": "Собери боул: киноа, шпинат ({Q spinach}), батат с нутом и авокадо ({Q avocado}). Полей соусом."
+    }
    ],
-   "swap": "Батат — тыквой. Киноа — булгуром. Йогурт — тахини с водой и лимоном."
+   "swap": "Батат — тыквой. Киноа — булгуром. Йогурт — тахини с водой и лимонным соком."
   },
   "en": {
    "prep": [
-    ["sweetpotato", "wash and cut into 2 cm cubes"],
-    ["chickpeas", "drain, rinse and dry"],
-    ["quinoa", "rinse"],
-    ["avocado", "slice"],
-    ["spinach", "rinse"]
+    [
+     "sweetpotato",
+     "scrub and cut into 2 cm cubes"
+    ],
+    [
+     "chickpeas",
+     "drain, rinse and dry"
+    ],
+    [
+     "quinoa",
+     "rinse"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "spinach",
+     "rinse"
+    ]
    ],
    "steps": [
-    {"t": "Toss the sweet potato ({Q sweetpotato}) and chickpeas ({Q chickpeas}) with the oil ({Q oil}), paprika and salt.", "why": "Dried chickpeas crisp up."},
-    {"t": "Spread in a single layer. {AIR 200 18}", "sub": ["Shake after 9 minutes."], "ok": "The sweet potato is soft with browned edges and the chickpeas are crunchy.", "par": "While everything cooks, make the quinoa."},
-    {"t": "Cover the quinoa ({Q quinoa}) with water ({ML 90}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "low"},
-    {"t": "Sauce: mix the yogurt ({Q yogurt}) with the lemon juice ({Q lemon}) and a pinch of salt."},
-    {"t": "Build the bowl: quinoa, spinach ({Q spinach}), sweet potato and chickpeas, avocado ({Q avocado}). Drizzle with the sauce."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the sweet potato ({Q sweetpotato}) and chickpeas ({Q chickpeas}) with the oil ({Q oil}), paprika and salt.",
+     "why": "Dried chickpeas crisp up."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Spread everything in a single layer. {AIR 200 18}",
+     "sub": [
+      "Shake the basket after 9 min."
+     ],
+     "ok": "The sweet potato is tender with browned edges and the chickpeas are crunchy.",
+     "par": "While everything cooks, make the quinoa."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with the water ({ML 90}), add salt, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Cup",
+     "t": "For the sauce, mix the yogurt ({Q yogurt}) with the lemon juice ({Q lemon}) and a pinch of salt."
+    },
+    {
+     "tool": "Deep bowl",
+     "t": "Build the bowl: quinoa, spinach ({Q spinach}), the sweet potato and chickpeas and the avocado ({Q avocado}). Drizzle with the sauce."
+    }
    ],
-   "swap": "Sweet potato — pumpkin. Quinoa — bulgur. Yogurt — tahini with water and lemon."
+   "swap": "Sweet potato — pumpkin. Quinoa — bulgur. Yogurt — tahini thinned with water and lemon juice."
   },
   "de": {
    "prep": [
-    ["sweetpotato", "waschen und in 2 cm große Würfel schneiden"],
-    ["chickpeas", "abtropfen, abspülen und trocknen"],
-    ["quinoa", "waschen"],
-    ["avocado", "in Scheiben schneiden"],
-    ["spinach", "waschen"]
+    [
+     "sweetpotato",
+     "abbürsten und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "chickpeas",
+     "abtropfen lassen, abspülen und trocken tupfen"
+    ],
+    [
+     "quinoa",
+     "waschen"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "spinach",
+     "waschen"
+    ]
    ],
    "steps": [
-    {"t": "Süßkartoffel ({Q sweetpotato}) und Kichererbsen ({Q chickpeas}) mit Öl ({Q oil}), Paprikapulver und Salz mischen.", "why": "Getrocknete Kichererbsen werden knusprig."},
-    {"t": "In einer Lage verteilen. {AIR 200 18}", "sub": ["Nach 9 Minuten schütteln."], "ok": "Die Süßkartoffel ist weich mit gebräunten Rändern, die Kichererbsen knuspern.", "par": "Während alles gart, die Quinoa kochen."},
-    {"t": "Quinoa ({Q quinoa}) mit Wasser ({ML 90}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "low"},
-    {"t": "Soße: Joghurt ({Q yogurt}) mit Zitronensaft ({Q lemon}) und einer Prise Salz verrühren."},
-    {"t": "Die Bowl zusammenstellen: Quinoa, Spinat ({Q spinach}), Süßkartoffel mit Kichererbsen, Avocado ({Q avocado}). Mit der Soße beträufeln."}
+    {
+     "tool": "Schüssel",
+     "t": "Süßkartoffel ({Q sweetpotato}) und Kichererbsen ({Q chickpeas}) mit Öl ({Q oil}), Paprikapulver und Salz vermengen.",
+     "why": "Getrocknete Kichererbsen werden knusprig."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Alles in einer Lage verteilen. {AIR 200 18}",
+     "sub": [
+      "Nach 9 Min. den Korb schütteln."
+     ],
+     "ok": "Die Süßkartoffel ist weich mit gebräunten Rändern, die Kichererbsen sind knusprig.",
+     "par": "Während alles gart, die Quinoa kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Quinoa ({Q quinoa}) mit dem Wasser ({ML 90}) bedecken, salzen, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Tasse",
+     "t": "Für die Soße den Joghurt ({Q yogurt}) mit Zitronensaft ({Q lemon}) und einer Prise Salz verrühren."
+    },
+    {
+     "tool": "Tiefe Schale",
+     "t": "Die Bowl zusammenstellen: Quinoa, Spinat ({Q spinach}), Süßkartoffel mit Kichererbsen und Avocado ({Q avocado}). Mit der Soße beträufeln."
+    }
    ],
-   "swap": "Süßkartoffel — Kürbis. Quinoa — Bulgur. Joghurt — Tahin mit Wasser und Zitrone."
+   "swap": "Süßkartoffel — Kürbis. Quinoa — Bulgur. Joghurt — Tahin mit Wasser und Zitronensaft."
   }
  },
  "stuffed-zucchini": {
   "ru": {
    "prep": [
-    ["zucchini", "разрежь вдоль, ложкой выбери середину, оставив стенки 7–8 мм; мякоть мелко порежь"],
-    ["onion", "нарежь мелко"],
-    ["tomato", "нарежь мелкими кубиками"],
-    ["garlic", "натри"],
-    ["cheese", "натри"],
-    ["", "Застели противень пергаментом."]
+    [
+     "zucchini",
+     "разрежь вдоль и вынь ложкой середину, оставив стенки толщиной 7–8 мм; мякоть мелко наруби"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "",
+     "Застели противень пергаментом и разогрей духовку до 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Смешай фарш ({Q turkeymince}) с мякотью кабачка, луком, помидором ({Q tomato}), чесноком, солью и перцем."},
-    {"t": "Посоли лодочки изнутри и плотно начини фаршем горкой."},
-    {"t": "Посыпь сыром ({Q cheese}). {BAKE 190 30}", "ok": "Кабачок мягкий, но держит форму, фарш внутри белый, сыр золотистый.", "why": "Если сыр темнеет раньше — накрой фольгой."},
-    {"t": "Дай постоять 5 минут и подавай."}
+    {
+     "tool": "Миска",
+     "t": "Смешай фарш ({Q turkeymince}) с мякотью кабачка, луком, помидором ({Q tomato}), чесноком, солью и перцем."
+    },
+    {
+     "tool": "Ложка",
+     "t": "Посоли кабачки-лодочки изнутри и плотно начини фаршем с горкой."
+    },
+    {
+     "tool": "Противень, духовка",
+     "t": "Посыпь сыром ({Q cheese}). {BAKE 190 30}",
+     "ok": "Кабачок мягкий, но держит форму, фарш внутри белый, сыр золотистый.",
+     "warn": "Если сыр темнеет раньше, чем готов фарш, — накрой фольгой."
+    },
+    {
+     "t": "Дай постоять 5 мин и подавай."
+    }
    ],
-   "swap": "Индейка — курицей или говядиной. Сыр — фетой. Подавай с йогуртовым соусом."
+   "swap": "Индейку — курицей или говядиной. Сыр — фетой. Подавай с йогуртовым соусом."
   },
   "en": {
    "prep": [
-    ["zucchini", "halve lengthways and scoop out the middle with a spoon, leaving 7–8 mm walls; chop the flesh finely"],
-    ["onion", "chop finely"],
-    ["tomato", "dice finely"],
-    ["garlic", "grate"],
-    ["cheese", "grate"],
-    ["", "Line a tray with baking paper."]
+    [
+     "zucchini",
+     "halve lengthwise and scoop out the middle with a spoon, leaving 7–8 mm walls; chop the scooped flesh finely"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "",
+     "Line a sheet pan with parchment and preheat the oven to 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Mix the mince ({Q turkeymince}) with the courgette flesh, onion, tomato ({Q tomato}), garlic, salt and pepper."},
-    {"t": "Salt the insides of the boats and pack in the filling in a mound."},
-    {"t": "Sprinkle with the cheese ({Q cheese}). {BAKE 190 30}", "ok": "The courgette is soft but holds its shape, the filling is white inside and the cheese golden.", "why": "If the cheese darkens too soon, cover with foil."},
-    {"t": "Let them stand for 5 minutes and serve."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the ground turkey ({Q turkeymince}) with the chopped zucchini flesh, onion, tomato ({Q tomato}), garlic, salt and pepper."
+    },
+    {
+     "tool": "Spoon",
+     "t": "Salt the inside of the zucchini boats and pack them with the filling, mounding it up."
+    },
+    {
+     "tool": "Sheet pan, oven",
+     "t": "Sprinkle with the cheese ({Q cheese}). {BAKE 190 30}",
+     "ok": "The zucchini is tender but holds its shape, the filling is white inside and the cheese golden.",
+     "warn": "If the cheese browns before the filling is done, cover with foil."
+    },
+    {
+     "t": "Let stand 5 min before serving."
+    }
    ],
    "swap": "Turkey — chicken or beef. Cheese — feta. Serve with a yogurt sauce."
   },
   "de": {
    "prep": [
-    ["zucchini", "längs halbieren und mit einem Löffel aushöhlen, 7–8 mm Rand lassen; das Fruchtfleisch fein hacken"],
-    ["onion", "fein hacken"],
-    ["tomato", "fein würfeln"],
-    ["garlic", "reiben"],
-    ["cheese", "reiben"],
-    ["", "Ein Blech mit Backpapier auslegen."]
+    [
+     "zucchini",
+     "längs halbieren und die Mitte mit einem Löffel aushöhlen, dabei 7–8 mm Wand lassen; das Fruchtfleisch fein hacken"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "",
+     "Ein Backblech mit Backpapier auslegen und den Ofen auf 190 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Hack ({Q turkeymince}) mit dem Zucchinifleisch, Zwiebel, Tomate ({Q tomato}), Knoblauch, Salz und Pfeffer mischen."},
-    {"t": "Die Schiffchen innen salzen und die Füllung als Hügel fest hineindrücken."},
-    {"t": "Mit Käse ({Q cheese}) bestreuen. {BAKE 190 30}", "ok": "Die Zucchini ist weich, behält aber ihre Form, die Füllung ist innen weiß, der Käse goldbraun.", "why": "Wird der Käse zu früh dunkel, mit Folie abdecken."},
-    {"t": "5 Minuten ruhen lassen und servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Putenhack ({Q turkeymince}) mit dem Zucchinifleisch, Zwiebel, Tomate ({Q tomato}), Knoblauch, Salz und Pfeffer mischen."
+    },
+    {
+     "tool": "Löffel",
+     "t": "Die Zucchinischiffchen innen salzen und die Füllung fest und gehäuft hineingeben."
+    },
+    {
+     "tool": "Backblech, Backofen",
+     "t": "Mit Käse ({Q cheese}) bestreuen. {BAKE 190 30}",
+     "ok": "Die Zucchini ist weich, behält aber die Form, die Füllung ist innen weiß, der Käse goldbraun.",
+     "warn": "Bräunt der Käse, bevor die Füllung gar ist, mit Folie abdecken."
+    },
+    {
+     "t": "Vor dem Servieren 5 Min. ruhen lassen."
+    }
    ],
    "swap": "Pute — Hähnchen oder Rind. Käse — Feta. Mit Joghurtsoße servieren."
   }
@@ -158,55 +473,184 @@
  "moussaka": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кружками 1 см, посоли и оставь на 10 минут, затем промокни"],
-    ["onion", "нарежь мелко"],
-    ["cheese", "натри"],
-    ["", "Возьми небольшую форму, примерно 15×20 см на 2 порции."]
+    [
+     "eggplant",
+     "нарежь кружками толщиной 1 см, посоли, оставь на 10 мин и промокни"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "",
+     "Возьми небольшую форму, примерно 15×20 см на 2 порции."
+    ]
    ],
    "steps": [
-    {"t": "Сбрызни баклажаны ({Q eggplant}) маслом ({Q oil}) и разложи в один слой. {AIR 200 12}", "ok": "Мягкие, с золотистыми пятнами.", "why": "Предварительная обжарка убирает горечь и лишнюю воду.", "par": "Пока готовятся баклажаны — сделай мясной соус."},
-    {"t": "Обжарь лук с фаршем ({Q turkeymince}), разбивая комочки. {FRY 8}", "fire": "high", "ok": "Фарш рассыпчатый, подрумянился."},
-    {"t": "Добавь томаты ({Q tomatoescan}), щепотку корицы и соль. {STEW 10}", "fire": "low", "ok": "Соус густой.", "why": "Корица — классика мусаки: не ощущается отдельно, но делает вкус глубже."},
-    {"t": "Выложи в форму половину баклажанов, затем весь мясной соус и остальные баклажаны."},
-    {"t": "Смешай йогурт ({Q yogurt}) с яйцом ({Q egg}) и щепоткой соли, залей сверху, посыпь сыром ({Q cheese}).", "par": "Включи духовку."},
-    {"t": "{BAKE 190 25}", "ok": "Верх золотистый и схватился, по краям пузырится соус."},
-    {"t": "Дай постоять 10 минут, чтобы слои схватились, и нарежь."}
+    {
+     "tool": "Аэрогриль",
+     "t": "Сбрызни баклажаны ({Q eggplant}) маслом ({Q oil}) и разложи в один слой. {AIR 200 12}",
+     "ok": "Баклажаны мягкие, с золотистыми пятнами.",
+     "why": "Предварительная обжарка убирает горечь и лишнюю воду.",
+     "par": "Пока готовятся баклажаны, приготовь мясной соус."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Обжарь лук с фаршем ({Q turkeymince}), разбивая комочки. {FRY 8}",
+     "fire": "high",
+     "ok": "Фарш рассыпчатый и зарумянился."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), щепотку корицы и соль. {STEW 10}",
+     "fire": "low",
+     "ok": "Соус густой.",
+     "why": "Корица — классика мусаки: её не слышно отдельно, но она делает вкус глубже."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи в форму половину баклажанов, затем весь мясной соус и оставшиеся баклажаны."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Смешай йогурт ({Q yogurt}) с яйцом ({Q egg}) и щепоткой соли, залей сверху и посыпь сыром ({Q cheese}).",
+     "par": "Разогрей духовку до 190 °C."
+    },
+    {
+     "tool": "Духовка",
+     "t": "{BAKE 190 25}",
+     "ok": "Верх золотистый и схватился, по краям пузырится соус."
+    },
+    {
+     "tool": "Нож",
+     "t": "Дай мусаке постоять 10 мин и нарежь.",
+     "warn": "Горячая мусака расползается — за 10 мин слои схватятся, и куски будут держать форму."
+    }
    ],
-   "swap": "Индейка — бараньим или говяжьим фаршем. Йогуртовая заливка — соусом бешамель."
+   "swap": "Индейку — бараньим или говяжьим фаршем. Йогуртовую заливку — соусом бешамель."
   },
   "en": {
    "prep": [
-    ["eggplant", "slice into 1 cm rounds, salt and leave for 10 minutes, then pat dry"],
-    ["onion", "chop finely"],
-    ["cheese", "grate"],
-    ["", "Use a small dish, about 15×20 cm for 2 servings."]
+    [
+     "eggplant",
+     "slice into 1 cm rounds, salt, leave for 10 min and pat dry"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "",
+     "Use a small baking dish, about 15×20 cm for 2 servings."
+    ]
    ],
    "steps": [
-    {"t": "Drizzle the aubergine ({Q eggplant}) with the oil ({Q oil}) and spread in a single layer. {AIR 200 12}", "ok": "Soft with golden spots.", "why": "Pre-cooking removes bitterness and excess water.", "par": "While the aubergine cooks, make the meat sauce."},
-    {"t": "Fry the onion with the mince ({Q turkeymince}), breaking up the lumps. {FRY 8}", "fire": "high", "ok": "The mince is crumbly and browned."},
-    {"t": "Add the tomatoes ({Q tomatoescan}), a pinch of cinnamon and salt. {STEW 10}", "fire": "low", "ok": "The sauce is thick.", "why": "Cinnamon is classic in moussaka: you don’t taste it on its own, but it deepens the flavour."},
-    {"t": "Layer half the aubergine in the dish, then all the meat sauce and the rest of the aubergine."},
-    {"t": "Mix the yogurt ({Q yogurt}) with the egg ({Q egg}) and a pinch of salt, pour over and sprinkle with the cheese ({Q cheese}).", "par": "Preheat the oven."},
-    {"t": "{BAKE 190 25}", "ok": "The top is golden and set and the sauce bubbles at the edges."},
-    {"t": "Let it stand for 10 minutes so the layers set, then cut."}
+    {
+     "tool": "Air fryer",
+     "t": "Drizzle the eggplant ({Q eggplant}) with the oil ({Q oil}) and spread in a single layer. {AIR 200 12}",
+     "ok": "The eggplant is soft with golden spots.",
+     "why": "Precooking removes bitterness and excess water.",
+     "par": "While the eggplant cooks, make the meat sauce."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Cook the onion with the ground turkey ({Q turkeymince}), breaking up the lumps. {FRY 8}",
+     "fire": "high",
+     "ok": "The meat is crumbly and browned."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), a pinch of cinnamon and salt. {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce is thick.",
+     "why": "Cinnamon is classic in moussaka: you don't taste it on its own, but it deepens the flavor."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Layer half the eggplant in the dish, then all the meat sauce and the remaining eggplant."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Mix the yogurt ({Q yogurt}) with the egg ({Q egg}) and a pinch of salt, pour over the top and sprinkle with the cheese ({Q cheese}).",
+     "par": "Preheat the oven to 190 °C."
+    },
+    {
+     "tool": "Oven",
+     "t": "{BAKE 190 25}",
+     "ok": "The top is golden and set and the sauce bubbles at the edges."
+    },
+    {
+     "tool": "Knife",
+     "t": "Let the moussaka rest for 10 min, then cut.",
+     "warn": "Hot moussaka slumps — in 10 min the layers set and the slices hold their shape."
+    }
    ],
-   "swap": "Turkey — lamb or beef mince. Yogurt topping — béchamel."
+   "swap": "Turkey — ground lamb or beef. Yogurt topping — béchamel."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 1 cm dicke Scheiben schneiden, salzen, 10 Minuten ziehen lassen und trocken tupfen"],
-    ["onion", "fein hacken"],
-    ["cheese", "reiben"],
-    ["", "Eine kleine Form nehmen, etwa 15×20 cm für 2 Portionen."]
+    [
+     "eggplant",
+     "in 1 cm dicke Scheiben schneiden, salzen, 10 Min. ziehen lassen und trocken tupfen"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "",
+     "Eine kleine Form nehmen, etwa 15×20 cm für 2 Portionen."
+    ]
    ],
    "steps": [
-    {"t": "Die Aubergine ({Q eggplant}) mit dem Öl ({Q oil}) beträufeln und in einer Lage verteilen. {AIR 200 12}", "ok": "Weich mit goldenen Flecken.", "why": "Das Vorgaren nimmt Bitterkeit und überschüssiges Wasser.", "par": "Während die Aubergine gart, die Fleischsoße machen."},
-    {"t": "Zwiebel mit dem Hack ({Q turkeymince}) braten und dabei zerteilen. {FRY 8}", "fire": "high", "ok": "Das Hack ist krümelig und gebräunt."},
-    {"t": "Tomaten ({Q tomatoescan}), eine Prise Zimt und Salz dazugeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist dick.", "why": "Zimt gehört klassisch in Moussaka: Man schmeckt ihn nicht einzeln, aber er vertieft den Geschmack."},
-    {"t": "Die Hälfte der Auberginen in die Form schichten, dann die ganze Fleischsoße und die restlichen Auberginen."},
-    {"t": "Joghurt ({Q yogurt}) mit Ei ({Q egg}) und einer Prise Salz verrühren, darübergießen und mit Käse ({Q cheese}) bestreuen.", "par": "Den Ofen vorheizen."},
-    {"t": "{BAKE 190 25}", "ok": "Oben goldbraun und gestockt, am Rand blubbert die Soße."},
-    {"t": "10 Minuten ruhen lassen, damit die Schichten fest werden, dann schneiden."}
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Auberginen ({Q eggplant}) mit dem Öl ({Q oil}) beträufeln und in einer Lage verteilen. {AIR 200 12}",
+     "ok": "Die Auberginen sind weich mit goldenen Flecken.",
+     "why": "Das Vorgaren nimmt Bitterkeit und überschüssiges Wasser.",
+     "par": "Während die Auberginen garen, die Fleischsoße zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Zwiebel mit dem Putenhack ({Q turkeymince}) braten und die Klümpchen dabei zerteilen. {FRY 8}",
+     "fire": "high",
+     "ok": "Das Hack ist krümelig und gebräunt."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), eine Prise Zimt und Salz zugeben. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist dick.",
+     "why": "Zimt ist klassisch in Moussaka: Man schmeckt ihn nicht heraus, aber er gibt Tiefe."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Hälfte der Auberginen in die Form schichten, dann die ganze Fleischsoße und die restlichen Auberginen."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Den Joghurt ({Q yogurt}) mit Ei ({Q egg}) und einer Prise Salz verrühren, darübergießen und mit Käse ({Q cheese}) bestreuen.",
+     "par": "Den Ofen auf 190 °C vorheizen."
+    },
+    {
+     "tool": "Backofen",
+     "t": "{BAKE 190 25}",
+     "ok": "Die Oberfläche ist goldbraun und gestockt, am Rand blubbert die Soße."
+    },
+    {
+     "tool": "Messer",
+     "t": "Die Moussaka 10 Min. ruhen lassen und anschneiden.",
+     "warn": "Heiß zerläuft die Moussaka — in 10 Min. ziehen die Schichten an und die Stücke halten."
+    }
    ],
    "swap": "Pute — Lamm- oder Rinderhack. Joghurtguss — Béchamel."
   }
@@ -214,52 +658,175 @@
  "shepherds-pie": {
   "ru": {
    "prep": [
-    ["potato", "очисти, нарежь на 4 части"],
-    ["carrot", "нарежь мелкими кубиками"],
-    ["onion", "нарежь мелко"],
-    ["cheese", "натри"]
+    [
+     "potato",
+     "очисти и разрежь на 4 части"
+    ],
+    [
+     "carrot",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Залей картофель ({Q potato}) горячей водой, посоли. {BOIL 20}", "sub": ["Слей и разомни с горячим молоком ({Q milk}) в густое пюре."], "ok": "Пюре густое и держит форму.", "par": "Пока варится картофель — сделай начинку."},
-    {"t": "Обжарь лук, морковь ({Q carrot}) и фарш ({Q turkeymince}), разбивая комочки. {FRY 8}", "fire": "high", "ok": "Фарш подрумянился, морковь мягкая."},
-    {"t": "Добавь горошек ({Q peas}), томатную пасту ({Q tomatopaste}) и воду ({ML 50}), посоли и поперчи. {STEW 5}", "fire": "low", "ok": "Начинка сочная, но без лишней жидкости."},
-    {"t": "Выложи начинку в форму, сверху ровно распредели пюре, проведи по нему вилкой бороздки и посыпь сыром ({Q cheese}).", "why": "Бороздки подрумянятся и дадут хрустящую корочку.", "par": "Включи духовку."},
-    {"t": "{BAKE 200 20}", "ok": "Верх золотистый, по краям пузырится начинка."},
-    {"t": "Дай постоять 5 минут и раскладывай."}
+    {
+     "tool": "Кастрюля, толкушка",
+     "t": "Залей картофель ({Q potato}) горячей водой и посоли. {BOIL 20}",
+     "sub": [
+      "Слей воду и разомни картофель с горячим молоком ({Q milk}) в густое пюре."
+     ],
+     "ok": "Пюре густое и держит форму.",
+     "par": "Пока варится картофель, приготовь начинку."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Обжарь лук, морковь ({Q carrot}) и фарш ({Q turkeymince}), разбивая комочки. {FRY 8}",
+     "fire": "high",
+     "ok": "Фарш зарумянился, морковь мягкая."
+    },
+    {
+     "t": "Добавь горошек ({Q peas}), томатную пасту ({Q tomatopaste}) и воду ({ML 50}), посоли и поперчи. {STEW 5}",
+     "fire": "low",
+     "ok": "Начинка сочная, но без лишней жидкости.",
+     "warn": "Если начинка жидкая — подержи её на огне без крышки, иначе пюре в неё провалится."
+    },
+    {
+     "tool": "Форма для запекания, вилка",
+     "t": "Выложи начинку в форму, сверху ровно распредели пюре, проведи по нему вилкой бороздки и посыпь сыром ({Q cheese}).",
+     "why": "Бороздки зарумяниваются и дают хрустящую корочку.",
+     "par": "Разогрей духовку до 200 °C."
+    },
+    {
+     "tool": "Духовка",
+     "t": "{BAKE 200 20}",
+     "ok": "Верх золотистый, по краям пузырится начинка."
+    },
+    {
+     "t": "Дай постоять 5 мин и разложи по тарелкам."
+    }
    ],
-   "swap": "Индейка — бараньим или говяжьим фаршем. Картофельное пюре — пюре из цветной капусты."
+   "swap": "Индейку — бараньим или говяжьим фаршем. Картофельное пюре — пюре из цветной капусты."
   },
   "en": {
    "prep": [
-    ["potato", "peel and quarter"],
-    ["carrot", "dice finely"],
-    ["onion", "chop finely"],
-    ["cheese", "grate"]
+    [
+     "potato",
+     "peel and quarter"
+    ],
+    [
+     "carrot",
+     "dice finely"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the potatoes ({Q potato}) with hot water and salt. {BOIL 20}", "sub": ["Drain and mash with the hot milk ({Q milk}) into a thick mash."], "ok": "The mash is thick and holds its shape.", "par": "While the potatoes cook, make the filling."},
-    {"t": "Fry the onion, carrot ({Q carrot}) and mince ({Q turkeymince}), breaking up the lumps. {FRY 8}", "fire": "high", "ok": "The mince is browned and the carrot soft."},
-    {"t": "Add the peas ({Q peas}), tomato paste ({Q tomatopaste}) and water ({ML 50}) and season. {STEW 5}", "fire": "low", "ok": "The filling is juicy but not runny."},
-    {"t": "Spread the filling in a dish, top evenly with the mash, rough it up with a fork and sprinkle with the cheese ({Q cheese}).", "why": "The fork ridges brown into a crisp crust.", "par": "Preheat the oven."},
-    {"t": "{BAKE 200 20}", "ok": "The top is golden and the filling bubbles at the edges."},
-    {"t": "Let it stand for 5 minutes, then serve."}
+    {
+     "tool": "Saucepan, potato masher",
+     "t": "Cover the potatoes ({Q potato}) with hot water and add salt. {BOIL 20}",
+     "sub": [
+      "Drain and mash with the hot milk ({Q milk}) into a thick purée."
+     ],
+     "ok": "The mash is thick and holds its shape.",
+     "par": "While the potatoes boil, make the filling."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Cook the onion, carrot ({Q carrot}) and ground turkey ({Q turkeymince}), breaking up the lumps. {FRY 8}",
+     "fire": "high",
+     "ok": "The meat is browned and the carrot soft."
+    },
+    {
+     "t": "Add the peas ({Q peas}), tomato paste ({Q tomatopaste}) and water ({ML 50}) and season with salt and pepper. {STEW 5}",
+     "fire": "low",
+     "ok": "The filling is juicy but not watery.",
+     "warn": "If the filling is runny, cook it uncovered a little longer, or the mash will sink into it."
+    },
+    {
+     "tool": "Baking dish, fork",
+     "t": "Spread the filling in the dish, cover evenly with the mash, rake the top with a fork and sprinkle with the cheese ({Q cheese}).",
+     "why": "The ridges brown and give a crisp crust.",
+     "par": "Preheat the oven to 200 °C."
+    },
+    {
+     "tool": "Oven",
+     "t": "{BAKE 200 20}",
+     "ok": "The top is golden and the filling bubbles at the edges."
+    },
+    {
+     "t": "Let stand 5 min, then serve."
+    }
    ],
-   "swap": "Turkey — lamb or beef mince. Potato mash — cauliflower mash."
+   "swap": "Turkey — ground lamb or beef. Mashed potatoes — cauliflower purée."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und vierteln"],
-    ["carrot", "fein würfeln"],
-    ["onion", "fein hacken"],
-    ["cheese", "reiben"]
+    [
+     "potato",
+     "schälen und vierteln"
+    ],
+    [
+     "carrot",
+     "fein würfeln"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}", "sub": ["Abgießen und mit heißer Milch ({Q milk}) zu einem dicken Püree stampfen."], "ok": "Das Püree ist dick und hält die Form.", "par": "Während die Kartoffeln kochen, die Füllung machen."},
-    {"t": "Zwiebel, Karotte ({Q carrot}) und Hack ({Q turkeymince}) braten und dabei zerteilen. {FRY 8}", "fire": "high", "ok": "Das Hack ist gebräunt, die Karotte weich."},
-    {"t": "Erbsen ({Q peas}), Tomatenmark ({Q tomatopaste}) und Wasser ({ML 50}) dazugeben, salzen und pfeffern. {STEW 5}", "fire": "low", "ok": "Die Füllung ist saftig, aber nicht flüssig."},
-    {"t": "Die Füllung in eine Form geben, das Püree gleichmäßig darauf verteilen, mit einer Gabel Rillen ziehen und mit Käse ({Q cheese}) bestreuen.", "why": "Die Rillen bräunen zu einer knusprigen Kruste.", "par": "Den Ofen vorheizen."},
-    {"t": "{BAKE 200 20}", "ok": "Oben goldbraun, am Rand blubbert die Füllung."},
-    {"t": "5 Minuten ruhen lassen und servieren."}
+    {
+     "tool": "Topf, Kartoffelstampfer",
+     "t": "Die Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}",
+     "sub": [
+      "Abgießen und mit der heißen Milch ({Q milk}) zu einem dicken Püree stampfen."
+     ],
+     "ok": "Das Püree ist dick und hält die Form.",
+     "par": "Während die Kartoffeln kochen, die Füllung zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Zwiebel, Karotte ({Q carrot}) und Putenhack ({Q turkeymince}) braten und die Klümpchen zerteilen. {FRY 8}",
+     "fire": "high",
+     "ok": "Das Hack ist gebräunt, die Karotte weich."
+    },
+    {
+     "t": "Erbsen ({Q peas}), Tomatenmark ({Q tomatopaste}) und Wasser ({ML 50}) zugeben, salzen und pfeffern. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Füllung ist saftig, aber nicht wässrig.",
+     "warn": "Ist die Füllung zu flüssig, ohne Deckel etwas einkochen lassen, sonst sinkt das Püree ein."
+    },
+    {
+     "tool": "Auflaufform, Gabel",
+     "t": "Die Füllung in die Form geben, das Püree gleichmäßig darauf verteilen, mit der Gabel Rillen ziehen und mit Käse ({Q cheese}) bestreuen.",
+     "why": "Die Rillen bräunen und ergeben eine knusprige Kruste.",
+     "par": "Den Ofen auf 200 °C vorheizen."
+    },
+    {
+     "tool": "Backofen",
+     "t": "{BAKE 200 20}",
+     "ok": "Die Oberfläche ist goldbraun, am Rand blubbert die Füllung."
+    },
+    {
+     "t": "5 Min. ruhen lassen und servieren."
+    }
    ],
    "swap": "Pute — Lamm- oder Rinderhack. Kartoffelpüree — Blumenkohlpüree."
   }
