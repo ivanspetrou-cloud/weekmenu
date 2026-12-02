@@ -2,320 +2,968 @@
  "wb-moqueca": {
   "ru": {
    "prep": [
-    ["whitefish", "нарежь кусками 5 см"],
-    ["onion", "нарежь кольцами"],
-    ["bellpepper", "нарежь кольцами"],
-    ["tomato", "нарежь кружками"],
-    ["garlic", "мелко поруби"],
-    ["cilantro", "порежь"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "whitefish",
+     "нарежь кусками 5 см"
+    ],
+    [
+     "onion",
+     "нарежь кольцами"
+    ],
+    [
+     "bellpepper",
+     "нарежь кольцами"
+    ],
+    [
+     "tomato",
+     "нарежь кружками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Сбрызни рыбу ({Q whitefish}) лимонным соком ({Q lemon}), посоли и оставь на 10 минут.", "why": "Лимон слегка уплотняет рыбу, и она не разваливается при тушении."},
-    {"t": "Выложи в сотейник слоями: половину лука ({Q onion}), перца ({Q bellpepper}) и помидоров ({Q tomato}), затем рыбу, чеснок, паприку, половину кинзы, сверху оставшиеся овощи."},
-    {"t": "Влей кокосовое молоко ({Q coconutmilk}) и масло ({Q oil}), накрой крышкой. {STEW 20}", "fire": "low", "sub": ["Не мешай — только встряхни сотейник пару раз."], "ok": "Рыба белая, овощи мягкие, соус оранжевый."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Посыпь оставшейся кинзой ({Q cilantro}) и подавай с рисом."}
+    {
+     "tool": "Миска",
+     "t": "Сбрызни рыбу ({Q whitefish}) лимонным соком ({Q lemon}), посоли и оставь на 10 мин.",
+     "why": "Лимон слегка уплотняет рыбу, и она не разваливается при тушении."
+    },
+    {
+     "tool": "Сотейник с крышкой",
+     "t": "Выложи слоями половину лука ({Q onion}), перца ({Q bellpepper}) и помидоров ({Q tomato}), затем рыбу, чеснок, паприку и половину кинзы, сверху — оставшиеся овощи."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}) и масло ({Q oil}), накрой крышкой и томи. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Не мешай — только пару раз встряхни сотейник."
+     ],
+     "ok": "Рыба белая, овощи мягкие, соус оранжевый.",
+     "par": "Пока томится рыба, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Посыпь оставшейся кинзой ({Q cilantro}) и подавай с рисом."
+    }
    ],
-   "swap": "Добавь креветки за 5 минут до конца. Масло — пальмовым, как в Баие."
+   "swap": "За 5 мин до конца можно добавить креветки. Масло — пальмовым, как в Баии."
   },
   "en": {
    "prep": [
-    ["whitefish", "cut into 5 cm pieces"],
-    ["onion", "slice into rings"],
-    ["bellpepper", "slice into rings"],
-    ["tomato", "slice"],
-    ["garlic", "chop finely"],
-    ["cilantro", "chop"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "whitefish",
+     "cut into 5 cm pieces"
+    ],
+    [
+     "onion",
+     "slice into rings"
+    ],
+    [
+     "bellpepper",
+     "slice into rings"
+    ],
+    [
+     "tomato",
+     "slice into rounds"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Sprinkle the fish ({Q whitefish}) with the lemon juice ({Q lemon}), salt and leave for 10 minutes.", "why": "Lemon firms the fish slightly so it doesn’t fall apart in the stew."},
-    {"t": "Layer in a pan: half the onion ({Q onion}), pepper ({Q bellpepper}) and tomatoes ({Q tomato}), then the fish, garlic, paprika and half the cilantro, then the rest of the vegetables."},
-    {"t": "Pour in the coconut milk ({Q coconutmilk}) and oil ({Q oil}) and cover. {STEW 20}", "fire": "low", "sub": ["Don’t stir — just shake the pan a couple of times."], "ok": "The fish is white, the vegetables soft and the sauce orange."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Sprinkle with the remaining cilantro ({Q cilantro}) and serve with the rice."}
+    {
+     "tool": "Bowl",
+     "t": "Sprinkle the fish ({Q whitefish}) with the lemon juice ({Q lemon}), salt it and leave for 10 min.",
+     "why": "The lemon firms the fish slightly so it doesn't fall apart while it cooks."
+    },
+    {
+     "tool": "Sauté pan with a lid",
+     "t": "Layer half the onion ({Q onion}), bell pepper ({Q bellpepper}) and tomatoes ({Q tomato}), then the fish, garlic, paprika and half the cilantro, then the rest of the vegetables on top."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}) and oil ({Q oil}), cover and simmer. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Don't stir — just shake the pan a couple of times."
+     ],
+     "ok": "The fish is white, the vegetables soft and the sauce orange.",
+     "par": "While it simmers, cook the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Sprinkle with the remaining cilantro ({Q cilantro}) and serve with the rice."
+    }
    ],
-   "swap": "Add shrimp 5 minutes before the end. Oil — palm oil, as in Bahia."
+   "swap": "Add shrimp 5 min before the end. Oil — red palm oil, as in Bahia."
   },
   "de": {
    "prep": [
-    ["whitefish", "in 5 cm große Stücke schneiden"],
-    ["onion", "in Ringe schneiden"],
-    ["bellpepper", "in Ringe schneiden"],
-    ["tomato", "in Scheiben schneiden"],
-    ["garlic", "fein hacken"],
-    ["cilantro", "hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "whitefish",
+     "in 5 cm große Stücke schneiden"
+    ],
+    [
+     "onion",
+     "in Ringe schneiden"
+    ],
+    [
+     "bellpepper",
+     "in Ringe schneiden"
+    ],
+    [
+     "tomato",
+     "in Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Fisch ({Q whitefish}) mit Zitronensaft ({Q lemon}) beträufeln, salzen und 10 Minuten ziehen lassen.", "why": "Die Zitrone festigt den Fisch etwas, damit er beim Schmoren nicht zerfällt."},
-    {"t": "In einen Topf schichten: die Hälfte von Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Tomaten ({Q tomato}), dann Fisch, Knoblauch, Paprikapulver und die Hälfte des Korianders, oben das restliche Gemüse."},
-    {"t": "Kokosmilch ({Q coconutmilk}) und Öl ({Q oil}) angießen und zudecken. {STEW 20}", "fire": "low", "sub": ["Nicht rühren — nur ein paarmal den Topf schütteln."], "ok": "Der Fisch ist weiß, das Gemüse weich, die Soße orange."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Mit dem restlichen Koriander ({Q cilantro}) bestreuen und mit Reis servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Den Fisch ({Q whitefish}) mit Zitronensaft ({Q lemon}) beträufeln, salzen und 10 Min. ziehen lassen.",
+     "why": "Die Zitrone festigt den Fisch etwas, sodass er beim Schmoren nicht zerfällt."
+    },
+    {
+     "tool": "Schmorpfanne mit Deckel",
+     "t": "Die Hälfte von Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Tomaten ({Q tomato}) einschichten, darauf Fisch, Knoblauch, Paprikapulver und die Hälfte des Korianders, obenauf das restliche Gemüse."
+    },
+    {
+     "t": "Kokosmilch ({Q coconutmilk}) und Öl ({Q oil}) angießen, zudecken und köcheln lassen. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Nicht rühren — die Pfanne nur ein paar Mal schwenken."
+     ],
+     "ok": "Der Fisch ist weiß, das Gemüse weich, die Soße orange.",
+     "par": "Während es köchelt, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Mit dem restlichen Koriander ({Q cilantro}) bestreuen und mit Reis servieren."
+    }
    ],
-   "swap": "5 Minuten vor Ende Garnelen dazugeben. Öl — Palmöl, wie in Bahia."
+   "swap": "5 Min. vor Ende Garnelen zugeben. Öl — Palmöl wie in Bahia."
   }
  },
  "wb-cioppino": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["celery", "нарежь мелко"],
-    ["garlic", "нарежь тонко"],
-    ["whitefish", "нарежь кусками 4 см"],
-    ["shrimp", "очисти"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "celery",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "whitefish",
+     "нарежь кусками 4 см"
+    ],
+    [
+     "shrimp",
+     "очисти"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), сельдерей ({Q celery}) и чеснок на масле ({Q oil}) в кастрюле. {FRY 6}", "fire": "mid", "ok": "Овощи мягкие."},
-    {"t": "Добавь томатную пасту ({Q tomatopaste}) и хлопья чили, через минуту — томаты ({Q tomatoescan}), лавровый лист и воду ({ML 300}). {BOIL 15}", "fire": "low", "ok": "Бульон насыщенный и красный.", "why": "Сначала делаем вкусный томатный бульон, а морепродукты кладём в самом конце."},
-    {"t": "Положи рыбу ({Q whitefish}). {BOIL 5}", "fire": "low", "sub": ["Не мешай, чтобы рыба не развалилась."]},
-    {"t": "Добавь креветки ({Q shrimp}) и вари ещё 3 минуты.", "fire": "low", "ok": "Креветки розовые и упругие."},
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread})."]},
-    {"t": "Посоли, поперчи, убери лавровый лист, посыпь петрушкой ({Q parsley}) и подавай с хлебом."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), сельдерей ({Q celery}) и чеснок. {FRY 6}",
+     "fire": "mid",
+     "ok": "Овощи мягкие."
+    },
+    {
+     "t": "Добавь томатную пасту ({Q tomatopaste}) и хлопья чили, через минуту — томаты ({Q tomatoescan}), лавровый лист и воду ({ML 300}). {BOIL 15}",
+     "fire": "low",
+     "ok": "Бульон насыщенный и красный.",
+     "why": "Сначала варят вкусный томатный бульон, а морепродукты кладут в самом конце."
+    },
+    {
+     "t": "Положи рыбу ({Q whitefish}). {BOIL 5}",
+     "fire": "low",
+     "sub": [
+      "Не мешай, чтобы рыба не развалилась."
+     ]
+    },
+    {
+     "t": "Добавь креветки ({Q shrimp}) и вари ещё 3 мин.",
+     "fire": "low",
+     "ok": "Креветки розовые и упругие."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Посоли, поперчи, убери лавровый лист, посыпь петрушкой ({Q parsley}) и подавай с хлебом."
+    }
    ],
-   "swap": "Добавь мидии. Хлеб натри чесноком."
+   "swap": "Можно добавить мидии. Хлеб натри чесноком."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["celery", "chop finely"],
-    ["garlic", "slice thinly"],
-    ["whitefish", "cut into 4 cm pieces"],
-    ["shrimp", "peel"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "celery",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "whitefish",
+     "cut into 4 cm pieces"
+    ],
+    [
+     "shrimp",
+     "peel"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), celery ({Q celery}) and garlic in the oil ({Q oil}) in a pot. {FRY 6}", "fire": "mid", "ok": "The vegetables are soft."},
-    {"t": "Add the tomato paste ({Q tomatopaste}) and chilli flakes; after a minute add the tomatoes ({Q tomatoescan}), bay leaf and water ({ML 300}). {BOIL 15}", "fire": "low", "ok": "The broth is rich and red.", "why": "Build a tasty tomato broth first; the seafood goes in right at the end."},
-    {"t": "Add the fish ({Q whitefish}). {BOIL 5}", "fire": "low", "sub": ["Don’t stir, so the fish stays whole."]},
-    {"t": "Add the shrimp ({Q shrimp}) and simmer 3 minutes more.", "fire": "low", "ok": "The shrimp are pink and firm."},
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread})."]},
-    {"t": "Season, remove the bay leaf, sprinkle with parsley ({Q parsley}) and serve with the bread."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), celery ({Q celery}) and garlic. {FRY 6}",
+     "fire": "mid",
+     "ok": "The vegetables are soft."
+    },
+    {
+     "t": "Add the tomato paste ({Q tomatopaste}) and chili flakes, then after a minute the tomatoes ({Q tomatoescan}), bay leaf and water ({ML 300}). {BOIL 15}",
+     "fire": "low",
+     "ok": "The broth is rich and red.",
+     "why": "First you build a flavorful tomato broth; the seafood goes in at the very end."
+    },
+    {
+     "t": "Add the fish ({Q whitefish}). {BOIL 5}",
+     "fire": "low",
+     "sub": [
+      "Don't stir, so the fish stays whole."
+     ]
+    },
+    {
+     "t": "Add the shrimp ({Q shrimp}) and simmer 3 min more.",
+     "fire": "low",
+     "ok": "The shrimp are pink and firm."
+    },
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Season with salt and pepper, remove the bay leaf, sprinkle with parsley ({Q parsley}) and serve with the bread."
+    }
    ],
    "swap": "Add mussels. Rub the toast with garlic."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["celery", "fein hacken"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["whitefish", "in 4 cm große Stücke schneiden"],
-    ["shrimp", "schälen"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "whitefish",
+     "in 4 cm große Stücke schneiden"
+    ],
+    [
+     "shrimp",
+     "schälen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Sellerie ({Q celery}) und Knoblauch im Öl ({Q oil}) in einem Topf braten. {FRY 6}", "fire": "mid", "ok": "Das Gemüse ist weich."},
-    {"t": "Tomatenmark ({Q tomatopaste}) und Chiliflocken dazugeben, nach einer Minute Tomaten ({Q tomatoescan}), Lorbeer und Wasser ({ML 300}). {BOIL 15}", "fire": "low", "ok": "Die Brühe ist kräftig und rot.", "why": "Erst eine aromatische Tomatenbrühe, die Meeresfrüchte kommen ganz zum Schluss."},
-    {"t": "Den Fisch ({Q whitefish}) hineinlegen. {BOIL 5}", "fire": "low", "sub": ["Nicht rühren, damit der Fisch ganz bleibt."]},
-    {"t": "Garnelen ({Q shrimp}) dazugeben und weitere 3 Minuten köcheln.", "fire": "low", "ok": "Die Garnelen sind rosa und fest."},
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten."]},
-    {"t": "Würzen, Lorbeer entfernen, mit Petersilie ({Q parsley}) bestreuen und mit Brot servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Sellerie ({Q celery}) und Knoblauch anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich."
+    },
+    {
+     "t": "Tomatenmark ({Q tomatopaste}) und Chiliflocken zugeben, nach einer Minute Tomaten ({Q tomatoescan}), Lorbeerblatt und Wasser ({ML 300}). {BOIL 15}",
+     "fire": "low",
+     "ok": "Die Brühe ist kräftig und rot.",
+     "why": "Zuerst entsteht eine aromatische Tomatenbrühe, die Meeresfrüchte kommen erst ganz zum Schluss hinein."
+    },
+    {
+     "t": "Den Fisch ({Q whitefish}) hineingeben. {BOIL 5}",
+     "fire": "low",
+     "sub": [
+      "Nicht rühren, damit der Fisch ganz bleibt."
+     ]
+    },
+    {
+     "t": "Die Garnelen ({Q shrimp}) zugeben und weitere 3 Min. sieden lassen.",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa und fest."
+    },
+    {
+     "t": "Das Brot ({Q bread}) rösten. {TOAST}"
+    },
+    {
+     "t": "Salzen, pfeffern, das Lorbeerblatt entfernen, mit Petersilie ({Q parsley}) bestreuen und mit dem Brot servieren."
+    }
    ],
-   "swap": "Miesmuscheln dazu. Das Brot mit Knoblauch einreiben."
+   "swap": "Miesmuscheln dazugeben. Das Brot mit Knoblauch einreiben."
   }
  },
  "wb-fish-pie": {
   "ru": {
    "prep": [
-    ["potato", "очисти и нарежь крупно"],
-    ["cheese", "натри"],
-    ["shrimp", "очисти"],
-    ["", "Разогрей духовку и смажь форму."]
+    [
+     "potato",
+     "очисти и крупно нарежь"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "shrimp",
+     "очисти"
+    ],
+    [
+     "",
+     "Включи духовку и смажь маслом форму для запекания."
+    ]
    ],
    "steps": [
-    {"t": "Отвари картофель ({Q potato}) и разомни с третью молока ({Q milk 1/3}) и солью. {BOIL 20}", "fire": "mid", "ok": "Пюре густое, держит форму."},
-    {"t": "Прогрей остальное молоко с лавровым листом и мускатом, положи белую рыбу ({Q whitefish}) и лосось ({Q salmon}). {BOIL 5}", "fire": "low", "why": "Рыба ароматизирует молоко — оно и станет соусом."},
-    {"t": "Вынь рыбу и лавровый лист. Разотри масло ({Q butter}) с мукой ({Q flour}) и вмешай в молоко. {BOIL 3}", "fire": "low", "sub": ["Мешай венчиком."], "ok": "Соус густой и гладкий."},
-    {"t": "Разложи в форме рыбу крупными кусками, креветки ({Q shrimp}) и горошек ({Q peas}), залей соусом, сверху пюре, разровняй вилкой и посыпь сыром ({Q cheese}).", "why": "Бороздки от вилки красиво подрумянятся."},
-    {"t": "{BAKE 200 25}", "ok": "Верх золотистый, по краям пузырится соус."}
+    {
+     "tool": "Кастрюля, толкушка",
+     "t": "Отвари картофель ({Q potato}) и разомни с третью молока ({Q milk 0.33}) и солью. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Пюре густое и держит форму."
+    },
+    {
+     "tool": "Сотейник, шумовка",
+     "t": "Прогрей оставшееся молоко ({Q milk 0.67}) с лавровым листом и мускатным орехом, положи белую рыбу ({Q whitefish}) и лосось ({Q salmon}). {BOIL 5}",
+     "fire": "low",
+     "why": "Рыба ароматизирует молоко, а оно потом станет соусом."
+    },
+    {
+     "tool": "Венчик",
+     "t": "Вынь рыбу и лавровый лист. Разотри сливочное масло ({Q butter}) с мукой ({Q flour}) и вмешай в молоко венчиком. {BOIL 3}",
+     "fire": "low",
+     "ok": "Соус густой и гладкий."
+    },
+    {
+     "tool": "Форма для запекания, вилка",
+     "t": "Разложи в форме рыбу крупными кусками, креветки ({Q shrimp}) и горошек ({Q peas}), залей соусом, сверху выложи пюре, разровняй вилкой и посыпь сыром ({Q cheese}).",
+     "why": "Бороздки от вилки красиво зарумянятся."
+    },
+    {
+     "t": "Запекай. {BAKE 200 25}",
+     "ok": "Верх золотистый, по краям пузырится соус."
+    }
    ],
-   "swap": "Креветки можно не класть. Добавь варёное яйцо."
+   "swap": "Креветки можно не класть. Можно добавить варёное яйцо."
   },
   "en": {
    "prep": [
-    ["potato", "peel and chop roughly"],
-    ["cheese", "grate"],
-    ["shrimp", "peel"],
-    ["", "Preheat the oven and grease a dish."]
+    [
+     "potato",
+     "peel and cut into large chunks"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "shrimp",
+     "peel"
+    ],
+    [
+     "",
+     "Preheat the oven and grease a baking dish."
+    ]
    ],
    "steps": [
-    {"t": "Boil the potatoes ({Q potato}) and mash with a third of the milk ({Q milk 1/3}) and salt. {BOIL 20}", "fire": "mid", "ok": "The mash is thick and holds its shape."},
-    {"t": "Warm the rest of the milk with the bay leaf and nutmeg and add the white fish ({Q whitefish}) and salmon ({Q salmon}). {BOIL 5}", "fire": "low", "why": "The fish flavours the milk, which becomes the sauce."},
-    {"t": "Lift out the fish and bay leaf. Mash the butter ({Q butter}) with the flour ({Q flour}) and whisk into the milk. {BOIL 3}", "fire": "low", "sub": ["Whisk."], "ok": "The sauce is thick and smooth."},
-    {"t": "Arrange the fish in large flakes, the shrimp ({Q shrimp}) and peas ({Q peas}) in the dish, pour over the sauce, top with the mash, rough it up with a fork and sprinkle with the cheese ({Q cheese}).", "why": "Fork ridges brown beautifully."},
-    {"t": "{BAKE 200 25}", "ok": "The top is golden and the sauce bubbles at the edges."}
+    {
+     "tool": "Saucepan, potato masher",
+     "t": "Boil the potatoes ({Q potato}) and mash with a third of the milk ({Q milk 0.33}) and salt. {BOIL 20}",
+     "fire": "mid",
+     "ok": "The mash is thick and holds its shape."
+    },
+    {
+     "tool": "Sauté pan, slotted spoon",
+     "t": "Warm the rest of the milk ({Q milk 0.67}) with the bay leaf and nutmeg and add the white fish ({Q whitefish}) and salmon ({Q salmon}). {BOIL 5}",
+     "fire": "low",
+     "why": "The fish flavors the milk, which then becomes the sauce."
+    },
+    {
+     "tool": "Whisk",
+     "t": "Lift out the fish and bay leaf. Mash the butter ({Q butter}) with the flour ({Q flour}) and whisk it into the milk. {BOIL 3}",
+     "fire": "low",
+     "ok": "The sauce is thick and smooth."
+    },
+    {
+     "tool": "Baking dish, fork",
+     "t": "Arrange the fish in large flakes, the shrimp ({Q shrimp}) and peas ({Q peas}) in the dish, pour over the sauce, spread the mash on top, rough it up with a fork and sprinkle with the cheese ({Q cheese}).",
+     "why": "The fork ridges brown beautifully."
+    },
+    {
+     "t": "Bake. {BAKE 200 25}",
+     "ok": "The top is golden and the sauce bubbles at the edges."
+    }
    ],
-   "swap": "You can leave out the shrimp. Add boiled egg."
+   "swap": "You can leave out the shrimp. Add a hard-boiled egg."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und grob schneiden"],
-    ["cheese", "reiben"],
-    ["shrimp", "schälen"],
-    ["", "Den Ofen vorheizen und eine Form einfetten."]
+    [
+     "potato",
+     "schälen und grob schneiden"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "shrimp",
+     "schälen"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und eine Auflaufform einfetten."
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) kochen und mit einem Drittel der Milch ({Q milk 1/3}) und Salz stampfen. {BOIL 20}", "fire": "mid", "ok": "Das Püree ist dick und hält die Form."},
-    {"t": "Die restliche Milch mit Lorbeer und Muskat erwärmen und weißen Fisch ({Q whitefish}) und Lachs ({Q salmon}) hineinlegen. {BOIL 5}", "fire": "low", "why": "Der Fisch aromatisiert die Milch, die zur Soße wird."},
-    {"t": "Fisch und Lorbeer herausnehmen. Butter ({Q butter}) mit Mehl ({Q flour}) verkneten und in die Milch einrühren. {BOIL 3}", "fire": "low", "sub": ["Mit dem Schneebesen rühren."], "ok": "Die Soße ist dick und glatt."},
-    {"t": "Fisch in großen Stücken, Garnelen ({Q shrimp}) und Erbsen ({Q peas}) in die Form geben, mit Soße übergießen, Püree darauf verteilen, mit der Gabel Rillen ziehen und mit Käse ({Q cheese}) bestreuen.", "why": "Die Gabelrillen bräunen schön."},
-    {"t": "{BAKE 200 25}", "ok": "Die Oberfläche ist goldbraun, am Rand blubbert die Soße."}
+    {
+     "tool": "Topf, Kartoffelstampfer",
+     "t": "Die Kartoffeln ({Q potato}) kochen und mit einem Drittel der Milch ({Q milk 0.33}) und Salz stampfen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Das Püree ist dick und hält die Form."
+    },
+    {
+     "tool": "Schmorpfanne, Schaumlöffel",
+     "t": "Die restliche Milch ({Q milk 0.67}) mit Lorbeerblatt und Muskat erwärmen, den weißen Fisch ({Q whitefish}) und den Lachs ({Q salmon}) hineinlegen. {BOIL 5}",
+     "fire": "low",
+     "why": "Der Fisch aromatisiert die Milch, aus der dann die Soße wird."
+    },
+    {
+     "tool": "Schneebesen",
+     "t": "Fisch und Lorbeerblatt herausnehmen. Butter ({Q butter}) mit Mehl ({Q flour}) verkneten und mit dem Schneebesen in die Milch rühren. {BOIL 3}",
+     "fire": "low",
+     "ok": "Die Soße ist dick und glatt."
+    },
+    {
+     "tool": "Auflaufform, Gabel",
+     "t": "Fisch in großen Stücken, Garnelen ({Q shrimp}) und Erbsen ({Q peas}) in der Form verteilen, mit Soße übergießen, das Püree darüberstreichen, mit einer Gabel Rillen ziehen und mit Käse ({Q cheese}) bestreuen.",
+     "why": "Die Gabelrillen bräunen besonders schön."
+    },
+    {
+     "t": "Backen. {BAKE 200 25}",
+     "ok": "Die Oberfläche ist goldbraun, am Rand blubbert die Soße."
+    }
    ],
-   "swap": "Die Garnelen kann man weglassen. Gekochtes Ei dazu."
+   "swap": "Die Garnelen kann man weglassen. Ein hartgekochtes Ei dazugeben."
   }
  },
  "wb-bachelor-stew": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["whitebeans", "слей"],
-    ["tuna", "слей"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "whitebeans",
+     "слей жидкость"
+    ],
+    [
+     "tuna",
+     "слей жидкость"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 4}", "fire": "mid", "ok": "Лук мягкий."},
-    {"t": "Добавь карри, через 30 секунд — томаты ({Q tomatoescan}) и фасоль ({Q whitebeans}). {STEW 10}", "fire": "low", "ok": "Соус загустел."},
-    {"t": "Вмешай тунец ({Q tuna}) крупными кусками и прогрей 2 минуты, не размешивая сильно.", "why": "Крупные куски тунца приятнее, чем каша из рыбы."},
-    {"t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."},
-    {"t": "Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий."
+    },
+    {
+     "t": "Добавь карри, через 30 секунд — томаты ({Q tomatoescan}) и фасоль ({Q whitebeans}). {STEW 10}",
+     "fire": "low",
+     "ok": "Соус загустел."
+    },
+    {
+     "t": "Вмешай тунец ({Q tuna}) крупными кусками и прогрей 2 мин, аккуратно помешивая.",
+     "why": "Крупные куски тунца приятнее, чем рыбная каша."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."
+    },
+    {
+     "t": "Подавай с хлебом ({Q bread})."
+    }
    ],
    "swap": "Тунец — сардинами. Фасоль — нутом."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["whitebeans", "drain"],
-    ["tuna", "drain"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "whitebeans",
+     "drain"
+    ],
+    [
+     "tuna",
+     "drain"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 4}", "fire": "mid", "ok": "The onion is soft."},
-    {"t": "Add the curry powder; after 30 seconds add the tomatoes ({Q tomatoescan}) and beans ({Q whitebeans}). {STEW 10}", "fire": "low", "ok": "The sauce has thickened."},
-    {"t": "Fold in the tuna ({Q tuna}) in large chunks and heat for 2 minutes without stirring too much.", "why": "Big chunks of tuna are nicer than fish mush."},
-    {"t": "Season and sprinkle with the parsley ({Q parsley})."},
-    {"t": "Serve with the bread ({Q bread})."}
+    {
+     "tool": "Saucepan, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft."
+    },
+    {
+     "t": "Add the curry powder, then after 30 seconds the tomatoes ({Q tomatoescan}) and beans ({Q whitebeans}). {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce has thickened."
+    },
+    {
+     "t": "Fold in the tuna ({Q tuna}) in large chunks and heat through for 2 min, stirring gently.",
+     "why": "Big chunks of tuna are nicer than fish mush."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with parsley ({Q parsley})."
+    },
+    {
+     "t": "Serve with the bread ({Q bread})."
+    }
    ],
-   "swap": "Tuna — sardines. Beans — chickpeas."
+   "swap": "Tuna — sardines. White beans — chickpeas."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["whitebeans", "abgießen"],
-    ["tuna", "abtropfen lassen"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "whitebeans",
+     "abtropfen lassen"
+    ],
+    [
+     "tuna",
+     "abtropfen lassen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich."},
-    {"t": "Currypulver dazugeben, nach 30 Sekunden Tomaten ({Q tomatoescan}) und Bohnen ({Q whitebeans}). {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt."},
-    {"t": "Thunfisch ({Q tuna}) in großen Stücken unterheben und 2 Minuten erwärmen, ohne viel zu rühren.", "why": "Große Thunfischstücke sind schöner als Fischbrei."},
-    {"t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."},
-    {"t": "Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) andünsten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich."
+    },
+    {
+     "t": "Currypulver zugeben, nach 30 Sekunden Tomaten ({Q tomatoescan}) und Bohnen ({Q whitebeans}). {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt."
+    },
+    {
+     "t": "Den Thunfisch ({Q tuna}) in großen Stücken unterheben und 2 Min. erwärmen, dabei vorsichtig rühren.",
+     "why": "Große Thunfischstücke sind angenehmer als Fischbrei."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    },
+    {
+     "t": "Mit dem Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Thunfisch — Sardinen. Bohnen — Kichererbsen."
+   "swap": "Thunfisch — Sardinen. Weiße Bohnen — Kichererbsen."
   }
  },
  "wb-tuna-noodle-casserole": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["mushrooms", "нарежь"],
-    ["tuna", "слей"],
-    ["cheese", "натри"],
-    ["parsley", "порежь"],
-    ["", "Разогрей духовку и смажь форму."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "tuna",
+     "слей жидкость"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку и смажь маслом форму для запекания."
+    ]
    ],
    "steps": [
-    {"t": "Отвари лапшу ({Q noodles}) на 2 минуты меньше, чем на упаковке. {BOIL 6}", "fire": "high"},
-    {"t": "Обжарь лук ({Q onion}) и грибы ({Q mushrooms}) на масле ({Q butter}), всыпь муку ({Q flour}), затем тонкой струйкой влей молоко ({Q milk}). {BOIL 4}", "fire": "low", "sub": ["Мешай не переставая."], "ok": "Соус загустел и обволакивает грибы."},
-    {"t": "Смешай лапшу, соус, тунец ({Q tuna}) и горошек ({Q peas}), посоли, поперчи и выложи в форму."},
-    {"t": "Посыпь сыром ({Q cheese}) и сухарями ({Q breadcrumbs}). {BAKE 190 20}", "ok": "Верх золотистый и хрустит."},
-    {"t": "Посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари лапшу ({Q noodles}) на 2 мин меньше, чем указано на упаковке. {BOIL 6}",
+     "fire": "high",
+     "why": "Лапша дойдёт в духовке, а полностью сваренная станет мягкой."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}), обжарь лук ({Q onion}) с грибами ({Q mushrooms}) и всыпь муку ({Q flour}). Затем тонкой струйкой влей молоко ({Q milk}). {BOIL 4}",
+     "fire": "low",
+     "sub": [
+      "Постоянно помешивай."
+     ],
+     "ok": "Соус загустел и обволакивает грибы."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Смешай лапшу, соус, тунец ({Q tuna}) и горошек ({Q peas}), посоли, поперчи и выложи в форму."
+    },
+    {
+     "t": "Посыпь сыром ({Q cheese}) и сухарями ({Q breadcrumbs}) и запекай. {BAKE 190 20}",
+     "ok": "Верх золотистый и хрустит."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Тунец — курицей. Лапша — макаронами."
+   "swap": "Тунец — курицей. Лапшу — макаронами."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["mushrooms", "chop"],
-    ["tuna", "drain"],
-    ["cheese", "grate"],
-    ["parsley", "chop"],
-    ["", "Preheat the oven and grease a dish."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "tuna",
+     "drain"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven and grease a baking dish."
+    ]
    ],
    "steps": [
-    {"t": "Boil the noodles ({Q noodles}) for 2 minutes less than the packet says. {BOIL 6}", "fire": "high"},
-    {"t": "Fry the onion ({Q onion}) and mushrooms ({Q mushrooms}) in the butter ({Q butter}), sprinkle in the flour ({Q flour}), then pour in the milk ({Q milk}) in a thin stream. {BOIL 4}", "fire": "low", "sub": ["Stir constantly."], "ok": "The sauce has thickened and coats the mushrooms."},
-    {"t": "Mix the noodles, sauce, tuna ({Q tuna}) and peas ({Q peas}), season and spread in the dish."},
-    {"t": "Top with the cheese ({Q cheese}) and breadcrumbs ({Q breadcrumbs}). {BAKE 190 20}", "ok": "The top is golden and crisp."},
-    {"t": "Sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the noodles ({Q noodles}) 2 min less than the package says. {BOIL 6}",
+     "fire": "high",
+     "why": "They finish in the oven; fully cooked noodles would go soft."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}), cook the onion ({Q onion}) and mushrooms ({Q mushrooms}) and sprinkle in the flour ({Q flour}). Then pour in the milk ({Q milk}) in a thin stream. {BOIL 4}",
+     "fire": "low",
+     "sub": [
+      "Stir constantly."
+     ],
+     "ok": "The sauce has thickened and coats the mushrooms."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Mix the noodles, sauce, tuna ({Q tuna}) and peas ({Q peas}), season with salt and pepper and spread in the dish."
+    },
+    {
+     "t": "Sprinkle with the cheese ({Q cheese}) and breadcrumbs ({Q breadcrumbs}) and bake. {BAKE 190 20}",
+     "ok": "The top is golden and crisp."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Tuna — chicken. Noodles — pasta."
+   "swap": "Tuna — chicken. Egg noodles — pasta."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["mushrooms", "hacken"],
-    ["tuna", "abtropfen lassen"],
-    ["cheese", "reiben"],
-    ["parsley", "hacken"],
-    ["", "Den Ofen vorheizen und eine Form einfetten."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "tuna",
+     "abtropfen lassen"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und eine Auflaufform einfetten."
+    ]
    ],
    "steps": [
-    {"t": "Nudeln ({Q noodles}) 2 Minuten kürzer als angegeben kochen. {BOIL 6}", "fire": "high"},
-    {"t": "Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) in Butter ({Q butter}) braten, Mehl ({Q flour}) einstreuen und die Milch ({Q milk}) in dünnem Strahl angießen. {BOIL 4}", "fire": "low", "sub": ["Ständig rühren."], "ok": "Die Soße ist eingedickt und überzieht die Pilze."},
-    {"t": "Nudeln, Soße, Thunfisch ({Q tuna}) und Erbsen ({Q peas}) mischen, würzen und in die Form geben."},
-    {"t": "Mit Käse ({Q cheese}) und Semmelbröseln ({Q breadcrumbs}) bestreuen. {BAKE 190 20}", "ok": "Die Oberfläche ist goldbraun und knusprig."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Bandnudeln ({Q noodles}) 2 Min. kürzer kochen als auf der Packung angegeben. {BOIL 6}",
+     "fire": "high",
+     "why": "Sie garen im Ofen fertig, ganz gekocht würden sie weich."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen, Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) anbraten und das Mehl ({Q flour}) darüberstäuben. Dann die Milch ({Q milk}) in dünnem Strahl angießen. {BOIL 4}",
+     "fire": "low",
+     "sub": [
+      "Ständig rühren."
+     ],
+     "ok": "Die Soße ist eingedickt und überzieht die Pilze."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Nudeln, Soße, Thunfisch ({Q tuna}) und Erbsen ({Q peas}) mischen, salzen, pfeffern und in die Form geben."
+    },
+    {
+     "t": "Mit Käse ({Q cheese}) und Semmelbröseln ({Q breadcrumbs}) bestreuen und überbacken. {BAKE 190 20}",
+     "ok": "Die Oberfläche ist goldbraun und knusprig."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Thunfisch — Hähnchen. Bandnudeln — Pasta."
+   "swap": "Thunfisch — Hähnchen. Bandnudeln — Nudeln."
   }
  },
  "wb-tuna-curry": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["tuna", "слей"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "tuna",
+     "слей жидкость"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q butter}), всыпь муку ({Q flour}) и карри. {FRY 4}", "fire": "low", "ok": "Мука с карри пахнут орехом, но не потемнели."},
-    {"t": "Влей молоко ({Q milk}) тонкой струйкой, помешивая, добавь замороженные овощи ({Q frozenmix}). {STEW 8}", "fire": "low", "ok": "Соус густой, овощи мягкие."},
-    {"t": "Вмешай тунец ({Q tuna}) крупными кусками, посоли, поперчи и прогрей минуту."},
-    {"t": "Подавай с рисом.", "why": "Это быстрое британское карри из запасов: мука и молоко дают нежный соус без сливок."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь карри."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}), обжарь лук ({Q onion}), затем всыпь муку ({Q flour}) и карри. {FRY 4}",
+     "fire": "low",
+     "ok": "Мука с карри пахнут орехом, но не потемнели."
+    },
+    {
+     "tool": "Венчик",
+     "t": "Влей молоко ({Q milk}) тонкой струйкой, помешивая, и добавь замороженные овощи ({Q frozenmix}). {STEW 8}",
+     "fire": "low",
+     "ok": "Соус густой, овощи мягкие."
+    },
+    {
+     "t": "Вмешай тунец ({Q tuna}) крупными кусками, посоли, поперчи и прогрей 1 мин."
+    },
+    {
+     "t": "Подавай с рисом.",
+     "why": "Это быстрое британское карри из запасов: мука с молоком дают нежный соус без сливок."
+    }
    ],
    "swap": "Тунец — курицей или нутом."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["tuna", "drain"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "tuna",
+     "drain"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the onion ({Q onion}) in the butter ({Q butter}), then sprinkle in the flour ({Q flour}) and curry powder. {FRY 4}", "fire": "low", "ok": "The flour and curry smell nutty but haven’t darkened."},
-    {"t": "Pour in the milk ({Q milk}) in a thin stream, stirring, and add the frozen vegetables ({Q frozenmix}). {STEW 8}", "fire": "low", "ok": "The sauce is thick and the vegetables tender."},
-    {"t": "Fold in the tuna ({Q tuna}) in large chunks, season and heat for a minute."},
-    {"t": "Serve with the rice.", "why": "A quick British store-cupboard curry: flour and milk make a gentle sauce without cream."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the curry."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Melt the butter ({Q butter}), cook the onion ({Q onion}), then sprinkle in the flour ({Q flour}) and curry powder. {FRY 4}",
+     "fire": "low",
+     "ok": "The flour and curry smell nutty but haven't darkened."
+    },
+    {
+     "tool": "Whisk",
+     "t": "Pour in the milk ({Q milk}) in a thin stream, whisking, and add the frozen vegetables ({Q frozenmix}). {STEW 8}",
+     "fire": "low",
+     "ok": "The sauce is thick and the vegetables tender."
+    },
+    {
+     "t": "Fold in the tuna ({Q tuna}) in large chunks, season with salt and pepper and heat for 1 min."
+    },
+    {
+     "t": "Serve with the rice.",
+     "why": "A quick British pantry curry: flour and milk make a mild sauce without cream."
+    }
    ],
    "swap": "Tuna — chicken or chickpeas."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["tuna", "abtropfen lassen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "tuna",
+     "abtropfen lassen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Zwiebel ({Q onion}) in Butter ({Q butter}) braten, Mehl ({Q flour}) und Currypulver einstreuen. {FRY 4}", "fire": "low", "ok": "Mehl und Curry duften nussig, sind aber nicht dunkel."},
-    {"t": "Milch ({Q milk}) unter Rühren in dünnem Strahl angießen und das TK-Gemüse ({Q frozenmix}) dazugeben. {STEW 8}", "fire": "low", "ok": "Die Soße ist dick, das Gemüse weich."},
-    {"t": "Thunfisch ({Q tuna}) in großen Stücken unterheben, würzen und eine Minute erhitzen."},
-    {"t": "Mit Reis servieren.", "why": "Ein schnelles britisches Vorrats-Curry: Mehl und Milch ergeben eine milde Soße ohne Sahne."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, das Curry zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen, die Zwiebel ({Q onion}) anbraten, dann Mehl ({Q flour}) und Currypulver darüberstäuben. {FRY 4}",
+     "fire": "low",
+     "ok": "Mehl und Curry duften nussig, sind aber nicht dunkel geworden."
+    },
+    {
+     "tool": "Schneebesen",
+     "t": "Die Milch ({Q milk}) in dünnem Strahl unter Rühren angießen und das Tiefkühlgemüse ({Q frozenmix}) zugeben. {STEW 8}",
+     "fire": "low",
+     "ok": "Die Soße ist dick, das Gemüse weich."
+    },
+    {
+     "t": "Den Thunfisch ({Q tuna}) in großen Stücken unterheben, salzen, pfeffern und 1 Min. erwärmen."
+    },
+    {
+     "t": "Mit Reis servieren.",
+     "why": "Ein schnelles britisches Vorratscurry: Mehl und Milch ergeben eine milde Soße ohne Sahne."
+    }
    ],
    "swap": "Thunfisch — Hähnchen oder Kichererbsen."
   }
