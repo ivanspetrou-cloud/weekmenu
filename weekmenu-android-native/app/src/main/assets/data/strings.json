@@ -1163,6 +1163,10 @@
   "en": "My items",
   "de": "Eigenes"
  },
+ "Совпадение!": {
+  "en": "It’s a match!",
+  "de": "Treffer!"
+ },
  "Кратко": {
   "en": "Short",
   "de": "Kurz"
