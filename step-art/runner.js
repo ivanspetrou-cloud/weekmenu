@@ -53,7 +53,7 @@
   }
   async function waitImage(before) {
     let started = false;
-    for (let t = 0; t < 600; t++) {      // до 10 минут
+    for (let t = 0; t < 240; t++) {      // до 4 минут: обычная картинка ~30 с, зависший чат дольше ждать незачем
       await sleep(1000);
       if (busy()) started = true;
       // ChatGPT так и не начал отвечать за 2 минуты — повторим в новом чате
@@ -83,8 +83,8 @@
       if (!job) { log('all done'); break; }
       try {
         // уже на пустом новом чате — повторно не нажимаем (нажатие на «/» на пустой странице может её перезагрузить)
-        if (inChat >= 8 && location.pathname !== '/') { await newChat(); }
-        if (inChat >= 8) inChat = 0;
+        if (inChat >= +(localStorage.wmPerChat || 8) && location.pathname !== '/') { await newChat(); }
+        if (inChat >= +(localStorage.wmPerChat || 8)) inChat = 0;
         await attach(job.id);
         await sleep(1500);
         await type(job.prompt);
