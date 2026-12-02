@@ -2,287 +2,887 @@
  "kofta": {
   "ru": {
    "prep": [
-    ["onion", "натри на мелкой тёрке и отожми сок"],
-    ["parsley", "мелко порежь"],
-    ["bulgur", "промой"],
-    ["cucumber", "нарежь кубиками"],
-    ["tomato", "нарежь кубиками"],
-    ["garlic", "натри"]
+    [
+     "onion",
+     "натри на мелкой тёрке и отожми сок"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "bulgur",
+     "промой"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Смешай фарш ({Q turkeymince}) с луком, петрушкой, зирой, паприкой и солью. Вымешивай 2 минуты, отбивая о дно миски.", "ok": "Фарш стал липким и пластичным.", "why": "Отбитый фарш держит форму и не трескается."},
-    {"t": "Мокрыми руками сформуй вытянутые колбаски длиной 8–10 см и толщиной 2,5 см."},
-    {"t": "Выложи с промежутками. {AIR 200 12}", "sub": ["На середине переверни."], "ok": "Румяные, при нажатии упругие, сок прозрачный.", "par": "Пока готовятся кёфте — свари булгур и сделай соус."},
-    {"t": "Залей булгур ({Q bulgur}) водой ({ML 110}), посоли, доведи до кипения и накрой. {BOIL 12}", "fire": "low"},
-    {"t": "Смешай огурец ({Q cucumber}) с помидором ({Q tomato}), посоли. Йогурт ({Q yogurt}) смешай с чесноком и щепоткой соли."},
-    {"t": "Выложи булгур, сверху кёфте, рядом салат и соус."}
+    {
+     "tool": "Миска",
+     "t": "Смешай фарш ({Q turkeymince}) с луком, петрушкой, зирой, паприкой и солью. Вымешивай 2 мин, отбивая фарш о дно миски.",
+     "ok": "Фарш стал липким и пластичным.",
+     "why": "Отбитый фарш держит форму и не трескается."
+    },
+    {
+     "tool": "Миска с водой",
+     "t": "Мокрыми руками сформуй вытянутые колбаски длиной 8–10 см и толщиной 2,5 см."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи кёфте с промежутками. {AIR 200 12}",
+     "sub": [
+      "На середине времени переверни."
+     ],
+     "ok": "Кёфте зарумянились, упругие при нажатии, сок прозрачный.",
+     "par": "Пока готовятся кёфте, свари булгур и приготовь соус.",
+     "warn": "Если кёфте разваливаются — лук был слишком сочным: отожми его сильнее или добавь ложку панировочных сухарей."
+    },
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей булгур ({Q bulgur}) водой ({ML 110}), посоли, доведи до кипения и накрой крышкой. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Две миски",
+     "t": "Смешай огурец ({Q cucumber}) с помидором ({Q tomato}) и посоли. Йогурт ({Q yogurt}) смешай с чесноком и щепоткой соли."
+    },
+    {
+     "t": "Выложи булгур, сверху — кёфте, рядом — салат и соус."
+    }
    ],
-   "fix": "Кёфте разваливаются — лук был сочный; отожми сильнее или добавь ложку панировочных сухарей.",
-   "swap": "Индейка — бараньим или говяжьим фаршем. Булгур — кускусом. Йогурт — тахини с лимоном."
+   "swap": "Индейку — бараньим или говяжьим фаршем. Булгур — кускусом. Йогурт — тахини с лимонным соком."
   },
   "en": {
    "prep": [
-    ["onion", "grate finely and squeeze out the juice"],
-    ["parsley", "chop finely"],
-    ["bulgur", "rinse"],
-    ["cucumber", "dice"],
-    ["tomato", "dice"],
-    ["garlic", "grate"]
+    [
+     "onion",
+     "grate finely and squeeze out the juice"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "bulgur",
+     "rinse"
+    ],
+    [
+     "cucumber",
+     "dice"
+    ],
+    [
+     "tomato",
+     "dice"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Mix the mince ({Q turkeymince}) with the onion, parsley, cumin, paprika and salt. Knead for 2 minutes, slapping it against the bottom of the bowl.", "ok": "The mince is sticky and pliable.", "why": "Slapped mince holds its shape and doesn’t crack."},
-    {"t": "With wet hands shape long sausages 8–10 cm long and 2.5 cm thick."},
-    {"t": "Lay them out with gaps. {AIR 200 12}", "sub": ["Turn halfway."], "ok": "Browned, firm when pressed, clear juices.", "par": "While the kofta cook, make the bulgur and sauce."},
-    {"t": "Cover the bulgur ({Q bulgur}) with water ({ML 110}), salt it, bring to the boil and cover. {BOIL 12}", "fire": "low"},
-    {"t": "Mix the cucumber ({Q cucumber}) with the tomato ({Q tomato}) and salt. Mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt."},
-    {"t": "Spoon out the bulgur, top with the kofta and serve the salad and sauce alongside."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the ground turkey ({Q turkeymince}) with the onion, parsley, cumin, paprika and salt. Knead for 2 min, slapping the mixture against the bottom of the bowl.",
+     "ok": "The mixture is sticky and pliable.",
+     "why": "Kneaded this way, the meat holds its shape and doesn't crack."
+    },
+    {
+     "tool": "Bowl of water",
+     "t": "With wet hands shape long sausages 8–10 cm long and 2.5 cm thick."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Arrange the kofta with space between them. {AIR 200 12}",
+     "sub": [
+      "Turn them halfway through."
+     ],
+     "ok": "Browned, springy when pressed, with clear juices.",
+     "par": "While the kofta cook, make the bulgur and sauce.",
+     "warn": "If they fall apart, the onion was too wet: squeeze it harder or add a spoonful of breadcrumbs."
+    },
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the bulgur ({Q bulgur}) with the water ({ML 110}), add salt, bring to a boil and cover. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Two bowls",
+     "t": "Mix the cucumber ({Q cucumber}) and tomato ({Q tomato}) and season with salt. Mix the yogurt ({Q yogurt}) with the garlic and a pinch of salt."
+    },
+    {
+     "t": "Serve the bulgur topped with the kofta, with the salad and sauce alongside."
+    }
    ],
-   "fix": "Kofta falling apart — the onion was juicy; squeeze harder or add a spoonful of breadcrumbs.",
-   "swap": "Turkey — lamb or beef mince. Bulgur — couscous. Yogurt — tahini with lemon."
+   "swap": "Turkey — ground lamb or beef. Bulgur — couscous. Yogurt — tahini with lemon juice."
   },
   "de": {
    "prep": [
-    ["onion", "fein reiben und den Saft ausdrücken"],
-    ["parsley", "fein hacken"],
-    ["bulgur", "waschen"],
-    ["cucumber", "würfeln"],
-    ["tomato", "würfeln"],
-    ["garlic", "reiben"]
+    [
+     "onion",
+     "fein reiben und den Saft ausdrücken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "bulgur",
+     "waschen"
+    ],
+    [
+     "cucumber",
+     "würfeln"
+    ],
+    [
+     "tomato",
+     "würfeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Hack ({Q turkeymince}) mit Zwiebel, Petersilie, Kreuzkümmel, Paprikapulver und Salz mischen. 2 Minuten kneten und dabei gegen den Schüsselboden schlagen.", "ok": "Das Hack ist klebrig und formbar.", "why": "Geschlagenes Hack hält die Form und reißt nicht."},
-    {"t": "Mit nassen Händen längliche Würstchen von 8–10 cm Länge und 2,5 cm Dicke formen."},
-    {"t": "Mit Abstand auslegen. {AIR 200 12}", "sub": ["Nach der Hälfte wenden."], "ok": "Gebräunt, beim Drücken fest, klarer Saft.", "par": "Während die Köfte garen, Bulgur und Soße zubereiten."},
-    {"t": "Bulgur ({Q bulgur}) mit Wasser ({ML 110}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}", "fire": "low"},
-    {"t": "Gurke ({Q cucumber}) mit Tomate ({Q tomato}) mischen und salzen. Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren."},
-    {"t": "Bulgur anrichten, Köfte darauflegen, Salat und Soße daneben."}
+    {
+     "tool": "Schüssel",
+     "t": "Putenhack ({Q turkeymince}) mit Zwiebel, Petersilie, Kreuzkümmel, Paprikapulver und Salz mischen. 2 Min. kneten und die Masse dabei gegen den Schüsselboden schlagen.",
+     "ok": "Die Masse ist klebrig und geschmeidig.",
+     "why": "So geknetet hält das Hack die Form und reißt nicht."
+    },
+    {
+     "tool": "Schüssel mit Wasser",
+     "t": "Mit nassen Händen längliche Röllchen von 8–10 cm Länge und 2,5 cm Dicke formen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Köfte mit Abstand hineinlegen. {AIR 200 12}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Gebräunt, federnd auf Druck, mit klarem Saft.",
+     "par": "Während die Köfte garen, Bulgur und Soße zubereiten.",
+     "warn": "Zerfallen sie, war die Zwiebel zu saftig: stärker ausdrücken oder einen Löffel Paniermehl zugeben."
+    },
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Bulgur ({Q bulgur}) mit dem Wasser ({ML 110}) bedecken, salzen, aufkochen und zudecken. {BOIL 12}",
+     "fire": "low"
+    },
+    {
+     "tool": "Zwei Schüsseln",
+     "t": "Gurke ({Q cucumber}) und Tomate ({Q tomato}) mischen und salzen. Den Joghurt ({Q yogurt}) mit Knoblauch und einer Prise Salz verrühren."
+    },
+    {
+     "t": "Den Bulgur anrichten, die Köfte darauflegen, Salat und Soße daneben."
+    }
    ],
-   "fix": "Köfte zerfallen — die Zwiebel war zu saftig; stärker ausdrücken oder einen Löffel Paniermehl dazu.",
-   "swap": "Pute — Lamm- oder Rinderhack. Bulgur — Couscous. Joghurt — Tahin mit Zitrone."
+   "swap": "Pute — Lamm- oder Rinderhack. Bulgur — Couscous. Joghurt — Tahin mit Zitronensaft."
   }
  },
  "pelmeni": {
   "ru": {
    "prep": [
-    ["onion", "натри на мелкой тёрке"],
-    ["dill", "мелко порежь"],
-    ["", "Подготовь доску, присыпанную мукой, и стакан диаметром 6–7 см."]
+    [
+     "onion",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Подготовь доску, присыпанную мукой, и стакан диаметром 6–7 см."
+    ]
    ],
    "steps": [
-    {"t": "Замеси тесто: мука ({Q flour}), яйцо ({Q egg}), холодная вода ({ML 30}) и щепотка соли. Меси 5–7 минут.", "ok": "Тесто гладкое, упругое и не липнет к рукам.", "why": "Если липнет — подсыпь муки, если крошится — каплю воды."},
-    {"t": "Заверни тесто в плёнку и оставь на 30 минут.", "why": "Клейковина расслабится — тесто будет тонко раскатываться и не сжиматься.", "par": "Пока тесто отдыхает — сделай начинку."},
-    {"t": "Смешай оба фарша ({Q beefmince} говяжьего, {Q turkeymince} индейки) с луком, солью, перцем и столовой ложкой ледяной воды.", "ok": "Начинка сочная, мягкая."},
-    {"t": "Раскатай тесто частями толщиной 1–1,5 мм, вырежи кружки стаканом.", "sub": ["Остальное тесто держи под плёнкой, чтобы не подсохло."]},
-    {"t": "Положи на каждый кружок по чайной ложке начинки, сложи пополам, плотно защипни край и соедини уголки.", "why": "Края должны быть сухими и без начинки — иначе раскроются при варке."},
-    {"t": "Часть для заморозки разложи на присыпанной мукой доске, заморозь 1 час, затем пересыпь в пакет."},
-    {"t": "Опусти пельмени в кипящую подсоленную воду и помешай. {BOIL 7}", "sub": ["Отсчитывай время от момента, когда пельмени всплывут."], "ok": "Всплыли, тесто мягкое, начинка горячая."},
-    {"t": "Подавай со сметаной ({Q sourcream}) и укропом."}
+    {
+     "tool": "Миска, пищевая плёнка",
+     "t": "Замеси тесто из муки ({Q flour}), яйца ({Q egg}), холодной воды ({ML 30}) и щепотки соли. Меси 5–7 мин.",
+     "ok": "Тесто гладкое, упругое и не липнет к рукам.",
+     "warn": "Если тесто липнет — подсыпь муки; если крошится — добавь каплю воды."
+    },
+    {
+     "t": "Заверни тесто в плёнку и оставь на 30 мин.",
+     "why": "Клейковина расслабится, и тесто будет тонко раскатываться, не сжимаясь обратно.",
+     "par": "Пока тесто отдыхает, приготовь начинку."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай оба фарша ({Q beefmince} говяжьего и {Q turkeymince} из индейки) с луком, солью, перцем и 1 ст. л. ледяной воды.",
+     "ok": "Начинка сочная и мягкая."
+    },
+    {
+     "tool": "Скалка, стакан",
+     "t": "Раскатай тесто по частям толщиной 1–1,5 мм и вырежи кружки стаканом.",
+     "sub": [
+      "Остальное тесто держи под плёнкой, чтобы оно не заветрилось."
+     ]
+    },
+    {
+     "t": "Положи на каждый кружок по чайной ложке начинки, сложи пополам, плотно защипни край и соедини уголки.",
+     "warn": "Края должны быть сухими и без начинки — иначе пельмени раскроются при варке."
+    },
+    {
+     "tool": "Доска, морозилка, пакет",
+     "t": "Пельмени для заморозки разложи на присыпанной мукой доске, заморозь 1 ч, затем пересыпь в пакет.",
+     "why": "Если сразу сложить в пакет, они слипнутся в ком."
+    },
+    {
+     "tool": "Кастрюля, шумовка",
+     "t": "Опусти пельмени в кипящую подсоленную воду и помешай. {BOIL 7}",
+     "sub": [
+      "Отсчитывай время с момента, когда пельмени всплывут."
+     ],
+     "ok": "Пельмени всплыли, тесто мягкое, начинка горячая."
+    },
+    {
+     "t": "Подавай со сметаной ({Q sourcream}) и укропом."
+    }
    ],
-   "fix": "Разварились — тонкие края или недостаточно защипнуты. Слиплись в морозилке — замораживай сначала на доске отдельно.",
-   "swap": "Фарш — любой одного вида. Сметана — сливочным маслом или уксусом с перцем."
+   "fix": "Разварились — края были тонкими или плохо защипнутыми. Слиплись в морозилке — замораживай сначала по отдельности на доске.",
+   "swap": "Фарш — любой одного вида. Сметану — сливочным маслом или уксусом с перцем."
   },
   "en": {
    "prep": [
-    ["onion", "grate finely"],
-    ["dill", "chop finely"],
-    ["", "Have a floured board and a glass 6–7 cm across ready."]
+    [
+     "onion",
+     "grate finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "",
+     "Have ready a floured board and a glass 6–7 cm across."
+    ]
    ],
    "steps": [
-    {"t": "Make the dough: flour ({Q flour}), egg ({Q egg}), cold water ({ML 30}) and a pinch of salt. Knead for 5–7 minutes.", "ok": "The dough is smooth, springy and doesn’t stick to your hands.", "why": "If it sticks, add flour; if it crumbles, a drop of water."},
-    {"t": "Wrap the dough in film and rest for 30 minutes.", "why": "The gluten relaxes — the dough rolls thin and doesn’t shrink.", "par": "While the dough rests, make the filling."},
-    {"t": "Mix both minces ({Q beefmince} beef, {Q turkeymince} turkey) with the onion, salt, pepper and a tablespoon of ice-cold water.", "ok": "The filling is juicy and soft."},
-    {"t": "Roll the dough out in portions 1–1.5 mm thick and cut circles with the glass.", "sub": ["Keep the rest of the dough under film so it doesn’t dry out."]},
-    {"t": "Put a teaspoon of filling on each circle, fold in half, pinch the edge firmly and join the corners.", "why": "The edges must be dry and free of filling or they open while boiling."},
-    {"t": "Spread the ones for freezing on a floured board, freeze for 1 hour, then tip into a bag."},
-    {"t": "Drop the dumplings into boiling salted water and stir. {BOIL 7}", "sub": ["Count the time from when the dumplings float."], "ok": "They float, the dough is soft and the filling hot."},
-    {"t": "Serve with sour cream ({Q sourcream}) and dill."}
+    {
+     "tool": "Bowl, plastic wrap",
+     "t": "Make a dough from the flour ({Q flour}), egg ({Q egg}), cold water ({ML 30}) and a pinch of salt. Knead for 5–7 min.",
+     "ok": "The dough is smooth, elastic and doesn't stick to your hands.",
+     "warn": "If it sticks, add a little flour; if it crumbles, add a drop of water."
+    },
+    {
+     "t": "Wrap the dough in plastic and let it rest for 30 min.",
+     "why": "The gluten relaxes, so the dough rolls out thin without shrinking back.",
+     "par": "While the dough rests, make the filling."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix both meats ({Q beefmince} ground beef and {Q turkeymince} ground turkey) with the onion, salt, pepper and 1 tablespoon of ice water.",
+     "ok": "The filling is juicy and soft."
+    },
+    {
+     "tool": "Rolling pin, glass",
+     "t": "Roll the dough out in batches 1–1.5 mm thick and cut out rounds with the glass.",
+     "sub": [
+      "Keep the rest of the dough under plastic so it doesn't dry out."
+     ]
+    },
+    {
+     "t": "Put a teaspoon of filling on each round, fold in half, pinch the edge tightly and join the corners.",
+     "warn": "The edges must be dry and free of filling, or the dumplings open while boiling."
+    },
+    {
+     "tool": "Board, freezer, bag",
+     "t": "Lay the dumplings you want to freeze on a floured board, freeze for 1 hour, then tip them into a bag.",
+     "why": "Put straight into a bag, they freeze into one lump."
+    },
+    {
+     "tool": "Pot, slotted spoon",
+     "t": "Drop the dumplings into boiling salted water and stir. {BOIL 7}",
+     "sub": [
+      "Start timing once they float."
+     ],
+     "ok": "They have floated, the dough is tender and the filling hot."
+    },
+    {
+     "t": "Serve with sour cream ({Q sourcream}) and dill."
+    }
    ],
-   "fix": "Burst while boiling — thin edges or not pinched well. Stuck together in the freezer — freeze them separately on a board first.",
-   "swap": "Mince — any single kind. Sour cream — butter or vinegar with pepper."
+   "fix": "Burst while boiling — the edges were too thin or not sealed well. Stuck together in the freezer — freeze them separately on a board first.",
+   "swap": "Meat — any single kind. Sour cream — butter, or vinegar with black pepper."
   },
   "de": {
    "prep": [
-    ["onion", "fein reiben"],
-    ["dill", "fein hacken"],
-    ["", "Ein bemehltes Brett und ein Glas mit 6–7 cm Durchmesser bereitlegen."]
+    [
+     "onion",
+     "fein reiben"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Ein bemehltes Brett und ein Glas mit 6–7 cm Durchmesser bereitstellen."
+    ]
    ],
    "steps": [
-    {"t": "Teig kneten: Mehl ({Q flour}), Ei ({Q egg}), kaltes Wasser ({ML 30}) und eine Prise Salz. 5–7 Minuten kneten.", "ok": "Der Teig ist glatt, elastisch und klebt nicht an den Händen.", "why": "Klebt er, Mehl dazu; bröselt er, einen Tropfen Wasser."},
-    {"t": "Den Teig in Folie wickeln und 30 Minuten ruhen lassen.", "why": "Das Gluten entspannt sich — der Teig lässt sich dünn ausrollen und zieht sich nicht zusammen.", "par": "Während der Teig ruht, die Füllung machen."},
-    {"t": "Beide Hackarten ({Q beefmince} Rind, {Q turkeymince} Pute) mit Zwiebel, Salz, Pfeffer und einem Esslöffel Eiswasser mischen.", "ok": "Die Füllung ist saftig und weich."},
-    {"t": "Den Teig portionsweise 1–1,5 mm dünn ausrollen und mit dem Glas Kreise ausstechen.", "sub": ["Den restlichen Teig unter Folie halten, damit er nicht austrocknet."]},
-    {"t": "Auf jeden Kreis einen Teelöffel Füllung geben, zur Hälfte falten, den Rand fest zusammendrücken und die Ecken verbinden.", "why": "Die Ränder müssen trocken und ohne Füllung sein, sonst gehen sie beim Kochen auf."},
-    {"t": "Die zum Einfrieren auf einem bemehlten Brett verteilen, 1 Stunde einfrieren und dann in einen Beutel füllen."},
-    {"t": "Die Teigtaschen in kochendes Salzwasser geben und umrühren. {BOIL 7}", "sub": ["Die Zeit ab dem Moment zählen, in dem sie aufschwimmen."], "ok": "Sie schwimmen oben, der Teig ist weich, die Füllung heiß."},
-    {"t": "Mit saurer Sahne ({Q sourcream}) und Dill servieren."}
+    {
+     "tool": "Schüssel, Frischhaltefolie",
+     "t": "Aus Mehl ({Q flour}), Ei ({Q egg}), kaltem Wasser ({ML 30}) und einer Prise Salz einen Teig kneten. 5–7 Min. kneten.",
+     "ok": "Der Teig ist glatt, elastisch und klebt nicht an den Händen.",
+     "warn": "Klebt er, etwas Mehl zugeben; bröselt er, einen Tropfen Wasser."
+    },
+    {
+     "t": "Den Teig in Folie wickeln und 30 Min. ruhen lassen.",
+     "why": "Das Klebereiweiß entspannt sich, und der Teig lässt sich dünn ausrollen, ohne zurückzuspringen.",
+     "par": "Während der Teig ruht, die Füllung zubereiten."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Beide Hacksorten ({Q beefmince} Rinderhack und {Q turkeymince} Putenhack) mit Zwiebel, Salz, Pfeffer und 1 Esslöffel Eiswasser mischen.",
+     "ok": "Die Füllung ist saftig und weich."
+    },
+    {
+     "tool": "Nudelholz, Glas",
+     "t": "Den Teig portionsweise 1–1,5 mm dünn ausrollen und mit dem Glas Kreise ausstechen.",
+     "sub": [
+      "Den restlichen Teig unter Folie halten, damit er nicht antrocknet."
+     ]
+    },
+    {
+     "t": "Auf jeden Kreis einen Teelöffel Füllung geben, zur Hälfte falten, den Rand fest zusammendrücken und die Ecken verbinden.",
+     "warn": "Die Ränder müssen trocken und frei von Füllung sein, sonst gehen die Teigtaschen beim Kochen auf."
+    },
+    {
+     "tool": "Brett, Gefrierfach, Beutel",
+     "t": "Die Teigtaschen zum Einfrieren auf dem bemehlten Brett 1 Std. vorfrieren, dann in einen Beutel geben.",
+     "why": "Direkt in den Beutel gegeben, frieren sie zu einem Klumpen zusammen."
+    },
+    {
+     "tool": "Topf, Schaumlöffel",
+     "t": "Die Teigtaschen in kochendes Salzwasser geben und umrühren. {BOIL 7}",
+     "sub": [
+      "Die Zeit ab dem Moment zählen, in dem sie aufsteigen."
+     ],
+     "ok": "Sie schwimmen oben, der Teig ist weich, die Füllung heiß."
+    },
+    {
+     "t": "Mit saurer Sahne ({Q sourcream}) und Dill servieren."
+    }
    ],
-   "fix": "Beim Kochen aufgeplatzt — dünne Ränder oder nicht fest genug zugedrückt. Im Gefrierfach verklebt — erst einzeln auf dem Brett einfrieren.",
+   "fix": "Beim Kochen aufgeplatzt — die Ränder waren zu dünn oder schlecht verschlossen. Im Gefrierfach zusammengeklebt — zuerst einzeln auf einem Brett vorfrieren.",
    "swap": "Hack — eine beliebige Sorte. Saure Sahne — Butter oder Essig mit Pfeffer."
   }
  },
  "goulash": {
   "ru": {
    "prep": [
-    ["beef", "обсуши, нарежь кубиками 2 см"],
-    ["onion", "нарежь кубиками"],
-    ["bellpepper", "удали семена, нарежь кубиками"],
-    ["potato", "очисти, нарежь на 4 части"]
+    [
+     "beef",
+     "обсуши и нарежь кубиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь кубиками"
+    ],
+    [
+     "potato",
+     "очисти и разрежь на 4 части"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}) в кастрюле с толстым дном, обжарь говядину ({Q beef}) в 1–2 партии. {FRY 8}", "fire": "high", "ok": "Тёмная корочка со всех сторон.", "why": "Корочка — главный вкус гуляша, не перегружай кастрюлю."},
-    {"t": "Добавь лук и перец ({Q bellpepper}), готовь 5 минут, соскребая со дна поджаристые кусочки.", "fire": "mid"},
-    {"t": "Вмешай паприку и томатную пасту ({Q tomatopaste}), прогрей 1 минуту. Влей горячей воды, чтобы покрыть мясо, посоли.", "why": "Паприку не жарь дольше минуты — горчит."},
-    {"t": "Доведи до кипения, убавь огонь и накрой. {STEW 60}", "fire": "low", "sub": ["Раз в 15 минут помешивай и подливай воду, если её стало меньше, чем мяса."], "ok": "Мясо мягкое и разделяется вилкой, соус густой и тёмный.", "par": "За 25 минут до конца поставь вариться картофель."},
-    {"t": "Залей картофель ({Q potato}) горячей водой, посоли. {BOIL 20}", "ok": "Нож входит без сопротивления."},
-    {"t": "Слей воду, разомни с горячим молоком ({Q milk}). Подавай пюре с гуляшом."}
+    {
+     "tool": "Кастрюля с толстым дном и крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) в кастрюле и обжарь говядину ({Q beef}) в 1–2 партии. {FRY 8}",
+     "fire": "high",
+     "ok": "Тёмная корочка со всех сторон.",
+     "why": "Корочка — основа вкуса гуляша.",
+     "warn": "Не клади всё мясо сразу: в переполненной кастрюле оно тушится в собственном соку и не обжаривается."
+    },
+    {
+     "t": "Добавь лук и перец ({Q bellpepper}) и готовь 5 мин, соскребая лопаткой со дна поджаристые кусочки.",
+     "fire": "mid"
+    },
+    {
+     "t": "Вмешай паприку и томатную пасту ({Q tomatopaste}) и прогрей 1 мин. Влей горячую воду так, чтобы она покрыла мясо, и посоли.",
+     "warn": "Не прогревай паприку дольше минуты — она начнёт горчить."
+    },
+    {
+     "tool": "Крышка",
+     "t": "Доведи до кипения, убавь огонь и накрой крышкой. {STEW 60}",
+     "fire": "low",
+     "sub": [
+      "Раз в 15 мин помешивай и подливай воду, если её уровень опустился ниже мяса."
+     ],
+     "ok": "Мясо мягкое и разделяется вилкой, соус густой и тёмный.",
+     "par": "За 25 мин до конца поставь вариться картофель — шаг 5."
+    },
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) горячей водой и посоли. {BOIL 20}",
+     "ok": "Нож входит в картофель без сопротивления."
+    },
+    {
+     "tool": "Толкушка",
+     "t": "Слей воду и разомни картофель с горячим молоком ({Q milk}). Подавай пюре с гуляшом."
+    }
    ],
-   "fix": "Мясо всё ещё жёсткое — туши ещё 20–30 минут: говядина просто требует времени. Соус жидкий — 10 минут без крышки.",
-   "swap": "Говядина — свининой (на 15 минут меньше). Пюре — гречкой или макаронами."
+   "fix": "Мясо ещё жёсткое — туши ещё 20–30 мин: говядине просто нужно время. Соус жидкий — томи 10 мин без крышки.",
+   "swap": "Говядину — свининой (на 15 мин меньше). Пюре — гречкой или макаронами."
   },
   "en": {
    "prep": [
-    ["beef", "pat dry and cut into 2 cm cubes"],
-    ["onion", "dice"],
-    ["bellpepper", "remove the seeds and dice"],
-    ["potato", "peel and quarter"]
+    [
+     "beef",
+     "pat dry and cut into 2 cm cubes"
+    ],
+    [
+     "onion",
+     "dice"
+    ],
+    [
+     "bellpepper",
+     "seed and dice"
+    ],
+    [
+     "potato",
+     "peel and quarter"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) in a heavy-based pot and brown the beef ({Q beef}) in 1–2 batches. {FRY 8}", "fire": "high", "ok": "A dark crust on all sides.", "why": "The crust is the main flavour of goulash — don’t crowd the pot."},
-    {"t": "Add the onion and pepper ({Q bellpepper}) and cook for 5 minutes, scraping up the browned bits from the bottom.", "fire": "mid"},
-    {"t": "Stir in the paprika and tomato paste ({Q tomatopaste}) and cook for 1 minute. Pour in enough hot water to cover the meat and salt it.", "why": "Don’t fry paprika for more than a minute — it turns bitter."},
-    {"t": "Bring to the boil, lower the heat and cover. {STEW 60}", "fire": "low", "sub": ["Stir every 15 minutes and top up with water if it drops below the meat."], "ok": "The meat is tender and pulls apart with a fork; the sauce is thick and dark.", "par": "25 minutes before the end, put the potatoes on."},
-    {"t": "Cover the potatoes ({Q potato}) with hot water and salt. {BOIL 20}", "ok": "A knife goes in without resistance."},
-    {"t": "Drain and mash with the hot milk ({Q milk}). Serve the mash with the goulash."}
+    {
+     "tool": "Heavy-bottomed pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) in the pot and sear the beef ({Q beef}) in 1–2 batches. {FRY 8}",
+     "fire": "high",
+     "ok": "A dark crust on all sides.",
+     "why": "The crust is the foundation of goulash flavor.",
+     "warn": "Don't add all the meat at once: in a crowded pot it stews in its own juices instead of browning."
+    },
+    {
+     "t": "Add the onion and pepper ({Q bellpepper}) and cook for 5 min, scraping the browned bits off the bottom with the spatula.",
+     "fire": "mid"
+    },
+    {
+     "t": "Stir in the paprika and tomato paste ({Q tomatopaste}) and cook for 1 min. Pour in enough hot water to cover the meat and season with salt.",
+     "warn": "Don't cook the paprika for more than a minute or it turns bitter."
+    },
+    {
+     "tool": "Lid",
+     "t": "Bring to a boil, lower the heat and cover. {STEW 60}",
+     "fire": "low",
+     "sub": [
+      "Every 15 min, stir and top up with water if it has dropped below the meat."
+     ],
+     "ok": "The meat is tender and comes apart with a fork, and the sauce is thick and dark.",
+     "par": "25 min before the end, put the potatoes on (step 5)."
+    },
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with hot water and add salt. {BOIL 20}",
+     "ok": "A knife slides in with no resistance."
+    },
+    {
+     "tool": "Potato masher",
+     "t": "Drain and mash the potatoes with the hot milk ({Q milk}). Serve the mash with the goulash."
+    }
    ],
-   "fix": "Meat still tough — simmer another 20–30 minutes: beef simply needs time. Thin sauce — 10 minutes uncovered.",
-   "swap": "Beef — pork (15 minutes less). Mash — buckwheat or pasta."
+   "fix": "Meat still tough — braise 20–30 min more: beef simply needs time. Sauce thin — simmer 10 min uncovered.",
+   "swap": "Beef — pork (15 min less). Mash — buckwheat or pasta."
   },
   "de": {
    "prep": [
-    ["beef", "trocken tupfen und in 2 cm große Würfel schneiden"],
-    ["onion", "würfeln"],
-    ["bellpepper", "entkernen und würfeln"],
-    ["potato", "schälen und vierteln"]
+    [
+     "beef",
+     "trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "würfeln"
+    ],
+    [
+     "bellpepper",
+     "entkernen und würfeln"
+    ],
+    [
+     "potato",
+     "schälen und vierteln"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) in einem Topf mit dickem Boden erhitzen und das Rindfleisch ({Q beef}) in 1–2 Portionen anbraten. {FRY 8}", "fire": "high", "ok": "Rundum dunkle Kruste.", "why": "Die Kruste ist der Hauptgeschmack des Gulaschs — den Topf nicht überfüllen."},
-    {"t": "Zwiebel und Paprika ({Q bellpepper}) dazugeben und 5 Minuten garen, dabei den Bratensatz vom Boden lösen.", "fire": "mid"},
-    {"t": "Paprikapulver und Tomatenmark ({Q tomatopaste}) unterrühren und 1 Minute anrösten. So viel heißes Wasser angießen, dass das Fleisch bedeckt ist, und salzen.", "why": "Paprikapulver nicht länger als eine Minute rösten — es wird bitter."},
-    {"t": "Aufkochen, Hitze reduzieren und zudecken. {STEW 60}", "fire": "low", "sub": ["Alle 15 Minuten umrühren und Wasser nachgießen, wenn es unter das Fleisch sinkt."], "ok": "Das Fleisch ist zart und lässt sich mit der Gabel teilen, die Soße dick und dunkel.", "par": "25 Minuten vor dem Ende die Kartoffeln aufsetzen."},
-    {"t": "Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}", "ok": "Ein Messer gleitet ohne Widerstand hinein."},
-    {"t": "Abgießen und mit heißer Milch ({Q milk}) stampfen. Das Püree mit dem Gulasch servieren."}
+    {
+     "tool": "Topf mit dickem Boden und Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) im Topf erhitzen und das Rindfleisch ({Q beef}) in 1–2 Portionen anbraten. {FRY 8}",
+     "fire": "high",
+     "ok": "Rundum eine dunkle Kruste.",
+     "why": "Die Kruste ist die Grundlage des Gulaschgeschmacks.",
+     "warn": "Nicht alles Fleisch auf einmal: Im vollen Topf schmort es im eigenen Saft, statt zu bräunen."
+    },
+    {
+     "t": "Zwiebel und Paprika ({Q bellpepper}) zugeben und 5 Min. garen, dabei den Bratensatz mit dem Pfannenwender vom Boden lösen.",
+     "fire": "mid"
+    },
+    {
+     "t": "Paprikapulver und Tomatenmark ({Q tomatopaste}) einrühren und 1 Min. anrösten. So viel heißes Wasser angießen, dass das Fleisch bedeckt ist, und salzen.",
+     "warn": "Das Paprikapulver nicht länger als eine Minute rösten, sonst wird es bitter."
+    },
+    {
+     "tool": "Deckel",
+     "t": "Aufkochen, die Hitze reduzieren und zudecken. {STEW 60}",
+     "fire": "low",
+     "sub": [
+      "Alle 15 Min. umrühren und Wasser nachgießen, wenn es unter das Fleisch gesunken ist."
+     ],
+     "ok": "Das Fleisch ist zart und zerfällt mit der Gabel, die Soße ist dick und dunkel.",
+     "par": "25 Min. vor Ende die Kartoffeln aufsetzen (Schritt 5)."
+    },
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit heißem Wasser bedecken und salzen. {BOIL 20}",
+     "ok": "Ein Messer gleitet ohne Widerstand hinein."
+    },
+    {
+     "tool": "Kartoffelstampfer",
+     "t": "Abgießen und die Kartoffeln mit der heißen Milch ({Q milk}) stampfen. Das Püree mit dem Gulasch servieren."
+    }
    ],
-   "fix": "Fleisch noch zäh — weitere 20–30 Minuten schmoren: Rind braucht einfach Zeit. Soße zu dünn — 10 Minuten ohne Deckel.",
-   "swap": "Rind — Schwein (15 Minuten kürzer). Püree — Buchweizen oder Nudeln."
+   "fix": "Fleisch noch zäh — 20–30 Min. weiterschmoren: Rindfleisch braucht einfach Zeit. Soße zu dünn — 10 Min. ohne Deckel köcheln.",
+   "swap": "Rind — Schwein (15 Min. kürzer). Püree — Buchweizen oder Nudeln."
   }
  },
  "home-burger": {
   "ru": {
    "prep": [
-    ["potato", "помой щёткой, нарежь брусками 1 см, промой холодной водой и тщательно обсуши полотенцем"],
-    ["tomato", "нарежь кружками"],
-    ["lettuce", "промой и обсуши"],
-    ["bun", "разрежь пополам"]
+    [
+     "potato",
+     "вымой щёткой, нарежь брусками 1 см, промой холодной водой и тщательно обсуши полотенцем"
+    ],
+    [
+     "tomato",
+     "нарежь кружками"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ],
+    [
+     "bun",
+     "разрежь пополам"
+    ]
    ],
    "steps": [
-    {"t": "Перемешай картофель ({Q potato}) с маслом ({Q oil}), паприкой и солью.", "why": "Сухой картофель хрустит, мокрый — тушится; промывка убирает крахмал."},
-    {"t": "Разложи в один слой. {AIR 200 18}", "sub": ["Встряхни корзину каждые 6 минут."], "ok": "Золотистый, хрустит снаружи, мягкий внутри.", "par": "Пока готовится картофель — сформуй котлету."},
-    {"t": "Сформуй из фарша ({Q beefmince}) котлету на 1 см шире булочки и толщиной 1,5 см, в центре сделай пальцем небольшую ямку. Посоли и поперчи с двух сторон.", "why": "Ямка не даёт котлете вздуться шаром при жарке."},
-    {"t": "Обжарь котлету. {GRILL 8}", "fire": "high", "sub": ["Переверни один раз, за минуту до конца положи сверху сыр ({Q cheese}) и накрой крышкой."], "ok": "Тёмная корочка, сыр расплавился, сок прозрачный.", "why": "Не дави котлету лопаткой — вытечет сок."},
-    {"t": "Подсуши половинки булочки ({Q bun}) срезом. {TOAST}"},
-    {"t": "Собери: нижняя половинка, горчица ({Q mustard}), салат ({Q lettuce}), котлета с сыром, помидор ({Q tomato}), верхняя половинка. Подавай с картошкой."}
+    {
+     "tool": "Миска",
+     "t": "Перемешай картофель ({Q potato}) с маслом ({Q oil}), паприкой и солью.",
+     "why": "Промывка убирает крахмал, а сухой картофель хрустит — мокрый тушится."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Разложи картофель в один слой. {AIR 200 18}",
+     "sub": [
+      "Встряхивай корзину каждые 6 мин."
+     ],
+     "ok": "Картофель золотистый, хрустит снаружи и мягкий внутри.",
+     "par": "Пока готовится картофель, сформуй котлету.",
+     "warn": "Если корзина переполнена или картофель мокрый, он получится мягким — готовь в две партии."
+    },
+    {
+     "t": "Сформуй из фарша ({Q beefmince}) котлету на 1 см шире булочки и толщиной 1,5 см и сделай пальцем небольшое углубление в центре. Посоли и поперчи с двух сторон.",
+     "why": "Углубление не даёт котлете вздуться шаром при жарке."
+    },
+    {
+     "tool": "Сковорода-гриль, лопатка, крышка",
+     "t": "Обжарь котлету. {GRILL 8}",
+     "fire": "high",
+     "sub": [
+      "Переверни один раз; за минуту до конца положи сверху сыр ({Q cheese}) и накрой крышкой."
+     ],
+     "ok": "Тёмная корочка, сыр расплавился, сок прозрачный.",
+     "warn": "Не прижимай котлету лопаткой — из неё вытечет сок."
+    },
+    {
+     "tool": "Тостер или сковорода",
+     "t": "Подсуши половинки булочки ({Q bun}) срезом. {TOAST}"
+    },
+    {
+     "t": "Собери бургер: нижняя половинка, горчица ({Q mustard}), салат ({Q lettuce}), котлета с сыром, помидор ({Q tomato}), верхняя половинка. Подавай с картофелем."
+    }
    ],
-   "fix": "Картофель мягкий — корзина переполнена или картофель мокрый. Котлета развалилась — переворачивай, когда корочка схватилась.",
-   "swap": "Говядина — индейкой (+1 яйцо в фарш). Горчица — кетчупом или йогуртовым соусом."
+   "fix": "Котлета развалилась — переворачивай её только после того, как схватится корочка.",
+   "swap": "Говядину — индейкой (добавь в фарш 1 яйцо). Горчицу — кетчупом или йогуртовым соусом."
   },
   "en": {
    "prep": [
-    ["potato", "scrub, cut into 1 cm batons, rinse in cold water and dry thoroughly with a towel"],
-    ["tomato", "slice into rounds"],
-    ["lettuce", "rinse and dry"],
-    ["bun", "split in half"]
+    [
+     "potato",
+     "scrub, cut into 1 cm sticks, rinse in cold water and dry thoroughly with a towel"
+    ],
+    [
+     "tomato",
+     "slice into rounds"
+    ],
+    [
+     "lettuce",
+     "rinse and dry"
+    ],
+    [
+     "bun",
+     "split in half"
+    ]
    ],
    "steps": [
-    {"t": "Toss the potatoes ({Q potato}) with the oil ({Q oil}), paprika and salt.", "why": "Dry potatoes crisp, wet ones steam; rinsing removes starch."},
-    {"t": "Spread in a single layer. {AIR 200 18}", "sub": ["Shake the basket every 6 minutes."], "ok": "Golden and crisp outside, soft inside.", "par": "While the fries cook, shape the patty."},
-    {"t": "Shape the mince ({Q beefmince}) into a patty 1 cm wider than the bun and 1.5 cm thick, and press a small dip in the centre with your thumb. Season both sides.", "why": "The dip stops the patty puffing up into a ball."},
-    {"t": "Cook the patty. {GRILL 8}", "fire": "high", "sub": ["Turn once; a minute before the end put the cheese ({Q cheese}) on top and cover."], "ok": "Dark crust, melted cheese, clear juices.", "why": "Don’t press the patty with the spatula — the juices run out."},
-    {"t": "Toast the cut sides of the bun ({Q bun}). {TOAST}"},
-    {"t": "Assemble: bottom half, mustard ({Q mustard}), lettuce ({Q lettuce}), patty with cheese, tomato ({Q tomato}), top half. Serve with the fries."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the potatoes ({Q potato}) with the oil ({Q oil}), paprika and salt.",
+     "why": "Rinsing removes starch, and dry potatoes crisp up — wet ones steam."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Spread the potatoes in a single layer. {AIR 200 18}",
+     "sub": [
+      "Shake the basket every 6 min."
+     ],
+     "ok": "Golden and crisp outside, soft inside.",
+     "par": "While the fries cook, shape the patty.",
+     "warn": "An overloaded basket or wet potatoes give soft fries — cook in two batches."
+    },
+    {
+     "t": "Shape the ground beef ({Q beefmince}) into a patty 1 cm wider than the bun and 1.5 cm thick, and press a small dimple into the center with your finger. Season both sides with salt and pepper.",
+     "why": "The dimple stops the patty from puffing into a ball as it cooks."
+    },
+    {
+     "tool": "Grill pan, spatula, lid",
+     "t": "Cook the patty. {GRILL 8}",
+     "fire": "high",
+     "sub": [
+      "Turn once; a minute before the end, lay the cheese ({Q cheese}) on top and cover."
+     ],
+     "ok": "A dark crust, melted cheese and clear juices.",
+     "warn": "Don't press the patty with the spatula — the juices run out."
+    },
+    {
+     "tool": "Toaster or skillet",
+     "t": "Toast the cut sides of the bun ({Q bun}). {TOAST}"
+    },
+    {
+     "t": "Build the burger: bottom bun, mustard ({Q mustard}), lettuce ({Q lettuce}), patty with cheese, tomato ({Q tomato}), top bun. Serve with the fries."
+    }
    ],
-   "fix": "Soft fries — basket overcrowded or potatoes wet. Patty broke — turn only once the crust has set.",
-   "swap": "Beef — turkey (+1 egg in the mince). Mustard — ketchup or yogurt sauce."
+   "fix": "Patty fell apart — only turn it once the crust has set.",
+   "swap": "Beef — turkey (add 1 egg to the mixture). Mustard — ketchup or a yogurt sauce."
   },
   "de": {
    "prep": [
-    ["potato", "abbürsten, in 1 cm dicke Stäbchen schneiden, kalt abspülen und gründlich mit einem Tuch trocknen"],
-    ["tomato", "in Scheiben schneiden"],
-    ["lettuce", "waschen und trocknen"],
-    ["bun", "halbieren"]
+    [
+     "potato",
+     "abbürsten, in 1 cm dicke Stifte schneiden, mit kaltem Wasser abspülen und mit einem Tuch gründlich trocknen"
+    ],
+    [
+     "tomato",
+     "in Scheiben schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen und trocken tupfen"
+    ],
+    [
+     "bun",
+     "aufschneiden"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) mit Öl ({Q oil}), Paprikapulver und Salz mischen.", "why": "Trockene Kartoffeln werden knusprig, nasse dämpfen; das Abspülen entfernt Stärke."},
-    {"t": "In einer Lage verteilen. {AIR 200 18}", "sub": ["Den Korb alle 6 Minuten schütteln."], "ok": "Goldbraun, außen knusprig, innen weich.", "par": "Während die Pommes garen, das Patty formen."},
-    {"t": "Aus dem Hack ({Q beefmince}) ein Patty formen, 1 cm breiter als das Brötchen und 1,5 cm dick, und in der Mitte mit dem Daumen eine kleine Mulde drücken. Beidseitig salzen und pfeffern.", "why": "Die Mulde verhindert, dass sich das Patty zur Kugel wölbt."},
-    {"t": "Das Patty braten. {GRILL 8}", "fire": "high", "sub": ["Einmal wenden; eine Minute vor Schluss den Käse ({Q cheese}) darauflegen und zudecken."], "ok": "Dunkle Kruste, geschmolzener Käse, klarer Saft.", "why": "Das Patty nicht mit dem Pfannenwender drücken — sonst läuft der Saft heraus."},
-    {"t": "Die Schnittflächen des Brötchens ({Q bun}) rösten. {TOAST}"},
-    {"t": "Zusammensetzen: untere Hälfte, Senf ({Q mustard}), Salat ({Q lettuce}), Patty mit Käse, Tomate ({Q tomato}), obere Hälfte. Mit den Pommes servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Kartoffeln ({Q potato}) mit Öl ({Q oil}), Paprikapulver und Salz vermengen.",
+     "why": "Das Abspülen entfernt Stärke, und trockene Kartoffeln werden knusprig — nasse dämpfen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Kartoffeln in einer Lage verteilen. {AIR 200 18}",
+     "sub": [
+      "Den Korb alle 6 Min. schütteln."
+     ],
+     "ok": "Außen goldbraun und knusprig, innen weich.",
+     "par": "Während die Pommes garen, das Patty formen.",
+     "warn": "Ein überfüllter Korb oder nasse Kartoffeln ergeben weiche Pommes — in zwei Portionen garen."
+    },
+    {
+     "t": "Aus dem Rinderhack ({Q beefmince}) ein Patty formen, 1 cm breiter als das Brötchen und 1,5 cm dick, und in der Mitte mit dem Finger eine kleine Mulde eindrücken. Beidseitig salzen und pfeffern.",
+     "why": "Die Mulde verhindert, dass sich das Patty beim Braten zur Kugel wölbt."
+    },
+    {
+     "tool": "Grillpfanne, Pfannenwender, Deckel",
+     "t": "Das Patty braten. {GRILL 8}",
+     "fire": "high",
+     "sub": [
+      "Einmal wenden; eine Minute vor Ende den Käse ({Q cheese}) darauflegen und zudecken."
+     ],
+     "ok": "Dunkle Kruste, geschmolzener Käse, klarer Saft.",
+     "warn": "Das Patty nicht mit dem Pfannenwender flachdrücken — sonst läuft der Saft heraus."
+    },
+    {
+     "tool": "Toaster oder Pfanne",
+     "t": "Die Brötchenhälften ({Q bun}) auf der Schnittseite rösten. {TOAST}"
+    },
+    {
+     "t": "Den Burger aufbauen: untere Hälfte, Senf ({Q mustard}), Salat ({Q lettuce}), Patty mit Käse, Tomate ({Q tomato}), obere Hälfte. Mit den Pommes servieren."
+    }
    ],
-   "fix": "Pommes weich — Korb zu voll oder Kartoffeln nass. Patty zerbrochen — erst wenden, wenn die Kruste fest ist.",
-   "swap": "Rind — Pute (+1 Ei ins Hack). Senf — Ketchup oder Joghurtsoße."
+   "fix": "Patty zerfallen — erst wenden, wenn die Kruste fest ist.",
+   "swap": "Rind — Pute (1 Ei in die Masse geben). Senf — Ketchup oder Joghurtsoße."
   }
  },
  "tortilla-pizza": {
   "ru": {
    "prep": [
-    ["mozzarella", "порви на кусочки и промокни полотенцем"],
-    ["mushrooms", "нарежь тонкими пластинами"],
-    ["cherry", "разрежь пополам"],
-    ["turkeyham", "нарежь полосками"],
-    ["", "Включи духовку на максимум или аэрогриль; противень разогрей вместе с духовкой."]
+    [
+     "mozzarella",
+     "разорви на кусочки и промокни полотенцем"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими пластинами"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "turkeyham",
+     "нарежь полосками"
+    ],
+    [
+     "",
+     "Разогрей духовку на максимум вместе с противнем или включи аэрогриль."
+    ]
    ],
    "steps": [
-    {"t": "Смешай томатную пасту ({Q tomatopaste}) с 1 ст. л. воды и щепоткой трав, намажь тортилью ({Q tortilla}) тонким слоем, не доходя 1 см до края.", "why": "Толстый слой соуса размочит тортилью — нужно совсем немного."},
-    {"t": "Выложи ветчину ({Q turkeyham}), грибы ({Q mushrooms}), черри ({Q cherry}) и моцареллу ({Q mozzarella}).", "why": "Не перегружай — тонкая основа не выдержит много начинки."},
-    {"t": "Переложи тортилью на горячий противень. {BAKE 220 8}", "ok": "Края тортильи хрустят и потемнели, сыр пузырится с золотистыми пятнами."},
-    {"t": "Сразу посыпь рукколой ({Q arugula}), нарежь на 4 части и подавай."}
+    {
+     "tool": "Чашка, ложка",
+     "t": "Смешай томатную пасту ({Q tomatopaste}) с 1 ст. л. воды и щепоткой трав и намажь тортилью ({Q tortilla}) тонким слоем, не доходя 1 см до края.",
+     "warn": "Толстый слой соуса размочит тортилью — его нужно совсем немного."
+    },
+    {
+     "t": "Выложи ветчину ({Q turkeyham}), грибы ({Q mushrooms}), черри ({Q cherry}) и моцареллу ({Q mozzarella}).",
+     "why": "Не перегружай пиццу — тонкая основа не выдержит много начинки."
+    },
+    {
+     "tool": "Горячий противень, прихватки",
+     "t": "Переложи тортилью на горячий противень. {BAKE 220 8}",
+     "ok": "Края тортильи хрустят и потемнели, сыр пузырится и местами зарумянился.",
+     "warn": "Если края начали подгорать, а сыр ещё не расплавился, — в следующий раз сократи время на 2 мин и не клади много начинки."
+    },
+    {
+     "tool": "Нож для пиццы или большой нож",
+     "t": "Сразу посыпь рукколой ({Q arugula}), нарежь на 4 части и подавай."
+    }
    ],
-   "fix": "Середина мягкая — противень был холодный или много начинки. Края сгорели — уменьши время на 2 минуты.",
-   "swap": "Ветчина — курицей или тунцом. Грибы — болгарским перцем. Моцарелла — любым тянущимся сыром."
+   "fix": "Середина мягкая — противень был холодным или начинки слишком много.",
+   "swap": "Ветчину — курицей или тунцом. Грибы — болгарским перцем. Моцареллу — любым тянущимся сыром."
   },
   "en": {
    "prep": [
-    ["mozzarella", "tear into pieces and pat dry with a towel"],
-    ["mushrooms", "slice thinly"],
-    ["cherry", "halve"],
-    ["turkeyham", "cut into strips"],
-    ["", "Heat the oven to maximum or use the air fryer; heat the baking tray with the oven."]
+    [
+     "mozzarella",
+     "tear into pieces and pat dry with a towel"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "turkeyham",
+     "cut into strips"
+    ],
+    [
+     "",
+     "Preheat the oven to its highest setting with the sheet pan inside, or heat the air fryer."
+    ]
    ],
    "steps": [
-    {"t": "Mix the tomato paste ({Q tomatopaste}) with 1 tbsp water and a pinch of herbs and spread thinly over the tortilla ({Q tortilla}), stopping 1 cm from the edge.", "why": "A thick layer of sauce makes the tortilla soggy — use very little."},
-    {"t": "Top with the ham ({Q turkeyham}), mushrooms ({Q mushrooms}), cherry tomatoes ({Q cherry}) and mozzarella ({Q mozzarella}).", "why": "Don’t overload it — the thin base can’t take much topping."},
-    {"t": "Slide the tortilla onto the hot tray. {BAKE 220 8}", "ok": "The tortilla edges are crisp and darkened, the cheese bubbling with golden spots."},
-    {"t": "Scatter over the rocket ({Q arugula}) straight away, cut into 4 and serve."}
+    {
+     "tool": "Cup, spoon",
+     "t": "Mix the tomato paste ({Q tomatopaste}) with 1 tablespoon of water and a pinch of herbs and spread it thinly over the tortilla ({Q tortilla}), leaving a 1 cm border.",
+     "warn": "A thick layer of sauce makes the tortilla soggy — you only need a little."
+    },
+    {
+     "t": "Top with the turkey ham ({Q turkeyham}), mushrooms ({Q mushrooms}), cherry tomatoes ({Q cherry}) and mozzarella ({Q mozzarella}).",
+     "why": "Don't overload it — the thin base can't take much topping."
+    },
+    {
+     "tool": "Hot sheet pan, oven mitts",
+     "t": "Slide the tortilla onto the hot sheet pan. {BAKE 220 8}",
+     "ok": "The edges are crisp and darkened, and the cheese is bubbling with golden spots.",
+     "warn": "If the edges burn before the cheese melts, cut 2 min off next time and go lighter on the toppings."
+    },
+    {
+     "tool": "Pizza cutter or large knife",
+     "t": "Scatter the arugula ({Q arugula}) over straight away, cut into 4 and serve."
+    }
    ],
-   "fix": "Soft in the middle — the tray was cold or too much topping. Burnt edges — 2 minutes less.",
-   "swap": "Ham — chicken or tuna. Mushrooms — bell pepper. Mozzarella — any melting cheese."
+   "fix": "Soft middle — the pan was cold or there was too much topping.",
+   "swap": "Turkey ham — chicken or tuna. Mushrooms — bell pepper. Mozzarella — any melting cheese."
   },
   "de": {
    "prep": [
-    ["mozzarella", "in Stücke zupfen und mit einem Tuch trocken tupfen"],
-    ["mushrooms", "in dünne Scheiben schneiden"],
-    ["cherry", "halbieren"],
-    ["turkeyham", "in Streifen schneiden"],
-    ["", "Den Ofen auf höchste Stufe stellen oder die Heißluftfritteuse nehmen; das Blech mit vorheizen."]
+    [
+     "mozzarella",
+     "in Stücke zupfen und mit einem Tuch trocken tupfen"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "turkeyham",
+     "in Streifen schneiden"
+    ],
+    [
+     "",
+     "Den Ofen samt Backblech auf höchste Stufe vorheizen oder die Heißluftfritteuse einschalten."
+    ]
    ],
    "steps": [
-    {"t": "Tomatenmark ({Q tomatopaste}) mit 1 EL Wasser und einer Prise Kräuter verrühren und dünn auf die Tortilla ({Q tortilla}) streichen, 1 cm Rand lassen.", "why": "Eine dicke Soßenschicht weicht die Tortilla auf — nur sehr wenig nehmen."},
-    {"t": "Schinken ({Q turkeyham}), Pilze ({Q mushrooms}), Kirschtomaten ({Q cherry}) und Mozzarella ({Q mozzarella}) darauf verteilen.", "why": "Nicht überladen — der dünne Boden trägt nicht viel Belag."},
-    {"t": "Die Tortilla auf das heiße Blech geben. {BAKE 220 8}", "ok": "Die Ränder sind knusprig und dunkel, der Käse blubbert mit goldenen Flecken."},
-    {"t": "Sofort mit Rucola ({Q arugula}) bestreuen, in 4 Stücke schneiden und servieren."}
+    {
+     "tool": "Tasse, Löffel",
+     "t": "Das Tomatenmark ({Q tomatopaste}) mit 1 Esslöffel Wasser und einer Prise Kräuter verrühren und dünn auf der Tortilla ({Q tortilla}) verstreichen, dabei 1 cm Rand lassen.",
+     "warn": "Eine dicke Soßenschicht weicht die Tortilla auf — es braucht nur wenig."
+    },
+    {
+     "t": "Putenschinken ({Q turkeyham}), Pilze ({Q mushrooms}), Kirschtomaten ({Q cherry}) und Mozzarella ({Q mozzarella}) darauf verteilen.",
+     "why": "Nicht überladen — der dünne Boden trägt nicht viel Belag."
+    },
+    {
+     "tool": "Heißes Backblech, Ofenhandschuhe",
+     "t": "Die Tortilla auf das heiße Blech gleiten lassen. {BAKE 220 8}",
+     "ok": "Die Ränder sind knusprig und gebräunt, der Käse blubbert und hat goldene Flecken.",
+     "warn": "Verbrennen die Ränder, bevor der Käse schmilzt, beim nächsten Mal 2 Min. kürzer backen und weniger belegen."
+    },
+    {
+     "tool": "Pizzaschneider oder großes Messer",
+     "t": "Sofort mit Rucola ({Q arugula}) bestreuen, in 4 Stücke schneiden und servieren."
+    }
    ],
-   "fix": "In der Mitte weich — das Blech war kalt oder zu viel Belag. Ränder verbrannt — 2 Minuten kürzer.",
-   "swap": "Schinken — Hähnchen oder Thunfisch. Pilze — Paprika. Mozzarella — jeder schmelzende Käse."
+   "fix": "Mitte weich — das Blech war kalt oder es war zu viel Belag.",
+   "swap": "Putenschinken — Hähnchen oder Thunfisch. Pilze — Paprika. Mozzarella — beliebiger Schmelzkäse."
   }
  }
 }
