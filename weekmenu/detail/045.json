@@ -2,49 +2,148 @@
  "wb-chicken-fajitas": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь полосками толщиной 1 см"],
-    ["bellpepper", "удали семена и нарежь полосками"],
-    ["onion", "нарежь толстыми полукольцами"],
-    ["cilantro", "порежь"]
+    [
+     "chicken",
+     "нарежь полосками толщиной 1 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь полосками 1 см"
+    ],
+    [
+     "onion",
+     "нарежь толстыми перьями"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смешай курицу ({Q chicken}) с зирой, хлопьями чили, соком лайма ({Q lime}), солью и половиной масла ({Q oil 1/2}). Оставь на 10 минут."},
-    {"t": "Сильно разогрей сковороду и обжарь курицу в один слой. {FRY 6}", "fire": "high", "ok": "Курица с тёмными подпалинами, внутри белая без розового.", "sub": ["Выложи на тарелку."], "why": "Фахитас жарят быстро на сильном огне — так появляется вкус гриля."},
-    {"t": "В той же сковороде с остатком масла обжарь перец ({Q bellpepper}) и лук ({Q onion}). {FRY 5}", "fire": "high", "ok": "Овощи подпалились по краям, но ещё хрустят."},
-    {"t": "Верни курицу и перемешай."},
-    {"t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде и подавай с начинкой, йогуртом ({Q yogurt}) и кинзой ({Q cilantro})."}
+    {
+     "tool": "Миска",
+     "t": "Смешай курицу ({Q chicken}) с зирой, хлопьями чили, соком лайма ({Q lime}), солью и половиной масла ({Q oil 0.5}) и оставь на 10 мин."
+    },
+    {
+     "tool": "Большая сковорода, щипцы",
+     "t": "Сильно разогрей сковороду и обжарь курицу в один слой. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Переложи курицу на тарелку."
+     ],
+     "ok": "На курице тёмные подпалины, на разрезе она белая, без розового.",
+     "why": "Фахитас жарят быстро на сильном огне — так появляется вкус гриля."
+    },
+    {
+     "t": "В той же сковороде на оставшемся масле ({Q oil 0.5}) обжарь перец ({Q bellpepper}) и лук ({Q onion}). {FRY 5}",
+     "fire": "high",
+     "ok": "Овощи слегка зарумянились по краям, но ещё упругие."
+    },
+    {
+     "t": "Верни курицу в сковороду и перемешай."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде и подавай с начинкой, йогуртом ({Q yogurt}) и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Курица — говядиной или креветками. Йогурт — гуакамоле."
+   "swap": "Курицу — говядиной или креветками. Йогурт — гуакамоле."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into 1 cm strips"],
-    ["bellpepper", "deseed and cut into strips"],
-    ["onion", "cut into thick slices"],
-    ["cilantro", "chop"]
+    [
+     "chicken",
+     "cut into 1 cm strips"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into 1 cm strips"
+    ],
+    [
+     "onion",
+     "slice into thick wedges"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Mix the chicken ({Q chicken}) with cumin, chilli flakes, the lime juice ({Q lime}), salt and half the oil ({Q oil 1/2}). Leave for 10 minutes."},
-    {"t": "Heat a pan until very hot and fry the chicken in a single layer. {FRY 6}", "fire": "high", "ok": "The chicken is charred in places and white with no pink inside.", "sub": ["Set aside on a plate."], "why": "Fajitas cook fast over high heat — that’s where the grilled flavour comes from."},
-    {"t": "In the same pan with the rest of the oil fry the pepper ({Q bellpepper}) and onion ({Q onion}). {FRY 5}", "fire": "high", "ok": "The vegetables are charred at the edges but still crunchy."},
-    {"t": "Return the chicken and toss."},
-    {"t": "Warm the tortillas ({Q tortilla}) in a dry pan and serve with the filling, yogurt ({Q yogurt}) and cilantro ({Q cilantro})."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the chicken ({Q chicken}) with the cumin, chili flakes, lime juice ({Q lime}), salt and half the oil ({Q oil 0.5}) and leave for 10 min."
+    },
+    {
+     "tool": "Large skillet, tongs",
+     "t": "Get the skillet very hot and sear the chicken in a single layer. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Transfer the chicken to a plate."
+     ],
+     "ok": "The chicken has dark charred spots and is white inside with no pink.",
+     "why": "Fajitas are cooked fast over high heat — that's where the grilled flavor comes from."
+    },
+    {
+     "t": "In the same skillet, cook the bell pepper ({Q bellpepper}) and onion ({Q onion}) in the remaining oil ({Q oil 0.5}). {FRY 5}",
+     "fire": "high",
+     "ok": "The vegetables are browned at the edges but still crisp-tender."
+    },
+    {
+     "t": "Return the chicken to the skillet and toss."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortillas ({Q tortilla}) in a dry skillet and serve with the filling, yogurt ({Q yogurt}) and cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Chicken — beef or shrimp. Yogurt — guacamole."
   },
   "de": {
    "prep": [
-    ["chicken", "in 1 cm breite Streifen schneiden"],
-    ["bellpepper", "entkernen und in Streifen schneiden"],
-    ["onion", "in dicke Halbringe schneiden"],
-    ["cilantro", "hacken"]
+    [
+     "chicken",
+     "in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in dicke Spalten schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Hähnchen ({Q chicken}) mit Kreuzkümmel, Chiliflocken, Limettensaft ({Q lime}), Salz und der Hälfte des Öls ({Q oil 1/2}) mischen. 10 Minuten ziehen lassen."},
-    {"t": "Eine Pfanne stark erhitzen und das Hähnchen in einer Lage braten. {FRY 6}", "fire": "high", "ok": "Das Hähnchen hat dunkle Röststellen und ist innen weiß, ohne Rosa.", "sub": ["Auf einen Teller geben."], "why": "Fajitas werden schnell bei starker Hitze gebraten — daher das Grillaroma."},
-    {"t": "In derselben Pfanne mit dem restlichen Öl Paprika ({Q bellpepper}) und Zwiebel ({Q onion}) braten. {FRY 5}", "fire": "high", "ok": "Das Gemüse ist an den Rändern angeröstet, aber noch knackig."},
-    {"t": "Das Hähnchen zurückgeben und durchschwenken."},
-    {"t": "Tortillas ({Q tortilla}) in einer trockenen Pfanne erwärmen und mit Füllung, Joghurt ({Q yogurt}) und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Das Hähnchen ({Q chicken}) mit Kreuzkümmel, Chiliflocken, Limettensaft ({Q lime}), Salz und der Hälfte des Öls ({Q oil 0.5}) mischen und 10 Min. ziehen lassen."
+    },
+    {
+     "tool": "Große Pfanne, Zange",
+     "t": "Die Pfanne stark erhitzen und das Hähnchen in einer Schicht anbraten. {FRY 6}",
+     "fire": "high",
+     "sub": [
+      "Das Hähnchen auf einen Teller geben."
+     ],
+     "ok": "Das Hähnchen hat dunkle Röststellen und ist innen weiß, ohne Rosa.",
+     "why": "Fajitas werden schnell bei starker Hitze gebraten — daher kommt das Grillaroma."
+    },
+    {
+     "t": "In derselben Pfanne im restlichen Öl ({Q oil 0.5}) Paprika ({Q bellpepper}) und Zwiebel ({Q onion}) anbraten. {FRY 5}",
+     "fire": "high",
+     "ok": "Das Gemüse ist an den Rändern gebräunt, aber noch bissfest."
+    },
+    {
+     "t": "Das Hähnchen zurück in die Pfanne geben und mischen."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortillas ({Q tortilla}) in einer trockenen Pfanne erwärmen und mit der Füllung, Joghurt ({Q yogurt}) und Koriander ({Q cilantro}) servieren."
+    }
    ],
    "swap": "Hähnchen — Rind oder Garnelen. Joghurt — Guacamole."
   }
@@ -52,290 +151,917 @@
  "wb-chicken-gyros": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь тонкими кусочками"],
-    ["garlic", "натри; половину оставь для соуса"],
-    ["potato", "нарежь брусочками 1 см и обсуши"],
-    ["tomato", "нарежь дольками"],
-    ["onion", "нарежь тонкими полукольцами"],
-    ["cucumber", "натри и отожми"],
-    ["dill", "порежь"]
+    [
+     "chicken",
+     "нарежь тонкими кусочками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке; половину оставь для соуса"
+    ],
+    [
+     "potato",
+     "нарежь брусочками 1 см и обсуши"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "cucumber",
+     "натри на крупной тёрке и отожми"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Замаринуй курицу ({Q chicken}) с половиной чеснока, паприкой, солью и половиной масла ({Q oil 1/2}).", "why": "Даже 15 минут маринада делают курицу заметно вкуснее."},
-    {"t": "Перемешай картофель ({Q potato}) с остатком масла и солью. {AIR 200 18}", "sub": ["Встряхни корзину 2 раза."], "ok": "Картошка золотистая и хрустящая."},
-    {"t": "Обжарь курицу на сильно разогретой сковороде. {FRY 8}", "fire": "high", "ok": "Края кусочков подрумянились, сока не осталось."},
-    {"t": "Для соуса смешай огурец ({Q cucumber}), йогурт ({Q yogurt}), оставшийся чеснок, укроп ({Q dill}) и соль."},
-    {"t": "Прогрей питу ({Q pita}) и подавай с курицей, помидором ({Q tomato}), луком ({Q onion}), соусом и картошкой.", "par": "По-гречески картошку кладут прямо внутрь питы."}
+    {
+     "tool": "Миска",
+     "t": "Замаринуй курицу ({Q chicken}) с половиной чеснока, паприкой, солью и половиной масла ({Q oil 0.5}).",
+     "why": "Даже 15 мин в маринаде делают курицу заметно вкуснее."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Перемешай картофель ({Q potato}) с оставшимся маслом ({Q oil 0.5}) и солью и выложи в корзину. {AIR 200 18}",
+     "sub": [
+      "Встряхни корзину 2 раза."
+     ],
+     "ok": "Картофель золотистый и хрустящий.",
+     "warn": "Нет аэрогриля — запекай в духовке при 220 °C 25 мин."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Сильно разогрей сковороду и обжарь курицу. {FRY 8}",
+     "fire": "high",
+     "ok": "Края кусочков зарумянились, сока не осталось."
+    },
+    {
+     "tool": "Миска",
+     "t": "Для соуса смешай огурец ({Q cucumber}), йогурт ({Q yogurt}), оставшийся чеснок, укроп ({Q dill}) и соль."
+    },
+    {
+     "t": "Прогрей питу ({Q pita}) и подавай с курицей, помидором ({Q tomato}), луком ({Q onion}), соусом и картофелем.",
+     "par": "В Греции картофель кладут прямо в питу."
+    }
    ],
-   "swap": "Курица — свининой. Аэрогриль — духовка 220 °C, 25 минут."
+   "swap": "Курицу — свининой."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into thin pieces"],
-    ["garlic", "grate; keep half for the sauce"],
-    ["potato", "cut into 1 cm sticks and pat dry"],
-    ["tomato", "cut into wedges"],
-    ["onion", "slice thinly"],
-    ["cucumber", "grate and squeeze out"],
-    ["dill", "chop"]
+    [
+     "chicken",
+     "cut into thin pieces"
+    ],
+    [
+     "garlic",
+     "grate finely; keep half for the sauce"
+    ],
+    [
+     "potato",
+     "cut into 1 cm sticks and pat dry"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "cucumber",
+     "grate coarsely and squeeze dry"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Marinate the chicken ({Q chicken}) with half the garlic, paprika, salt and half the oil ({Q oil 1/2}).", "why": "Even 15 minutes of marinating makes the chicken noticeably tastier."},
-    {"t": "Toss the potatoes ({Q potato}) with the rest of the oil and salt. {AIR 200 18}", "sub": ["Shake the basket twice."], "ok": "The fries are golden and crisp."},
-    {"t": "Fry the chicken in a very hot pan. {FRY 8}", "fire": "high", "ok": "The edges are browned and no juice is left."},
-    {"t": "For the sauce mix the cucumber ({Q cucumber}), yogurt ({Q yogurt}), remaining garlic, dill ({Q dill}) and salt."},
-    {"t": "Warm the pita ({Q pita}) and serve with the chicken, tomato ({Q tomato}), onion ({Q onion}), sauce and fries.", "par": "The Greek way is to put the fries right inside the pita."}
+    {
+     "tool": "Bowl",
+     "t": "Marinate the chicken ({Q chicken}) with half the garlic, the paprika, salt and half the oil ({Q oil 0.5}).",
+     "why": "Even 15 min in the marinade makes a noticeable difference."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Toss the potato ({Q potato}) with the remaining oil ({Q oil 0.5}) and salt and put in the basket. {AIR 200 18}",
+     "sub": [
+      "Shake the basket twice."
+     ],
+     "ok": "The fries are golden and crisp.",
+     "warn": "No air fryer? Bake at 220 °C for 25 min."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Get the skillet very hot and cook the chicken. {FRY 8}",
+     "fire": "high",
+     "ok": "The edges are browned and no juices remain."
+    },
+    {
+     "tool": "Bowl",
+     "t": "For the sauce, mix the cucumber ({Q cucumber}), yogurt ({Q yogurt}), remaining garlic, dill ({Q dill}) and salt."
+    },
+    {
+     "t": "Warm the pita ({Q pita}) and serve with the chicken, tomato ({Q tomato}), onion ({Q onion}), sauce and fries.",
+     "par": "In Greece the fries go right inside the pita."
+    }
    ],
-   "swap": "Chicken — pork. No air fryer — oven at 220 °C for 25 minutes."
+   "swap": "Chicken — pork."
   },
   "de": {
    "prep": [
-    ["chicken", "in dünne Stücke schneiden"],
-    ["garlic", "reiben; die Hälfte für die Soße aufheben"],
-    ["potato", "in 1 cm dicke Stifte schneiden und trocken tupfen"],
-    ["tomato", "in Spalten schneiden"],
-    ["onion", "in dünne Halbringe schneiden"],
-    ["cucumber", "reiben und ausdrücken"],
-    ["dill", "hacken"]
+    [
+     "chicken",
+     "in dünne Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben; die Hälfte für die Soße aufheben"
+    ],
+    [
+     "potato",
+     "in 1 cm dicke Stifte schneiden und trocken tupfen"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "cucumber",
+     "grob reiben und ausdrücken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Hähnchen ({Q chicken}) mit der Hälfte des Knoblauchs, Paprikapulver, Salz und der Hälfte des Öls ({Q oil 1/2}) marinieren.", "why": "Schon 15 Minuten Marinade machen das Hähnchen deutlich aromatischer."},
-    {"t": "Kartoffeln ({Q potato}) mit dem restlichen Öl und Salz mischen. {AIR 200 18}", "sub": ["Den Korb zweimal schütteln."], "ok": "Die Pommes sind goldbraun und knusprig."},
-    {"t": "Das Hähnchen in einer sehr heißen Pfanne braten. {FRY 8}", "fire": "high", "ok": "Die Ränder sind gebräunt, es ist kein Saft mehr da."},
-    {"t": "Für die Soße Gurke ({Q cucumber}), Joghurt ({Q yogurt}), restlichen Knoblauch, Dill ({Q dill}) und Salz mischen."},
-    {"t": "Pita ({Q pita}) erwärmen und mit Hähnchen, Tomate ({Q tomato}), Zwiebel ({Q onion}), Soße und Pommes servieren.", "par": "Auf griechische Art kommen die Pommes direkt in die Pita."}
+    {
+     "tool": "Schüssel",
+     "t": "Das Hähnchen ({Q chicken}) mit der Hälfte des Knoblauchs, Paprika, Salz und der Hälfte des Öls ({Q oil 0.5}) marinieren.",
+     "why": "Schon 15 Min. Marinade machen einen spürbaren Unterschied."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Kartoffel ({Q potato}) mit dem restlichen Öl ({Q oil 0.5}) und Salz mischen und in den Korb geben. {AIR 200 18}",
+     "sub": [
+      "Den Korb zweimal schütteln."
+     ],
+     "ok": "Die Pommes sind goldbraun und knusprig.",
+     "warn": "Ohne Heißluftfritteuse im Ofen bei 220 °C 25 Min. backen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Pfanne stark erhitzen und das Hähnchen braten. {FRY 8}",
+     "fire": "high",
+     "ok": "Die Ränder sind gebräunt, es ist kein Saft mehr in der Pfanne."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Für die Soße Gurke ({Q cucumber}), Joghurt ({Q yogurt}), restlichen Knoblauch, Dill ({Q dill}) und Salz verrühren."
+    },
+    {
+     "t": "Die Pita ({Q pita}) erwärmen und mit Hähnchen, Tomate ({Q tomato}), Zwiebel ({Q onion}), Soße und Pommes servieren.",
+     "par": "In Griechenland kommen die Pommes direkt in die Pita."
+    }
    ],
-   "swap": "Hähnchen — Schwein. Ohne Heißluftfritteuse — Ofen 220 °C, 25 Minuten."
+   "swap": "Hähnchen — Schweinefleisch."
   }
  },
  "wb-chicken-karahi": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь кусками 4 см"],
-    ["garlic", "натри"],
-    ["ginger", "натри; немного нарежь соломкой для подачи"],
-    ["tomato", "нарежь мелко"],
-    ["chili", "разрежь вдоль; половину оставь для подачи"],
-    ["cilantro", "порежь"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "chicken",
+     "нарежь кусками 4 см"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке; немного нарежь тонкой соломкой для подачи"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chili",
+     "разрежь вдоль; половину оставь для подачи"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Натри курицу ({Q chicken}) чесноком ({Q garlic}), имбирём ({Q ginger}) и солью."},
-    {"t": "Обжарь на масле ({Q oil}) в глубокой сковороде. {FRY 6}", "fire": "high", "ok": "Курица побелела и местами подрумянилась."},
-    {"t": "Добавь помидоры ({Q tomato}) и половину чили ({Q chili}). {STEW 20}", "fire": "mid", "sub": ["Без крышки, помешивай и разминай помидоры лопаткой."], "ok": "Помидоры превратились в густой соус, по краям выступило масло.", "why": "Карахи готовят без воды — только на соке помидоров, поэтому соус такой насыщенный."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Поперчи, посыпь кинзой ({Q cilantro}), оставшимся чили и имбирём, подавай с рисом."}
+    {
+     "tool": "Миска",
+     "t": "Натри курицу ({Q chicken}) чесноком ({Q garlic}), имбирём ({Q ginger}) и солью."
+    },
+    {
+     "tool": "Глубокая сковорода или вок, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь курицу. {FRY 6}",
+     "fire": "high",
+     "ok": "Курица побелела и местами зарумянилась."
+    },
+    {
+     "t": "Добавь помидоры ({Q tomato}) и половину чили ({Q chili 0.5}) и туши без крышки, помешивая и разминая помидоры лопаткой. {STEW 20}",
+     "fire": "mid",
+     "ok": "Помидоры превратились в густой соус, по краям выступило масло.",
+     "why": "Карахи готовят без воды, только на соке помидоров, поэтому соус такой насыщенный.",
+     "par": "Пока тушится курица, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Поперчи курицу, посыпь кинзой ({Q cilantro}), оставшимся чили ({Q chili 0.5}) и соломкой имбиря и подавай с рисом."
+    }
    ],
-   "swap": "Рис — лепёшками. Для детей чили не добавляй в соус, а подай отдельно."
+   "swap": "Рис — лепёшками. Для детей не клади чили в соус, а подай его отдельно."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into 4 cm pieces"],
-    ["garlic", "grate"],
-    ["ginger", "grate; cut a little into matchsticks for serving"],
-    ["tomato", "chop finely"],
-    ["chili", "split lengthways; keep half for serving"],
-    ["cilantro", "chop"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "chicken",
+     "cut into 4 cm pieces"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "grate finely; cut a little into thin matchsticks for serving"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "chili",
+     "slit lengthwise; keep half for serving"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Rub the chicken ({Q chicken}) with the garlic ({Q garlic}), ginger ({Q ginger}) and salt."},
-    {"t": "Fry in the oil ({Q oil}) in a deep pan. {FRY 6}", "fire": "high", "ok": "The chicken has turned white and browned in places."},
-    {"t": "Add the tomatoes ({Q tomato}) and half the chilli ({Q chili}). {STEW 20}", "fire": "mid", "sub": ["Uncovered; stir and crush the tomatoes with the spatula."], "ok": "The tomatoes have become a thick sauce and oil shows at the edges.", "why": "Karahi has no water — just tomato juice, which is why the sauce is so rich."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Season with pepper, sprinkle with the cilantro ({Q cilantro}), remaining chilli and ginger and serve with the rice."}
+    {
+     "tool": "Bowl",
+     "t": "Rub the chicken ({Q chicken}) with the garlic ({Q garlic}), ginger ({Q ginger}) and salt."
+    },
+    {
+     "tool": "Deep skillet or wok, spatula",
+     "t": "Heat the oil ({Q oil}) and sear the chicken. {FRY 6}",
+     "fire": "high",
+     "ok": "The chicken has turned white and browned in spots."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomato}) and half the chilies ({Q chili 0.5}) and cook uncovered, stirring and mashing the tomatoes with the spatula. {STEW 20}",
+     "fire": "mid",
+     "ok": "The tomatoes have cooked down to a thick sauce and oil is pooling at the edges.",
+     "why": "Karahi is cooked without water, only in tomato juice, which is why the sauce is so rich.",
+     "par": "While the chicken cooks, make the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Season the chicken with pepper, scatter over the cilantro ({Q cilantro}), the remaining chilies ({Q chili 0.5}) and ginger matchsticks and serve with the rice."
+    }
    ],
-   "swap": "Rice — flatbreads. For kids, leave the chilli out of the sauce and serve it on the side."
+   "swap": "Rice — flatbread. For kids, leave the chili out of the sauce and serve it on the side."
   },
   "de": {
    "prep": [
-    ["chicken", "in 4 cm große Stücke schneiden"],
-    ["garlic", "reiben"],
-    ["ginger", "reiben; etwas zum Servieren in Stifte schneiden"],
-    ["tomato", "fein hacken"],
-    ["chili", "längs halbieren; die Hälfte zum Servieren aufheben"],
-    ["cilantro", "hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "chicken",
+     "in 4 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "fein reiben; ein wenig in feine Streifen schneiden zum Servieren"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "längs aufschlitzen; die Hälfte zum Servieren aufheben"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Hähnchen ({Q chicken}) mit Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und Salz einreiben."},
-    {"t": "Im Öl ({Q oil}) in einer tiefen Pfanne braten. {FRY 6}", "fire": "high", "ok": "Das Hähnchen ist weiß und stellenweise gebräunt."},
-    {"t": "Tomaten ({Q tomato}) und die Hälfte der Chili ({Q chili}) dazugeben. {STEW 20}", "fire": "mid", "sub": ["Ohne Deckel; rühren und die Tomaten mit dem Wender zerdrücken."], "ok": "Die Tomaten sind zu einer dicken Soße geworden, am Rand tritt Öl aus.", "why": "Karahi wird ohne Wasser gekocht — nur im Tomatensaft, daher die kräftige Soße."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Pfeffern, mit Koriander ({Q cilantro}), restlicher Chili und Ingwer bestreuen und mit Reis servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Das Hähnchen ({Q chicken}) mit Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und Salz einreiben."
+    },
+    {
+     "tool": "Tiefe Pfanne oder Wok, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Hähnchen anbraten. {FRY 6}",
+     "fire": "high",
+     "ok": "Das Hähnchen ist weiß geworden und stellenweise gebräunt."
+    },
+    {
+     "t": "Tomaten ({Q tomato}) und die Hälfte der Chilis ({Q chili 0.5}) zugeben und ohne Deckel garen, dabei rühren und die Tomaten mit dem Pfannenwender zerdrücken. {STEW 20}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind zu einer dicken Soße eingekocht, am Rand tritt Öl aus.",
+     "why": "Karahi wird ohne Wasser gekocht, nur im Tomatensaft — deshalb ist die Soße so kräftig.",
+     "par": "Während das Hähnchen gart, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Das Hähnchen pfeffern, mit Koriander ({Q cilantro}), den restlichen Chilis ({Q chili 0.5}) und den Ingwerstreifen bestreuen und mit Reis servieren."
+    }
    ],
-   "swap": "Reis — Fladenbrot. Für Kinder Chili nicht in die Soße, sondern separat reichen."
+   "swap": "Reis — Fladenbrot. Für Kinder die Chili nicht in die Soße geben, sondern separat reichen."
   }
  },
  "wb-chicken-paprikash": {
   "ru": {
    "prep": [
-    ["onion", "нарежь очень мелко"],
-    ["chickenthigh", "нарежь кусками 4 см"],
-    ["bellpepper", "нарежь полосками"],
-    ["parsley", "порежь"],
-    ["", "Поставь кастрюлю с подсоленной водой для галушек."]
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "chickenthigh",
+     "нарежь кусками 4 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Поставь кастрюлю с подсоленной водой для галушек."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 6}", "fire": "mid", "ok": "Лук мягкий и золотистый."},
-    {"t": "Сними сковороду с огня, всыпь щедрую ложку паприки и перемешай.", "why": "Паприка горит за секунды и становится горькой — поэтому снимаем с огня."},
-    {"t": "Добавь курицу ({Q chickenthigh}), перец ({Q bellpepper}), соль и воду ({ML 100}), верни на огонь. {STEW 25}", "fire": "low", "sub": ["Под крышкой."], "ok": "Курица мягкая, соус ярко-красный."},
-    {"t": "Для галушек смешай муку ({G 50}), яйцо ({Q egg}), соль и 2–3 ложки воды.", "ok": "Тесто густое и липкое, медленно стекает с ложки."},
-    {"t": "Отщипывай тесто чайной ложкой в кипящую воду. {BOIL 3}", "fire": "high", "sub": ["Окунай ложку в воду, чтобы тесто не прилипало."], "ok": "Галушки всплыли и стали упругими."},
-    {"t": "Смешай сметану ({Q sourcream}) с оставшейся мукой ({G 5}), вмешай в соус и прогрей, не доводя до кипения.", "fire": "low", "why": "Мука не даёт сметане свернуться, а кипение всё равно может её разделить."},
-    {"t": "Подавай курицу с галушками, посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), помешивая. {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Сними сотейник с огня, всыпь 1 ст. л. паприки с горкой и перемешай.",
+     "warn": "Паприка горит за секунды и становится горькой — поэтому её добавляют не на огне."
+    },
+    {
+     "t": "Добавь курицу ({Q chickenthigh}), перец ({Q bellpepper}), соль и воду ({ML 100}), верни на огонь и накрой крышкой. {STEW 25}",
+     "fire": "low",
+     "ok": "Сок курицы прозрачный при надрезе, соус ярко-красный.",
+     "par": "Пока тушится курица, приготовь галушки."
+    },
+    {
+     "tool": "Миска, ложка",
+     "t": "Для галушек смешай муку ({G 50}), яйцо ({Q egg}), соль и 2–3 ст. л. воды.",
+     "ok": "Тесто густое и липкое, медленно стекает с ложки."
+    },
+    {
+     "tool": "Чайная ложка, шумовка",
+     "t": "Отщипывай тесто чайной ложкой в кипящую воду. {BOIL 3}",
+     "fire": "high",
+     "sub": [
+      "Окунай ложку в воду, чтобы тесто не прилипало."
+     ],
+     "ok": "Галушки всплыли и стали упругими."
+    },
+    {
+     "t": "Смешай сметану ({Q sourcream}) с оставшейся мукой ({G 5}), вмешай в соус и прогрей, не доводя до кипения.",
+     "fire": "low",
+     "why": "Мука не даёт сметане свернуться, но при кипении она всё равно может расслоиться."
+    },
+    {
+     "t": "Подавай курицу с галушками и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Галушки — макаронами или рисом. Добавь помидор к перцу."
+   "swap": "Галушки — макаронами или рисом. К перцу можно добавить помидор."
   },
   "en": {
    "prep": [
-    ["onion", "chop very finely"],
-    ["chickenthigh", "cut into 4 cm pieces"],
-    ["bellpepper", "cut into strips"],
-    ["parsley", "chop"],
-    ["", "Put a pan of salted water on for the dumplings."]
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "chickenthigh",
+     "cut into 4 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "cut into 1 cm strips"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Put a pot of salted water on for the dumplings."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 6}", "fire": "mid", "ok": "The onion is soft and golden."},
-    {"t": "Take the pan off the heat, stir in a generous spoon of paprika.", "why": "Paprika burns in seconds and turns bitter — hence off the heat."},
-    {"t": "Add the chicken ({Q chickenthigh}), pepper ({Q bellpepper}), salt and water ({ML 100}) and return to the heat. {STEW 25}", "fire": "low", "sub": ["Covered."], "ok": "The chicken is tender and the sauce bright red."},
-    {"t": "For the dumplings mix flour ({G 50}), the egg ({Q egg}), salt and 2–3 spoons of water.", "ok": "The dough is thick and sticky and drops slowly from a spoon."},
-    {"t": "Drop small pieces of dough into the boiling water with a teaspoon. {BOIL 3}", "fire": "high", "sub": ["Dip the spoon in the water so the dough doesn’t stick."], "ok": "The dumplings have floated up and are springy."},
-    {"t": "Mix the sour cream ({Q sourcream}) with the remaining flour ({G 5}), stir into the sauce and heat through without boiling.", "fire": "low", "why": "The flour stops the sour cream curdling, but boiling can still split it."},
-    {"t": "Serve the chicken with the dumplings and sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), stirring. {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Take the pan off the heat, add a heaped tablespoon of paprika and stir.",
+     "warn": "Paprika burns in seconds and turns bitter — that's why it goes in off the heat."
+    },
+    {
+     "t": "Add the chicken ({Q chickenthigh}), bell pepper ({Q bellpepper}), salt and water ({ML 100}), return to the heat and cover. {STEW 25}",
+     "fire": "low",
+     "ok": "The chicken juices run clear when cut and the sauce is bright red.",
+     "par": "While the chicken simmers, make the dumplings."
+    },
+    {
+     "tool": "Bowl, spoon",
+     "t": "For the dumplings, mix the flour ({G 50}), egg ({Q egg}), salt and 2–3 tbsp water.",
+     "ok": "The batter is thick and sticky and drops slowly from the spoon."
+    },
+    {
+     "tool": "Teaspoon, slotted spoon",
+     "t": "Drop small bits of batter into the boiling water with a teaspoon. {BOIL 3}",
+     "fire": "high",
+     "sub": [
+      "Dip the spoon in the water so the batter doesn't stick."
+     ],
+     "ok": "The dumplings have floated up and are springy."
+    },
+    {
+     "t": "Mix the sour cream ({Q sourcream}) with the remaining flour ({G 5}), stir into the sauce and heat through without boiling.",
+     "fire": "low",
+     "why": "Flour keeps the sour cream from curdling, but boiling can still make it split."
+    },
+    {
+     "t": "Serve the chicken with the dumplings and sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Dumplings — pasta or rice. Add a tomato with the pepper."
+   "swap": "Dumplings — noodles or rice. Add tomato with the pepper."
   },
   "de": {
    "prep": [
-    ["onion", "sehr fein hacken"],
-    ["chickenthigh", "in 4 cm große Stücke schneiden"],
-    ["bellpepper", "in Streifen schneiden"],
-    ["parsley", "hacken"],
-    ["", "Einen Topf Salzwasser für die Nockerl aufsetzen."]
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "chickenthigh",
+     "in 4 cm große Stücke schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Einen Topf Salzwasser für die Nockerl aufsetzen."
+    ]
    ],
    "steps": [
-    {"t": "Die Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "mid", "ok": "Die Zwiebel ist weich und goldgelb."},
-    {"t": "Pfanne vom Herd nehmen und einen großzügigen Löffel Paprikapulver einrühren.", "why": "Paprika verbrennt in Sekunden und wird bitter — deshalb vom Herd."},
-    {"t": "Hähnchen ({Q chickenthigh}), Paprika ({Q bellpepper}), Salz und Wasser ({ML 100}) dazugeben und zurück auf den Herd. {STEW 25}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Hähnchen ist zart, die Soße leuchtend rot."},
-    {"t": "Für die Nockerl Mehl ({G 50}), Ei ({Q egg}), Salz und 2–3 Löffel Wasser verrühren.", "ok": "Der Teig ist dick und klebrig und fällt langsam vom Löffel."},
-    {"t": "Mit einem Teelöffel kleine Stücke ins kochende Wasser geben. {BOIL 3}", "fire": "high", "sub": ["Den Löffel ins Wasser tauchen, damit der Teig nicht klebt."], "ok": "Die Nockerl sind aufgestiegen und elastisch."},
-    {"t": "Schmand ({Q sourcream}) mit dem restlichen Mehl ({G 5}) verrühren, in die Soße geben und erhitzen, ohne zu kochen.", "fire": "low", "why": "Das Mehl verhindert das Ausflocken, Kochen kann den Schmand trotzdem trennen."},
-    {"t": "Hähnchen mit Nockerln servieren und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldgelb."
+    },
+    {
+     "t": "Die Pfanne vom Herd nehmen, einen gehäuften EL Paprikapulver einrühren.",
+     "warn": "Paprika verbrennt in Sekunden und wird bitter — deshalb kommt er neben dem Herd hinein."
+    },
+    {
+     "t": "Hähnchen ({Q chickenthigh}), Paprika ({Q bellpepper}), Salz und Wasser ({ML 100}) zugeben, zurück auf den Herd stellen und zudecken. {STEW 25}",
+     "fire": "low",
+     "ok": "Der Fleischsaft ist beim Anschneiden klar, die Soße leuchtend rot.",
+     "par": "Während das Hähnchen schmort, die Nockerl zubereiten."
+    },
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Für die Nockerl Mehl ({G 50}), Ei ({Q egg}), Salz und 2–3 EL Wasser verrühren.",
+     "ok": "Der Teig ist dick und klebrig und fließt langsam vom Löffel."
+    },
+    {
+     "tool": "Teelöffel, Schaumlöffel",
+     "t": "Mit einem Teelöffel kleine Teigstücke ins kochende Wasser stechen. {BOIL 3}",
+     "fire": "high",
+     "sub": [
+      "Den Löffel ins Wasser tauchen, damit der Teig nicht klebt."
+     ],
+     "ok": "Die Nockerl schwimmen oben und sind fest."
+    },
+    {
+     "t": "Schmand ({Q sourcream}) mit dem restlichen Mehl ({G 5}) verrühren, in die Soße geben und erhitzen, ohne zu kochen.",
+     "fire": "low",
+     "why": "Mehl verhindert, dass der Schmand gerinnt, beim Kochen kann er aber trotzdem ausflocken."
+    },
+    {
+     "t": "Das Hähnchen mit den Nockerln servieren und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Nockerl — Nudeln oder Reis. Eine Tomate zur Paprika geben."
+   "swap": "Nockerl — Nudeln oder Reis. Tomate zur Paprika geben."
   }
  },
  "wb-chicken-parmigiana": {
   "ru": {
    "prep": [
-    ["chicken", "разрежь филе вдоль на два тонких пласта или отбей под плёнкой до 1 см; посоли и поперчи"],
-    ["egg", "взбей в тарелке"],
-    ["parmesan", "натри; половину смешай с сухарями"],
-    ["garlic", "натри"],
-    ["mozzarella", "нарежь ломтиками"]
+    [
+     "chicken",
+     "разрежь филе вдоль на два тонких пласта или отбей под плёнкой до толщины 1 см; посоли и поперчи"
+    ],
+    [
+     "egg",
+     "взбей в глубокой тарелке"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке; половину смешай с сухарями"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "mozzarella",
+     "нарежь ломтиками"
+    ]
    ],
    "steps": [
-    {"t": "Обмакни курицу ({Q chicken}) в яйцо ({Q egg}), затем в сухари ({Q breadcrumbs}) с пармезаном, плотно прижимая. Сбрызни маслом ({Q oil}).", "why": "Одинаковая толщина — и курица прожарится, не пересохнув."},
-    {"t": "{AIR 200 10}", "ok": "Панировка золотистая и хрустит."},
-    {"t": "Смешай томаты ({Q tomatoescan}) с чесноком ({Q garlic}), травами и солью."},
-    {"t": "Выложи курицу в форму, сверху соус, моцарелла ({Q mozzarella}) и оставшийся пармезан. {BAKE 200 10}", "ok": "Сыр расплавился и пузырится.", "why": "Соус кладём только сверху, чтобы панировка снизу осталась хрустящей."},
-    {"t": "Отвари пасту ({Q pasta}). {BOIL 10}", "fire": "high"},
-    {"t": "Подавай курицу с пастой, посыпав базиликом ({Q basil})."}
+    {
+     "tool": "Две глубокие тарелки",
+     "t": "Обмакни курицу ({Q chicken}) в яйцо ({Q egg}), затем в сухари ({Q breadcrumbs}) с пармезаном, плотно прижимая. Сбрызни маслом ({Q oil}).",
+     "why": "При одинаковой толщине курица прожарится и не пересохнет."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи курицу в корзину. {AIR 200 10}",
+     "ok": "Панировка золотистая и хрустит.",
+     "warn": "Нет аэрогриля — жарь на сковороде по 3 мин с каждой стороны."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай томаты ({Q tomatoescan}) с чесноком ({Q garlic}), травами и солью."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи курицу в форму, сверху — соус, моцареллу ({Q mozzarella}) и оставшийся пармезан, и запекай. {BAKE 200 10}",
+     "ok": "Сыр расплавился и пузырится.",
+     "why": "Соус кладут только сверху, чтобы панировка снизу осталась хрустящей.",
+     "par": "Пока запекается курица, отвари пасту."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "ok": "Паста аль денте — упругая в середине."
+    },
+    {
+     "t": "Подавай курицу с пастой и посыпь базиликом ({Q basil})."
+    }
    ],
-   "swap": "Аэрогриль — сковорода: жарь по 3 минуты с каждой стороны. Курица — баклажаном."
+   "swap": "Курицу — баклажаном."
   },
   "en": {
    "prep": [
-    ["chicken", "slice the fillet horizontally into two thin pieces or pound under cling film to 1 cm; season"],
-    ["egg", "beat in a shallow dish"],
-    ["parmesan", "grate; mix half with the breadcrumbs"],
-    ["garlic", "grate"],
-    ["mozzarella", "slice"]
+    [
+     "chicken",
+     "slice the breast horizontally into two thin cutlets or pound under plastic wrap to 1 cm; season with salt and pepper"
+    ],
+    [
+     "egg",
+     "beat in a shallow bowl"
+    ],
+    [
+     "parmesan",
+     "grate finely; mix half with the breadcrumbs"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "mozzarella",
+     "slice"
+    ]
    ],
    "steps": [
-    {"t": "Dip the chicken ({Q chicken}) in the egg ({Q egg}), then press firmly into the breadcrumbs ({Q breadcrumbs}) mixed with parmesan. Spray with the oil ({Q oil}).", "why": "Even thickness lets the chicken cook through without drying out."},
-    {"t": "{AIR 200 10}", "ok": "The crumb is golden and crisp."},
-    {"t": "Mix the tomatoes ({Q tomatoescan}) with the garlic ({Q garlic}), herbs and salt."},
-    {"t": "Put the chicken in a dish and top with the sauce, mozzarella ({Q mozzarella}) and the rest of the parmesan. {BAKE 200 10}", "ok": "The cheese is melted and bubbling.", "why": "Sauce only on top, so the crumb underneath stays crisp."},
-    {"t": "Boil the pasta ({Q pasta}). {BOIL 10}", "fire": "high"},
-    {"t": "Serve the chicken with the pasta, sprinkled with basil ({Q basil})."}
+    {
+     "tool": "Two shallow bowls",
+     "t": "Dip the chicken ({Q chicken}) in the egg ({Q egg}), then press firmly into the breadcrumbs ({Q breadcrumbs}) and parmesan. Drizzle with the oil ({Q oil}).",
+     "why": "An even thickness means the chicken cooks through without drying out."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Put the chicken in the basket. {AIR 200 10}",
+     "ok": "The coating is golden and crisp.",
+     "warn": "No air fryer? Pan-fry 3 min per side."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the tomatoes ({Q tomatoescan}) with the garlic ({Q garlic}), herbs and salt."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Lay the chicken in the dish, top with the sauce, mozzarella ({Q mozzarella}) and the remaining parmesan and bake. {BAKE 200 10}",
+     "ok": "The cheese is melted and bubbling.",
+     "why": "The sauce goes only on top so the coating underneath stays crisp.",
+     "par": "While the chicken bakes, cook the pasta."
+    },
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "ok": "The pasta is al dente — firm at the center."
+    },
+    {
+     "t": "Serve the chicken with the pasta and sprinkle with basil ({Q basil})."
+    }
    ],
-   "swap": "No air fryer — pan-fry 3 minutes each side. Chicken — eggplant."
+   "swap": "Chicken — eggplant."
   },
   "de": {
    "prep": [
-    ["chicken", "das Filet waagerecht in zwei dünne Scheiben schneiden oder unter Folie auf 1 cm plattieren; würzen"],
-    ["egg", "in einem tiefen Teller verquirlen"],
-    ["parmesan", "reiben; die Hälfte mit den Semmelbröseln mischen"],
-    ["garlic", "reiben"],
-    ["mozzarella", "in Scheiben schneiden"]
+    [
+     "chicken",
+     "das Filet waagerecht in zwei dünne Schnitzel schneiden oder unter Folie auf 1 cm plattieren; salzen und pfeffern"
+    ],
+    [
+     "egg",
+     "in einem tiefen Teller verquirlen"
+    ],
+    [
+     "parmesan",
+     "fein reiben; die Hälfte mit den Bröseln mischen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "mozzarella",
+     "in Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Hähnchen ({Q chicken}) durch das Ei ({Q egg}) ziehen und fest in die Brösel ({Q breadcrumbs}) mit Parmesan drücken. Mit Öl ({Q oil}) besprühen.", "why": "Gleiche Dicke — das Hähnchen gart durch, ohne auszutrocknen."},
-    {"t": "{AIR 200 10}", "ok": "Die Panade ist goldbraun und knusprig."},
-    {"t": "Tomaten ({Q tomatoescan}) mit Knoblauch ({Q garlic}), Kräutern und Salz mischen."},
-    {"t": "Hähnchen in eine Form legen, mit Soße, Mozzarella ({Q mozzarella}) und restlichem Parmesan belegen. {BAKE 200 10}", "ok": "Der Käse ist geschmolzen und blubbert.", "why": "Soße nur obendrauf, damit die Panade unten knusprig bleibt."},
-    {"t": "Pasta ({Q pasta}) kochen. {BOIL 10}", "fire": "high"},
-    {"t": "Hähnchen mit Pasta servieren und mit Basilikum ({Q basil}) bestreuen."}
+    {
+     "tool": "Zwei tiefe Teller",
+     "t": "Das Hähnchen ({Q chicken}) durchs Ei ({Q egg}) ziehen und fest in die Semmelbrösel ({Q breadcrumbs}) mit Parmesan drücken. Mit dem Öl ({Q oil}) beträufeln.",
+     "why": "Bei gleicher Dicke gart das Hähnchen durch, ohne auszutrocknen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Das Hähnchen in den Korb legen. {AIR 200 10}",
+     "ok": "Die Panade ist goldbraun und knusprig.",
+     "warn": "Ohne Heißluftfritteuse in der Pfanne pro Seite 3 Min. braten."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Tomaten ({Q tomatoescan}) mit Knoblauch ({Q garlic}), Kräutern und Salz verrühren."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Das Hähnchen in die Form legen, mit Soße, Mozzarella ({Q mozzarella}) und dem restlichen Parmesan bedecken und überbacken. {BAKE 200 10}",
+     "ok": "Der Käse ist geschmolzen und blubbert.",
+     "why": "Die Soße kommt nur obendrauf, damit die Panade unten knusprig bleibt.",
+     "par": "Während das Hähnchen überbacken wird, die Pasta kochen."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "ok": "Die Pasta ist al dente — in der Mitte noch bissfest."
+    },
+    {
+     "t": "Das Hähnchen mit der Pasta servieren und mit Basilikum ({Q basil}) bestreuen."
+    }
    ],
-   "swap": "Ohne Heißluftfritteuse — in der Pfanne je Seite 3 Minuten braten. Hähnchen — Aubergine."
+   "swap": "Hähnchen — Aubergine."
   }
  },
  "wb-chicken-tagine": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь кусками 4 см, посыпь куркумой, зирой, солью и перцем"],
-    ["onion", "нарежь полукольцами"],
-    ["carrot", "нарежь толстыми кружками"],
-    ["ginger", "натри"],
-    ["garlic", "нарежь мелко"],
-    ["lemon", "нарежь тонкими дольками"],
-    ["cilantro", "порежь"]
+    [
+     "chicken",
+     "нарежь кусками 4 см и посыпь куркумой, зирой, солью и перцем"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "carrot",
+     "нарежь толстыми кружками"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "нарежь тонкими дольками"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь курицу ({Q chicken}) на масле ({Q oil}) в сотейнике, затем добавь лук ({Q onion}), морковь ({Q carrot}), имбирь ({Q ginger}) и чеснок ({Q garlic}). {FRY 6}", "fire": "midhigh", "ok": "Курица подрумянилась, специи пахнут ярко."},
-    {"t": "Влей воду ({ML 150}), добавь оливки ({Q olives}) и дольки лимона ({Q lemon}). {STEW 25}", "fire": "low", "sub": ["Под крышкой."], "ok": "Морковь мягкая, соус чуть загустел.", "why": "Лимон с кожурой даёт соусу ту самую марокканскую горчинку — как консервированный лимон."},
-    {"t": "Залей кускус ({Q couscous}) кипятком в пропорции 1:1,5 с солью и накрой на 5 минут, затем разрыхли вилкой."},
-    {"t": "Подавай курицу с соусом на кускусе, посыпь кинзой ({Q cilantro})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь курицу ({Q chicken}), затем добавь лук ({Q onion}), морковь ({Q carrot}), имбирь ({Q ginger}) и чеснок ({Q garlic}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Курица зарумянилась, специи дали аромат."
+    },
+    {
+     "t": "Влей воду ({ML 150}), добавь оливки ({Q olives}) и дольки лимона ({Q lemon}) и накрой крышкой. {STEW 25}",
+     "fire": "low",
+     "ok": "Нож входит в морковь легко, соус слегка загустел.",
+     "why": "Лимон с кожурой даёт соусу ту самую марокканскую горчинку, как солёный лимон."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Залей кускус ({Q couscous}) подсоленным кипятком — в полтора раза больше по объёму, — накрой на 5 мин, затем разрыхли вилкой.",
+     "ok": "Кускус впитал всю воду и рассыпчатый."
+    },
+    {
+     "t": "Подавай курицу с соусом на кускусе и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь горсть кураги или изюма для сладости. Кускус — булгуром."
+   "swap": "Для сладости добавь горсть кураги или изюма. Кускус — булгуром."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into 4 cm pieces and season with turmeric, cumin, salt and pepper"],
-    ["onion", "slice"],
-    ["carrot", "cut into thick rounds"],
-    ["ginger", "grate"],
-    ["garlic", "chop finely"],
-    ["lemon", "cut into thin wedges"],
-    ["cilantro", "chop"]
+    [
+     "chicken",
+     "cut into 4 cm pieces and season with the turmeric, cumin, salt and pepper"
+    ],
+    [
+     "onion",
+     "slice into half-moons"
+    ],
+    [
+     "carrot",
+     "cut into thick rounds"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "cut into thin wedges"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Brown the chicken ({Q chicken}) in the oil ({Q oil}) in a deep pan, then add the onion ({Q onion}), carrot ({Q carrot}), ginger ({Q ginger}) and garlic ({Q garlic}). {FRY 6}", "fire": "midhigh", "ok": "The chicken is browned and the spices smell vivid."},
-    {"t": "Pour in the water ({ML 150}) and add the olives ({Q olives}) and lemon wedges ({Q lemon}). {STEW 25}", "fire": "low", "sub": ["Covered."], "ok": "The carrot is soft and the sauce slightly thickened.", "why": "Lemon with its peel gives the sauce that Moroccan bitter note, like preserved lemon."},
-    {"t": "Pour boiling salted water over the couscous ({Q couscous}) at 1:1.5, cover for 5 minutes, then fluff with a fork."},
-    {"t": "Serve the chicken and sauce on the couscous, sprinkled with cilantro ({Q cilantro})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the chicken ({Q chicken}), then add the onion ({Q onion}), carrot ({Q carrot}), ginger ({Q ginger}) and garlic ({Q garlic}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The chicken is browned and the spices are fragrant."
+    },
+    {
+     "t": "Pour in the water ({ML 150}), add the olives ({Q olives}) and lemon wedges ({Q lemon}) and cover. {STEW 25}",
+     "fire": "low",
+     "ok": "The carrots are tender when pierced with a knife and the sauce has thickened slightly.",
+     "why": "Lemon with its peel gives the sauce that Moroccan bitterness, like preserved lemon."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Pour salted boiling water over the couscous ({Q couscous}) — 1.5 times its volume — cover for 5 min, then fluff with a fork.",
+     "ok": "The couscous has absorbed all the water and is fluffy."
+    },
+    {
+     "t": "Serve the chicken and sauce over the couscous and sprinkle with cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Add a handful of dried apricots or raisins for sweetness. Couscous — bulgur."
   },
   "de": {
    "prep": [
-    ["chicken", "in 4 cm große Stücke schneiden und mit Kurkuma, Kreuzkümmel, Salz und Pfeffer würzen"],
-    ["onion", "in Halbringe schneiden"],
-    ["carrot", "in dicke Scheiben schneiden"],
-    ["ginger", "reiben"],
-    ["garlic", "fein hacken"],
-    ["lemon", "in dünne Spalten schneiden"],
-    ["cilantro", "hacken"]
+    [
+     "chicken",
+     "in 4 cm große Stücke schneiden und mit Kurkuma, Kreuzkümmel, Salz und Pfeffer würzen"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "carrot",
+     "in dicke Scheiben schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "in dünne Spalten schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Hähnchen ({Q chicken}) im Öl ({Q oil}) in einem Schmortopf anbraten, dann Zwiebel ({Q onion}), Karotte ({Q carrot}), Ingwer ({Q ginger}) und Knoblauch ({Q garlic}) dazugeben. {FRY 6}", "fire": "midhigh", "ok": "Das Hähnchen ist gebräunt, die Gewürze duften kräftig."},
-    {"t": "Wasser ({ML 150}) angießen, Oliven ({Q olives}) und Zitronenspalten ({Q lemon}) dazugeben. {STEW 25}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Die Karotte ist weich, die Soße leicht eingedickt.", "why": "Zitrone mit Schale gibt der Soße die typisch marokkanische Bitternote, wie eingelegte Zitrone."},
-    {"t": "Couscous ({Q couscous}) im Verhältnis 1:1,5 mit kochendem Salzwasser übergießen, 5 Minuten zudecken und mit der Gabel auflockern."},
-    {"t": "Hähnchen mit Soße auf dem Couscous servieren und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Hähnchen ({Q chicken}) anbraten, dann Zwiebel ({Q onion}), Karotte ({Q carrot}), Ingwer ({Q ginger}) und Knoblauch ({Q garlic}) zugeben. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Hähnchen ist gebräunt, die Gewürze duften."
+    },
+    {
+     "t": "Das Wasser ({ML 150}) angießen, Oliven ({Q olives}) und Zitronenspalten ({Q lemon}) zugeben und zudecken. {STEW 25}",
+     "fire": "low",
+     "ok": "Die Karotten lassen sich leicht einstechen, die Soße ist leicht eingedickt.",
+     "why": "Zitrone mit Schale gibt der Soße die typisch marokkanische Bitternote, wie Salzzitrone."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Den Couscous ({Q couscous}) mit der 1,5-fachen Menge gesalzenem kochendem Wasser übergießen, 5 Min. zudecken und mit einer Gabel auflockern.",
+     "ok": "Der Couscous hat das Wasser ganz aufgesogen und ist locker."
+    },
+    {
+     "t": "Hähnchen und Soße auf dem Couscous anrichten und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Eine Handvoll getrocknete Aprikosen oder Rosinen für Süße. Couscous — Bulgur."
+   "swap": "Für Süße eine Handvoll getrocknete Aprikosen oder Rosinen zugeben. Couscous — Bulgur."
   }
  }
 }
