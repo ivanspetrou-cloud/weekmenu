@@ -42,6 +42,8 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.Stop
+import androidx.compose.material.icons.outlined.SoupKitchen
+import androidx.compose.material.icons.outlined.ReportProblem
 import androidx.compose.material.icons.outlined.LocalFireDepartment
 import androidx.compose.material.icons.outlined.Timer
 import androidx.compose.material3.HorizontalDivider
@@ -411,6 +413,12 @@ private fun DetailedSteps(
                 .clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StepNumber(i + 1, isDone, timers.progress(i))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    s.tool?.let { tool ->
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                            Icon(Icons.Outlined.SoupKitchen, null, tint = Theme.inkSoft, modifier = Modifier.size(15.dp))
+                            Text(tool, style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft).copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic))
+                        }
+                    }
                     RichText(main, strike = isDone)
                     if (subs.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         subs.forEach { sub ->
@@ -430,6 +438,12 @@ private fun DetailedSteps(
                         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Icon(Icons.Filled.CheckCircle, null, tint = Theme.leaf, modifier = Modifier.padding(top = 2.dp).size(15.dp))
                             RichText(render(ok, true), 13.5f, Theme.leaf)
+                        }
+                    }
+                    s.warn?.let { warn ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Icon(Icons.Outlined.ReportProblem, null, tint = Theme.cherry, modifier = Modifier.padding(top = 2.dp).size(15.dp))
+                            RichText(render(warn, true), 13.5f, Theme.cherry)
                         }
                     }
                     s.why?.let { RichText(render(it, true), 13.5f, Theme.inkSoft, italic = true) }

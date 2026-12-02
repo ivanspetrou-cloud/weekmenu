@@ -1022,9 +1022,9 @@ function howHtml(r, sv, kit){
   const steps = d.steps.map((s,i)=>{ const main=withFire(T(s.t), s.fire), subs=(s.sub||[]).map(T), min=main.min+subs.reduce((a,x)=>a+x.min,0), chips=main.chips.concat(...subs.map(x=>x.chips));
     const key = r.id+':'+i, run = TIMERS[key];
     return `<div class="dst" data-dst="${i}" role="button" tabindex="0"><span class="dn" data-ring="${esc(key)}"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="rgba(43,27,85,.12)" stroke-width="3"/><circle class="rg" cx="18" cy="18" r="16" fill="none" stroke="#D91E46" stroke-width="3" stroke-linecap="round" stroke-dasharray="100.5" stroke-dashoffset="${run?100.5*(1-tProg(run)):100.5}" transform="rotate(-90 18 18)"/></svg><i>${i+1}</i></span>
-      <div class="dtx"><p>${main.html}</p>${subs.length?`<ul>${subs.map(x=>`<li>${x.html}</li>`).join('')}</ul>`:''}
+      <div class="dtx">${s.tool?`<p class="dtool">${esc(s.tool)}</p>`:''}<p>${main.html}</p>${subs.length?`<ul>${subs.map(x=>`<li>${x.html}</li>`).join('')}</ul>`:''}
       ${s.fire||min||chips.length?`<div class="dchips">${s.fire?`<span class="fire">${FIRE[s.fire]||''}</span>`:''}${min?`<button class="tmr ${run?'run':''}" data-tmr="${esc(key)}" data-min="${min}" data-n="${i+1}">${run?tLeft(run):'⏱ '+min+' мин'}</button>`:''}${chips.join('')}</div>`:''}
-      ${s.ok?`<p class="dok">${T(s.ok).html}</p>`:''}${s.why?`<p class="dwhy">${T(s.why).html}</p>`:''}${s.par?`<p class="dpar">${T(s.par).html}</p>`:''}</div></div>`; }).join('');
+      ${s.ok?`<p class="dok">${T(s.ok).html}</p>`:''}${s.warn?`<p class="dwarn">${T(s.warn).html}</p>`:''}${s.why?`<p class="dwhy">${T(s.why).html}</p>`:''}${s.par?`<p class="dpar">${T(s.par).html}</p>`:''}</div></div>`; }).join('');
   const box = (h, x) => x ? `<div class="dbox"><b>${h}</b><p>${T(x).html}</p></div>` : '';
   return `${prep}<div class="dsteps">${steps}</div>${box('Если что-то пошло не так', d.fix)}${box('Чем заменить', d.swap)}`;
 }

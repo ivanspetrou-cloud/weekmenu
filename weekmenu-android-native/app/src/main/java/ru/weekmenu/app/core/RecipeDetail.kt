@@ -28,6 +28,10 @@ data class RecipeDetail(
         val why: String? = null,
         /** Что сделать параллельно. */
         val par: String? = null,
+        /** Посуда для шага. */
+        val tool: String? = null,
+        /** Частая ошибка и как её исправить прямо сейчас. */
+        val warn: String? = null,
     )
 
     companion object {

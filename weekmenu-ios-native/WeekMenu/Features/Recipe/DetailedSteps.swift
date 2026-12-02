@@ -93,6 +93,10 @@ struct DetailedSteps: View {
         return HStack(alignment: .top, spacing: 12) {
             StepNumber(n: i + 1, done: done, progress: timers.progress(i))
             VStack(alignment: .leading, spacing: 7) {
+                if let tool = s.tool {
+                    Label(tool, systemImage: "frying.pan")
+                        .font(Theme.body(13, .semibold)).italic().foregroundColor(Theme.inkSoft)
+                }
                 RichText(rendered: main).strikethrough(done, color: Theme.inkSoft)
                 if !subs.isEmpty {
                     VStack(alignment: .leading, spacing: 4) {
@@ -115,6 +119,11 @@ struct DetailedSteps: View {
                 if let ok = s.ok {
                     Label { RichText(rendered: vm.render(ok), size: 13.5, color: Theme.leaf) } icon: {
                         Image(systemName: "checkmark.circle.fill").font(.system(size: 13)).foregroundColor(Theme.leaf)
+                    }
+                }
+                if let warn = s.warn {
+                    Label { RichText(rendered: vm.render(warn), size: 13.5, color: Theme.cherry) } icon: {
+                        Image(systemName: "exclamationmark.triangle.fill").font(.system(size: 12)).foregroundColor(Theme.cherry)
                     }
                 }
                 if let why = s.why { RichText(rendered: vm.render(why), size: 13.5, color: Theme.inkSoft).italic() }

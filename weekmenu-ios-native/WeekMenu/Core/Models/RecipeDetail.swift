@@ -15,6 +15,10 @@ struct RecipeDetail: Decodable {
         let why: String?
         /// Что сделать параллельно.
         let par: String?
+        /// Посуда для шага.
+        let tool: String?
+        /// Частая ошибка и как её исправить прямо сейчас.
+        let warn: String?
     }
     /// Подготовка: [ключ продукта или "", как подготовить].
     let prep: [[String]]

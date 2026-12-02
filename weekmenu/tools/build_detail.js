@@ -42,7 +42,7 @@ for (const f of files) {
       d.steps.forEach((s, i) => {
         if (typeof s.t !== 'string' || !s.t) errors.push(`${id}/${L}: шаг ${i + 1} без текста`);
         if (s.fire && !FIRE.has(s.fire)) errors.push(`${id}/${L}: шаг ${i + 1}: огонь «${s.fire}»`);
-        texts.push(s.t, ...(s.sub || []), s.ok, s.why, s.par);
+        texts.push(s.t, ...(s.sub || []), s.ok, s.why, s.par, s.tool, s.warn);
       });
       texts.push(d.fix, d.swap);
       texts.filter(Boolean).forEach(t => {
