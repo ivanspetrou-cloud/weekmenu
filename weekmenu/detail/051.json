@@ -2,114 +2,351 @@
  "wb-turkey-rice": {
   "ru": {
    "prep": [
-    ["rice", "промой"],
-    ["onion", "нарежь мелко"],
-    ["bellpepper", "нарежь кубиками"],
-    ["chili", "порежь"],
-    ["parsley", "порежь"]
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Отвари рис ({Q rice}). {BOIL 20}", "fire": "min", "why": "Бурый рис варится дольше белого — оболочка зерна плотнее."},
-    {"t": "Обжарь лук ({Q onion}) и фарш ({Q turkeymince}) на масле ({Q oil}), разбивая комочки. {FRY 8}", "fire": "midhigh", "ok": "Фарш рассыпчатый, без розовых мест, слегка подрумянился."},
-    {"t": "Добавь перец ({Q bellpepper}), чили ({Q chili}), томаты ({Q tomatoescan}), соевый соус ({Q soy}) и паприку. {STEW 10}", "fire": "low", "ok": "Соус загустел."},
-    {"t": "Вмешай рис и прогрей 2 минуты, попробуй и досоли."},
-    {"t": "Посыпь петрушкой ({Q parsley}).", "par": "Хорошо хранится в контейнерах — удобный обед на 3 дня."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 20}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду и стал мягким.",
+     "why": "Бурый рис варится дольше белого: оболочка зерна плотнее.",
+     "par": "Пока варится рис, готовь фарш."
+    },
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с фаршем ({Q turkeymince}), разбивая комки. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый, без розовых участков, слегка зарумянился."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}), чили ({Q chili}), томаты ({Q tomatoescan}), соевый соус ({Q soy}) и паприку и накрой крышкой. {STEW 10}",
+     "fire": "low",
+     "ok": "Соус загустел."
+    },
+    {
+     "t": "Вмешай рис, прогрей 2 мин, попробуй и досоли."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley}).",
+     "par": "Блюдо хорошо хранится в контейнерах — удобный обед на 3 дня."
+    }
    ],
-   "swap": "Индейка — курицей. Бурый рис — белым (варить 15 минут)."
+   "swap": "Индейку — курицей. Бурый рис — белым: его варят 15 мин."
   },
   "en": {
    "prep": [
-    ["rice", "rinse"],
-    ["onion", "chop finely"],
-    ["bellpepper", "dice"],
-    ["chili", "chop"],
-    ["parsley", "chop"]
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cook the rice ({Q rice}). {BOIL 20}", "fire": "min", "why": "Brown rice takes longer than white — the bran layer is tougher."},
-    {"t": "Fry the onion ({Q onion}) and mince ({Q turkeymince}) in the oil ({Q oil}), breaking up lumps. {FRY 8}", "fire": "midhigh", "ok": "The mince is crumbly, with no pink, and lightly browned."},
-    {"t": "Add the pepper ({Q bellpepper}), chilli ({Q chili}), tomatoes ({Q tomatoescan}), soy sauce ({Q soy}) and paprika. {STEW 10}", "fire": "low", "ok": "The sauce has thickened."},
-    {"t": "Stir in the rice, heat for 2 minutes, taste and add salt."},
-    {"t": "Sprinkle with the parsley ({Q parsley}).", "par": "Keeps well in boxes — an easy lunch for 3 days."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 20}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water and is tender.",
+     "why": "Brown rice takes longer than white: the bran layer is tougher.",
+     "par": "While the rice cooks, make the meat sauce."
+    },
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and ground turkey ({Q turkeymince}), breaking up the clumps. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly with no pink left and lightly browned."
+    },
+    {
+     "t": "Add the bell pepper ({Q bellpepper}), chili ({Q chili}), tomatoes ({Q tomatoescan}), soy sauce ({Q soy}) and paprika and cover. {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce has thickened."
+    },
+    {
+     "t": "Stir in the rice, heat through for 2 min, taste and adjust the salt."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley}).",
+     "par": "Keeps well in containers — an easy lunch for 3 days."
+    }
    ],
-   "swap": "Turkey — chicken. Brown rice — white (cook 15 minutes)."
+   "swap": "Turkey — chicken. Brown rice — white rice, cooked for 15 min."
   },
   "de": {
    "prep": [
-    ["rice", "waschen"],
-    ["onion", "fein hacken"],
-    ["bellpepper", "würfeln"],
-    ["chili", "hacken"],
-    ["parsley", "hacken"]
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Reis ({Q rice}) kochen. {BOIL 20}", "fire": "min", "why": "Naturreis braucht länger als weißer — die Schale ist fester."},
-    {"t": "Zwiebel ({Q onion}) und Hack ({Q turkeymince}) im Öl ({Q oil}) krümelig braten. {FRY 8}", "fire": "midhigh", "ok": "Das Hack ist krümelig, ohne Rosa, und leicht gebräunt."},
-    {"t": "Paprika ({Q bellpepper}), Chili ({Q chili}), Tomaten ({Q tomatoescan}), Sojasoße ({Q soy}) und Paprikapulver dazugeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt."},
-    {"t": "Reis unterrühren, 2 Minuten erhitzen, abschmecken und salzen."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen.", "par": "Hält sich gut in Dosen — ein einfaches Mittagessen für 3 Tage."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 20}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser aufgesogen und ist weich.",
+     "why": "Naturreis braucht länger als weißer: Die Schale ist fester.",
+     "par": "Während der Reis gart, das Hack zubereiten."
+    },
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Putenhack ({Q turkeymince}) krümelig anbraten. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig, ohne rosa Stellen und leicht gebräunt."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}), Chili ({Q chili}), Tomaten ({Q tomatoescan}), Sojasoße ({Q soy}) und Paprikapulver zugeben und zudecken. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt."
+    },
+    {
+     "t": "Den Reis unterrühren, 2 Min. erwärmen, abschmecken und nachsalzen."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen.",
+     "par": "Hält sich gut in Dosen — ein praktisches Mittagessen für 3 Tage."
+    }
    ],
-   "swap": "Pute — Hähnchen. Naturreis — weißer Reis (15 Minuten kochen)."
+   "swap": "Pute — Hähnchen. Naturreis — weißer Reis, 15 Min. garen."
   }
  },
  "wb-turkey-potato-stew": {
   "ru": {
    "prep": [
-    ["turkey", "нарежь кубиками 3 см"],
-    ["potato", "очисти и нарежь кубиками 3 см"],
-    ["carrot", "нарежь кружками"],
-    ["greenbeans", "нарежь кусочками 3 см"],
-    ["onion", "нарежь"],
-    ["bellpepper", "нарежь"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 300} горячей воды с бульонным кубиком."]
+    [
+     "turkey",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками 3 см"
+    ],
+    [
+     "carrot",
+     "нарежь кружками"
+    ],
+    [
+     "greenbeans",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 300} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и индейку ({Q turkey}) на масле ({Q oil}) в кастрюле. {FRY 6}", "fire": "midhigh", "ok": "Индейка побелела и местами подрумянилась."},
-    {"t": "Добавь картофель ({Q potato}), морковь ({Q carrot}), перец ({Q bellpepper}), паприку и бульон. {STEW 25}", "fire": "low", "sub": ["Под крышкой."], "ok": "Картофель почти мягкий."},
-    {"t": "Положи фасоль ({Q greenbeans}). {STEW 5}", "fire": "low", "why": "Фасоль добавляем в конце, чтобы осталась зелёной и хрустящей."},
-    {"t": "Разведи крахмал ({Q starch}) в ложке холодной воды и влей, помешивая; доведи до кипения.", "ok": "Соус загустел и стал глянцевым."},
-    {"t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с индейкой ({Q turkey}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Индейка побелела и местами зарумянилась."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}), морковь ({Q carrot}), перец ({Q bellpepper}), паприку и бульон и накрой крышкой. {STEW 25}",
+     "fire": "low",
+     "ok": "Картофель почти мягкий."
+    },
+    {
+     "t": "Добавь фасоль ({Q greenbeans}). {STEW 5}",
+     "fire": "low",
+     "why": "Фасоль кладут в конце, чтобы она осталась зелёной и упругой."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Разведи крахмал ({Q starch}) в 1 ст. л. холодной воды и влей в рагу, помешивая. Доведи до кипения.",
+     "ok": "Соус загустел и стал глянцевым."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Индейка — курицей. Фасоль — горошком."
+   "swap": "Индейку — курицей. Фасоль — горошком."
   },
   "en": {
    "prep": [
-    ["turkey", "cut into 3 cm cubes"],
-    ["potato", "peel and cut into 3 cm cubes"],
-    ["carrot", "slice into rounds"],
-    ["greenbeans", "cut into 3 cm pieces"],
-    ["onion", "chop"],
-    ["bellpepper", "chop"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 300} hot water with a stock cube."]
+    [
+     "turkey",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "potato",
+     "peel and cut into 3 cm cubes"
+    ],
+    [
+     "carrot",
+     "slice into rounds"
+    ],
+    [
+     "greenbeans",
+     "cut into 3 cm pieces"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 300} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and turkey ({Q turkey}) in the oil ({Q oil}) in a pot. {FRY 6}", "fire": "midhigh", "ok": "The turkey is white and browned in places."},
-    {"t": "Add the potatoes ({Q potato}), carrot ({Q carrot}), pepper ({Q bellpepper}), paprika and stock. {STEW 25}", "fire": "low", "sub": ["Covered."], "ok": "The potatoes are nearly soft."},
-    {"t": "Add the beans ({Q greenbeans}). {STEW 5}", "fire": "low", "why": "Beans go in last so they stay green and crisp."},
-    {"t": "Mix the starch ({Q starch}) with a spoon of cold water and stir in; bring to the boil.", "ok": "The sauce has thickened and turned glossy."},
-    {"t": "Season and sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and turkey ({Q turkey}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The turkey has turned white and browned in spots."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}), carrot ({Q carrot}), bell pepper ({Q bellpepper}), paprika and stock and cover. {STEW 25}",
+     "fire": "low",
+     "ok": "The potatoes are almost tender."
+    },
+    {
+     "t": "Add the green beans ({Q greenbeans}). {STEW 5}",
+     "fire": "low",
+     "why": "The beans go in at the end so they stay green and crisp-tender."
+    },
+    {
+     "tool": "Cup",
+     "t": "Mix the starch ({Q starch}) with 1 tbsp cold water and stir it into the stew. Bring to a boil.",
+     "ok": "The sauce has thickened and turned glossy."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Turkey — chicken. Beans — peas."
+   "swap": "Turkey — chicken. Green beans — peas."
   },
   "de": {
    "prep": [
-    ["turkey", "in 3 cm große Würfel schneiden"],
-    ["potato", "schälen und in 3 cm große Würfel schneiden"],
-    ["carrot", "in Scheiben schneiden"],
-    ["greenbeans", "in 3 cm lange Stücke schneiden"],
-    ["onion", "hacken"],
-    ["bellpepper", "hacken"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 300} heißes Wasser mit Brühwürfel."]
+    [
+     "turkey",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "potato",
+     "schälen und in 3 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in Scheiben schneiden"
+    ],
+    [
+     "greenbeans",
+     "in 3 cm lange Stücke schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 300} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Pute ({Q turkey}) im Öl ({Q oil}) in einem Topf anbraten. {FRY 6}", "fire": "midhigh", "ok": "Die Pute ist weiß und stellenweise gebräunt."},
-    {"t": "Kartoffeln ({Q potato}), Karotte ({Q carrot}), Paprika ({Q bellpepper}), Paprikapulver und Brühe dazugeben. {STEW 25}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Die Kartoffeln sind fast weich."},
-    {"t": "Bohnen ({Q greenbeans}) dazugeben. {STEW 5}", "fire": "low", "why": "Die Bohnen kommen zuletzt hinein, damit sie grün und knackig bleiben."},
-    {"t": "Stärke ({Q starch}) mit einem Löffel kaltem Wasser anrühren, unter Rühren hineingeben und aufkochen.", "ok": "Die Soße ist eingedickt und glänzt."},
-    {"t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Topf mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Pute ({Q turkey}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Pute ist weiß und stellenweise gebräunt."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}), Karotte ({Q carrot}), Paprika ({Q bellpepper}), Paprikapulver und Brühe zugeben und zudecken. {STEW 25}",
+     "fire": "low",
+     "ok": "Die Kartoffeln sind fast weich."
+    },
+    {
+     "t": "Die Bohnen ({Q greenbeans}) zugeben. {STEW 5}",
+     "fire": "low",
+     "why": "Die Bohnen kommen zum Schluss, damit sie grün und bissfest bleiben."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Die Stärke ({Q starch}) mit 1 EL kaltem Wasser anrühren und unter Rühren in den Eintopf geben. Aufkochen.",
+     "ok": "Die Soße ist eingedickt und glänzt."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
    "swap": "Pute — Hähnchen. Bohnen — Erbsen."
   }
@@ -117,46 +354,124 @@
  "wb-turkey-beans": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["celery", "нарежь мелко"],
-    ["whitebeans", "слей и промой"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "celery",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "whitebeans",
+     "слей и промой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и сельдерей ({Q celery}) на масле ({Q oil}) 3 минуты, затем добавь фарш ({Q turkeymince}), кориандр, зиру, хлопья чили и травы. {FRY 8}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумянился."},
-    {"t": "Вмешай фасоль ({Q whitebeans}) и томаты ({Q tomatoescan}). {STEW 20}", "fire": "low", "sub": ["Под крышкой; если густо — добавь немного воды."], "ok": "Похлёбка густая, фасоль пропиталась соусом."},
-    {"t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."},
-    {"t": "Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с сельдереем ({Q celery}) 3 мин. Добавь фарш ({Q turkeymince}), кориандр, зиру, хлопья чили и травы. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый и зарумянился."
+    },
+    {
+     "t": "Вмешай фасоль ({Q whitebeans}) и томаты ({Q tomatoescan}) и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "ok": "Похлёбка густая, фасоль пропиталась соусом.",
+     "warn": "Если стало слишком густо — подлей немного воды."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."
+    },
+    {
+     "t": "Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Белая фасоль — нутом. Хлеб — рисом."
+   "swap": "Белую фасоль — нутом. Хлеб — рисом."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["celery", "chop finely"],
-    ["whitebeans", "drain and rinse"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "celery",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "whitebeans",
+     "drain and rinse"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and celery ({Q celery}) in the oil ({Q oil}) for 3 minutes, then add the mince ({Q turkeymince}), coriander, cumin, chilli flakes and herbs. {FRY 8}", "fire": "midhigh", "ok": "The mince is crumbly and browned."},
-    {"t": "Stir in the beans ({Q whitebeans}) and tomatoes ({Q tomatoescan}). {STEW 20}", "fire": "low", "sub": ["Covered; add a little water if thick."], "ok": "It’s thick and the beans have soaked up the sauce."},
-    {"t": "Season and sprinkle with the parsley ({Q parsley})."},
-    {"t": "Serve with the bread ({Q bread})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and celery ({Q celery}) for 3 min. Add the ground turkey ({Q turkeymince}), coriander, cumin, chili flakes and herbs. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly and browned."
+    },
+    {
+     "t": "Stir in the beans ({Q whitebeans}) and tomatoes ({Q tomatoescan}) and cover. {STEW 20}",
+     "fire": "low",
+     "ok": "The stew is thick and the beans have soaked up the sauce.",
+     "warn": "If it gets too thick, add a splash of water."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with parsley ({Q parsley})."
+    },
+    {
+     "t": "Serve with the bread ({Q bread})."
+    }
    ],
    "swap": "White beans — chickpeas. Bread — rice."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["celery", "fein hacken"],
-    ["whitebeans", "abgießen und abspülen"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "whitebeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Sellerie ({Q celery}) 3 Minuten im Öl ({Q oil}) braten, dann Hack ({Q turkeymince}), Koriander, Kreuzkümmel, Chiliflocken und Kräuter dazugeben. {FRY 8}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt."},
-    {"t": "Bohnen ({Q whitebeans}) und Tomaten ({Q tomatoescan}) unterrühren. {STEW 20}", "fire": "low", "sub": ["Mit Deckel; wenn es zu dick wird, etwas Wasser dazugeben."], "ok": "Es ist dick, die Bohnen haben die Soße aufgenommen."},
-    {"t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."},
-    {"t": "Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Sellerie ({Q celery}) 3 Min. anbraten. Putenhack ({Q turkeymince}), Koriander, Kreuzkümmel, Chiliflocken und Kräuter zugeben. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und gebräunt."
+    },
+    {
+     "t": "Bohnen ({Q whitebeans}) und Tomaten ({Q tomatoescan}) einrühren und zudecken. {STEW 20}",
+     "fire": "low",
+     "ok": "Der Eintopf ist dick, die Bohnen haben die Soße aufgenommen.",
+     "warn": "Wird er zu dick, etwas Wasser zugeben."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    },
+    {
+     "t": "Mit dem Brot ({Q bread}) servieren."
+    }
    ],
    "swap": "Weiße Bohnen — Kichererbsen. Brot — Reis."
   }
@@ -164,49 +479,154 @@
  "wb-turkey-wrap": {
   "ru": {
    "prep": [
-    ["olives", "нарежь кольцами"],
-    ["tomato", "нарежь тонко"],
-    ["cucumber", "нарежь тонкими полосками"],
-    ["lettuce", "промой и обсуши"],
-    ["cheese", "натри"]
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "tomato",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Посоли, поперчи индейку ({Q turkey}). {GRILL 10}", "sub": ["Переверни на середине.", "Дай постоять 3 минуты и нарежь полосками."], "ok": "Сок прозрачный."},
-    {"t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде 20 секунд и смажь томатной пастой ({Q tomatopaste}) и йогуртом ({Q yogurt}).", "why": "Тёплая тортилья не трескается при сворачивании."},
-    {"t": "Выложи полосой салат ({Q lettuce}), индейку, помидор ({Q tomato}), огурец ({Q cucumber}), маслины ({Q olives}) и сыр ({Q cheese}).", "sub": ["Подогни низ на начинку, загни бока и плотно сверни."]},
-    {"t": "Разрежь наискосок. Если берёшь с собой — заверни в пергамент."}
+    {
+     "tool": "Гриль-сковорода",
+     "t": "Посоли и поперчи индейку ({Q turkey}) и жарь на гриле. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "На середине переверни.",
+      "Дай постоять 3 мин и нарежь полосками."
+     ],
+     "ok": "Сок прозрачный."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде 20 секунд и смажь томатной пастой ({Q tomatopaste}) и йогуртом ({Q yogurt}).",
+     "why": "Тёплая тортилья не трескается при сворачивании."
+    },
+    {
+     "t": "Выложи полосой салат ({Q lettuce}), индейку, помидор ({Q tomato}), огурец ({Q cucumber}), маслины ({Q olives}) и сыр ({Q cheese}).",
+     "sub": [
+      "Подогни нижний край на начинку, загни бока и плотно сверни."
+     ]
+    },
+    {
+     "t": "Разрежь ролл наискосок. Если берёшь его с собой — заверни в пергамент."
+    }
    ],
-   "swap": "Индейка — курицей или тунцом. Томатная паста — хумусом."
+   "swap": "Индейку — курицей или тунцом. Томатную пасту — хумусом."
   },
   "en": {
    "prep": [
-    ["olives", "slice into rings"],
-    ["tomato", "slice thinly"],
-    ["cucumber", "cut into thin strips"],
-    ["lettuce", "rinse and dry"],
-    ["cheese", "grate"]
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "tomato",
+     "slice thinly"
+    ],
+    [
+     "cucumber",
+     "cut into thin strips"
+    ],
+    [
+     "lettuce",
+     "wash and dry"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ]
    ],
    "steps": [
-    {"t": "Season the turkey ({Q turkey}). {GRILL 10}", "sub": ["Turn halfway.", "Rest for 3 minutes and slice into strips."], "ok": "The juices run clear."},
-    {"t": "Warm the tortilla ({Q tortilla}) in a dry pan for 20 seconds and spread with the tomato paste ({Q tomatopaste}) and yogurt ({Q yogurt}).", "why": "A warm tortilla doesn’t crack when rolled."},
-    {"t": "Lay a line of lettuce ({Q lettuce}), turkey, tomato ({Q tomato}), cucumber ({Q cucumber}), olives ({Q olives}) and cheese ({Q cheese}).", "sub": ["Fold up the bottom, fold in the sides and roll tightly."]},
-    {"t": "Cut on the diagonal. To take along, wrap in baking paper."}
+    {
+     "tool": "Grill pan",
+     "t": "Season the turkey ({Q turkey}) with salt and pepper and grill. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Turn halfway through.",
+      "Let rest for 3 min and slice into strips."
+     ],
+     "ok": "The juices run clear."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortilla ({Q tortilla}) in a dry skillet for 20 seconds and spread with the tomato paste ({Q tomatopaste}) and yogurt ({Q yogurt}).",
+     "why": "A warm tortilla doesn't crack when rolled."
+    },
+    {
+     "t": "Lay the lettuce ({Q lettuce}), turkey, tomato ({Q tomato}), cucumber ({Q cucumber}), olives ({Q olives}) and cheese ({Q cheese}) in a strip.",
+     "sub": [
+      "Fold the bottom over the filling, fold in the sides and roll up tightly."
+     ]
+    },
+    {
+     "t": "Cut the wrap on the diagonal. If packing it, wrap in parchment."
+    }
    ],
    "swap": "Turkey — chicken or tuna. Tomato paste — hummus."
   },
   "de": {
    "prep": [
-    ["olives", "in Ringe schneiden"],
-    ["tomato", "dünn schneiden"],
-    ["cucumber", "in dünne Streifen schneiden"],
-    ["lettuce", "waschen und trocknen"],
-    ["cheese", "reiben"]
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "tomato",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "cucumber",
+     "in dünne Streifen schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen und trocken schleudern"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ]
    ],
    "steps": [
-    {"t": "Pute ({Q turkey}) salzen und pfeffern. {GRILL 10}", "sub": ["Nach der Hälfte wenden.", "3 Minuten ruhen lassen und in Streifen schneiden."], "ok": "Der Saft ist klar."},
-    {"t": "Tortilla ({Q tortilla}) 20 Sekunden in einer trockenen Pfanne erwärmen und mit Tomatenmark ({Q tomatopaste}) und Joghurt ({Q yogurt}) bestreichen.", "why": "Eine warme Tortilla bricht beim Rollen nicht."},
-    {"t": "Salat ({Q lettuce}), Pute, Tomate ({Q tomato}), Gurke ({Q cucumber}), Oliven ({Q olives}) und Käse ({Q cheese}) als Streifen auflegen.", "sub": ["Unten einschlagen, Seiten einschlagen und fest aufrollen."]},
-    {"t": "Schräg halbieren. Zum Mitnehmen in Backpapier wickeln."}
+    {
+     "tool": "Grillpfanne",
+     "t": "Die Pute ({Q turkey}) salzen, pfeffern und grillen. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden.",
+      "3 Min. ruhen lassen und in Streifen schneiden."
+     ],
+     "ok": "Der Saft ist klar."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortilla ({Q tortilla}) 20 Sekunden in einer trockenen Pfanne erwärmen und mit Tomatenmark ({Q tomatopaste}) und Joghurt ({Q yogurt}) bestreichen.",
+     "why": "Eine warme Tortilla bricht beim Rollen nicht."
+    },
+    {
+     "t": "Salat ({Q lettuce}), Pute, Tomate ({Q tomato}), Gurke ({Q cucumber}), Oliven ({Q olives}) und Käse ({Q cheese}) als Streifen darauflegen.",
+     "sub": [
+      "Den unteren Rand über die Füllung klappen, die Seiten einschlagen und fest aufrollen."
+     ]
+    },
+    {
+     "t": "Den Wrap schräg halbieren. Zum Mitnehmen in Backpapier wickeln."
+    }
    ],
    "swap": "Pute — Hähnchen oder Thunfisch. Tomatenmark — Hummus."
   }
@@ -214,98 +634,284 @@
  "wb-turkey-salad": {
   "ru": {
    "prep": [
-    ["lettuce", "промой и разорви"],
-    ["carrot", "натри на крупной тёрке"],
-    ["olives", "нарежь кольцами"],
-    ["parsley", "порежь"]
+    [
+     "lettuce",
+     "промой и разорви на куски"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Посоли, поперчи индейку ({Q turkey}). {GRILL 10}", "sub": ["Переверни на середине.", "Дай постоять 3 минуты."], "ok": "Сок прозрачный."},
-    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди и очисти."]},
-    {"t": "Выложи салат ({Q lettuce}), морковь ({Q carrot}) и маслины ({Q olives})."},
-    {"t": "Нарежь индейку и яйцо и выложи сверху."},
-    {"t": "Заправь маслом ({Q oil}), лимонным соком ({Q lemon}), каплей уксуса, солью и перцем, посыпь петрушкой ({Q parsley}). Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Гриль-сковорода",
+     "t": "Посоли и поперчи индейку ({Q turkey}) и жарь на гриле. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "На середине переверни.",
+      "Дай постоять 3 мин."
+     ],
+     "ok": "Сок прозрачный."
+    },
+    {
+     "tool": "Ковшик",
+     "t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Остуди и очисти."
+     ]
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Выложи салат ({Q lettuce}), морковь ({Q carrot}) и маслины ({Q olives})."
+    },
+    {
+     "t": "Нарежь индейку и яйцо и выложи сверху."
+    },
+    {
+     "t": "Заправь маслом ({Q oil}), лимонным соком ({Q lemon}), каплей уксуса, солью и перцем, посыпь петрушкой ({Q parsley}). Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Индейка — курицей. Добавь огурец."
+   "swap": "Индейку — курицей. Можно добавить огурец."
   },
   "en": {
    "prep": [
-    ["lettuce", "rinse and tear"],
-    ["carrot", "grate coarsely"],
-    ["olives", "slice into rings"],
-    ["parsley", "chop"]
+    [
+     "lettuce",
+     "wash and tear into pieces"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Season the turkey ({Q turkey}). {GRILL 10}", "sub": ["Turn halfway.", "Rest for 3 minutes."], "ok": "The juices run clear."},
-    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool and peel."]},
-    {"t": "Arrange the lettuce ({Q lettuce}), carrot ({Q carrot}) and olives ({Q olives})."},
-    {"t": "Slice the turkey and egg and lay on top."},
-    {"t": "Dress with the oil ({Q oil}), lemon juice ({Q lemon}), a drop of vinegar, salt and pepper and sprinkle with parsley ({Q parsley}). Serve with the bread ({Q bread})."}
+    {
+     "tool": "Grill pan",
+     "t": "Season the turkey ({Q turkey}) with salt and pepper and grill. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Turn halfway through.",
+      "Let rest for 3 min."
+     ],
+     "ok": "The juices run clear."
+    },
+    {
+     "tool": "Small pot",
+     "t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Cool and peel."
+     ]
+    },
+    {
+     "tool": "Plate",
+     "t": "Arrange the lettuce ({Q lettuce}), carrot ({Q carrot}) and olives ({Q olives})."
+    },
+    {
+     "t": "Slice the turkey and egg and lay them on top."
+    },
+    {
+     "t": "Dress with the oil ({Q oil}), lemon juice ({Q lemon}), a drop of vinegar, salt and pepper and sprinkle with parsley ({Q parsley}). Serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Turkey — chicken. Add cucumber."
   },
   "de": {
    "prep": [
-    ["lettuce", "waschen und zerzupfen"],
-    ["carrot", "grob reiben"],
-    ["olives", "in Ringe schneiden"],
-    ["parsley", "hacken"]
+    [
+     "lettuce",
+     "waschen und in Stücke zupfen"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Pute ({Q turkey}) salzen und pfeffern. {GRILL 10}", "sub": ["Nach der Hälfte wenden.", "3 Minuten ruhen lassen."], "ok": "Der Saft ist klar."},
-    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["Abkühlen und schälen."]},
-    {"t": "Salat ({Q lettuce}), Karotte ({Q carrot}) und Oliven ({Q olives}) anrichten."},
-    {"t": "Pute und Ei in Scheiben schneiden und darauflegen."},
-    {"t": "Mit Öl ({Q oil}), Zitronensaft ({Q lemon}), einem Tropfen Essig, Salz und Pfeffer anmachen und mit Petersilie ({Q parsley}) bestreuen. Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Grillpfanne",
+     "t": "Die Pute ({Q turkey}) salzen, pfeffern und grillen. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden.",
+      "3 Min. ruhen lassen."
+     ],
+     "ok": "Der Saft ist klar."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Abschrecken und schälen."
+     ]
+    },
+    {
+     "tool": "Teller",
+     "t": "Salat ({Q lettuce}), Karotte ({Q carrot}) und Oliven ({Q olives}) anrichten."
+    },
+    {
+     "t": "Pute und Ei in Scheiben schneiden und darauflegen."
+    },
+    {
+     "t": "Mit Öl ({Q oil}), Zitronensaft ({Q lemon}), einem Spritzer Essig, Salz und Pfeffer anmachen und mit Petersilie ({Q parsley}) bestreuen. Mit dem Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Pute — Hähnchen. Gurke dazu."
+   "swap": "Pute — Hähnchen. Gurke dazugeben."
   }
  },
  "wb-turkey-panini": {
   "ru": {
    "prep": [
-    ["baguette", "разрежь вдоль"],
-    ["tomato", "нарежь тонкими кружками и промокни"],
-    ["cheese", "нарежь ломтиками"]
+    [
+     "baguette",
+     "разрежь вдоль"
+    ],
+    [
+     "tomato",
+     "нарежь тонкими кружками и промокни"
+    ],
+    [
+     "cheese",
+     "нарежь ломтиками"
+    ]
    ],
    "steps": [
-    {"t": "Намажь хлеб ({Q baguette}) изнутри горчицей ({Q mustard})."},
-    {"t": "Выложи ветчину ({Q turkeyham}), сыр ({Q cheese}) и помидор ({Q tomato}), накрой второй половиной.", "why": "Сыр кладём ближе к хлебу — он склеит сэндвич, когда расплавится."},
-    {"t": "Смажь снаружи каплей масла ({Q oil})."},
-    {"t": "{GRILL 5}", "sub": ["Прижми сверху тяжёлой сковородой или крышкой гриля."], "ok": "Хлеб с полосками и хрустит, сыр расплавился."},
-    {"t": "Приоткрой и добавь рукколу ({Q arugula}) перед подачей.", "why": "Если жарить с рукколой, она завянет."}
+    {
+     "tool": "Нож для намазки",
+     "t": "Намажь хлеб ({Q baguette}) изнутри горчицей ({Q mustard})."
+    },
+    {
+     "t": "Выложи ветчину ({Q turkeyham}), сыр ({Q cheese}) и помидор ({Q tomato}) и накрой второй половиной.",
+     "why": "Сыр кладут ближе к хлебу: расплавившись, он склеит сэндвич."
+    },
+    {
+     "tool": "Кисточка",
+     "t": "Смажь хлеб снаружи маслом ({Q oil})."
+    },
+    {
+     "tool": "Гриль-сковорода, тяжёлая сковорода",
+     "t": "Жарь панини, прижав сверху тяжёлой сковородой или крышкой гриля. {GRILL 5}",
+     "fire": "mid",
+     "ok": "На хлебе полоски от гриля, он хрустит, сыр расплавился.",
+     "warn": "Нет гриля — жарь на сухой сковороде, прижав кастрюлей, по 3 мин с каждой стороны."
+    },
+    {
+     "t": "Приоткрой панини и добавь рукколу ({Q arugula}) перед подачей.",
+     "why": "Если жарить с рукколой, она завянет."
+    }
    ],
-   "swap": "Ветчина — курицей. Гриль — сухая сковорода, прижатая кастрюлей, по 3 минуты с каждой стороны."
+   "swap": "Ветчину — курицей."
   },
   "en": {
    "prep": [
-    ["baguette", "split lengthways"],
-    ["tomato", "slice thinly and pat dry"],
-    ["cheese", "slice"]
+    [
+     "baguette",
+     "split lengthwise"
+    ],
+    [
+     "tomato",
+     "slice into thin rounds and blot dry"
+    ],
+    [
+     "cheese",
+     "slice"
+    ]
    ],
    "steps": [
-    {"t": "Spread the inside of the bread ({Q baguette}) with the mustard ({Q mustard})."},
-    {"t": "Layer the ham ({Q turkeyham}), cheese ({Q cheese}) and tomato ({Q tomato}) and close with the other half.", "why": "Put the cheese next to the bread — it glues the sandwich as it melts."},
-    {"t": "Brush the outside with a drop of oil ({Q oil})."},
-    {"t": "{GRILL 5}", "sub": ["Press down with a heavy pan or the grill lid."], "ok": "The bread is striped and crisp and the cheese melted."},
-    {"t": "Open slightly and add the arugula ({Q arugula}) before serving.", "why": "Cooked with the arugula, it wilts."}
+    {
+     "tool": "Butter knife",
+     "t": "Spread the inside of the bread ({Q baguette}) with the mustard ({Q mustard})."
+    },
+    {
+     "t": "Layer the ham ({Q turkeyham}), cheese ({Q cheese}) and tomato ({Q tomato}) and top with the other half.",
+     "why": "The cheese goes next to the bread: once melted, it glues the sandwich together."
+    },
+    {
+     "tool": "Pastry brush",
+     "t": "Brush the outside with the oil ({Q oil})."
+    },
+    {
+     "tool": "Grill pan, heavy skillet",
+     "t": "Grill the panini, pressing down with a heavy skillet or the grill lid. {GRILL 5}",
+     "fire": "mid",
+     "ok": "The bread has grill marks and is crisp and the cheese has melted.",
+     "warn": "No grill pan? Use a dry skillet weighed down with a pot, 3 min per side."
+    },
+    {
+     "t": "Open the panini and add the arugula ({Q arugula}) just before serving.",
+     "why": "Cooked with the sandwich, the arugula would wilt."
+    }
    ],
-   "swap": "Ham — chicken. No grill — a dry pan weighed down with a pot, 3 minutes each side."
+   "swap": "Ham — chicken."
   },
   "de": {
    "prep": [
-    ["baguette", "längs aufschneiden"],
-    ["tomato", "in dünne Scheiben schneiden und trocken tupfen"],
-    ["cheese", "in Scheiben schneiden"]
+    [
+     "baguette",
+     "längs aufschneiden"
+    ],
+    [
+     "tomato",
+     "in dünne Scheiben schneiden und trocken tupfen"
+    ],
+    [
+     "cheese",
+     "in Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Das Brot ({Q baguette}) innen mit Senf ({Q mustard}) bestreichen."},
-    {"t": "Schinken ({Q turkeyham}), Käse ({Q cheese}) und Tomate ({Q tomato}) einschichten und mit der anderen Hälfte abdecken.", "why": "Den Käse direkt ans Brot legen — er klebt das Sandwich beim Schmelzen zusammen."},
-    {"t": "Außen mit einem Tropfen Öl ({Q oil}) bestreichen."},
-    {"t": "{GRILL 5}", "sub": ["Mit einer schweren Pfanne oder dem Grilldeckel beschweren."], "ok": "Das Brot hat Streifen und ist knusprig, der Käse geschmolzen."},
-    {"t": "Leicht öffnen und vor dem Servieren die Rucola ({Q arugula}) hineingeben.", "why": "Mitgegrillt welkt die Rucola."}
+    {
+     "tool": "Streichmesser",
+     "t": "Das Brot ({Q baguette}) innen mit Senf ({Q mustard}) bestreichen."
+    },
+    {
+     "t": "Schinken ({Q turkeyham}), Käse ({Q cheese}) und Tomate ({Q tomato}) darauflegen und mit der zweiten Hälfte bedecken.",
+     "why": "Der Käse liegt am Brot: Geschmolzen hält er das Sandwich zusammen."
+    },
+    {
+     "tool": "Pinsel",
+     "t": "Das Brot außen mit dem Öl ({Q oil}) bestreichen."
+    },
+    {
+     "tool": "Grillpfanne, schwere Pfanne",
+     "t": "Das Panini grillen und dabei mit einer schweren Pfanne oder dem Grilldeckel beschweren. {GRILL 5}",
+     "fire": "mid",
+     "ok": "Das Brot hat Grillstreifen und ist knusprig, der Käse geschmolzen.",
+     "warn": "Ohne Grillpfanne in einer trockenen Pfanne mit einem Topf beschweren, pro Seite 3 Min."
+    },
+    {
+     "t": "Das Panini öffnen und erst vor dem Servieren den Rucola ({Q arugula}) hineingeben.",
+     "why": "Mitgegrillt würde der Rucola welken."
+    }
    ],
-   "swap": "Schinken — Hähnchen. Ohne Grill — trockene Pfanne, mit einem Topf beschwert, je Seite 3 Minuten."
+   "swap": "Schinken — Hähnchen."
   }
  }
 }
