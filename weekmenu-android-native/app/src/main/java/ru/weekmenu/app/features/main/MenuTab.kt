@@ -127,7 +127,7 @@ fun MenuTab(env: AppEnv) {
                                 autoKey = null
                                 env.update { it.copy(prefs = it.prefs.copy(start = iso)) }
                                 env.nav.rebuild()
-                            }.clip(CircleShape).background(Theme.lemon).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
+                            }.clip(CircleShape).background(Theme.lemon).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
                     }
                 }
             }
@@ -142,7 +142,7 @@ fun MenuTab(env: AppEnv) {
                 val shape = RoundedCornerShape(14.dp)
                 Column(
                     Modifier.weight(1f).clip(shape).background(bg)
-                        .border(if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.ink, shape)
+                        .border(if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.edge, shape)
                         .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
                         .clickable(role = Role.Tab) { env.vibrate(longArrayOf(0, 8)); day = i }
                         .padding(vertical = 8.dp),
@@ -208,13 +208,13 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Box(Modifier.size(70.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(70.dp), 14.dp) }
+        Box(Modifier.size(70.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(70.dp), 14.dp) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
             Text(r.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
             if (note != null) Text(note, style = Theme.body(12.5f, FontWeight.SemiBold, Theme.leaf))
             Flow(5.dp) {
                 portions.forEach { (p, i, kcal) ->
-                    Row(Modifier.clip(CircleShape).background(Theme.butter).border(1.dp, Theme.ink, CircleShape).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
+                    Row(Modifier.clip(CircleShape).background(Theme.butter).border(1.dp, Theme.edge, CircleShape).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Avatar(p.name, i, 18.dp)
                         Text(Txt.kcal(kcal), style = Theme.body(12f, FontWeight.SemiBold))
@@ -224,7 +224,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
             }
         }
         Box(
-            Modifier.size(38.dp).pressable { env.nav.open(Sheet.Swap(batchId)) }.clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.ink, CircleShape)
+            Modifier.size(38.dp).pressable { env.nav.open(Sheet.Swap(batchId)) }.clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.edge, CircleShape)
                 .semantics { contentDescription = t("Заменить блюдо") },
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.AutoMirrored.Filled.CompareArrows, null, tint = Theme.ink, modifier = Modifier.size(18.dp)) }

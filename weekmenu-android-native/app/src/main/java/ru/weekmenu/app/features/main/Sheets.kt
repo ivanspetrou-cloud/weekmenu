@@ -62,7 +62,7 @@ import kotlin.math.max
 private fun SheetHeader(title: String, onClose: () -> Unit, big: Float = 24f) {
     Row(Modifier.fillMaxWidth().padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(title, style = Theme.display(big), modifier = Modifier.weight(1f))
-        Box(Modifier.size(38.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape)
+        Box(Modifier.size(38.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
             .semantics { contentDescription = t("Закрыть") }, contentAlignment = Alignment.Center) {
             Icon(Icons.Filled.Close, null, tint = Theme.ink, modifier = Modifier.size(18.dp))
         }
@@ -119,7 +119,7 @@ fun SwapSheet(env: AppEnv, batchId: Int, onClose: () -> Unit) {
 @Composable
 private fun SwapRow(r: Recipe, cur: Recipe, header: String?, match: Boolean) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(64.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(64.dp), 12.dp) }
+        Box(Modifier.size(64.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(64.dp), 12.dp) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             if (header != null) Text(header, style = Theme.body(12f, FontWeight.Bold, Theme.inkSoft))
             Text(r.name, style = Theme.body(15f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -162,6 +162,20 @@ fun SettingsSheet(env: AppEnv, onClose: () -> Unit) {
         OptionRow(t("Оценить блюда"), Txt.matchCount(pl.available(ignoreVotes = true).count { pl.isMatch(it) }), onClick = { env.nav.edit(Step.PICK) })
         OptionRow("Язык · Language · Sprache", Loc.lang.title, onClick = { env.nav.close(); env.nav.open(Sheet.Language) })
         OptionRow(t("Страна для цен"), "${pl.countryName}, ${pl.currency}", onClick = { env.nav.close(); env.nav.open(Sheet.Country) })
+        // оформление — только для этого устройства, меню не пересобирает
+        Column(Modifier.padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            ru.weekmenu.app.ui.SectionLabel(t("Оформление"))
+            Text(t("Тема"), style = ru.weekmenu.app.ui.Theme.body(15f, FontWeight.SemiBold))
+            ru.weekmenu.app.ui.Segmented(listOf("system" to t("Система"), "light" to t("Светлая"), "dark" to t("Тёмная")), ru.weekmenu.app.ui.Look.theme) {
+                ru.weekmenu.app.ui.Look.chooseTheme(it)
+            }
+            Text(t("Вибрация"), style = ru.weekmenu.app.ui.Theme.body(15f, FontWeight.SemiBold), modifier = Modifier.padding(top = 6.dp))
+            ru.weekmenu.app.ui.Segmented(listOf(0 to t("Выкл"), 1 to t("Слабая"), 2 to t("Средняя"), 3 to t("Сильная")), ru.weekmenu.app.ui.Look.haptics) {
+                ru.weekmenu.app.ui.Look.chooseHaptics(it)
+                env.vibrate(longArrayOf(0, 30))
+            }
+            SmallText(t("При выборе телефон коротко вибрирует — сразу слышно силу."))
+        }
         Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
             AnimatedContent(armed, label = "reset") { a ->
                 LinkButton(if (a) t("Точно? Нажми ещё раз — всё сотрётся") else t("Начать всё с нуля")) {

@@ -164,14 +164,14 @@ fun ShoppingTab(env: AppEnv) {
                             BasicTextField(newItem, { newItem = it }, singleLine = true, textStyle = Theme.body(15.5f), cursorBrush = SolidColor(Theme.cherry),
                                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done), keyboardActions = KeyboardActions(onDone = { addExtra() }),
                                 modifier = Modifier.weight(1f).height(44.dp).clip(RoundedCornerShape(12.dp)).background(Theme.butter.copy(alpha = 0.6f))
-                                    .border(1.5.dp, Theme.ink, RoundedCornerShape(12.dp)),
+                                    .border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp)),
                                 decorationBox = { inner ->
                                     Box(Modifier.fillMaxSize().padding(horizontal = 12.dp), contentAlignment = Alignment.CenterStart) {
                                         if (newItem.isEmpty()) Text(t("Например, кофе"), style = Theme.body(15.5f, color = Theme.inkSoft.copy(alpha = 0.6f)), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                                         inner()
                                     }
                                 })
-                            Box(Modifier.size(44.dp).pressable { addExtra() }.clip(CircleShape).background(Theme.cherry).border(2.dp, Theme.ink, CircleShape)
+                            Box(Modifier.size(44.dp).pressable { addExtra() }.clip(CircleShape).background(Theme.cherry).border(2.dp, Theme.edge, CircleShape)
                                 .semantics { contentDescription = t("Добавить") }, contentAlignment = Alignment.Center) {
                                 Icon(Icons.Filled.Add, null, tint = Color.White)
                             }
@@ -217,7 +217,7 @@ private fun ShopRow(title: String, qty: String?, extra: String?, on: Boolean, on
     val box by animateColorAsState(if (on) Theme.leaf else Theme.paper, label = "box")
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(24.dp).clip(RoundedCornerShape(7.dp)).background(box).border(2.dp, Theme.ink, RoundedCornerShape(7.dp)), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(24.dp).clip(RoundedCornerShape(7.dp)).background(box).border(2.dp, Theme.edge, RoundedCornerShape(7.dp)), contentAlignment = Alignment.Center) {
             if (on) Icon(Icons.Filled.Check, null, tint = Color.White, modifier = Modifier.size(15.dp))
         }
         Text(title, style = Theme.body(15.5f, FontWeight.Medium).copy(textDecoration = if (on) TextDecoration.LineThrough else null),
@@ -256,7 +256,7 @@ fun CookingTab(env: AppEnv) {
                     val whenTxt = b.eat.joinToString(", ") { "${it.s.lower} ${Loc.weekdayShort(DateUtil.date(plan.start, it.d)).lowercase()}" }
                     val forWho = if (ppl.size < st.people.size) ppl.joinToString(", ") { it.name } else null
                     Row(Modifier.pressable { env.nav.open(Sheet.Recipe(r.id, b.id)) }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Box(Modifier.size(56.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(56.dp), 12.dp) }
+                        Box(Modifier.size(56.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(56.dp), 12.dp) }
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                             Text(r.name, style = Theme.body(15f, FontWeight.Bold))
                             Text(Txt.cookLine(pl.servings(b), forWho, r.time, whenTxt), style = Theme.body(12.5f, color = Theme.inkSoft))
@@ -300,7 +300,7 @@ fun RecipesTab(env: AppEnv) {
             VoterBar(st.people, voter, { pid -> (st.votes[pid] ?: emptyMap()).values.count { it == 1 } }) { voter = it }
         }
         item {
-            Row(Modifier.fillMaxWidth().height(46.dp).clip(RoundedCornerShape(14.dp)).background(Theme.paper).border(2.dp, Theme.ink, RoundedCornerShape(14.dp))
+            Row(Modifier.fillMaxWidth().height(46.dp).clip(RoundedCornerShape(14.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(14.dp))
                 .padding(horizontal = 12.dp).semantics { contentDescription = t("Поиск рецепта") },
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Icon(Icons.Filled.Search, null, tint = Theme.inkSoft)

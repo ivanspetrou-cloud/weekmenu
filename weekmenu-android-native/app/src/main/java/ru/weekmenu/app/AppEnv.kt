@@ -62,10 +62,20 @@ class AppEnv(val context: Context) {
     }
 
     fun vibrate(pattern: LongArray = longArrayOf(0, 15)) {
+        // сила из настроек: 0 — выкл, 1 — слабая, 2 — средняя, 3 — сильная
+        val level = ru.weekmenu.app.ui.Look.haptics
+        if (level == 0) return
+        val k = when (level) { 1 -> 0.7f; 3 -> 1.5f; else -> 1f }
+        val timings = LongArray(pattern.size) { i -> if (i % 2 == 1) (pattern[i] * k).toLong().coerceAtLeast(5) else pattern[i] }
+        val amp = when (level) { 1 -> 70; 3 -> 255; else -> 160 }
         runCatching {
             val v: Vibrator = if (Build.VERSION.SDK_INT >= 31) (context.getSystemService(VibratorManager::class.java)).defaultVibrator
             else @Suppress("DEPRECATION") context.getSystemService(Vibrator::class.java)
-            if (Build.VERSION.SDK_INT >= 26) v.vibrate(VibrationEffect.createWaveform(pattern, -1)) else @Suppress("DEPRECATION") v.vibrate(pattern, -1)
+            if (Build.VERSION.SDK_INT >= 26) {
+                val effect = if (v.hasAmplitudeControl()) VibrationEffect.createWaveform(timings, IntArray(timings.size) { i -> if (i % 2 == 1) amp else 0 }, -1)
+                else VibrationEffect.createWaveform(timings, -1)
+                v.vibrate(effect)
+            } else @Suppress("DEPRECATION") v.vibrate(timings, -1)
         }
     }
 }

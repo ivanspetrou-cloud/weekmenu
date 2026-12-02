@@ -110,11 +110,11 @@ fun Modifier.inkBackground(fill: Color = Theme.paper, radius: Dp = Theme.cardRad
         .drawBehind {
             val r = CornerRadius(radius.toPx())
             val sh = shadow.toPx()
-            if (sh > 0) drawRoundRect(Theme.ink, topLeft = Offset(0f, sh), size = size, cornerRadius = r)
+            if (sh > 0) drawRoundRect(Theme.edge, topLeft = Offset(0f, sh), size = size, cornerRadius = r)
             // полупрозрачная заливка не должна пропускать тень — смешиваем с фоном экрана
             drawRoundRect(if (fill.alpha < 1f) fill.compositeOver(Theme.butter) else fill, size = size, cornerRadius = r)
             val sw = stroke.toPx()
-            drawRoundRect(Theme.ink, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
+            drawRoundRect(Theme.edge, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
                 cornerRadius = CornerRadius(radius.toPx() - sw / 2), style = Stroke(sw))
         }
 
@@ -153,12 +153,12 @@ fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Th
             .heightIn(min = 56.dp)
             .drawBehind {
                 val r = CornerRadius(18.dp.toPx())
-                drawRoundRect(Theme.ink, topLeft = Offset(0f, 4.dp.toPx()), size = size, cornerRadius = r)
+                drawRoundRect(Theme.edge, topLeft = Offset(0f, 4.dp.toPx()), size = size, cornerRadius = r)
             }
             .offset(y = dy.dp)
             .clip(shape)
             .background(if (enabled) color else color.copy(alpha = 0.5f))
-            .border(2.dp, Theme.ink, shape)
+            .border(2.dp, Theme.edge, shape)
             .clickable(src, null, enabled = enabled, role = Role.Button, onClick = onClick)
             .padding(horizontal = 16.dp, vertical = 14.dp),
         contentAlignment = Alignment.Center,
@@ -172,7 +172,7 @@ fun SecondaryButton(text: String, modifier: Modifier = Modifier, icon: ImageVect
             .pressable(onClick = onClick)
             .clip(CircleShape)
             .background(Theme.paper)
-            .border(2.dp, Theme.ink, CircleShape)
+            .border(2.dp, Theme.edge, CircleShape)
             .padding(horizontal = 16.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -202,7 +202,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
             .pressable(onClick = onClick)
             .clip(CircleShape)
             .background(bg)
-            .border(2.dp, Theme.ink, CircleShape)
+            .border(2.dp, Theme.edge, CircleShape)
             .padding(horizontal = 13.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -215,7 +215,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
 @Composable
 fun Pill(text: String, fill: Color = Theme.paper, icon: ImageVector? = null) {
     Row(
-        Modifier.clip(CircleShape).background(fill).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),
+        Modifier.clip(CircleShape).background(fill).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
@@ -231,7 +231,7 @@ fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Sch
 @Composable
 fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, onSelect: (T) -> Unit) {
     Row(
-        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape).padding(4.dp),
+        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape).padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         options.forEach { (v, title) ->
@@ -264,7 +264,7 @@ fun Avatar(name: String, index: Int, size: Dp = 34.dp) {
     val letter = name.trim().take(1).uppercase().ifEmpty { "?" }
     val fs = with(LocalDensity.current) { (size.toPx() * 0.45f).toSp() }
     Box(
-        Modifier.size(size).clip(CircleShape).background(Theme.personColor(index)).border(2.dp, Theme.ink, CircleShape),
+        Modifier.size(size).clip(CircleShape).background(Theme.personColor(index)).border(2.dp, Theme.edge, CircleShape),
         contentAlignment = Alignment.Center,
     ) { Text(letter, style = Theme.body(14f, FontWeight.ExtraBold).copy(fontSize = fs)) }
 }
@@ -305,7 +305,7 @@ fun SectionLabel(text: String) {
 @Composable
 fun Note(text: String) {
     val shape = RoundedCornerShape(14.dp)
-    Text(text, style = Theme.body(14f), modifier = Modifier.fillMaxWidth().clip(shape).background(Theme.pink.copy(alpha = 0.6f)).border(1.5.dp, Theme.ink, shape).padding(12.dp))
+    Text(text, style = Theme.body(14f), modifier = Modifier.fillMaxWidth().clip(shape).background(Theme.pink.copy(alpha = 0.6f)).border(1.5.dp, Theme.edge, shape).padding(12.dp))
 }
 
 @Composable
@@ -357,4 +357,4 @@ fun Gap(h: Dp) = Spacer(Modifier.size(h))
 fun HGap(w: Dp) = Spacer(Modifier.width(w))
 
 val RoundShape: Shape = RoundedCornerShape(14.dp)
-val CardBorder = BorderStroke(1.5.dp, Theme.ink)
+val CardBorder get() = BorderStroke(1.5.dp, Theme.edge)

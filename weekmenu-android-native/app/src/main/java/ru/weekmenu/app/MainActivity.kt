@@ -119,6 +119,7 @@ class WeekMenuApp : Application() {
     override fun onCreate() {
         super.onCreate()
         Loc.init(this)
+        ru.weekmenu.app.ui.Look.init(this)
         RecipeDetails.init(this)
     }
 }
@@ -138,6 +139,17 @@ class MainActivity : ComponentActivity() {
         // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
         if (!env.nav.started && !migrating) startup()
         setContent {
+            val look = ru.weekmenu.app.ui.Look
+            look.systemDark = androidx.compose.foundation.isSystemInDarkTheme()
+            val dark = look.dark
+            // значки строки состояния и навигации — светлые на тёмной теме, тёмные на светлой
+            androidx.compose.runtime.LaunchedEffect(dark) {
+                val bar = Theme.butter.toArgb()
+                enableEdgeToEdge(
+                    statusBarStyle = if (dark) SystemBarStyle.dark(Color.Transparent.toArgb()) else SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
+                    navigationBarStyle = if (dark) SystemBarStyle.dark(bar) else SystemBarStyle.light(bar, bar),
+                )
+            }
             MaterialTheme(colorScheme = lightColorScheme(primary = Theme.cherry, background = Theme.butter, surface = Theme.butter, onSurface = Theme.ink)) {
                 if (migrating) Migrating() else AppRoot(env)
             }
@@ -339,8 +351,8 @@ private fun MatchBanner(toasts: Toasts) {
             val shape = RoundedCornerShape(50)
             Row(
                 Modifier.fillMaxWidth().height(44.dp)
-                    .drawBehind { drawRoundRect(Theme.ink, topLeft = Offset(0f, 3.dp.toPx()), size = size, cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2)) }
-                    .clip(shape).background(Theme.paper).border(2.dp, Theme.ink, shape).padding(horizontal = 12.dp)
+                    .drawBehind { drawRoundRect(Theme.edge, topLeft = Offset(0f, 3.dp.toPx()), size = size, cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2)) }
+                    .clip(shape).background(Theme.paper).border(2.dp, Theme.edge, shape).padding(horizontal = 12.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
             ) {

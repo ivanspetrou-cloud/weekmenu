@@ -151,11 +151,11 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
             // полоска, за которую тянуть шторку, — прямо на картинке
             Box(
                 Modifier.align(Alignment.TopCenter).padding(top = 10.dp).size(42.dp, 5.dp).clip(CircleShape)
-                    .background(Color.White.copy(alpha = 0.9f)).border(1.dp, Theme.ink.copy(alpha = 0.35f), CircleShape)
+                    .background(Color.White.copy(alpha = 0.9f)).border(1.dp, Theme.edge.copy(alpha = 0.35f), CircleShape)
             )
             Box(
                 Modifier.align(Alignment.TopEnd).padding(16.dp).size(40.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper)
-                    .border(2.dp, Theme.ink, CircleShape).semantics { contentDescription = t("Закрыть") },
+                    .border(2.dp, Theme.edge, CircleShape).semantics { contentDescription = t("Закрыть") },
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Filled.Close, null, tint = Theme.ink) }
         }
@@ -243,7 +243,7 @@ private fun stepDone(i: Int) = Loc.pick("Шаг ${i + 1}: время вышло"
 
 @Composable
 private fun Macro(v: String, label: String, c: Color, modifier: Modifier) {
-    Column(modifier.clip(RoundedCornerShape(14.dp)).background(c).border(1.5.dp, Theme.ink, RoundedCornerShape(14.dp)).padding(vertical = 10.dp),
+    Column(modifier.clip(RoundedCornerShape(14.dp)).background(c).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp)).padding(vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(2.dp)) {
         Text(v, style = Theme.body(20f, FontWeight.ExtraBold))
         Text(label, style = Theme.body(11.5f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1)
@@ -297,7 +297,7 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(t("Ингредиенты"), style = Theme.title(20f))
         Row(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.ink, RoundedCornerShape(18.dp))
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(18.dp))
                 .padding(start = 16.dp, end = 10.dp, top = 10.dp, bottom = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -305,7 +305,7 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
                 Text(t("Сколько порций"), style = Theme.body(16f, FontWeight.Bold))
                 Text(if (inPlan) t("как в плане — всем на все приёмы") else t("граммы ниже пересчитаются"), style = Theme.small)
             }
-            Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.ink, CircleShape), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.edge, CircleShape), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { env.vibrate(longArrayOf(0, 8)); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Remove, null, tint = Theme.ink) }
                 AnimatedContent(servings, label = "sv") { Text(Loc.dec(it), style = Theme.body(17f, FontWeight.ExtraBold), modifier = Modifier.widthIn(min = 40.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center) }
@@ -462,7 +462,7 @@ private fun TimerButton(timers: StepTimers, i: Int, minutes: Int) {
     val label = timers.remaining(i) ?: Loc.pick("Таймер ${Txt.minutes(minutes)}", "Timer ${Txt.minutes(minutes)}", "Timer ${Txt.minutes(minutes)}")
     Row(
         Modifier.pressable { timers.toggle(i, minutes, stepDone(i)) }.clip(CircleShape).background(if (running) Theme.lemon else Theme.sky)
-            .border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 10.dp, vertical = 4.dp)
+            .border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 10.dp, vertical = 4.dp)
             .semantics { contentDescription = if (running) Loc.pick("Остановить таймер", "Stop timer", "Timer stoppen") else Loc.pick("Запустить таймер", "Start timer", "Timer starten") },
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp),
     ) {

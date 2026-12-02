@@ -85,7 +85,7 @@ enum class RecipeFilter(val code: String) {
 @Composable
 fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onSelect: (String) -> Unit) {
     Row(
-        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape).padding(4.dp)
+        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape).padding(4.dp)
             .semantics { contentDescription = t("Кто сейчас выбирает") },
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
@@ -116,7 +116,7 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(74.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.ink, RoundedCornerShape(14.dp))) {
+        Box(Modifier.size(74.dp).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) {
             DishImage(recipe.id, Modifier.size(74.dp), 14.dp)
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -151,10 +151,10 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
 fun VoteButton(like: Boolean, on: Boolean, onClick: () -> Unit) {
     val bump = remember { Animatable(1f) }
     val scope = rememberCoroutineScope()
-    val bg = if (on) (if (like) Theme.cherry else Theme.ink) else Theme.paper
+    val bg = if (on) (if (like) Theme.cherry else Theme.edge) else Theme.paper
     val fg = if (on) Color.White else if (like) Theme.cherry else Theme.ink
     Box(
-        Modifier.size(38.dp).scale(bump.value).clip(CircleShape).background(bg).border(2.dp, Theme.ink, CircleShape)
+        Modifier.size(38.dp).scale(bump.value).clip(CircleShape).background(bg).border(2.dp, Theme.edge, CircleShape)
             .semantics { contentDescription = if (like) t("Нравится") else t("Не нравится"); selected = on }
             .clickable(role = Role.Button) {
                 scope.launch {

@@ -1303,6 +1303,50 @@
   "en": "Delete",
   "de": "Löschen"
  },
+ "Оформление": {
+  "en": "Appearance",
+  "de": "Darstellung"
+ },
+ "Тема": {
+  "en": "Theme",
+  "de": "Design"
+ },
+ "Система": {
+  "en": "System",
+  "de": "System"
+ },
+ "Светлая": {
+  "en": "Light",
+  "de": "Hell"
+ },
+ "Тёмная": {
+  "en": "Dark",
+  "de": "Dunkel"
+ },
+ "Вибрация": {
+  "en": "Vibration",
+  "de": "Vibration"
+ },
+ "Выкл": {
+  "en": "Off",
+  "de": "Aus"
+ },
+ "Слабая": {
+  "en": "Soft",
+  "de": "Sanft"
+ },
+ "Средняя": {
+  "en": "Medium",
+  "de": "Mittel"
+ },
+ "Сильная": {
+  "en": "Strong",
+  "de": "Stark"
+ },
+ "При выборе телефон коротко вибрирует — сразу слышно силу.": {
+  "en": "When you pick one, the phone gives a short buzz so you can feel the strength.",
+  "de": "Beim Auswählen vibriert das Handy kurz – so spürst du die Stärke direkt."
+ },
  "Добавить": {
   "en": "Add",
   "de": "Hinzufügen"

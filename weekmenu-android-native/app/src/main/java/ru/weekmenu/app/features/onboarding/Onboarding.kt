@@ -49,7 +49,7 @@ fun WizardHeader(index: Int, total: Int, onBack: () -> Unit) {
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Box(
-            Modifier.size(44.dp).pressable(onClick = onBack).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.ink, CircleShape)
+            Modifier.size(44.dp).pressable(onClick = onBack).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
                 .semantics { contentDescription = t("Назад") },
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Theme.ink) }

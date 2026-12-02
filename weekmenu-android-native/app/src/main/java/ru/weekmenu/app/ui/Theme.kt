@@ -11,23 +11,28 @@ import ru.weekmenu.app.core.Satiety
 
 /** Цвета и шрифты из веб-версии: тёплый «масляный» фон, чернильные обводки, вишнёвая главная кнопка. */
 object Theme {
-    val butter = Color(0xFFFFF0C4)
-    val paper = Color(0xFFFFFBEF)
-    val ink = Color(0xFF2B1B55)
-    val inkSoft = Color(0xFF5C4F86)
-    val line = Color(0x242B1B55)
-    val cherry = Color(0xFFD91E46)
-    val leaf = Color(0xFF137A55)
-    val pink = Color(0xFFFFC6D5)
-    val mint = Color(0xFFA6E6C8)
-    val lemon = Color(0xFFFFE27A)
-    val lilac = Color(0xFFDCD0FF)
-    val peach = Color(0xFFFFCDA8)
-    val sky = Color(0xFFC6E6FF)
-    val money = Color(0xFFCFEBD6)
+    private val d get() = Look.dark
+    // светлая тема — из веб-версии; тёмная — глубокий фиолетовый фон, кремовый текст, тёмные обводки
+    val butter get() = if (d) Color(0xFF1A1330) else Color(0xFFFFF0C4)
+    val paper get() = if (d) Color(0xFF2A2148) else Color(0xFFFFFBEF)
+    /** Цвет текста и тёмных заливок. */
+    val ink get() = if (d) Color(0xFFFFF0C4) else Color(0xFF2B1B55)
+    /** Обводки и «тени» карточек — в тёмной теме остаются тёмными. */
+    val edge get() = if (d) Color(0xFF0E0A1C) else Color(0xFF2B1B55)
+    val inkSoft get() = if (d) Color(0xFFB9AEDB) else Color(0xFF5C4F86)
+    val line get() = if (d) Color(0x29FFF0C4) else Color(0x242B1B55)
+    val cherry get() = if (d) Color(0xFFE8455F) else Color(0xFFD91E46)
+    val leaf get() = if (d) Color(0xFF5ED3A0) else Color(0xFF137A55)
+    val pink get() = if (d) Color(0xFF5A2638) else Color(0xFFFFC6D5)
+    val mint get() = if (d) Color(0xFF1F4A3A) else Color(0xFFA6E6C8)
+    val lemon get() = if (d) Color(0xFF5C4A14) else Color(0xFFFFE27A)
+    val lilac get() = if (d) Color(0xFF3B2F68) else Color(0xFFDCD0FF)
+    val peach get() = if (d) Color(0xFF5C3A26) else Color(0xFFFFCDA8)
+    val sky get() = if (d) Color(0xFF1F3C5A) else Color(0xFFC6E6FF)
+    val money get() = if (d) Color(0xFF1F4732) else Color(0xFFCFEBD6)
 
     /** Цвета аватаров людей по порядку. */
-    private val personColors = listOf(peach, sky, mint, pink, lilac, lemon)
+    private val personColors get() = listOf(peach, sky, mint, pink, lilac, lemon)
     fun personColor(i: Int) = personColors[((i % 6) + 6) % 6]
     fun satietyColor(s: Satiety) = when (s) { Satiety.LIGHT -> mint; Satiety.MID -> lemon; Satiety.HEAVY -> peach }
 
@@ -36,7 +41,7 @@ object Theme {
     fun title(size: Float = 20f) = TextStyle(fontSize = size.sp, fontWeight = FontWeight.ExtraBold, color = ink, lineHeight = (size * 1.2f).sp)
     fun body(size: Float = 16f, weight: FontWeight = FontWeight.Normal, color: Color = ink) =
         TextStyle(fontSize = size.sp, fontWeight = weight, color = color, lineHeight = (size * 1.35f).sp)
-    val small = TextStyle(fontSize = 13.5.sp, color = inkSoft, lineHeight = 18.sp)
+    val small get() = TextStyle(fontSize = 13.5.sp, color = inkSoft, lineHeight = 18.sp)
 
     val cardRadius: Dp = 22.dp
     val gutter: Dp = 18.dp

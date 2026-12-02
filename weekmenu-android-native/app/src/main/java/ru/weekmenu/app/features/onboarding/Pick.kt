@@ -173,7 +173,7 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
             Box(Modifier.align(Alignment.BottomEnd).padding(end = Theme.gutter, bottom = 4.dp)) {
                 Box(
                     Modifier.size(44.dp).pressable { env.nav.open(Sheet.PickFilters) }.clip(CircleShape)
-                        .background(if (pick.hasFilters) Theme.lemon else Theme.paper).border(2.dp, Theme.ink, CircleShape)
+                        .background(if (pick.hasFilters) Theme.lemon else Theme.paper).border(2.dp, Theme.edge, CircleShape)
                         .semantics { contentDescription = t("Фильтры") },
                     contentAlignment = Alignment.Center,
                 ) { Icon(Icons.Filled.FilterList, null, tint = Theme.ink) }
@@ -335,8 +335,8 @@ private fun RoundButton(icon: androidx.compose.ui.graphics.vector.ImageVector, c
     Box(
         Modifier.size(58.dp).alpha(if (enabled) 1f else 0.5f)
             .pressable(enabled = enabled, onClick = onClick)
-            .drawBehind { drawCircle(Theme.ink, center = Offset(size.width / 2, size.height / 2 + 3.dp.toPx())) }
-            .clip(CircleShape).background(color).border(2.dp, Theme.ink, CircleShape)
+            .drawBehind { drawCircle(Theme.edge, center = Offset(size.width / 2, size.height / 2 + 3.dp.toPx())) }
+            .clip(CircleShape).background(color).border(2.dp, Theme.edge, CircleShape)
             .semantics { contentDescription = label },
         contentAlignment = Alignment.Center,
     ) { Icon(icon, null, tint = fg, modifier = Modifier.size(26.dp)) }
@@ -349,13 +349,13 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
     val shape = RoundedCornerShape(26.dp)
     Box(
         Modifier.fillMaxSize()
-            .drawBehind { drawRoundRect(Theme.ink, topLeft = Offset(0f, 5.dp.toPx()), size = size, cornerRadius = CornerRadius(26.dp.toPx())) }
-            .clip(shape).background(Theme.paper).border(2.5.dp, Theme.ink, shape),
+            .drawBehind { drawRoundRect(Theme.edge, topLeft = Offset(0f, 5.dp.toPx()), size = size, cornerRadius = CornerRadius(26.dp.toPx())) }
+            .clip(shape).background(Theme.paper).border(2.5.dp, Theme.edge, shape),
     ) {
         DishImage(recipe.id, Modifier.fillMaxSize(), 26.dp)
         Column(
             Modifier.align(Alignment.BottomCenter).padding(12.dp).fillMaxWidth()
-                .clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.ink, RoundedCornerShape(18.dp)).padding(14.dp),
+                .clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(18.dp)).padding(14.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(recipe.name, style = Theme.title(20f), maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -374,7 +374,7 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, likeAlpha: Floa
             others.forEach { p ->
                 val yes = pl.vote(p.id, recipe.id) == 1
                 Text(Txt.wants(p.name, yes), style = Theme.body(13f, FontWeight.Bold),
-                    modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.ink, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
+                    modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
             }
         }
         Stamp(t("ХОЧУ"), Theme.leaf, -14f, likeAlpha, Modifier.align(Alignment.TopStart).padding(22.dp))
