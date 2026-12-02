@@ -67,7 +67,7 @@ extension ToastPresenter {
         hideWork?.cancel()
         let title = Loc.pick("Совпадение!", "It’s a match!", "Treffer!")
         Haptics.success()
-        UIAccessibility.post(notification: .announcement, argument: title + " " + dish)
+        UIAccessibility.post(notification: .announcement, argument: title)
 
         let heart = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 17, weight: .bold)))
         heart.tintColor = Theme.uiCherry
@@ -76,13 +76,8 @@ extension ToastPresenter {
         t.text = title
         t.font = UIFont.systemFont(ofSize: 15, weight: .heavy).rounded()
         t.textColor = Theme.uiInk
-        t.setContentCompressionResistancePriority(.required, for: .horizontal)
-        let d = UILabel()
-        d.text = dish
-        d.font = UIFont.systemFont(ofSize: 14, weight: .semibold).rounded()
-        d.textColor = Theme.uiInk.withAlphaComponent(0.65)
-        d.lineBreakMode = .byTruncatingTail
-        let row = UIStackView(arrangedSubviews: [heart, t, d])
+        t.lineBreakMode = .byTruncatingTail
+        let row = UIStackView(arrangedSubviews: [heart, t])
         row.axis = .horizontal
         row.alignment = .center
         row.spacing = 8
@@ -90,8 +85,7 @@ extension ToastPresenter {
 
         let box = UIView()
         box.backgroundColor = Theme.uiPaper
-        box.layer.cornerRadius = 20
-        box.layer.cornerCurve = .continuous
+        box.layer.cornerRadius = 22
         box.layer.borderWidth = 2
         box.layer.borderColor = Theme.uiInk.cgColor
         box.layer.shadowColor = Theme.uiInk.cgColor
@@ -103,14 +97,15 @@ extension ToastPresenter {
         box.addSubview(row)
         window.addSubview(box)
         NSLayoutConstraint.activate([
-            row.leadingAnchor.constraint(equalTo: box.leadingAnchor, constant: 12),
-            row.trailingAnchor.constraint(equalTo: box.trailingAnchor, constant: -16),
-            row.topAnchor.constraint(equalTo: box.topAnchor, constant: 9),
-            row.bottomAnchor.constraint(equalTo: box.bottomAnchor, constant: -9),
-            box.centerXAnchor.constraint(equalTo: window.centerXAnchor),
-            box.leadingAnchor.constraint(greaterThanOrEqualTo: window.leadingAnchor, constant: 40),
-            box.trailingAnchor.constraint(lessThanOrEqualTo: window.trailingAnchor, constant: -40),
-            box.topAnchor.constraint(equalTo: window.safeAreaLayoutGuide.topAnchor, constant: 8),
+            // высота и верх — как у круглых кнопок шапки (44 pt), по бокам — ровно до них, не заходя на кнопки
+            row.centerXAnchor.constraint(equalTo: box.centerXAnchor),
+            row.centerYAnchor.constraint(equalTo: box.centerYAnchor),
+            row.leadingAnchor.constraint(greaterThanOrEqualTo: box.leadingAnchor, constant: 12),
+            row.trailingAnchor.constraint(lessThanOrEqualTo: box.trailingAnchor, constant: -12),
+            box.heightAnchor.constraint(equalToConstant: 44),
+            box.leadingAnchor.constraint(equalTo: window.leadingAnchor, constant: Theme.gutter + 44 + 10),
+            box.trailingAnchor.constraint(equalTo: window.trailingAnchor, constant: -(Theme.gutter + 44 + 10)),
+            box.topAnchor.constraint(equalTo: window.safeAreaLayoutGuide.topAnchor, constant: 6),
         ])
         current = box
 

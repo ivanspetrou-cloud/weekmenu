@@ -447,7 +447,7 @@ function go(render){
 function matchFx(r){
   const old = document.querySelector('.matchfx'); if(old) old.remove();
   const el = document.createElement('div'); el.className='matchfx'; el.setAttribute('role','status');
-  el.innerHTML = `<svg viewBox="0 0 24 24"><path d="M12 20.5S3 15 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 15 12 20.5 12 20.5Z"/></svg><b>${T('Совпадение!')}</b>${r?`<span>${esc(r.name)}</span>`:''}`;
+  el.innerHTML = `<svg viewBox="0 0 24 24"><path d="M12 20.5S3 15 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 15 12 20.5 12 20.5Z"/></svg><b>${T('Совпадение!')}</b>`;
   document.body.appendChild(el);
   try{ navigator.vibrate && navigator.vibrate([12,40,18]); }catch(e){}
   setTimeout(()=>el.remove(), reduce?900:2400);

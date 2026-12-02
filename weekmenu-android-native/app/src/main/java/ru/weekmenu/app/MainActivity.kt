@@ -332,19 +332,20 @@ private fun MatchBanner(toasts: Toasts) {
         delay(1400)
         toasts.matchShown(m.id)
     }
-    Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 8.dp), contentAlignment = Alignment.TopCenter) {
+    // высота и верх — как у круглых кнопок шапки (44 dp, отступ 6 dp), по бокам — ровно до этих кнопок, не заходя на них
+    Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 6.dp, start = Theme.gutter + 44.dp + 10.dp, end = Theme.gutter + 44.dp + 10.dp),
+        contentAlignment = Alignment.TopCenter) {
         AnimatedVisibility(m != null, enter = slideInVertically(spring(dampingRatio = 0.7f)) { -it * 2 } + fadeIn(), exit = slideOutVertically(tween(250)) { -it * 2 } + fadeOut(tween(250))) {
             val shape = RoundedCornerShape(50)
             Row(
-                Modifier.padding(horizontal = 40.dp)
+                Modifier.fillMaxWidth().height(44.dp)
                     .drawBehind { drawRoundRect(Theme.ink, topLeft = Offset(0f, 3.dp.toPx()), size = size, cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2)) }
-                    .clip(shape).background(Theme.paper).border(2.dp, Theme.ink, shape).padding(start = 10.dp, end = 16.dp, top = 7.dp, bottom = 7.dp)
+                    .clip(shape).background(Theme.paper).border(2.dp, Theme.ink, shape).padding(horizontal = 12.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
-                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
             ) {
                 Icon(Icons.Filled.Favorite, null, tint = Theme.cherry, modifier = Modifier.size(22.dp).scale(beat.value))
-                Text(Loc.pick("Совпадение!", "It’s a match!", "Treffer!"), style = Theme.body(15f, FontWeight.ExtraBold))
-                last?.let { Text(it.dish, style = Theme.body(14f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis) }
+                Text(Loc.pick("Совпадение!", "It’s a match!", "Treffer!"), style = Theme.body(15f, FontWeight.ExtraBold), maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }
