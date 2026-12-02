@@ -2,96 +2,270 @@
  "wb-carrot-coriander-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["carrot", "очисти и нарежь кружками"],
-    ["cilantro", "отложи несколько листиков, остальное порежь"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "carrot",
+     "очисти и нарежь кружками"
+    ],
+    [
+     "cilantro",
+     "отложи несколько листьев, остальное мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Лук мягкий."},
-    {"t": "Добавь морковь ({Q carrot}) и молотый кориандр, перемешай минуту, затем влей бульон. {BOIL 20}", "fire": "low", "ok": "Морковь совсем мягкая.", "why": "Молотый кориандр и свежая кинза — одно растение: семена и листья вместе дают двойной аромат."},
-    {"t": "Добавь большую часть кинзы ({Q cilantro}). {PUREE}", "ok": "Суп гладкий и ярко-оранжевый."},
-    {"t": "Посоли и поперчи."},
-    {"t": "Подавай с ложкой йогурта ({Q yogurt}), оставшейся кинзой и хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий."
+    },
+    {
+     "t": "Добавь морковь ({Q carrot}) и молотый кориандр, прогрей, помешивая, 1 мин и влей бульон. {BOIL 20}",
+     "fire": "low",
+     "ok": "Морковь совсем мягкая.",
+     "why": "Молотый кориандр и свежая кинза — одно растение: семена и листья вместе дают двойной аромат."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Добавь большую часть кинзы ({Q cilantro}) и пробей суп. {PUREE}",
+     "ok": "Суп гладкий и ярко-оранжевый."
+    },
+    {
+     "t": "Посоли и поперчи."
+    },
+    {
+     "t": "Подавай с ложкой йогурта ({Q yogurt}), оставшейся кинзой и хлебом ({Q bread})."
+    }
    ],
-   "swap": "Кинза — петрушкой. Добавь имбирь или апельсиновую цедру."
+   "swap": "Кинзу — петрушкой. Можно добавить имбирь или апельсиновую цедру."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["carrot", "peel and slice"],
-    ["cilantro", "keep a few leaves; chop the rest"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "carrot",
+     "peel and slice into rounds"
+    ],
+    [
+     "cilantro",
+     "set aside a few leaves and chop the rest finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The onion is soft."},
-    {"t": "Add the carrot ({Q carrot}) and ground coriander, stir for a minute, then pour in the stock. {BOIL 20}", "fire": "low", "ok": "The carrot is very soft.", "why": "Ground coriander and fresh cilantro are the same plant: seeds and leaves together give a double aroma."},
-    {"t": "Add most of the cilantro ({Q cilantro}). {PUREE}", "ok": "The soup is smooth and bright orange."},
-    {"t": "Season with salt and pepper."},
-    {"t": "Serve with a spoon of yogurt ({Q yogurt}), the remaining cilantro and the bread ({Q bread})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft."
+    },
+    {
+     "t": "Add the carrots ({Q carrot}) and ground coriander, stir for 1 min and pour in the stock. {BOIL 20}",
+     "fire": "low",
+     "ok": "The carrots are very soft.",
+     "why": "Ground coriander and fresh cilantro come from the same plant: seeds and leaves together give a double hit of aroma."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Add most of the cilantro ({Q cilantro}) and blend. {PUREE}",
+     "ok": "The soup is smooth and bright orange."
+    },
+    {
+     "t": "Season with salt and pepper."
+    },
+    {
+     "t": "Serve with a spoonful of yogurt ({Q yogurt}), the remaining cilantro and the bread ({Q bread})."
+    }
    ],
    "swap": "Cilantro — parsley. Add ginger or orange zest."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["carrot", "schälen und in Scheiben schneiden"],
-    ["cilantro", "ein paar Blätter aufheben, den Rest hacken"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "schälen und in Scheiben schneiden"
+    ],
+    [
+     "cilantro",
+     "einige Blätter beiseitelegen, den Rest fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich."},
-    {"t": "Karotten ({Q carrot}) und gemahlenen Koriander dazugeben, eine Minute rühren, dann Brühe angießen. {BOIL 20}", "fire": "low", "ok": "Die Karotten sind ganz weich.", "why": "Gemahlener Koriander und frisches Koriandergrün sind dieselbe Pflanze: Samen und Blätter ergeben doppeltes Aroma."},
-    {"t": "Den Großteil des Korianders ({Q cilantro}) dazugeben. {PUREE}", "ok": "Die Suppe ist glatt und leuchtend orange."},
-    {"t": "Salzen und pfeffern."},
-    {"t": "Mit einem Löffel Joghurt ({Q yogurt}), restlichem Koriander und Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) andünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich."
+    },
+    {
+     "t": "Karotten ({Q carrot}) und gemahlenen Koriander zugeben, 1 Min. unter Rühren anschwitzen und die Brühe angießen. {BOIL 20}",
+     "fire": "low",
+     "ok": "Die Karotten sind ganz weich.",
+     "why": "Gemahlener Koriander und frisches Koriandergrün stammen von derselben Pflanze: Samen und Blätter zusammen ergeben doppeltes Aroma."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Den Großteil des Korianders ({Q cilantro}) zugeben und pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt und leuchtend orange."
+    },
+    {
+     "t": "Salzen und pfeffern."
+    },
+    {
+     "t": "Mit einem Löffel Joghurt ({Q yogurt}), dem restlichen Koriander und Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Koriander — Petersilie. Ingwer oder Orangenschale dazu."
+   "swap": "Koriander — Petersilie. Ingwer oder Orangenabrieb dazugeben."
   }
  },
  "wb-tomato-basil-soup": {
   "ru": {
    "prep": [
-    ["basil", "отложи несколько листиков"],
-    ["garlic", "натри"],
-    ["bread", "нарежь кубиками 1,5 см"]
+    [
+     "basil",
+     "отложи несколько листьев"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "bread",
+     "нарежь кубиками 1,5 см"
+    ]
    ],
    "steps": [
-    {"t": "Прогрей томаты ({Q tomatoescan}) с томатной пастой ({Q tomatopaste}) и водой или бульоном ({ML 100}). {BOIL 10}", "fire": "low", "why": "Томатная паста добавляет глубины — консервированные томаты одни бывают плоскими."},
-    {"t": "Добавь большую часть базилика ({Q basil}). {PUREE}", "ok": "Суп гладкий и ярко-красный."},
-    {"t": "Влей сливки ({Q cream}), посоли, поперчи; если кисло — добавь щепотку сахара.", "fire": "low"},
-    {"t": "Смешай хлеб ({Q bread}) с маслом ({Q oil}) и чесноком ({Q garlic}). {AIR 180 5}", "ok": "Гренки золотистые и хрустят."},
-    {"t": "Подавай с гренками и листиками базилика."}
+    {
+     "tool": "Кастрюля",
+     "t": "Прогрей томаты ({Q tomatoescan}) с томатной пастой ({Q tomatopaste}) и водой или бульоном ({ML 100}). {BOIL 10}",
+     "fire": "low",
+     "why": "Томатная паста добавляет глубины: одни консервированные томаты дают плоский вкус."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Добавь большую часть базилика ({Q basil}) и пробей суп. {PUREE}",
+     "ok": "Суп гладкий и ярко-красный."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), посоли и поперчи.",
+     "fire": "low",
+     "warn": "Если суп кислый — добавь щепотку сахара."
+    },
+    {
+     "tool": "Миска, аэрогриль",
+     "t": "Смешай хлеб ({Q bread}) с маслом ({Q oil}) и чесноком ({Q garlic}) и выложи в корзину. {AIR 180 5}",
+     "ok": "Гренки золотистые и хрустят."
+    },
+    {
+     "t": "Подавай с гренками и листьями базилика."
+    }
    ],
-   "swap": "Подавай с сырным тостом вместо гренок."
+   "swap": "Вместо гренок подай сырный тост."
   },
   "en": {
    "prep": [
-    ["basil", "keep a few leaves"],
-    ["garlic", "grate"],
-    ["bread", "cut into 1.5 cm cubes"]
+    [
+     "basil",
+     "set aside a few leaves"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "bread",
+     "cut into 1.5 cm cubes"
+    ]
    ],
    "steps": [
-    {"t": "Warm the tomatoes ({Q tomatoescan}) with the tomato paste ({Q tomatopaste}) and water or stock ({ML 100}). {BOIL 10}", "fire": "low", "why": "Tomato paste adds depth — canned tomatoes alone can taste flat."},
-    {"t": "Add most of the basil ({Q basil}). {PUREE}", "ok": "The soup is smooth and bright red."},
-    {"t": "Pour in the cream ({Q cream}) and season; if sour, add a pinch of sugar.", "fire": "low"},
-    {"t": "Toss the bread ({Q bread}) with the oil ({Q oil}) and garlic ({Q garlic}). {AIR 180 5}", "ok": "The croutons are golden and crisp."},
-    {"t": "Serve with the croutons and basil leaves."}
+    {
+     "tool": "Pot",
+     "t": "Warm the tomatoes ({Q tomatoescan}) with the tomato paste ({Q tomatopaste}) and the water or stock ({ML 100}). {BOIL 10}",
+     "fire": "low",
+     "why": "Tomato paste adds depth: canned tomatoes alone taste flat."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Add most of the basil ({Q basil}) and blend. {PUREE}",
+     "ok": "The soup is smooth and bright red."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}) and season with salt and pepper.",
+     "fire": "low",
+     "warn": "If it tastes too acidic, add a pinch of sugar."
+    },
+    {
+     "tool": "Bowl, air fryer",
+     "t": "Toss the bread ({Q bread}) with the oil ({Q oil}) and garlic ({Q garlic}) and put in the basket. {AIR 180 5}",
+     "ok": "The croutons are golden and crisp."
+    },
+    {
+     "t": "Serve with the croutons and basil leaves."
+    }
    ],
-   "swap": "Serve with a cheese toastie instead of croutons."
+   "swap": "Serve with a grilled cheese instead of croutons."
   },
   "de": {
    "prep": [
-    ["basil", "ein paar Blätter aufheben"],
-    ["garlic", "reiben"],
-    ["bread", "in 1,5 cm große Würfel schneiden"]
+    [
+     "basil",
+     "einige Blätter beiseitelegen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "bread",
+     "in 1,5 cm große Würfel schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Tomaten ({Q tomatoescan}) mit Tomatenmark ({Q tomatopaste}) und Wasser oder Brühe ({ML 100}) erwärmen. {BOIL 10}", "fire": "low", "why": "Tomatenmark gibt Tiefe — Dosentomaten allein schmecken oft flach."},
-    {"t": "Den Großteil des Basilikums ({Q basil}) dazugeben. {PUREE}", "ok": "Die Suppe ist glatt und leuchtend rot."},
-    {"t": "Sahne ({Q cream}) angießen, würzen; ist sie sauer, eine Prise Zucker dazu.", "fire": "low"},
-    {"t": "Brot ({Q bread}) mit Öl ({Q oil}) und Knoblauch ({Q garlic}) mischen. {AIR 180 5}", "ok": "Die Croûtons sind goldbraun und knusprig."},
-    {"t": "Mit Croûtons und Basilikumblättern servieren."}
+    {
+     "tool": "Topf",
+     "t": "Die Tomaten ({Q tomatoescan}) mit Tomatenmark ({Q tomatopaste}) und Wasser oder Brühe ({ML 100}) erwärmen. {BOIL 10}",
+     "fire": "low",
+     "why": "Tomatenmark bringt Tiefe: Dosentomaten allein schmecken flach."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Den Großteil des Basilikums ({Q basil}) zugeben und pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt und leuchtend rot."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) angießen, salzen und pfeffern.",
+     "fire": "low",
+     "warn": "Schmeckt sie zu sauer, eine Prise Zucker zugeben."
+    },
+    {
+     "tool": "Schüssel, Heißluftfritteuse",
+     "t": "Das Brot ({Q bread}) mit Öl ({Q oil}) und Knoblauch ({Q garlic}) mischen und in den Korb geben. {AIR 180 5}",
+     "ok": "Die Croûtons sind goldbraun und knusprig."
+    },
+    {
+     "t": "Mit Croûtons und Basilikumblättern servieren."
+    }
    ],
    "swap": "Statt Croûtons ein Käsetoast dazu."
   }
@@ -99,238 +273,742 @@
  "wb-tortilla-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["garlic", "нарежь"],
-    ["chili", "удали семена и нарежь"],
-    ["tortilla", "нарежь тонкими полосками"],
-    ["avocado", "нарежь кубиками"],
-    ["cheese", "натри"],
-    ["cilantro", "порежь"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "chili",
+     "удали семена и мелко наруби"
+    ],
+    [
+     "tortilla",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), чеснок и чили ({Q chili}) на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Лук мягкий."},
-    {"t": "Добавь томаты ({Q tomatoescan}), томатную пасту ({Q tomatopaste}) и бульон, положи курицу ({Q chicken}). {BOIL 15}", "fire": "low", "ok": "Курица белая в самом толстом месте."},
-    {"t": "Достань курицу, разбери вилками на волокна и верни в суп. Посоли."},
-    {"t": "{AIR 180 6}", "sub": ["Запеки полоски тортильи ({Q tortilla})."], "ok": "Полоски хрустящие."},
-    {"t": "Разлей суп, сверху полоски тортильи, авокадо ({Q avocado}), сыр ({Q cheese}), кинза ({Q cilantro}) и сок лайма ({Q lime}).", "why": "Хрустящая тортилья кладётся в последний момент и постепенно размокает в супе."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), чеснок и чили ({Q chili}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), томатную пасту ({Q tomatopaste}) и бульон и положи курицу ({Q chicken}). {BOIL 15}",
+     "fire": "low",
+     "ok": "В самом толстом месте курица белая."
+    },
+    {
+     "tool": "Две вилки",
+     "t": "Достань курицу, разбери вилками на волокна и верни в суп. Посоли."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи полоски тортильи ({Q tortilla}) в корзину. {AIR 180 6}",
+     "ok": "Полоски хрустящие."
+    },
+    {
+     "tool": "Глубокие миски",
+     "t": "Разлей суп и выложи сверху полоски тортильи, авокадо ({Q avocado}), сыр ({Q cheese}) и кинзу ({Q cilantro}), сбрызни соком лайма ({Q lime}).",
+     "why": "Хрустящую тортилью кладут в последний момент, и она постепенно размокает в супе."
+    }
    ],
-   "swap": "Курица — чёрной фасолью. Добавь кукурузу."
+   "swap": "Курицу — чёрной фасолью. Можно добавить кукурузу."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["garlic", "chop"],
-    ["chili", "deseed and chop"],
-    ["tortilla", "cut into thin strips"],
-    ["avocado", "dice"],
-    ["cheese", "grate"],
-    ["cilantro", "chop"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "tortilla",
+     "cut into thin strips"
+    ],
+    [
+     "avocado",
+     "dice"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), garlic and chilli ({Q chili}) in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The onion is soft."},
-    {"t": "Add the tomatoes ({Q tomatoescan}), tomato paste ({Q tomatopaste}) and stock, then the chicken ({Q chicken}). {BOIL 15}", "fire": "low", "ok": "The chicken is white at the thickest point."},
-    {"t": "Lift out the chicken, shred with forks and return to the soup. Salt."},
-    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla strips ({Q tortilla})."], "ok": "The strips are crisp."},
-    {"t": "Ladle out the soup and top with the tortilla strips, avocado ({Q avocado}), cheese ({Q cheese}), cilantro ({Q cilantro}) and lime juice ({Q lime}).", "why": "The crisp tortilla goes on last and slowly softens in the soup."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), garlic and chili ({Q chili}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), tomato paste ({Q tomatopaste}) and stock and put in the chicken ({Q chicken}). {BOIL 15}",
+     "fire": "low",
+     "ok": "The thickest part of the chicken is white."
+    },
+    {
+     "tool": "Two forks",
+     "t": "Lift out the chicken, shred it with forks and return it to the soup. Salt to taste."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Put the tortilla strips ({Q tortilla}) in the basket. {AIR 180 6}",
+     "ok": "The strips are crisp."
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Ladle out the soup and top with the tortilla strips, avocado ({Q avocado}), cheese ({Q cheese}) and cilantro ({Q cilantro}), then squeeze over the lime ({Q lime}).",
+     "why": "The crisp tortilla goes on last and slowly softens in the soup."
+    }
    ],
    "swap": "Chicken — black beans. Add corn."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["garlic", "hacken"],
-    ["chili", "entkernen und hacken"],
-    ["tortilla", "in dünne Streifen schneiden"],
-    ["avocado", "würfeln"],
-    ["cheese", "reiben"],
-    ["cilantro", "hacken"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "tortilla",
+     "in dünne Streifen schneiden"
+    ],
+    [
+     "avocado",
+     "würfeln"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Knoblauch und Chili ({Q chili}) im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich."},
-    {"t": "Tomaten ({Q tomatoescan}), Tomatenmark ({Q tomatopaste}) und Brühe dazugeben, das Hähnchen ({Q chicken}) hineinlegen. {BOIL 15}", "fire": "low", "ok": "Das Hähnchen ist an der dicksten Stelle weiß."},
-    {"t": "Hähnchen herausnehmen, mit Gabeln zerzupfen und zurück in die Suppe geben. Salzen."},
-    {"t": "{AIR 180 6}", "sub": ["Die Tortillastreifen ({Q tortilla}) backen."], "ok": "Die Streifen sind knusprig."},
-    {"t": "Suppe anrichten und mit Tortillastreifen, Avocado ({Q avocado}), Käse ({Q cheese}), Koriander ({Q cilantro}) und Limettensaft ({Q lime}) belegen.", "why": "Die knusprige Tortilla kommt zuletzt drauf und weicht in der Suppe langsam auf."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Knoblauch und Chili ({Q chili}) anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Tomatenmark ({Q tomatopaste}) und Brühe zugeben und das Hähnchen ({Q chicken}) hineinlegen. {BOIL 15}",
+     "fire": "low",
+     "ok": "An der dicksten Stelle ist das Hähnchen weiß."
+    },
+    {
+     "tool": "Zwei Gabeln",
+     "t": "Das Hähnchen herausnehmen, mit Gabeln zerpflücken und zurück in die Suppe geben. Salzen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Tortillastreifen ({Q tortilla}) in den Korb legen. {AIR 180 6}",
+     "ok": "Die Streifen sind knusprig."
+    },
+    {
+     "tool": "Tiefe Schalen",
+     "t": "Die Suppe verteilen und mit Tortillastreifen, Avocado ({Q avocado}), Käse ({Q cheese}) und Koriander ({Q cilantro}) belegen, mit Limette ({Q lime}) beträufeln.",
+     "why": "Die knusprige Tortilla kommt zuletzt dazu und wird in der Suppe langsam weich."
+    }
    ],
-   "swap": "Hähnchen — schwarze Bohnen. Mais dazu."
+   "swap": "Hähnchen — schwarze Bohnen. Mais dazugeben."
   }
  },
  "wb-rassolnik": {
   "ru": {
    "prep": [
-    ["potato", "нарежь кубиками"],
-    ["rice", "промой"],
-    ["onion", "нарежь мелко"],
-    ["carrot", "натри"],
-    ["pickles", "нарежь соломкой или натри; рассол сохрани"],
-    ["dill", "порежь"]
+    [
+     "potato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "pickles",
+     "нарежь соломкой или натри на крупной тёрке; рассол сохрани"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Положи картофель ({Q potato}) и рис ({Q rice}) в кипящую подсоленную воду ({ML 500}). {BOIL 10}", "fire": "low"},
-    {"t": "Обжарь лук ({Q onion}) и морковь ({Q carrot}) на масле ({Q oil}). {FRY 6}", "fire": "mid", "ok": "Морковь мягкая, масло оранжевое."},
-    {"t": "Добавь в суп зажарку, огурцы ({Q pickles}) и лавровый лист. {BOIL 10}", "fire": "low", "why": "Огурцы кладём, когда картофель почти готов: в кислой среде он перестаёт развариваться."},
-    {"t": "Попробуй — при желании влей немного огуречного рассола для кислинки; поперчи."},
-    {"t": "Подавай со сметаной ({Q sourcream}), укропом ({Q dill}) и хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Положи картофель ({Q potato}) и рис ({Q rice}) в кипящую подсоленную воду ({ML 500}). {BOIL 10}",
+     "fire": "low",
+     "par": "Пока варится картофель, приготовь зажарку."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с морковью ({Q carrot}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Морковь мягкая, масло стало оранжевым."
+    },
+    {
+     "t": "Добавь в суп зажарку, огурцы ({Q pickles}) и лавровый лист. {BOIL 10}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко.",
+     "why": "Огурцы кладут, когда картофель почти готов: в кислой среде он перестаёт развариваться."
+    },
+    {
+     "t": "Попробуй и при желании влей немного огуречного рассола для кислинки; поперчи."
+    },
+    {
+     "t": "Подавай со сметаной ({Q sourcream}), укропом ({Q dill}) и хлебом ({Q bread})."
+    }
    ],
-   "swap": "Рис — перловкой (её варят заранее). Добавь говяжьи почки или курицу."
+   "swap": "Рис — перловкой: её варят заранее. Можно добавить курицу."
   },
   "en": {
    "prep": [
-    ["potato", "dice"],
-    ["rice", "rinse"],
-    ["onion", "chop finely"],
-    ["carrot", "grate"],
-    ["pickles", "cut into strips or grate; keep the brine"],
-    ["dill", "chop"]
+    [
+     "potato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "pickles",
+     "cut into matchsticks or grate coarsely; keep the brine"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the potatoes ({Q potato}) and rice ({Q rice}) into boiling salted water ({ML 500}). {BOIL 10}", "fire": "low"},
-    {"t": "Fry the onion ({Q onion}) and carrot ({Q carrot}) in the oil ({Q oil}). {FRY 6}", "fire": "mid", "ok": "The carrot is soft and the oil orange."},
-    {"t": "Add the fried vegetables, pickles ({Q pickles}) and bay leaf to the soup. {BOIL 10}", "fire": "low", "why": "Pickles go in once the potato is nearly done: in an acidic broth potato stops softening."},
-    {"t": "Taste — add a splash of pickle brine for tang if you like; season with pepper."},
-    {"t": "Serve with the sour cream ({Q sourcream}), dill ({Q dill}) and bread ({Q bread})."}
+    {
+     "tool": "Pot",
+     "t": "Add the potatoes ({Q potato}) and rice ({Q rice}) to the boiling salted water ({ML 500}). {BOIL 10}",
+     "fire": "low",
+     "par": "While the potatoes cook, make the soffritto."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and carrot ({Q carrot}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The carrot is soft and the oil has turned orange."
+    },
+    {
+     "t": "Add the onion mixture, pickles ({Q pickles}) and bay leaf to the soup. {BOIL 10}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced with a knife.",
+     "why": "The pickles go in when the potatoes are nearly done: in an acidic broth, potatoes stop softening."
+    },
+    {
+     "t": "Taste and, if you like, add a splash of pickle brine for tang; season with pepper."
+    },
+    {
+     "t": "Serve with the sour cream ({Q sourcream}), dill ({Q dill}) and bread ({Q bread})."
+    }
    ],
-   "swap": "Rice — pearl barley (cook it ahead). Add kidneys or chicken."
+   "swap": "Rice — pearl barley, cooked ahead. Add chicken."
   },
   "de": {
    "prep": [
-    ["potato", "würfeln"],
-    ["rice", "waschen"],
-    ["onion", "fein hacken"],
-    ["carrot", "reiben"],
-    ["pickles", "in Streifen schneiden oder reiben; Gurkenwasser aufheben"],
-    ["dill", "hacken"]
+    [
+     "potato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "pickles",
+     "in feine Streifen schneiden oder grob reiben; die Lake aufheben"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) und Reis ({Q rice}) in kochendes Salzwasser ({ML 500}) geben. {BOIL 10}", "fire": "low"},
-    {"t": "Zwiebel ({Q onion}) und Karotte ({Q carrot}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "mid", "ok": "Die Karotte ist weich, das Öl orange."},
-    {"t": "Gebratenes Gemüse, Gurken ({Q pickles}) und Lorbeer in die Suppe geben. {BOIL 10}", "fire": "low", "why": "Gurken kommen erst hinein, wenn die Kartoffeln fast gar sind: in saurer Brühe werden sie nicht mehr weich."},
-    {"t": "Abschmecken — nach Wunsch einen Schuss Gurkenwasser für Säure; pfeffern."},
-    {"t": "Mit Schmand ({Q sourcream}), Dill ({Q dill}) und Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf",
+     "t": "Kartoffeln ({Q potato}) und Reis ({Q rice}) ins kochende Salzwasser ({ML 500}) geben. {BOIL 10}",
+     "fire": "low",
+     "par": "Während die Kartoffeln garen, das Gemüse anbraten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Karotte ({Q carrot}) anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Karotte ist weich, das Öl orange."
+    },
+    {
+     "t": "Das angebratene Gemüse, die Gurken ({Q pickles}) und das Lorbeerblatt in die Suppe geben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen.",
+     "why": "Die Gurken kommen erst dazu, wenn die Kartoffeln fast gar sind: In saurer Brühe werden Kartoffeln nicht mehr weich."
+    },
+    {
+     "t": "Abschmecken, nach Belieben etwas Gurkenlake für mehr Säure zugeben und pfeffern."
+    },
+    {
+     "t": "Mit Schmand ({Q sourcream}), Dill ({Q dill}) und Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Reis — Graupen (vorher kochen). Nieren oder Hähnchen dazu."
+   "swap": "Reis — Graupen, vorher gekocht. Hähnchen dazugeben."
   }
  },
  "wb-zelenchukova": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["carrot", "нарежь кубиками"],
-    ["celery", "нарежь"],
-    ["bellpepper", "нарежь"],
-    ["cabbage", "нашинкуй"],
-    ["potato", "нарежь кубиками"],
-    ["tomato", "натри на тёрке, кожицу выброси"],
-    ["cheese", "натри"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "cabbage",
+     "нашинкуй"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "tomato",
+     "натри на крупной тёрке, кожицу выброси"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), морковь ({Q carrot}) и сельдерей ({Q celery}) на масле ({Q oil}). {FRY 5}", "fire": "mid"},
-    {"t": "Добавь перец ({Q bellpepper}), капусту ({Q cabbage}), картофель ({Q potato}) и воду ({ML 500}), посоли. {BOIL 15}", "fire": "low"},
-    {"t": "Вмешай помидоры ({Q tomato}) и муку ({Q flour}), смешанную с паприкой и ложкой воды. {BOIL 10}", "fire": "low", "ok": "Суп слегка загустел."},
-    {"t": "Взбей йогурт ({Q yogurt}) с яйцом ({Q egg}), разведи половником горячего супа, затем влей в кастрюлю, помешивая, и сними с огня.", "why": "Так заправка не свернётся — её сначала «знакомят» с горячим."},
-    {"t": "Подавай с тёртым сыром ({Q cheese}) и петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), морковь ({Q carrot}) и сельдерей ({Q celery}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}), капусту ({Q cabbage}), картофель ({Q potato}) и воду ({ML 500}) и посоли. {BOIL 15}",
+     "fire": "low",
+     "ok": "Картофель почти мягкий."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Вмешай помидоры ({Q tomato}) и муку ({Q flour}), разведённую с паприкой в 1 ст. л. воды. {BOIL 10}",
+     "fire": "low",
+     "ok": "Суп слегка загустел."
+    },
+    {
+     "tool": "Миска, венчик",
+     "t": "Взбей йогурт ({Q yogurt}) с яйцом ({Q egg}), разведи половником горячего супа, затем влей в кастрюлю, помешивая, и сними с огня.",
+     "why": "Так заправка постепенно нагревается и не сворачивается."
+    },
+    {
+     "t": "Подавай с тёртым сыром ({Q cheese}) и петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Сыр — брынзой. Добавь кабачок или стручковую фасоль."
+   "swap": "Сыр — брынзой. Можно добавить кабачок или стручковую фасоль."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["carrot", "dice"],
-    ["celery", "chop"],
-    ["bellpepper", "chop"],
-    ["cabbage", "shred"],
-    ["potato", "dice"],
-    ["tomato", "grate, discarding the skin"],
-    ["cheese", "grate"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "cabbage",
+     "shred"
+    ],
+    [
+     "potato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "tomato",
+     "grate coarsely and discard the skin"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), carrot ({Q carrot}) and celery ({Q celery}) in the oil ({Q oil}). {FRY 5}", "fire": "mid"},
-    {"t": "Add the pepper ({Q bellpepper}), cabbage ({Q cabbage}), potato ({Q potato}) and water ({ML 500}) and salt. {BOIL 15}", "fire": "low"},
-    {"t": "Stir in the tomatoes ({Q tomato}) and the flour ({Q flour}) mixed with paprika and a spoon of water. {BOIL 10}", "fire": "low", "ok": "The soup has thickened slightly."},
-    {"t": "Beat the yogurt ({Q yogurt}) with the egg ({Q egg}), loosen with a ladle of hot soup, then stir into the pot and take off the heat.", "why": "Tempering it first stops the dressing curdling."},
-    {"t": "Serve with the grated cheese ({Q cheese}) and parsley ({Q parsley})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), carrot ({Q carrot}) and celery ({Q celery}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is translucent."
+    },
+    {
+     "t": "Add the bell pepper ({Q bellpepper}), cabbage ({Q cabbage}), potatoes ({Q potato}) and water ({ML 500}) and salt. {BOIL 15}",
+     "fire": "low",
+     "ok": "The potatoes are almost tender."
+    },
+    {
+     "tool": "Cup",
+     "t": "Stir in the tomatoes ({Q tomato}) and the flour ({Q flour}) mixed with paprika and 1 tbsp water. {BOIL 10}",
+     "fire": "low",
+     "ok": "The soup has thickened slightly."
+    },
+    {
+     "tool": "Bowl, whisk",
+     "t": "Whisk the yogurt ({Q yogurt}) with the egg ({Q egg}), loosen with a ladleful of hot soup, then stir it into the pot and take off the heat.",
+     "why": "Warming the mixture gradually keeps it from curdling."
+    },
+    {
+     "t": "Serve with the grated cheese ({Q cheese}) and parsley ({Q parsley})."
+    }
    ],
    "swap": "Cheese — feta. Add zucchini or green beans."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["carrot", "würfeln"],
-    ["celery", "hacken"],
-    ["bellpepper", "hacken"],
-    ["cabbage", "hobeln"],
-    ["potato", "würfeln"],
-    ["tomato", "reiben, die Haut wegwerfen"],
-    ["cheese", "reiben"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "cabbage",
+     "hobeln"
+    ],
+    [
+     "potato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "grob reiben, die Haut wegwerfen"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Karotte ({Q carrot}) und Sellerie ({Q celery}) im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid"},
-    {"t": "Paprika ({Q bellpepper}), Kohl ({Q cabbage}), Kartoffel ({Q potato}) und Wasser ({ML 500}) dazugeben und salzen. {BOIL 15}", "fire": "low"},
-    {"t": "Tomaten ({Q tomato}) und das mit Paprikapulver und einem Löffel Wasser verrührte Mehl ({Q flour}) einrühren. {BOIL 10}", "fire": "low", "ok": "Die Suppe ist leicht eingedickt."},
-    {"t": "Joghurt ({Q yogurt}) mit Ei ({Q egg}) verquirlen, mit einer Kelle heißer Suppe verdünnen, dann unter Rühren in den Topf geben und vom Herd nehmen.", "why": "Durch das Angleichen gerinnt die Legierung nicht."},
-    {"t": "Mit geriebenem Käse ({Q cheese}) und Petersilie ({Q parsley}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Karotte ({Q carrot}) und Sellerie ({Q celery}) anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}), Kohl ({Q cabbage}), Kartoffeln ({Q potato}) und Wasser ({ML 500}) zugeben und salzen. {BOIL 15}",
+     "fire": "low",
+     "ok": "Die Kartoffeln sind fast weich."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Tomaten ({Q tomato}) und das mit Paprika und 1 EL Wasser angerührte Mehl ({Q flour}) einrühren. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Suppe ist leicht eingedickt."
+    },
+    {
+     "tool": "Schüssel, Schneebesen",
+     "t": "Joghurt ({Q yogurt}) mit Ei ({Q egg}) verquirlen, mit einer Kelle heißer Suppe verdünnen, dann unter Rühren in den Topf geben und vom Herd nehmen.",
+     "why": "So erwärmt sich die Mischung langsam und gerinnt nicht."
+    },
+    {
+     "t": "Mit geriebenem Käse ({Q cheese}) und Petersilie ({Q parsley}) servieren."
+    }
    ],
-   "swap": "Käse — Schafskäse. Zucchini oder grüne Bohnen dazu."
+   "swap": "Käse — Feta. Zucchini oder grüne Bohnen dazugeben."
   }
  },
  "wb-lentil-barley-soup": {
   "ru": {
    "prep": [
-    ["greenlentils", "промой"],
-    ["barley", "промой"],
-    ["onion", "нарежь мелко"],
-    ["carrot", "натри"],
-    ["tomato", "нарежь кубиками"],
-    ["parsley", "порежь"]
+    [
+     "greenlentils",
+     "промой"
+    ],
+    [
+     "barley",
+     "промой"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей чечевицу ({Q greenlentils}) и перловку ({Q barley}) водой ({ML 600}), добавь бульонный кубик. {BOIL 30}", "fire": "low", "sub": ["Под крышкой, помешивай раз в 10 минут."], "ok": "Чечевица и перловка мягкие."},
-    {"t": "Обжарь лук ({Q onion}) и морковь ({Q carrot}) на масле ({Q butter}). {FRY 5}", "fire": "mid"},
-    {"t": "Добавь в суп зажарку и помидоры ({Q tomato}). {BOIL 10}", "fire": "low", "why": "Кислые помидоры кладём в конце — они мешают чечевице развариться."},
-    {"t": "Посоли и поперчи; если суп слишком густой — добавь воды."},
-    {"t": "Посыпь петрушкой ({Q parsley}) и подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей чечевицу ({Q greenlentils}) и перловку ({Q barley}) водой ({ML 600}), добавь бульонный кубик и накрой крышкой. {BOIL 30}",
+     "fire": "low",
+     "sub": [
+      "Помешивай раз в 10 мин."
+     ],
+     "ok": "Чечевица и перловка мягкие.",
+     "par": "Пока варятся крупы, приготовь зажарку."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь лук ({Q onion}) с морковью ({Q carrot}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным, морковь мягкая."
+    },
+    {
+     "t": "Добавь в суп зажарку и помидоры ({Q tomato}). {BOIL 10}",
+     "fire": "low",
+     "why": "Кислые помидоры кладут в конце: они мешают чечевице развариться."
+    },
+    {
+     "t": "Посоли и поперчи; если суп слишком густой — подлей воды."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley}) и подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Перловка — рисом. Сливочное масло — растительным."
+   "swap": "Перловку — рисом. Сливочное масло — растительным."
   },
   "en": {
    "prep": [
-    ["greenlentils", "rinse"],
-    ["barley", "rinse"],
-    ["onion", "chop finely"],
-    ["carrot", "grate"],
-    ["tomato", "dice"],
-    ["parsley", "chop"]
+    [
+     "greenlentils",
+     "rinse"
+    ],
+    [
+     "barley",
+     "rinse"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the lentils ({Q greenlentils}) and barley ({Q barley}) with the water ({ML 600}) and add a stock cube. {BOIL 30}", "fire": "low", "sub": ["Covered, stirring every 10 minutes."], "ok": "The lentils and barley are tender."},
-    {"t": "Fry the onion ({Q onion}) and carrot ({Q carrot}) in the butter ({Q butter}). {FRY 5}", "fire": "mid"},
-    {"t": "Add the fried vegetables and tomatoes ({Q tomato}) to the soup. {BOIL 10}", "fire": "low", "why": "Acidic tomatoes go in last — they stop lentils softening."},
-    {"t": "Season; if too thick, add water."},
-    {"t": "Sprinkle with the parsley ({Q parsley}) and serve with the bread ({Q bread})."}
+    {
+     "tool": "Pot with a lid",
+     "t": "Cover the lentils ({Q greenlentils}) and barley ({Q barley}) with the water ({ML 600}), add the stock cube and cover. {BOIL 30}",
+     "fire": "low",
+     "sub": [
+      "Stir every 10 min."
+     ],
+     "ok": "The lentils and barley are tender.",
+     "par": "While they cook, make the soffritto."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}) and carrot ({Q carrot}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is translucent and the carrot soft."
+    },
+    {
+     "t": "Add the onion mixture and tomatoes ({Q tomato}) to the soup. {BOIL 10}",
+     "fire": "low",
+     "why": "Acidic tomatoes go in at the end because they keep lentils from softening."
+    },
+    {
+     "t": "Season with salt and pepper; if the soup is too thick, add water."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley}) and serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Barley — rice. Butter — oil."
   },
   "de": {
    "prep": [
-    ["greenlentils", "abspülen"],
-    ["barley", "abspülen"],
-    ["onion", "fein hacken"],
-    ["carrot", "reiben"],
-    ["tomato", "würfeln"],
-    ["parsley", "hacken"]
+    [
+     "greenlentils",
+     "waschen"
+    ],
+    [
+     "barley",
+     "waschen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Linsen ({Q greenlentils}) und Graupen ({Q barley}) mit Wasser ({ML 600}) bedecken und einen Brühwürfel dazugeben. {BOIL 30}", "fire": "low", "sub": ["Mit Deckel, alle 10 Minuten umrühren."], "ok": "Linsen und Graupen sind weich."},
-    {"t": "Zwiebel ({Q onion}) und Karotte ({Q carrot}) in Butter ({Q butter}) braten. {FRY 5}", "fire": "mid"},
-    {"t": "Gebratenes Gemüse und Tomaten ({Q tomato}) in die Suppe geben. {BOIL 10}", "fire": "low", "why": "Saure Tomaten kommen zuletzt — sie verhindern, dass Linsen weich werden."},
-    {"t": "Würzen; ist die Suppe zu dick, Wasser dazugeben."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen und mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Linsen ({Q greenlentils}) und Graupen ({Q barley}) mit dem Wasser ({ML 600}) bedecken, den Brühwürfel zugeben und zudecken. {BOIL 30}",
+     "fire": "low",
+     "sub": [
+      "Alle 10 Min. umrühren."
+     ],
+     "ok": "Linsen und Graupen sind weich.",
+     "par": "Während sie garen, das Gemüse anbraten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und Zwiebel ({Q onion}) und Karotte ({Q carrot}) anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Karotte weich."
+    },
+    {
+     "t": "Das angebratene Gemüse und die Tomaten ({Q tomato}) in die Suppe geben. {BOIL 10}",
+     "fire": "low",
+     "why": "Saure Tomaten kommen zuletzt, weil sie verhindern, dass Linsen weich werden."
+    },
+    {
+     "t": "Salzen und pfeffern; ist die Suppe zu dick, Wasser zugeben."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen und mit Brot ({Q bread}) servieren."
+    }
    ],
    "swap": "Graupen — Reis. Butter — Öl."
   }

@@ -2,64 +2,202 @@
  "wb-black-bean-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["garlic", "нарежь"],
-    ["blackbeans", "слей и промой"],
-    ["tomato", "удали семена и нарежь мелко"],
-    ["chili", "мелко порежь"],
-    ["cilantro", "порежь"],
-    ["tortilla", "нарежь треугольниками"],
-    ["", "Разведи бульон: {ML 250} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "blackbeans",
+     "слей и промой"
+    ],
+    [
+     "tomato",
+     "удали семена и нарежь кубиками 5 мм"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "tortilla",
+     "нарежь треугольниками"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 250} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и чеснок с зирой на сухой сковороде или с каплей воды. {FRY 4}", "fire": "mid", "ok": "Лук мягкий, зира пахнет."},
-    {"t": "Добавь фасоль ({Q blackbeans}) и бульон. {BOIL 10}", "fire": "low"},
-    {"t": "{PUREE}", "ok": "Суп густой и бархатистый.", "why": "Можно оставить часть фасоли целой — будет текстурнее."},
-    {"t": "Для сальсы смешай помидор ({Q tomato}), чили ({Q chili}) и кинзу ({Q cilantro}), сбрызни лаймом ({Q lime}) и посоли."},
-    {"t": "{AIR 180 6}", "sub": ["Запеки треугольники тортильи ({Q tortilla})."], "ok": "Чипсы хрустят."},
-    {"t": "Подавай суп с сальсой, йогуртом ({Q yogurt}) и чипсами."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Обжарь лук ({Q onion}) и чеснок с зирой на сухом дне, подливая каплю воды, если пригорает. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий, зира дала аромат."
+    },
+    {
+     "t": "Добавь фасоль ({Q blackbeans}) и бульон. {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Пробей суп. {PUREE}",
+     "ok": "Суп густой и бархатистый.",
+     "why": "Можно оставить часть фасоли целой — так суп будет фактурнее."
+    },
+    {
+     "tool": "Миска",
+     "t": "Для сальсы смешай помидор ({Q tomato}), чили ({Q chili}) и кинзу ({Q cilantro}), сбрызни соком лайма ({Q lime}) и посоли."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи треугольники тортильи ({Q tortilla}) в корзину. {AIR 180 6}",
+     "ok": "Чипсы хрустят."
+    },
+    {
+     "t": "Подавай суп с сальсой, йогуртом ({Q yogurt}) и чипсами."
+    }
    ],
-   "swap": "Чёрная фасоль — красной. Йогурт — сметаной."
+   "swap": "Чёрную фасоль — красной. Йогурт — сметаной."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["garlic", "chop"],
-    ["blackbeans", "drain and rinse"],
-    ["tomato", "deseed and chop finely"],
-    ["chili", "chop finely"],
-    ["cilantro", "chop"],
-    ["tortilla", "cut into triangles"],
-    ["", "Make the stock: {ML 250} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "tomato",
+     "seed and dice into 5 mm cubes"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "tortilla",
+     "cut into triangles"
+    ],
+    [
+     "",
+     "Make the stock: {ML 250} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and garlic with cumin in a dry pan or with a splash of water. {FRY 4}", "fire": "mid", "ok": "The onion is soft and the cumin fragrant."},
-    {"t": "Add the beans ({Q blackbeans}) and stock. {BOIL 10}", "fire": "low"},
-    {"t": "{PUREE}", "ok": "The soup is thick and velvety.", "why": "You can leave some beans whole for more texture."},
-    {"t": "For the salsa mix the tomato ({Q tomato}), chilli ({Q chili}) and cilantro ({Q cilantro}), squeeze over the lime ({Q lime}) and salt."},
-    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla triangles ({Q tortilla})."], "ok": "The chips are crisp."},
-    {"t": "Serve the soup with the salsa, yogurt ({Q yogurt}) and chips."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Cook the onion ({Q onion}) and garlic with the cumin in the dry pot, adding a splash of water if it catches. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft and the cumin fragrant."
+    },
+    {
+     "t": "Add the beans ({Q blackbeans}) and stock. {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Blend the soup. {PUREE}",
+     "ok": "The soup is thick and velvety.",
+     "why": "Leave some beans whole for more texture."
+    },
+    {
+     "tool": "Bowl",
+     "t": "For the salsa, mix the tomato ({Q tomato}), chili ({Q chili}) and cilantro ({Q cilantro}), squeeze over the lime juice ({Q lime}) and salt."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Put the tortilla triangles ({Q tortilla}) in the basket. {AIR 180 6}",
+     "ok": "The chips are crisp."
+    },
+    {
+     "t": "Serve the soup with the salsa, yogurt ({Q yogurt}) and chips."
+    }
    ],
    "swap": "Black beans — kidney beans. Yogurt — sour cream."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["garlic", "hacken"],
-    ["blackbeans", "abgießen und abspülen"],
-    ["tomato", "entkernen und fein hacken"],
-    ["chili", "fein hacken"],
-    ["cilantro", "hacken"],
-    ["tortilla", "in Dreiecke schneiden"],
-    ["", "Brühe ansetzen: {ML 250} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "tomato",
+     "entkernen und in 5 mm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "tortilla",
+     "in Dreiecke schneiden"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 250} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Knoblauch mit Kreuzkümmel in einer trockenen Pfanne oder mit einem Schuss Wasser braten. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich, der Kreuzkümmel duftet."},
-    {"t": "Bohnen ({Q blackbeans}) und Brühe dazugeben. {BOIL 10}", "fire": "low"},
-    {"t": "{PUREE}", "ok": "Die Suppe ist dick und samtig.", "why": "Einige Bohnen ganz lassen — das gibt mehr Struktur."},
-    {"t": "Für die Salsa Tomate ({Q tomato}), Chili ({Q chili}) und Koriander ({Q cilantro}) mischen, mit Limette ({Q lime}) beträufeln und salzen."},
-    {"t": "{AIR 180 6}", "sub": ["Die Tortilladreiecke ({Q tortilla}) backen."], "ok": "Die Chips sind knusprig."},
-    {"t": "Suppe mit Salsa, Joghurt ({Q yogurt}) und Chips servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Zwiebel ({Q onion}) und Knoblauch mit Kreuzkümmel im trockenen Topf anbraten, bei Bedarf einen Schuss Wasser zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, der Kreuzkümmel duftet."
+    },
+    {
+     "t": "Bohnen ({Q blackbeans}) und Brühe zugeben. {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Die Suppe pürieren. {PUREE}",
+     "ok": "Die Suppe ist dick und samtig.",
+     "why": "Ein Teil der Bohnen kann ganz bleiben — so hat die Suppe mehr Biss."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Für die Salsa Tomate ({Q tomato}), Chili ({Q chili}) und Koriander ({Q cilantro}) mischen, mit Limettensaft ({Q lime}) beträufeln und salzen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Tortilladreiecke ({Q tortilla}) in den Korb legen. {AIR 180 6}",
+     "ok": "Die Chips sind knusprig."
+    },
+    {
+     "t": "Die Suppe mit Salsa, Joghurt ({Q yogurt}) und Chips servieren."
+    }
    ],
    "swap": "Schwarze Bohnen — Kidneybohnen. Joghurt — Schmand."
   }
@@ -67,275 +205,830 @@
  "wb-garbanzo-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["garlic", "нарежь"],
-    ["potato", "нарежь кубиками"],
-    ["carrot", "нарежь кубиками"],
-    ["celery", "нарежь"],
-    ["chickpeas", "промой"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}). {FRY 5}", "fire": "mid"},
-    {"t": "Добавь картофель ({Q potato}), морковь ({Q carrot}), сельдерей ({Q celery}), зиру, паприку и бульон. {BOIL 15}", "fire": "low"},
-    {"t": "Положи нут ({Q chickpeas}), горчицу ({Q mustard}) и лавровый лист. {BOIL 10}", "fire": "low"},
-    {"t": "Убери лавровый лист и пюрируй половину супа. {PUREE}", "why": "Наполовину протёртый суп — густой, но с целым нутом и овощами."},
-    {"t": "Вмешай шпинат ({Q spinach}), посоли и посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с чесноком. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}), морковь ({Q carrot}), сельдерей ({Q celery}), зиру, паприку и бульон. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Положи нут ({Q chickpeas}), горчицу ({Q mustard}) и лавровый лист. {BOIL 10}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Убери лавровый лист и пробей половину супа. {PUREE}",
+     "why": "Наполовину протёртый суп получается густым, но с целым нутом и овощами."
+    },
+    {
+     "t": "Вмешай шпинат ({Q spinach}), посоли и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Добавь копчёную колбасу, как в Галисии."
+   "swap": "Можно добавить копчёную колбасу, как в Галисии."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["garlic", "chop"],
-    ["potato", "dice"],
-    ["carrot", "dice"],
-    ["celery", "chop"],
-    ["chickpeas", "rinse"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "potato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}). {FRY 5}", "fire": "mid"},
-    {"t": "Add the potato ({Q potato}), carrot ({Q carrot}), celery ({Q celery}), cumin, paprika and stock. {BOIL 15}", "fire": "low"},
-    {"t": "Add the chickpeas ({Q chickpeas}), mustard ({Q mustard}) and bay leaf. {BOIL 10}", "fire": "low"},
-    {"t": "Remove the bay leaf and blend half the soup. {PUREE}", "why": "Half-blended soup is thick but keeps whole chickpeas and vegetables."},
-    {"t": "Stir in the spinach ({Q spinach}), salt and sprinkle with parsley ({Q parsley})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and garlic. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}), carrot ({Q carrot}), celery ({Q celery}), cumin, paprika and stock. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Add the chickpeas ({Q chickpeas}), mustard ({Q mustard}) and bay leaf. {BOIL 10}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced with a knife."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Remove the bay leaf and blend half the soup. {PUREE}",
+     "why": "Half-blended, the soup is thick but still has whole chickpeas and vegetables."
+    },
+    {
+     "t": "Stir in the spinach ({Q spinach}), salt and sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Add smoked sausage, as in Galicia."
+   "swap": "Add smoked chorizo, as in Galicia."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["garlic", "hacken"],
-    ["potato", "würfeln"],
-    ["carrot", "würfeln"],
-    ["celery", "hacken"],
-    ["chickpeas", "abspülen"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "potato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid"},
-    {"t": "Kartoffel ({Q potato}), Karotte ({Q carrot}), Sellerie ({Q celery}), Kreuzkümmel, Paprikapulver und Brühe dazugeben. {BOIL 15}", "fire": "low"},
-    {"t": "Kichererbsen ({Q chickpeas}), Senf ({Q mustard}) und Lorbeer dazugeben. {BOIL 10}", "fire": "low"},
-    {"t": "Lorbeer entfernen und die Hälfte der Suppe pürieren. {PUREE}", "why": "Halb püriert ist die Suppe sämig, behält aber ganze Kichererbsen und Gemüse."},
-    {"t": "Spinat ({Q spinach}) unterrühren, salzen und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Knoblauch anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}), Karotte ({Q carrot}), Sellerie ({Q celery}), Kreuzkümmel, Paprika und Brühe zugeben. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "t": "Kichererbsen ({Q chickpeas}), Senf ({Q mustard}) und Lorbeerblatt zugeben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Das Lorbeerblatt entfernen und die Hälfte der Suppe pürieren. {PUREE}",
+     "why": "Halb püriert ist die Suppe sämig, enthält aber noch ganze Kichererbsen und Gemüse."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) unterrühren, salzen und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Wie in Galicien Räucherwurst dazugeben."
+   "swap": "Geräucherte Chorizo dazugeben, wie in Galicien."
   }
  },
  "wb-split-pea-soup": {
   "ru": {
    "prep": [
-    ["splitpeas", "промой в нескольких водах"],
-    ["onion", "нарежь мелко"],
-    ["carrot", "натри или нарежь"],
-    ["celery", "нарежь"],
-    ["bread", "нарежь кубиками 1,5 см"],
-    ["dill", "порежь"]
+    [
+     "splitpeas",
+     "промой в нескольких водах"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "bread",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей горох ({Q splitpeas}) водой ({ML 600}). {BOIL 45}", "fire": "low", "sub": ["Снимай пену в первые 10 минут.", "Помешивай — горох любит прилипать ко дну."], "ok": "Горох мягкий и начал развариваться.", "why": "Солим только в конце — соль замедляет разваривание гороха."},
-    {"t": "Добавь лук ({Q onion}), морковь ({Q carrot}), сельдерей ({Q celery}) и бульонный кубик. {BOIL 15}", "fire": "low"},
-    {"t": "Разомни часть гороха толкушкой. Для супа-пюре: {PUREE}"},
-    {"t": "{AIR 180 5}", "sub": ["Подсуши кубики хлеба ({Q bread})."], "ok": "Гренки золотистые и хрустят."},
-    {"t": "Посоли, поперчи и подавай с гренками и укропом ({Q dill}).", "par": "Суп густеет при остывании — при разогреве добавь воды."}
+    {
+     "tool": "Кастрюля, шумовка",
+     "t": "Залей горох ({Q splitpeas}) водой ({ML 600}) и доведи до кипения. {BOIL 45}",
+     "fire": "low",
+     "sub": [
+      "В первые 10 мин снимай пену.",
+      "Помешивай — горох легко прилипает ко дну."
+     ],
+     "ok": "Горох мягкий и начал развариваться.",
+     "why": "Солят только в конце: соль замедляет разваривание гороха."
+    },
+    {
+     "t": "Добавь лук ({Q onion}), морковь ({Q carrot}), сельдерей ({Q celery}) и бульонный кубик. {BOIL 15}",
+     "fire": "low",
+     "ok": "Овощи мягкие."
+    },
+    {
+     "tool": "Толкушка или блендер",
+     "t": "Разомни часть гороха толкушкой, а для супа-пюре пробей блендером. {PUREE}"
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Подсуши кубики хлеба ({Q bread}). {AIR 180 5}",
+     "ok": "Гренки золотистые и хрустят."
+    },
+    {
+     "t": "Посоли, поперчи и подавай с гренками и укропом ({Q dill}).",
+     "par": "Остывая, суп густеет — при разогреве добавь воды."
+    }
    ],
-   "swap": "Добавь копчёные рёбрышки или бекон."
+   "swap": "Можно добавить копчёные рёбрышки или бекон."
   },
   "en": {
    "prep": [
-    ["splitpeas", "rinse in several changes of water"],
-    ["onion", "chop finely"],
-    ["carrot", "grate or chop"],
-    ["celery", "chop"],
-    ["bread", "cut into 1.5 cm cubes"],
-    ["dill", "chop"]
+    [
+     "splitpeas",
+     "rinse in several changes of water"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "bread",
+     "cut into 1.5 cm cubes"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the split peas ({Q splitpeas}) with the water ({ML 600}). {BOIL 45}", "fire": "low", "sub": ["Skim off foam in the first 10 minutes.", "Stir — split peas like to stick."], "ok": "The peas are soft and starting to break down.", "why": "Salt only at the end — salt slows the peas softening."},
-    {"t": "Add the onion ({Q onion}), carrot ({Q carrot}), celery ({Q celery}) and a stock cube. {BOIL 15}", "fire": "low"},
-    {"t": "Mash some of the peas with a masher. For a smooth soup: {PUREE}"},
-    {"t": "{AIR 180 5}", "sub": ["Toast the bread cubes ({Q bread})."], "ok": "The croutons are golden and crisp."},
-    {"t": "Season and serve with the croutons and dill ({Q dill}).", "par": "The soup thickens as it cools — add water when reheating."}
+    {
+     "tool": "Pot, skimmer",
+     "t": "Cover the split peas ({Q splitpeas}) with the water ({ML 600}) and bring to a boil. {BOIL 45}",
+     "fire": "low",
+     "sub": [
+      "Skim off the foam during the first 10 min.",
+      "Stir — split peas like to stick to the bottom."
+     ],
+     "ok": "The peas are soft and starting to break down.",
+     "why": "Salt goes in at the end: it slows the peas from breaking down."
+    },
+    {
+     "t": "Add the onion ({Q onion}), carrot ({Q carrot}), celery ({Q celery}) and stock cube. {BOIL 15}",
+     "fire": "low",
+     "ok": "The vegetables are tender."
+    },
+    {
+     "tool": "Potato masher or blender",
+     "t": "Mash some of the peas with a masher, or blend for a smooth soup. {PUREE}"
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Toast the bread cubes ({Q bread}). {AIR 180 5}",
+     "ok": "The croutons are golden and crisp."
+    },
+    {
+     "t": "Season with salt and pepper and serve with the croutons and dill ({Q dill}).",
+     "par": "The soup thickens as it cools — add water when reheating."
+    }
    ],
    "swap": "Add smoked ribs or bacon."
   },
   "de": {
    "prep": [
-    ["splitpeas", "in mehreren Wasserwechseln waschen"],
-    ["onion", "fein hacken"],
-    ["carrot", "reiben oder hacken"],
-    ["celery", "hacken"],
-    ["bread", "in 1,5 cm große Würfel schneiden"],
-    ["dill", "hacken"]
+    [
+     "splitpeas",
+     "in mehreren Wasserwechseln waschen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "bread",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Erbsen ({Q splitpeas}) mit Wasser ({ML 600}) bedecken. {BOIL 45}", "fire": "low", "sub": ["In den ersten 10 Minuten Schaum abschöpfen.", "Rühren — Schälerbsen setzen gern an."], "ok": "Die Erbsen sind weich und zerfallen langsam.", "why": "Erst am Ende salzen — Salz verlangsamt das Weichwerden."},
-    {"t": "Zwiebel ({Q onion}), Karotte ({Q carrot}), Sellerie ({Q celery}) und einen Brühwürfel dazugeben. {BOIL 15}", "fire": "low"},
-    {"t": "Einen Teil der Erbsen mit dem Stampfer zerdrücken. Für eine glatte Suppe: {PUREE}"},
-    {"t": "{AIR 180 5}", "sub": ["Die Brotwürfel ({Q bread}) rösten."], "ok": "Die Croûtons sind goldbraun und knusprig."},
-    {"t": "Würzen und mit Croûtons und Dill ({Q dill}) servieren.", "par": "Die Suppe dickt beim Abkühlen ein — beim Aufwärmen Wasser dazugeben."}
+    {
+     "tool": "Topf, Schaumlöffel",
+     "t": "Die Erbsen ({Q splitpeas}) mit dem Wasser ({ML 600}) bedecken und aufkochen. {BOIL 45}",
+     "fire": "low",
+     "sub": [
+      "In den ersten 10 Min. den Schaum abschöpfen.",
+      "Umrühren — Erbsen setzen leicht am Boden an."
+     ],
+     "ok": "Die Erbsen sind weich und zerfallen langsam.",
+     "why": "Erst zum Schluss salzen: Salz verlangsamt das Zerfallen der Erbsen."
+    },
+    {
+     "t": "Zwiebel ({Q onion}), Karotte ({Q carrot}), Sellerie ({Q celery}) und Brühwürfel zugeben. {BOIL 15}",
+     "fire": "low",
+     "ok": "Das Gemüse ist weich."
+    },
+    {
+     "tool": "Kartoffelstampfer oder Mixer",
+     "t": "Einen Teil der Erbsen zerstampfen oder für eine Cremesuppe pürieren. {PUREE}"
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Brotwürfel ({Q bread}) rösten. {AIR 180 5}",
+     "ok": "Die Croûtons sind goldbraun und knusprig."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Croûtons und Dill ({Q dill}) servieren.",
+     "par": "Beim Abkühlen dickt die Suppe nach — beim Aufwärmen Wasser zugeben."
+    }
    ],
-   "swap": "Geräucherte Rippchen oder Speck dazu."
+   "swap": "Geräucherte Rippchen oder Bacon dazugeben."
   }
  },
  "wb-mushroom-barley-soup": {
   "ru": {
    "prep": [
-    ["barley", "промой до прозрачной воды"],
-    ["mushrooms", "нарежь"],
-    ["onion", "нарежь мелко"],
-    ["carrot", "натри"],
-    ["zucchini", "нарежь кубиками"],
-    ["whitebeans", "слей"],
-    ["dill", "порежь"]
+    [
+     "barley",
+     "промой до прозрачной воды"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "zucchini",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "whitebeans",
+     "слей жидкость"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей перловку ({Q barley}) водой ({ML 500}) и добавь бульонный кубик. {BOIL 30}", "fire": "low", "ok": "Перловка мягкая, но держит форму.", "why": "Если замочить перловку с вечера, она сварится вдвое быстрее."},
-    {"t": "Обжарь лук ({Q onion}), морковь ({Q carrot}) и грибы ({Q mushrooms}) на масле ({Q oil}). {FRY 8}", "fire": "midhigh", "ok": "Грибы подрумянились, жидкость выпарилась."},
-    {"t": "Добавь зажарку и кабачок ({Q zucchini}) в кастрюлю. {BOIL 10}", "fire": "low"},
-    {"t": "Положи фасоль ({Q whitebeans}), посоли, поперчи и прогрей."},
-    {"t": "Посыпь укропом ({Q dill})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Залей перловку ({Q barley}) водой ({ML 500}) и добавь бульонный кубик. {BOIL 30}",
+     "fire": "low",
+     "ok": "Перловка мягкая, но держит форму.",
+     "why": "Если замочить перловку с вечера, она сварится вдвое быстрее.",
+     "par": "Пока варится перловка, обжарь грибы."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), морковь ({Q carrot}) и грибы ({Q mushrooms}). {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Грибы зарумянились, жидкость выпарилась."
+    },
+    {
+     "t": "Переложи зажарку в кастрюлю и добавь кабачок ({Q zucchini}). {BOIL 10}",
+     "fire": "low",
+     "ok": "Кабачок мягкий."
+    },
+    {
+     "t": "Положи фасоль ({Q whitebeans}), посоли, поперчи и прогрей."
+    },
+    {
+     "t": "Посыпь укропом ({Q dill})."
+    }
    ],
-   "swap": "Перловка — гречкой (варить 15 минут). Добавь картофель."
+   "swap": "Перловку — гречкой: её варят 15 мин. Можно добавить картофель."
   },
   "en": {
    "prep": [
-    ["barley", "rinse until the water runs clear"],
-    ["mushrooms", "chop"],
-    ["onion", "chop finely"],
-    ["carrot", "grate"],
-    ["zucchini", "dice"],
-    ["whitebeans", "drain"],
-    ["dill", "chop"]
+    [
+     "barley",
+     "rinse until the water runs clear"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "zucchini",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "whitebeans",
+     "drain"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the barley ({Q barley}) with the water ({ML 500}) and add a stock cube. {BOIL 30}", "fire": "low", "ok": "The barley is tender but holds its shape.", "why": "Soak barley overnight and it cooks twice as fast."},
-    {"t": "Fry the onion ({Q onion}), carrot ({Q carrot}) and mushrooms ({Q mushrooms}) in the oil ({Q oil}). {FRY 8}", "fire": "midhigh", "ok": "The mushrooms are browned and the liquid gone."},
-    {"t": "Add the fried vegetables and zucchini ({Q zucchini}) to the pot. {BOIL 10}", "fire": "low"},
-    {"t": "Add the beans ({Q whitebeans}), season and heat through."},
-    {"t": "Sprinkle with the dill ({Q dill})."}
+    {
+     "tool": "Pot",
+     "t": "Cover the barley ({Q barley}) with the water ({ML 500}) and add the stock cube. {BOIL 30}",
+     "fire": "low",
+     "ok": "The barley is tender but holds its shape.",
+     "why": "Soak the barley overnight and it cooks in half the time.",
+     "par": "While the barley cooks, sauté the mushrooms."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), carrot ({Q carrot}) and mushrooms ({Q mushrooms}). {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The mushrooms are browned and the liquid has cooked off."
+    },
+    {
+     "t": "Tip the mushroom mixture into the pot and add the zucchini ({Q zucchini}). {BOIL 10}",
+     "fire": "low",
+     "ok": "The zucchini is tender."
+    },
+    {
+     "t": "Add the beans ({Q whitebeans}), season with salt and pepper and heat through."
+    },
+    {
+     "t": "Sprinkle with dill ({Q dill})."
+    }
    ],
-   "swap": "Barley — buckwheat (cook 15 minutes). Add potato."
+   "swap": "Barley — buckwheat, cooked for 15 min. Add potatoes."
   },
   "de": {
    "prep": [
-    ["barley", "waschen, bis das Wasser klar ist"],
-    ["mushrooms", "hacken"],
-    ["onion", "fein hacken"],
-    ["carrot", "reiben"],
-    ["zucchini", "würfeln"],
-    ["whitebeans", "abgießen"],
-    ["dill", "hacken"]
+    [
+     "barley",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "zucchini",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "whitebeans",
+     "abtropfen lassen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Graupen ({Q barley}) mit Wasser ({ML 500}) bedecken und einen Brühwürfel dazugeben. {BOIL 30}", "fire": "low", "ok": "Die Graupen sind weich, behalten aber die Form.", "why": "Über Nacht eingeweicht garen Graupen doppelt so schnell."},
-    {"t": "Zwiebel ({Q onion}), Karotte ({Q carrot}) und Pilze ({Q mushrooms}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "midhigh", "ok": "Die Pilze sind gebräunt, die Flüssigkeit ist verdampft."},
-    {"t": "Das gebratene Gemüse und die Zucchini ({Q zucchini}) in den Topf geben. {BOIL 10}", "fire": "low"},
-    {"t": "Bohnen ({Q whitebeans}) dazugeben, würzen und erwärmen."},
-    {"t": "Mit Dill ({Q dill}) bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Die Graupen ({Q barley}) mit dem Wasser ({ML 500}) bedecken und den Brühwürfel zugeben. {BOIL 30}",
+     "fire": "low",
+     "ok": "Die Graupen sind weich, behalten aber ihre Form.",
+     "why": "Über Nacht eingeweicht garen Graupen in der halben Zeit.",
+     "par": "Während die Graupen garen, die Pilze anbraten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Karotte ({Q carrot}) und Pilze ({Q mushrooms}) anbraten. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Die Pilze sind gebräunt, die Flüssigkeit ist verdampft."
+    },
+    {
+     "t": "Die Pilzmischung in den Topf geben und die Zucchini ({Q zucchini}) zugeben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Zucchini ist weich."
+    },
+    {
+     "t": "Die Bohnen ({Q whitebeans}) zugeben, salzen, pfeffern und erwärmen."
+    },
+    {
+     "t": "Mit Dill ({Q dill}) bestreuen."
+    }
    ],
-   "swap": "Graupen — Buchweizen (15 Minuten kochen). Kartoffel dazu."
+   "swap": "Graupen — Buchweizen, 15 Min. garen. Kartoffeln dazugeben."
   }
  },
  "wb-mushroom-cream-soup": {
   "ru": {
    "prep": [
-    ["mushrooms", "отложи 2 гриба для украшения, остальные нарежь"],
-    ["onion", "нарежь"],
-    ["parsley", "порежь"]
+    [
+     "mushrooms",
+     "отложи 2 гриба для украшения, остальные нарежь ломтиками"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и грибы ({Q mushrooms}) на масле ({Q butter}). {FRY 8}", "fire": "midhigh", "ok": "Грибы подрумянились — от этого зависит вкус супа."},
-    {"t": "Всыпь муку ({Q flour}), перемешай, влей молоко ({Q milk}) и воду ({ML 100}), добавь лавровый лист. {BOIL 10}", "fire": "low", "sub": ["Помешивай, чтобы не пригорело."]},
-    {"t": "Убери лавровый лист. {PUREE}", "ok": "Суп гладкий и бархатистый."},
-    {"t": "Влей сливки ({Q cream}), посоли, поперчи и прогрей, не кипятя.", "fire": "low"},
-    {"t": "Укрась тонкими ломтиками отложенных грибов и петрушкой ({Q parsley}). Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь лук ({Q onion}) с грибами ({Q mushrooms}). {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Грибы зарумянились — от этого зависит вкус супа."
+    },
+    {
+     "t": "Всыпь муку ({Q flour}), перемешай, влей молоко ({Q milk}) и воду ({ML 100}) и добавь лавровый лист. {BOIL 10}",
+     "fire": "low",
+     "sub": [
+      "Помешивай, чтобы суп не пригорел."
+     ]
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Убери лавровый лист и пробей суп. {PUREE}",
+     "ok": "Суп гладкий и бархатистый."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), посоли, поперчи и прогрей, не доводя до кипения.",
+     "fire": "low"
+    },
+    {
+     "t": "Укрась тонкими ломтиками отложенных грибов и петрушкой ({Q parsley}). Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Добавь горсть сушёных грибов для насыщенности. Сливки — сметаной."
+   "swap": "Для насыщенности добавь горсть сушёных грибов. Сливки — сметаной."
   },
   "en": {
    "prep": [
-    ["mushrooms", "set aside 2 for garnish and chop the rest"],
-    ["onion", "chop"],
-    ["parsley", "chop"]
+    [
+     "mushrooms",
+     "set aside 2 for garnish and slice the rest"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and mushrooms ({Q mushrooms}) in the butter ({Q butter}). {FRY 8}", "fire": "midhigh", "ok": "The mushrooms are browned — that’s what gives the soup its flavour."},
-    {"t": "Sprinkle in the flour ({Q flour}), stir, then pour in the milk ({Q milk}) and water ({ML 100}) and add the bay leaf. {BOIL 10}", "fire": "low", "sub": ["Stir so it doesn’t catch."]},
-    {"t": "Remove the bay leaf. {PUREE}", "ok": "The soup is smooth and velvety."},
-    {"t": "Pour in the cream ({Q cream}), season and heat without boiling.", "fire": "low"},
-    {"t": "Garnish with thin slices of the reserved mushrooms and parsley ({Q parsley}). Serve with the bread ({Q bread})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Melt the butter ({Q butter}) and brown the onion ({Q onion}) and mushrooms ({Q mushrooms}). {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The mushrooms are browned — that's where the flavor comes from."
+    },
+    {
+     "t": "Sprinkle in the flour ({Q flour}), stir, pour in the milk ({Q milk}) and water ({ML 100}) and add the bay leaf. {BOIL 10}",
+     "fire": "low",
+     "sub": [
+      "Stir so it doesn't catch."
+     ]
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Remove the bay leaf and blend the soup. {PUREE}",
+     "ok": "The soup is smooth and velvety."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}), season with salt and pepper and heat through without boiling.",
+     "fire": "low"
+    },
+    {
+     "t": "Garnish with thin slices of the reserved mushrooms and parsley ({Q parsley}). Serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Add a handful of dried mushrooms for depth. Cream — sour cream."
   },
   "de": {
    "prep": [
-    ["mushrooms", "2 zum Garnieren beiseitelegen, den Rest hacken"],
-    ["onion", "hacken"],
-    ["parsley", "hacken"]
+    [
+     "mushrooms",
+     "2 Pilze zum Garnieren beiseitelegen, den Rest in Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) in Butter ({Q butter}) braten. {FRY 8}", "fire": "midhigh", "ok": "Die Pilze sind gebräunt — davon hängt der Geschmack der Suppe ab."},
-    {"t": "Mehl ({Q flour}) einstreuen, umrühren, Milch ({Q milk}) und Wasser ({ML 100}) angießen, Lorbeer dazugeben. {BOIL 10}", "fire": "low", "sub": ["Rühren, damit nichts ansetzt."]},
-    {"t": "Lorbeer entfernen. {PUREE}", "ok": "Die Suppe ist glatt und samtig."},
-    {"t": "Sahne ({Q cream}) angießen, würzen und erhitzen, ohne zu kochen.", "fire": "low"},
-    {"t": "Mit dünnen Scheiben der beiseitegelegten Pilze und Petersilie ({Q parsley}) garnieren. Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und Zwiebel ({Q onion}) und Pilze ({Q mushrooms}) anbraten. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Die Pilze sind gebräunt — davon hängt der Geschmack ab."
+    },
+    {
+     "t": "Das Mehl ({Q flour}) darüberstäuben, umrühren, Milch ({Q milk}) und Wasser ({ML 100}) angießen und das Lorbeerblatt zugeben. {BOIL 10}",
+     "fire": "low",
+     "sub": [
+      "Umrühren, damit nichts ansetzt."
+     ]
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Das Lorbeerblatt entfernen und die Suppe pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt und samtig."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) angießen, salzen, pfeffern und erwärmen, ohne zu kochen.",
+     "fire": "low"
+    },
+    {
+     "t": "Mit dünnen Scheiben der beiseitegelegten Pilze und Petersilie ({Q parsley}) garnieren. Mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Eine Handvoll getrocknete Pilze für mehr Tiefe. Sahne — Schmand."
+   "swap": "Für mehr Tiefe eine Handvoll getrocknete Pilze zugeben. Sahne — Schmand."
   }
  },
  "wb-asparagus-soup": {
   "ru": {
    "prep": [
-    ["asparagus", "обломи жёсткие концы, срежь головки 3 см и отложи, стебли нарежь"],
-    ["onion", "нарежь"],
-    ["potato", "нарежь кубиками"],
-    ["", "Разведи бульон: {ML 350} горячей воды с бульонным кубиком."]
+    [
+     "asparagus",
+     "обломи жёсткие концы, срежь головки длиной 3 см и отложи, стебли нарежь"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 350} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q butter}), добавь стебли спаржи ({Q asparagus}) и картофель ({Q potato}), влей бульон. {BOIL 15}", "fire": "low", "ok": "Картофель и спаржа мягкие.", "why": "Картофель делает суп кремовым без лишних сливок."},
-    {"t": "{PUREE}", "ok": "Суп гладкий и светло-зелёный."},
-    {"t": "Добавь головки спаржи. {BOIL 3}", "fire": "low", "ok": "Головки ярко-зелёные и мягкие."},
-    {"t": "Влей сливки ({Q cream}), посоли, поперчи.", "fire": "low"},
-    {"t": "Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и пассеруй лук ({Q onion}). Добавь стебли спаржи ({Q asparagus}) и картофель ({Q potato}) и влей бульон. {BOIL 15}",
+     "fire": "low",
+     "ok": "Картофель и спаржа мягкие.",
+     "why": "Картофель делает суп кремовым без лишних сливок."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Пробей суп. {PUREE}",
+     "ok": "Суп гладкий и светло-зелёный."
+    },
+    {
+     "t": "Добавь головки спаржи. {BOIL 3}",
+     "fire": "low",
+     "ok": "Головки ярко-зелёные и мягкие."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), посоли и поперчи.",
+     "fire": "low"
+    },
+    {
+     "t": "Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Спаржа — брокколи или зелёным горошком."
+   "swap": "Спаржу — брокколи или зелёным горошком."
   },
   "en": {
    "prep": [
-    ["asparagus", "snap off the woody ends, cut off and keep 3 cm tips, chop the stalks"],
-    ["onion", "chop"],
-    ["potato", "dice"],
-    ["", "Make the stock: {ML 350} hot water with a stock cube."]
+    [
+     "asparagus",
+     "snap off the woody ends, cut off the 3 cm tips and set aside, chop the stalks"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "potato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "",
+     "Make the stock: {ML 350} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the butter ({Q butter}), add the asparagus stalks ({Q asparagus}) and potato ({Q potato}) and pour in the stock. {BOIL 15}", "fire": "low", "ok": "The potato and asparagus are soft.", "why": "Potato makes the soup creamy without much cream."},
-    {"t": "{PUREE}", "ok": "The soup is smooth and pale green."},
-    {"t": "Add the asparagus tips. {BOIL 3}", "fire": "low", "ok": "The tips are bright green and tender."},
-    {"t": "Pour in the cream ({Q cream}) and season.", "fire": "low"},
-    {"t": "Serve with the bread ({Q bread})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Melt the butter ({Q butter}) and sauté the onion ({Q onion}). Add the asparagus stalks ({Q asparagus}) and potatoes ({Q potato}) and pour in the stock. {BOIL 15}",
+     "fire": "low",
+     "ok": "The potatoes and asparagus are tender.",
+     "why": "Potato makes the soup creamy without much cream."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Blend the soup. {PUREE}",
+     "ok": "The soup is smooth and pale green."
+    },
+    {
+     "t": "Add the asparagus tips. {BOIL 3}",
+     "fire": "low",
+     "ok": "The tips are bright green and tender."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}) and season with salt and pepper.",
+     "fire": "low"
+    },
+    {
+     "t": "Serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Asparagus — broccoli or green peas."
   },
   "de": {
    "prep": [
-    ["asparagus", "holzige Enden abbrechen, 3 cm lange Spitzen abschneiden und beiseitelegen, Stangen klein schneiden"],
-    ["onion", "hacken"],
-    ["potato", "würfeln"],
-    ["", "Brühe ansetzen: {ML 350} heißes Wasser mit Brühwürfel."]
+    [
+     "asparagus",
+     "die holzigen Enden abbrechen, die 3 cm langen Spitzen abschneiden und beiseitelegen, die Stangen schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "potato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 350} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) in Butter ({Q butter}) braten, Spargelstangen ({Q asparagus}) und Kartoffel ({Q potato}) dazugeben und Brühe angießen. {BOIL 15}", "fire": "low", "ok": "Kartoffel und Spargel sind weich.", "why": "Kartoffel macht die Suppe cremig ohne viel Sahne."},
-    {"t": "{PUREE}", "ok": "Die Suppe ist glatt und hellgrün."},
-    {"t": "Spargelspitzen dazugeben. {BOIL 3}", "fire": "low", "ok": "Die Spitzen sind leuchtend grün und zart."},
-    {"t": "Sahne ({Q cream}) angießen und würzen.", "fire": "low"},
-    {"t": "Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und die Zwiebel ({Q onion}) andünsten. Spargelstangen ({Q asparagus}) und Kartoffeln ({Q potato}) zugeben und die Brühe angießen. {BOIL 15}",
+     "fire": "low",
+     "ok": "Kartoffeln und Spargel sind weich.",
+     "why": "Die Kartoffel macht die Suppe cremig, ohne viel Sahne."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Die Suppe pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt und hellgrün."
+    },
+    {
+     "t": "Die Spargelspitzen zugeben. {BOIL 3}",
+     "fire": "low",
+     "ok": "Die Spitzen sind leuchtend grün und weich."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) angießen, salzen und pfeffern.",
+     "fire": "low"
+    },
+    {
+     "t": "Mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Spargel — Brokkoli oder Erbsen."
+   "swap": "Spargel — Brokkoli oder grüne Erbsen."
   }
  }
 }
