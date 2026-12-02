@@ -2,102 +2,312 @@
  "tuna-poke": {
   "ru": {
    "prep": [
-    ["rice", "промой 4–5 раз до прозрачной воды"],
-    ["tuna", "слей жидкость и разбери вилкой на крупные кусочки"],
-    ["cucumber", "нарежь кубиками 1 см"],
-    ["avocado", "нарежь кубиками и сбрызни лимоном"],
-    ["carrot", "натри тонкой соломкой"],
-    ["greenonion", "нарежь наискосок"]
+    [
+     "rice",
+     "промой 4–5 раз до прозрачной воды"
+    ],
+    [
+     "tuna",
+     "слей жидкость и разбери вилкой на крупные кусочки"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками и сбрызни лимонным соком"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "greenonion",
+     "нарежь наискосок"
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 100}), доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "min", "sub": ["Затем раскрой и дай остыть 10 минут — поке едят тёплым или комнатной температуры."], "par": "Пока варится рис — нарежь всё остальное."},
-    {"t": "Соус: смешай соевый соус ({Q soy}) с лимонным соком ({Q lemon}).", "why": "Можно добавить каплю мёда и тёртый имбирь — будет ближе к оригиналу."},
-    {"t": "Выложи рис на дно миски, сверху секторами тунец ({Q tuna}), огурец ({Q cucumber}), авокадо ({Q avocado}) и морковь ({Q carrot}).", "why": "Секторами — красиво и каждый ингредиент сохраняет вкус."},
-    {"t": "Полей соусом, посыпь кунжутом ({Q sesame}) и зелёным луком."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 100}), доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Затем сними крышку и дай рису остыть 10 мин — поке едят тёплым или комнатной температуры."
+     ],
+     "par": "Пока варится рис, нарежь всё остальное."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Для соуса смешай соевый соус ({Q soy}) с лимонным соком ({Q lemon}).",
+     "why": "Капля мёда и натёртый имбирь сделают вкус ближе к классическому поке."
+    },
+    {
+     "tool": "Глубокая миска",
+     "t": "Выложи рис на дно миски, сверху секторами — тунец ({Q tuna}), огурец ({Q cucumber}), авокадо ({Q avocado}) и морковь ({Q carrot}).",
+     "why": "Выложенные секторами ингредиенты не смешиваются, и каждый сохраняет свой вкус."
+    },
+    {
+     "t": "Полей соусом и посыпь кунжутом ({Q sesame}) и зелёным луком.",
+     "warn": "Не заливай соусом заранее — рис его впитает и станет кашицей."
+    }
    ],
-   "swap": "Тунец — лососем слабой соли или креветками. Рис — киноа. Авокадо — эдамаме."
+   "swap": "Тунец — слабосолёным лососем или креветками. Рис — киноа. Авокадо — эдамаме."
   },
   "en": {
    "prep": [
-    ["rice", "rinse 4–5 times until the water runs clear"],
-    ["tuna", "drain and break into large flakes with a fork"],
-    ["cucumber", "cut into 1 cm dice"],
-    ["avocado", "dice and sprinkle with lemon"],
-    ["carrot", "cut into fine julienne"],
-    ["greenonion", "slice diagonally"]
+    [
+     "rice",
+     "rinse 4–5 times until the water runs clear"
+    ],
+    [
+     "tuna",
+     "drain and break into large flakes with a fork"
+    ],
+    [
+     "cucumber",
+     "cut into 1 cm dice"
+    ],
+    [
+     "avocado",
+     "dice and sprinkle with lemon juice"
+    ],
+    [
+     "carrot",
+     "cut into fine matchsticks"
+    ],
+    [
+     "greenonion",
+     "slice on the diagonal"
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 100}), bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "min", "sub": ["Then uncover and let it cool for 10 minutes — poke is eaten warm or at room temperature."], "par": "While the rice cooks, cut everything else."},
-    {"t": "Sauce: mix the soy sauce ({Q soy}) with the lemon juice ({Q lemon}).", "why": "Add a drop of honey and grated ginger to get closer to the original."},
-    {"t": "Spread the rice in a bowl and arrange the tuna ({Q tuna}), cucumber ({Q cucumber}), avocado ({Q avocado}) and carrot ({Q carrot}) in sections on top.", "why": "In sections — it looks nice and each ingredient keeps its flavour."},
-    {"t": "Drizzle with the sauce and sprinkle with sesame ({Q sesame}) and spring onion."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 100}), bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Then uncover and let it cool for 10 min — poke is eaten warm or at room temperature."
+     ],
+     "par": "While the rice cooks, cut everything else."
+    },
+    {
+     "tool": "Cup",
+     "t": "For the sauce, mix the soy sauce ({Q soy}) with the lemon juice ({Q lemon}).",
+     "why": "A drop of honey and some grated ginger bring it closer to classic poke."
+    },
+    {
+     "tool": "Deep bowl",
+     "t": "Spread the rice in the bowl and arrange the tuna ({Q tuna}), cucumber ({Q cucumber}), avocado ({Q avocado}) and carrot ({Q carrot}) on top in sections.",
+     "why": "Arranged in sections, the ingredients don't mix and each keeps its own flavor."
+    },
+    {
+     "t": "Drizzle with the sauce and sprinkle with sesame seeds ({Q sesame}) and green onion.",
+     "warn": "Don't sauce it ahead of time — the rice soaks it up and turns mushy."
+    }
    ],
-   "swap": "Tuna — lightly salted salmon or prawns. Rice — quinoa. Avocado — edamame."
+   "swap": "Tuna — lightly cured salmon or shrimp. Rice — quinoa. Avocado — edamame."
   },
   "de": {
    "prep": [
-    ["rice", "4–5 Mal waschen, bis das Wasser klar ist"],
-    ["tuna", "abtropfen lassen und mit der Gabel in große Stücke teilen"],
-    ["cucumber", "in 1 cm große Würfel schneiden"],
-    ["avocado", "würfeln und mit Zitrone beträufeln"],
-    ["carrot", "in feine Streifen reiben"],
-    ["greenonion", "schräg schneiden"]
+    [
+     "rice",
+     "4–5-mal waschen, bis das Wasser klar ist"
+    ],
+    [
+     "tuna",
+     "abgießen und mit der Gabel in grobe Stücke zerteilen"
+    ],
+    [
+     "cucumber",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "avocado",
+     "würfeln und mit Zitronensaft beträufeln"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "greenonion",
+     "schräg in Ringe schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 100}) bedecken, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "min", "sub": ["Dann aufdecken und 10 Minuten abkühlen lassen — Poke isst man warm oder zimmerwarm."], "par": "Während der Reis kocht, alles andere schneiden."},
-    {"t": "Soße: Sojasoße ({Q soy}) mit Zitronensaft ({Q lemon}) verrühren.", "why": "Mit einem Tropfen Honig und geriebenem Ingwer wird sie dem Original ähnlicher."},
-    {"t": "Den Reis in eine Schale geben und Thunfisch ({Q tuna}), Gurke ({Q cucumber}), Avocado ({Q avocado}) und Karotte ({Q carrot}) in Abschnitten darauf verteilen.", "why": "In Abschnitten — sieht schön aus und jede Zutat behält ihren Geschmack."},
-    {"t": "Mit der Soße beträufeln, mit Sesam ({Q sesame}) und Frühlingszwiebeln bestreuen."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 100}) bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Dann den Deckel abnehmen und den Reis 10 Min. abkühlen lassen — Poke isst man warm oder zimmerwarm."
+     ],
+     "par": "Während der Reis gart, alles Übrige schneiden."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Für die Soße Sojasoße ({Q soy}) mit Zitronensaft ({Q lemon}) verrühren.",
+     "why": "Ein Tropfen Honig und etwas geriebener Ingwer bringen sie näher an das klassische Poke."
+    },
+    {
+     "tool": "Tiefe Schale",
+     "t": "Den Reis in die Schale geben und Thunfisch ({Q tuna}), Gurke ({Q cucumber}), Avocado ({Q avocado}) und Karotte ({Q carrot}) in Abschnitten darauf anrichten.",
+     "why": "In Abschnitten angerichtet vermischen sich die Zutaten nicht, und jede behält ihren Geschmack."
+    },
+    {
+     "t": "Mit der Soße beträufeln und mit Sesam ({Q sesame}) und Frühlingszwiebel bestreuen.",
+     "warn": "Nicht vorher mit Soße übergießen — der Reis saugt sie auf und wird matschig."
+    }
    ],
-   "swap": "Thunfisch — leicht gesalzener Lachs oder Garnelen. Reis — Quinoa. Avocado — Edamame."
+   "swap": "Thunfisch — leicht gebeizter Lachs oder Garnelen. Reis — Quinoa. Avocado — Edamame."
   }
  },
  "tuna-pasta": {
   "ru": {
    "prep": [
-    ["", "Поставь воду для пасты — 1 литр на порцию."],
-    ["cherry", "разрежь пополам"],
-    ["garlic", "тонко нарежь"],
-    ["tuna", "слей жидкость"],
-    ["olives", "разрежь пополам"]
+    [
+     "",
+     "Поставь воду для пасты, по 1 л на порцию."
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "tuna",
+     "слей жидкость"
+    ],
+    [
+     "olives",
+     "разрежь пополам"
+    ]
    ],
    "steps": [
-    {"t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "sub": ["Сохрани полстакана воды от пасты."], "par": "Пока варится паста — сделай соус."},
-    {"t": "Прогрей масло ({Q oil}) с чесноком на среднем огне 1 минуту, добавь черри ({Q cherry}). {FRY 4}", "fire": "mid", "ok": "Помидоры размякли и пустили сок.", "why": "Чеснок клади в холодное или едва тёплое масло — так он отдаст аромат и не сгорит."},
-    {"t": "Добавь тунец ({Q tuna}), оливки ({Q olives}), лимонный сок ({Q lemon}) и хлопья чили, прогрей 1 минуту."},
-    {"t": "Вмешай пасту и 2–3 ложки воды от пасты, сними с огня и добавь рукколу ({Q arugula}).", "ok": "Руккола чуть опала, соус обволакивает пасту."}
+    {
+     "tool": "Кастрюля, дуршлаг, кружка",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "sub": [
+      "Перед тем как откинуть пасту, сохрани полстакана воды."
+     ],
+     "par": "Пока варится паста, приготовь соус."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Прогрей масло ({Q oil}) с чесноком на среднем огне 1 мин, затем добавь черри ({Q cherry}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Помидоры размякли и пустили сок.",
+     "why": "Чеснок кладут в холодное или чуть тёплое масло — так он отдаёт аромат и не подгорает."
+    },
+    {
+     "t": "Добавь тунец ({Q tuna}), оливки ({Q olives}), лимонный сок ({Q lemon}) и хлопья чили и прогрей 1 мин."
+    },
+    {
+     "t": "Вмешай пасту и 2–3 ложки воды от пасты, сними с огня и добавь рукколу ({Q arugula}).",
+     "ok": "Руккола слегка осела, соус обволакивает пасту."
+    }
    ],
-   "swap": "Тунец — консервированным лососем. Руккола — шпинатом. Оливки — каперсами."
+   "swap": "Тунец — консервированным лососем. Рукколу — шпинатом. Оливки — каперсами."
   },
   "en": {
    "prep": [
-    ["", "Put the pasta water on — 1 litre per serving."],
-    ["cherry", "halve"],
-    ["garlic", "slice thinly"],
-    ["tuna", "drain"],
-    ["olives", "halve"]
+    [
+     "",
+     "Put on water for the pasta, 1 liter per serving."
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "tuna",
+     "drain"
+    ],
+    [
+     "olives",
+     "halve"
+    ]
    ],
    "steps": [
-    {"t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}", "sub": ["Save half a glass of the pasta water."], "par": "While the pasta cooks, make the sauce."},
-    {"t": "Warm the oil ({Q oil}) with the garlic over medium heat for 1 minute, then add the cherry tomatoes ({Q cherry}). {FRY 4}", "fire": "mid", "ok": "The tomatoes have softened and released their juice.", "why": "Put garlic into cold or barely warm oil — it gives off its aroma without burning."},
-    {"t": "Add the tuna ({Q tuna}), olives ({Q olives}), lemon juice ({Q lemon}) and chilli flakes and heat for 1 minute."},
-    {"t": "Toss in the pasta and 2–3 spoonfuls of pasta water, take off the heat and add the rocket ({Q arugula}).", "ok": "The rocket has wilted slightly and the sauce coats the pasta."}
+    {
+     "tool": "Pot, colander, mug",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "sub": [
+      "Save half a cup of the water before draining."
+     ],
+     "par": "While the pasta cooks, make the sauce."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Warm the oil ({Q oil}) with the garlic over medium heat for 1 min, then add the cherry tomatoes ({Q cherry}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The tomatoes have softened and released their juice.",
+     "why": "Garlic goes into cold or barely warm oil — it releases its aroma without burning."
+    },
+    {
+     "t": "Add the tuna ({Q tuna}), olives ({Q olives}), lemon juice ({Q lemon}) and chili flakes and heat through for 1 min."
+    },
+    {
+     "t": "Toss in the pasta with 2–3 tablespoons of the pasta water, take off the heat and add the arugula ({Q arugula}).",
+     "ok": "The arugula has wilted slightly and the sauce coats the pasta."
+    }
    ],
-   "swap": "Tuna — canned salmon. Rocket — spinach. Olives — capers."
+   "swap": "Tuna — canned salmon. Arugula — spinach. Olives — capers."
   },
   "de": {
    "prep": [
-    ["", "Nudelwasser aufsetzen — 1 Liter pro Portion."],
-    ["cherry", "halbieren"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["tuna", "abtropfen lassen"],
-    ["olives", "halbieren"]
+    [
+     "",
+     "Wasser für die Nudeln aufsetzen, 1 Liter pro Portion."
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "tuna",
+     "abgießen"
+    ],
+    [
+     "olives",
+     "halbieren"
+    ]
    ],
    "steps": [
-    {"t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}", "sub": ["Ein halbes Glas Nudelwasser aufheben."], "par": "Während die Nudeln kochen, die Soße machen."},
-    {"t": "Das Öl ({Q oil}) mit dem Knoblauch bei mittlerer Hitze 1 Minute erwärmen, dann die Kirschtomaten ({Q cherry}) dazugeben. {FRY 4}", "fire": "mid", "ok": "Die Tomaten sind weich und haben Saft abgegeben.", "why": "Knoblauch in kaltes oder kaum warmes Öl geben — so gibt er Aroma ab und verbrennt nicht."},
-    {"t": "Thunfisch ({Q tuna}), Oliven ({Q olives}), Zitronensaft ({Q lemon}) und Chiliflocken dazugeben und 1 Minute erhitzen."},
-    {"t": "Die Nudeln und 2–3 Löffel Nudelwasser unterheben, vom Herd nehmen und den Rucola ({Q arugula}) dazugeben.", "ok": "Der Rucola ist leicht zusammengefallen, die Soße umhüllt die Nudeln."}
+    {
+     "tool": "Topf, Sieb, Tasse",
+     "t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "sub": [
+      "Vor dem Abgießen eine halbe Tasse Kochwasser aufheben."
+     ],
+     "par": "Während die Nudeln kochen, die Soße zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) mit dem Knoblauch bei mittlerer Hitze 1 Min. erwärmen, dann die Kirschtomaten ({Q cherry}) zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind weich und haben Saft abgegeben.",
+     "why": "Knoblauch kommt in kaltes oder kaum warmes Öl — so gibt er Aroma ab, ohne zu verbrennen."
+    },
+    {
+     "t": "Thunfisch ({Q tuna}), Oliven ({Q olives}), Zitronensaft ({Q lemon}) und Chiliflocken zugeben und 1 Min. erhitzen."
+    },
+    {
+     "t": "Die Nudeln mit 2–3 Esslöffeln Kochwasser unterheben, vom Herd nehmen und den Rucola ({Q arugula}) zugeben.",
+     "ok": "Der Rucola ist leicht zusammengefallen, die Soße umhüllt die Nudeln."
+    }
    ],
    "swap": "Thunfisch — Lachs aus der Dose. Rucola — Spinat. Oliven — Kapern."
   }
@@ -105,178 +315,538 @@
  "shrimp-quinoa": {
   "ru": {
    "prep": [
-    ["quinoa", "промой в сите 1–2 минуты"],
-    ["shrimp", "разморозь, обсуши"],
-    ["garlic", "тонко нарежь"],
-    ["cucumber", "нарежь кубиками"],
-    ["cherry", "разрежь на четвертинки"],
-    ["parsley", "мелко порежь"],
-    ["feta", "раскроши"]
+    [
+     "quinoa",
+     "промой в сите 1–2 мин"
+    ],
+    [
+     "shrimp",
+     "разморозь и обсуши"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками"
+    ],
+    [
+     "cherry",
+     "разрежь на четвертинки"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "feta",
+     "раскроши"
+    ]
    ],
    "steps": [
-    {"t": "Залей киноа ({Q quinoa}) водой ({ML 110}), посоли, доведи до кипения, убавь огонь и накрой. {BOIL 15}", "fire": "low", "sub": ["Разрыхли вилкой и остуди 5 минут."], "par": "Пока варится киноа — нарежь овощи."},
-    {"t": "Разогрей сковороду с половиной масла ({Q oil 0.5}), выложи креветки ({Q shrimp}) одним слоем, через минуту добавь чеснок. {FRY 4}", "fire": "high", "ok": "Креветки розовые, в форме «С», чеснок золотистый.", "why": "Чеснок добавляют позже — иначе сгорит, пока жарятся креветки."},
-    {"t": "Смешай киноа с огурцом ({Q cucumber}), черри ({Q cherry}) и петрушкой, заправь лимонным соком ({Q lemon}), остатком масла ({Q oil 0.5}), солью и перцем."},
-    {"t": "Выложи в тарелку, сверху креветки и фету ({Q feta})."}
+    {
+     "tool": "Кастрюля с крышкой, вилка",
+     "t": "Залей киноа ({Q quinoa}) водой ({ML 110}), посоли, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Разрыхли вилкой и остуди 5 мин."
+     ],
+     "par": "Пока варится киноа, нарежь овощи."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей сковороду с половиной масла ({Q oil 0.5}), выложи креветки ({Q shrimp}) в один слой, через минуту добавь чеснок. {FRY 4}",
+     "fire": "high",
+     "ok": "Креветки порозовели и свернулись полукольцом, чеснок золотистый.",
+     "why": "Чеснок добавляют позже, иначе он подгорит, пока жарятся креветки.",
+     "warn": "Снимай креветки сразу, как порозовеют: передержанные становятся резиновыми."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай киноа с огурцом ({Q cucumber}), черри ({Q cherry}) и петрушкой, заправь лимонным соком ({Q lemon}), оставшимся маслом ({Q oil 0.5}), солью и перцем."
+    },
+    {
+     "t": "Выложи в тарелку, сверху — креветки и фету ({Q feta})."
+    }
    ],
-   "fix": "Креветки резиновые — передержаны; в следующий раз снимай сразу, как порозовеют.",
-   "swap": "Креветки — курицей или тофу. Киноа — булгуром. Фета — авокадо."
+   "swap": "Креветки — курицей или тофу. Киноа — булгуром. Фету — авокадо."
   },
   "en": {
    "prep": [
-    ["quinoa", "rinse in a sieve for 1–2 minutes"],
-    ["shrimp", "thaw and pat dry"],
-    ["garlic", "slice thinly"],
-    ["cucumber", "dice"],
-    ["cherry", "quarter"],
-    ["parsley", "chop finely"],
-    ["feta", "crumble"]
+    [
+     "quinoa",
+     "rinse in a sieve for 1–2 min"
+    ],
+    [
+     "shrimp",
+     "thaw and pat dry"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "cucumber",
+     "dice"
+    ],
+    [
+     "cherry",
+     "quarter"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "feta",
+     "crumble"
+    ]
    ],
    "steps": [
-    {"t": "Cover the quinoa ({Q quinoa}) with water ({ML 110}), salt it, bring to the boil, lower the heat and cover. {BOIL 15}", "fire": "low", "sub": ["Fluff with a fork and cool for 5 minutes."], "par": "While the quinoa cooks, cut the vegetables."},
-    {"t": "Heat a pan with half the oil ({Q oil 0.5}), add the prawns ({Q shrimp}) in a single layer and add the garlic after a minute. {FRY 4}", "fire": "high", "ok": "The prawns are pink and C-shaped and the garlic golden.", "why": "Garlic goes in later or it burns while the prawns cook."},
-    {"t": "Mix the quinoa with the cucumber ({Q cucumber}), cherry tomatoes ({Q cherry}) and parsley and dress with the lemon juice ({Q lemon}), the rest of the oil ({Q oil 0.5}), salt and pepper."},
-    {"t": "Spoon onto a plate and top with the prawns and feta ({Q feta})."}
+    {
+     "tool": "Saucepan with a lid, fork",
+     "t": "Cover the quinoa ({Q quinoa}) with the water ({ML 110}), add salt, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Fluff with a fork and let cool for 5 min."
+     ],
+     "par": "While the quinoa cooks, cut the vegetables."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) in the skillet, add the shrimp ({Q shrimp}) in a single layer and after a minute add the garlic. {FRY 4}",
+     "fire": "high",
+     "ok": "The shrimp are pink and curled into a loose C and the garlic is golden.",
+     "why": "The garlic goes in later or it burns while the shrimp cook.",
+     "warn": "Take the shrimp off as soon as they turn pink: overcooked shrimp turn rubbery."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the quinoa with the cucumber ({Q cucumber}), cherry tomatoes ({Q cherry}) and parsley and dress with the lemon juice ({Q lemon}), remaining oil ({Q oil 0.5}), salt and pepper."
+    },
+    {
+     "t": "Spoon onto a plate and top with the shrimp and feta ({Q feta})."
+    }
    ],
-   "fix": "Rubbery prawns — overcooked; next time take them off as soon as they turn pink.",
-   "swap": "Prawns — chicken or tofu. Quinoa — bulgur. Feta — avocado."
+   "swap": "Shrimp — chicken or tofu. Quinoa — bulgur. Feta — avocado."
   },
   "de": {
    "prep": [
-    ["quinoa", "1–2 Minuten im Sieb waschen"],
-    ["shrimp", "auftauen und trocken tupfen"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["cucumber", "würfeln"],
-    ["cherry", "vierteln"],
-    ["parsley", "fein hacken"],
-    ["feta", "zerbröseln"]
+    [
+     "quinoa",
+     "1–2 Min. im Sieb waschen"
+    ],
+    [
+     "shrimp",
+     "auftauen und trocken tupfen"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "cucumber",
+     "würfeln"
+    ],
+    [
+     "cherry",
+     "vierteln"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "feta",
+     "zerbröseln"
+    ]
    ],
    "steps": [
-    {"t": "Quinoa ({Q quinoa}) mit Wasser ({ML 110}) bedecken, salzen, aufkochen, Hitze reduzieren und zudecken. {BOIL 15}", "fire": "low", "sub": ["Mit der Gabel auflockern und 5 Minuten abkühlen lassen."], "par": "Während die Quinoa kocht, das Gemüse schneiden."},
-    {"t": "Eine Pfanne mit der Hälfte des Öls ({Q oil 0.5}) erhitzen, die Garnelen ({Q shrimp}) in einer Lage hineingeben und nach einer Minute den Knoblauch dazu. {FRY 4}", "fire": "high", "ok": "Die Garnelen sind rosa und C-förmig, der Knoblauch goldgelb.", "why": "Knoblauch kommt später dazu, sonst verbrennt er, während die Garnelen braten."},
-    {"t": "Quinoa mit Gurke ({Q cucumber}), Kirschtomaten ({Q cherry}) und Petersilie mischen, mit Zitronensaft ({Q lemon}), dem restlichen Öl ({Q oil 0.5}), Salz und Pfeffer anmachen."},
-    {"t": "Auf einen Teller geben, Garnelen und Feta ({Q feta}) darauf verteilen."}
+    {
+     "tool": "Topf mit Deckel, Gabel",
+     "t": "Quinoa ({Q quinoa}) mit dem Wasser ({ML 110}) bedecken, salzen, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Mit der Gabel auflockern und 5 Min. abkühlen lassen."
+     ],
+     "par": "Während die Quinoa gart, das Gemüse schneiden."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) in der Pfanne erhitzen, die Garnelen ({Q shrimp}) in einer Lage hineingeben und nach einer Minute den Knoblauch zugeben. {FRY 4}",
+     "fire": "high",
+     "ok": "Die Garnelen sind rosa und zu einem lockeren C gekrümmt, der Knoblauch ist goldgelb.",
+     "why": "Der Knoblauch kommt später dazu, sonst verbrennt er, während die Garnelen braten.",
+     "warn": "Die Garnelen herausnehmen, sobald sie rosa sind: Zu lange gebraten werden sie gummiartig."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Quinoa mit Gurke ({Q cucumber}), Kirschtomaten ({Q cherry}) und Petersilie mischen und mit Zitronensaft ({Q lemon}), dem restlichen Öl ({Q oil 0.5}), Salz und Pfeffer anmachen."
+    },
+    {
+     "t": "Auf einem Teller anrichten und Garnelen und Feta ({Q feta}) darauf verteilen."
+    }
    ],
-   "fix": "Garnelen gummiartig — zu lange gegart; nächstes Mal herunternehmen, sobald sie rosa sind.",
    "swap": "Garnelen — Hähnchen oder Tofu. Quinoa — Bulgur. Feta — Avocado."
   }
  },
  "foil-fish": {
   "ru": {
    "prep": [
-    ["potato", "очисти, нарежь кружками 3 мм"],
-    ["zucchini", "нарежь тонкими кружками 4 мм"],
-    ["carrot", "нарежь тонкими кружками"],
-    ["cherry", "разрежь пополам"],
-    ["lemon", "нарежь тонкими кружками"],
-    ["whitefish", "разморозь и обсуши"],
-    ["", "Оторви лист фольги 40×40 см на каждую порцию."]
+    [
+     "potato",
+     "очисти и нарежь кружками 3 мм"
+    ],
+    [
+     "zucchini",
+     "нарежь тонкими кружками 4 мм"
+    ],
+    [
+     "carrot",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "lemon",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "whitefish",
+     "разморозь и обсуши"
+    ],
+    [
+     "",
+     "Оторви лист фольги 40×40 см на каждую порцию и разогрей духовку до 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Опусти картофель ({Q potato}) в кипящую подсоленную воду и слей. {BOIL 8}", "ok": "Картофель полумягкий — дойдёт в конверте.", "why": "Сырой картофель не успеет за рыбой."},
-    {"t": "На центр фольги выложи картофель, сверху кабачок ({Q zucchini}) и морковь ({Q carrot}), посоли.", "par": "Включи духовку."},
-    {"t": "Положи рыбу ({Q whitefish}), посоли и поперчи, рядом черри ({Q cherry}), сверху кружки лимона ({Q lemon}). Сбрызни маслом ({Q oil})."},
-    {"t": "Подними края фольги и плотно защипни сверху и по бокам, оставив внутри немного воздуха.", "why": "Рыба готовится на пару в собственном соку — пар не должен выходить."},
-    {"t": "Выложи конверты на противень. {BAKE 190 22}", "ok": "Конверт раздулся; открой аккуратно: рыба белая и расслаивается, овощи мягкие.", "why": "Открывай от себя — изнутри вырвется горячий пар."},
-    {"t": "Посыпь укропом и подавай прямо в фольге или переложи на тарелку вместе с соком."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Опусти картофель ({Q potato}) в кипящую подсоленную воду, затем откинь на дуршлаг. {BOIL 8}",
+     "ok": "Картофель полумягкий — он дойдёт в конверте.",
+     "why": "Сырой картофель не успеет приготовиться за время, что нужно рыбе."
+    },
+    {
+     "tool": "Фольга",
+     "t": "Выложи в центр фольги картофель, сверху — кабачок ({Q zucchini}) и морковь ({Q carrot}) и посоли."
+    },
+    {
+     "t": "Положи рыбу ({Q whitefish}), посоли и поперчи, рядом выложи черри ({Q cherry}), сверху — кружки лимона ({Q lemon}). Сбрызни маслом ({Q oil})."
+    },
+    {
+     "t": "Подними края фольги и плотно защипни сверху и по бокам, оставив внутри немного воздуха.",
+     "why": "Рыба готовится на пару в собственном соку, поэтому пар не должен выходить наружу."
+    },
+    {
+     "tool": "Противень, прихватки",
+     "t": "Выложи конверты на противень. {BAKE 190 22}",
+     "ok": "Конверт раздулся; внутри рыба белая и расслаивается, овощи мягкие.",
+     "warn": "Открывай конверт от себя — изнутри вырвется горячий пар."
+    },
+    {
+     "t": "Посыпь укропом и подавай прямо в фольге или переложи на тарелку вместе с соком."
+    }
    ],
-   "fix": "Овощи жёсткие — резали толсто; в следующий раз тоньше или +5 минут.",
-   "swap": "Треска — лососем (на 3–4 минуты меньше). Кабачок — брокколи или спаржей."
+   "fix": "Овощи остались твёрдыми — их нарезали толсто: в следующий раз режь тоньше или запекай на 5 мин дольше.",
+   "swap": "Треску — лососем (на 3–4 мин меньше). Кабачок — брокколи или спаржей."
   },
   "en": {
    "prep": [
-    ["potato", "peel and slice into 3 mm rounds"],
-    ["zucchini", "slice into thin 4 mm rounds"],
-    ["carrot", "slice into thin rounds"],
-    ["cherry", "halve"],
-    ["lemon", "slice into thin rounds"],
-    ["whitefish", "thaw and pat dry"],
-    ["", "Tear off a 40×40 cm sheet of foil for each serving."]
+    [
+     "potato",
+     "peel and slice into 3 mm rounds"
+    ],
+    [
+     "zucchini",
+     "slice into thin 4 mm rounds"
+    ],
+    [
+     "carrot",
+     "slice into thin rounds"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "lemon",
+     "slice into thin rounds"
+    ],
+    [
+     "whitefish",
+     "thaw and pat dry"
+    ],
+    [
+     "",
+     "Tear off a 40×40 cm sheet of foil per serving and preheat the oven to 190 °C."
+    ]
    ],
    "steps": [
-    {"t": "Drop the potatoes ({Q potato}) into boiling salted water, then drain. {BOIL 8}", "ok": "The potatoes are half-soft — they finish in the parcel.", "why": "Raw potatoes won’t keep pace with the fish."},
-    {"t": "Put the potatoes in the centre of the foil, top with the courgette ({Q zucchini}) and carrot ({Q carrot}) and salt.", "par": "Preheat the oven."},
-    {"t": "Lay the fish ({Q whitefish}) on top, season, add the cherry tomatoes ({Q cherry}) alongside and the lemon slices ({Q lemon}) on top. Drizzle with the oil ({Q oil})."},
-    {"t": "Bring up the edges of the foil and crimp tightly over the top and sides, leaving a little air inside.", "why": "The fish steams in its own juices — no steam should escape."},
-    {"t": "Put the parcels on a tray. {BAKE 190 22}", "ok": "The parcel has puffed up; open carefully: the fish is white and flakes, the vegetables soft.", "why": "Open away from you — hot steam bursts out."},
-    {"t": "Sprinkle with dill and serve in the foil or tip onto a plate with the juices."}
+    {
+     "tool": "Pot, colander",
+     "t": "Drop the potato ({Q potato}) into boiling salted water, then drain. {BOIL 8}",
+     "ok": "The potato is half-cooked — it will finish in the parcel.",
+     "why": "Raw potato won't cook in the time the fish needs."
+    },
+    {
+     "tool": "Foil",
+     "t": "Lay the potato in the center of the foil, top with the zucchini ({Q zucchini}) and carrot ({Q carrot}) and add salt."
+    },
+    {
+     "t": "Place the fish ({Q whitefish}) on top, season with salt and pepper, put the cherry tomatoes ({Q cherry}) alongside and the lemon slices ({Q lemon}) over the fish. Drizzle with the oil ({Q oil})."
+    },
+    {
+     "t": "Bring up the edges of the foil and crimp them tightly at the top and sides, leaving a little air inside.",
+     "why": "The fish steams in its own juices, so no steam should escape."
+    },
+    {
+     "tool": "Sheet pan, oven mitts",
+     "t": "Put the parcels on a sheet pan. {BAKE 190 22}",
+     "ok": "The parcel has puffed up; inside the fish is white and flakes, and the vegetables are tender.",
+     "warn": "Open the parcel away from you — hot steam will rush out."
+    },
+    {
+     "t": "Sprinkle with dill and serve in the foil, or slide onto a plate with the juices."
+    }
    ],
-   "fix": "Vegetables hard — cut too thick; slice thinner next time or add 5 minutes.",
-   "swap": "Cod — salmon (3–4 minutes less). Courgette — broccoli or asparagus."
+   "fix": "Vegetables still firm — they were cut too thick: slice thinner next time or bake 5 min longer.",
+   "swap": "Cod — salmon (3–4 min less). Zucchini — broccoli or asparagus."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und in 3 mm dicke Scheiben schneiden"],
-    ["zucchini", "in dünne 4 mm Scheiben schneiden"],
-    ["carrot", "in dünne Scheiben schneiden"],
-    ["cherry", "halbieren"],
-    ["lemon", "in dünne Scheiben schneiden"],
-    ["whitefish", "auftauen und trocken tupfen"],
-    ["", "Pro Portion ein Stück Alufolie von 40×40 cm abreißen."]
+    [
+     "potato",
+     "schälen und in 3 mm dünne Scheiben schneiden"
+    ],
+    [
+     "zucchini",
+     "in 4 mm dünne Scheiben schneiden"
+    ],
+    [
+     "carrot",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "lemon",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "whitefish",
+     "auftauen und trocken tupfen"
+    ],
+    [
+     "",
+     "Pro Portion ein Stück Alufolie von 40×40 cm abreißen und den Ofen auf 190 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Die Kartoffeln ({Q potato}) in kochendes Salzwasser geben und abgießen. {BOIL 8}", "ok": "Die Kartoffeln sind halb weich — sie garen im Päckchen fertig.", "why": "Rohe Kartoffeln werden nicht so schnell gar wie der Fisch."},
-    {"t": "Die Kartoffeln in die Mitte der Folie legen, Zucchini ({Q zucchini}) und Karotte ({Q carrot}) darauf und salzen.", "par": "Den Ofen vorheizen."},
-    {"t": "Den Fisch ({Q whitefish}) darauflegen, salzen und pfeffern, Kirschtomaten ({Q cherry}) daneben und Zitronenscheiben ({Q lemon}) obenauf. Mit dem Öl ({Q oil}) beträufeln."},
-    {"t": "Die Folienränder hochziehen und oben und seitlich fest verschließen, innen etwas Luft lassen.", "why": "Der Fisch gart im eigenen Saft im Dampf — der Dampf soll nicht entweichen."},
-    {"t": "Die Päckchen auf ein Blech legen. {BAKE 190 22}", "ok": "Das Päckchen ist aufgebläht; vorsichtig öffnen: Der Fisch ist weiß und zerfällt, das Gemüse weich.", "why": "Von sich weg öffnen — heißer Dampf entweicht."},
-    {"t": "Mit Dill bestreuen und in der Folie servieren oder samt Saft auf einen Teller geben."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Kartoffel ({Q potato}) in kochendes Salzwasser geben und dann abgießen. {BOIL 8}",
+     "ok": "Die Kartoffel ist halb gar — sie gart im Päckchen fertig.",
+     "why": "Rohe Kartoffel wird in der Zeit, die der Fisch braucht, nicht gar."
+    },
+    {
+     "tool": "Alufolie",
+     "t": "Die Kartoffel in die Mitte der Folie legen, Zucchini ({Q zucchini}) und Karotte ({Q carrot}) darauf verteilen und salzen."
+    },
+    {
+     "t": "Den Fisch ({Q whitefish}) darauflegen, salzen und pfeffern, die Kirschtomaten ({Q cherry}) daneben und die Zitronenscheiben ({Q lemon}) obenauf legen. Mit dem Öl ({Q oil}) beträufeln."
+    },
+    {
+     "t": "Die Ränder der Folie hochziehen und oben sowie an den Seiten fest verschließen, dabei etwas Luft im Inneren lassen.",
+     "why": "Der Fisch gart im eigenen Saft im Dampf, deshalb darf kein Dampf entweichen."
+    },
+    {
+     "tool": "Backblech, Ofenhandschuhe",
+     "t": "Die Päckchen auf ein Backblech legen. {BAKE 190 22}",
+     "ok": "Das Päckchen hat sich aufgebläht; innen ist der Fisch weiß und zerfällt, das Gemüse ist weich.",
+     "warn": "Das Päckchen von sich weg öffnen — heißer Dampf tritt aus."
+    },
+    {
+     "t": "Mit Dill bestreuen und in der Folie servieren oder samt Saft auf einen Teller geben."
+    }
    ],
-   "fix": "Gemüse hart — zu dick geschnitten; nächstes Mal dünner oder 5 Minuten länger.",
-   "swap": "Kabeljau — Lachs (3–4 Minuten kürzer). Zucchini — Brokkoli oder Spargel."
+   "fix": "Gemüse noch fest — es war zu dick geschnitten: beim nächsten Mal dünner schneiden oder 5 Min. länger backen.",
+   "swap": "Kabeljau — Lachs (3–4 Min. kürzer). Zucchini — Brokkoli oder Spargel."
   }
  },
  "nicoise": {
   "ru": {
    "prep": [
-    ["potato", "помой — вари в кожуре"],
-    ["greenbeans", "отрежь кончики"],
-    ["cherry", "разрежь пополам"],
-    ["lettuce", "промой, обсуши, порви"],
-    ["tuna", "слей жидкость, разбери на крупные кусочки"]
+    [
+     "potato",
+     "вымой; вари в кожуре"
+    ],
+    [
+     "greenbeans",
+     "срежь кончики"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "lettuce",
+     "промой, обсуши и порви руками"
+    ],
+    [
+     "tuna",
+     "слей жидкость и разбери на крупные кусочки"
+    ]
    ],
    "steps": [
-    {"t": "Залей картофель ({Q potato}) холодной водой, посоли, доведи до кипения; через 5 минут добавь яйцо ({Q egg}). {BOIL 15}", "sub": ["Яйцо переложи в холодную воду через 9 минут, очисти и разрежь на четвертинки."], "ok": "Картофель прокалывается ножом.", "par": "Пока всё варится — бланшируй фасоль и сделай заправку."},
-    {"t": "Приготовь фасоль ({Q greenbeans}) на пару, затем сразу в холодную воду. {STEAM 5}", "ok": "Ярко-зелёная и хрустящая.", "why": "Холодная вода останавливает готовку и сохраняет цвет."},
-    {"t": "Заправка: взбей вилкой горчицу ({Q mustard}), масло ({Q oil}), лимонный сок ({Q lemon}), соль и перец.", "ok": "Заправка стала однородной и чуть густой."},
-    {"t": "Картофель очисти (или оставь кожуру) и нарежь дольками, пока тёплый, полей ложкой заправки.", "why": "Тёплый картофель впитывает заправку — вкуснее."},
-    {"t": "Выложи салат ({Q lettuce}), сверху картофель, фасоль, черри ({Q cherry}), оливки ({Q olives}), тунец ({Q tuna}) и яйцо. Полей оставшейся заправкой."}
+    {
+     "tool": "Кастрюля, миска с холодной водой",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения; через 5 мин после закипания добавь яйцо ({Q egg}). {BOIL 15}",
+     "sub": [
+      "Через 9 мин переложи яйцо в холодную воду, очисти и разрежь на четвертинки."
+     ],
+     "ok": "Картофель прокалывается ножом.",
+     "par": "Пока всё варится, приготовь фасоль и заправку."
+    },
+    {
+     "tool": "Пароварка или дуршлаг над кастрюлей, миска с холодной водой",
+     "t": "Приготовь фасоль ({Q greenbeans}) на пару, затем сразу переложи её в холодную воду. {STEAM 5}",
+     "ok": "Фасоль ярко-зелёная и хрустящая.",
+     "why": "Холодная вода останавливает приготовление и сохраняет цвет."
+    },
+    {
+     "tool": "Чашка, вилка",
+     "t": "Для заправки взбей вилкой горчицу ({Q mustard}), масло ({Q oil}), лимонный сок ({Q lemon}), соль и перец.",
+     "ok": "Заправка однородная и слегка загустела."
+    },
+    {
+     "tool": "Нож",
+     "t": "Очисти картофель (или оставь кожуру), нарежь дольками, пока он тёплый, и полей ложкой заправки.",
+     "why": "Тёплый картофель впитывает заправку, и салат получается вкуснее."
+    },
+    {
+     "tool": "Большое блюдо",
+     "t": "Выложи салат ({Q lettuce}), сверху — картофель, фасоль, черри ({Q cherry}), оливки ({Q olives}), тунец ({Q tuna}) и яйцо. Полей оставшейся заправкой."
+    }
    ],
-   "swap": "Тунец консервированный — обжаренным свежим тунцом или лососем. Фасоль — спаржей."
+   "swap": "Консервированный тунец — обжаренным свежим тунцом или лососем. Стручковую фасоль — спаржей."
   },
   "en": {
    "prep": [
-    ["potato", "wash — boil in their skins"],
-    ["greenbeans", "trim the ends"],
-    ["cherry", "halve"],
-    ["lettuce", "rinse, dry and tear"],
-    ["tuna", "drain and break into large chunks"]
+    [
+     "potato",
+     "wash; boil in the skin"
+    ],
+    [
+     "greenbeans",
+     "trim the ends"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "lettuce",
+     "rinse, dry and tear by hand"
+    ],
+    [
+     "tuna",
+     "drain and break into large flakes"
+    ]
    ],
    "steps": [
-    {"t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil; after 5 minutes add the egg ({Q egg}). {BOIL 15}", "sub": ["Move the egg into cold water after 9 minutes, peel and quarter."], "ok": "The potatoes pierce easily with a knife.", "par": "While everything boils, blanch the beans and make the dressing."},
-    {"t": "Steam the green beans ({Q greenbeans}), then plunge into cold water. {STEAM 5}", "ok": "Bright green and crisp.", "why": "Cold water stops the cooking and keeps the colour."},
-    {"t": "Dressing: whisk the mustard ({Q mustard}), oil ({Q oil}), lemon juice ({Q lemon}), salt and pepper with a fork.", "ok": "The dressing is even and slightly thick."},
-    {"t": "Peel the potatoes (or leave the skin), cut into wedges while warm and drizzle with a spoonful of dressing.", "why": "Warm potatoes soak up the dressing — tastier."},
-    {"t": "Arrange the lettuce ({Q lettuce}) and top with the potatoes, beans, cherry tomatoes ({Q cherry}), olives ({Q olives}), tuna ({Q tuna}) and egg. Drizzle with the rest of the dressing."}
+    {
+     "tool": "Pot, bowl of cold water",
+     "t": "Cover the potatoes ({Q potato}) with cold water, add salt and bring to a boil; 5 min after it boils, add the egg ({Q egg}). {BOIL 15}",
+     "sub": [
+      "After 9 min move the egg to cold water, peel and quarter."
+     ],
+     "ok": "A knife pierces the potatoes.",
+     "par": "While everything boils, cook the beans and make the dressing."
+    },
+    {
+     "tool": "Steamer or colander over a pot, bowl of cold water",
+     "t": "Steam the green beans ({Q greenbeans}), then move them straight into cold water. {STEAM 5}",
+     "ok": "Bright green and crisp.",
+     "why": "Cold water stops the cooking and keeps the color."
+    },
+    {
+     "tool": "Cup, fork",
+     "t": "For the dressing, whisk the mustard ({Q mustard}), oil ({Q oil}), lemon juice ({Q lemon}), salt and pepper with a fork.",
+     "ok": "The dressing is smooth and slightly thickened."
+    },
+    {
+     "tool": "Knife",
+     "t": "Peel the potatoes (or leave the skins on), cut into wedges while warm and spoon over a little dressing.",
+     "why": "Warm potatoes soak up the dressing, which makes the salad tastier."
+    },
+    {
+     "tool": "Large platter",
+     "t": "Arrange the lettuce ({Q lettuce}) and top with the potatoes, beans, cherry tomatoes ({Q cherry}), olives ({Q olives}), tuna ({Q tuna}) and egg. Drizzle with the remaining dressing."
+    }
    ],
    "swap": "Canned tuna — seared fresh tuna or salmon. Green beans — asparagus."
   },
   "de": {
    "prep": [
-    ["potato", "waschen — mit Schale kochen"],
-    ["greenbeans", "Enden abschneiden"],
-    ["cherry", "halbieren"],
-    ["lettuce", "waschen, trocknen und zupfen"],
-    ["tuna", "abtropfen lassen und in große Stücke teilen"]
+    [
+     "potato",
+     "waschen; in der Schale kochen"
+    ],
+    [
+     "greenbeans",
+     "die Enden abschneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "lettuce",
+     "waschen, trocken tupfen und mit den Händen zerzupfen"
+    ],
+    [
+     "tuna",
+     "abgießen und in grobe Stücke zerteilen"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen; nach 5 Minuten das Ei ({Q egg}) dazugeben. {BOIL 15}", "sub": ["Das Ei nach 9 Minuten in kaltes Wasser legen, schälen und vierteln."], "ok": "Die Kartoffeln lassen sich leicht einstechen.", "par": "Während alles kocht, die Bohnen blanchieren und das Dressing machen."},
-    {"t": "Die Bohnen ({Q greenbeans}) dämpfen und sofort in kaltes Wasser geben. {STEAM 5}", "ok": "Leuchtend grün und knackig.", "why": "Kaltes Wasser stoppt das Garen und erhält die Farbe."},
-    {"t": "Dressing: Senf ({Q mustard}), Öl ({Q oil}), Zitronensaft ({Q lemon}), Salz und Pfeffer mit der Gabel verquirlen.", "ok": "Das Dressing ist gleichmäßig und leicht dick."},
-    {"t": "Kartoffeln schälen (oder mit Schale lassen), noch warm in Spalten schneiden und mit einem Löffel Dressing beträufeln.", "why": "Warme Kartoffeln nehmen das Dressing auf — leckerer."},
-    {"t": "Salat ({Q lettuce}) anrichten, Kartoffeln, Bohnen, Kirschtomaten ({Q cherry}), Oliven ({Q olives}), Thunfisch ({Q tuna}) und Ei darauf verteilen. Mit dem restlichen Dressing beträufeln."}
+    {
+     "tool": "Topf, Schüssel mit kaltem Wasser",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen; 5 Min. nach dem Aufkochen das Ei ({Q egg}) zugeben. {BOIL 15}",
+     "sub": [
+      "Nach 9 Min. das Ei in kaltes Wasser legen, schälen und vierteln."
+     ],
+     "ok": "Die Kartoffeln lassen sich mit einem Messer einstechen.",
+     "par": "Während alles kocht, die Bohnen garen und das Dressing anrühren."
+    },
+    {
+     "tool": "Dampfgarer oder Sieb über einem Topf, Schüssel mit kaltem Wasser",
+     "t": "Die Bohnen ({Q greenbeans}) dämpfen und sofort in kaltes Wasser legen. {STEAM 5}",
+     "ok": "Leuchtend grün und knackig.",
+     "why": "Kaltes Wasser stoppt das Garen und erhält die Farbe."
+    },
+    {
+     "tool": "Tasse, Gabel",
+     "t": "Für das Dressing Senf ({Q mustard}), Öl ({Q oil}), Zitronensaft ({Q lemon}), Salz und Pfeffer mit der Gabel verquirlen.",
+     "ok": "Das Dressing ist glatt und leicht gebunden."
+    },
+    {
+     "tool": "Messer",
+     "t": "Die Kartoffeln schälen (oder die Schale dranlassen), noch warm in Spalten schneiden und mit etwas Dressing beträufeln.",
+     "why": "Warme Kartoffeln nehmen das Dressing auf, so wird der Salat aromatischer."
+    },
+    {
+     "tool": "Große Platte",
+     "t": "Den Salat ({Q lettuce}) anrichten und Kartoffeln, Bohnen, Kirschtomaten ({Q cherry}), Oliven ({Q olives}), Thunfisch ({Q tuna}) und Ei darauf verteilen. Mit dem restlichen Dressing beträufeln."
+    }
    ],
-   "swap": "Thunfisch aus der Dose — gebratener frischer Thunfisch oder Lachs. Bohnen — Spargel."
+   "swap": "Thunfisch aus der Dose — kurz gebratener frischer Thunfisch oder Lachs. Grüne Bohnen — Spargel."
   }
  }
 }
