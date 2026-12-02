@@ -1299,6 +1299,14 @@
   "en": "E.g. coffee",
   "de": "Z. B. Kaffee"
  },
+ "Не гасить экран при готовке": {
+  "en": "Keep screen on while cooking",
+  "de": "Bildschirm beim Kochen anlassen"
+ },
+ "Пока открыт рецепт, экран не выключается — не нужно трогать телефон грязными руками.": {
+  "en": "While a recipe is open, the screen stays on, so you don’t have to touch the phone with messy hands.",
+  "de": "Solange ein Rezept offen ist, bleibt der Bildschirm an – du musst das Handy nicht mit schmutzigen Händen anfassen."
+ },
  "Удалить": {
   "en": "Delete",
   "de": "Löschen"

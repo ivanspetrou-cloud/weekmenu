@@ -300,6 +300,31 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
     }
 }
 
+/**
+ * Строка с переключателем: заголовок, подсказка, справа тумблер в стиле приложения.
+ * Нажимается вся строка, кружок переезжает, вибро — как у отметок (вкл/выкл).
+ */
+@Composable
+fun ToggleRow(title: String, hint: String?, checked: Boolean, onChange: (Boolean) -> Unit) {
+    val pos by animateFloatAsState(if (checked) 1f else 0f, spring(dampingRatio = 0.75f, stiffness = 600f), label = "toggle")
+    val track by animateColorAsState(if (checked) Theme.ink else Theme.paper, label = "track")
+    val knob by animateColorAsState(if (checked) Theme.onInk else Theme.ink, label = "knob")
+    Row(
+        Modifier.fillMaxWidth().semantics { this.selected = checked }
+            .pressable(role = Role.Switch, haptic = false) { Haptics.play(if (checked) Haptics.Kind.OFF else Haptics.Kind.ON); onChange(!checked) }
+            .padding(vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(title, style = Theme.body(15f, FontWeight.SemiBold))
+            if (hint != null) Text(hint, style = Theme.small)
+        }
+        Box(Modifier.size(52.dp, 32.dp).clip(CircleShape).background(track).border(2.dp, Theme.edge, CircleShape)) {
+            Box(Modifier.padding(4.dp).offset(x = 20.dp * pos).size(20.dp).clip(CircleShape).background(knob))
+        }
+    }
+}
+
 /** Перенос чипов по строкам. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable

@@ -119,6 +119,13 @@ private const val DETAIL_KEY = "detailMode"
 fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Unit) {
     val r = env.catalog[recipeId] ?: return
     val ctx = LocalContext.current
+    // пока рецепт открыт — экран не гаснет (если включено в настройках)
+    val view = androidx.compose.ui.platform.LocalView.current
+    val awake = ru.weekmenu.app.ui.Look.keepAwake
+    androidx.compose.runtime.DisposableEffect(awake) {
+        view.keepScreenOn = awake
+        onDispose { view.keepScreenOn = false }
+    }
     val st = env.state
     val pl = env.planner
     val batch = batchId?.let { id -> st.plan?.batches?.getOrNull(id) }

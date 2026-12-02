@@ -177,6 +177,9 @@ fun SettingsSheet(env: AppEnv, onClose: () -> Unit) {
                 ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.LIKE)
             }
             SmallText(t("При выборе телефон коротко вибрирует — так сразу понятна сила."))
+            ru.weekmenu.app.ui.ToggleRow(t("Не гасить экран при готовке"),
+                t("Пока открыт рецепт, экран не выключается — не нужно трогать телефон грязными руками."),
+                ru.weekmenu.app.ui.Look.keepAwake) { ru.weekmenu.app.ui.Look.chooseKeepAwake(it) }
         }
         Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
             AnimatedContent(armed, label = "reset") { a ->

@@ -18,6 +18,9 @@ object Look {
         private set
     var haptics by mutableIntStateOf(2)
         private set
+    /** Не гасить экран, пока открыт рецепт. */
+    var keepAwake by mutableStateOf(true)
+        private set
     /** Тёмная ли сейчас системная тема — обновляется из корня интерфейса. */
     var systemDark by mutableStateOf(false)
 
@@ -28,12 +31,14 @@ object Look {
         val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         theme = p.getString("theme", "system") ?: "system"
         haptics = p.getInt("haptics", 2).coerceIn(0, 3)
+        keepAwake = p.getBoolean("keepAwake", true)
     }
 
     fun chooseTheme(v: String) { theme = v; save() }
     fun chooseHaptics(v: Int) { haptics = v.coerceIn(0, 3); save() }
+    fun chooseKeepAwake(v: Boolean) { keepAwake = v; save() }
 
     private fun save() {
-        app?.getSharedPreferences(PREFS, Context.MODE_PRIVATE)?.edit()?.putString("theme", theme)?.putInt("haptics", haptics)?.apply()
+        app?.getSharedPreferences(PREFS, Context.MODE_PRIVATE)?.edit()?.putString("theme", theme)?.putInt("haptics", haptics)?.putBoolean("keepAwake", keepAwake)?.apply()
     }
 }
