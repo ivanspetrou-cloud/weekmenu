@@ -2,128 +2,338 @@
  "lazy-vareniki": {
   "ru": {
    "prep": [
-    ["cottage", "если влажный — отожми; если зернистый — протри через сито или разомни"],
-    ["", "Поставь кастрюлю с водой — 1,5 литра на порцию, посоли."]
+    [
+     "cottage",
+     "влажный творог отожми, зернистый протри через сито или разомни"
+    ],
+    [
+     "",
+     "Поставь кастрюлю с водой, по 1,5 л на порцию, и посоли."
+    ]
    ],
    "steps": [
-    {"t": "Разомни творог ({Q cottage}) с яйцом ({Q egg}), мёдом ({Q honey}) и щепоткой соли до однородности."},
-    {"t": "Вмешай муку ({Q flour}) и замеси мягкое тесто, не забивая мукой.", "ok": "Тесто мягкое, чуть липнет, но держит форму.", "why": "Лишняя мука сделает вареники плотными и резиновыми."},
-    {"t": "На присыпанном мукой столе раскатай колбаску толщиной 2 см и нарежь кусочками по 2 см, слегка приплюсни каждый."},
-    {"t": "Опусти в кипящую воду, сразу помешай, чтобы не прилипли ко дну. {BOIL 4}", "sub": ["Отсчитывай время после того, как всплывут."], "fire": "mid", "ok": "Всплыли и чуть увеличились, внутри пропарились.", "why": "Сильное кипение разварит их — держи огонь средним."},
-    {"t": "Вынь шумовкой и подавай горячими со сметаной ({Q sourcream})."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни творог ({Q cottage}) с яйцом ({Q egg}), мёдом ({Q honey}) и щепоткой соли до однородности."
+    },
+    {
+     "t": "Вмешай муку ({Q flour}) и замеси мягкое тесто, не забивая его мукой.",
+     "ok": "Тесто мягкое, слегка липнет, но держит форму.",
+     "warn": "Лишняя мука сделает вареники плотными и резиновыми — добавляй её понемногу."
+    },
+    {
+     "tool": "Доска, нож",
+     "t": "На присыпанной мукой доске раскатай колбаску толщиной 2 см, нарежь кусочками по 2 см и слегка приплюсни каждый."
+    },
+    {
+     "tool": "Кастрюля, шумовка",
+     "t": "Опусти вареники в кипящую воду и сразу помешай, чтобы они не прилипли ко дну. {BOIL 4}",
+     "fire": "mid",
+     "sub": [
+      "Отсчитывай время с момента, когда вареники всплывут."
+     ],
+     "ok": "Вареники всплыли, слегка увеличились и проварились внутри.",
+     "warn": "При бурном кипении вареники развариваются — держи огонь средним."
+    },
+    {
+     "t": "Вынь вареники шумовкой и подавай горячими со сметаной ({Q sourcream})."
+    }
    ],
-   "fix": "Развариваются — мало муки или творог мокрый. Резиновые — много муки: в следующий раз меньше.",
-   "swap": "Сметана — йогуртом или растопленным маслом. Мёд — сахаром с ванилью."
+   "fix": "Развариваются — мало муки или творог был влажным. Резиновые — муки слишком много: в следующий раз добавь меньше.",
+   "swap": "Сметану — йогуртом или растопленным сливочным маслом. Мёд — сахаром с ванилью."
   },
   "en": {
    "prep": [
-    ["cottage", "if wet, squeeze it; if grainy, press through a sieve or mash"],
-    ["", "Put a pot of water on — 1.5 litres per serving — and salt it."]
+    [
+     "cottage",
+     "squeeze out wet cottage cheese; press grainy curds through a sieve or mash them"
+    ],
+    [
+     "",
+     "Put a pot of water on, 1.5 liters per serving, and salt it."
+    ]
    ],
    "steps": [
-    {"t": "Mash the cottage cheese ({Q cottage}) with the egg ({Q egg}), honey ({Q honey}) and a pinch of salt until smooth."},
-    {"t": "Stir in the flour ({Q flour}) and knead a soft dough without overloading it with flour.", "ok": "The dough is soft and slightly sticky but holds its shape.", "why": "Too much flour makes the dumplings dense and rubbery."},
-    {"t": "On a floured surface roll a 2 cm thick log and cut into 2 cm pieces, flattening each slightly."},
-    {"t": "Drop into the boiling water and stir at once so they don’t stick to the bottom. {BOIL 4}", "sub": ["Count the time after they float."], "fire": "mid", "ok": "They have floated, grown slightly and are cooked through.", "why": "A hard boil breaks them up — keep it at medium."},
-    {"t": "Lift out with a slotted spoon and serve hot with sour cream ({Q sourcream})."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the cottage cheese ({Q cottage}) with the egg ({Q egg}), honey ({Q honey}) and a pinch of salt until smooth."
+    },
+    {
+     "t": "Mix in the flour ({Q flour}) to a soft dough, without working in extra flour.",
+     "ok": "The dough is soft and slightly sticky but holds its shape.",
+     "warn": "Extra flour makes the dumplings dense and rubbery — add it a little at a time."
+    },
+    {
+     "tool": "Board, knife",
+     "t": "On a floured board roll the dough into a 2 cm thick log, cut into 2 cm pieces and press each one lightly."
+    },
+    {
+     "tool": "Pot, slotted spoon",
+     "t": "Drop the dumplings into the boiling water and stir straight away so they don't stick to the bottom. {BOIL 4}",
+     "fire": "mid",
+     "sub": [
+      "Start timing once they float."
+     ],
+     "ok": "They have floated, puffed up slightly and are cooked through.",
+     "warn": "A rolling boil breaks them apart — keep the heat at medium."
+    },
+    {
+     "t": "Lift them out with a slotted spoon and serve hot with sour cream ({Q sourcream})."
+    }
    ],
-   "fix": "Falling apart — too little flour or wet cheese. Rubbery — too much flour; use less next time.",
+   "fix": "Falling apart — too little flour or the cheese was wet. Rubbery — too much flour: use less next time.",
    "swap": "Sour cream — yogurt or melted butter. Honey — sugar with vanilla."
   },
   "de": {
    "prep": [
-    ["cottage", "wenn er feucht ist, ausdrücken; ist er körnig, durch ein Sieb streichen oder zerdrücken"],
-    ["", "Einen Topf Wasser aufsetzen — 1,5 Liter pro Portion — und salzen."]
+    [
+     "cottage",
+     "feuchten Quark ausdrücken, körnigen durch ein Sieb streichen oder zerdrücken"
+    ],
+    [
+     "",
+     "Einen Topf Wasser aufsetzen, 1,5 Liter pro Portion, und salzen."
+    ]
    ],
    "steps": [
-    {"t": "Den Quark ({Q cottage}) mit Ei ({Q egg}), Honig ({Q honey}) und einer Prise Salz glatt verrühren."},
-    {"t": "Das Mehl ({Q flour}) unterrühren und einen weichen Teig kneten, ohne zu viel Mehl einzuarbeiten.", "ok": "Der Teig ist weich, leicht klebrig, hält aber die Form.", "why": "Zu viel Mehl macht die Nocken fest und gummiartig."},
-    {"t": "Auf bemehlter Fläche eine 2 cm dicke Rolle formen, in 2 cm lange Stücke schneiden und jedes leicht flach drücken."},
-    {"t": "In das kochende Wasser geben und sofort umrühren, damit sie nicht am Boden kleben. {BOIL 4}", "sub": ["Die Zeit ab dem Aufschwimmen zählen."], "fire": "mid", "ok": "Sie sind aufgeschwommen, etwas größer geworden und durchgegart.", "why": "Sprudelndes Kochen zerreißt sie — bei mittlerer Hitze halten."},
-    {"t": "Mit der Schaumkelle herausnehmen und heiß mit saurer Sahne ({Q sourcream}) servieren."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Den Quark ({Q cottage}) mit Ei ({Q egg}), Honig ({Q honey}) und einer Prise Salz glatt zerdrücken."
+    },
+    {
+     "t": "Das Mehl ({Q flour}) unterarbeiten und zu einem weichen Teig verkneten, ohne zusätzliches Mehl einzuarbeiten.",
+     "ok": "Der Teig ist weich, leicht klebrig, hält aber die Form.",
+     "warn": "Zu viel Mehl macht die Nocken kompakt und gummiartig — nur nach und nach zugeben."
+    },
+    {
+     "tool": "Brett, Messer",
+     "t": "Auf einem bemehlten Brett eine 2 cm dicke Rolle formen, in 2 cm lange Stücke schneiden und jedes leicht flach drücken."
+    },
+    {
+     "tool": "Topf, Schaumlöffel",
+     "t": "Die Nocken ins kochende Wasser geben und sofort umrühren, damit sie nicht am Boden kleben. {BOIL 4}",
+     "fire": "mid",
+     "sub": [
+      "Die Zeit ab dem Aufsteigen zählen."
+     ],
+     "ok": "Sie schwimmen oben, sind etwas aufgegangen und durchgegart.",
+     "warn": "Bei sprudelndem Kochen zerfallen sie — die Hitze auf mittlerer Stufe halten."
+    },
+    {
+     "t": "Mit dem Schaumlöffel herausheben und heiß mit saurer Sahne ({Q sourcream}) servieren."
+    }
    ],
-   "fix": "Zerfallen — zu wenig Mehl oder nasser Quark. Gummiartig — zu viel Mehl; nächstes Mal weniger.",
+   "fix": "Sie zerfallen — zu wenig Mehl oder der Quark war feucht. Gummiartig — zu viel Mehl: beim nächsten Mal weniger nehmen.",
    "swap": "Saure Sahne — Joghurt oder zerlassene Butter. Honig — Zucker mit Vanille."
   }
  },
  "oat-pancake": {
   "ru": {
    "prep": [
-    ["cheese", "натри"],
-    ["tomato", "нарежь тонкими кружками"],
-    ["spinach", "крупно порежь"],
-    ["", "Нужна сковорода диаметром 22–24 см с крышкой."]
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "tomato",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "spinach",
+     "крупно нарежь"
+    ],
+    [
+     "",
+     "Нужна сковорода диаметром 22–24 см с крышкой."
+    ]
    ],
    "steps": [
-    {"t": "Взбей яйца ({Q egg}) с молоком ({Q milk}) и солью, вмешай хлопья ({Q oats}). Дай постоять 5 минут.", "why": "Хлопья набухнут — блин не будет рваться."},
-    {"t": "Разогрей сковороду, смажь маслом ({Q oil}), вылей массу и разровняй. Накрой крышкой. {FRY 4}", "fire": "low", "ok": "Верх схватился, низ золотистый, края отходят от сковороды."},
-    {"t": "Переверни широкой лопаткой (или переверни на крышку и соскользни обратно). На одну половину выложи сыр ({Q cheese}), помидор ({Q tomato}) и шпинат ({Q spinach}).", "why": "С крышкой переворачивать проще всего — блин не порвётся."},
-    {"t": "Сложи пополам и прогрей ещё минуту под крышкой.", "ok": "Сыр расплавился, шпинат опал."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) с молоком ({Q milk}) и солью, вмешай хлопья ({Q oats}) и дай постоять 5 мин.",
+     "why": "Хлопья набухнут, и блин не будет рваться."
+    },
+    {
+     "tool": "Сковорода с крышкой",
+     "t": "Разогрей сковороду, смажь её маслом ({Q oil}), вылей массу, разровняй и накрой крышкой. {FRY 4}",
+     "fire": "low",
+     "ok": "Верх схватился, низ золотистый, края отходят от сковороды."
+    },
+    {
+     "tool": "Широкая лопатка или крышка",
+     "t": "Переверни блин широкой лопаткой — или переверни его на крышку и сдвинь обратно в сковороду. На одну половину выложи сыр ({Q cheese}), помидор ({Q tomato}) и шпинат ({Q spinach}).",
+     "why": "С крышкой переворачивать проще всего — блин не порвётся."
+    },
+    {
+     "t": "Сложи блин пополам и прогрей ещё минуту под крышкой.",
+     "ok": "Сыр расплавился, шпинат осел."
+    }
    ],
-   "swap": "Сыр — творожным сыром. Начинка — ветчина, курица или авокадо."
+   "swap": "Сыр — творожным сыром. Для начинки подойдут ветчина, курица или авокадо."
   },
   "en": {
    "prep": [
-    ["cheese", "grate"],
-    ["tomato", "slice thinly"],
-    ["spinach", "chop roughly"],
-    ["", "You need a 22–24 cm pan with a lid."]
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "tomato",
+     "slice thinly"
+    ],
+    [
+     "spinach",
+     "chop roughly"
+    ],
+    [
+     "",
+     "You need a 22–24 cm skillet with a lid."
+    ]
    ],
    "steps": [
-    {"t": "Beat the eggs ({Q egg}) with the milk ({Q milk}) and salt and stir in the oats ({Q oats}). Leave for 5 minutes.", "why": "The oats swell so the pancake doesn’t tear."},
-    {"t": "Heat the pan, grease with the oil ({Q oil}), pour in the mixture and level it. Cover. {FRY 4}", "fire": "low", "ok": "The top has set, the bottom is golden and the edges come away from the pan."},
-    {"t": "Flip with a wide spatula (or turn it onto the lid and slide it back). Put the cheese ({Q cheese}), tomato ({Q tomato}) and spinach ({Q spinach}) on one half.", "why": "Flipping via the lid is easiest — the pancake won’t tear."},
-    {"t": "Fold in half and heat for another minute under the lid.", "ok": "The cheese has melted and the spinach wilted."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Whisk the eggs ({Q egg}) with the milk ({Q milk}) and salt, stir in the oats ({Q oats}) and let stand for 5 min.",
+     "why": "The oats swell so the pancake doesn't tear."
+    },
+    {
+     "tool": "Skillet with a lid",
+     "t": "Heat the skillet, grease it with the oil ({Q oil}), pour in the mixture, spread it evenly and cover. {FRY 4}",
+     "fire": "low",
+     "ok": "The top has set, the bottom is golden and the edges come away from the pan."
+    },
+    {
+     "tool": "Wide spatula or lid",
+     "t": "Flip the pancake with a wide spatula — or turn it out onto the lid and slide it back into the pan. Top one half with the cheese ({Q cheese}), tomato ({Q tomato}) and spinach ({Q spinach}).",
+     "why": "Using the lid is the easiest way to flip it without tearing."
+    },
+    {
+     "t": "Fold the pancake in half and heat 1 min more, covered.",
+     "ok": "The cheese has melted and the spinach wilted."
+    }
    ],
-   "swap": "Cheese — cream cheese. Filling — ham, chicken or avocado."
+   "swap": "Cheese — cream cheese. Ham, chicken or avocado also make good fillings."
   },
   "de": {
    "prep": [
-    ["cheese", "reiben"],
-    ["tomato", "in dünne Scheiben schneiden"],
-    ["spinach", "grob hacken"],
-    ["", "Eine Pfanne mit 22–24 cm Durchmesser und Deckel bereitstellen."]
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "tomato",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "spinach",
+     "grob hacken"
+    ],
+    [
+     "",
+     "Eine Pfanne mit 22–24 cm Durchmesser und Deckel bereitstellen."
+    ]
    ],
    "steps": [
-    {"t": "Eier ({Q egg}) mit Milch ({Q milk}) und Salz verquirlen und die Haferflocken ({Q oats}) unterrühren. 5 Minuten quellen lassen.", "why": "Die Flocken quellen — so reißt der Pfannkuchen nicht."},
-    {"t": "Die Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten, die Masse hineingießen und verteilen. Zudecken. {FRY 4}", "fire": "low", "ok": "Die Oberfläche ist gestockt, die Unterseite goldbraun, die Ränder lösen sich."},
-    {"t": "Mit einem breiten Pfannenwender wenden (oder auf den Deckel stürzen und zurückgleiten lassen). Auf eine Hälfte Käse ({Q cheese}), Tomate ({Q tomato}) und Spinat ({Q spinach}) geben.", "why": "Über den Deckel wenden ist am einfachsten — der Pfannkuchen reißt nicht."},
-    {"t": "Zur Hälfte zusammenklappen und noch eine Minute zugedeckt erhitzen.", "ok": "Der Käse ist geschmolzen, der Spinat zusammengefallen."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Milch ({Q milk}) und Salz verquirlen, die Haferflocken ({Q oats}) unterrühren und 5 Min. quellen lassen.",
+     "why": "Die Haferflocken quellen, und der Pfannkuchen reißt nicht."
+    },
+    {
+     "tool": "Pfanne mit Deckel",
+     "t": "Die Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten, die Masse hineingießen, glatt streichen und zudecken. {FRY 4}",
+     "fire": "low",
+     "ok": "Die Oberfläche ist gestockt, die Unterseite goldbraun, die Ränder lösen sich von der Pfanne."
+    },
+    {
+     "tool": "Breiter Pfannenwender oder Deckel",
+     "t": "Den Pfannkuchen mit einem breiten Pfannenwender wenden — oder auf den Deckel stürzen und zurück in die Pfanne gleiten lassen. Eine Hälfte mit Käse ({Q cheese}), Tomate ({Q tomato}) und Spinat ({Q spinach}) belegen.",
+     "why": "Mit dem Deckel lässt er sich am leichtesten wenden, ohne zu reißen."
+    },
+    {
+     "t": "Den Pfannkuchen zusammenklappen und zugedeckt noch eine Minute erwärmen.",
+     "ok": "Der Käse ist geschmolzen, der Spinat zusammengefallen."
+    }
    ],
-   "swap": "Käse — Frischkäse. Füllung — Schinken, Hähnchen oder Avocado."
+   "swap": "Käse — Frischkäse. Auch Schinken, Hähnchen oder Avocado passen als Füllung."
   }
  },
  "pb-oatmeal": {
   "ru": {
    "prep": [
-    ["banana", "половину разомни вилкой, половину нарежь кружками"]
+    [
+     "banana",
+     "половину разомни вилкой, половину нарежь кружками"
+    ]
    ],
    "steps": [
-    {"t": "Залей хлопья ({Q oats}) молоком ({Q milk}), посоли щепоткой и доведи до кипения. Вари, помешивая. {BOIL 5}", "fire": "low", "ok": "Каша загустела."},
-    {"t": "Сними с огня и вмешай размятый банан.", "why": "Банан даёт сладость — сахар не нужен."},
-    {"t": "Выложи в тарелку, сверху кружки банана, ложку арахисовой пасты ({Q peanutbutter}) и щепотку корицы."}
+    {
+     "tool": "Небольшая кастрюля, ложка",
+     "t": "Залей хлопья ({Q oats}) молоком ({Q milk}), добавь щепотку соли и доведи до кипения. Вари, помешивая. {BOIL 5}",
+     "fire": "low",
+     "ok": "Каша загустела.",
+     "warn": "Если каша начинает прилипать ко дну — убавь огонь и помешивай чаще."
+    },
+    {
+     "t": "Сними с огня и вмешай размятый банан.",
+     "why": "Банан даёт сладость — сахар не нужен."
+    },
+    {
+     "tool": "Глубокая тарелка",
+     "t": "Выложи кашу в тарелку, сверху — кружки банана, ложку арахисовой пасты ({Q peanutbutter}) и щепотку корицы."
+    }
    ],
-   "swap": "Арахисовая паста — миндальной или горстью орехов. Молоко — растительным."
+   "swap": "Арахисовую пасту — миндальной или горстью орехов. Молоко — растительным напитком."
   },
   "en": {
    "prep": [
-    ["banana", "mash half with a fork and slice the other half"]
+    [
+     "banana",
+     "mash half with a fork and slice the other half into rounds"
+    ]
    ],
    "steps": [
-    {"t": "Cover the oats ({Q oats}) with the milk ({Q milk}), add a pinch of salt and bring to the boil. Cook, stirring. {BOIL 5}", "fire": "low", "ok": "The porridge has thickened."},
-    {"t": "Take off the heat and stir in the mashed banana.", "why": "Banana adds sweetness — no sugar needed."},
-    {"t": "Spoon into a bowl and top with the banana slices, a spoonful of peanut butter ({Q peanutbutter}) and a pinch of cinnamon."}
+    {
+     "tool": "Small saucepan, spoon",
+     "t": "Cover the oats ({Q oats}) with the milk ({Q milk}), add a pinch of salt and bring to a boil. Cook, stirring. {BOIL 5}",
+     "fire": "low",
+     "ok": "The oatmeal has thickened.",
+     "warn": "If it starts sticking to the bottom, lower the heat and stir more often."
+    },
+    {
+     "t": "Take off the heat and stir in the mashed banana.",
+     "why": "The banana sweetens it — no sugar needed."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Spoon into a bowl and top with the banana slices, a spoonful of peanut butter ({Q peanutbutter}) and a pinch of cinnamon."
+    }
    ],
    "swap": "Peanut butter — almond butter or a handful of nuts. Milk — plant milk."
   },
   "de": {
    "prep": [
-    ["banana", "die Hälfte mit der Gabel zerdrücken, die andere Hälfte in Scheiben schneiden"]
+    [
+     "banana",
+     "die Hälfte mit der Gabel zerdrücken, die andere Hälfte in Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Die Haferflocken ({Q oats}) mit Milch ({Q milk}) bedecken, eine Prise Salz dazu und aufkochen. Unter Rühren kochen. {BOIL 5}", "fire": "low", "ok": "Der Brei ist eingedickt."},
-    {"t": "Vom Herd nehmen und die zerdrückte Banane unterrühren.", "why": "Die Banane süßt — kein Zucker nötig."},
-    {"t": "In eine Schale geben, Bananenscheiben, einen Löffel Erdnussbutter ({Q peanutbutter}) und eine Prise Zimt darauf."}
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Die Haferflocken ({Q oats}) mit der Milch ({Q milk}) bedecken, eine Prise Salz zugeben und aufkochen. Unter Rühren garen. {BOIL 5}",
+     "fire": "low",
+     "ok": "Der Brei ist eingedickt.",
+     "warn": "Setzt er am Boden an, die Hitze reduzieren und öfter umrühren."
+    },
+    {
+     "t": "Vom Herd nehmen und die zerdrückte Banane unterrühren.",
+     "why": "Die Banane süßt — Zucker braucht es nicht."
+    },
+    {
+     "tool": "Schale",
+     "t": "In eine Schale geben und mit Bananenscheiben, einem Löffel Erdnussbutter ({Q peanutbutter}) und einer Prise Zimt garnieren."
+    }
    ],
    "swap": "Erdnussbutter — Mandelmus oder eine Handvoll Nüsse. Milch — Pflanzendrink."
   }
@@ -131,87 +341,246 @@
  "tofu-scramble": {
   "ru": {
    "prep": [
-    ["tofu", "промокни полотенцем"],
-    ["bellpepper", "нарежь мелкими кубиками"],
-    ["onion", "нарежь мелко"],
-    ["spinach", "крупно порежь"]
+    [
+     "tofu",
+     "промокни полотенцем"
+    ],
+    [
+     "bellpepper",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "spinach",
+     "крупно нарежь"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}), обжарь лук и перец ({Q bellpepper}). {FRY 4}", "fire": "mid", "ok": "Овощи мягкие."},
-    {"t": "Раскроши тофу ({Q tofu}) руками прямо в сковороду кусочками разного размера, добавь карри, соль и перец. {FRY 4}", "fire": "mid", "ok": "Тофу жёлтый от карри, прогрелся, местами подрумянился.", "why": "Разные кусочки — как у настоящей яичницы-болтуньи."},
-    {"t": "Вмешай шпинат ({Q spinach}) и сними с огня, когда опадёт."},
-    {"t": "{TOAST}", "sub": ["Подавай скрэмбл с хлебом ({Q bread})."]}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук и перец ({Q bellpepper}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Овощи мягкие."
+    },
+    {
+     "t": "Раскроши тофу ({Q tofu}) руками прямо в сковороду кусочками разного размера, добавь карри, соль и перец. {FRY 4}",
+     "fire": "mid",
+     "ok": "Тофу пожелтел от карри, прогрелся и местами зарумянился.",
+     "why": "Кусочки разного размера делают скрэмбл похожим на настоящую болтунью."
+    },
+    {
+     "t": "Вмешай шпинат ({Q spinach}) и сними сковороду с огня, когда он осядет."
+    },
+    {
+     "tool": "Тостер или сковорода",
+     "t": "{TOAST}",
+     "sub": [
+      "Подавай скрэмбл с хлебом ({Q bread})."
+     ]
+    }
    ],
-   "swap": "Карри — куркумой с щепоткой чёрной соли (даст «яичный» запах). Шпинат — помидорами."
+   "swap": "Карри — куркумой со щепоткой чёрной соли (она даёт «яичный» аромат). Шпинат — помидорами."
   },
   "en": {
    "prep": [
-    ["tofu", "pat dry with a towel"],
-    ["bellpepper", "dice finely"],
-    ["onion", "chop finely"],
-    ["spinach", "chop roughly"]
+    [
+     "tofu",
+     "pat dry with a towel"
+    ],
+    [
+     "bellpepper",
+     "dice finely"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "spinach",
+     "chop roughly"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) and fry the onion and pepper ({Q bellpepper}). {FRY 4}", "fire": "mid", "ok": "The vegetables are soft."},
-    {"t": "Crumble the tofu ({Q tofu}) by hand straight into the pan in pieces of different sizes and add the curry powder, salt and pepper. {FRY 4}", "fire": "mid", "ok": "The tofu is yellow from the curry, heated through and browned in places.", "why": "Mixed sizes — like real scrambled eggs."},
-    {"t": "Stir in the spinach ({Q spinach}) and take off the heat once it wilts."},
-    {"t": "{TOAST}", "sub": ["Serve the scramble with the bread ({Q bread})."]}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion and pepper ({Q bellpepper}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The vegetables are soft."
+    },
+    {
+     "t": "Crumble the tofu ({Q tofu}) straight into the pan with your hands in pieces of different sizes and add the curry powder, salt and pepper. {FRY 4}",
+     "fire": "mid",
+     "ok": "The tofu is yellow from the curry, heated through and browned in places.",
+     "why": "Uneven pieces make it look like real scrambled eggs."
+    },
+    {
+     "t": "Stir in the spinach ({Q spinach}) and take the pan off the heat once it wilts."
+    },
+    {
+     "tool": "Toaster or skillet",
+     "t": "{TOAST}",
+     "sub": [
+      "Serve the scramble with the bread ({Q bread})."
+     ]
+    }
    ],
-   "swap": "Curry — turmeric with a pinch of black salt (gives an eggy smell). Spinach — tomatoes."
+   "swap": "Curry powder — turmeric with a pinch of black salt (kala namak gives an eggy aroma). Spinach — tomatoes."
   },
   "de": {
    "prep": [
-    ["tofu", "mit einem Tuch trocken tupfen"],
-    ["bellpepper", "fein würfeln"],
-    ["onion", "fein hacken"],
-    ["spinach", "grob hacken"]
+    [
+     "tofu",
+     "mit einem Tuch trocken tupfen"
+    ],
+    [
+     "bellpepper",
+     "fein würfeln"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "spinach",
+     "grob hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) erhitzen und Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 4}", "fire": "mid", "ok": "Das Gemüse ist weich."},
-    {"t": "Den Tofu ({Q tofu}) mit den Händen in unterschiedlich große Stücke direkt in die Pfanne bröseln, Curry, Salz und Pfeffer dazugeben. {FRY 4}", "fire": "mid", "ok": "Der Tofu ist gelb vom Curry, durchgewärmt und stellenweise gebräunt.", "why": "Unterschiedliche Stücke — wie bei echtem Rührei."},
-    {"t": "Den Spinat ({Q spinach}) unterrühren und vom Herd nehmen, sobald er zusammenfällt."},
-    {"t": "{TOAST}", "sub": ["Das Rührei mit dem Brot ({Q bread}) servieren."]}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel und Paprika ({Q bellpepper}) anbraten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich."
+    },
+    {
+     "t": "Den Tofu ({Q tofu}) mit den Händen in unterschiedlich große Stücke direkt in die Pfanne bröseln, Currypulver, Salz und Pfeffer zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Der Tofu ist gelb vom Curry, durchgewärmt und stellenweise gebräunt.",
+     "why": "Unterschiedlich große Stücke lassen ihn wie echtes Rührei aussehen."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) unterrühren und die Pfanne vom Herd nehmen, sobald er zusammenfällt."
+    },
+    {
+     "tool": "Toaster oder Pfanne",
+     "t": "{TOAST}",
+     "sub": [
+      "Den Scramble mit dem Brot ({Q bread}) servieren."
+     ]
+    }
    ],
-   "swap": "Curry — Kurkuma mit einer Prise Kala Namak (gibt Eiergeruch). Spinat — Tomaten."
+   "swap": "Currypulver — Kurkuma mit einer Prise Kala Namak (gibt Eiaroma). Spinat — Tomaten."
   }
  },
  "french-toast": {
   "ru": {
    "prep": [
-    ["bread", "лучше вчерашний — он впитает смесь и не развалится"],
-    ["berries", "разморозь, если замороженные"]
+    [
+     "bread",
+     "лучше вчерашний — он впитает смесь и не развалится"
+    ],
+    [
+     "berries",
+     "замороженные разморозь"
+    ]
    ],
    "steps": [
-    {"t": "Взбей в широкой тарелке яйцо ({Q egg}) с молоком ({Q milk}) и щепоткой корицы."},
-    {"t": "Обмакни ломтики хлеба ({Q bread}) в смесь с двух сторон по 10–15 секунд.", "why": "Хлеб должен пропитаться, но не раскиснуть."},
-    {"t": "Разогрей сковороду, смажь маслом ({Q oil}) и обжарь гренки. {FRY 5}", "fire": "mid", "sub": ["Переверни, когда низ станет золотистым — примерно через 2–3 минуты."], "ok": "Золотистые с двух сторон, в середине мягкие и без жидкой смеси."},
-    {"t": "Подавай с йогуртом ({Q yogurt}), ягодами ({Q berries}) и мёдом ({Q honey})."}
+    {
+     "tool": "Широкая тарелка, вилка",
+     "t": "Взбей в тарелке яйцо ({Q egg}) с молоком ({Q milk}) и щепоткой корицы."
+    },
+    {
+     "t": "Обмакни ломтики хлеба ({Q bread}) в смесь с двух сторон, по 10–15 секунд с каждой.",
+     "why": "Хлеб должен пропитаться, но не раскиснуть."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей сковороду, смажь маслом ({Q oil}) и обжарь гренки. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Переверни, когда низ станет золотистым, — примерно через 2–3 мин."
+     ],
+     "ok": "Гренки золотистые с двух сторон, мягкие в середине и без жидкой смеси внутри.",
+     "warn": "Если гренки темнеют быстрее, чем пропекаются, — убавь огонь."
+    },
+    {
+     "t": "Подавай с йогуртом ({Q yogurt}), ягодами ({Q berries}) и мёдом ({Q honey})."
+    }
    ],
    "swap": "Ягоды — бананом. Йогурт — творогом. Хлеб — бриошью или батоном."
   },
   "en": {
    "prep": [
-    ["bread", "day-old is best — it soaks up the mixture without falling apart"],
-    ["berries", "thaw if frozen"]
+    [
+     "bread",
+     "day-old is best — it soaks up the mixture without falling apart"
+    ],
+    [
+     "berries",
+     "thaw if frozen"
+    ]
    ],
    "steps": [
-    {"t": "In a wide dish beat the egg ({Q egg}) with the milk ({Q milk}) and a pinch of cinnamon."},
-    {"t": "Dip the bread slices ({Q bread}) in the mixture for 10–15 seconds per side.", "why": "The bread should soak through but not go soggy."},
-    {"t": "Heat a pan, grease with the oil ({Q oil}) and fry the toast. {FRY 5}", "fire": "mid", "sub": ["Turn when the underside is golden — after about 2–3 minutes."], "ok": "Golden on both sides, soft in the middle with no runny egg."},
-    {"t": "Serve with the yogurt ({Q yogurt}), berries ({Q berries}) and honey ({Q honey})."}
+    {
+     "tool": "Wide plate, fork",
+     "t": "Whisk the egg ({Q egg}) with the milk ({Q milk}) and a pinch of cinnamon on the plate."
+    },
+    {
+     "t": "Dip the bread slices ({Q bread}) into the mixture for 10–15 seconds on each side.",
+     "why": "The bread should soak through without going soggy."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the skillet, grease it with the oil ({Q oil}) and fry the bread. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Flip when the underside is golden, after about 2–3 min."
+     ],
+     "ok": "Golden on both sides, soft in the middle with no raw custard.",
+     "warn": "If they brown faster than they cook through, turn the heat down."
+    },
+    {
+     "t": "Serve with yogurt ({Q yogurt}), berries ({Q berries}) and honey ({Q honey})."
+    }
    ],
    "swap": "Berries — banana. Yogurt — cottage cheese. Bread — brioche or white loaf."
   },
   "de": {
    "prep": [
-    ["bread", "am besten vom Vortag — es nimmt die Mischung auf, ohne zu zerfallen"],
-    ["berries", "TK-Beeren auftauen"]
+    [
+     "bread",
+     "am besten vom Vortag — es saugt die Mischung auf, ohne zu zerfallen"
+    ],
+    [
+     "berries",
+     "TK-Beeren auftauen"
+    ]
    ],
    "steps": [
-    {"t": "In einem tiefen Teller das Ei ({Q egg}) mit Milch ({Q milk}) und einer Prise Zimt verquirlen."},
-    {"t": "Die Brotscheiben ({Q bread}) pro Seite 10–15 Sekunden in die Mischung tauchen.", "why": "Das Brot soll sich vollsaugen, aber nicht matschig werden."},
-    {"t": "Eine Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten und die Scheiben braten. {FRY 5}", "fire": "mid", "sub": ["Wenden, wenn die Unterseite goldbraun ist — nach etwa 2–3 Minuten."], "ok": "Beidseitig goldbraun, in der Mitte weich und ohne flüssiges Ei."},
-    {"t": "Mit Joghurt ({Q yogurt}), Beeren ({Q berries}) und Honig ({Q honey}) servieren."}
+    {
+     "tool": "Flacher Teller, Gabel",
+     "t": "Das Ei ({Q egg}) mit der Milch ({Q milk}) und einer Prise Zimt auf dem Teller verquirlen."
+    },
+    {
+     "t": "Die Brotscheiben ({Q bread}) von jeder Seite 10–15 Sekunden in die Mischung tauchen.",
+     "why": "Das Brot soll sich vollsaugen, aber nicht durchweichen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Pfanne erhitzen, mit dem Öl ({Q oil}) einfetten und das Brot braten. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Wenden, wenn die Unterseite goldbraun ist, nach etwa 2–3 Min."
+     ],
+     "ok": "Beidseitig goldbraun, innen weich und ohne flüssige Eimasse.",
+     "warn": "Bräunen sie schneller, als sie durchgaren, die Hitze reduzieren."
+    },
+    {
+     "t": "Mit Joghurt ({Q yogurt}), Beeren ({Q berries}) und Honig ({Q honey}) servieren."
+    }
    ],
    "swap": "Beeren — Banane. Joghurt — Quark. Brot — Brioche oder Weißbrot."
   }
@@ -219,59 +588,170 @@
  "chicken-noodles-wok": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь тонкими полосками"],
-    ["bellpepper", "нарежь соломкой"],
-    ["carrot", "нарежь тонкой соломкой"],
-    ["cabbage", "тонко нашинкуй"],
-    ["garlic", "натри"],
-    ["ginger", "натри"],
-    ["", "Соус: смешай соевый соус и мёд. Всё нарежь заранее — вок готовится за минуты."]
+    [
+     "chicken",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "bellpepper",
+     "нарежь соломкой"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Для соуса смешай соевый соус и мёд. Нарежь всё заранее — блюдо в воке готовится за несколько минут."
+    ]
    ],
    "steps": [
-    {"t": "Отвари лапшу ({Q noodles}) в кипящей воде, откинь и промой холодной водой. {BOIL 4}", "why": "Промывка останавливает варку и смывает крахмал — лапша не слипнется."},
-    {"t": "Раскали сковороду или вок с маслом ({Q oil}) почти до дыма, обжарь курицу ({Q chicken}). {FRY 5}", "fire": "high", "ok": "Курица белая с золотистыми краями."},
-    {"t": "Добавь перец ({Q bellpepper}), морковь ({Q carrot}), капусту ({Q cabbage}), чеснок и имбирь, постоянно помешивая. {FRY 3}", "fire": "high", "ok": "Овощи яркие и ещё хрустят.", "why": "Овощи не должны размякнуть — в воке ценят хруст."},
-    {"t": "Вмешай лапшу и соус ({Q soy} соевого, {Q honey} мёда), перемешивай 1 минуту. Посыпь кунжутом ({Q sesame})."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари лапшу ({Q noodles}) в кипящей воде, откинь и промой холодной водой. {BOIL 4}",
+     "why": "Промывка останавливает варку и смывает крахмал, и лапша не слипается."
+    },
+    {
+     "tool": "Вок или большая сковорода, лопатка",
+     "t": "Раскали вок с маслом ({Q oil}) почти до дымка и обжарь курицу ({Q chicken}). {FRY 5}",
+     "fire": "high",
+     "ok": "Курица побелела, края золотистые.",
+     "warn": "Если всё тушится, а не жарится, — вок недостаточно горячий или переполнен: жарь частями."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}), морковь ({Q carrot}), капусту ({Q cabbage}), чеснок и имбирь и обжаривай, постоянно помешивая. {FRY 3}",
+     "fire": "high",
+     "ok": "Овощи яркие и ещё хрустят.",
+     "why": "В блюдах из вока ценят хруст — овощи не должны размякнуть."
+    },
+    {
+     "t": "Вмешай лапшу и соус ({Q soy} соевого соуса и {Q honey} мёда) и перемешивай 1 мин. Посыпь кунжутом ({Q sesame})."
+    }
    ],
-   "fix": "Всё тушится, а не жарится — сковорода недостаточно горячая или перегружена; жарь частями.",
-   "swap": "Курица — говядиной или креветками. Яичная лапша — рисовой или удоном."
+   "swap": "Курицу — говядиной или креветками. Яичную лапшу — рисовой или удоном."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into thin strips"],
-    ["bellpepper", "cut into strips"],
-    ["carrot", "cut into thin matchsticks"],
-    ["cabbage", "shred finely"],
-    ["garlic", "grate"],
-    ["ginger", "grate"],
-    ["", "Sauce: mix the soy sauce and honey. Cut everything beforehand — a stir-fry takes minutes."]
+    [
+     "chicken",
+     "cut into thin strips"
+    ],
+    [
+     "bellpepper",
+     "cut into thin strips"
+    ],
+    [
+     "carrot",
+     "cut into fine matchsticks"
+    ],
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "",
+     "For the sauce, mix the soy sauce and honey. Cut everything in advance — a stir-fry takes only minutes."
+    ]
    ],
    "steps": [
-    {"t": "Cook the noodles ({Q noodles}) in boiling water, drain and rinse in cold water. {BOIL 4}", "why": "Rinsing stops the cooking and washes off starch so they don’t stick."},
-    {"t": "Heat a pan or wok with the oil ({Q oil}) until almost smoking and fry the chicken ({Q chicken}). {FRY 5}", "fire": "high", "ok": "The chicken is white with golden edges."},
-    {"t": "Add the pepper ({Q bellpepper}), carrot ({Q carrot}), cabbage ({Q cabbage}), garlic and ginger, stirring constantly. {FRY 3}", "fire": "high", "ok": "The vegetables are bright and still crunchy.", "why": "The vegetables shouldn’t go soft — crunch is the point of a stir-fry."},
-    {"t": "Toss in the noodles and sauce ({Q soy} soy sauce, {Q honey} honey) and stir for 1 minute. Sprinkle with sesame ({Q sesame})."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the noodles ({Q noodles}) in boiling water, drain and rinse in cold water. {BOIL 4}",
+     "why": "Rinsing stops the cooking and removes starch so the noodles don't stick."
+    },
+    {
+     "tool": "Wok or large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) in the wok until almost smoking and stir-fry the chicken ({Q chicken}). {FRY 5}",
+     "fire": "high",
+     "ok": "The chicken is white with golden edges.",
+     "warn": "If everything stews instead of frying, the wok isn't hot enough or is overloaded — cook in batches."
+    },
+    {
+     "t": "Add the pepper ({Q bellpepper}), carrot ({Q carrot}), cabbage ({Q cabbage}), garlic and ginger and stir-fry constantly. {FRY 3}",
+     "fire": "high",
+     "ok": "The vegetables are bright and still crunchy.",
+     "why": "Crunch is the point of a stir-fry — the vegetables shouldn't go soft."
+    },
+    {
+     "t": "Toss in the noodles and sauce ({Q soy} soy sauce and {Q honey} honey) for 1 min. Sprinkle with sesame seeds ({Q sesame})."
+    }
    ],
-   "fix": "Everything stewing instead of frying — the pan isn’t hot enough or is overcrowded; fry in batches.",
-   "swap": "Chicken — beef or prawns. Egg noodles — rice noodles or udon."
+   "swap": "Chicken — beef or shrimp. Egg noodles — rice noodles or udon."
   },
   "de": {
    "prep": [
-    ["chicken", "in dünne Streifen schneiden"],
-    ["bellpepper", "in Streifen schneiden"],
-    ["carrot", "in feine Stifte schneiden"],
-    ["cabbage", "fein hobeln"],
-    ["garlic", "reiben"],
-    ["ginger", "reiben"],
-    ["", "Soße: Sojasoße und Honig verrühren. Alles vorher schneiden — ein Wok-Gericht dauert nur Minuten."]
+    [
+     "chicken",
+     "in dünne Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Für die Soße Sojasoße und Honig verrühren. Alles vorher schneiden — im Wok ist das Gericht in wenigen Minuten fertig."
+    ]
    ],
    "steps": [
-    {"t": "Die Nudeln ({Q noodles}) in kochendem Wasser garen, abgießen und kalt abspülen. {BOIL 4}", "why": "Das Abspülen stoppt das Garen und entfernt Stärke — sie kleben nicht."},
-    {"t": "Eine Pfanne oder einen Wok mit dem Öl ({Q oil}) fast bis zum Rauchen erhitzen und das Hähnchen ({Q chicken}) braten. {FRY 5}", "fire": "high", "ok": "Das Hähnchen ist weiß mit goldenen Rändern."},
-    {"t": "Paprika ({Q bellpepper}), Karotte ({Q carrot}), Kohl ({Q cabbage}), Knoblauch und Ingwer unter ständigem Rühren dazugeben. {FRY 3}", "fire": "high", "ok": "Das Gemüse ist leuchtend und noch knackig.", "why": "Das Gemüse soll nicht weich werden — im Wok zählt der Biss."},
-    {"t": "Nudeln und Soße ({Q soy} Sojasoße, {Q honey} Honig) unterheben und 1 Minute schwenken. Mit Sesam ({Q sesame}) bestreuen."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Nudeln ({Q noodles}) in kochendem Wasser garen, abgießen und kalt abspülen. {BOIL 4}",
+     "why": "Das Abspülen stoppt das Garen und entfernt Stärke, so kleben die Nudeln nicht."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) im Wok fast bis zum Rauchen erhitzen und das Hähnchen ({Q chicken}) unter Rühren braten. {FRY 5}",
+     "fire": "high",
+     "ok": "Das Hähnchen ist weiß mit goldenen Rändern.",
+     "warn": "Schmort alles statt zu braten, ist der Wok nicht heiß genug oder zu voll — portionsweise braten."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}), Karotte ({Q carrot}), Kohl ({Q cabbage}), Knoblauch und Ingwer zugeben und unter ständigem Rühren braten. {FRY 3}",
+     "fire": "high",
+     "ok": "Das Gemüse ist leuchtend und noch knackig.",
+     "why": "Biss ist das Ziel im Wok — das Gemüse soll nicht weich werden."
+    },
+    {
+     "t": "Nudeln und Soße ({Q soy} Sojasoße und {Q honey} Honig) unterheben und 1 Min. durchschwenken. Mit Sesam ({Q sesame}) bestreuen."
+    }
    ],
-   "fix": "Alles schmort statt zu braten — die Pfanne ist nicht heiß genug oder zu voll; portionsweise braten.",
    "swap": "Hähnchen — Rind oder Garnelen. Eiernudeln — Reisnudeln oder Udon."
   }
  }

@@ -2,247 +2,628 @@
  "crispy-chickpeas": {
   "ru": {
    "prep": [
-    ["chickpeas", "откинь на сито, промой и разложи на полотенце; сними отставшие шкурки — так хрустит лучше"]
+    [
+     "chickpeas",
+     "откинь на сито, промой и разложи на полотенце; сними отставшие шкурки — так нут лучше хрустит"
+    ]
    ],
    "steps": [
-    {"t": "Тщательно обсуши нут ({Q chickpeas}) полотенцем, затем перемешай с маслом ({Q oil}), паприкой и солью.", "why": "Любая влага превращается в пар — нут останется мягким."},
-    {"t": "Разложи в один слой. {AIR 200 15}", "sub": ["Встряхивай каждые 5 минут."], "ok": "Нут потемнел и при встряхивании звенит, как горох.", "why": "Если внутри ещё мягкий — ещё 3–5 минут."},
-    {"t": "Высыпь на тарелку и остуди 5 минут.", "ok": "Остывший нут хрустит."}
+    {
+     "tool": "Полотенце, миска",
+     "t": "Тщательно обсуши нут ({Q chickpeas}) полотенцем, затем перемешай с маслом ({Q oil}), паприкой и солью.",
+     "warn": "Любая влага превращается в пар, и нут останется мягким — обсуши его досуха."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Разложи нут в один слой. {AIR 200 15}",
+     "sub": [
+      "Встряхивай корзину каждые 5 мин."
+     ],
+     "ok": "Нут потемнел и при встряхивании постукивает, как сухой горох.",
+     "why": "Если внутри он ещё мягкий — готовь ещё 3–5 мин."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Высыпь нут на тарелку и остуди 5 мин.",
+     "ok": "Остывший нут хрустит."
+    }
    ],
-   "fix": "Размяк на следующий день — прогрей 3 минуты при 180 °C. Подгорел снаружи и мягкий внутри — температура ниже на 20 °C.",
-   "swap": "Паприка — карри, зирой или чесночным порошком."
+   "fix": "На следующий день нут размяк — прогрей его 3 мин при 180 °C. Снаружи подгорел, а внутри мягкий — в следующий раз готовь при температуре на 20 °C ниже.",
+   "swap": "Паприку — карри, зирой или чесночным порошком."
   },
   "en": {
    "prep": [
-    ["chickpeas", "drain, rinse and spread on a towel; remove loose skins — they crisp better"]
+    [
+     "chickpeas",
+     "drain in a sieve, rinse and spread on a towel; pick off any loose skins — they crisp better without them"
+    ]
    ],
    "steps": [
-    {"t": "Dry the chickpeas ({Q chickpeas}) thoroughly with a towel, then toss with the oil ({Q oil}), paprika and salt.", "why": "Any moisture turns to steam and the chickpeas stay soft."},
-    {"t": "Spread in a single layer. {AIR 200 15}", "sub": ["Shake every 5 minutes."], "ok": "The chickpeas have darkened and rattle like dried peas when shaken.", "why": "If still soft inside, another 3–5 minutes."},
-    {"t": "Tip onto a plate and cool for 5 minutes.", "ok": "Cooled, they crunch."}
+    {
+     "tool": "Towel, bowl",
+     "t": "Dry the chickpeas ({Q chickpeas}) thoroughly with the towel, then toss with the oil ({Q oil}), paprika and salt.",
+     "warn": "Any moisture turns to steam and the chickpeas stay soft — dry them completely."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Spread the chickpeas in a single layer. {AIR 200 15}",
+     "sub": [
+      "Shake the basket every 5 min."
+     ],
+     "ok": "The chickpeas have darkened and rattle like dried peas when shaken.",
+     "why": "If they're still soft inside, give them 3–5 min more."
+    },
+    {
+     "tool": "Plate",
+     "t": "Tip onto a plate and let cool for 5 min.",
+     "ok": "Once cool, they're crunchy."
+    }
    ],
-   "fix": "Softened the next day — reheat for 3 minutes at 180 °C. Burnt outside, soft inside — 20 °C lower.",
+   "fix": "Soft the next day — reheat for 3 min at 180 °C. Burnt outside and soft inside — cook 20 °C lower next time.",
    "swap": "Paprika — curry powder, cumin or garlic powder."
   },
   "de": {
    "prep": [
-    ["chickpeas", "abtropfen, abspülen und auf einem Tuch ausbreiten; lose Häutchen entfernen — so werden sie knuspriger"]
+    [
+     "chickpeas",
+     "im Sieb abtropfen lassen, abspülen und auf einem Tuch ausbreiten; lose Häutchen entfernen — so werden sie knuspriger"
+    ]
    ],
    "steps": [
-    {"t": "Die Kichererbsen ({Q chickpeas}) gründlich mit einem Tuch trocknen, dann mit Öl ({Q oil}), Paprikapulver und Salz mischen.", "why": "Jede Feuchtigkeit wird zu Dampf — dann bleiben sie weich."},
-    {"t": "In einer Lage verteilen. {AIR 200 15}", "sub": ["Alle 5 Minuten schütteln."], "ok": "Die Kichererbsen sind dunkler und klappern beim Schütteln wie getrocknete Erbsen.", "why": "Innen noch weich — weitere 3–5 Minuten."},
-    {"t": "Auf einen Teller geben und 5 Minuten abkühlen lassen.", "ok": "Abgekühlt knuspern sie."}
+    {
+     "tool": "Tuch, Schüssel",
+     "t": "Die Kichererbsen ({Q chickpeas}) mit dem Tuch gründlich trocknen, dann mit Öl ({Q oil}), Paprikapulver und Salz vermengen.",
+     "warn": "Jede Feuchtigkeit wird zu Dampf, und die Kichererbsen bleiben weich — ganz trocken tupfen."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Kichererbsen in einer Lage verteilen. {AIR 200 15}",
+     "sub": [
+      "Den Korb alle 5 Min. schütteln."
+     ],
+     "ok": "Die Kichererbsen sind dunkler geworden und rascheln beim Schütteln wie trockene Erbsen.",
+     "why": "Sind sie innen noch weich, weitere 3–5 Min. garen."
+    },
+    {
+     "tool": "Teller",
+     "t": "Auf einen Teller schütten und 5 Min. abkühlen lassen.",
+     "ok": "Abgekühlt sind sie knusprig."
+    }
    ],
-   "fix": "Am nächsten Tag weich — 3 Minuten bei 180 °C aufknuspern. Außen verbrannt, innen weich — 20 °C weniger.",
+   "fix": "Am nächsten Tag weich — 3 Min. bei 180 °C aufknuspern. Außen verbrannt, innen weich — beim nächsten Mal 20 °C niedriger garen.",
    "swap": "Paprikapulver — Curry, Kreuzkümmel oder Knoblauchpulver."
   }
  },
  "baked-apple": {
   "ru": {
    "prep": [
-    ["apple", "помой; выбирай плотные кисло-сладкие сорта — не разваливаются"],
-    ["", "Возьми небольшую форму и налей на дно 2–3 ложки воды."]
+    [
+     "apple",
+     "вымой; выбирай плотные кисло-сладкие сорта — они не разваливаются"
+    ],
+    [
+     "",
+     "Возьми небольшую форму, налей на дно 2–3 ложки воды и разогрей духовку до 180 °C."
+    ]
    ],
    "steps": [
-    {"t": "Вырежь у яблока ({Q apple}) сердцевину ножом или ложкой, не прорезая дно.", "why": "Целое дно удержит начинку внутри."},
-    {"t": "Смешай творог ({Q cottage}) с мёдом ({Q honey}) и корицей, плотно заполни яблоко."},
-    {"t": "Поставь в форму. {BAKE 180 20}", "ok": "Кожица сморщилась и чуть лопнула, яблоко мягкое при нажатии.", "why": "Вода на дне не даст соку пригореть."},
-    {"t": "Дай остыть 5 минут — начинка очень горячая. Полей соком из формы."}
+    {
+     "tool": "Нож или чайная ложка",
+     "t": "Вырежи у яблока ({Q apple}) сердцевину, не прорезая дно.",
+     "why": "Целое дно удержит начинку внутри."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай творог ({Q cottage}) с мёдом ({Q honey}) и корицей и плотно заполни яблоко."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Поставь яблоко в форму. {BAKE 180 20}",
+     "ok": "Кожица сморщилась и местами лопнула, яблоко мягкое при нажатии.",
+     "why": "Вода на дне не даёт соку пригореть."
+    },
+    {
+     "t": "Дай остыть 5 мин и полей соком из формы.",
+     "warn": "Начинка внутри очень горячая — не пробуй сразу."
+    }
    ],
-   "swap": "Творог — орехами с изюмом. Мёд — сахаром. Добавь ягоды в начинку."
+   "swap": "Творог — орехами с изюмом. Мёд — сахаром. В начинку можно добавить ягоды."
   },
   "en": {
    "prep": [
-    ["apple", "wash; choose firm sweet-sour apples — they don’t collapse"],
-    ["", "Use a small dish with 2–3 spoonfuls of water in the bottom."]
+    [
+     "apple",
+     "wash; choose a firm sweet-tart variety that holds its shape"
+    ],
+    [
+     "",
+     "Pour 2–3 tablespoons of water into a small baking dish and preheat the oven to 180 °C."
+    ]
    ],
    "steps": [
-    {"t": "Core the apple ({Q apple}) with a knife or spoon without cutting through the base.", "why": "An intact base keeps the filling in."},
-    {"t": "Mix the cottage cheese ({Q cottage}) with the honey ({Q honey}) and cinnamon and pack it into the apple."},
-    {"t": "Stand it in the dish. {BAKE 180 20}", "ok": "The skin has wrinkled and split slightly and the apple is soft when pressed.", "why": "The water in the dish stops the juices burning."},
-    {"t": "Cool for 5 minutes — the filling is very hot. Spoon over the juices from the dish."}
+    {
+     "tool": "Knife or teaspoon",
+     "t": "Cut out the core of the apple ({Q apple}) without piercing the bottom.",
+     "why": "An intact bottom keeps the filling inside."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the cottage cheese ({Q cottage}) with the honey ({Q honey}) and cinnamon and pack it into the apple."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Stand the apple in the dish. {BAKE 180 20}",
+     "ok": "The skin has wrinkled and split in places and the apple is soft when pressed.",
+     "why": "The water in the dish keeps the juices from scorching."
+    },
+    {
+     "t": "Let cool for 5 min and spoon over the juices from the dish.",
+     "warn": "The filling is very hot — don't taste it straight away."
+    }
    ],
-   "swap": "Cottage cheese — nuts with raisins. Honey — sugar. Add berries to the filling."
+   "swap": "Cottage cheese — nuts with raisins. Honey — sugar. Berries can go into the filling."
   },
   "de": {
    "prep": [
-    ["apple", "waschen; feste süßsäuerliche Sorten nehmen — sie zerfallen nicht"],
-    ["", "Eine kleine Form nehmen und 2–3 Löffel Wasser auf den Boden geben."]
+    [
+     "apple",
+     "waschen; eine feste, süß-säuerliche Sorte wählen, die nicht zerfällt"
+    ],
+    [
+     "",
+     "2–3 Esslöffel Wasser in eine kleine Form gießen und den Ofen auf 180 °C vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Das Kerngehäuse des Apfels ({Q apple}) mit Messer oder Löffel entfernen, ohne den Boden durchzustechen.", "why": "Ein ganzer Boden hält die Füllung drin."},
-    {"t": "Quark ({Q cottage}) mit Honig ({Q honey}) und Zimt verrühren und den Apfel fest füllen."},
-    {"t": "In die Form stellen. {BAKE 180 20}", "ok": "Die Schale ist runzelig und leicht aufgeplatzt, der Apfel weich beim Drücken.", "why": "Das Wasser am Boden verhindert, dass der Saft anbrennt."},
-    {"t": "5 Minuten abkühlen lassen — die Füllung ist sehr heiß. Mit dem Saft aus der Form beträufeln."}
+    {
+     "tool": "Messer oder Teelöffel",
+     "t": "Das Kerngehäuse des Apfels ({Q apple}) herausschneiden, ohne den Boden zu durchstechen.",
+     "why": "Ein heiler Boden hält die Füllung drinnen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Den Quark ({Q cottage}) mit Honig ({Q honey}) und Zimt verrühren und fest in den Apfel füllen."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Den Apfel in die Form stellen. {BAKE 180 20}",
+     "ok": "Die Schale ist runzlig und stellenweise aufgeplatzt, der Apfel weich auf Druck.",
+     "why": "Das Wasser in der Form verhindert, dass der Saft anbrennt."
+    },
+    {
+     "t": "5 Min. abkühlen lassen und mit dem Saft aus der Form beträufeln.",
+     "warn": "Die Füllung ist sehr heiß — nicht sofort probieren."
+    }
    ],
-   "swap": "Quark — Nüsse mit Rosinen. Honig — Zucker. Beeren in die Füllung geben."
+   "swap": "Quark — Nüsse mit Rosinen. Honig — Zucker. Beeren passen in die Füllung."
   }
  },
  "curd-toast": {
   "ru": {
    "prep": [
-    ["tomato", "нарежь кружками"],
-    ["basil", "оборви листья"]
+    [
+     "tomato",
+     "нарежь кружками"
+    ],
+    [
+     "basil",
+     "оборви листья"
+    ]
    ],
    "steps": [
-    {"t": "Намажь хлеб ({Q bread}) творожным сыром ({Q curdcheese}).", "why": "Хлеб можно подсушить в тостере — будет хрустеть."},
-    {"t": "Сверху выложи помидор ({Q tomato}), посоли, поперчи и положи листья базилика."}
+    {
+     "tool": "Нож для масла",
+     "t": "Намажь хлеб ({Q bread}) творожным сыром ({Q curdcheese}).",
+     "why": "Если подсушить хлеб в тостере, он будет хрустеть."
+    },
+    {
+     "t": "Выложи сверху помидор ({Q tomato}), посоли, поперчи и положи листья базилика."
+    }
    ],
    "swap": "Помидор — огурцом или авокадо. Базилик — зелёным луком."
   },
   "en": {
    "prep": [
-    ["tomato", "slice into rounds"],
-    ["basil", "pick the leaves"]
+    [
+     "tomato",
+     "slice into rounds"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ]
    ],
    "steps": [
-    {"t": "Spread the bread ({Q bread}) with the cream cheese ({Q curdcheese}).", "why": "Toast the bread first for crunch."},
-    {"t": "Top with the tomato ({Q tomato}), season and add the basil leaves."}
+    {
+     "tool": "Butter knife",
+     "t": "Spread the bread ({Q bread}) with the cream cheese ({Q curdcheese}).",
+     "why": "Toast the bread first for extra crunch."
+    },
+    {
+     "t": "Top with the tomato ({Q tomato}), season with salt and pepper and add the basil leaves."
+    }
    ],
-   "swap": "Tomato — cucumber or avocado. Basil — spring onion."
+   "swap": "Tomato — cucumber or avocado. Basil — green onion."
   },
   "de": {
    "prep": [
-    ["tomato", "in Scheiben schneiden"],
-    ["basil", "Blätter abzupfen"]
+    [
+     "tomato",
+     "in Scheiben schneiden"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ]
    ],
    "steps": [
-    {"t": "Das Brot ({Q bread}) mit Frischkäse ({Q curdcheese}) bestreichen.", "why": "Vorher toasten — dann knuspert es."},
-    {"t": "Tomate ({Q tomato}) darauflegen, salzen, pfeffern und die Basilikumblätter darauf verteilen."}
+    {
+     "tool": "Buttermesser",
+     "t": "Das Brot ({Q bread}) mit Frischkäse ({Q curdcheese}) bestreichen.",
+     "why": "Im Toaster geröstet wird es knusprig."
+    },
+    {
+     "t": "Mit Tomate ({Q tomato}) belegen, salzen, pfeffern und die Basilikumblätter darauflegen."
+    }
    ],
-   "swap": "Tomate — Gurke oder Avocado. Basilikum — Frühlingszwiebeln."
+   "swap": "Tomate — Gurke oder Avocado. Basilikum — Frühlingszwiebel."
   }
  },
  "kefir-fritters": {
   "ru": {
    "prep": [
-    ["apple", "очисти и натри на крупной тёрке"],
-    ["kefir", "достань заранее — тёплый кефир лучше поднимает тесто"]
+    [
+     "apple",
+     "очисти и натри на крупной тёрке"
+    ],
+    [
+     "kefir",
+     "достань заранее — тёплый кефир лучше поднимает тесто"
+    ]
    ],
    "steps": [
-    {"t": "Смешай кефир ({Q kefir}), яйцо ({Q egg}), мёд ({Q honey}), щепотку соли и разрыхлитель.", "why": "Кислота кефира вместе с разрыхлителем даёт пышность — увидишь пузырьки."},
-    {"t": "Вмешай муку ({Q flour}) до густоты сметаны, затем яблоко ({Q apple}) и корицу. Дай постоять 5 минут.", "ok": "Тесто густое, с ложки падает тяжёлой лентой."},
-    {"t": "Разогрей сковороду и смажь маслом ({Q oil}). Выкладывай тесто ложкой с промежутками. {FRY 8}", "fire": "mid", "sub": ["Переворачивай один раз, когда на поверхности появятся лопающиеся пузырьки и края станут матовыми."], "ok": "Румяные с двух сторон, пышные, внутри пропечённые.", "why": "На сильном огне оладьи подгорят снаружи и останутся сырыми внутри."},
-    {"t": "Подавай тёплыми с йогуртом ({Q yogurt})."}
+    {
+     "tool": "Миска, венчик",
+     "t": "Смешай кефир ({Q kefir}), яйцо ({Q egg}), мёд ({Q honey}), щепотку соли и разрыхлитель.",
+     "why": "Кислота кефира вместе с разрыхлителем делает оладьи пышными — на поверхности появятся пузырьки."
+    },
+    {
+     "t": "Вмешай муку ({Q flour}) до густоты сметаны, затем яблоко ({Q apple}) и корицу. Дай постоять 5 мин.",
+     "ok": "Тесто густое и падает с ложки тяжёлой лентой."
+    },
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Разогрей сковороду и смажь её маслом ({Q oil}). Выкладывай тесто ложкой с промежутками. {FRY 8}",
+     "fire": "mid",
+     "sub": [
+      "Переворачивай один раз, когда на поверхности появятся лопающиеся пузырьки, а края станут матовыми."
+     ],
+     "ok": "Оладьи румяные с двух сторон, пышные и пропечённые внутри.",
+     "warn": "На сильном огне оладьи подгорают снаружи и остаются сырыми внутри — держи средний огонь."
+    },
+    {
+     "t": "Подавай тёплыми с йогуртом ({Q yogurt})."
+    }
    ],
-   "fix": "Плоские — мало разрыхлителя или тесто жидкое. Сырые внутри — огонь ниже и накрывай крышкой.",
+   "fix": "Плоские — мало разрыхлителя или тесто слишком жидкое. Сырые внутри — убавь огонь и накрывай сковороду крышкой.",
    "swap": "Яблоко — бананом или ягодами. Кефир — йогуртом пополам с водой."
   },
   "en": {
    "prep": [
-    ["apple", "peel and grate coarsely"],
-    ["kefir", "take out ahead — warm kefir makes the batter rise better"]
+    [
+     "apple",
+     "peel and grate coarsely"
+    ],
+    [
+     "kefir",
+     "take out of the fridge ahead of time — room-temperature kefir makes the batter rise better"
+    ]
    ],
    "steps": [
-    {"t": "Mix the kefir ({Q kefir}), egg ({Q egg}), honey ({Q honey}), a pinch of salt and the baking powder.", "why": "The kefir’s acid and the baking powder make them fluffy — you’ll see bubbles."},
-    {"t": "Stir in the flour ({Q flour}) until thick like sour cream, then the apple ({Q apple}) and cinnamon. Leave for 5 minutes.", "ok": "The batter is thick and falls from the spoon in a heavy ribbon."},
-    {"t": "Heat a pan and grease with the oil ({Q oil}). Spoon in the batter with gaps. {FRY 8}", "fire": "mid", "sub": ["Turn once, when bursting bubbles appear on top and the edges look matte."], "ok": "Golden on both sides, fluffy and cooked through.", "why": "On high heat they burn outside and stay raw inside."},
-    {"t": "Serve warm with the yogurt ({Q yogurt})."}
+    {
+     "tool": "Bowl, whisk",
+     "t": "Whisk the kefir ({Q kefir}), egg ({Q egg}), honey ({Q honey}), a pinch of salt and the baking powder together.",
+     "why": "The acid in the kefir reacts with the baking powder and makes the fritters fluffy — you'll see bubbles."
+    },
+    {
+     "t": "Stir in the flour ({Q flour}) until thick like sour cream, then the apple ({Q apple}) and cinnamon. Let stand for 5 min.",
+     "ok": "The batter is thick and falls from the spoon in a heavy ribbon."
+    },
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Heat the skillet and grease it with the oil ({Q oil}). Spoon in the batter, leaving space between. {FRY 8}",
+     "fire": "mid",
+     "sub": [
+      "Flip once, when bubbles pop on the surface and the edges look matte."
+     ],
+     "ok": "Golden on both sides, puffy and cooked through.",
+     "warn": "On high heat the fritters burn outside and stay raw inside — keep it at medium."
+    },
+    {
+     "t": "Serve warm with yogurt ({Q yogurt})."
+    }
    ],
-   "fix": "Flat — not enough baking powder or the batter is runny. Raw inside — lower the heat and cover.",
-   "swap": "Apple — banana or berries. Kefir — yogurt thinned with water."
+   "fix": "Flat — too little baking powder or the batter was too thin. Raw inside — lower the heat and cover the pan.",
+   "swap": "Apple — banana or berries. Kefir — yogurt thinned half and half with water."
   },
   "de": {
    "prep": [
-    ["apple", "schälen und grob reiben"],
-    ["kefir", "vorher herausnehmen — warmer Kefir lässt den Teig besser aufgehen"]
+    [
+     "apple",
+     "schälen und grob reiben"
+    ],
+    [
+     "kefir",
+     "rechtzeitig aus dem Kühlschrank nehmen — zimmerwarmer Kefir lässt den Teig besser aufgehen"
+    ]
    ],
    "steps": [
-    {"t": "Kefir ({Q kefir}), Ei ({Q egg}), Honig ({Q honey}), eine Prise Salz und Backpulver verrühren.", "why": "Die Säure des Kefirs und das Backpulver machen sie fluffig — man sieht Bläschen."},
-    {"t": "Das Mehl ({Q flour}) unterrühren, bis der Teig dick wie saure Sahne ist, dann Apfel ({Q apple}) und Zimt. 5 Minuten ruhen lassen.", "ok": "Der Teig ist dick und fällt als schweres Band vom Löffel."},
-    {"t": "Eine Pfanne erhitzen und mit dem Öl ({Q oil}) einfetten. Den Teig löffelweise mit Abstand hineingeben. {FRY 8}", "fire": "mid", "sub": ["Einmal wenden, wenn oben platzende Bläschen erscheinen und die Ränder matt werden."], "ok": "Beidseitig goldbraun, fluffig und durchgebacken.", "why": "Bei starker Hitze verbrennen sie außen und bleiben innen roh."},
-    {"t": "Warm mit Joghurt ({Q yogurt}) servieren."}
+    {
+     "tool": "Schüssel, Schneebesen",
+     "t": "Kefir ({Q kefir}), Ei ({Q egg}), Honig ({Q honey}), eine Prise Salz und das Backpulver verrühren.",
+     "why": "Die Säure des Kefirs reagiert mit dem Backpulver und macht die Küchlein fluffig — es bilden sich Bläschen."
+    },
+    {
+     "t": "Das Mehl ({Q flour}) unterrühren, bis der Teig dick wie Schmand ist, dann Apfel ({Q apple}) und Zimt zugeben. 5 Min. ruhen lassen.",
+     "ok": "Der Teig ist dick und fällt als schweres Band vom Löffel."
+    },
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Die Pfanne erhitzen und mit dem Öl ({Q oil}) einfetten. Den Teig löffelweise mit Abstand hineingeben. {FRY 8}",
+     "fire": "mid",
+     "sub": [
+      "Einmal wenden, wenn an der Oberfläche Bläschen platzen und die Ränder matt werden."
+     ],
+     "ok": "Beidseitig goldbraun, fluffig und innen durchgebacken.",
+     "warn": "Bei starker Hitze verbrennen sie außen und bleiben innen roh — bei mittlerer Hitze bleiben."
+    },
+    {
+     "t": "Warm mit Joghurt ({Q yogurt}) servieren."
+    }
    ],
-   "fix": "Flach — zu wenig Backpulver oder der Teig ist zu flüssig. Innen roh — weniger Hitze und zudecken.",
-   "swap": "Apfel — Banane oder Beeren. Kefir — Joghurt mit Wasser verdünnt."
+   "fix": "Flach — zu wenig Backpulver oder zu flüssiger Teig. Innen roh — die Hitze reduzieren und mit Deckel braten.",
+   "swap": "Apfel — Banane oder Beeren. Kefir — halb Joghurt, halb Wasser."
   }
  },
  "rice-porridge": {
   "ru": {
    "prep": [
-    ["rice", "промой 3 раза"],
-    ["apple", "нарежь кубиками 1 см"]
+    [
+     "rice",
+     "промой 3 раза"
+    ],
+    [
+     "apple",
+     "нарежь кубиками 1 см"
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой ({ML 100}) и вари, пока вода почти не впитается. {BOIL 8}", "fire": "mid", "why": "Сначала в воде — рис раскроется и не пригорит в молоке."},
-    {"t": "Влей молоко ({Q milk}), посоли щепоткой и томи, помешивая каждые 3 минуты. {STEW 15}", "fire": "min", "ok": "Рис мягкий, каша кремовая и чуть жидковатая — загустеет, остывая.", "par": "Пока томится каша — приготовь яблоки."},
-    {"t": "Растопи масло ({Q butter}) в маленькой сковороде, добавь яблоко ({Q apple}) и корицу, помешивай 3 минуты.", "fire": "mid", "ok": "Яблоки мягкие, но держат форму."},
-    {"t": "Выложи кашу в тарелку, сверху яблоки, полей мёдом ({Q honey})."}
+    {
+     "tool": "Кастрюля с толстым дном",
+     "t": "Залей рис ({Q rice}) водой ({ML 100}) и вари, пока вода почти не впитается. {BOIL 8}",
+     "fire": "mid",
+     "why": "В воде рис раскрывается и потом не пригорает в молоке."
+    },
+    {
+     "t": "Влей молоко ({Q milk}), добавь щепотку соли и томи, помешивая каждые 3 мин. {STEW 15}",
+     "fire": "min",
+     "ok": "Рис мягкий, каша кремовая и слегка жидковатая — остывая, она загустеет.",
+     "par": "Пока томится каша, приготовь яблоки.",
+     "warn": "Молочная каша легко пригорает — держи огонь минимальным."
+    },
+    {
+     "tool": "Небольшая сковорода",
+     "t": "Растопи сливочное масло ({Q butter}) в сковороде, добавь яблоко ({Q apple}) и корицу и помешивай 3 мин.",
+     "fire": "mid",
+     "ok": "Яблоки мягкие, но держат форму."
+    },
+    {
+     "t": "Выложи кашу в тарелку, сверху — яблоки, полей мёдом ({Q honey})."
+    }
    ],
-   "fix": "Пригорает — огонь минимальный и кастрюля с толстым дном. Слишком густая — добавь горячего молока.",
+   "fix": "Каша слишком густая — добавь горячего молока.",
    "swap": "Яблоко — грушей или изюмом. Молоко — кокосовым."
   },
   "en": {
    "prep": [
-    ["rice", "rinse 3 times"],
-    ["apple", "cut into 1 cm dice"]
+    [
+     "rice",
+     "rinse 3 times"
+    ],
+    [
+     "apple",
+     "cut into 1 cm dice"
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water ({ML 100}) and cook until almost all the water is absorbed. {BOIL 8}", "fire": "mid", "why": "Water first — the rice opens up and won’t catch in the milk."},
-    {"t": "Pour in the milk ({Q milk}), add a pinch of salt and simmer, stirring every 3 minutes. {STEW 15}", "fire": "min", "ok": "The rice is soft and the porridge creamy and slightly loose — it thickens as it cools.", "par": "While it simmers, cook the apples."},
-    {"t": "Melt the butter ({Q butter}) in a small pan, add the apple ({Q apple}) and cinnamon and stir for 3 minutes.", "fire": "mid", "ok": "The apples are soft but hold their shape."},
-    {"t": "Spoon the porridge into a bowl, top with the apples and drizzle with honey ({Q honey})."}
+    {
+     "tool": "Heavy-bottomed saucepan",
+     "t": "Cover the rice ({Q rice}) with the water ({ML 100}) and cook until the water is almost absorbed. {BOIL 8}",
+     "fire": "mid",
+     "why": "Starting in water opens up the rice so it doesn't scorch in the milk later."
+    },
+    {
+     "t": "Pour in the milk ({Q milk}), add a pinch of salt and simmer, stirring every 3 min. {STEW 15}",
+     "fire": "min",
+     "ok": "The rice is tender and the porridge creamy and slightly loose — it thickens as it cools.",
+     "par": "While the porridge simmers, cook the apples.",
+     "warn": "Milk porridge scorches easily — keep the heat at the lowest setting."
+    },
+    {
+     "tool": "Small skillet",
+     "t": "Melt the butter ({Q butter}) in the skillet, add the apple ({Q apple}) and cinnamon and stir for 3 min.",
+     "fire": "mid",
+     "ok": "The apples are soft but hold their shape."
+    },
+    {
+     "t": "Spoon the porridge into a bowl, top with the apples and drizzle with honey ({Q honey})."
+    }
    ],
-   "fix": "Catching — lowest heat and a heavy-based pan. Too thick — add hot milk.",
+   "fix": "Too thick — stir in some hot milk.",
    "swap": "Apple — pear or raisins. Milk — coconut milk."
   },
   "de": {
    "prep": [
-    ["rice", "3 Mal waschen"],
-    ["apple", "in 1 cm große Würfel schneiden"]
+    [
+     "rice",
+     "3-mal waschen"
+    ],
+    [
+     "apple",
+     "in 1 cm große Würfel schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser ({ML 100}) bedecken und kochen, bis das Wasser fast aufgesogen ist. {BOIL 8}", "fire": "mid", "why": "Erst in Wasser — der Reis öffnet sich und brennt in der Milch nicht an."},
-    {"t": "Die Milch ({Q milk}) angießen, eine Prise Salz dazu und unter Rühren alle 3 Minuten köcheln lassen. {STEW 15}", "fire": "min", "ok": "Der Reis ist weich, der Brei cremig und leicht flüssig — er dickt beim Abkühlen nach.", "par": "Während er köchelt, die Äpfel zubereiten."},
-    {"t": "Die Butter ({Q butter}) in einer kleinen Pfanne schmelzen, Apfel ({Q apple}) und Zimt dazugeben und 3 Minuten rühren.", "fire": "mid", "ok": "Die Äpfel sind weich, behalten aber die Form."},
-    {"t": "Den Brei in eine Schale geben, die Äpfel darauf und mit Honig ({Q honey}) beträufeln."}
+    {
+     "tool": "Topf mit dickem Boden",
+     "t": "Den Reis ({Q rice}) mit dem Wasser ({ML 100}) bedecken und garen, bis das Wasser fast aufgesogen ist. {BOIL 8}",
+     "fire": "mid",
+     "why": "Im Wasser öffnet sich der Reis und brennt später in der Milch nicht an."
+    },
+    {
+     "t": "Die Milch ({Q milk}) angießen, eine Prise Salz zugeben und köcheln lassen, dabei alle 3 Min. umrühren. {STEW 15}",
+     "fire": "min",
+     "ok": "Der Reis ist weich, der Brei cremig und noch leicht flüssig — beim Abkühlen dickt er ein.",
+     "par": "Während der Brei köchelt, die Äpfel zubereiten.",
+     "warn": "Milchbrei brennt leicht an — die Hitze auf kleinster Stufe halten."
+    },
+    {
+     "tool": "Kleine Pfanne",
+     "t": "Die Butter ({Q butter}) in der Pfanne schmelzen, Apfel ({Q apple}) und Zimt zugeben und 3 Min. rühren.",
+     "fire": "mid",
+     "ok": "Die Äpfel sind weich, behalten aber ihre Form."
+    },
+    {
+     "t": "Den Brei in eine Schale geben, die Äpfel darauf verteilen und mit Honig ({Q honey}) beträufeln."
+    }
    ],
-   "fix": "Brennt an — kleinste Stufe und ein Topf mit dickem Boden. Zu dick — heiße Milch dazu.",
+   "fix": "Zu dick — heiße Milch unterrühren.",
    "swap": "Apfel — Birne oder Rosinen. Milch — Kokosmilch."
   }
  },
  "beans-eggs": {
   "ru": {
    "prep": [
-    ["mushrooms", "нарежь пластинами"],
-    ["egg", "разбей каждое в отдельную чашку"]
+    [
+     "mushrooms",
+     "нарежь пластинами"
+    ],
+    [
+     "egg",
+     "разбей каждое яйцо в отдельную чашку"
+    ]
    ],
    "steps": [
-    {"t": "Прогрей фасоль ({Q beans}) с томатами ({Q tomatoescan}) и паприкой в маленькой кастрюле, посоли. {STEW 6}", "fire": "low", "ok": "Соус загустел и обволакивает фасоль.", "par": "Пока прогревается фасоль — обжарь грибы."},
-    {"t": "На половине масла ({Q oil 0.5}) обжарь грибы ({Q mushrooms}), посоли в конце. {FRY 5}", "fire": "high", "ok": "Грибы подрумянились."},
-    {"t": "Сдвинь грибы на край или переложи, на остатке масла ({Q oil 0.5}) пожарь яйца ({Q egg}). {FRY 4}", "fire": "mid", "ok": "Белок схватился, желток жидкий."},
-    {"t": "{TOAST}"},
-    {"t": "Выложи на тарелку фасоль, грибы, яйца и хлеб ({Q bread}), поперчи."}
+    {
+     "tool": "Небольшая кастрюля",
+     "t": "Прогрей фасоль ({Q beans}) с томатами ({Q tomatoescan}) и паприкой, посоли. {STEW 6}",
+     "fire": "low",
+     "ok": "Соус загустел и обволакивает фасоль.",
+     "par": "Пока прогревается фасоль, обжарь грибы."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Обжарь грибы ({Q mushrooms}) на половине масла ({Q oil 0.5}). {FRY 5}",
+     "fire": "high",
+     "ok": "Грибы зарумянились.",
+     "warn": "Соли грибы только в конце — иначе они пустят сок и не зарумянятся."
+    },
+    {
+     "t": "Сдвинь грибы на край сковороды и на оставшемся масле ({Q oil 0.5}) пожарь яйца ({Q egg}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Белок схватился, желток жидкий."
+    },
+    {
+     "tool": "Тостер или сковорода",
+     "t": "{TOAST}"
+    },
+    {
+     "t": "Выложи на тарелку фасоль, грибы, яйца и хлеб ({Q bread}) и поперчи."
+    }
    ],
-   "swap": "Грибы — помидорами, обжаренными срезом вниз. Фасоль в томате из банки — тоже подойдёт."
+   "swap": "Грибы — помидорами, обжаренными срезом вниз. Подойдёт и готовая фасоль в томатном соусе из банки."
   },
   "en": {
    "prep": [
-    ["mushrooms", "slice"],
-    ["egg", "crack each into its own cup"]
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "egg",
+     "crack each egg into its own cup"
+    ]
    ],
    "steps": [
-    {"t": "Warm the beans ({Q beans}) with the tomatoes ({Q tomatoescan}) and paprika in a small pan and salt. {STEW 6}", "fire": "low", "ok": "The sauce has thickened and coats the beans.", "par": "While the beans warm, fry the mushrooms."},
-    {"t": "Fry the mushrooms ({Q mushrooms}) in half the oil ({Q oil 0.5}), salting at the end. {FRY 5}", "fire": "high", "ok": "The mushrooms are browned."},
-    {"t": "Push the mushrooms aside or remove them and fry the eggs ({Q egg}) in the rest of the oil ({Q oil 0.5}). {FRY 4}", "fire": "mid", "ok": "The whites are set and the yolks runny."},
-    {"t": "{TOAST}"},
-    {"t": "Arrange the beans, mushrooms, eggs and bread ({Q bread}) on a plate and add pepper."}
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the beans ({Q beans}) with the tomatoes ({Q tomatoescan}) and paprika and season with salt. {STEW 6}",
+     "fire": "low",
+     "ok": "The sauce has thickened and coats the beans.",
+     "par": "While the beans heat, cook the mushrooms."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Cook the mushrooms ({Q mushrooms}) in half the oil ({Q oil 0.5}). {FRY 5}",
+     "fire": "high",
+     "ok": "The mushrooms are browned.",
+     "warn": "Salt the mushrooms only at the end, or they release liquid and won't brown."
+    },
+    {
+     "t": "Push the mushrooms to the side of the pan and fry the eggs ({Q egg}) in the remaining oil ({Q oil 0.5}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The whites are set and the yolks runny."
+    },
+    {
+     "tool": "Toaster or skillet",
+     "t": "{TOAST}"
+    },
+    {
+     "t": "Plate the beans, mushrooms, eggs and bread ({Q bread}) and season with pepper."
+    }
    ],
-   "swap": "Mushrooms — tomatoes fried cut side down. Canned baked beans work too."
+   "swap": "Mushrooms — tomatoes seared cut side down. Canned baked beans in tomato sauce work too."
   },
   "de": {
    "prep": [
-    ["mushrooms", "in Scheiben schneiden"],
-    ["egg", "jedes in eine eigene Tasse schlagen"]
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "egg",
+     "jedes Ei einzeln in eine Tasse schlagen"
+    ]
    ],
    "steps": [
-    {"t": "Bohnen ({Q beans}) mit Tomaten ({Q tomatoescan}) und Paprikapulver in einem kleinen Topf erwärmen und salzen. {STEW 6}", "fire": "low", "ok": "Die Soße ist eingedickt und überzieht die Bohnen.", "par": "Während die Bohnen warm werden, die Pilze braten."},
-    {"t": "Die Pilze ({Q mushrooms}) in der Hälfte des Öls ({Q oil 0.5}) braten, erst zum Schluss salzen. {FRY 5}", "fire": "high", "ok": "Die Pilze sind gebräunt."},
-    {"t": "Die Pilze zur Seite schieben oder herausnehmen und im restlichen Öl ({Q oil 0.5}) die Eier ({Q egg}) braten. {FRY 4}", "fire": "mid", "ok": "Das Eiweiß ist gestockt, das Eigelb flüssig."},
-    {"t": "{TOAST}"},
-    {"t": "Bohnen, Pilze, Eier und Brot ({Q bread}) auf einem Teller anrichten und pfeffern."}
+    {
+     "tool": "Kleiner Topf",
+     "t": "Die Bohnen ({Q beans}) mit Tomaten ({Q tomatoescan}) und Paprikapulver erwärmen und salzen. {STEW 6}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt und umhüllt die Bohnen.",
+     "par": "Während die Bohnen warm werden, die Pilze braten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Pilze ({Q mushrooms}) in der Hälfte des Öls ({Q oil 0.5}) braten. {FRY 5}",
+     "fire": "high",
+     "ok": "Die Pilze sind gebräunt.",
+     "warn": "Die Pilze erst zum Schluss salzen, sonst geben sie Saft ab und bräunen nicht."
+    },
+    {
+     "t": "Die Pilze an den Pfannenrand schieben und die Eier ({Q egg}) im restlichen Öl ({Q oil 0.5}) braten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist gestockt, das Eigelb flüssig."
+    },
+    {
+     "tool": "Toaster oder Pfanne",
+     "t": "{TOAST}"
+    },
+    {
+     "t": "Bohnen, Pilze, Eier und Brot ({Q bread}) auf einem Teller anrichten und pfeffern."
+    }
    ],
-   "swap": "Pilze — Tomaten, mit der Schnittfläche nach unten gebraten. Baked Beans aus der Dose gehen auch."
+   "swap": "Pilze — Tomaten, mit der Schnittfläche nach unten angebraten. Baked Beans aus der Dose passen auch."
   }
  }
 }
