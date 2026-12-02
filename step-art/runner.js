@@ -75,9 +75,9 @@
   }
 
   (async function loop() {
-    const jobs = JSON.parse(localStorage.wmJobs || '[]');
     let inChat = 99;
     while (!localStorage.wmStop) {
+      const jobs = JSON.parse(localStorage.wmJobs || '[]');   // каждый раз заново: задания можно обновить на ходу
       const done = new Set(JSON.parse(localStorage.wmDone || '[]'));
       const job = jobs.find(j => !done.has(j.id));
       if (!job) { log('all done'); break; }

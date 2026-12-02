@@ -43,6 +43,7 @@ for rid, v in details.items():
         "plain light background in the same tint as the attached picture in every panel, same palette, same line weight. "
         "No text, no numbers, no letters anywhere. Simple cartoon hands are allowed where needed. Show the cookware named in brackets. "
         "Each panel centered with breathing room around the subject. "
+        "If a stove, counter or table is shown, let it run off the bottom edge of the panel — never end it with a flat line above an empty strip of background. "
         "Panels, left to right, top row then bottom row: " + ' '.join(lines)
     )
     jobs.append({'id': rid, 'n': n, 'cols': cols, 'rows': rows, 'prompt': prompt})

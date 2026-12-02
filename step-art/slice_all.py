@@ -38,6 +38,20 @@ def cuts(im, axis, parts):
         res.append(best or c)
     res.append(n); return res
 
+def cut_floor_band(t):
+    """ChatGPT часто обрывает плиту/стол ровной линией, а ниже оставляет полосу фона — срезаем эту полосу,
+    чтобы предмет уходил за нижний край. Срезаем, только если над полосой действительно тёмный прямой край."""
+    W, H = t.size; px = t.load()
+    bg = px[3, 3]
+    def is_bg(p): return sum(abs(a - b) for a, b in zip(p, bg)) < 40
+    def bg_row(y): return sum(is_bg(px[x, y]) for x in range(0, W, 3)) / len(range(0, W, 3)) > 0.97
+    band = 0
+    while band < H // 6 and bg_row(H - 1 - band): band += 1
+    if band < 4: return t
+    y = H - 1 - band - 2
+    dark = sum(sum(px[x, y][:3]) < 330 for x in range(0, W, 3)) / len(range(0, W, 3))
+    return t.crop((0, 0, W, H - band)) if dark > 0.35 else t
+
 def trim_strips(t):
     """Срезает с краёв полосы, почти целиком белые (просветы сетки), — иначе снизу оставался пустой отступ."""
     W, H = t.size; px = t.load()
@@ -52,6 +66,7 @@ def trim_strips(t):
     right = W - 1
     while right > W * 3 // 4 and col(right): right -= 1
     t = t.crop((left, top, right + 1, bot + 1))
+    t = cut_floor_band(t)
     s = min(t.size)          # к квадрату по центру
     return t.crop(((t.width - s) // 2, (t.height - s) // 2, (t.width - s) // 2 + s, (t.height - s) // 2 + s))
 
