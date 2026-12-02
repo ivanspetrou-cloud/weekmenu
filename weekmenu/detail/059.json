@@ -2,55 +2,172 @@
  "wb-parmesan-fish": {
   "ru": {
    "prep": [
-    ["buckwheat", "перебери и промой"],
-    ["parmesan", "натри мелко"],
-    ["butter", "растопи"],
-    ["tomato", "нарежь дольками"],
-    ["whitefish", "обсуши и посоли"],
-    ["", "Разогрей духовку и застели противень пергаментом."]
+    [
+     "buckwheat",
+     "перебери и промой"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "butter",
+     "растопи"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "whitefish",
+     "обсуши и посоли"
+    ],
+    [
+     "",
+     "Включи духовку и застели противень пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Залей гречку ({Q buckwheat}) водой 1:2, посоли. {BOIL 15}", "fire": "min", "sub": ["Под крышкой, затем дай постоять 5 минут."], "ok": "Вода впиталась, гречка рассыпчатая."},
-    {"t": "Смешай сухари ({Q breadcrumbs}), пармезан ({Q parmesan}), масло ({Q butter}) и щепотку хлопьев чили.", "ok": "Крошка влажная, как мокрый песок."},
-    {"t": "Выложи рыбу ({Q whitefish}) на противень и плотно покрой крошкой."},
-    {"t": "{BAKE 200 15}", "ok": "Корочка золотистая, рыба белая и расслаивается."},
-    {"t": "Подавай с гречкой и помидором ({Q tomato})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей гречку ({Q buckwheat}) подсоленной водой — вдвое больше по объёму, — доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Сними с огня и дай постоять 5 мин."
+     ],
+     "ok": "Гречка впитала всю воду и рассыпчатая.",
+     "par": "Пока варится гречка, запеки рыбу."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай сухари ({Q breadcrumbs}), пармезан ({Q parmesan}), растопленное масло ({Q butter}) и щепотку хлопьев чили.",
+     "ok": "Крошка влажная, как мокрый песок."
+    },
+    {
+     "tool": "Противень",
+     "t": "Выложи рыбу ({Q whitefish}) на противень и плотно покрой крошкой."
+    },
+    {
+     "t": "Запекай. {BAKE 200 15}",
+     "ok": "Корочка золотистая, рыба белая и расслаивается."
+    },
+    {
+     "t": "Подавай с гречкой и помидором ({Q tomato})."
+    }
    ],
-   "swap": "Гречка — рисом или картофелем."
+   "swap": "Гречку — рисом или картофелем."
   },
   "en": {
    "prep": [
-    ["buckwheat", "pick over and rinse"],
-    ["parmesan", "grate finely"],
-    ["butter", "melt"],
-    ["tomato", "cut into wedges"],
-    ["whitefish", "pat dry and salt"],
-    ["", "Preheat the oven and line a tray with baking paper."]
+    [
+     "buckwheat",
+     "pick over and rinse"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "butter",
+     "melt"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "whitefish",
+     "pat dry and salt"
+    ],
+    [
+     "",
+     "Preheat the oven and line a sheet pan with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Cover the buckwheat ({Q buckwheat}) with water at 1:2 and salt. {BOIL 15}", "fire": "min", "sub": ["Covered, then rest for 5 minutes."], "ok": "The water is absorbed and the grains separate."},
-    {"t": "Mix the breadcrumbs ({Q breadcrumbs}), parmesan ({Q parmesan}), butter ({Q butter}) and a pinch of chilli flakes.", "ok": "The crumb is damp, like wet sand."},
-    {"t": "Put the fish ({Q whitefish}) on the tray and press the crumb on firmly."},
-    {"t": "{BAKE 200 15}", "ok": "The crust is golden and the fish white and flaky."},
-    {"t": "Serve with the buckwheat and tomato ({Q tomato})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the buckwheat ({Q buckwheat}) with twice its volume of salted water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Take off the heat and let stand for 5 min."
+     ],
+     "ok": "The buckwheat has absorbed the water and is fluffy.",
+     "par": "While the buckwheat cooks, bake the fish."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the breadcrumbs ({Q breadcrumbs}), parmesan ({Q parmesan}), melted butter ({Q butter}) and a pinch of chili flakes.",
+     "ok": "The crumbs feel like damp sand."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "Lay the fish ({Q whitefish}) on the sheet pan and press the crumbs firmly on top."
+    },
+    {
+     "t": "Bake. {BAKE 200 15}",
+     "ok": "The crust is golden and the fish white and flaky."
+    },
+    {
+     "t": "Serve with the buckwheat and tomato ({Q tomato})."
+    }
    ],
    "swap": "Buckwheat — rice or potatoes."
   },
   "de": {
    "prep": [
-    ["buckwheat", "verlesen und waschen"],
-    ["parmesan", "fein reiben"],
-    ["butter", "zerlassen"],
-    ["tomato", "in Spalten schneiden"],
-    ["whitefish", "trocken tupfen und salzen"],
-    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+    [
+     "buckwheat",
+     "verlesen und waschen"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "butter",
+     "schmelzen"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "whitefish",
+     "trocken tupfen und salzen"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und ein Backblech mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Buchweizen ({Q buckwheat}) mit Wasser im Verhältnis 1:2 bedecken und salzen. {BOIL 15}", "fire": "min", "sub": ["Mit Deckel, dann 5 Minuten ruhen lassen."], "ok": "Das Wasser ist aufgesogen, die Körner sind locker."},
-    {"t": "Semmelbrösel ({Q breadcrumbs}), Parmesan ({Q parmesan}), Butter ({Q butter}) und eine Prise Chiliflocken mischen.", "ok": "Die Brösel sind feucht wie nasser Sand."},
-    {"t": "Fisch ({Q whitefish}) aufs Blech legen und die Brösel fest andrücken."},
-    {"t": "{BAKE 200 15}", "ok": "Die Kruste ist goldbraun, der Fisch weiß und zart."},
-    {"t": "Mit Buchweizen und Tomate ({Q tomato}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Buchweizen ({Q buckwheat}) mit der doppelten Menge Salzwasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Vom Herd nehmen und 5 Min. ziehen lassen."
+     ],
+     "ok": "Der Buchweizen hat das Wasser aufgesogen und ist körnig.",
+     "par": "Während der Buchweizen gart, den Fisch backen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Semmelbrösel ({Q breadcrumbs}), Parmesan ({Q parmesan}), geschmolzene Butter ({Q butter}) und eine Prise Chiliflocken mischen.",
+     "ok": "Die Brösel fühlen sich an wie feuchter Sand."
+    },
+    {
+     "tool": "Backblech",
+     "t": "Den Fisch ({Q whitefish}) aufs Blech legen und die Brösel fest daraufdrücken."
+    },
+    {
+     "t": "Backen. {BAKE 200 15}",
+     "ok": "Die Kruste ist goldbraun, der Fisch weiß und blättrig."
+    },
+    {
+     "t": "Mit Buchweizen und Tomate ({Q tomato}) servieren."
+    }
    ],
    "swap": "Buchweizen — Reis oder Kartoffeln."
   }
@@ -58,264 +175,813 @@
  "wb-pepes-ikan": {
   "ru": {
    "prep": [
-    ["tomato", "нарежь кружками"],
-    ["greenonion", "нарежь кусочками"],
-    ["basil", "оборви листья"],
-    ["rice", "промой до прозрачной воды"],
-    ["", "Отрежь фольгу или пергамент: по листу 30×30 см на порцию."]
+    [
+     "tomato",
+     "нарежь кружками"
+    ],
+    [
+     "greenonion",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "basil",
+     "оборви листья"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "",
+     "Отрежь фольгу или пергамент — по листу 30×30 см на порцию."
+    ]
    ],
    "steps": [
-    {"t": "Пробей чеснок ({Q garlic}), имбирь ({Q ginger}), чили ({Q chili}), куркуму, сахар ({Q sugar}), соль и масло ({Q oil}). {BLEND}", "ok": "Получилась ярко-жёлтая паста.", "why": "Это индонезийская бумбу — пряная основа для рыбы."},
-    {"t": "Обмажь рыбу ({Q whitefish}) пастой со всех сторон и положи на фольгу, сверху помидор ({Q tomato}), зелёный лук ({Q greenonion}) и базилик ({Q basil})."},
-    {"t": "Плотно заверни конверт, защипнув края.", "why": "Пар остаётся внутри, и рыба готовится в собственном соку с пряностями."},
-    {"t": "{STEAM 20}", "ok": "Рыба белая и легко расслаивается."},
-    {"t": "Тем временем свари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Подавай рыбу в раскрытом конверте с рисом и долькой лайма ({Q lime})."}
+    {
+     "tool": "Блендер",
+     "t": "Пробей чеснок ({Q garlic}), имбирь ({Q ginger}), чили ({Q chili}), куркуму, сахар ({Q sugar}), соль и масло ({Q oil}). {BLEND}",
+     "ok": "Получилась ярко-жёлтая паста.",
+     "why": "Это индонезийская бумбу — пряная основа для рыбы."
+    },
+    {
+     "tool": "Фольга",
+     "t": "Обмажь рыбу ({Q whitefish}) пастой со всех сторон и положи на фольгу. Сверху выложи помидор ({Q tomato}), зелёный лук ({Q greenonion}) и базилик ({Q basil})."
+    },
+    {
+     "t": "Плотно заверни конверт, защипнув края.",
+     "why": "Пар остаётся внутри, и рыба готовится в собственном соку с пряностями."
+    },
+    {
+     "tool": "Пароварка",
+     "t": "Готовь конверты на пару. {STEAM 20}",
+     "ok": "Рыба белая и легко расслаивается.",
+     "warn": "Нет пароварки — запекай конверты в духовке при 200 °C 20 мин.",
+     "par": "Пока готовится рыба, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Подавай рыбу в раскрытом конверте с рисом и долькой лайма ({Q lime})."
+    }
    ],
-   "swap": "Пароварка — духовка 200 °C, 20 минут. Традиционно заворачивают в банановый лист."
+   "swap": "Традиционно рыбу заворачивают в банановый лист."
   },
   "en": {
    "prep": [
-    ["tomato", "slice"],
-    ["greenonion", "cut into pieces"],
-    ["basil", "pick the leaves"],
-    ["rice", "rinse until the water runs clear"],
-    ["", "Cut foil or baking paper: one 30×30 cm sheet per serving."]
+    [
+     "tomato",
+     "slice into rounds"
+    ],
+    [
+     "greenonion",
+     "cut into 3 cm lengths"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "",
+     "Cut foil or parchment — one 30×30 cm sheet per portion."
+    ]
    ],
    "steps": [
-    {"t": "Blend the garlic ({Q garlic}), ginger ({Q ginger}), chilli ({Q chili}), turmeric, sugar ({Q sugar}), salt and oil ({Q oil}). {BLEND}", "ok": "A bright yellow paste.", "why": "This is Indonesian bumbu — the spice base for the fish."},
-    {"t": "Coat the fish ({Q whitefish}) all over with the paste, lay on the foil and top with the tomato ({Q tomato}), green onion ({Q greenonion}) and basil ({Q basil})."},
-    {"t": "Fold into a tight parcel, crimping the edges.", "why": "The steam stays inside and the fish cooks in its own spiced juices."},
-    {"t": "{STEAM 20}", "ok": "The fish is white and flakes easily."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Serve the fish in the opened parcel with the rice and a lime wedge ({Q lime})."}
+    {
+     "tool": "Blender",
+     "t": "Blend the garlic ({Q garlic}), ginger ({Q ginger}), chili ({Q chili}), turmeric, sugar ({Q sugar}), salt and oil ({Q oil}). {BLEND}",
+     "ok": "You have a bright yellow paste.",
+     "why": "This is Indonesian bumbu, the spice base for the fish."
+    },
+    {
+     "tool": "Foil",
+     "t": "Coat the fish ({Q whitefish}) all over with the paste and lay it on the foil. Top with the tomato ({Q tomato}), green onion ({Q greenonion}) and basil ({Q basil})."
+    },
+    {
+     "t": "Fold into a tight parcel, crimping the edges.",
+     "why": "The steam stays inside, so the fish cooks in its own juices with the spices."
+    },
+    {
+     "tool": "Steamer",
+     "t": "Steam the parcels. {STEAM 20}",
+     "ok": "The fish is white and flakes easily.",
+     "warn": "No steamer? Bake the parcels at 200 °C for 20 min.",
+     "par": "While the fish cooks, make the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Serve the fish in the opened parcel with the rice and a lime wedge ({Q lime})."
+    }
    ],
-   "swap": "No steamer — oven at 200 °C for 20 minutes. Traditionally it’s wrapped in banana leaf."
+   "swap": "Traditionally it's wrapped in banana leaf."
   },
   "de": {
    "prep": [
-    ["tomato", "in Scheiben schneiden"],
-    ["greenonion", "in Stücke schneiden"],
-    ["basil", "Blätter abzupfen"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["", "Alufolie oder Backpapier zuschneiden: ein Blatt 30×30 cm pro Portion."]
+    [
+     "tomato",
+     "in Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in 3 cm lange Stücke schneiden"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "",
+     "Alufolie oder Backpapier zuschneiden — pro Portion ein Blatt von 30×30 cm."
+    ]
    ],
    "steps": [
-    {"t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), Chili ({Q chili}), Kurkuma, Zucker ({Q sugar}), Salz und Öl ({Q oil}) pürieren. {BLEND}", "ok": "Eine leuchtend gelbe Paste.", "why": "Das ist indonesisches Bumbu — die Gewürzbasis für den Fisch."},
-    {"t": "Den Fisch ({Q whitefish}) rundum mit der Paste bestreichen, auf die Folie legen und mit Tomate ({Q tomato}), Frühlingszwiebel ({Q greenonion}) und Basilikum ({Q basil}) belegen."},
-    {"t": "Zu einem dichten Päckchen falten und die Ränder zusammendrücken.", "why": "Der Dampf bleibt drin, und der Fisch gart im eigenen würzigen Saft."},
-    {"t": "{STEAM 20}", "ok": "Der Fisch ist weiß und zerfällt leicht."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Fisch im geöffneten Päckchen mit Reis und einer Limettenspalte ({Q lime}) servieren."}
+    {
+     "tool": "Mixer",
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), Chili ({Q chili}), Kurkuma, Zucker ({Q sugar}), Salz und Öl ({Q oil}) pürieren. {BLEND}",
+     "ok": "Es entsteht eine leuchtend gelbe Paste.",
+     "why": "Das ist indonesisches Bumbu, die Gewürzbasis für den Fisch."
+    },
+    {
+     "tool": "Alufolie",
+     "t": "Den Fisch ({Q whitefish}) rundum mit der Paste bestreichen und auf die Folie legen. Tomate ({Q tomato}), Frühlingszwiebel ({Q greenonion}) und Basilikum ({Q basil}) darauflegen."
+    },
+    {
+     "t": "Zu einem dichten Päckchen falten und die Ränder fest zusammendrücken.",
+     "why": "Der Dampf bleibt im Päckchen, der Fisch gart im eigenen Saft mit den Gewürzen."
+    },
+    {
+     "tool": "Dampfgarer",
+     "t": "Die Päckchen dämpfen. {STEAM 20}",
+     "ok": "Der Fisch ist weiß und blättert leicht auseinander.",
+     "warn": "Ohne Dampfgarer die Päckchen bei 200 °C 20 Min. im Ofen garen.",
+     "par": "Während der Fisch gart, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Den Fisch im geöffneten Päckchen mit Reis und einer Limettenspalte ({Q lime}) servieren."
+    }
    ],
-   "swap": "Ohne Dämpfer — Ofen 200 °C, 20 Minuten. Traditionell wird er in Bananenblatt gewickelt."
+   "swap": "Traditionell wird er in Bananenblatt gewickelt."
   }
  },
  "wb-sindhi-fish": {
   "ru": {
    "prep": [
-    ["onion", "нарежь тонкими полукольцами"],
-    ["cilantro", "мелко порежь"],
-    ["chili", "мелко порежь"],
-    ["rice", "промой до прозрачной воды"],
-    ["whitefish", "обсуши и посоли"],
-    ["", "Разогрей духовку."]
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "whitefish",
+     "обсуши и посоли"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 8}", "fire": "mid", "ok": "Лук золотисто-коричневый."},
-    {"t": "Смешай йогурт ({Q yogurt}), кинзу ({Q cilantro}), чили ({Q chili}), кориандр, зиру, соль и лимонный сок ({Q lemon})."},
-    {"t": "Выложи лук в форму, на него рыбу ({Q whitefish}), полей йогуртовой смесью. {BAKE 200 18}", "ok": "Йогурт схватился и местами подрумянился, рыба расслаивается.", "why": "Лук снизу не даёт рыбе прилипнуть и пропитывает её сладостью."},
-    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Подавай рыбу с луком и соусом на рисе."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), помешивая. {FRY 8}",
+     "fire": "mid",
+     "ok": "Лук золотисто-коричневый."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай йогурт ({Q yogurt}), кинзу ({Q cilantro}), чили ({Q chili}), кориандр, зиру, соль и лимонный сок ({Q lemon})."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи лук в форму, на него — рыбу ({Q whitefish}), полей йогуртовой смесью и запекай. {BAKE 200 18}",
+     "ok": "Йогурт схватился и местами зарумянился, рыба расслаивается.",
+     "why": "Лук снизу не даёт рыбе прилипнуть и пропитывает её сладостью.",
+     "par": "Пока запекается рыба, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Подавай рыбу с луком и соусом на рисе."
+    }
    ],
-   "swap": "Йогурт — греческим для густоты. Рис — лепёшками."
+   "swap": "Йогурт — греческим, чтобы соус был гуще. Рис — лепёшками."
   },
   "en": {
    "prep": [
-    ["onion", "slice thinly"],
-    ["cilantro", "chop finely"],
-    ["chili", "chop finely"],
-    ["rice", "rinse until the water runs clear"],
-    ["whitefish", "pat dry and salt"],
-    ["", "Preheat the oven."]
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "whitefish",
+     "pat dry and salt"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 8}", "fire": "mid", "ok": "The onion is golden brown."},
-    {"t": "Mix the yogurt ({Q yogurt}), cilantro ({Q cilantro}), chilli ({Q chili}), coriander, cumin, salt and lemon juice ({Q lemon})."},
-    {"t": "Spread the onion in a dish, lay the fish ({Q whitefish}) on top and pour over the yogurt mixture. {BAKE 200 18}", "ok": "The yogurt has set and browned in spots and the fish flakes.", "why": "The onion underneath stops the fish sticking and soaks it with sweetness."},
-    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Serve the fish with the onion and sauce on the rice."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), stirring. {FRY 8}",
+     "fire": "mid",
+     "ok": "The onion is golden brown."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the yogurt ({Q yogurt}), cilantro ({Q cilantro}), chili ({Q chili}), coriander, cumin, salt and lemon juice ({Q lemon})."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Spread the onion in the dish, lay the fish ({Q whitefish}) on top, pour over the yogurt mixture and bake. {BAKE 200 18}",
+     "ok": "The yogurt has set and browned in spots and the fish flakes.",
+     "why": "The onion underneath keeps the fish from sticking and seasons it with sweetness.",
+     "par": "While the fish bakes, cook the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Serve the fish with the onions and sauce over the rice."
+    }
    ],
-   "swap": "Yogurt — Greek for thickness. Rice — flatbreads."
+   "swap": "Yogurt — Greek yogurt for a thicker sauce. Rice — flatbread."
   },
   "de": {
    "prep": [
-    ["onion", "in dünne Halbringe schneiden"],
-    ["cilantro", "fein hacken"],
-    ["chili", "fein hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["whitefish", "trocken tupfen und salzen"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "whitefish",
+     "trocken tupfen und salzen"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun."},
-    {"t": "Joghurt ({Q yogurt}), Koriander ({Q cilantro}), Chili ({Q chili}), gemahlenen Koriander, Kreuzkümmel, Salz und Zitronensaft ({Q lemon}) verrühren."},
-    {"t": "Zwiebel in eine Form geben, den Fisch ({Q whitefish}) darauflegen und mit der Joghurtmischung übergießen. {BAKE 200 18}", "ok": "Der Joghurt ist gestockt und stellenweise gebräunt, der Fisch zerfällt.", "why": "Die Zwiebel darunter verhindert Ankleben und gibt dem Fisch Süße."},
-    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Fisch mit Zwiebel und Soße auf dem Reis servieren."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren anbraten. {FRY 8}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldbraun."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Joghurt ({Q yogurt}), Koriander ({Q cilantro}), Chili ({Q chili}), gemahlenen Koriander, Kreuzkümmel, Salz und Zitronensaft ({Q lemon}) verrühren."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Zwiebel in die Form geben, den Fisch ({Q whitefish}) darauflegen, mit der Joghurtmischung übergießen und backen. {BAKE 200 18}",
+     "ok": "Der Joghurt ist gestockt und stellenweise gebräunt, der Fisch blättert auseinander.",
+     "why": "Die Zwiebel darunter verhindert das Ansetzen und gibt dem Fisch Süße.",
+     "par": "Während der Fisch backt, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Den Fisch mit Zwiebeln und Soße auf dem Reis servieren."
+    }
    ],
-   "swap": "Joghurt — griechischer für mehr Dicke. Reis — Fladenbrot."
+   "swap": "Joghurt — griechischer Joghurt für eine dickere Soße. Reis — Fladenbrot."
   }
  },
  "wb-steamed-salmon": {
   "ru": {
    "prep": [
-    ["ginger", "нарежь тонкими ломтиками"],
-    ["greenonion", "нарежь тонкой соломкой"],
-    ["broccoli", "разбери на соцветия"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "ginger",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "greenonion",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "broccoli",
+     "разбери на соцветия"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Посоли лосось ({Q salmon}) и положи сверху ломтики имбиря ({Q ginger})."},
-    {"t": "{STEAM 10}", "sub": ["Положи лосось и брокколи ({Q broccoli}) в пароварку одновременно."], "ok": "Лосось матовый, легко расслаивается, брокколи ярко-зелёная.", "why": "На пару рыба остаётся очень нежной, без лишнего жира."},
-    {"t": "Полей рыбу соевым соусом ({Q soy})."},
-    {"t": "Посыпь зелёным луком ({Q greenonion}) и кунжутом ({Q sesame}), подавай с рисом."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, приготовь лосось."
+    },
+    {
+     "t": "Посоли лосось ({Q salmon}) и разложи сверху ломтики имбиря ({Q ginger})."
+    },
+    {
+     "tool": "Пароварка",
+     "t": "Положи лосось и брокколи ({Q broccoli}) в пароварку одновременно. {STEAM 10}",
+     "ok": "Лосось непрозрачный и легко расслаивается, брокколи ярко-зелёная.",
+     "why": "На пару рыба остаётся очень нежной и не впитывает лишний жир."
+    },
+    {
+     "t": "Полей рыбу соевым соусом ({Q soy})."
+    },
+    {
+     "t": "Посыпь зелёным луком ({Q greenonion}) и кунжутом ({Q sesame}) и подавай с рисом."
+    }
    ],
-   "swap": "По-кантонски сверху поливают ложкой горячего масла — лук зашипит и раскроет аромат."
+   "swap": "В Кантоне рыбу сверху поливают ложкой горячего масла — лук зашипит и раскроет аромат."
   },
   "en": {
    "prep": [
-    ["ginger", "slice thinly"],
-    ["greenonion", "cut into fine strips"],
-    ["broccoli", "break into florets"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "ginger",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "cut into thin strips"
+    ],
+    [
+     "broccoli",
+     "break into florets"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Salt the salmon ({Q salmon}) and lay the ginger slices ({Q ginger}) on top."},
-    {"t": "{STEAM 10}", "sub": ["Put the salmon and broccoli ({Q broccoli}) in the steamer together."], "ok": "The salmon is opaque and flakes easily and the broccoli is bright green.", "why": "Steaming keeps the fish very tender with no extra fat."},
-    {"t": "Drizzle the fish with the soy sauce ({Q soy})."},
-    {"t": "Scatter with the green onion ({Q greenonion}) and sesame ({Q sesame}) and serve with the rice."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, steam the salmon."
+    },
+    {
+     "t": "Salt the salmon ({Q salmon}) and lay the ginger slices ({Q ginger}) on top."
+    },
+    {
+     "tool": "Steamer",
+     "t": "Put the salmon and broccoli ({Q broccoli}) in the steamer at the same time. {STEAM 10}",
+     "ok": "The salmon is opaque and flakes easily and the broccoli is bright green.",
+     "why": "Steaming keeps the fish very tender and adds no extra fat."
+    },
+    {
+     "t": "Pour the soy sauce ({Q soy}) over the fish."
+    },
+    {
+     "t": "Sprinkle with green onion ({Q greenonion}) and sesame seeds ({Q sesame}) and serve with the rice."
+    }
    ],
-   "swap": "Cantonese style: pour a spoon of hot oil over the top — the onion sizzles and releases its aroma."
+   "swap": "Cantonese-style, a spoonful of sizzling-hot oil goes over the top — the green onion hisses and blooms."
   },
   "de": {
    "prep": [
-    ["ginger", "in dünne Scheiben schneiden"],
-    ["greenonion", "in feine Streifen schneiden"],
-    ["broccoli", "in Röschen teilen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "ginger",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "broccoli",
+     "in Röschen teilen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Lachs ({Q salmon}) salzen und die Ingwerscheiben ({Q ginger}) darauflegen."},
-    {"t": "{STEAM 10}", "sub": ["Lachs und Brokkoli ({Q broccoli}) gleichzeitig in den Dämpfer legen."], "ok": "Der Lachs ist matt und zerfällt leicht, der Brokkoli leuchtend grün.", "why": "Gedämpft bleibt der Fisch sehr zart, ohne zusätzliches Fett."},
-    {"t": "Den Fisch mit Sojasoße ({Q soy}) beträufeln."},
-    {"t": "Mit Frühlingszwiebel ({Q greenonion}) und Sesam ({Q sesame}) bestreuen und mit Reis servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, den Lachs dämpfen."
+    },
+    {
+     "t": "Den Lachs ({Q salmon}) salzen und mit den Ingwerscheiben ({Q ginger}) belegen."
+    },
+    {
+     "tool": "Dampfgarer",
+     "t": "Lachs und Brokkoli ({Q broccoli}) gleichzeitig in den Dampfgarer geben. {STEAM 10}",
+     "ok": "Der Lachs ist nicht mehr glasig und blättert leicht, der Brokkoli ist leuchtend grün.",
+     "why": "Gedämpft bleibt der Fisch sehr zart und nimmt kein zusätzliches Fett auf."
+    },
+    {
+     "t": "Die Sojasoße ({Q soy}) über den Fisch gießen."
+    },
+    {
+     "t": "Mit Frühlingszwiebel ({Q greenonion}) und Sesam ({Q sesame}) bestreuen und mit Reis servieren."
+    }
    ],
-   "swap": "Kantonesisch: einen Löffel heißes Öl darübergießen — die Zwiebel zischt und entfaltet ihr Aroma."
+   "swap": "Kantonesisch gießt man einen Löffel sehr heißes Öl darüber — die Frühlingszwiebel zischt und entfaltet ihr Aroma."
   }
  },
  "wb-salmon-spaghetti": {
   "ru": {
    "prep": [
-    ["onion", "нарежь очень мелко"],
-    ["smokedsalmon", "нарежь полосками"],
-    ["dill", "порежь"]
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "smokedsalmon",
+     "нарежь полосками"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться спагетти ({Q spaghetti}) в подсоленной воде. {BOIL 10}", "fire": "high", "sub": ["Перед тем как слить, зачерпни стакан воды от варки."]},
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 4}", "fire": "low", "ok": "Лук мягкий и прозрачный, не румяный."},
-    {"t": "Влей сливки ({Q cream}), прогрей и вмешай сметану ({Q sourcream}).", "fire": "low", "why": "Не кипяти после сметаны — она может свернуться."},
-    {"t": "Добавь спагетти и лосось ({Q smokedsalmon}), перемешай с 2–3 ложками воды от варки.", "ok": "Соус кремовый и обволакивает пасту; лосось только слегка побелел.", "why": "Лосось уже готов — горячая паста только прогреет его."},
-    {"t": "Посыпь укропом ({Q dill}), сбрызни лимоном ({Q lemon}), поперчи. Соль — по вкусу, лосось солёный."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари спагетти ({Q spaghetti}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Перед тем как слить, зачерпни стакан воды от варки."
+     ],
+     "ok": "Спагетти аль денте — упругие в середине.",
+     "par": "Пока варятся спагетти, готовь соус."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}). {FRY 4}",
+     "fire": "low",
+     "ok": "Лук мягкий и полупрозрачный, но не зарумянился."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), прогрей и вмешай сметану ({Q sourcream}).",
+     "fire": "low",
+     "warn": "После сметаны соус не кипяти — она может свернуться."
+    },
+    {
+     "tool": "Щипцы",
+     "t": "Добавь спагетти и лосось ({Q smokedsalmon}) и перемешай с 2–3 ст. л. воды от варки.",
+     "ok": "Соус кремовый и обволакивает пасту, лосось лишь слегка посветлел.",
+     "why": "Лосось уже готов — горячая паста его только прогреет."
+    },
+    {
+     "t": "Посыпь укропом ({Q dill}), сбрызни лимоном ({Q lemon}) и поперчи. Соли по вкусу: лосось уже солёный."
+    }
    ],
-   "swap": "Сливки — творожным сыром, разведённым водой от варки. Добавь горошек."
+   "swap": "Сливки — творожным сыром, разведённым водой от варки. Можно добавить горошек."
   },
   "en": {
    "prep": [
-    ["onion", "chop very finely"],
-    ["smokedsalmon", "cut into strips"],
-    ["dill", "chop"]
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "smokedsalmon",
+     "cut into strips"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the spaghetti ({Q spaghetti}) on to boil in salted water. {BOIL 10}", "fire": "high", "sub": ["Scoop out a cup of the cooking water before draining."]},
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 4}", "fire": "low", "ok": "The onion is soft and translucent, not browned."},
-    {"t": "Pour in the cream ({Q cream}), warm through and stir in the sour cream ({Q sourcream}).", "fire": "low", "why": "Don’t boil after adding the sour cream — it can curdle."},
-    {"t": "Add the spaghetti and salmon ({Q smokedsalmon}) and toss with 2–3 spoons of the cooking water.", "ok": "The sauce is creamy and coats the pasta; the salmon has just turned paler.", "why": "The salmon is already cured — the hot pasta just warms it."},
-    {"t": "Sprinkle with dill ({Q dill}), squeeze over lemon ({Q lemon}) and season with pepper. Salt to taste — the salmon is salty."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the spaghetti ({Q spaghetti}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Before draining, scoop out a cup of the cooking water."
+     ],
+     "ok": "The spaghetti is al dente — firm at the center.",
+     "par": "While the spaghetti cooks, make the sauce."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}). {FRY 4}",
+     "fire": "low",
+     "ok": "The onion is soft and translucent but not browned."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}), warm it and stir in the sour cream ({Q sourcream}).",
+     "fire": "low",
+     "warn": "Don't let it boil once the sour cream is in — it can curdle."
+    },
+    {
+     "tool": "Tongs",
+     "t": "Add the spaghetti and salmon ({Q smokedsalmon}) and toss with 2–3 tbsp of the pasta water.",
+     "ok": "The sauce is creamy and coats the pasta and the salmon has only just turned paler.",
+     "why": "The salmon is already cured — the hot pasta just warms it."
+    },
+    {
+     "t": "Sprinkle with dill ({Q dill}), squeeze over some lemon ({Q lemon}) and season with pepper. Salt to taste — the salmon is salty already."
+    }
    ],
    "swap": "Cream — cream cheese loosened with pasta water. Add peas."
   },
   "de": {
    "prep": [
-    ["onion", "sehr fein hacken"],
-    ["smokedsalmon", "in Streifen schneiden"],
-    ["dill", "hacken"]
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "smokedsalmon",
+     "in Streifen schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Spaghetti ({Q spaghetti}) in Salzwasser aufsetzen. {BOIL 10}", "fire": "high", "sub": ["Vor dem Abgießen eine Tasse Kochwasser abschöpfen."]},
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 4}", "fire": "low", "ok": "Die Zwiebel ist weich und glasig, nicht gebräunt."},
-    {"t": "Sahne ({Q cream}) angießen, erwärmen und Schmand ({Q sourcream}) einrühren.", "fire": "low", "why": "Nach dem Schmand nicht mehr kochen — er kann ausflocken."},
-    {"t": "Spaghetti und Lachs ({Q smokedsalmon}) dazugeben und mit 2–3 Löffeln Kochwasser durchschwenken.", "ok": "Die Soße ist cremig und überzieht die Pasta; der Lachs ist gerade etwas heller geworden.", "why": "Der Lachs ist schon gebeizt — die heiße Pasta wärmt ihn nur."},
-    {"t": "Mit Dill ({Q dill}) bestreuen, mit Zitrone ({Q lemon}) beträufeln und pfeffern. Salz nach Geschmack — der Lachs ist salzig."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Spaghetti ({Q spaghetti}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Vor dem Abgießen eine Tasse Kochwasser abschöpfen."
+     ],
+     "ok": "Die Spaghetti sind al dente — in der Mitte noch bissfest.",
+     "par": "Während die Spaghetti kochen, die Soße zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) andünsten. {FRY 4}",
+     "fire": "low",
+     "ok": "Die Zwiebel ist weich und glasig, aber nicht gebräunt."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) angießen, erwärmen und den Schmand ({Q sourcream}) einrühren.",
+     "fire": "low",
+     "warn": "Nach dem Schmand nicht mehr kochen lassen — er kann ausflocken."
+    },
+    {
+     "tool": "Zange",
+     "t": "Spaghetti und Lachs ({Q smokedsalmon}) zugeben und mit 2–3 EL Kochwasser durchschwenken.",
+     "ok": "Die Soße ist cremig und überzieht die Pasta, der Lachs ist nur leicht heller geworden.",
+     "why": "Der Lachs ist schon gebeizt — die heiße Pasta erwärmt ihn nur."
+    },
+    {
+     "t": "Mit Dill ({Q dill}) bestreuen, mit Zitrone ({Q lemon}) beträufeln und pfeffern. Nach Geschmack salzen — der Lachs ist schon salzig."
+    }
    ],
-   "swap": "Sahne — Frischkäse, mit Nudelwasser verdünnt. Erbsen dazu."
+   "swap": "Sahne — Frischkäse, mit Kochwasser verdünnt. Erbsen dazugeben."
   }
  },
  "wb-chuu-chee": {
   "ru": {
    "prep": [
-    ["whitefish", "нарежь кусками 5 см, обсуши и посоли"],
-    ["chili", "нарежь"],
-    ["greenbeans", "нарежь кусочками 3 см"],
-    ["cilantro", "порежь"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "whitefish",
+     "нарежь кусками 5 см, обсуши и посоли"
+    ],
+    [
+     "chili",
+     "нарежь кольцами"
+    ],
+    [
+     "greenbeans",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь рыбу ({Q whitefish}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "sub": ["Переложи на тарелку."], "ok": "Золотистая корочка с двух сторон."},
-    {"t": "В той же сковороде прогрей карри, паприку и чили ({Q chili}) 30 секунд, влей кокосовое молоко ({Q coconutmilk}), рыбный соус ({Q fishsauce}) и сахар ({Q sugar}).", "fire": "mid", "ok": "Соус красно-оранжевый и густой.", "why": "Паприка даёт цвет красной пасты карри, а чили — остроту."},
-    {"t": "Добавь фасоль ({Q greenbeans}). {STEW 5}", "fire": "low"},
-    {"t": "Верни рыбу и прогрей 2 минуты, поливая соусом."},
-    {"t": "Подавай с рисом, кинзой ({Q cilantro}) и лаймом ({Q lime})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь рыбу."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь рыбу ({Q whitefish}). {FRY 6}",
+     "fire": "midhigh",
+     "sub": [
+      "Переложи рыбу на тарелку."
+     ],
+     "ok": "Золотистая корочка с двух сторон."
+    },
+    {
+     "t": "В той же сковороде прогрей карри, паприку и чили ({Q chili}) 30 секунд, затем влей кокосовое молоко ({Q coconutmilk}), рыбный соус ({Q fishsauce}) и добавь сахар ({Q sugar}).",
+     "fire": "mid",
+     "ok": "Соус красно-оранжевый и густой.",
+     "why": "Паприка даёт цвет красной пасты карри, а чили — остроту."
+    },
+    {
+     "t": "Добавь фасоль ({Q greenbeans}). {STEW 5}",
+     "fire": "low",
+     "ok": "Фасоль ярко-зелёная и ещё упругая."
+    },
+    {
+     "t": "Верни рыбу и прогрей 2 мин, поливая соусом."
+    },
+    {
+     "t": "Подавай с рисом, кинзой ({Q cilantro}) и лаймом ({Q lime})."
+    }
    ],
-   "swap": "Рыба — креветками или лососем."
+   "swap": "Рыбу — креветками или лососем."
   },
   "en": {
    "prep": [
-    ["whitefish", "cut into 5 cm pieces, pat dry and salt"],
-    ["chili", "chop"],
-    ["greenbeans", "cut into 3 cm pieces"],
-    ["cilantro", "chop"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "whitefish",
+     "cut into 5 cm pieces, pat dry and salt"
+    ],
+    [
+     "chili",
+     "slice into rings"
+    ],
+    [
+     "greenbeans",
+     "cut into 3 cm pieces"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the fish ({Q whitefish}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "sub": ["Set aside on a plate."], "ok": "Golden crust on both sides."},
-    {"t": "In the same pan warm the curry powder, paprika and chilli ({Q chili}) for 30 seconds, then add the coconut milk ({Q coconutmilk}), fish sauce ({Q fishsauce}) and sugar ({Q sugar}).", "fire": "mid", "ok": "The sauce is red-orange and thick.", "why": "Paprika gives the colour of red curry paste and chilli the heat."},
-    {"t": "Add the beans ({Q greenbeans}). {STEW 5}", "fire": "low"},
-    {"t": "Return the fish and heat for 2 minutes, spooning over the sauce."},
-    {"t": "Serve with the rice, cilantro ({Q cilantro}) and lime ({Q lime})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the fish."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and pan-fry the fish ({Q whitefish}). {FRY 6}",
+     "fire": "midhigh",
+     "sub": [
+      "Transfer the fish to a plate."
+     ],
+     "ok": "Golden crust on both sides."
+    },
+    {
+     "t": "In the same skillet, warm the curry powder, paprika and chili ({Q chili}) for 30 seconds, then pour in the coconut milk ({Q coconutmilk}) and fish sauce ({Q fishsauce}) and add the sugar ({Q sugar}).",
+     "fire": "mid",
+     "ok": "The sauce is red-orange and thick.",
+     "why": "Paprika gives the color of red curry paste and chili brings the heat."
+    },
+    {
+     "t": "Add the green beans ({Q greenbeans}). {STEW 5}",
+     "fire": "low",
+     "ok": "The beans are bright green and still crisp-tender."
+    },
+    {
+     "t": "Return the fish and heat through for 2 min, spooning over the sauce."
+    },
+    {
+     "t": "Serve with the rice, cilantro ({Q cilantro}) and lime ({Q lime})."
+    }
    ],
    "swap": "Fish — shrimp or salmon."
   },
   "de": {
    "prep": [
-    ["whitefish", "in 5 cm große Stücke schneiden, trocken tupfen und salzen"],
-    ["chili", "hacken"],
-    ["greenbeans", "in 3 cm lange Stücke schneiden"],
-    ["cilantro", "hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "whitefish",
+     "in 5 cm große Stücke schneiden, trocken tupfen und salzen"
+    ],
+    [
+     "chili",
+     "in Ringe schneiden"
+    ],
+    [
+     "greenbeans",
+     "in 3 cm lange Stücke schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Den Fisch ({Q whitefish}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "sub": ["Auf einen Teller geben."], "ok": "Goldbraune Kruste auf beiden Seiten."},
-    {"t": "In derselben Pfanne Currypulver, Paprikapulver und Chili ({Q chili}) 30 Sekunden anrösten, dann Kokosmilch ({Q coconutmilk}), Fischsoße ({Q fishsauce}) und Zucker ({Q sugar}) dazugeben.", "fire": "mid", "ok": "Die Soße ist rotorange und dick.", "why": "Paprika gibt die Farbe roter Currypaste, Chili die Schärfe."},
-    {"t": "Bohnen ({Q greenbeans}) dazugeben. {STEW 5}", "fire": "low"},
-    {"t": "Fisch zurückgeben und 2 Minuten erhitzen, dabei mit Soße übergießen."},
-    {"t": "Mit Reis, Koriander ({Q cilantro}) und Limette ({Q lime}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, den Fisch zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Fisch ({Q whitefish}) braten. {FRY 6}",
+     "fire": "midhigh",
+     "sub": [
+      "Den Fisch auf einen Teller geben."
+     ],
+     "ok": "Beidseitig goldbraune Kruste."
+    },
+    {
+     "t": "In derselben Pfanne Currypulver, Paprika und Chili ({Q chili}) 30 Sekunden anrösten, dann Kokosmilch ({Q coconutmilk}) und Fischsoße ({Q fishsauce}) angießen und den Zucker ({Q sugar}) zugeben.",
+     "fire": "mid",
+     "ok": "Die Soße ist rotorange und dick.",
+     "why": "Paprika sorgt für die Farbe roter Currypaste, Chili für die Schärfe."
+    },
+    {
+     "t": "Die Bohnen ({Q greenbeans}) zugeben. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Bohnen sind leuchtend grün und noch bissfest."
+    },
+    {
+     "t": "Den Fisch zurückgeben und 2 Min. erwärmen, dabei mit Soße übergießen."
+    },
+    {
+     "t": "Mit Reis, Koriander ({Q cilantro}) und Limette ({Q lime}) servieren."
+    }
    ],
    "swap": "Fisch — Garnelen oder Lachs."
   }
