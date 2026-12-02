@@ -2,286 +2,763 @@
  "wb-tapenade": {
   "ru": {
    "prep": [
-    ["olives", "если с косточками — удали их"],
-    ["capers", "промой от рассола"],
-    ["cherry", "разрежь пополам"],
-    ["parsley", "порежь"]
+    [
+     "olives",
+     "если маслины с косточками — удали их"
+    ],
+    [
+     "capers",
+     "промой от рассола"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Сложи маслины ({Q olives}), каперсы ({Q capers}), чеснок ({Q garlic}), лимонный сок ({Q lemon}) и масло ({Q oil}) в чашу. {BLEND}", "sub": ["Включай импульсами по 1–2 секунды."], "ok": "Зернистая паста, видны кусочки маслин.", "why": "Если перебить до гладкости, тапенад станет мутным и потеряет текстуру."},
-    {"t": "Поперчи; соль не нужна — маслины и каперсы солёные."},
-    {"t": "Намажь на хлебцы ({Q crispbread}), подавай с черри ({Q cherry}) и петрушкой ({Q parsley}).", "par": "В банке под слоем масла хранится 5 дней — отлично к пасте."}
+    {
+     "tool": "Блендер",
+     "t": "Сложи в чашу маслины ({Q olives}), каперсы ({Q capers}), чеснок ({Q garlic}), лимонный сок ({Q lemon}) и масло ({Q oil}). {BLEND}",
+     "sub": [
+      "Включай блендер импульсами по 1–2 секунды."
+     ],
+     "ok": "Паста зернистая, видны кусочки маслин.",
+     "warn": "Если пробить до гладкости, тапенад станет мутным и потеряет текстуру."
+    },
+    {
+     "t": "Поперчи. Солить не нужно: маслины и каперсы солёные."
+    },
+    {
+     "tool": "Нож для намазки",
+     "t": "Намажь тапенад на хлебцы ({Q crispbread}) и подавай с черри ({Q cherry}) и петрушкой ({Q parsley}).",
+     "par": "В банке под слоем масла тапенад хранится 5 дней — он отлично подходит и к пасте."
+    }
    ],
    "swap": "Добавь анчоус или вяленые томаты. Хлебцы — багетом."
   },
   "en": {
    "prep": [
-    ["olives", "pit them if needed"],
-    ["capers", "rinse off the brine"],
-    ["cherry", "halve"],
-    ["parsley", "chop"]
+    [
+     "olives",
+     "pit them if needed"
+    ],
+    [
+     "capers",
+     "rinse off the brine"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the olives ({Q olives}), capers ({Q capers}), garlic ({Q garlic}), lemon juice ({Q lemon}) and oil ({Q oil}) in a blender. {BLEND}", "sub": ["Pulse in 1–2 second bursts."], "ok": "A coarse paste with visible bits of olive.", "why": "Blitzed smooth, tapenade turns muddy and loses its texture."},
-    {"t": "Season with pepper; no salt needed — olives and capers are salty."},
-    {"t": "Spread on the crispbread ({Q crispbread}) and serve with the cherry tomatoes ({Q cherry}) and parsley ({Q parsley}).", "par": "Under a layer of oil in a jar it keeps 5 days — great with pasta."}
+    {
+     "tool": "Blender",
+     "t": "Put the olives ({Q olives}), capers ({Q capers}), garlic ({Q garlic}), lemon juice ({Q lemon}) and oil ({Q oil}) in the blender. {BLEND}",
+     "sub": [
+      "Pulse in 1–2 second bursts."
+     ],
+     "ok": "The paste is coarse, with visible bits of olive.",
+     "warn": "Blended smooth, tapenade turns muddy and loses its texture."
+    },
+    {
+     "t": "Season with pepper. No salt needed: olives and capers are salty."
+    },
+    {
+     "tool": "Butter knife",
+     "t": "Spread on the crispbread ({Q crispbread}) and serve with the cherry tomatoes ({Q cherry}) and parsley ({Q parsley}).",
+     "par": "Keeps for 5 days in a jar under a layer of oil — great with pasta too."
+    }
    ],
    "swap": "Add an anchovy or sun-dried tomatoes. Crispbread — baguette."
   },
   "de": {
    "prep": [
-    ["olives", "bei Bedarf entsteinen"],
-    ["capers", "Lake abspülen"],
-    ["cherry", "halbieren"],
-    ["parsley", "hacken"]
+    [
+     "olives",
+     "falls nötig entsteinen"
+    ],
+    [
+     "capers",
+     "die Lake abspülen"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Oliven ({Q olives}), Kapern ({Q capers}), Knoblauch ({Q garlic}), Zitronensaft ({Q lemon}) und Öl ({Q oil}) in den Mixer geben. {BLEND}", "sub": ["In Intervallen von 1–2 Sekunden mixen."], "ok": "Eine grobe Paste mit sichtbaren Olivenstückchen.", "why": "Ganz glatt gemixt wird die Tapenade trüb und verliert ihre Struktur."},
-    {"t": "Pfeffern; kein Salz nötig — Oliven und Kapern sind salzig."},
-    {"t": "Auf Knäckebrot ({Q crispbread}) streichen und mit Cherrytomaten ({Q cherry}) und Petersilie ({Q parsley}) servieren.", "par": "Im Glas unter einer Ölschicht 5 Tage haltbar — toll zu Pasta."}
+    {
+     "tool": "Mixer",
+     "t": "Oliven ({Q olives}), Kapern ({Q capers}), Knoblauch ({Q garlic}), Zitronensaft ({Q lemon}) und Öl ({Q oil}) in den Mixer geben. {BLEND}",
+     "sub": [
+      "In Intervallen von 1–2 Sekunden mixen."
+     ],
+     "ok": "Die Paste ist grob, Olivenstückchen sind sichtbar.",
+     "warn": "Glatt püriert wird Tapenade trüb und verliert ihre Struktur."
+    },
+    {
+     "t": "Pfeffern. Salz ist nicht nötig: Oliven und Kapern sind salzig."
+    },
+    {
+     "tool": "Streichmesser",
+     "t": "Aufs Knäckebrot ({Q crispbread}) streichen und mit Kirschtomaten ({Q cherry}) und Petersilie ({Q parsley}) servieren.",
+     "par": "Hält sich im Glas unter einer Ölschicht 5 Tage — passt auch hervorragend zu Pasta."
+    }
    ],
-   "swap": "Eine Sardelle oder getrocknete Tomaten dazu. Knäckebrot — Baguette."
+   "swap": "Eine Sardelle oder getrocknete Tomaten dazugeben. Knäckebrot — Baguette."
   }
  },
  "wb-cheese-tomatoes": {
   "ru": {
    "prep": [
-    ["tomato", "выбери плотные помидоры одного размера; срежь верхушки и выбери ложкой часть мякоти, оставив стенки 7 мм"],
-    ["cheese", "натри"],
-    ["butter", "растопи"],
-    ["parsley", "порежь"],
-    ["", "Разогрей духовку и смажь форму."]
+    [
+     "tomato",
+     "выбери плотные помидоры одного размера; срежь верхушки и выбери ложкой часть мякоти, оставив стенки 7 мм"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "butter",
+     "растопи"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку и смажь маслом форму для запекания."
+    ]
    ],
    "steps": [
-    {"t": "Мелко порежь мякоть без жидких семян и смешай с сухарями ({Q breadcrumbs}), сыром ({Q cheese}), маслом ({Q butter}), сушёными травами, солью и перцем.", "ok": "Начинка влажная, как мокрый песок."},
-    {"t": "Посоли помидоры ({Q tomato}) изнутри и переверни на 5 минут, чтобы стёк сок.", "why": "Иначе на дне формы будет лужа, а начинка размокнет."},
-    {"t": "Наполни помидоры начинкой горкой и поставь в форму."},
-    {"t": "{BAKE 190 15}", "ok": "Верх золотистый и хрустящий, стенки помидоров мягкие, но не лопнули."},
-    {"t": "Посыпь петрушкой ({Q parsley}) и подавай тёплыми."}
+    {
+     "tool": "Доска, миска",
+     "t": "Мелко нарежь вынутую мякоть без жидких семян и смешай с сухарями ({Q breadcrumbs}), сыром ({Q cheese}), растопленным маслом ({Q butter}), сушёными травами, солью и перцем.",
+     "ok": "Начинка влажная, как мокрый песок."
+    },
+    {
+     "t": "Посоли помидоры ({Q tomato}) изнутри и переверни на 5 мин, чтобы стёк сок.",
+     "why": "Иначе на дне формы будет лужа, а начинка размокнет."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Наполни помидоры начинкой с горкой и поставь в форму."
+    },
+    {
+     "t": "Запекай. {BAKE 190 15}",
+     "ok": "Верх золотистый и хрустящий, стенки помидоров мягкие, но не лопнули.",
+     "warn": "Если помидоры начали лопаться — вынимай: перезрелые плоды не держат форму дольше."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley}) и подавай тёплыми."
+    }
    ],
-   "swap": "Добавь в начинку фарш или рис для сытности."
+   "swap": "Для сытности добавь в начинку фарш или рис."
   },
   "en": {
    "prep": [
-    ["tomato", "choose firm tomatoes of one size; slice off the tops and scoop out some flesh, leaving 7 mm walls"],
-    ["cheese", "grate"],
-    ["butter", "melt"],
-    ["parsley", "chop"],
-    ["", "Preheat the oven and grease a dish."]
+    [
+     "tomato",
+     "choose firm tomatoes of the same size; cut off the tops and scoop out some flesh, leaving 7 mm walls"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "butter",
+     "melt"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven and grease a baking dish."
+    ]
    ],
    "steps": [
-    {"t": "Finely chop the flesh, leaving out the watery seeds, and mix with the breadcrumbs ({Q breadcrumbs}), cheese ({Q cheese}), butter ({Q butter}), dried herbs, salt and pepper.", "ok": "The filling is moist, like wet sand."},
-    {"t": "Salt the inside of the tomatoes ({Q tomato}) and turn upside down for 5 minutes to drain.", "why": "Otherwise there’s a puddle in the dish and the filling goes soggy."},
-    {"t": "Pile the filling into the tomatoes and set them in the dish."},
-    {"t": "{BAKE 190 15}", "ok": "The tops are golden and crisp and the tomato walls soft but not split."},
-    {"t": "Sprinkle with the parsley ({Q parsley}) and serve warm."}
+    {
+     "tool": "Cutting board, bowl",
+     "t": "Finely chop the scooped-out flesh, discarding the watery seeds, and mix with the breadcrumbs ({Q breadcrumbs}), cheese ({Q cheese}), melted butter ({Q butter}), dried herbs, salt and pepper.",
+     "ok": "The filling feels like damp sand."
+    },
+    {
+     "t": "Salt the inside of the tomatoes ({Q tomato}) and turn them upside down for 5 min to drain.",
+     "why": "Otherwise a puddle forms in the dish and the filling goes soggy."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Fill the tomatoes generously and set them in the dish."
+    },
+    {
+     "t": "Bake. {BAKE 190 15}",
+     "ok": "The tops are golden and crisp and the tomatoes soft but not split.",
+     "warn": "If they start to split, take them out: they won't hold their shape any longer."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley}) and serve warm."
+    }
    ],
-   "swap": "Add mince or rice to the filling to make it heartier."
+   "swap": "Add ground meat or rice to the filling to make it more filling."
   },
   "de": {
    "prep": [
-    ["tomato", "feste, gleich große Tomaten wählen; Deckel abschneiden und einen Teil des Inneren herauslöffeln, 7 mm Rand lassen"],
-    ["cheese", "reiben"],
-    ["butter", "zerlassen"],
-    ["parsley", "hacken"],
-    ["", "Den Ofen vorheizen und eine Form einfetten."]
+    [
+     "tomato",
+     "feste, gleich große Tomaten wählen; einen Deckel abschneiden und etwas Fruchtfleisch herauslöffeln, sodass 7 mm Rand bleiben"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "butter",
+     "schmelzen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und eine Auflaufform einfetten."
+    ]
    ],
    "steps": [
-    {"t": "Das Fruchtfleisch ohne die wässrigen Kerne fein hacken und mit Semmelbröseln ({Q breadcrumbs}), Käse ({Q cheese}), Butter ({Q butter}), getrockneten Kräutern, Salz und Pfeffer mischen.", "ok": "Die Füllung ist feucht wie nasser Sand."},
-    {"t": "Die Tomaten ({Q tomato}) innen salzen und 5 Minuten kopfüber abtropfen lassen.", "why": "Sonst steht eine Pfütze in der Form und die Füllung weicht durch."},
-    {"t": "Die Füllung hoch in die Tomaten geben und sie in die Form setzen."},
-    {"t": "{BAKE 190 15}", "ok": "Die Oberfläche ist goldbraun und knusprig, die Tomaten sind weich, aber nicht geplatzt."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen und warm servieren."}
+    {
+     "tool": "Brett, Schüssel",
+     "t": "Das herausgelöste Fruchtfleisch ohne die wässrigen Kerne fein hacken und mit Semmelbröseln ({Q breadcrumbs}), Käse ({Q cheese}), geschmolzener Butter ({Q butter}), getrockneten Kräutern, Salz und Pfeffer mischen.",
+     "ok": "Die Füllung fühlt sich an wie feuchter Sand."
+    },
+    {
+     "t": "Die Tomaten ({Q tomato}) innen salzen und 5 Min. kopfüber abtropfen lassen.",
+     "why": "Sonst bildet sich eine Pfütze in der Form und die Füllung weicht auf."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Tomaten großzügig füllen und in die Form setzen."
+    },
+    {
+     "t": "Backen. {BAKE 190 15}",
+     "ok": "Die Oberfläche ist goldbraun und knusprig, die Tomaten weich, aber nicht aufgeplatzt.",
+     "warn": "Fangen sie an aufzuplatzen, herausnehmen: Länger halten sie die Form nicht."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen und warm servieren."
+    }
    ],
-   "swap": "Hack oder Reis in die Füllung geben, damit es sättigender wird."
+   "swap": "Für mehr Sättigung Hackfleisch oder Reis in die Füllung geben."
   }
  },
  "wb-stuffed-mushrooms": {
   "ru": {
    "prep": [
-    ["mushrooms", "бери крупные шампиньоны; протри щёткой, выкрути ножки"],
-    ["eggplant", "нарежь мелкими кубиками 5 мм"],
-    ["tomato", "удали семена и нарежь мелко"],
-    ["garlic", "натри"],
-    ["mozzarella", "натри или нарежь кубиками"],
-    ["parmesan", "натри"],
-    ["", "Разогрей духовку, застели противень пергаментом."]
+    [
+     "mushrooms",
+     "возьми крупные шампиньоны, протри щёткой и выкрути ножки"
+    ],
+    [
+     "eggplant",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "tomato",
+     "удали семена и нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "mozzarella",
+     "натри на крупной тёрке или нарежь кубиками"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Включи духовку и застели противень пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Сбрызни шляпки уксусом ({Q vinegar}), маслом и посоли изнутри.", "why": "Уксус освежает вкус и не даёт грибам потемнеть."},
-    {"t": "Мелко поруби ножки грибов. Обжарь на масле ({Q oil}) баклажан ({Q eggplant}), ножки, помидор ({Q tomato}) и чеснок. {FRY 6}", "fire": "midhigh", "ok": "Жидкость выпарилась, баклажан мягкий."},
-    {"t": "Добавь шпинат ({Q spinach}), посоли, поперчи и перемешай, пока он не опадёт."},
-    {"t": "Наполни шляпки ({Q mushrooms}) начинкой горкой, сверху моцарелла ({Q mozzarella}) и пармезан ({Q parmesan})."},
-    {"t": "{BAKE 200 15}", "ok": "Сыр зарумянился, шляпки мягкие и дали немного сока."}
+    {
+     "tool": "Противень",
+     "t": "Сбрызни шляпки грибов ({Q mushrooms}) изнутри уксусом ({Q vinegar}) и маслом и посоли.",
+     "why": "Уксус освежает вкус и не даёт грибам потемнеть."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Мелко наруби ножки грибов. Разогрей масло ({Q oil}) и обжарь баклажан ({Q eggplant}), ножки, помидор ({Q tomato}) и чеснок. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Жидкость выпарилась, баклажан мягкий."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}), посоли, поперчи и помешивай, пока он не опадёт."
+    },
+    {
+     "t": "Наполни шляпки начинкой с горкой, сверху выложи моцареллу ({Q mozzarella}) и пармезан ({Q parmesan})."
+    },
+    {
+     "t": "Запекай. {BAKE 200 15}",
+     "ok": "Сыр зарумянился, шляпки мягкие и дали немного сока."
+    }
    ],
-   "swap": "Баклажан — кабачком. Добавь фарш или ветчину."
+   "swap": "Баклажан — кабачком. Можно добавить фарш или ветчину."
   },
   "en": {
    "prep": [
-    ["mushrooms", "use large ones; brush clean and twist out the stalks"],
-    ["eggplant", "cut into small 5 mm dice"],
-    ["tomato", "deseed and chop finely"],
-    ["garlic", "grate"],
-    ["mozzarella", "grate or dice"],
-    ["parmesan", "grate"],
-    ["", "Preheat the oven and line a tray with baking paper."]
+    [
+     "mushrooms",
+     "use large white mushrooms; brush clean and twist out the stems"
+    ],
+    [
+     "eggplant",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "tomato",
+     "seed and dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "mozzarella",
+     "grate coarsely or dice"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "",
+     "Preheat the oven and line a sheet pan with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Sprinkle the caps inside with the vinegar ({Q vinegar}), a little oil and salt.", "why": "Vinegar brightens the flavour and stops the mushrooms darkening."},
-    {"t": "Finely chop the stalks. Fry the eggplant ({Q eggplant}), stalks, tomato ({Q tomato}) and garlic in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The liquid has evaporated and the eggplant is soft."},
-    {"t": "Add the spinach ({Q spinach}), season and stir until wilted."},
-    {"t": "Pile the filling into the caps ({Q mushrooms}) and top with the mozzarella ({Q mozzarella}) and parmesan ({Q parmesan})."},
-    {"t": "{BAKE 200 15}", "ok": "The cheese is browned and the caps are soft and a little juicy."}
+    {
+     "tool": "Sheet pan",
+     "t": "Sprinkle the inside of the mushroom caps ({Q mushrooms}) with the vinegar ({Q vinegar}) and a little oil and salt them.",
+     "why": "Vinegar brightens the flavor and keeps the mushrooms from darkening."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Finely chop the stems. Heat the oil ({Q oil}) and cook the eggplant ({Q eggplant}), stems, tomato ({Q tomato}) and garlic. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The liquid has cooked off and the eggplant is soft."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}), season with salt and pepper and stir until it wilts."
+    },
+    {
+     "t": "Pile the filling into the caps and top with the mozzarella ({Q mozzarella}) and parmesan ({Q parmesan})."
+    },
+    {
+     "t": "Bake. {BAKE 200 15}",
+     "ok": "The cheese is browned and the caps soft and a little juicy."
+    }
    ],
-   "swap": "Eggplant — zucchini. Add mince or ham."
+   "swap": "Eggplant — zucchini. Add ground meat or ham."
   },
   "de": {
    "prep": [
-    ["mushrooms", "große Champignons nehmen; abbürsten und die Stiele herausdrehen"],
-    ["eggplant", "in kleine 5-mm-Würfel schneiden"],
-    ["tomato", "entkernen und fein hacken"],
-    ["garlic", "reiben"],
-    ["mozzarella", "reiben oder würfeln"],
-    ["parmesan", "reiben"],
-    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+    [
+     "mushrooms",
+     "große Champignons nehmen, mit einer Bürste säubern und die Stiele herausdrehen"
+    ],
+    [
+     "eggplant",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "entkernen und in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "mozzarella",
+     "grob reiben oder würfeln"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und ein Backblech mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Die Hüte innen mit Essig ({Q vinegar}), etwas Öl und Salz würzen.", "why": "Essig frischt den Geschmack auf und verhindert, dass die Pilze dunkel werden."},
-    {"t": "Die Stiele fein hacken. Aubergine ({Q eggplant}), Stiele, Tomate ({Q tomato}) und Knoblauch im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "ok": "Die Flüssigkeit ist verdampft, die Aubergine weich."},
-    {"t": "Spinat ({Q spinach}) dazugeben, würzen und rühren, bis er zusammenfällt."},
-    {"t": "Die Füllung hoch in die Hüte ({Q mushrooms}) geben und mit Mozzarella ({Q mozzarella}) und Parmesan ({Q parmesan}) bestreuen."},
-    {"t": "{BAKE 200 15}", "ok": "Der Käse ist gebräunt, die Pilze sind weich und etwas saftig."}
+    {
+     "tool": "Backblech",
+     "t": "Die Pilzköpfe ({Q mushrooms}) innen mit Essig ({Q vinegar}) und etwas Öl beträufeln und salzen.",
+     "why": "Essig frischt den Geschmack auf und verhindert, dass die Pilze dunkel werden."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Stiele fein hacken. Das Öl ({Q oil}) erhitzen und Aubergine ({Q eggplant}), Stiele, Tomate ({Q tomato}) und Knoblauch anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Flüssigkeit ist verdampft, die Aubergine weich."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) zugeben, salzen, pfeffern und rühren, bis er zusammenfällt."
+    },
+    {
+     "t": "Die Füllung in die Pilzköpfe häufen und mit Mozzarella ({Q mozzarella}) und Parmesan ({Q parmesan}) bestreuen."
+    },
+    {
+     "t": "Backen. {BAKE 200 15}",
+     "ok": "Der Käse ist gebräunt, die Pilze sind weich und haben etwas Saft abgegeben."
+    }
    ],
-   "swap": "Aubergine — Zucchini. Hack oder Schinken dazu."
+   "swap": "Aubergine — Zucchini. Hackfleisch oder Schinken dazugeben."
   }
  },
  "wb-cucumber-radish": {
   "ru": {
    "prep": [
-    ["cucumber", "нарежь тонкими кружками"],
-    ["radish", "срежь хвостики и нарежь тонкими кружками"],
-    ["greenonion", "мелко порежь"],
-    ["dill", "порежь"]
+    [
+     "cucumber",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "radish",
+     "срежь хвостики и нарежь тонкими кружками"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}", "fire": "mid", "sub": ["Остуди в холодной воде и очисти."]},
-    {"t": "Смешай огурец ({Q cucumber}), редис ({Q radish}) и зелёный лук ({Q greenonion})."},
-    {"t": "Посоли и заправь сметаной ({Q sourcream}) прямо перед подачей.", "why": "Огурец и редис быстро пускают сок — салат станет водянистым."},
-    {"t": "Сверху положи половинки яйца и укроп ({Q dill})."}
+    {
+     "tool": "Ковшик, миска с холодной водой",
+     "t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Остуди в холодной воде, очисти и разрежь пополам."
+     ]
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай огурец ({Q cucumber}), редис ({Q radish}) и зелёный лук ({Q greenonion})."
+    },
+    {
+     "t": "Посоли и заправь сметаной ({Q sourcream}) прямо перед подачей.",
+     "warn": "Если заправить заранее, огурец и редис пустят сок, и салат станет водянистым."
+    },
+    {
+     "t": "Выложи сверху половинки яйца и посыпь укропом ({Q dill})."
+    }
    ],
-   "swap": "Сметана — йогуртом или маслом. Добавь молодой картофель — получится обед."
+   "swap": "Сметану — йогуртом или растительным маслом. С молодым картофелем получится обед."
   },
   "en": {
    "prep": [
-    ["cucumber", "slice thinly"],
-    ["radish", "trim and slice thinly"],
-    ["greenonion", "chop finely"],
-    ["dill", "chop"]
+    [
+     "cucumber",
+     "slice into thin rounds"
+    ],
+    [
+     "radish",
+     "trim and slice into thin rounds"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}", "fire": "mid", "sub": ["Cool in cold water and peel."]},
-    {"t": "Mix the cucumber ({Q cucumber}), radish ({Q radish}) and green onion ({Q greenonion})."},
-    {"t": "Salt and dress with the sour cream ({Q sourcream}) just before serving.", "why": "Cucumber and radish release juice quickly and the salad goes watery."},
-    {"t": "Top with the egg halves and dill ({Q dill})."}
+    {
+     "tool": "Small pot, bowl of cold water",
+     "t": "Lower the egg ({Q egg}) into boiling water. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Cool in cold water, peel and halve."
+     ]
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the cucumber ({Q cucumber}), radishes ({Q radish}) and green onion ({Q greenonion})."
+    },
+    {
+     "t": "Salt and dress with the sour cream ({Q sourcream}) just before serving.",
+     "warn": "Dressed ahead, the cucumber and radishes release their juice and the salad turns watery."
+    },
+    {
+     "t": "Top with the egg halves and sprinkle with dill ({Q dill})."
+    }
    ],
    "swap": "Sour cream — yogurt or oil. Add new potatoes to make it a lunch."
   },
   "de": {
    "prep": [
-    ["cucumber", "in dünne Scheiben schneiden"],
-    ["radish", "putzen und in dünne Scheiben schneiden"],
-    ["greenonion", "fein hacken"],
-    ["dill", "hacken"]
+    [
+     "cucumber",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "radish",
+     "putzen und in dünne Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}", "fire": "mid", "sub": ["In kaltem Wasser abkühlen und schälen."]},
-    {"t": "Gurke ({Q cucumber}), Radieschen ({Q radish}) und Frühlingszwiebel ({Q greenonion}) mischen."},
-    {"t": "Erst kurz vor dem Servieren salzen und mit Schmand ({Q sourcream}) anmachen.", "why": "Gurke und Radieschen ziehen schnell Saft, und der Salat wird wässrig."},
-    {"t": "Mit den Eihälften und Dill ({Q dill}) belegen."}
+    {
+     "tool": "Kleiner Topf, Schüssel mit kaltem Wasser",
+     "t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 9}",
+     "fire": "mid",
+     "sub": [
+      "Kalt abschrecken, schälen und halbieren."
+     ]
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Gurke ({Q cucumber}), Radieschen ({Q radish}) und Frühlingszwiebel ({Q greenonion}) mischen."
+    },
+    {
+     "t": "Erst kurz vor dem Servieren salzen und mit Schmand ({Q sourcream}) anmachen.",
+     "warn": "Zu früh angemacht, ziehen Gurke und Radieschen Wasser und der Salat wird wässrig."
+    },
+    {
+     "t": "Mit den Eihälften belegen und mit Dill ({Q dill}) bestreuen."
+    }
    ],
-   "swap": "Schmand — Joghurt oder Öl. Mit jungen Kartoffeln wird ein Mittagessen daraus."
+   "swap": "Schmand — Joghurt oder Öl. Mit neuen Kartoffeln wird ein Mittagessen daraus."
   }
  },
  "wb-caprese": {
   "ru": {
    "prep": [
-    ["tomato", "бери спелые помидоры комнатной температуры; нарежь кружками 7 мм"],
-    ["mozzarella", "обсуши и нарежь кружками той же толщины"]
+    [
+     "tomato",
+     "возьми спелые помидоры комнатной температуры и нарежь кружками 7 мм"
+    ],
+    [
+     "mozzarella",
+     "обсуши и нарежь кружками той же толщины"
+    ]
    ],
    "steps": [
-    {"t": "Выложи помидоры ({Q tomato}) и моцареллу ({Q mozzarella}) внахлёст, чередуя.", "why": "Холодные помидоры безвкусные — достань их из холодильника заранее."},
-    {"t": "Проложи листьями базилика ({Q basil})."},
-    {"t": "Посоли крупной солью, поперчи, сбрызни маслом ({Q oil}) и каплей уксуса ({Q vinegar}), посыпь травами.", "why": "Солим в последний момент, иначе помидоры пустят сок."}
+    {
+     "tool": "Плоская тарелка",
+     "t": "Выложи помидоры ({Q tomato}) и моцареллу ({Q mozzarella}) внахлёст, чередуя.",
+     "why": "Холодные помидоры безвкусные — достань их из холодильника заранее."
+    },
+    {
+     "t": "Проложи листьями базилика ({Q basil})."
+    },
+    {
+     "t": "Посоли крупной солью, поперчи, сбрызни маслом ({Q oil}) и каплей уксуса ({Q vinegar}) и посыпь травами.",
+     "why": "Солят в последний момент, иначе помидоры пустят сок."
+    }
    ],
-   "swap": "Уксус — бальзамическим кремом. Добавь авокадо."
+   "swap": "Уксус — бальзамическим кремом. Можно добавить авокадо."
   },
   "en": {
    "prep": [
-    ["tomato", "use ripe, room-temperature tomatoes; slice 7 mm thick"],
-    ["mozzarella", "pat dry and slice to the same thickness"]
+    [
+     "tomato",
+     "use ripe, room-temperature tomatoes and slice into 7 mm rounds"
+    ],
+    [
+     "mozzarella",
+     "pat dry and slice to the same thickness"
+    ]
    ],
    "steps": [
-    {"t": "Overlap the tomato ({Q tomato}) and mozzarella ({Q mozzarella}) slices, alternating.", "why": "Cold tomatoes taste of nothing — take them out of the fridge ahead."},
-    {"t": "Tuck in the basil leaves ({Q basil})."},
-    {"t": "Season with coarse salt and pepper, drizzle with the oil ({Q oil}) and a drop of vinegar ({Q vinegar}) and sprinkle with herbs.", "why": "Salt at the last moment or the tomatoes weep."}
+    {
+     "tool": "Platter",
+     "t": "Arrange the tomatoes ({Q tomato}) and mozzarella ({Q mozzarella}) in alternating, overlapping slices.",
+     "why": "Cold tomatoes have no flavor — take them out of the fridge ahead."
+    },
+    {
+     "t": "Tuck basil leaves ({Q basil}) between the slices."
+    },
+    {
+     "t": "Season with flaky salt and pepper, drizzle with the oil ({Q oil}) and a drop of vinegar ({Q vinegar}) and sprinkle with herbs.",
+     "why": "Salt goes on at the last moment, or the tomatoes weep."
+    }
    ],
    "swap": "Vinegar — balsamic glaze. Add avocado."
   },
   "de": {
    "prep": [
-    ["tomato", "reife, zimmerwarme Tomaten nehmen; in 7 mm dicke Scheiben schneiden"],
-    ["mozzarella", "trocken tupfen und gleich dick schneiden"]
+    [
+     "tomato",
+     "reife, zimmerwarme Tomaten in 7 mm dicke Scheiben schneiden"
+    ],
+    [
+     "mozzarella",
+     "trocken tupfen und gleich dick schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Tomaten ({Q tomato}) und Mozzarella ({Q mozzarella}) abwechselnd überlappend anrichten.", "why": "Kalte Tomaten schmecken nach nichts — rechtzeitig aus dem Kühlschrank nehmen."},
-    {"t": "Basilikumblätter ({Q basil}) dazwischenstecken."},
-    {"t": "Mit grobem Salz und Pfeffer würzen, mit Öl ({Q oil}) und einem Tropfen Essig ({Q vinegar}) beträufeln und mit Kräutern bestreuen.", "why": "Erst im letzten Moment salzen, sonst ziehen die Tomaten Saft."}
+    {
+     "tool": "Flacher Teller",
+     "t": "Tomaten ({Q tomato}) und Mozzarella ({Q mozzarella}) abwechselnd und überlappend anrichten.",
+     "why": "Kalte Tomaten schmecken nach nichts — rechtzeitig aus dem Kühlschrank nehmen."
+    },
+    {
+     "t": "Basilikumblätter ({Q basil}) dazwischenstecken."
+    },
+    {
+     "t": "Mit grobem Salz und Pfeffer würzen, mit Öl ({Q oil}) und einem Spritzer Essig ({Q vinegar}) beträufeln und mit Kräutern bestreuen.",
+     "why": "Erst im letzten Moment salzen, sonst ziehen die Tomaten Wasser."
+    }
    ],
-   "swap": "Essig — Balsamico-Creme. Avocado dazu."
+   "swap": "Essig — Balsamico-Creme. Avocado dazugeben."
   }
  },
  "wb-waldorf": {
   "ru": {
    "prep": [
-    ["apple", "нарежь кубиками 1 см и сразу сбрызни лимонным соком ({Q lemon})"],
-    ["celery", "нарежь тонко наискосок"],
-    ["lettuce", "промой и обсуши"]
+    [
+     "apple",
+     "нарежь кубиками 1 см и сразу сбрызни лимонным соком ({Q lemon})"
+    ],
+    [
+     "celery",
+     "нарежь тонко наискосок"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ]
    ],
    "steps": [
-    {"t": "Подсуши орехи ({Q nuts}) на сухой сковороде и крупно поруби. {FRY 2}", "fire": "mid", "ok": "Орехи ароматные, чуть потемнели."},
-    {"t": "Смешай йогурт ({Q yogurt}) с майонезом ({Q mayo}) и щепоткой соли.", "why": "Классический Уолдорф — на одном майонезе; йогурт делает его легче."},
-    {"t": "Соедини яблоко ({Q apple}), сельдерей ({Q celery}), изюм ({Q raisins}) и заправку."},
-    {"t": "Выложи на листья салата ({Q lettuce}) и посыпь орехами."}
+    {
+     "tool": "Сухая сковорода, лопатка",
+     "t": "Подсуши орехи ({Q nuts}), помешивая, и крупно наруби. {FRY 2}",
+     "fire": "mid",
+     "ok": "Орехи дали аромат и слегка потемнели."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай йогурт ({Q yogurt}) с майонезом ({Q mayo}) и щепоткой соли.",
+     "why": "Классический уолдорф заправляют одним майонезом, а с йогуртом он легче."
+    },
+    {
+     "t": "Соедини яблоко ({Q apple}), сельдерей ({Q celery}), изюм ({Q raisins}) и заправку."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Выложи на листья салата ({Q lettuce}) и посыпь орехами."
+    }
    ],
-   "swap": "Добавь курицу — получится полноценный обед. Изюм — виноградом."
+   "swap": "С курицей получится полноценный обед. Изюм — виноградом."
   },
   "en": {
    "prep": [
-    ["apple", "dice into 1 cm cubes and sprinkle straight away with the lemon juice ({Q lemon})"],
-    ["celery", "slice thinly on the diagonal"],
-    ["lettuce", "rinse and dry"]
+    [
+     "apple",
+     "dice into 1 cm cubes and toss right away with the lemon juice ({Q lemon})"
+    ],
+    [
+     "celery",
+     "slice thinly on the diagonal"
+    ],
+    [
+     "lettuce",
+     "wash and dry"
+    ]
    ],
    "steps": [
-    {"t": "Toast the nuts ({Q nuts}) in a dry pan and chop roughly. {FRY 2}", "fire": "mid", "ok": "The nuts are fragrant and slightly darker."},
-    {"t": "Mix the yogurt ({Q yogurt}) with the mayo ({Q mayo}) and a pinch of salt.", "why": "Classic Waldorf uses only mayo; yogurt makes it lighter."},
-    {"t": "Combine the apple ({Q apple}), celery ({Q celery}), raisins ({Q raisins}) and dressing."},
-    {"t": "Pile onto the lettuce ({Q lettuce}) and sprinkle with the nuts."}
+    {
+     "tool": "Dry skillet, spatula",
+     "t": "Toast the walnuts ({Q nuts}), stirring, then chop roughly. {FRY 2}",
+     "fire": "mid",
+     "ok": "The nuts are fragrant and lightly darkened."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the yogurt ({Q yogurt}) with the mayo ({Q mayo}) and a pinch of salt.",
+     "why": "A classic Waldorf uses mayo alone; yogurt makes it lighter."
+    },
+    {
+     "t": "Toss the apple ({Q apple}), celery ({Q celery}) and raisins ({Q raisins}) with the dressing."
+    },
+    {
+     "tool": "Plate",
+     "t": "Pile onto the lettuce leaves ({Q lettuce}) and sprinkle with the nuts."
+    }
    ],
    "swap": "Add chicken for a full lunch. Raisins — grapes."
   },
   "de": {
    "prep": [
-    ["apple", "in 1-cm-Würfel schneiden und sofort mit Zitronensaft ({Q lemon}) beträufeln"],
-    ["celery", "schräg in dünne Scheiben schneiden"],
-    ["lettuce", "waschen und trocknen"]
+    [
+     "apple",
+     "in 1 cm große Würfel schneiden und sofort mit Zitronensaft ({Q lemon}) beträufeln"
+    ],
+    [
+     "celery",
+     "schräg in dünne Scheiben schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen und trocken schleudern"
+    ]
    ],
    "steps": [
-    {"t": "Nüsse ({Q nuts}) in einer trockenen Pfanne rösten und grob hacken. {FRY 2}", "fire": "mid", "ok": "Die Nüsse duften und sind leicht gebräunt."},
-    {"t": "Joghurt ({Q yogurt}) mit Mayo ({Q mayo}) und einer Prise Salz verrühren.", "why": "Der klassische Waldorfsalat ist nur mit Mayo; Joghurt macht ihn leichter."},
-    {"t": "Apfel ({Q apple}), Sellerie ({Q celery}), Rosinen ({Q raisins}) und Dressing mischen."},
-    {"t": "Auf den Salatblättern ({Q lettuce}) anrichten und mit den Nüssen bestreuen."}
+    {
+     "tool": "Trockene Pfanne, Pfannenwender",
+     "t": "Die Walnüsse ({Q nuts}) unter Rühren rösten und grob hacken. {FRY 2}",
+     "fire": "mid",
+     "ok": "Die Nüsse duften und sind leicht gebräunt."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Joghurt ({Q yogurt}) mit Mayonnaise ({Q mayo}) und einer Prise Salz verrühren.",
+     "why": "Der klassische Waldorfsalat wird nur mit Mayonnaise angemacht, mit Joghurt ist er leichter."
+    },
+    {
+     "t": "Apfel ({Q apple}), Sellerie ({Q celery}) und Rosinen ({Q raisins}) mit dem Dressing mischen."
+    },
+    {
+     "tool": "Teller",
+     "t": "Auf den Salatblättern ({Q lettuce}) anrichten und mit den Nüssen bestreuen."
+    }
    ],
-   "swap": "Mit Hähnchen wird es ein vollwertiges Mittagessen. Rosinen — Weintrauben."
+   "swap": "Mit Hähnchen wird ein vollwertiges Mittagessen daraus. Rosinen — Weintrauben."
   }
  }
 }

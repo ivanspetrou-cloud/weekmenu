@@ -2,37 +2,76 @@
  "wb-pb-banana-toast": {
   "ru": {
    "prep": [
-    ["banana", "нарежь кружками 5 мм"]
+    [
+     "banana",
+     "нарежь кружками 5 мм"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread})."]},
-    {"t": "Сразу намажь тёплый хлеб арахисовой пастой ({Q peanutbutter}).", "why": "От тепла паста подтаивает и легко распределяется."},
-    {"t": "Выложи кружочки банана ({Q banana}) внахлёст."},
-    {"t": "Сбрызни мёдом ({Q honey}); по желанию посыпь корицей."}
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}"
+    },
+    {
+     "tool": "Нож для намазки",
+     "t": "Сразу намажь тёплый хлеб арахисовой пастой ({Q peanutbutter}).",
+     "why": "От тепла паста подтаивает и легко распределяется."
+    },
+    {
+     "t": "Выложи кружки банана ({Q banana}) внахлёст."
+    },
+    {
+     "t": "Полей мёдом ({Q honey}) и, если хочешь, посыпь корицей."
+    }
    ],
-   "swap": "Арахисовая паста — миндальной. Банан — клубникой."
+   "swap": "Арахисовую пасту — миндальной. Банан — клубникой."
   },
   "en": {
    "prep": [
-    ["banana", "slice 5 mm thick"]
+    [
+     "banana",
+     "slice into 5 mm rounds"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread})."]},
-    {"t": "Spread the warm toast straight away with the peanut butter ({Q peanutbutter}).", "why": "The warmth softens the peanut butter so it spreads easily."},
-    {"t": "Overlap the banana ({Q banana}) slices on top."},
-    {"t": "Drizzle with the honey ({Q honey}); add cinnamon if you like."}
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}"
+    },
+    {
+     "tool": "Butter knife",
+     "t": "Spread the warm toast with the peanut butter ({Q peanutbutter}) right away.",
+     "why": "The heat softens the peanut butter so it spreads easily."
+    },
+    {
+     "t": "Lay the banana slices ({Q banana}) on top, overlapping."
+    },
+    {
+     "t": "Drizzle with the honey ({Q honey}) and sprinkle with cinnamon if you like."
+    }
    ],
    "swap": "Peanut butter — almond butter. Banana — strawberries."
   },
   "de": {
    "prep": [
-    ["banana", "in 5 mm dicke Scheiben schneiden"]
+    [
+     "banana",
+     "in 5 mm dicke Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten."]},
-    {"t": "Den warmen Toast sofort mit Erdnussbutter ({Q peanutbutter}) bestreichen.", "why": "Durch die Wärme wird die Erdnussbutter weich und lässt sich leicht verteilen."},
-    {"t": "Die Bananenscheiben ({Q banana}) überlappend darauflegen."},
-    {"t": "Mit Honig ({Q honey}) beträufeln; nach Wunsch mit Zimt bestreuen."}
+    {
+     "t": "Das Brot ({Q bread}) rösten. {TOAST}"
+    },
+    {
+     "tool": "Streichmesser",
+     "t": "Das warme Brot sofort mit Erdnussbutter ({Q peanutbutter}) bestreichen.",
+     "why": "Durch die Wärme wird sie weich und lässt sich leicht verteilen."
+    },
+    {
+     "t": "Die Bananenscheiben ({Q banana}) überlappend darauflegen."
+    },
+    {
+     "t": "Mit Honig ({Q honey}) beträufeln und nach Belieben mit Zimt bestreuen."
+    }
    ],
    "swap": "Erdnussbutter — Mandelmus. Banane — Erdbeeren."
   }
@@ -40,69 +79,165 @@
  "wb-sweetpotato-fries": {
   "ru": {
    "prep": [
-    ["sweetpotato", "очисти и нарежь брусочками толщиной 1 см одинаковой длины; промокни полотенцем"]
+    [
+     "sweetpotato",
+     "очисти, нарежь брусочками 1 см одинаковой длины и промокни полотенцем"
+    ]
    ],
    "steps": [
-    {"t": "Перемешай батат ({Q sweetpotato}) с маслом ({Q oil}), щепоткой корицы ({Q cinnamon}), паприкой и солью.", "why": "Одинаковая толщина — чтобы все брусочки приготовились одновременно."},
-    {"t": "Разложи в один слой, не внахлёст. {AIR 200 18}", "sub": ["Встряхни корзину 2 раза."], "ok": "Края тёмно-золотистые, внутри мягко.", "why": "Батат сладкий и быстро темнеет — следи последние 3 минуты."},
-    {"t": "Дай постоять 2 минуты — так брусочки станут хрустящими. Подавай с йогуртом ({Q yogurt})."}
+    {
+     "tool": "Миска",
+     "t": "Перемешай батат ({Q sweetpotato}) с маслом ({Q oil}), щепоткой корицы ({Q cinnamon}), паприкой и солью.",
+     "why": "Брусочки одной толщины приготовятся одновременно."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи батат в корзину в один слой, не внахлёст. {AIR 200 18}",
+     "sub": [
+      "Встряхни корзину 2 раза."
+     ],
+     "ok": "Края тёмно-золотистые, нож входит легко.",
+     "warn": "Батат сладкий и быстро темнеет — следи за ним последние 3 мин."
+    },
+    {
+     "t": "Дай постоять 2 мин — так брусочки станут хрустящими. Подавай с йогуртом ({Q yogurt})."
+    }
    ],
-   "swap": "Аэрогриль — духовка 220 °C, 25 минут на пергаменте. Корица — копчёной паприкой."
+   "swap": "Нет аэрогриля — запекай в духовке на пергаменте при 220 °C 25 мин. Корицу — копчёной паприкой."
   },
   "en": {
    "prep": [
-    ["sweetpotato", "peel and cut into 1 cm sticks of equal length; pat dry with a towel"]
+    [
+     "sweetpotato",
+     "peel, cut into 1 cm sticks of equal length and pat dry with a towel"
+    ]
    ],
    "steps": [
-    {"t": "Toss the sweet potato ({Q sweetpotato}) with the oil ({Q oil}), a pinch of cinnamon ({Q cinnamon}), paprika and salt.", "why": "Even thickness means all the sticks cook at the same time."},
-    {"t": "Spread in a single layer without overlapping. {AIR 200 18}", "sub": ["Shake the basket twice."], "ok": "The edges are dark golden and the inside soft.", "why": "Sweet potato is sugary and darkens fast — watch the last 3 minutes."},
-    {"t": "Leave for 2 minutes — the fries crisp up as they rest. Serve with the yogurt ({Q yogurt})."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the sweet potato ({Q sweetpotato}) with the oil ({Q oil}), a pinch of cinnamon ({Q cinnamon}), paprika and salt.",
+     "why": "Sticks of the same thickness cook at the same rate."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Spread in the basket in a single layer without overlapping. {AIR 200 18}",
+     "sub": [
+      "Shake the basket twice."
+     ],
+     "ok": "The edges are deep golden and the fries tender when pierced with a knife.",
+     "warn": "Sweet potato is sugary and darkens fast — watch it the last 3 min."
+    },
+    {
+     "t": "Let stand for 2 min to crisp up. Serve with the yogurt ({Q yogurt})."
+    }
    ],
-   "swap": "No air fryer — oven at 220 °C for 25 minutes on baking paper. Cinnamon — smoked paprika."
+   "swap": "No air fryer? Bake on parchment at 220 °C for 25 min. Cinnamon — smoked paprika."
   },
   "de": {
    "prep": [
-    ["sweetpotato", "schälen und in 1 cm dicke, gleich lange Stifte schneiden; mit einem Tuch trocken tupfen"]
+    [
+     "sweetpotato",
+     "schälen, in gleich lange, 1 cm dicke Stifte schneiden und mit einem Tuch trocken tupfen"
+    ]
    ],
    "steps": [
-    {"t": "Süßkartoffel ({Q sweetpotato}) mit Öl ({Q oil}), einer Prise Zimt ({Q cinnamon}), Paprikapulver und Salz mischen.", "why": "Gleiche Dicke bedeutet, dass alle Stifte gleichzeitig gar werden."},
-    {"t": "In einer Lage verteilen, ohne Überlappen. {AIR 200 18}", "sub": ["Den Korb zweimal schütteln."], "ok": "Die Ränder sind dunkel goldbraun, innen weich.", "why": "Süßkartoffeln enthalten viel Zucker und werden schnell dunkel — die letzten 3 Minuten aufpassen."},
-    {"t": "2 Minuten ruhen lassen — dabei werden die Pommes knusprig. Mit Joghurt ({Q yogurt}) servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Süßkartoffel ({Q sweetpotato}) mit Öl ({Q oil}), einer Prise Zimt ({Q cinnamon}), Paprika und Salz mischen.",
+     "why": "Gleich dicke Stifte garen gleichzeitig."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "In einer Schicht ohne Überlappen in den Korb legen. {AIR 200 18}",
+     "sub": [
+      "Den Korb zweimal schütteln."
+     ],
+     "ok": "Die Ränder sind kräftig goldbraun, die Pommes lassen sich leicht einstechen.",
+     "warn": "Süßkartoffeln enthalten viel Zucker und dunkeln schnell nach — die letzten 3 Min. im Blick behalten."
+    },
+    {
+     "t": "2 Min. ruhen lassen, damit sie knusprig werden. Mit Joghurt ({Q yogurt}) servieren."
+    }
    ],
-   "swap": "Ohne Heißluftfritteuse — Ofen 220 °C, 25 Minuten auf Backpapier. Zimt — geräuchertes Paprikapulver."
+   "swap": "Ohne Heißluftfritteuse auf Backpapier bei 220 °C 25 Min. backen. Zimt — geräuchertes Paprikapulver."
   }
  },
  "wb-grilled-bananas": {
   "ru": {
    "prep": [
-    ["banana", "выбери плотные, не переспелые; разрежь вдоль, не снимая кожуры"]
+    [
+     "banana",
+     "выбери плотные, не переспелые; разрежь вдоль, не снимая кожуры"
+    ]
    ],
    "steps": [
-    {"t": "Смешай мёд ({Q honey}) со щепоткой зиры ({Q cumin}) и смажь срезы.", "why": "Зира даёт тёплую пряную нотку — неожиданно, но с бананом очень хорошо."},
-    {"t": "{GRILL 4}", "sub": ["Клади срезом вниз на 2–3 минуты, затем переверни на кожуру."], "ok": "На срезе тёмные полоски карамели, мякоть мягкая."},
-    {"t": "Подавай в кожуре с йогуртом ({Q yogurt}), посыпав корицей ({Q cinnamon})."}
+    {
+     "tool": "Кисточка",
+     "t": "Смешай мёд ({Q honey}) со щепоткой зиры ({Q cumin}) и смажь срезы бананов.",
+     "why": "Зира даёт тёплую пряную ноту, и с бананом это неожиданно хорошо."
+    },
+    {
+     "tool": "Гриль-сковорода",
+     "t": "Положи бананы срезом вниз на 2–3 мин, затем переверни на кожуру. {GRILL 4}",
+     "fire": "mid",
+     "ok": "На срезе тёмные карамельные полоски, мякоть мягкая.",
+     "warn": "Если мёд начал дымить — убавь огонь: он горит быстрее, чем карамелизуется."
+    },
+    {
+     "t": "Подавай в кожуре с йогуртом ({Q yogurt}) и посыпь корицей ({Q cinnamon})."
+    }
    ],
    "swap": "Йогурт — мороженым. Зиру можно не добавлять."
   },
   "en": {
    "prep": [
-    ["banana", "choose firm, not overripe ones; halve lengthways, leaving the skin on"]
+    [
+     "banana",
+     "pick firm, not overripe ones; halve lengthwise, leaving the peel on"
+    ]
    ],
    "steps": [
-    {"t": "Mix the honey ({Q honey}) with a pinch of cumin ({Q cumin}) and brush over the cut sides.", "why": "Cumin adds a warm spicy note — unexpected, but very good with banana."},
-    {"t": "{GRILL 4}", "sub": ["Cut side down for 2–3 minutes, then turn onto the skin."], "ok": "The cut side has dark caramel stripes and the flesh is soft."},
-    {"t": "Serve in the skin with the yogurt ({Q yogurt}), sprinkled with cinnamon ({Q cinnamon})."}
+    {
+     "tool": "Pastry brush",
+     "t": "Mix the honey ({Q honey}) with a pinch of cumin ({Q cumin}) and brush it over the cut sides.",
+     "why": "Cumin adds a warm, spicy note that works surprisingly well with banana."
+    },
+    {
+     "tool": "Grill pan",
+     "t": "Lay the bananas cut side down for 2–3 min, then turn onto the peel. {GRILL 4}",
+     "fire": "mid",
+     "ok": "The cut side has dark caramel stripes and the flesh is soft.",
+     "warn": "If the honey starts to smoke, lower the heat: it burns faster than it caramelizes."
+    },
+    {
+     "t": "Serve in the peel with the yogurt ({Q yogurt}), sprinkled with cinnamon ({Q cinnamon})."
+    }
    ],
    "swap": "Yogurt — ice cream. You can leave out the cumin."
   },
   "de": {
    "prep": [
-    ["banana", "feste, nicht überreife wählen; mit Schale längs halbieren"]
+    [
+     "banana",
+     "feste, nicht überreife wählen; mit Schale längs halbieren"
+    ]
    ],
    "steps": [
-    {"t": "Honig ({Q honey}) mit einer Prise Kreuzkümmel ({Q cumin}) verrühren und die Schnittflächen bestreichen.", "why": "Kreuzkümmel gibt eine warme, würzige Note — überraschend, aber sehr gut zu Banane."},
-    {"t": "{GRILL 4}", "sub": ["2–3 Minuten mit der Schnittfläche nach unten, dann auf die Schale drehen."], "ok": "Die Schnittfläche hat dunkle Karamellstreifen, das Fruchtfleisch ist weich."},
-    {"t": "In der Schale mit Joghurt ({Q yogurt}) servieren und mit Zimt ({Q cinnamon}) bestreuen."}
+    {
+     "tool": "Pinsel",
+     "t": "Den Honig ({Q honey}) mit einer Prise Kreuzkümmel ({Q cumin}) verrühren und die Schnittflächen bestreichen.",
+     "why": "Kreuzkümmel bringt eine warme, würzige Note, die überraschend gut zu Banane passt."
+    },
+    {
+     "tool": "Grillpfanne",
+     "t": "Die Bananen 2–3 Min. mit der Schnittfläche nach unten grillen, dann auf die Schale drehen. {GRILL 4}",
+     "fire": "mid",
+     "ok": "Die Schnittfläche hat dunkle Karamellstreifen, das Fruchtfleisch ist weich.",
+     "warn": "Fängt der Honig an zu rauchen, die Hitze reduzieren: Er verbrennt schneller, als er karamellisiert."
+    },
+    {
+     "t": "In der Schale mit Joghurt ({Q yogurt}) servieren und mit Zimt ({Q cinnamon}) bestreuen."
+    }
    ],
    "swap": "Joghurt — Eis. Den Kreuzkümmel kann man weglassen."
   }
@@ -110,40 +245,106 @@
  "wb-fruit-ice-pops": {
   "ru": {
    "prep": [
-    ["pear", "удали сердцевину и нарежь кусками"],
-    ["berries", "если замороженные — дай чуть оттаять"]
+    [
+     "pear",
+     "удали сердцевину и нарежь кусками"
+    ],
+    [
+     "berries",
+     "если замороженные — дай им немного оттаять"
+    ]
    ],
    "steps": [
-    {"t": "Сложи грушу ({Q pear}), ягоды ({Q berries}), йогурт ({Q yogurt}) и листики мяты ({Q mint}) в чашу. {BLEND}", "ok": "Смесь гладкая и густая.", "why": "Попробуй: после заморозки сладость чувствуется слабее, при необходимости добавь ложку мёда."},
-    {"t": "Разлей по формочкам, оставив 5 мм сверху, и вставь палочки.", "why": "При заморозке смесь расширяется."},
-    {"t": "Заморозь минимум на 4 часа.", "ok": "Мороженое твёрдое по всей толщине."},
-    {"t": "Перед подачей подержи формочку под тёплой водой 10 секунд и вынь мороженое.", "par": "Хранится в морозилке месяц."}
+    {
+     "tool": "Блендер",
+     "t": "Сложи в чашу грушу ({Q pear}), ягоды ({Q berries}), йогурт ({Q yogurt}) и листья мяты ({Q mint}). {BLEND}",
+     "ok": "Смесь гладкая и густая.",
+     "why": "После заморозки сладость чувствуется слабее. Попробуй смесь и при необходимости добавь 1 ст. л. мёда."
+    },
+    {
+     "tool": "Формочки для мороженого, палочки",
+     "t": "Разлей смесь по формочкам, не доливая 5 мм до края, и вставь палочки.",
+     "why": "При заморозке смесь расширяется."
+    },
+    {
+     "tool": "Морозилка",
+     "t": "Заморозь минимум на 4 ч.",
+     "ok": "Мороженое твёрдое по всей толщине."
+    },
+    {
+     "t": "Перед подачей подержи формочку под тёплой водой 10 секунд и вынь мороженое.",
+     "par": "В морозилке мороженое хранится месяц."
+    }
    ],
-   "swap": "Груша — бананом для сливочности. Йогурт — соком для сорбета."
+   "swap": "Грушу — бананом, так будет сливочнее. Йогурт — соком, и получится сорбет."
   },
   "en": {
    "prep": [
-    ["pear", "core and cut into chunks"],
-    ["berries", "if frozen, let them thaw a little"]
+    [
+     "pear",
+     "core and cut into chunks"
+    ],
+    [
+     "berries",
+     "if frozen, let them thaw slightly"
+    ]
    ],
    "steps": [
-    {"t": "Put the pear ({Q pear}), berries ({Q berries}), yogurt ({Q yogurt}) and mint leaves ({Q mint}) in a blender. {BLEND}", "ok": "The mix is smooth and thick.", "why": "Taste it: sweetness fades after freezing, so add a spoon of honey if needed."},
-    {"t": "Pour into the moulds, leaving 5 mm at the top, and insert the sticks.", "why": "The mix expands as it freezes."},
-    {"t": "Freeze for at least 4 hours.", "ok": "The pops are frozen solid all the way through."},
-    {"t": "To serve, hold the mould under warm water for 10 seconds and pull out the pop.", "par": "Keeps a month in the freezer."}
+    {
+     "tool": "Blender",
+     "t": "Put the pear ({Q pear}), berries ({Q berries}), yogurt ({Q yogurt}) and mint leaves ({Q mint}) in the blender. {BLEND}",
+     "ok": "The mixture is smooth and thick.",
+     "why": "Freezing dulls sweetness. Taste and add 1 tbsp honey if needed."
+    },
+    {
+     "tool": "Ice pop molds, sticks",
+     "t": "Pour into the molds, leaving 5 mm at the top, and insert the sticks.",
+     "why": "The mixture expands as it freezes."
+    },
+    {
+     "tool": "Freezer",
+     "t": "Freeze for at least 4 hours.",
+     "ok": "The pops are frozen solid all the way through."
+    },
+    {
+     "t": "To serve, run the mold under warm water for 10 seconds and pull out the pop.",
+     "par": "Keeps in the freezer for a month."
+    }
    ],
-   "swap": "Pear — banana for creaminess. Yogurt — juice for a sorbet."
+   "swap": "Pear — banana for a creamier pop. Yogurt — juice for a sorbet."
   },
   "de": {
    "prep": [
-    ["pear", "entkernen und in Stücke schneiden"],
-    ["berries", "gefrorene etwas antauen lassen"]
+    [
+     "pear",
+     "entkernen und in Stücke schneiden"
+    ],
+    [
+     "berries",
+     "gefrorene leicht antauen lassen"
+    ]
    ],
    "steps": [
-    {"t": "Birne ({Q pear}), Beeren ({Q berries}), Joghurt ({Q yogurt}) und Minzblätter ({Q mint}) in den Mixer geben. {BLEND}", "ok": "Die Masse ist glatt und dick.", "why": "Probieren: Nach dem Einfrieren schmeckt man die Süße weniger, bei Bedarf einen Löffel Honig dazu."},
-    {"t": "In die Formen füllen, oben 5 mm frei lassen, und die Stiele hineinstecken.", "why": "Die Masse dehnt sich beim Gefrieren aus."},
-    {"t": "Mindestens 4 Stunden einfrieren.", "ok": "Das Eis ist durch und durch fest."},
-    {"t": "Zum Servieren die Form 10 Sekunden unter warmes Wasser halten und das Eis herausziehen.", "par": "Hält sich einen Monat im Gefrierfach."}
+    {
+     "tool": "Mixer",
+     "t": "Birne ({Q pear}), Beeren ({Q berries}), Joghurt ({Q yogurt}) und Minzblätter ({Q mint}) in den Mixer geben. {BLEND}",
+     "ok": "Die Masse ist glatt und dick.",
+     "why": "Gefroren schmeckt man die Süße schwächer. Abschmecken und bei Bedarf 1 EL Honig zugeben."
+    },
+    {
+     "tool": "Eisformen, Stiele",
+     "t": "Die Masse in die Formen füllen, 5 mm Rand frei lassen, und die Stiele hineinstecken.",
+     "why": "Beim Gefrieren dehnt sich die Masse aus."
+    },
+    {
+     "tool": "Gefrierfach",
+     "t": "Mindestens 4 Std. gefrieren lassen.",
+     "ok": "Das Eis ist durch und durch fest."
+    },
+    {
+     "t": "Zum Servieren die Form 10 Sekunden unter warmes Wasser halten und das Eis herausziehen.",
+     "par": "Hält sich im Gefrierfach einen Monat."
+    }
    ],
    "swap": "Birne — Banane für mehr Cremigkeit. Joghurt — Saft für ein Sorbet."
   }
@@ -151,46 +352,136 @@
  "wb-granola-bars": {
   "ru": {
    "prep": [
-    ["nuts", "крупно поруби"],
-    ["egg", "взбей"],
-    ["", "Застели небольшую форму пергаментом с запасом по краям и разогрей духовку."]
+    [
+     "nuts",
+     "крупно наруби"
+    ],
+    [
+     "egg",
+     "взбей"
+    ],
+    [
+     "",
+     "Застели небольшую форму пергаментом с запасом по краям и включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Подогрей мёд ({Q honey}) с маслом ({Q butter}) и ванилью, пока не станет однородным.", "fire": "low"},
-    {"t": "Смешай хлопья ({Q oats}), орехи ({Q nuts}), изюм ({Q raisins}) и щепотку соли, влей мёд и яйцо ({Q egg}).", "ok": "Все хлопья влажные и блестят, масса слипается в комок.", "why": "Яйцо работает как клей — батончики не будут крошиться."},
-    {"t": "Утрамбуй в форму слоем 1,5 см, сильно прижимая дном стакана.", "why": "Чем плотнее утрамбуешь, тем лучше держат форму."},
-    {"t": "{BAKE 170 20}", "ok": "Края золотисто-коричневые."},
-    {"t": "Остуди полностью в форме, вынь за пергамент и только тогда нарежь батончиками.", "why": "Тёплые батончики крошатся — мёд застывает при остывании.", "par": "В закрытой банке хранятся неделю."}
+    {
+     "tool": "Ковшик",
+     "t": "Подогрей мёд ({Q honey}) со сливочным маслом ({Q butter}) и ванилью, помешивая.",
+     "fire": "low",
+     "ok": "Масса однородная."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай хлопья ({Q oats}), орехи ({Q nuts}), изюм ({Q raisins}) и щепотку соли, влей мёд с маслом и яйцо ({Q egg}).",
+     "ok": "Все хлопья влажные и блестят, масса слипается в комок.",
+     "why": "Яйцо работает как клей, и батончики не крошатся."
+    },
+    {
+     "tool": "Форма, стакан",
+     "t": "Утрамбуй массу в форму слоем 1,5 см, сильно прижимая дном стакана.",
+     "why": "Чем плотнее утрамбуешь, тем лучше батончики держат форму."
+    },
+    {
+     "t": "Запекай. {BAKE 170 20}",
+     "ok": "Края золотисто-коричневые."
+    },
+    {
+     "t": "Полностью остуди в форме, вынь за края пергамента и только тогда нарежь батончиками.",
+     "warn": "Тёплые батончики крошатся: мёд застывает только при остывании.",
+     "par": "В закрытой банке батончики хранятся неделю."
+    }
    ],
-   "swap": "Изюм — курагой или шоколадными каплями. Масло — кокосовым."
+   "swap": "Изюм — курагой или шоколадными каплями. Сливочное масло — кокосовым."
   },
   "en": {
    "prep": [
-    ["nuts", "chop roughly"],
-    ["egg", "beat"],
-    ["", "Line a small tin with baking paper overhanging the sides and preheat the oven."]
+    [
+     "nuts",
+     "chop roughly"
+    ],
+    [
+     "egg",
+     "beat"
+    ],
+    [
+     "",
+     "Line a small pan with parchment, leaving an overhang, and preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Warm the honey ({Q honey}) with the butter ({Q butter}) and vanilla until smooth.", "fire": "low"},
-    {"t": "Mix the oats ({Q oats}), nuts ({Q nuts}), raisins ({Q raisins}) and a pinch of salt, then pour in the honey and egg ({Q egg}).", "ok": "All the oats are moist and glossy and the mix clumps together.", "why": "The egg acts as glue so the bars don’t crumble."},
-    {"t": "Press into the tin 1.5 cm thick, packing it down hard with the bottom of a glass.", "why": "The tighter you pack, the better they hold."},
-    {"t": "{BAKE 170 20}", "ok": "The edges are golden brown."},
-    {"t": "Cool completely in the tin, lift out with the paper and only then cut into bars.", "why": "Warm bars crumble — the honey sets as it cools.", "par": "Keep a week in a closed jar."}
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the honey ({Q honey}) with the butter ({Q butter}) and vanilla, stirring.",
+     "fire": "low",
+     "ok": "The mixture is smooth."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the oats ({Q oats}), nuts ({Q nuts}), raisins ({Q raisins}) and a pinch of salt, then pour in the honey butter and the egg ({Q egg}).",
+     "ok": "All the oats are moist and glossy and the mixture clumps together.",
+     "why": "The egg acts as glue, so the bars don't crumble."
+    },
+    {
+     "tool": "Pan, glass",
+     "t": "Press the mixture into the pan in a 1.5 cm layer, packing it hard with the bottom of a glass.",
+     "why": "The tighter you pack it, the better the bars hold together."
+    },
+    {
+     "t": "Bake. {BAKE 170 20}",
+     "ok": "The edges are golden brown."
+    },
+    {
+     "t": "Cool completely in the pan, lift out by the parchment and only then cut into bars.",
+     "warn": "Warm bars crumble: the honey only sets as it cools.",
+     "par": "Keeps for a week in a closed jar."
+    }
    ],
    "swap": "Raisins — dried apricots or chocolate chips. Butter — coconut oil."
   },
   "de": {
    "prep": [
-    ["nuts", "grob hacken"],
-    ["egg", "verquirlen"],
-    ["", "Eine kleine Form mit überstehendem Backpapier auslegen und den Ofen vorheizen."]
+    [
+     "nuts",
+     "grob hacken"
+    ],
+    [
+     "egg",
+     "verquirlen"
+    ],
+    [
+     "",
+     "Eine kleine Form mit überstehendem Backpapier auslegen und den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Honig ({Q honey}) mit Butter ({Q butter}) und Vanille erwärmen, bis alles glatt ist.", "fire": "low"},
-    {"t": "Haferflocken ({Q oats}), Nüsse ({Q nuts}), Rosinen ({Q raisins}) und eine Prise Salz mischen, Honig und Ei ({Q egg}) dazugeben.", "ok": "Alle Flocken sind feucht und glänzen, die Masse klebt zusammen.", "why": "Das Ei wirkt als Kleber — die Riegel zerbröseln nicht."},
-    {"t": "1,5 cm dick in die Form drücken und mit dem Boden eines Glases fest andrücken.", "why": "Je fester gedrückt, desto besser halten sie."},
-    {"t": "{BAKE 170 20}", "ok": "Die Ränder sind goldbraun."},
-    {"t": "In der Form vollständig abkühlen lassen, am Papier herausheben und erst dann in Riegel schneiden.", "why": "Warme Riegel zerbröseln — der Honig wird beim Abkühlen fest.", "par": "Im geschlossenen Glas eine Woche haltbar."}
+    {
+     "tool": "Kleiner Topf",
+     "t": "Honig ({Q honey}) mit Butter ({Q butter}) und Vanille unter Rühren erwärmen.",
+     "fire": "low",
+     "ok": "Die Masse ist glatt."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Haferflocken ({Q oats}), Nüsse ({Q nuts}), Rosinen ({Q raisins}) und eine Prise Salz mischen, Honigbutter und Ei ({Q egg}) zugeben.",
+     "ok": "Alle Flocken sind feucht und glänzen, die Masse klebt zusammen.",
+     "why": "Das Ei wirkt als Kleber, so zerbröseln die Riegel nicht."
+    },
+    {
+     "tool": "Form, Glas",
+     "t": "Die Masse 1,5 cm hoch in die Form drücken und mit dem Boden eines Glases fest andrücken.",
+     "why": "Je fester gedrückt, desto besser halten die Riegel."
+    },
+    {
+     "t": "Backen. {BAKE 170 20}",
+     "ok": "Die Ränder sind goldbraun."
+    },
+    {
+     "t": "In der Form vollständig abkühlen lassen, am Backpapier herausheben und erst dann in Riegel schneiden.",
+     "warn": "Warme Riegel zerbröseln: Der Honig wird erst beim Abkühlen fest.",
+     "par": "Halten sich im geschlossenen Glas eine Woche."
+    }
    ],
    "swap": "Rosinen — getrocknete Aprikosen oder Schokotropfen. Butter — Kokosöl."
   }
@@ -198,45 +489,120 @@
  "wb-oat-muffins": {
   "ru": {
    "prep": [
-    ["butter", "растопи и чуть остуди"],
-    ["", "Смажь формочки для маффинов или вставь бумажные капсулы; разогрей духовку."]
+    [
+     "butter",
+     "растопи и слегка остуди"
+    ],
+    [
+     "",
+     "Смажь формочки для маффинов или вставь бумажные капсулы; включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Залей хлопья ({Q oats}) кефиром ({Q kefir}) на 15 минут.", "why": "Размокшие хлопья делают маффины влажными, а не сухими."},
-    {"t": "Вмешай яйцо ({Q egg}), сахар ({Q sugar}) и растопленное масло ({Q butter})."},
-    {"t": "Добавь муку ({Q flour}) с разрыхлителем ({Q bakingpowder}) и щепоткой соли и перемешай лопаткой.", "ok": "Сухой муки не видно; небольшие комочки — это нормально.", "why": "Если долго мешать, маффины получатся плотными и резиновыми."},
-    {"t": "Разложи тесто по формочкам на две трети. {BAKE 200 20}", "ok": "Верх золотистый, зубочистка выходит сухой."},
-    {"t": "Дай остыть в форме 5 минут, затем выложи на решётку.", "par": "Хранятся 4 дня в закрытом контейнере."}
+    {
+     "tool": "Миска",
+     "t": "Залей хлопья ({Q oats}) кефиром ({Q kefir}) и оставь на 15 мин.",
+     "why": "Размокшие хлопья делают маффины влажными, а не сухими."
+    },
+    {
+     "t": "Вмешай яйцо ({Q egg}), сахар ({Q sugar}) и растопленное масло ({Q butter})."
+    },
+    {
+     "tool": "Лопатка",
+     "t": "Добавь муку ({Q flour}) с разрыхлителем ({Q bakingpowder}) и щепоткой соли и перемешай.",
+     "ok": "Сухой муки не видно; небольшие комочки — это нормально.",
+     "warn": "Не вымешивай долго, иначе маффины получатся плотными и резиновыми."
+    },
+    {
+     "tool": "Форма для маффинов",
+     "t": "Разложи тесто по формочкам на две трети и запекай. {BAKE 200 20}",
+     "ok": "Верх золотистый, зубочистка выходит сухой."
+    },
+    {
+     "tool": "Решётка",
+     "t": "Дай маффинам остыть в форме 5 мин, затем выложи на решётку.",
+     "par": "В закрытом контейнере маффины хранятся 4 дня."
+    }
    ],
    "swap": "Добавь горсть ягод или тёртое яблоко. Кефир — йогуртом."
   },
   "en": {
    "prep": [
-    ["butter", "melt and cool slightly"],
-    ["", "Grease a muffin tin or line it with paper cases; preheat the oven."]
+    [
+     "butter",
+     "melt and let cool slightly"
+    ],
+    [
+     "",
+     "Grease a muffin pan or line it with paper cups; preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Soak the oats ({Q oats}) in the kefir ({Q kefir}) for 15 minutes.", "why": "Soaked oats make the muffins moist rather than dry."},
-    {"t": "Stir in the egg ({Q egg}), sugar ({Q sugar}) and melted butter ({Q butter})."},
-    {"t": "Add the flour ({Q flour}) with the baking powder ({Q bakingpowder}) and a pinch of salt and fold with a spatula.", "ok": "No dry flour is visible; small lumps are fine.", "why": "Overmixing makes muffins dense and rubbery."},
-    {"t": "Fill the cases two-thirds full. {BAKE 200 20}", "ok": "The tops are golden and a toothpick comes out clean."},
-    {"t": "Cool in the tin for 5 minutes, then move to a rack.", "par": "Keep 4 days in a closed box."}
+    {
+     "tool": "Bowl",
+     "t": "Pour the kefir ({Q kefir}) over the oats ({Q oats}) and leave for 15 min.",
+     "why": "Soaked oats keep the muffins moist rather than dry."
+    },
+    {
+     "t": "Stir in the egg ({Q egg}), sugar ({Q sugar}) and melted butter ({Q butter})."
+    },
+    {
+     "tool": "Spatula",
+     "t": "Add the flour ({Q flour}) with the baking powder ({Q bakingpowder}) and a pinch of salt and fold together.",
+     "ok": "No dry flour is visible; small lumps are fine.",
+     "warn": "Don't overmix, or the muffins turn dense and rubbery."
+    },
+    {
+     "tool": "Muffin pan",
+     "t": "Fill the cups two-thirds full and bake. {BAKE 200 20}",
+     "ok": "The tops are golden and a toothpick comes out clean."
+    },
+    {
+     "tool": "Wire rack",
+     "t": "Let the muffins cool in the pan for 5 min, then turn out onto a rack.",
+     "par": "Keep for 4 days in a closed container."
+    }
    ],
    "swap": "Add a handful of berries or grated apple. Kefir — yogurt."
   },
   "de": {
    "prep": [
-    ["butter", "zerlassen und etwas abkühlen lassen"],
-    ["", "Ein Muffinblech einfetten oder mit Papierförmchen auslegen; den Ofen vorheizen."]
+    [
+     "butter",
+     "schmelzen und etwas abkühlen lassen"
+    ],
+    [
+     "",
+     "Ein Muffinblech einfetten oder mit Papierförmchen auslegen; den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Haferflocken ({Q oats}) 15 Minuten in Kefir ({Q kefir}) einweichen.", "why": "Eingeweichte Flocken machen die Muffins saftig statt trocken."},
-    {"t": "Ei ({Q egg}), Zucker ({Q sugar}) und zerlassene Butter ({Q butter}) unterrühren."},
-    {"t": "Mehl ({Q flour}) mit Backpulver ({Q bakingpowder}) und einer Prise Salz dazugeben und mit dem Teigschaber unterheben.", "ok": "Kein trockenes Mehl mehr zu sehen; kleine Klümpchen sind in Ordnung.", "why": "Zu langes Rühren macht Muffins dicht und gummiartig."},
-    {"t": "Die Förmchen zu zwei Dritteln füllen. {BAKE 200 20}", "ok": "Die Oberfläche ist goldbraun, ein Zahnstocher kommt sauber heraus."},
-    {"t": "5 Minuten in der Form abkühlen lassen, dann auf ein Gitter setzen.", "par": "In einer geschlossenen Dose 4 Tage haltbar."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Haferflocken ({Q oats}) mit Kefir ({Q kefir}) übergießen und 15 Min. quellen lassen.",
+     "why": "Eingeweichte Flocken halten die Muffins saftig."
+    },
+    {
+     "t": "Ei ({Q egg}), Zucker ({Q sugar}) und geschmolzene Butter ({Q butter}) unterrühren."
+    },
+    {
+     "tool": "Teigschaber",
+     "t": "Mehl ({Q flour}) mit Backpulver ({Q bakingpowder}) und einer Prise Salz zugeben und unterheben.",
+     "ok": "Kein trockenes Mehl mehr zu sehen; kleine Klümpchen sind in Ordnung.",
+     "warn": "Nicht zu lange rühren, sonst werden die Muffins fest und zäh."
+    },
+    {
+     "tool": "Muffinblech",
+     "t": "Die Förmchen zu zwei Dritteln füllen und backen. {BAKE 200 20}",
+     "ok": "Die Oberfläche ist goldbraun, ein Zahnstocher bleibt sauber."
+    },
+    {
+     "tool": "Kuchengitter",
+     "t": "Die Muffins 5 Min. in der Form abkühlen lassen, dann auf ein Gitter setzen.",
+     "par": "Halten sich im geschlossenen Behälter 4 Tage."
+    }
    ],
-   "swap": "Eine Handvoll Beeren oder geriebenen Apfel dazu. Kefir — Joghurt."
+   "swap": "Eine Handvoll Beeren oder geriebenen Apfel dazugeben. Kefir — Joghurt."
   }
  }
 }

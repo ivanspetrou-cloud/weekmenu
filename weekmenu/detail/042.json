@@ -2,268 +2,700 @@
  "wb-tomato-onion-salad": {
   "ru": {
    "prep": [
-    ["tomato", "нарежь крупными кубиками"],
-    ["cucumber", "нарежь кубиками"],
-    ["redonion", "нарежь тонкими полукольцами и залей холодной водой на 5 минут"],
-    ["olives", "нарежь кольцами"],
-    ["greenonion", "порежь"]
+    [
+     "tomato",
+     "нарежь крупными кубиками 2 см"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами и залей холодной водой на 5 мин"
+    ],
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Слей воду с лука ({Q redonion}).", "why": "Холодная вода снимает резкость, лук остаётся хрустящим."},
-    {"t": "Сложи помидоры ({Q tomato}), огурец ({Q cucumber}), лук и маслины ({Q olives}) в миску."},
-    {"t": "Заправь лимонным соком ({Q lemon}), каплей уксуса ({Q vinegar}), маслом ({Q oil}), солью и перцем прямо перед подачей."},
-    {"t": "Посыпь зелёным луком ({Q greenonion})."}
+    {
+     "tool": "Сито",
+     "t": "Слей воду с лука ({Q redonion}).",
+     "why": "Холодная вода снимает резкость, а лук остаётся хрустящим."
+    },
+    {
+     "tool": "Миска",
+     "t": "Сложи в миску помидоры ({Q tomato}), огурец ({Q cucumber}), лук и маслины ({Q olives})."
+    },
+    {
+     "t": "Заправь лимонным соком ({Q lemon}), каплей уксуса ({Q vinegar}), маслом ({Q oil}), солью и перцем прямо перед подачей.",
+     "warn": "Если посолить заранее, помидоры пустят сок и салат станет водянистым."
+    },
+    {
+     "t": "Посыпь зелёным луком ({Q greenonion})."
+    }
    ],
    "swap": "Добавь брынзу или фету — получится греческий салат."
   },
   "en": {
    "prep": [
-    ["tomato", "cut into large chunks"],
-    ["cucumber", "dice"],
-    ["redonion", "slice thinly and soak in cold water for 5 minutes"],
-    ["olives", "slice into rings"],
-    ["greenonion", "chop"]
+    [
+     "tomato",
+     "cut into 2 cm chunks"
+    ],
+    [
+     "cucumber",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "redonion",
+     "slice into thin half-moons and soak in cold water for 5 min"
+    ],
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Drain the onion ({Q redonion}).", "why": "Cold water takes the edge off while the onion stays crunchy."},
-    {"t": "Put the tomato ({Q tomato}), cucumber ({Q cucumber}), onion and olives ({Q olives}) in a bowl."},
-    {"t": "Dress with the lemon juice ({Q lemon}), a drop of vinegar ({Q vinegar}), oil ({Q oil}), salt and pepper just before serving."},
-    {"t": "Sprinkle with the green onion ({Q greenonion})."}
+    {
+     "tool": "Sieve",
+     "t": "Drain the onion ({Q redonion}).",
+     "why": "Cold water takes the edge off while the onion stays crisp."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Put the tomatoes ({Q tomato}), cucumber ({Q cucumber}), onion and olives ({Q olives}) in a bowl."
+    },
+    {
+     "t": "Dress with the lemon juice ({Q lemon}), a drop of vinegar ({Q vinegar}), the oil ({Q oil}), salt and pepper just before serving.",
+     "warn": "Salted ahead, the tomatoes release their juice and the salad turns watery."
+    },
+    {
+     "t": "Sprinkle with green onion ({Q greenonion})."
+    }
    ],
-   "swap": "Add feta to make a Greek salad."
+   "swap": "Add feta for a Greek salad."
   },
   "de": {
    "prep": [
-    ["tomato", "in große Stücke schneiden"],
-    ["cucumber", "würfeln"],
-    ["redonion", "in dünne Halbringe schneiden und 5 Minuten in kaltes Wasser legen"],
-    ["olives", "in Ringe schneiden"],
-    ["greenonion", "hacken"]
+    [
+     "tomato",
+     "in 2 cm große Stücke schneiden"
+    ],
+    [
+     "cucumber",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "in dünne Halbringe schneiden und 5 Min. in kaltes Wasser legen"
+    ],
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Die Zwiebel ({Q redonion}) abgießen.", "why": "Kaltes Wasser nimmt die Schärfe, die Zwiebel bleibt knackig."},
-    {"t": "Tomaten ({Q tomato}), Gurke ({Q cucumber}), Zwiebel und Oliven ({Q olives}) in eine Schüssel geben."},
-    {"t": "Kurz vor dem Servieren mit Zitronensaft ({Q lemon}), einem Tropfen Essig ({Q vinegar}), Öl ({Q oil}), Salz und Pfeffer anmachen."},
-    {"t": "Mit Frühlingszwiebel ({Q greenonion}) bestreuen."}
+    {
+     "tool": "Sieb",
+     "t": "Die Zwiebel ({Q redonion}) abgießen.",
+     "why": "Kaltes Wasser nimmt die Schärfe, die Zwiebel bleibt knackig."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Tomaten ({Q tomato}), Gurke ({Q cucumber}), Zwiebel und Oliven ({Q olives}) in eine Schüssel geben."
+    },
+    {
+     "t": "Erst kurz vor dem Servieren mit Zitronensaft ({Q lemon}), einem Spritzer Essig ({Q vinegar}), Öl ({Q oil}), Salz und Pfeffer anmachen.",
+     "warn": "Zu früh gesalzen, ziehen die Tomaten Wasser und der Salat wird wässrig."
+    },
+    {
+     "t": "Mit Frühlingszwiebel ({Q greenonion}) bestreuen."
+    }
    ],
-   "swap": "Feta dazu — schon ist es ein griechischer Salat."
+   "swap": "Mit Feta wird daraus ein griechischer Salat."
   }
  },
  "wb-sesame-asparagus": {
   "ru": {
    "prep": [
-    ["asparagus", "обломи жёсткие концы — стебель сам ломается там, где кончается мягкая часть"],
-    ["", "Вскипяти подсоленную воду и приготовь миску воды со льдом."]
+    [
+     "asparagus",
+     "обломи жёсткие концы — стебель сам сломается там, где кончается мягкая часть"
+    ],
+    [
+     "",
+     "Вскипяти подсоленную воду и приготовь миску воды со льдом."
+    ]
    ],
    "steps": [
-    {"t": "Опусти спаржу ({Q asparagus}) в кипящую воду. {BOIL 3}", "fire": "high", "ok": "Яркая зелёная, гнётся, но ещё хрустит."},
-    {"t": "Сразу переложи в ледяную воду на минуту и обсуши.", "why": "Лёд останавливает приготовление и сохраняет ярко-зелёный цвет."},
-    {"t": "Подсуши кунжут ({Q sesame}) на сухой сковороде. {FRY 2}", "fire": "mid", "ok": "Кунжут золотистый и пахнет орехом."},
-    {"t": "Полей спаржу соевым соусом ({Q soy}) и маслом ({Q oil}), посыпь кунжутом."}
+    {
+     "tool": "Кастрюля",
+     "t": "Опусти спаржу ({Q asparagus}) в кипящую воду. {BOIL 3}",
+     "fire": "high",
+     "ok": "Спаржа ярко-зелёная, гнётся, но ещё упругая."
+    },
+    {
+     "tool": "Миска с ледяной водой, полотенце",
+     "t": "Сразу переложи спаржу в ледяную воду на 1 мин и обсуши.",
+     "why": "Лёд останавливает варку и сохраняет ярко-зелёный цвет."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Подсуши кунжут ({Q sesame}), помешивая. {FRY 2}",
+     "fire": "mid",
+     "ok": "Кунжут золотистый и пахнет орехом."
+    },
+    {
+     "t": "Полей спаржу соевым соусом ({Q soy}) и маслом ({Q oil}) и посыпь кунжутом."
+    }
    ],
-   "swap": "Спаржа — стручковой фасолью или брокколи. Добавь каплю мёда в соус."
+   "swap": "Спаржу — стручковой фасолью или брокколи. В соус можно добавить каплю мёда."
   },
   "en": {
    "prep": [
-    ["asparagus", "snap off the woody ends — the stalk breaks naturally where the tender part ends"],
-    ["", "Bring salted water to the boil and have a bowl of iced water ready."]
+    [
+     "asparagus",
+     "snap off the woody ends — the stalk breaks right where the tender part ends"
+    ],
+    [
+     "",
+     "Bring salted water to a boil and have a bowl of ice water ready."
+    ]
    ],
    "steps": [
-    {"t": "Drop the asparagus ({Q asparagus}) into the boiling water. {BOIL 3}", "fire": "high", "ok": "Bright green, bends but still has crunch."},
-    {"t": "Move straight into the iced water for a minute, then pat dry.", "why": "The ice stops the cooking and keeps the colour bright."},
-    {"t": "Toast the sesame ({Q sesame}) in a dry pan. {FRY 2}", "fire": "mid", "ok": "The sesame is golden and smells nutty."},
-    {"t": "Drizzle the asparagus with the soy sauce ({Q soy}) and oil ({Q oil}) and sprinkle with the sesame."}
+    {
+     "tool": "Pot",
+     "t": "Drop the asparagus ({Q asparagus}) into the boiling water. {BOIL 3}",
+     "fire": "high",
+     "ok": "The asparagus is bright green and bends but still has bite."
+    },
+    {
+     "tool": "Bowl of ice water, towel",
+     "t": "Move it straight into the ice water for 1 min, then pat dry.",
+     "why": "The ice stops the cooking and keeps the color bright."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Toast the sesame seeds ({Q sesame}), stirring. {FRY 2}",
+     "fire": "mid",
+     "ok": "The sesame is golden and smells nutty."
+    },
+    {
+     "t": "Drizzle the asparagus with the soy sauce ({Q soy}) and oil ({Q oil}) and sprinkle with the sesame."
+    }
    ],
    "swap": "Asparagus — green beans or broccoli. Add a drop of honey to the sauce."
   },
   "de": {
    "prep": [
-    ["asparagus", "die holzigen Enden abbrechen — die Stange bricht dort, wo der zarte Teil endet"],
-    ["", "Salzwasser aufkochen und eine Schüssel Eiswasser bereitstellen."]
+    [
+     "asparagus",
+     "die holzigen Enden abbrechen — die Stange bricht genau dort, wo der zarte Teil endet"
+    ],
+    [
+     "",
+     "Salzwasser aufkochen und eine Schüssel Eiswasser bereitstellen."
+    ]
    ],
    "steps": [
-    {"t": "Den Spargel ({Q asparagus}) ins kochende Wasser geben. {BOIL 3}", "fire": "high", "ok": "Leuchtend grün, biegsam, aber noch bissfest."},
-    {"t": "Sofort eine Minute ins Eiswasser legen und trocken tupfen.", "why": "Das Eis stoppt das Garen und erhält die grüne Farbe."},
-    {"t": "Sesam ({Q sesame}) in einer trockenen Pfanne rösten. {FRY 2}", "fire": "mid", "ok": "Der Sesam ist goldbraun und duftet nussig."},
-    {"t": "Spargel mit Sojasoße ({Q soy}) und Öl ({Q oil}) beträufeln und mit Sesam bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Den Spargel ({Q asparagus}) ins kochende Wasser geben. {BOIL 3}",
+     "fire": "high",
+     "ok": "Der Spargel ist leuchtend grün, biegt sich, hat aber noch Biss."
+    },
+    {
+     "tool": "Schüssel mit Eiswasser, Tuch",
+     "t": "Sofort 1 Min. ins Eiswasser legen und trocken tupfen.",
+     "why": "Das Eis stoppt das Garen und erhält die leuchtende Farbe."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Den Sesam ({Q sesame}) unter Rühren rösten. {FRY 2}",
+     "fire": "mid",
+     "ok": "Der Sesam ist goldgelb und duftet nussig."
+    },
+    {
+     "t": "Den Spargel mit Sojasoße ({Q soy}) und Öl ({Q oil}) beträufeln und mit dem Sesam bestreuen."
+    }
    ],
-   "swap": "Spargel — grüne Bohnen oder Brokkoli. Einen Tropfen Honig in die Soße."
+   "swap": "Spargel — grüne Bohnen oder Brokkoli. Einen Tropfen Honig in die Soße geben."
   }
  },
  "wb-herbed-corn": {
   "ru": {
    "prep": [
-    ["butter", "достань заранее, чтобы размягчилось"],
-    ["parsley", "мелко порежь"],
-    ["greenonion", "мелко порежь"],
-    ["corn", "слей жидкость и обсуши"]
+    [
+     "butter",
+     "достань заранее, чтобы оно размягчилось"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "corn",
+     "слей жидкость и обсуши"
+    ]
    ],
    "steps": [
-    {"t": "Разомни масло ({Q butter}) с петрушкой ({Q parsley}), зелёным луком ({Q greenonion}), тимьяном и щепоткой хлопьев чили."},
-    {"t": "Положи травяное масло на сковороду и прогрей в нём кукурузу ({Q corn}). {FRY 4}", "fire": "mid", "ok": "Часть зёрен слегка подрумянилась.", "why": "Лёгкая карамелизация даёт кукурузе вкус, как на гриле."},
-    {"t": "Посоли и подавай тёплой."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни масло ({Q butter}) с петрушкой ({Q parsley}), зелёным луком ({Q greenonion}), тимьяном и щепоткой хлопьев чили."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи травяное масло и прогрей в нём кукурузу ({Q corn}), помешивая. {FRY 4}",
+     "fire": "mid",
+     "ok": "Часть зёрен слегка зарумянилась.",
+     "why": "Лёгкая карамелизация даёт кукурузе вкус, как с гриля."
+    },
+    {
+     "t": "Посоли и подавай тёплой."
+    }
    ],
-   "swap": "Консервированная кукуруза — початками: отвари их и намажь травяным маслом."
+   "swap": "Вместо консервированной кукурузы — початки: отвари их и намажь травяным маслом."
   },
   "en": {
    "prep": [
-    ["butter", "take out ahead to soften"],
-    ["parsley", "chop finely"],
-    ["greenonion", "chop finely"],
-    ["corn", "drain and pat dry"]
+    [
+     "butter",
+     "take out ahead to soften"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "corn",
+     "drain and pat dry"
+    ]
    ],
    "steps": [
-    {"t": "Mash the butter ({Q butter}) with the parsley ({Q parsley}), green onion ({Q greenonion}), thyme and a pinch of chilli flakes."},
-    {"t": "Put the herb butter in a pan and warm the corn ({Q corn}) in it. {FRY 4}", "fire": "mid", "ok": "Some kernels have browned slightly.", "why": "A little caramelisation gives the corn a grilled flavour."},
-    {"t": "Salt and serve warm."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the butter ({Q butter}) with the parsley ({Q parsley}), green onion ({Q greenonion}), thyme and a pinch of chili flakes."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the herb butter and heat the corn ({Q corn}) in it, stirring. {FRY 4}",
+     "fire": "mid",
+     "ok": "Some kernels are lightly browned.",
+     "why": "A little caramelization gives the corn a grilled flavor."
+    },
+    {
+     "t": "Season with salt and serve warm."
+    }
    ],
-   "swap": "Canned corn — corn cobs: boil them and spread with the herb butter."
+   "swap": "Instead of canned corn, boil corn on the cob and spread with the herb butter."
   },
   "de": {
    "prep": [
-    ["butter", "rechtzeitig herausnehmen, damit sie weich wird"],
-    ["parsley", "fein hacken"],
-    ["greenonion", "fein hacken"],
-    ["corn", "abtropfen lassen und trocken tupfen"]
+    [
+     "butter",
+     "rechtzeitig herausnehmen, damit sie weich wird"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "corn",
+     "abtropfen lassen und trocken tupfen"
+    ]
    ],
    "steps": [
-    {"t": "Butter ({Q butter}) mit Petersilie ({Q parsley}), Frühlingszwiebel ({Q greenonion}), Thymian und einer Prise Chiliflocken verkneten."},
-    {"t": "Die Kräuterbutter in eine Pfanne geben und den Mais ({Q corn}) darin erwärmen. {FRY 4}", "fire": "mid", "ok": "Einige Körner sind leicht gebräunt.", "why": "Etwas Karamellisierung gibt dem Mais Grillaroma."},
-    {"t": "Salzen und warm servieren."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Butter ({Q butter}) mit Petersilie ({Q parsley}), Frühlingszwiebel ({Q greenonion}), Thymian und einer Prise Chiliflocken verkneten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Kräuterbutter schmelzen und den Mais ({Q corn}) darin unter Rühren erhitzen. {FRY 4}",
+     "fire": "mid",
+     "ok": "Einige Körner sind leicht gebräunt.",
+     "why": "Leichte Karamellisierung gibt dem Mais Grillaroma."
+    },
+    {
+     "t": "Salzen und warm servieren."
+    }
    ],
-   "swap": "Dosenmais — Maiskolben: kochen und mit der Kräuterbutter bestreichen."
+   "swap": "Statt Dosenmais Maiskolben kochen und mit der Kräuterbutter bestreichen."
   }
  },
  "wb-mushroom-toast": {
   "ru": {
    "prep": [
-    ["mushrooms", "протри щёткой и нарежь пластинами 5 мм"],
-    ["onion", "нарежь мелко"],
-    ["garlic", "нарежь тонко"],
-    ["parsley", "порежь"]
+    [
+     "mushrooms",
+     "протри щёткой и нарежь пластинами 5 мм"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}) 2 минуты.", "fire": "mid"},
-    {"t": "Прибавь огонь, добавь грибы ({Q mushrooms}) и не трогай первые 2 минуты, затем добавь чеснок. {FRY 8}", "fire": "high", "ok": "Грибы золотистые, жидкость полностью выпарилась.", "why": "Грибы не солим до румяности: соль вытягивает сок, и они тушатся, а не жарятся."},
-    {"t": "Посоли и поперчи."},
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread})."]},
-    {"t": "Выложи грибы на тост и посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}). {FRY 2}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным."
+    },
+    {
+     "t": "Прибавь огонь, выложи грибы ({Q mushrooms}) и не трогай их первые 2 мин, затем добавь чеснок. {FRY 8}",
+     "fire": "high",
+     "ok": "Грибы золотистые, жидкость полностью выпарилась.",
+     "warn": "Не соли грибы, пока они не зарумянятся: соль вытягивает сок, и грибы тушатся, а не жарятся."
+    },
+    {
+     "t": "Посоли и поперчи."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Выложи грибы на тост и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Добавь ложку сметаны к грибам или яйцо пашот сверху."
+   "swap": "Добавь к грибам 1 ст. л. сметаны или положи сверху яйцо пашот."
   },
   "en": {
    "prep": [
-    ["mushrooms", "brush clean and slice 5 mm thick"],
-    ["onion", "chop finely"],
-    ["garlic", "slice thinly"],
-    ["parsley", "chop"]
+    [
+     "mushrooms",
+     "brush clean and slice 5 mm thick"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}) for 2 minutes.", "fire": "mid"},
-    {"t": "Turn up the heat, add the mushrooms ({Q mushrooms}) and leave them alone for 2 minutes, then add the garlic. {FRY 8}", "fire": "high", "ok": "The mushrooms are golden and all the liquid has evaporated.", "why": "Don’t salt until browned: salt draws out juice and they stew instead of fry."},
-    {"t": "Season with salt and pepper."},
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread})."]},
-    {"t": "Pile the mushrooms on the toast and sprinkle with parsley ({Q parsley})."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}). {FRY 2}",
+     "fire": "mid",
+     "ok": "The onion is translucent."
+    },
+    {
+     "t": "Turn up the heat, add the mushrooms ({Q mushrooms}) and leave them alone for the first 2 min, then add the garlic. {FRY 8}",
+     "fire": "high",
+     "ok": "The mushrooms are golden and all the liquid has cooked off.",
+     "warn": "Don't salt the mushrooms before they brown: salt draws out moisture and they steam instead of frying."
+    },
+    {
+     "t": "Season with salt and pepper."
+    },
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}"
+    },
+    {
+     "t": "Pile the mushrooms on the toast and sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Add a spoon of sour cream to the mushrooms or a poached egg on top."
+   "swap": "Stir 1 tbsp sour cream into the mushrooms or top with a poached egg."
   },
   "de": {
    "prep": [
-    ["mushrooms", "abbürsten und in 5 mm dicke Scheiben schneiden"],
-    ["onion", "fein hacken"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["parsley", "hacken"]
+    [
+     "mushrooms",
+     "mit einer Bürste säubern und in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Die Zwiebel ({Q onion}) 2 Minuten im Öl ({Q oil}) braten.", "fire": "mid"},
-    {"t": "Hitze erhöhen, Pilze ({Q mushrooms}) dazugeben und 2 Minuten nicht rühren, dann den Knoblauch dazu. {FRY 8}", "fire": "high", "ok": "Die Pilze sind goldbraun und die Flüssigkeit ist vollständig verdampft.", "why": "Erst nach dem Bräunen salzen: Salz zieht Saft, und die Pilze schmoren statt zu braten."},
-    {"t": "Salzen und pfeffern."},
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten."]},
-    {"t": "Pilze auf den Toast geben und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) andünsten. {FRY 2}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig."
+    },
+    {
+     "t": "Die Hitze erhöhen, die Pilze ({Q mushrooms}) hineingeben und 2 Min. nicht bewegen, dann den Knoblauch zugeben. {FRY 8}",
+     "fire": "high",
+     "ok": "Die Pilze sind goldbraun, die Flüssigkeit ist ganz verdampft.",
+     "warn": "Pilze erst salzen, wenn sie gebräunt sind: Salz zieht Wasser, und sie dünsten statt zu braten."
+    },
+    {
+     "t": "Salzen und pfeffern."
+    },
+    {
+     "t": "Das Brot ({Q bread}) rösten. {TOAST}"
+    },
+    {
+     "t": "Die Pilze auf den Toast geben und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Einen Löffel Schmand zu den Pilzen oder ein pochiertes Ei obendrauf."
+   "swap": "1 EL Schmand unter die Pilze rühren oder ein pochiertes Ei obendrauf legen."
   }
  },
  "wb-nut-mix": {
   "ru": {
    "prep": [
-    ["garlic", "натри"],
-    ["", "Застели противень пергаментом и разогрей духовку."]
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Застели противень пергаментом и включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Растопи масло ({Q butter}) с чесноком ({Q garlic}), паприкой и солью.", "fire": "low"},
-    {"t": "Смешай миндаль ({Q almonds}), кешью ({Q cashew}), арахис ({Q peanuts}), хлопья ({Q oats}) и семечки ({Q seeds}), полей маслом и перемешай."},
-    {"t": "Распредели по противню одним слоем. {BAKE 150 20}", "sub": ["Перемешай каждые 7 минут."], "ok": "Хлопья золотистые, орехи пахнут жареным.", "why": "Низкая температура прожаривает орехи насквозь и не сжигает паприку."},
-    {"t": "Остуди на противне — смесь станет хрустящей. Храни в банке.", "par": "Хранится 2 недели."}
+    {
+     "tool": "Ковшик",
+     "t": "Растопи сливочное масло ({Q butter}) с чесноком ({Q garlic}), паприкой и солью.",
+     "fire": "low"
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай миндаль ({Q almonds}), кешью ({Q cashew}), арахис ({Q peanuts}), хлопья ({Q oats}) и семечки ({Q seeds}), полей маслом и перемешай."
+    },
+    {
+     "tool": "Противень",
+     "t": "Распредели смесь по противню в один слой и запекай. {BAKE 150 20}",
+     "sub": [
+      "Перемешивай каждые 7 мин."
+     ],
+     "ok": "Хлопья золотистые, орехи пахнут жареным.",
+     "why": "Низкая температура прожаривает орехи насквозь и не сжигает паприку."
+    },
+    {
+     "t": "Остуди смесь на противне — она станет хрустящей. Храни в банке.",
+     "par": "В закрытой банке смесь хранится 2 недели."
+    }
    ],
-   "swap": "Паприка — карри или корицей с мёдом для сладкой версии."
+   "swap": "Паприку — карри, а для сладкой версии — корицей с мёдом."
   },
   "en": {
    "prep": [
-    ["garlic", "grate"],
-    ["", "Line a tray with baking paper and preheat the oven."]
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "",
+     "Line a sheet pan with parchment and preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Melt the butter ({Q butter}) with the garlic ({Q garlic}), paprika and salt.", "fire": "low"},
-    {"t": "Mix the almonds ({Q almonds}), cashews ({Q cashew}), peanuts ({Q peanuts}), oats ({Q oats}) and seeds ({Q seeds}), pour over the butter and toss."},
-    {"t": "Spread on the tray in one layer. {BAKE 150 20}", "sub": ["Stir every 7 minutes."], "ok": "The oats are golden and the nuts smell toasted.", "why": "A low temperature roasts the nuts right through without burning the paprika."},
-    {"t": "Cool on the tray — the mix crisps up. Store in a jar.", "par": "Keeps 2 weeks."}
+    {
+     "tool": "Small saucepan",
+     "t": "Melt the butter ({Q butter}) with the garlic ({Q garlic}), paprika and salt.",
+     "fire": "low"
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the almonds ({Q almonds}), cashews ({Q cashew}), peanuts ({Q peanuts}), oats ({Q oats}) and seeds ({Q seeds}), pour over the butter and toss."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "Spread in a single layer on the pan and bake. {BAKE 150 20}",
+     "sub": [
+      "Stir every 7 min."
+     ],
+     "ok": "The oats are golden and the nuts smell toasty.",
+     "why": "A low oven toasts the nuts all the way through without burning the paprika."
+    },
+    {
+     "t": "Cool on the pan — the mix crisps up. Store in a jar.",
+     "par": "Keeps for 2 weeks in a closed jar."
+    }
    ],
    "swap": "Paprika — curry powder, or cinnamon and honey for a sweet version."
   },
   "de": {
    "prep": [
-    ["garlic", "reiben"],
-    ["", "Ein Blech mit Backpapier auslegen und den Ofen vorheizen."]
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Ein Backblech mit Backpapier auslegen und den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Butter ({Q butter}) mit Knoblauch ({Q garlic}), Paprikapulver und Salz zerlassen.", "fire": "low"},
-    {"t": "Mandeln ({Q almonds}), Cashews ({Q cashew}), Erdnüsse ({Q peanuts}), Haferflocken ({Q oats}) und Kerne ({Q seeds}) mischen, mit der Butter übergießen und durchmischen."},
-    {"t": "In einer Lage auf dem Blech verteilen. {BAKE 150 20}", "sub": ["Alle 7 Minuten umrühren."], "ok": "Die Flocken sind goldbraun und die Nüsse duften geröstet.", "why": "Niedrige Temperatur röstet die Nüsse durch, ohne das Paprikapulver zu verbrennen."},
-    {"t": "Auf dem Blech abkühlen lassen — die Mischung wird knusprig. Im Glas aufbewahren.", "par": "Hält sich 2 Wochen."}
+    {
+     "tool": "Kleiner Topf",
+     "t": "Die Butter ({Q butter}) mit Knoblauch ({Q garlic}), Paprika und Salz schmelzen.",
+     "fire": "low"
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Mandeln ({Q almonds}), Cashews ({Q cashew}), Erdnüsse ({Q peanuts}), Haferflocken ({Q oats}) und Kerne ({Q seeds}) mischen, mit der Butter übergießen und durchmischen."
+    },
+    {
+     "tool": "Backblech",
+     "t": "In einer Schicht auf dem Blech verteilen und rösten. {BAKE 150 20}",
+     "sub": [
+      "Alle 7 Min. umrühren."
+     ],
+     "ok": "Die Flocken sind goldgelb, die Nüsse duften geröstet.",
+     "why": "Bei niedriger Temperatur rösten die Nüsse durch, ohne dass der Paprika verbrennt."
+    },
+    {
+     "t": "Auf dem Blech abkühlen lassen — dabei wird die Mischung knusprig. Im Glas aufbewahren.",
+     "par": "Hält sich im geschlossenen Glas 2 Wochen."
+    }
    ],
-   "swap": "Paprika — Curry, oder Zimt mit Honig für eine süße Variante."
+   "swap": "Paprika — Currypulver, für eine süße Variante Zimt mit Honig."
   }
  },
  "wb-polish-cauliflower": {
   "ru": {
    "prep": [
-    ["cauliflower", "разбери на соцветия одного размера"],
-    ["dill", "мелко порежь"]
+    [
+     "cauliflower",
+     "разбери на соцветия одного размера"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "{STEAM 10}", "sub": ["Приготовь соцветия капусты ({Q cauliflower})."], "ok": "Нож входит в ножку легко, но соцветие не разваливается."},
-    {"t": "Растопи масло ({Q butter}) и обжарь в нём сухари ({Q breadcrumbs}). {FRY 3}", "fire": "mid", "ok": "Сухари золотисто-коричневые и пахнут орехом.", "why": "Это и есть «по-польски» — румяные сухари в сливочном масле."},
-    {"t": "Посоли капусту и посыпь горячими сухарями вместе с маслом."},
-    {"t": "Сверху посыпь укропом ({Q dill})."}
+    {
+     "tool": "Пароварка или кастрюля с вкладышем",
+     "t": "Приготовь соцветия капусты ({Q cauliflower}) на пару. {STEAM 10}",
+     "ok": "Нож входит в ножку легко, но соцветие не разваливается."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь в нём сухари ({Q breadcrumbs}), помешивая. {FRY 3}",
+     "fire": "mid",
+     "ok": "Сухари золотисто-коричневые и пахнут орехом.",
+     "why": "Это и есть «по-польски»: румяные сухари в сливочном масле."
+    },
+    {
+     "t": "Посоли капусту и посыпь горячими сухарями вместе с маслом."
+    },
+    {
+     "t": "Посыпь укропом ({Q dill})."
+    }
    ],
-   "swap": "Добавь рубленое варёное яйцо к сухарям. Цветная капуста — брокколи."
+   "swap": "Добавь к сухарям рубленое варёное яйцо. Цветную капусту — брокколи."
   },
   "en": {
    "prep": [
-    ["cauliflower", "break into even florets"],
-    ["dill", "chop finely"]
+    [
+     "cauliflower",
+     "break into florets of the same size"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "{STEAM 10}", "sub": ["Cook the cauliflower ({Q cauliflower}) florets."], "ok": "A knife goes into the stalk easily but the florets hold together."},
-    {"t": "Melt the butter ({Q butter}) and fry the breadcrumbs ({Q breadcrumbs}) in it. {FRY 3}", "fire": "mid", "ok": "The crumbs are golden brown and smell nutty.", "why": "That’s what “Polish style” means — crumbs browned in butter."},
-    {"t": "Salt the cauliflower and spoon over the hot crumbs with their butter."},
-    {"t": "Sprinkle with the dill ({Q dill})."}
+    {
+     "tool": "Steamer",
+     "t": "Steam the cauliflower florets ({Q cauliflower}). {STEAM 10}",
+     "ok": "A knife slides easily into the stem, but the florets hold together."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}) and toast the breadcrumbs ({Q breadcrumbs}) in it, stirring. {FRY 3}",
+     "fire": "mid",
+     "ok": "The crumbs are golden brown and smell nutty.",
+     "why": "That's what makes it Polish style: browned crumbs in butter."
+    },
+    {
+     "t": "Salt the cauliflower and spoon over the hot crumbs with all the butter."
+    },
+    {
+     "t": "Sprinkle with dill ({Q dill})."
+    }
    ],
-   "swap": "Add chopped boiled egg to the crumbs. Cauliflower — broccoli."
+   "swap": "Add a chopped hard-boiled egg to the crumbs. Cauliflower — broccoli."
   },
   "de": {
    "prep": [
-    ["cauliflower", "in gleich große Röschen teilen"],
-    ["dill", "fein hacken"]
+    [
+     "cauliflower",
+     "in gleich große Röschen teilen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "{STEAM 10}", "sub": ["Die Blumenkohlröschen ({Q cauliflower}) garen."], "ok": "Ein Messer gleitet leicht in den Stiel, die Röschen bleiben ganz."},
-    {"t": "Butter ({Q butter}) zerlassen und die Semmelbrösel ({Q breadcrumbs}) darin rösten. {FRY 3}", "fire": "mid", "ok": "Die Brösel sind goldbraun und duften nussig.", "why": "Genau das heißt „polnische Art“ — in Butter gebräunte Brösel."},
-    {"t": "Den Blumenkohl salzen und die heißen Brösel mit der Butter darübergeben."},
-    {"t": "Mit Dill ({Q dill}) bestreuen."}
+    {
+     "tool": "Dampfgarer oder Topf mit Dämpfeinsatz",
+     "t": "Die Blumenkohlröschen ({Q cauliflower}) dämpfen. {STEAM 10}",
+     "ok": "Der Strunk lässt sich leicht einstechen, die Röschen zerfallen aber nicht."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und die Semmelbrösel ({Q breadcrumbs}) darin unter Rühren rösten. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Brösel sind goldbraun und duften nussig.",
+     "why": "Genau das ist „polnische Art“: gebräunte Brösel in Butter."
+    },
+    {
+     "t": "Den Blumenkohl salzen und die heißen Brösel samt Butter darübergeben."
+    },
+    {
+     "t": "Mit Dill ({Q dill}) bestreuen."
+    }
    ],
-   "swap": "Gehacktes gekochtes Ei zu den Bröseln. Blumenkohl — Brokkoli."
+   "swap": "Ein gehacktes hartgekochtes Ei zu den Bröseln geben. Blumenkohl — Brokkoli."
   }
  }
 }
