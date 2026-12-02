@@ -2,294 +2,930 @@
  "wb-chicken-lemon-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["celery", "нарежь"],
-    ["garlic", "нарежь"],
-    ["lemon", "сними цедру и выжми сок"],
-    ["rice", "промой"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 450} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "lemon",
+     "сними цедру и выжми сок"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 450} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Доведи бульон до кипения с луком ({Q onion}), сельдереем ({Q celery}), чесноком, тимьяном и розмарином.", "fire": "mid"},
-    {"t": "Положи курицу ({Q chicken}) и рис ({Q rice}). {BOIL 15}", "fire": "low", "ok": "Курица белая в самом толстом месте, рис мягкий."},
-    {"t": "Достань курицу, разбери вилками на волокна и верни в суп."},
-    {"t": "Влей сливки ({Q cream}), лимонный сок и цедру ({Q lemon}), прогрей, не кипятя.", "fire": "low", "why": "Лимон добавляем в конце: при кипении он горчит, а сливки могут свернуться."},
-    {"t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи бульон до кипения с луком ({Q onion}), сельдереем ({Q celery}), чесноком, тимьяном и розмарином.",
+     "fire": "mid"
+    },
+    {
+     "t": "Положи курицу ({Q chicken}) и рис ({Q rice}). {BOIL 15}",
+     "fire": "low",
+     "ok": "Курица белая в самом толстом месте, рис мягкий."
+    },
+    {
+     "tool": "Две вилки",
+     "t": "Достань курицу, разбери вилками на волокна и верни в суп."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), лимонный сок и цедру ({Q lemon}) и прогрей, не доводя до кипения.",
+     "fire": "low",
+     "warn": "Лимон добавляют в конце: при кипении он горчит, а сливки могут свернуться."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Сливки — взбитым яйцом с лимоном, как в греческом авголемоно."
+   "swap": "Сливки — взбитым с лимоном яйцом, как в греческом авголемоно."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["celery", "chop"],
-    ["garlic", "chop"],
-    ["lemon", "zest and squeeze"],
-    ["rice", "rinse"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 450} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "lemon",
+     "zest and squeeze the juice"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 450} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Bring the stock to the boil with the onion ({Q onion}), celery ({Q celery}), garlic, thyme and rosemary.", "fire": "mid"},
-    {"t": "Add the chicken ({Q chicken}) and rice ({Q rice}). {BOIL 15}", "fire": "low", "ok": "The chicken is white at the thickest point and the rice tender."},
-    {"t": "Lift out the chicken, shred with forks and return to the soup."},
-    {"t": "Pour in the cream ({Q cream}) and the lemon juice and zest ({Q lemon}) and heat without boiling.", "fire": "low", "why": "Lemon goes in at the end: boiled, it turns bitter and the cream may split."},
-    {"t": "Season and sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Pot",
+     "t": "Bring the stock to a boil with the onion ({Q onion}), celery ({Q celery}), garlic, thyme and rosemary.",
+     "fire": "mid"
+    },
+    {
+     "t": "Add the chicken ({Q chicken}) and rice ({Q rice}). {BOIL 15}",
+     "fire": "low",
+     "ok": "The thickest part of the chicken is white and the rice tender."
+    },
+    {
+     "tool": "Two forks",
+     "t": "Lift out the chicken, shred with forks and return it to the soup."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}) and lemon juice and zest ({Q lemon}) and heat through without boiling.",
+     "fire": "low",
+     "warn": "Lemon goes in at the end: boiled, it turns bitter and the cream may curdle."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Cream — beaten egg with lemon, as in Greek avgolemono."
+   "swap": "Cream — egg beaten with lemon, as in Greek avgolemono."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["celery", "hacken"],
-    ["garlic", "hacken"],
-    ["lemon", "Schale abreiben und auspressen"],
-    ["rice", "waschen"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 450} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "lemon",
+     "die Schale abreiben und den Saft auspressen"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 450} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Brühe mit Zwiebel ({Q onion}), Sellerie ({Q celery}), Knoblauch, Thymian und Rosmarin aufkochen.", "fire": "mid"},
-    {"t": "Hähnchen ({Q chicken}) und Reis ({Q rice}) hineingeben. {BOIL 15}", "fire": "low", "ok": "Das Hähnchen ist an der dicksten Stelle weiß, der Reis weich."},
-    {"t": "Hähnchen herausnehmen, mit Gabeln zerzupfen und zurück in die Suppe geben."},
-    {"t": "Sahne ({Q cream}), Zitronensaft und -schale ({Q lemon}) dazugeben und erhitzen, ohne zu kochen.", "fire": "low", "why": "Zitrone kommt zum Schluss: gekocht wird sie bitter und die Sahne kann ausflocken."},
-    {"t": "Würzen und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Die Brühe mit Zwiebel ({Q onion}), Sellerie ({Q celery}), Knoblauch, Thymian und Rosmarin aufkochen.",
+     "fire": "mid"
+    },
+    {
+     "t": "Hähnchen ({Q chicken}) und Reis ({Q rice}) zugeben. {BOIL 15}",
+     "fire": "low",
+     "ok": "Das Hähnchen ist an der dicksten Stelle weiß, der Reis weich."
+    },
+    {
+     "tool": "Zwei Gabeln",
+     "t": "Das Hähnchen herausnehmen, mit Gabeln zerpflücken und zurück in die Suppe geben."
+    },
+    {
+     "t": "Sahne ({Q cream}), Zitronensaft und -abrieb ({Q lemon}) zugeben und erwärmen, ohne zu kochen.",
+     "fire": "low",
+     "warn": "Zitrone kommt zum Schluss: Gekocht wird sie bitter und die Sahne kann gerinnen."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Sahne — verquirltes Ei mit Zitrone, wie bei griechischer Avgolemono."
+   "swap": "Sahne — mit Zitrone verquirltes Ei, wie bei griechischer Avgolemono."
   }
  },
  "wb-aloo-gobi": {
   "ru": {
    "prep": [
-    ["potato", "нарежь кубиками 2 см"],
-    ["cauliflower", "разбери на соцветия"],
-    ["tomato", "нарежь мелко"],
-    ["cilantro", "порежь"]
+    [
+     "potato",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "cauliflower",
+     "разбери на соцветия"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Прогрей зиру в масле ({Q oil}) 30 секунд, добавь куркуму, кориандр и хлопья чили.", "fire": "mid", "ok": "Зира потрескивает и пахнет.", "why": "Специи раскрываются в горячем масле — это называется тадка."},
-    {"t": "Вмешай помидоры ({Q tomato}). {FRY 4}", "fire": "mid", "ok": "Помидоры размякли в соус."},
-    {"t": "Добавь картофель ({Q potato}) и капусту ({Q cauliflower}), посоли и влей воду ({ML 50}). {STEW 20}", "fire": "low", "sub": ["Под крышкой, переворачивай раз в 5 минут."], "ok": "Картофель мягкий, капуста держит форму."},
-    {"t": "Посыпь гарам масалой, сбрызни лимоном ({Q lemon}) и посыпь кинзой ({Q cilantro})."},
-    {"t": "Подавай с йогуртом ({Q yogurt}) и лепёшкой ({Q pita})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и прогрей в нём зиру 30 секунд, затем добавь куркуму, кориандр и хлопья чили.",
+     "fire": "mid",
+     "ok": "Зира потрескивает и дала аромат.",
+     "why": "Специи раскрываются в горячем масле — этот приём называется тадка."
+    },
+    {
+     "t": "Вмешай помидоры ({Q tomato}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Помидоры размякли в соус."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и капусту ({Q cauliflower}), посоли, влей воду ({ML 50}) и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Переворачивай овощи раз в 5 мин."
+     ],
+     "ok": "Нож входит в картофель легко, капуста держит форму."
+    },
+    {
+     "t": "Посыпь гарам масалой, сбрызни лимонным соком ({Q lemon}) и посыпь кинзой ({Q cilantro})."
+    },
+    {
+     "t": "Подавай с йогуртом ({Q yogurt}) и лепёшкой ({Q pita})."
+    }
    ],
-   "swap": "Добавь горошек. Лепёшка — рисом."
+   "swap": "Можно добавить горошек. Лепёшку — рисом."
   },
   "en": {
    "prep": [
-    ["potato", "cut into 2 cm cubes"],
-    ["cauliflower", "break into florets"],
-    ["tomato", "chop finely"],
-    ["cilantro", "chop"]
+    [
+     "potato",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "cauliflower",
+     "break into florets"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Warm the cumin in the oil ({Q oil}) for 30 seconds, then add turmeric, coriander and chilli flakes.", "fire": "mid", "ok": "The cumin crackles and smells.", "why": "Spices bloom in hot oil — this is called a tadka."},
-    {"t": "Stir in the tomatoes ({Q tomato}). {FRY 4}", "fire": "mid", "ok": "The tomatoes have softened into a sauce."},
-    {"t": "Add the potato ({Q potato}) and cauliflower ({Q cauliflower}), salt and add the water ({ML 50}). {STEW 20}", "fire": "low", "sub": ["Covered, turning every 5 minutes."], "ok": "The potato is soft and the cauliflower holds its shape."},
-    {"t": "Sprinkle with garam masala, squeeze over the lemon ({Q lemon}) and scatter with cilantro ({Q cilantro})."},
-    {"t": "Serve with the yogurt ({Q yogurt}) and flatbread ({Q pita})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and toast the cumin seeds for 30 seconds, then add the turmeric, coriander and chili flakes.",
+     "fire": "mid",
+     "ok": "The cumin crackles and is fragrant.",
+     "why": "Spices bloom in hot oil — this technique is called tadka."
+    },
+    {
+     "t": "Stir in the tomatoes ({Q tomato}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The tomatoes have softened into a sauce."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}) and cauliflower ({Q cauliflower}), salt, pour in the water ({ML 50}) and cover. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Turn the vegetables every 5 min."
+     ],
+     "ok": "The potatoes are tender when pierced and the cauliflower holds its shape."
+    },
+    {
+     "t": "Sprinkle with garam masala, squeeze over the lemon juice ({Q lemon}) and scatter with cilantro ({Q cilantro})."
+    },
+    {
+     "t": "Serve with the yogurt ({Q yogurt}) and flatbread ({Q pita})."
+    }
    ],
    "swap": "Add peas. Flatbread — rice."
   },
   "de": {
    "prep": [
-    ["potato", "in 2 cm große Würfel schneiden"],
-    ["cauliflower", "in Röschen teilen"],
-    ["tomato", "fein hacken"],
-    ["cilantro", "hacken"]
+    [
+     "potato",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "cauliflower",
+     "in Röschen teilen"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kreuzkümmel 30 Sekunden im Öl ({Q oil}) erhitzen, dann Kurkuma, Koriander und Chiliflocken dazugeben.", "fire": "mid", "ok": "Der Kreuzkümmel knistert und duftet.", "why": "Gewürze entfalten sich in heißem Öl — das nennt man Tadka."},
-    {"t": "Tomaten ({Q tomato}) einrühren. {FRY 4}", "fire": "mid", "ok": "Die Tomaten sind zu einer Soße zerfallen."},
-    {"t": "Kartoffel ({Q potato}) und Blumenkohl ({Q cauliflower}) dazugeben, salzen und Wasser ({ML 50}) angießen. {STEW 20}", "fire": "low", "sub": ["Mit Deckel, alle 5 Minuten wenden."], "ok": "Die Kartoffel ist weich, der Blumenkohl behält die Form."},
-    {"t": "Mit Garam Masala bestreuen, mit Zitrone ({Q lemon}) beträufeln und mit Koriander ({Q cilantro}) bestreuen."},
-    {"t": "Mit Joghurt ({Q yogurt}) und Fladenbrot ({Q pita}) servieren."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Kreuzkümmel 30 Sekunden darin rösten, dann Kurkuma, Koriander und Chiliflocken zugeben.",
+     "fire": "mid",
+     "ok": "Der Kreuzkümmel knistert und duftet.",
+     "why": "Gewürze entfalten sich in heißem Öl — diese Technik heißt Tadka."
+    },
+    {
+     "t": "Die Tomaten ({Q tomato}) einrühren. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind zu einer Soße zerfallen."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}) und Blumenkohl ({Q cauliflower}) zugeben, salzen, das Wasser ({ML 50}) angießen und zudecken. {STEW 20}",
+     "fire": "low",
+     "sub": [
+      "Das Gemüse alle 5 Min. wenden."
+     ],
+     "ok": "Die Kartoffeln lassen sich leicht einstechen, der Blumenkohl behält seine Form."
+    },
+    {
+     "t": "Mit Garam Masala bestreuen, mit Zitronensaft ({Q lemon}) beträufeln und mit Koriander ({Q cilantro}) bestreuen."
+    },
+    {
+     "t": "Mit Joghurt ({Q yogurt}) und Fladenbrot ({Q pita}) servieren."
+    }
    ],
-   "swap": "Erbsen dazu. Fladenbrot — Reis."
+   "swap": "Erbsen dazugeben. Fladenbrot — Reis."
   }
  },
  "wb-baingan-bartha": {
   "ru": {
    "prep": [
-    ["eggplant", "наколи вилкой"],
-    ["onion", "нарежь мелко"],
-    ["tomato", "нарежь мелко"],
-    ["chili", "мелко порежь"],
-    ["paneer", "нарежь кубиками 1,5 см"],
-    ["cilantro", "порежь"],
-    ["", "Разогрей духовку."]
+    [
+     "eggplant",
+     "наколи вилкой в нескольких местах"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "paneer",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Запеки баклажан ({Q eggplant}) целиком. {BAKE 220 35}", "sub": ["Переверни на середине."], "ok": "Кожица почерневшая, баклажан опал.", "why": "Обугленная кожица даёт мякоти дымный вкус — главное в бхарте."},
-    {"t": "Остуди, сними кожицу и разомни мякоть вилкой."},
-    {"t": "Обжарь лук ({Q onion}), зиру и чили ({Q chili}) на масле ({Q oil}), затем добавь помидор ({Q tomato}). {FRY 6}", "fire": "mid", "ok": "Помидоры размякли."},
-    {"t": "Вмешай баклажан, панир ({Q paneer}) и йогурт ({Q yogurt}), посоли. {STEW 5}", "fire": "low"},
-    {"t": "Посыпь кинзой ({Q cilantro}) и подавай с лепёшкой ({Q pita})."}
+    {
+     "tool": "Противень",
+     "t": "Запекай баклажан ({Q eggplant}) целиком. {BAKE 220 35}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Кожица почернела, баклажан опал.",
+     "why": "Обугленная кожица даёт мякоти дымный вкус — это главное в бхарте."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Остуди баклажан, сними кожицу и разомни мякоть вилкой."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с зирой и чили ({Q chili}), затем добавь помидор ({Q tomato}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Помидоры размякли."
+    },
+    {
+     "t": "Вмешай баклажан, панир ({Q paneer}) и йогурт ({Q yogurt}) и посоли. {STEW 5}",
+     "fire": "low",
+     "ok": "Смесь горячая и однородная."
+    },
+    {
+     "t": "Посыпь кинзой ({Q cilantro}) и подавай с лепёшкой ({Q pita})."
+    }
    ],
-   "swap": "Панир — брынзой или тофу. Духовка — газовая конфорка: обжарь баклажан прямо над огнём."
+   "swap": "Панир — брынзой или тофу. Вместо духовки баклажан можно обжечь прямо над газовой конфоркой."
   },
   "en": {
    "prep": [
-    ["eggplant", "prick with a fork"],
-    ["onion", "chop finely"],
-    ["tomato", "chop finely"],
-    ["chili", "chop finely"],
-    ["paneer", "cut into 1.5 cm cubes"],
-    ["cilantro", "chop"],
-    ["", "Preheat the oven."]
+    [
+     "eggplant",
+     "prick all over with a fork"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "paneer",
+     "cut into 1.5 cm cubes"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Roast the eggplant ({Q eggplant}) whole. {BAKE 220 35}", "sub": ["Turn halfway."], "ok": "The skin is blackened and the eggplant has collapsed.", "why": "The charred skin gives the flesh its smoky flavour — the heart of bharta."},
-    {"t": "Cool, peel and mash the flesh with a fork."},
-    {"t": "Fry the onion ({Q onion}), cumin and chilli ({Q chili}) in the oil ({Q oil}), then add the tomato ({Q tomato}). {FRY 6}", "fire": "mid", "ok": "The tomatoes have softened."},
-    {"t": "Stir in the eggplant, paneer ({Q paneer}) and yogurt ({Q yogurt}) and salt. {STEW 5}", "fire": "low"},
-    {"t": "Sprinkle with the cilantro ({Q cilantro}) and serve with the flatbread ({Q pita})."}
+    {
+     "tool": "Sheet pan",
+     "t": "Roast the eggplant ({Q eggplant}) whole. {BAKE 220 35}",
+     "sub": [
+      "Turn halfway through."
+     ],
+     "ok": "The skin is blackened and the eggplant has collapsed.",
+     "why": "Charred skin gives the flesh its smoky flavor — the heart of bharta."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Let it cool, peel off the skin and mash the flesh with a fork."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) with the cumin and chili ({Q chili}), then add the tomato ({Q tomato}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The tomatoes have softened."
+    },
+    {
+     "t": "Stir in the eggplant, paneer ({Q paneer}) and yogurt ({Q yogurt}) and salt. {STEW 5}",
+     "fire": "low",
+     "ok": "The mixture is hot and evenly combined."
+    },
+    {
+     "t": "Sprinkle with cilantro ({Q cilantro}) and serve with the flatbread ({Q pita})."
+    }
    ],
-   "swap": "Paneer — feta or tofu. Oven — a gas burner: char the eggplant right over the flame."
+   "swap": "Paneer — feta or tofu. Instead of the oven, char the eggplant directly over a gas flame."
   },
   "de": {
    "prep": [
-    ["eggplant", "mit einer Gabel einstechen"],
-    ["onion", "fein hacken"],
-    ["tomato", "fein hacken"],
-    ["chili", "fein hacken"],
-    ["paneer", "in 1,5 cm große Würfel schneiden"],
-    ["cilantro", "hacken"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "eggplant",
+     "mit einer Gabel rundum einstechen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "paneer",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Die Aubergine ({Q eggplant}) im Ganzen rösten. {BAKE 220 35}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Haut ist schwarz, die Aubergine zusammengefallen.", "why": "Die verkohlte Haut gibt dem Fruchtfleisch Rauchgeschmack — das Herz des Bharta."},
-    {"t": "Abkühlen lassen, schälen und das Fruchtfleisch mit der Gabel zerdrücken."},
-    {"t": "Zwiebel ({Q onion}), Kreuzkümmel und Chili ({Q chili}) im Öl ({Q oil}) braten, dann Tomate ({Q tomato}) dazugeben. {FRY 6}", "fire": "mid", "ok": "Die Tomaten sind weich."},
-    {"t": "Aubergine, Paneer ({Q paneer}) und Joghurt ({Q yogurt}) unterrühren und salzen. {STEW 5}", "fire": "low"},
-    {"t": "Mit Koriander ({Q cilantro}) bestreuen und mit Fladenbrot ({Q pita}) servieren."}
+    {
+     "tool": "Backblech",
+     "t": "Die Aubergine ({Q eggplant}) im Ganzen rösten. {BAKE 220 35}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Die Haut ist schwarz, die Aubergine zusammengefallen.",
+     "why": "Die verkohlte Haut gibt dem Fruchtfleisch rauchiges Aroma — das Wichtigste bei Bharta."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Abkühlen lassen, die Haut abziehen und das Fruchtfleisch mit der Gabel zerdrücken."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) mit Kreuzkümmel und Chili ({Q chili}) anbraten, dann die Tomate ({Q tomato}) zugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind weich."
+    },
+    {
+     "t": "Aubergine, Paneer ({Q paneer}) und Joghurt ({Q yogurt}) unterrühren und salzen. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Masse ist heiß und gleichmäßig."
+    },
+    {
+     "t": "Mit Koriander ({Q cilantro}) bestreuen und mit Fladenbrot ({Q pita}) servieren."
+    }
    ],
-   "swap": "Paneer — Feta oder Tofu. Ofen — Gasflamme: die Aubergine direkt über dem Feuer rösten."
+   "swap": "Paneer — Feta oder Tofu. Statt im Ofen die Aubergine direkt über der Gasflamme rösten."
   }
  },
  "wb-rajma": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["tomato", "нарежь мелко"],
-    ["chili", "порежь"],
-    ["garlic", "натри"],
-    ["ginger", "натри"],
-    ["beans", "слей и промой"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "beans",
+     "слей и промой"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 6}", "fire": "mid", "ok": "Лук золотистый."},
-    {"t": "Добавь чеснок, имбирь ({Q ginger}), чили ({Q chili}), гарам масалу и паприку, через 30 секунд — помидоры ({Q tomato}). {FRY 5}", "fire": "mid", "ok": "Получился густой соус, масло отделяется по краям."},
-    {"t": "Положи фасоль ({Q beans}), влей воду ({ML 150}) и раздави часть фасоли ложкой о стенку. {STEW 20}", "fire": "low", "ok": "Соус густой и кремовый.", "why": "Раздавленная фасоль загущает соус — так раджма становится бархатистой."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Посоли, поперчи и подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), помешивая. {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук золотистый."
+    },
+    {
+     "t": "Добавь чеснок, имбирь ({Q ginger}), чили ({Q chili}), гарам масалу и паприку, через 30 секунд — помидоры ({Q tomato}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Получился густой соус, по краям отделяется масло."
+    },
+    {
+     "tool": "Ложка",
+     "t": "Положи фасоль ({Q beans}), влей воду ({ML 150}), раздави часть фасоли ложкой о стенку и накрой крышкой. {STEW 20}",
+     "fire": "low",
+     "ok": "Соус густой и кремовый.",
+     "why": "Раздавленная фасоль загущает соус, и раджма становится бархатистой.",
+     "par": "Пока томится фасоль, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Посоли, поперчи и подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Красная фасоль — нутом (это будет чана масала)."
+   "swap": "Красную фасоль — нутом, тогда получится чана масала."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["tomato", "chop finely"],
-    ["chili", "chop"],
-    ["garlic", "grate"],
-    ["ginger", "grate"],
-    ["beans", "drain and rinse"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "beans",
+     "drain and rinse"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 6}", "fire": "mid", "ok": "The onion is golden."},
-    {"t": "Add the garlic, ginger ({Q ginger}), chilli ({Q chili}), garam masala and paprika; after 30 seconds add the tomatoes ({Q tomato}). {FRY 5}", "fire": "mid", "ok": "A thick sauce has formed with oil separating at the edges."},
-    {"t": "Add the beans ({Q beans}) and water ({ML 150}) and crush some beans against the side with a spoon. {STEW 20}", "fire": "low", "ok": "The sauce is thick and creamy.", "why": "Crushed beans thicken the sauce — that’s what makes rajma velvety."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Season and serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), stirring. {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is golden."
+    },
+    {
+     "t": "Add the garlic, ginger ({Q ginger}), chili ({Q chili}), garam masala and paprika, then after 30 seconds the tomatoes ({Q tomato}). {FRY 5}",
+     "fire": "mid",
+     "ok": "You have a thick sauce with oil separating at the edges."
+    },
+    {
+     "tool": "Spoon",
+     "t": "Add the beans ({Q beans}) and water ({ML 150}), crush some beans against the side with a spoon and cover. {STEW 20}",
+     "fire": "low",
+     "ok": "The sauce is thick and creamy.",
+     "why": "Crushed beans thicken the sauce and make rajma velvety.",
+     "par": "While the beans simmer, cook the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Season with salt and pepper and serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Kidney beans — chickpeas (making chana masala)."
+   "swap": "Kidney beans — chickpeas, and it becomes chana masala."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["tomato", "fein hacken"],
-    ["chili", "hacken"],
-    ["garlic", "reiben"],
-    ["ginger", "reiben"],
-    ["beans", "abgießen und abspülen"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "beans",
+     "abgießen und abspülen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "mid", "ok": "Die Zwiebel ist goldgelb."},
-    {"t": "Knoblauch, Ingwer ({Q ginger}), Chili ({Q chili}), Garam Masala und Paprikapulver dazugeben, nach 30 Sekunden Tomaten ({Q tomato}). {FRY 5}", "fire": "mid", "ok": "Es ist eine dicke Soße entstanden, am Rand tritt Öl aus."},
-    {"t": "Bohnen ({Q beans}) und Wasser ({ML 150}) dazugeben und einen Teil der Bohnen mit dem Löffel am Rand zerdrücken. {STEW 20}", "fire": "low", "ok": "Die Soße ist dick und cremig.", "why": "Zerdrückte Bohnen binden die Soße — so wird Rajma samtig."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Würzen und mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldgelb."
+    },
+    {
+     "t": "Knoblauch, Ingwer ({Q ginger}), Chili ({Q chili}), Garam Masala und Paprika zugeben, nach 30 Sekunden die Tomaten ({Q tomato}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Es entsteht eine dicke Soße, am Rand tritt Öl aus."
+    },
+    {
+     "tool": "Löffel",
+     "t": "Bohnen ({Q beans}) und Wasser ({ML 150}) zugeben, einen Teil der Bohnen mit dem Löffel am Rand zerdrücken und zudecken. {STEW 20}",
+     "fire": "low",
+     "ok": "Die Soße ist dick und cremig.",
+     "why": "Zerdrückte Bohnen binden die Soße, so wird Rajma samtig.",
+     "par": "Während die Bohnen köcheln, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
-   "swap": "Kidneybohnen — Kichererbsen (dann ist es Chana Masala)."
+   "swap": "Kidneybohnen — Kichererbsen, dann wird daraus Chana Masala."
   }
  },
  "wb-dal-makhani": {
   "ru": {
    "prep": [
-    ["greenlentils", "промой"],
-    ["onion", "нарежь мелко"],
-    ["ginger", "натри"],
-    ["garlic", "натри"],
-    ["tomato", "нарежь мелко или натри"],
-    ["beans", "слей"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "greenlentils",
+     "промой"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "tomato",
+     "мелко нарежь или натри на крупной тёрке"
+    ],
+    [
+     "beans",
+     "слей жидкость"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей чечевицу ({Q greenlentils}) водой ({ML 400}), добавь куркуму и лавровый лист. {BOIL 30}", "fire": "low", "ok": "Чечевица мягкая и начала развариваться."},
-    {"t": "Обжарь лук ({Q onion}), имбирь ({Q ginger}) и чеснок на масле ({Q butter}), добавь помидоры ({Q tomato}), гарам масалу и хлопья чили. {FRY 6}", "fire": "mid", "ok": "Соус густой."},
-    {"t": "Соедини с чечевицей, убери лавровый лист, добавь фасоль ({Q beans}) и раздави часть ложкой. {STEW 10}", "fire": "low", "ok": "Дал густой и кремовый."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Вмешай сливки ({Q cream}), посоли.", "why": "«Махани» — значит «с маслом»: масло и сливки делают дал бархатным."},
-    {"t": "Подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Залей чечевицу ({Q greenlentils}) водой ({ML 400}) и добавь куркуму и лавровый лист. {BOIL 30}",
+     "fire": "low",
+     "ok": "Чечевица мягкая и начала развариваться.",
+     "par": "Пока варится чечевица, приготовь соус."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}), обжарь лук ({Q onion}), имбирь ({Q ginger}) и чеснок, затем добавь помидоры ({Q tomato}), гарам масалу и хлопья чили. {FRY 6}",
+     "fire": "mid",
+     "ok": "Соус густой."
+    },
+    {
+     "tool": "Ложка",
+     "t": "Соедини соус с чечевицей, убери лавровый лист, добавь фасоль ({Q beans}) и раздави часть ложкой. {STEW 10}",
+     "fire": "low",
+     "ok": "Дал густой и кремовый.",
+     "par": "Пока томится дал, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Вмешай в дал сливки ({Q cream}) и посоли.",
+     "why": "«Махани» значит «с маслом»: масло и сливки делают дал бархатным."
+    },
+    {
+     "t": "Подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Зелёная чечевица — чёрной (урад), как в оригинале."
+   "swap": "Зелёную чечевицу — чёрной (урад), как в оригинале."
   },
   "en": {
    "prep": [
-    ["greenlentils", "rinse"],
-    ["onion", "chop finely"],
-    ["ginger", "grate"],
-    ["garlic", "grate"],
-    ["tomato", "chop finely or grate"],
-    ["beans", "drain"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "greenlentils",
+     "rinse"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "tomato",
+     "chop finely or grate coarsely"
+    ],
+    [
+     "beans",
+     "drain"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the lentils ({Q greenlentils}) with the water ({ML 400}) and add turmeric and a bay leaf. {BOIL 30}", "fire": "low", "ok": "The lentils are soft and starting to break down."},
-    {"t": "Fry the onion ({Q onion}), ginger ({Q ginger}) and garlic in the butter ({Q butter}), then add the tomatoes ({Q tomato}), garam masala and chilli flakes. {FRY 6}", "fire": "mid", "ok": "The sauce is thick."},
-    {"t": "Combine with the lentils, remove the bay leaf, add the beans ({Q beans}) and crush some with a spoon. {STEW 10}", "fire": "low", "ok": "The dal is thick and creamy."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Stir in the cream ({Q cream}) and salt.", "why": "“Makhani” means “buttery”: butter and cream make the dal velvety."},
-    {"t": "Serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot",
+     "t": "Cover the lentils ({Q greenlentils}) with the water ({ML 400}) and add the turmeric and bay leaf. {BOIL 30}",
+     "fire": "low",
+     "ok": "The lentils are soft and starting to break down.",
+     "par": "While the lentils cook, make the sauce."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}), ginger ({Q ginger}) and garlic, then add the tomatoes ({Q tomato}), garam masala and chili flakes. {FRY 6}",
+     "fire": "mid",
+     "ok": "The sauce is thick."
+    },
+    {
+     "tool": "Spoon",
+     "t": "Combine the sauce with the lentils, remove the bay leaf, add the beans ({Q beans}) and crush some with a spoon. {STEW 10}",
+     "fire": "low",
+     "ok": "The dal is thick and creamy.",
+     "par": "While the dal simmers, cook the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Stir the cream ({Q cream}) into the dal and salt.",
+     "why": "Makhani means buttery: butter and cream make the dal velvety."
+    },
+    {
+     "t": "Serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Green lentils — black urad dal, as in the original."
   },
   "de": {
    "prep": [
-    ["greenlentils", "abspülen"],
-    ["onion", "fein hacken"],
-    ["ginger", "reiben"],
-    ["garlic", "reiben"],
-    ["tomato", "fein hacken oder reiben"],
-    ["beans", "abgießen"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "greenlentils",
+     "waschen"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "tomato",
+     "fein schneiden oder grob reiben"
+    ],
+    [
+     "beans",
+     "abtropfen lassen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Linsen ({Q greenlentils}) mit Wasser ({ML 400}) bedecken, Kurkuma und Lorbeer dazugeben. {BOIL 30}", "fire": "low", "ok": "Die Linsen sind weich und zerfallen langsam."},
-    {"t": "Zwiebel ({Q onion}), Ingwer ({Q ginger}) und Knoblauch in Butter ({Q butter}) braten, dann Tomaten ({Q tomato}), Garam Masala und Chiliflocken dazugeben. {FRY 6}", "fire": "mid", "ok": "Die Soße ist dick."},
-    {"t": "Mit den Linsen vermengen, Lorbeer entfernen, Bohnen ({Q beans}) dazugeben und teilweise mit dem Löffel zerdrücken. {STEW 10}", "fire": "low", "ok": "Das Dal ist dick und cremig."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Sahne ({Q cream}) unterrühren und salzen.", "why": "„Makhani“ heißt „buttrig“: Butter und Sahne machen das Dal samtig."},
-    {"t": "Mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Topf",
+     "t": "Die Linsen ({Q greenlentils}) mit dem Wasser ({ML 400}) bedecken, Kurkuma und Lorbeerblatt zugeben. {BOIL 30}",
+     "fire": "low",
+     "ok": "Die Linsen sind weich und zerfallen langsam.",
+     "par": "Während die Linsen garen, die Soße zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen, Zwiebel ({Q onion}), Ingwer ({Q ginger}) und Knoblauch anbraten, dann Tomaten ({Q tomato}), Garam Masala und Chiliflocken zugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Soße ist dick."
+    },
+    {
+     "tool": "Löffel",
+     "t": "Die Soße mit den Linsen verbinden, das Lorbeerblatt entfernen, die Bohnen ({Q beans}) zugeben und einen Teil zerdrücken. {STEW 10}",
+     "fire": "low",
+     "ok": "Das Dal ist dick und cremig.",
+     "par": "Während das Dal köchelt, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) ins Dal rühren und salzen.",
+     "why": "Makhani heißt „mit Butter“: Butter und Sahne machen das Dal samtig."
+    },
+    {
+     "t": "Mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
    "swap": "Grüne Linsen — schwarze Urdbohnen, wie im Original."
   }
@@ -297,57 +933,198 @@
  "wb-kik-alicha": {
   "ru": {
    "prep": [
-    ["splitpeas", "промой в нескольких водах"],
-    ["onion", "нарежь очень мелко"],
-    ["garlic", "натри"],
-    ["ginger", "натри"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "splitpeas",
+     "промой в нескольких водах"
+    ],
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей горох ({Q splitpeas}) водой ({ML 400}). {BOIL 35}", "fire": "low", "sub": ["Снимай пену и помешивай."], "ok": "Горох мягкий и разваривается."},
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q butter}), затем добавь чеснок, имбирь ({Q ginger}), куркуму, зиру и паприку. {FRY 6}", "fire": "low", "ok": "Лук мягкий и жёлтый от куркумы.", "why": "«Алича» в Эфиопии — мягкие, неострые блюда; куркума даёт им жёлтый цвет."},
-    {"t": "Вмешай зажарку в горох, посоли. {STEW 10}", "fire": "low", "sub": ["Помешивай — густое рагу легко пригорает."], "ok": "Рагу густое, как пюре."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Подавай с рисом, посыпав кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля с толстым дном, шумовка",
+     "t": "Залей горох ({Q splitpeas}) водой ({ML 400}) и доведи до кипения. {BOIL 35}",
+     "fire": "low",
+     "sub": [
+      "Снимай пену и помешивай."
+     ],
+     "ok": "Горох мягкий и разваривается.",
+     "par": "Пока варится горох, приготовь зажарку."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и томи лук ({Q onion}), затем добавь чеснок, имбирь ({Q ginger}), куркуму, зиру и паприку. {FRY 6}",
+     "fire": "low",
+     "ok": "Лук мягкий и жёлтый от куркумы.",
+     "why": "«Алича» в Эфиопии — мягкие, неострые блюда, и куркума даёт им жёлтый цвет."
+    },
+    {
+     "t": "Вмешай зажарку в горох и посоли. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Помешивай — густое рагу легко пригорает."
+     ],
+     "ok": "Рагу густое, как пюре."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Подавай с рисом и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Рис — лепёшками. Горох — красной чечевицей (варить 15 минут)."
+   "swap": "Рис — лепёшками. Горох — красной чечевицей: её варят 15 мин."
   },
   "en": {
    "prep": [
-    ["splitpeas", "rinse in several changes of water"],
-    ["onion", "chop very finely"],
-    ["garlic", "grate"],
-    ["ginger", "grate"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "splitpeas",
+     "rinse in several changes of water"
+    ],
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the split peas ({Q splitpeas}) with the water ({ML 400}). {BOIL 35}", "fire": "low", "sub": ["Skim and stir."], "ok": "The peas are soft and breaking down."},
-    {"t": "Fry the onion ({Q onion}) in the butter ({Q butter}), then add the garlic, ginger ({Q ginger}), turmeric, cumin and paprika. {FRY 6}", "fire": "low", "ok": "The onion is soft and yellow from the turmeric.", "why": "In Ethiopia “alicha” means mild, non-spicy dishes; turmeric gives the yellow colour."},
-    {"t": "Stir the onion mix into the peas and salt. {STEW 10}", "fire": "low", "sub": ["Stir — a thick stew catches easily."], "ok": "The stew is thick like a purée."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Serve with the rice, sprinkled with the cilantro ({Q cilantro})."}
+    {
+     "tool": "Heavy-bottomed pot, skimmer",
+     "t": "Cover the split peas ({Q splitpeas}) with the water ({ML 400}) and bring to a boil. {BOIL 35}",
+     "fire": "low",
+     "sub": [
+      "Skim off the foam and stir."
+     ],
+     "ok": "The peas are soft and breaking down.",
+     "par": "While the peas cook, make the onion base."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}) gently, then add the garlic, ginger ({Q ginger}), turmeric, cumin and paprika. {FRY 6}",
+     "fire": "low",
+     "ok": "The onion is soft and yellow from the turmeric.",
+     "why": "In Ethiopia, alicha means mild, non-spicy dishes; turmeric gives them their yellow color."
+    },
+    {
+     "t": "Stir the onion base into the peas and salt. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Stir — the thick stew catches easily."
+     ],
+     "ok": "The stew is thick, like a purée."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Serve with the rice, sprinkled with cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Rice — flatbreads. Split peas — red lentils (cook 15 minutes)."
+   "swap": "Rice — flatbread. Split peas — red lentils, cooked for 15 min."
   },
   "de": {
    "prep": [
-    ["splitpeas", "in mehreren Wasserwechseln waschen"],
-    ["onion", "sehr fein hacken"],
-    ["garlic", "reiben"],
-    ["ginger", "reiben"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "splitpeas",
+     "in mehreren Wasserwechseln waschen"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Erbsen ({Q splitpeas}) mit Wasser ({ML 400}) bedecken. {BOIL 35}", "fire": "low", "sub": ["Schaum abschöpfen und umrühren."], "ok": "Die Erbsen sind weich und zerfallen."},
-    {"t": "Zwiebel ({Q onion}) in Butter ({Q butter}) braten, dann Knoblauch, Ingwer ({Q ginger}), Kurkuma, Kreuzkümmel und Paprikapulver dazugeben. {FRY 6}", "fire": "low", "ok": "Die Zwiebel ist weich und gelb von der Kurkuma.", "why": "„Alicha“ heißt in Äthiopien milde, nicht scharfe Gerichte; Kurkuma gibt die gelbe Farbe."},
-    {"t": "Die Zwiebelmischung unter die Erbsen rühren und salzen. {STEW 10}", "fire": "low", "sub": ["Rühren — ein dicker Eintopf setzt leicht an."], "ok": "Der Eintopf ist dick wie Püree."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Mit Reis servieren und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Topf mit dickem Boden, Schaumlöffel",
+     "t": "Die Erbsen ({Q splitpeas}) mit dem Wasser ({ML 400}) bedecken und aufkochen. {BOIL 35}",
+     "fire": "low",
+     "sub": [
+      "Den Schaum abschöpfen und umrühren."
+     ],
+     "ok": "Die Erbsen sind weich und zerfallen.",
+     "par": "Während die Erbsen garen, die Zwiebelbasis zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und die Zwiebel ({Q onion}) sanft dünsten, dann Knoblauch, Ingwer ({Q ginger}), Kurkuma, Kreuzkümmel und Paprika zugeben. {FRY 6}",
+     "fire": "low",
+     "ok": "Die Zwiebel ist weich und gelb vom Kurkuma.",
+     "why": "In Äthiopien steht Alicha für milde, nicht scharfe Gerichte; Kurkuma gibt ihnen die gelbe Farbe."
+    },
+    {
+     "t": "Die Zwiebelbasis unter die Erbsen rühren und salzen. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Umrühren — der dicke Eintopf setzt leicht an."
+     ],
+     "ok": "Der Eintopf ist dick wie ein Püree."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Mit Reis servieren und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Reis — Fladenbrot. Schälerbsen — rote Linsen (15 Minuten kochen)."
+   "swap": "Reis — Fladenbrot. Erbsen — rote Linsen, 15 Min. garen."
   }
  }
 }

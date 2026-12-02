@@ -2,223 +2,676 @@
  "wb-miso-soup": {
   "ru": {
    "prep": [
-    ["tofu", "нарежь кубиками 1,5 см"],
-    ["mushrooms", "нарежь тонко"],
-    ["greenonion", "мелко порежь"],
-    ["shrimp", "очисти"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "tofu",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "shrimp",
+     "очисти"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Доведи до кипения воду ({ML 400}) с каплей масла ({Q oil}), положи грибы ({Q mushrooms}). {BOIL 3}", "fire": "low"},
-    {"t": "Добавь тофу ({Q tofu}), креветки ({Q shrimp}) и шпинат ({Q spinach}). {BOIL 2}", "fire": "low", "ok": "Креветки розовые, шпинат опал."},
-    {"t": "Сними с огня, разведи мисо ({Q miso}) в половнике бульона и влей в кастрюлю. После этого не кипяти.", "why": "При кипении мисо теряет аромат и полезные бактерии."},
-    {"t": "Посыпь зелёным луком ({Q greenonion}), подавай с рисом."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь суп."
+    },
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи до кипения воду ({ML 400}) с каплей масла ({Q oil}) и положи грибы ({Q mushrooms}). {BOIL 3}",
+     "fire": "low"
+    },
+    {
+     "t": "Добавь тофу ({Q tofu}), креветки ({Q shrimp}) и шпинат ({Q spinach}). {BOIL 2}",
+     "fire": "low",
+     "ok": "Креветки розовые, шпинат опал."
+    },
+    {
+     "tool": "Половник",
+     "t": "Сними с огня, разведи мисо ({Q miso}) в половнике бульона и влей в кастрюлю.",
+     "warn": "После мисо суп больше не кипяти — при кипении мисо теряет аромат и полезные бактерии."
+    },
+    {
+     "t": "Посыпь зелёным луком ({Q greenonion}) и подавай с рисом."
+    }
    ],
-   "swap": "Креветки можно не класть. Добавь водоросли вакамэ."
+   "swap": "Креветки можно не класть. Можно добавить водоросли вакамэ."
   },
   "en": {
    "prep": [
-    ["tofu", "cut into 1.5 cm cubes"],
-    ["mushrooms", "slice thinly"],
-    ["greenonion", "chop finely"],
-    ["shrimp", "peel"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "tofu",
+     "cut into 1.5 cm cubes"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "shrimp",
+     "peel"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Bring the water ({ML 400}) to the boil with a drop of oil ({Q oil}) and add the mushrooms ({Q mushrooms}). {BOIL 3}", "fire": "low"},
-    {"t": "Add the tofu ({Q tofu}), shrimp ({Q shrimp}) and spinach ({Q spinach}). {BOIL 2}", "fire": "low", "ok": "The shrimp are pink and the spinach has wilted."},
-    {"t": "Take off the heat, dissolve the miso ({Q miso}) in a ladle of broth and stir it into the pot. Don’t boil after this.", "why": "Boiling kills miso’s aroma and its live cultures."},
-    {"t": "Sprinkle with the green onion ({Q greenonion}) and serve with the rice."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the soup."
+    },
+    {
+     "tool": "Pot",
+     "t": "Bring the water ({ML 400}) to a boil with a drop of oil ({Q oil}) and add the mushrooms ({Q mushrooms}). {BOIL 3}",
+     "fire": "low"
+    },
+    {
+     "t": "Add the tofu ({Q tofu}), shrimp ({Q shrimp}) and spinach ({Q spinach}). {BOIL 2}",
+     "fire": "low",
+     "ok": "The shrimp are pink and the spinach has wilted."
+    },
+    {
+     "tool": "Ladle",
+     "t": "Take off the heat, dissolve the miso ({Q miso}) in a ladleful of broth and stir it into the pot.",
+     "warn": "Don't boil the soup once the miso is in — boiling kills its aroma and live cultures."
+    },
+    {
+     "t": "Sprinkle with green onion ({Q greenonion}) and serve with the rice."
+    }
    ],
-   "swap": "You can leave out the shrimp. Add wakame seaweed."
+   "swap": "The shrimp are optional. Add wakame seaweed."
   },
   "de": {
    "prep": [
-    ["tofu", "in 1,5 cm große Würfel schneiden"],
-    ["mushrooms", "dünn schneiden"],
-    ["greenonion", "fein hacken"],
-    ["shrimp", "schälen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "tofu",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "shrimp",
+     "schälen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Wasser ({ML 400}) mit einem Tropfen Öl ({Q oil}) aufkochen und die Pilze ({Q mushrooms}) hineingeben. {BOIL 3}", "fire": "low"},
-    {"t": "Tofu ({Q tofu}), Garnelen ({Q shrimp}) und Spinat ({Q spinach}) dazugeben. {BOIL 2}", "fire": "low", "ok": "Die Garnelen sind rosa, der Spinat ist zusammengefallen."},
-    {"t": "Vom Herd nehmen, Miso ({Q miso}) in einer Kelle Brühe auflösen und in den Topf geben. Danach nicht mehr kochen.", "why": "Beim Kochen verliert Miso sein Aroma und die lebenden Kulturen."},
-    {"t": "Mit Frühlingszwiebel ({Q greenonion}) bestreuen und mit Reis servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, die Suppe kochen."
+    },
+    {
+     "tool": "Topf",
+     "t": "Das Wasser ({ML 400}) mit einem Tropfen Öl ({Q oil}) aufkochen und die Pilze ({Q mushrooms}) hineingeben. {BOIL 3}",
+     "fire": "low"
+    },
+    {
+     "t": "Tofu ({Q tofu}), Garnelen ({Q shrimp}) und Spinat ({Q spinach}) zugeben. {BOIL 2}",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa, der Spinat ist zusammengefallen."
+    },
+    {
+     "tool": "Schöpfkelle",
+     "t": "Vom Herd nehmen, das Miso ({Q miso}) in einer Kelle Brühe auflösen und in den Topf rühren.",
+     "warn": "Nach dem Miso nicht mehr kochen — sonst gehen Aroma und lebende Kulturen verloren."
+    },
+    {
+     "t": "Mit Frühlingszwiebel ({Q greenonion}) bestreuen und mit Reis servieren."
+    }
    ],
-   "swap": "Die Garnelen kann man weglassen. Wakame-Algen dazu."
+   "swap": "Die Garnelen kann man weglassen. Wakame-Algen dazugeben."
   }
  },
  "wb-hot-sour-soup": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь тонкой соломкой"],
-    ["tofu", "нарежь соломкой"],
-    ["mushrooms", "нарежь тонко"],
-    ["carrot", "нарежь тонкой соломкой"],
-    ["egg", "взбей"],
-    ["greenonion", "порежь"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком. Крахмал ({Q starch}) разведи в 3 ложках холодной воды."]
+    [
+     "chicken",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "tofu",
+     "нарежь соломкой"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "egg",
+     "взбей"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик. Крахмал ({Q starch}) разведи в 3 ст. л. холодной воды."
+    ]
    ],
    "steps": [
-    {"t": "Доведи бульон до кипения с соевым соусом ({Q soy}), положи курицу ({Q chicken}), тофу ({Q tofu}), грибы ({Q mushrooms}) и морковь ({Q carrot}). {BOIL 6}", "fire": "low", "ok": "Курица белая."},
-    {"t": "Влей 2 ложки уксуса, добавь молотый перец и хлопья чили.", "why": "Кислоту даёт уксус, остроту — белый или чёрный перец, а не только чили."},
-    {"t": "Влей разведённый крахмал, помешивая, и доведи до кипения.", "fire": "mid", "ok": "Суп загустел и стал полупрозрачным."},
-    {"t": "Тонкой струйкой влей яйцо ({Q egg}), медленно помешивая по кругу.", "fire": "low", "ok": "Яйцо легло тонкими лентами."},
-    {"t": "Попробуй и поправь кислоту и остроту, посыпь зелёным луком ({Q greenonion})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи бульон до кипения с соевым соусом ({Q soy}) и положи курицу ({Q chicken}), тофу ({Q tofu}), грибы ({Q mushrooms}) и морковь ({Q carrot}). {BOIL 6}",
+     "fire": "low",
+     "ok": "Курица белая."
+    },
+    {
+     "t": "Влей 2 ст. л. уксуса и добавь молотый перец и хлопья чили.",
+     "why": "Кислоту даёт уксус, а остроту — не только чили, но и молотый перец."
+    },
+    {
+     "t": "Влей разведённый крахмал, помешивая, и доведи до кипения.",
+     "fire": "mid",
+     "ok": "Суп загустел и стал полупрозрачным."
+    },
+    {
+     "tool": "Палочка или вилка",
+     "t": "Тонкой струйкой влей яйцо ({Q egg}), медленно помешивая по кругу.",
+     "fire": "low",
+     "ok": "Яйцо легло тонкими лентами."
+    },
+    {
+     "t": "Попробуй, поправь кислоту и остроту и посыпь зелёным луком ({Q greenonion})."
+    }
    ],
-   "swap": "Курица — свининой. Вегетарианский вариант — без мяса, с грибным бульоном."
+   "swap": "Курицу — свининой. Для вегетарианской версии не клади мясо и возьми грибной бульон."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into thin strips"],
-    ["tofu", "cut into strips"],
-    ["mushrooms", "slice thinly"],
-    ["carrot", "cut into thin matchsticks"],
-    ["egg", "beat"],
-    ["greenonion", "chop"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube. Mix the starch ({Q starch}) with 3 spoons of cold water."]
+    [
+     "chicken",
+     "cut into thin matchsticks"
+    ],
+    [
+     "tofu",
+     "cut into matchsticks"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "egg",
+     "beat"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube. Mix the starch ({Q starch}) with 3 tbsp cold water."
+    ]
    ],
    "steps": [
-    {"t": "Bring the stock to the boil with the soy sauce ({Q soy}) and add the chicken ({Q chicken}), tofu ({Q tofu}), mushrooms ({Q mushrooms}) and carrot ({Q carrot}). {BOIL 6}", "fire": "low", "ok": "The chicken is white."},
-    {"t": "Add 2 spoons of vinegar, ground pepper and chilli flakes.", "why": "The sourness comes from vinegar and the heat from pepper, not just chilli."},
-    {"t": "Stir in the starch mix and bring to the boil.", "fire": "mid", "ok": "The soup has thickened and turned glossy."},
-    {"t": "Pour in the egg ({Q egg}) in a thin stream, stirring slowly in circles.", "fire": "low", "ok": "The egg has set in thin ribbons."},
-    {"t": "Taste and adjust the sour and heat, then sprinkle with the green onion ({Q greenonion})."}
+    {
+     "tool": "Pot",
+     "t": "Bring the stock to a boil with the soy sauce ({Q soy}) and add the chicken ({Q chicken}), tofu ({Q tofu}), mushrooms ({Q mushrooms}) and carrot ({Q carrot}). {BOIL 6}",
+     "fire": "low",
+     "ok": "The chicken is white."
+    },
+    {
+     "t": "Add 2 tbsp vinegar, ground pepper and chili flakes.",
+     "why": "The sour comes from vinegar and the heat from ground pepper as much as chili."
+    },
+    {
+     "t": "Pour in the starch slurry, stirring, and bring to a boil.",
+     "fire": "mid",
+     "ok": "The soup has thickened and turned translucent."
+    },
+    {
+     "tool": "Chopstick or fork",
+     "t": "Drizzle in the egg ({Q egg}) in a thin stream, stirring slowly in a circle.",
+     "fire": "low",
+     "ok": "The egg has set into thin ribbons."
+    },
+    {
+     "t": "Taste, adjust the sour and heat and sprinkle with green onion ({Q greenonion})."
+    }
    ],
-   "swap": "Chicken — pork. Vegetarian — no meat and mushroom stock."
+   "swap": "Chicken — pork. For a vegetarian version, skip the meat and use mushroom stock."
   },
   "de": {
    "prep": [
-    ["chicken", "in dünne Streifen schneiden"],
-    ["tofu", "in Streifen schneiden"],
-    ["mushrooms", "dünn schneiden"],
-    ["carrot", "in feine Stifte schneiden"],
-    ["egg", "verquirlen"],
-    ["greenonion", "hacken"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel. Stärke ({Q starch}) in 3 Löffeln kaltem Wasser anrühren."]
+    [
+     "chicken",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "tofu",
+     "in Streifen schneiden"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "egg",
+     "verquirlen"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel. Die Stärke ({Q starch}) mit 3 EL kaltem Wasser anrühren."
+    ]
    ],
    "steps": [
-    {"t": "Brühe mit Sojasoße ({Q soy}) aufkochen und Hähnchen ({Q chicken}), Tofu ({Q tofu}), Pilze ({Q mushrooms}) und Karotte ({Q carrot}) hineingeben. {BOIL 6}", "fire": "low", "ok": "Das Hähnchen ist weiß."},
-    {"t": "2 Löffel Essig, gemahlenen Pfeffer und Chiliflocken dazugeben.", "why": "Die Säure kommt vom Essig, die Schärfe vom Pfeffer — nicht nur vom Chili."},
-    {"t": "Die angerührte Stärke unter Rühren dazugeben und aufkochen.", "fire": "mid", "ok": "Die Suppe ist eingedickt und glänzt."},
-    {"t": "Das Ei ({Q egg}) in dünnem Strahl einlaufen lassen und langsam im Kreis rühren.", "fire": "low", "ok": "Das Ei ist in dünnen Fäden gestockt."},
-    {"t": "Abschmecken, Säure und Schärfe anpassen und mit Frühlingszwiebel ({Q greenonion}) bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Die Brühe mit der Sojasoße ({Q soy}) aufkochen, Hähnchen ({Q chicken}), Tofu ({Q tofu}), Pilze ({Q mushrooms}) und Karotte ({Q carrot}) hineingeben. {BOIL 6}",
+     "fire": "low",
+     "ok": "Das Hähnchen ist weiß."
+    },
+    {
+     "t": "2 EL Essig, gemahlenen Pfeffer und Chiliflocken zugeben.",
+     "why": "Die Säure kommt vom Essig, die Schärfe genauso vom Pfeffer wie von Chili."
+    },
+    {
+     "t": "Die angerührte Stärke unter Rühren angießen und aufkochen.",
+     "fire": "mid",
+     "ok": "Die Suppe ist eingedickt und durchscheinend."
+    },
+    {
+     "tool": "Stäbchen oder Gabel",
+     "t": "Das Ei ({Q egg}) in dünnem Strahl einlaufen lassen und langsam im Kreis rühren.",
+     "fire": "low",
+     "ok": "Das Ei ist zu dünnen Bändern gestockt."
+    },
+    {
+     "t": "Abschmecken, Säure und Schärfe anpassen und mit Frühlingszwiebel ({Q greenonion}) bestreuen."
+    }
    ],
-   "swap": "Hähnchen — Schwein. Vegetarisch — ohne Fleisch, mit Pilzbrühe."
+   "swap": "Hähnchen — Schwein. Vegetarisch: ohne Fleisch, mit Pilzbrühe."
   }
  },
  "wb-dovga": {
   "ru": {
    "prep": [
-    ["rice", "промой"],
-    ["spinach", "мелко поруби"],
-    ["dill", "мелко поруби"],
-    ["cilantro", "мелко поруби"],
-    ["mint", "мелко поруби"],
-    ["chickpeas", "промой"]
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "spinach",
+     "мелко наруби"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "mint",
+     "мелко наруби"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ]
    ],
    "steps": [
-    {"t": "Взбей йогурт ({Q yogurt}) с яйцом ({Q egg}), рисом ({Q rice}) и водой ({ML 200}) в кастрюле.", "why": "Яйцо и рис стабилизируют йогурт — без них он свернётся при нагреве."},
-    {"t": "Доведи до кипения на среднем огне, постоянно помешивая в одну сторону. {BOIL 15}", "fire": "low", "sub": ["Не отходи и не меняй направление помешивания."], "ok": "Суп однородный, рис мягкий, хлопьев нет."},
-    {"t": "Добавь шпинат ({Q spinach}), укроп ({Q dill}), кинзу ({Q cilantro}) и мяту ({Q mint}). {BOIL 5}", "fire": "low"},
-    {"t": "Вмешай нут ({Q chickpeas}) и посоли."},
-    {"t": "Подавай горячим зимой или холодным летом — довга хороша в обоих видах."}
+    {
+     "tool": "Кастрюля, венчик",
+     "t": "Взбей в кастрюле йогурт ({Q yogurt}) с яйцом ({Q egg}), рисом ({Q rice}) и водой ({ML 200}).",
+     "why": "Яйцо и рис стабилизируют йогурт — без них он свернётся при нагреве."
+    },
+    {
+     "tool": "Деревянная ложка",
+     "t": "Доведи до кипения, постоянно помешивая в одну сторону, затем убавь огонь. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Не отходи от плиты и не меняй направление помешивания."
+     ],
+     "ok": "Суп однородный, рис мягкий, хлопьев нет.",
+     "warn": "Если перестать мешать, йогурт свернётся хлопьями."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}), укроп ({Q dill}), кинзу ({Q cilantro}) и мяту ({Q mint}). {BOIL 5}",
+     "fire": "low",
+     "ok": "Зелень опала."
+    },
+    {
+     "t": "Вмешай нут ({Q chickpeas}) и посоли."
+    },
+    {
+     "t": "Подавай горячим зимой или холодным летом — довга хороша в обоих видах."
+    }
    ],
-   "swap": "Добавь маленькие фрикадельки, как делают в Азербайджане по праздникам."
+   "swap": "Можно добавить маленькие фрикадельки, как делают в Азербайджане по праздникам."
   },
   "en": {
    "prep": [
-    ["rice", "rinse"],
-    ["spinach", "chop finely"],
-    ["dill", "chop finely"],
-    ["cilantro", "chop finely"],
-    ["mint", "chop finely"],
-    ["chickpeas", "rinse"]
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "spinach",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "mint",
+     "chop finely"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ]
    ],
    "steps": [
-    {"t": "Whisk the yogurt ({Q yogurt}) with the egg ({Q egg}), rice ({Q rice}) and water ({ML 200}) in a pot.", "why": "Egg and rice stabilise the yogurt — without them it splits when heated."},
-    {"t": "Bring to the boil over medium heat, stirring constantly in one direction. {BOIL 15}", "fire": "low", "sub": ["Stay put and don’t change direction."], "ok": "The soup is smooth, the rice soft and there are no curds."},
-    {"t": "Add the spinach ({Q spinach}), dill ({Q dill}), cilantro ({Q cilantro}) and mint ({Q mint}). {BOIL 5}", "fire": "low"},
-    {"t": "Stir in the chickpeas ({Q chickpeas}) and salt."},
-    {"t": "Serve hot in winter or cold in summer — dovga is good both ways."}
+    {
+     "tool": "Pot, whisk",
+     "t": "Whisk the yogurt ({Q yogurt}) with the egg ({Q egg}), rice ({Q rice}) and water ({ML 200}) in the pot.",
+     "why": "Egg and rice stabilize the yogurt — without them it curdles when heated."
+    },
+    {
+     "tool": "Wooden spoon",
+     "t": "Bring to a boil, stirring constantly in one direction, then lower the heat. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Don't walk away or change the direction you stir."
+     ],
+     "ok": "The soup is smooth, the rice tender and there are no curds.",
+     "warn": "Stop stirring and the yogurt will curdle."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}), dill ({Q dill}), cilantro ({Q cilantro}) and mint ({Q mint}). {BOIL 5}",
+     "fire": "low",
+     "ok": "The greens have wilted."
+    },
+    {
+     "t": "Stir in the chickpeas ({Q chickpeas}) and salt."
+    },
+    {
+     "t": "Serve hot in winter or cold in summer — dovga is good both ways."
+    }
    ],
-   "swap": "Add tiny meatballs, as in Azerbaijan for festive occasions."
+   "swap": "Add tiny meatballs, as they do in Azerbaijan for holidays."
   },
   "de": {
    "prep": [
-    ["rice", "waschen"],
-    ["spinach", "fein hacken"],
-    ["dill", "fein hacken"],
-    ["cilantro", "fein hacken"],
-    ["mint", "fein hacken"],
-    ["chickpeas", "abspülen"]
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "spinach",
+     "fein hacken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "mint",
+     "fein hacken"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ]
    ],
    "steps": [
-    {"t": "Joghurt ({Q yogurt}) mit Ei ({Q egg}), Reis ({Q rice}) und Wasser ({ML 200}) im Topf verquirlen.", "why": "Ei und Reis stabilisieren den Joghurt — ohne sie gerinnt er beim Erhitzen."},
-    {"t": "Bei mittlerer Hitze unter ständigem Rühren in eine Richtung aufkochen. {BOIL 15}", "fire": "low", "sub": ["Dabeibleiben und die Richtung nicht wechseln."], "ok": "Die Suppe ist glatt, der Reis weich, keine Flocken."},
-    {"t": "Spinat ({Q spinach}), Dill ({Q dill}), Koriander ({Q cilantro}) und Minze ({Q mint}) dazugeben. {BOIL 5}", "fire": "low"},
-    {"t": "Kichererbsen ({Q chickpeas}) unterrühren und salzen."},
-    {"t": "Im Winter heiß, im Sommer kalt servieren — Dovga schmeckt beides."}
+    {
+     "tool": "Topf, Schneebesen",
+     "t": "Joghurt ({Q yogurt}) mit Ei ({Q egg}), Reis ({Q rice}) und Wasser ({ML 200}) im Topf verquirlen.",
+     "why": "Ei und Reis stabilisieren den Joghurt — ohne sie gerinnt er beim Erhitzen."
+    },
+    {
+     "tool": "Kochlöffel",
+     "t": "Unter ständigem Rühren in eine Richtung aufkochen, dann die Hitze reduzieren. {BOIL 15}",
+     "fire": "low",
+     "sub": [
+      "Am Herd bleiben und die Rührrichtung nicht wechseln."
+     ],
+     "ok": "Die Suppe ist glatt, der Reis weich, keine Flocken.",
+     "warn": "Hört man auf zu rühren, gerinnt der Joghurt."
+    },
+    {
+     "t": "Spinat ({Q spinach}), Dill ({Q dill}), Koriander ({Q cilantro}) und Minze ({Q mint}) zugeben. {BOIL 5}",
+     "fire": "low",
+     "ok": "Die Kräuter sind zusammengefallen."
+    },
+    {
+     "t": "Die Kichererbsen ({Q chickpeas}) unterrühren und salzen."
+    },
+    {
+     "t": "Im Winter heiß, im Sommer kalt servieren — Dovga schmeckt beides."
+    }
    ],
-   "swap": "Wie in Aserbaidschan zu Festtagen kleine Fleischbällchen dazu."
+   "swap": "Kleine Fleischbällchen dazugeben, wie in Aserbaidschan an Festtagen."
   }
  },
  "wb-sweetpotato-peanut-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["garlic", "нарежь"],
-    ["sweetpotato", "очисти и нарежь кубиками"],
-    ["peanuts", "немного отложи и крупно поруби для подачи"],
-    ["cilantro", "порежь"],
-    ["", "Разведи бульон: {ML 350} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "peanuts",
+     "немного отложи и крупно наруби для подачи"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 350} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}) с зирой, кориандром и хлопьями чили. {FRY 5}", "fire": "mid", "ok": "Лук мягкий, специи пахнут."},
-    {"t": "Добавь батат ({Q sweetpotato}) и большую часть арахиса ({Q peanuts}), влей бульон. {BOIL 20}", "fire": "low", "ok": "Батат совсем мягкий.", "why": "Арахис, разваренный с супом, даёт кремовость и ореховый вкус — как в западноафриканской кухне."},
-    {"t": "{PUREE}", "ok": "Суп гладкий и густой."},
-    {"t": "Влей кокосовое молоко ({Q coconutmilk}), посоли и прогрей.", "fire": "low"},
-    {"t": "Посыпь оставшимся арахисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с чесноком, зирой, кориандром и хлопьями чили. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий, специи дали аромат."
+    },
+    {
+     "t": "Добавь батат ({Q sweetpotato}) и большую часть арахиса ({Q peanuts}) и влей бульон. {BOIL 20}",
+     "fire": "low",
+     "ok": "Батат совсем мягкий.",
+     "why": "Разваренный в супе арахис даёт кремовость и ореховый вкус — как в западноафриканской кухне."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Пробей суп. {PUREE}",
+     "ok": "Суп гладкий и густой."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}), посоли и прогрей.",
+     "fire": "low"
+    },
+    {
+     "t": "Посыпь оставшимся арахисом и кинзой ({Q cilantro})."
+    }
    ],
    "swap": "Арахис — ложкой арахисовой пасты. Батат — тыквой."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["garlic", "chop"],
-    ["sweetpotato", "peel and dice"],
-    ["peanuts", "keep a few back and chop roughly for serving"],
-    ["cilantro", "chop"],
-    ["", "Make the stock: {ML 350} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "sweetpotato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "peanuts",
+     "set aside a few and chop roughly for serving"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 350} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}) with cumin, coriander and chilli flakes. {FRY 5}", "fire": "mid", "ok": "The onion is soft and the spices fragrant."},
-    {"t": "Add the sweet potato ({Q sweetpotato}) and most of the peanuts ({Q peanuts}) and pour in the stock. {BOIL 20}", "fire": "low", "ok": "The sweet potato is very soft.", "why": "Peanuts simmered in the soup give creaminess and a nutty flavour, as in West African cooking."},
-    {"t": "{PUREE}", "ok": "The soup is smooth and thick."},
-    {"t": "Pour in the coconut milk ({Q coconutmilk}), salt and warm through.", "fire": "low"},
-    {"t": "Sprinkle with the remaining peanuts and cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and garlic with the cumin, coriander and chili flakes. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and the spices fragrant."
+    },
+    {
+     "t": "Add the sweet potato ({Q sweetpotato}) and most of the peanuts ({Q peanuts}) and pour in the stock. {BOIL 20}",
+     "fire": "low",
+     "ok": "The sweet potato is very soft.",
+     "why": "Peanuts simmered in the soup give it creaminess and a nutty flavor, as in West African cooking."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Blend the soup. {PUREE}",
+     "ok": "The soup is smooth and thick."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}), salt and heat through.",
+     "fire": "low"
+    },
+    {
+     "t": "Sprinkle with the remaining peanuts and the cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Peanuts — a spoon of peanut butter. Sweet potato — pumpkin."
+   "swap": "Peanuts — a spoonful of peanut butter. Sweet potato — pumpkin."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["garlic", "hacken"],
-    ["sweetpotato", "schälen und würfeln"],
-    ["peanuts", "einige zurückbehalten und zum Servieren grob hacken"],
-    ["cilantro", "hacken"],
-    ["", "Brühe ansetzen: {ML 350} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "peanuts",
+     "einige beiseitelegen und zum Servieren grob hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 350} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) mit Kreuzkümmel, Koriander und Chiliflocken braten. {FRY 5}", "fire": "mid", "ok": "Die Zwiebel ist weich, die Gewürze duften."},
-    {"t": "Süßkartoffel ({Q sweetpotato}) und den Großteil der Erdnüsse ({Q peanuts}) dazugeben, Brühe angießen. {BOIL 20}", "fire": "low", "ok": "Die Süßkartoffel ist ganz weich.", "why": "Mitgekochte Erdnüsse machen die Suppe cremig und nussig — wie in der westafrikanischen Küche."},
-    {"t": "{PUREE}", "ok": "Die Suppe ist glatt und dick."},
-    {"t": "Kokosmilch ({Q coconutmilk}) angießen, salzen und erwärmen.", "fire": "low"},
-    {"t": "Mit den restlichen Erdnüssen und Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Knoblauch mit Kreuzkümmel, Koriander und Chiliflocken anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, die Gewürze duften."
+    },
+    {
+     "t": "Süßkartoffel ({Q sweetpotato}) und den Großteil der Erdnüsse ({Q peanuts}) zugeben und die Brühe angießen. {BOIL 20}",
+     "fire": "low",
+     "ok": "Die Süßkartoffel ist ganz weich.",
+     "why": "In der Suppe mitgekochte Erdnüsse geben Cremigkeit und Nussaroma, wie in der westafrikanischen Küche."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Die Suppe pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt und dick."
+    },
+    {
+     "t": "Die Kokosmilch ({Q coconutmilk}) angießen, salzen und erwärmen.",
+     "fire": "low"
+    },
+    {
+     "t": "Mit den restlichen Erdnüssen und Koriander ({Q cilantro}) bestreuen."
+    }
    ],
    "swap": "Erdnüsse — ein Löffel Erdnussbutter. Süßkartoffel — Kürbis."
   }
@@ -226,119 +679,356 @@
  "wb-moroccan-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["chicken", "нарежь кубиками 2 см"],
-    ["carrot", "нарежь кубиками"],
-    ["sweetpotato", "очисти и нарежь кубиками"],
-    ["cilantro", "порежь"],
-    ["", "Разведи бульон: {ML 350} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chicken",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 350} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и курицу ({Q chicken}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Курица побелела."},
-    {"t": "Добавь паприку, кориандр и щепотку корицы. {FRY 1}", "fire": "low", "why": "Минута на огне раскрывает специи, но дольше — и они подгорят."},
-    {"t": "Влей томаты ({Q tomatoescan}) и бульон, положи морковь ({Q carrot}) и батат ({Q sweetpotato}). {BOIL 20}", "fire": "low"},
-    {"t": "Добавь изюм ({Q raisins}). {BOIL 5}", "fire": "low", "ok": "Изюм набух, суп густой и пряный."},
-    {"t": "Посоли, поперчи и посыпь кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с курицей ({Q chicken}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Курица побелела."
+    },
+    {
+     "t": "Добавь паприку, кориандр и щепотку корицы. {FRY 1}",
+     "fire": "low",
+     "ok": "Специи дали аромат.",
+     "why": "За минуту специи раскрываются, а дольше — подгорают."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}) и бульон и положи морковь ({Q carrot}) и батат ({Q sweetpotato}). {BOIL 20}",
+     "fire": "low",
+     "ok": "Нож входит в батат легко."
+    },
+    {
+     "t": "Добавь изюм ({Q raisins}). {BOIL 5}",
+     "fire": "low",
+     "ok": "Изюм набух, суп густой и пряный."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь нут. Изюм — курагой."
+   "swap": "Можно добавить нут. Изюм — курагой."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["chicken", "cut into 2 cm cubes"],
-    ["carrot", "dice"],
-    ["sweetpotato", "peel and dice"],
-    ["cilantro", "chop"],
-    ["", "Make the stock: {ML 350} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "chicken",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "sweetpotato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 350} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and chicken ({Q chicken}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The chicken is white."},
-    {"t": "Add the paprika, coriander and a pinch of cinnamon. {FRY 1}", "fire": "low", "why": "A minute on the heat wakes the spices; longer and they burn."},
-    {"t": "Pour in the tomatoes ({Q tomatoescan}) and stock and add the carrot ({Q carrot}) and sweet potato ({Q sweetpotato}). {BOIL 20}", "fire": "low"},
-    {"t": "Add the raisins ({Q raisins}). {BOIL 5}", "fire": "low", "ok": "The raisins have plumped and the soup is thick and spicy."},
-    {"t": "Season and sprinkle with the cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and chicken ({Q chicken}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The chicken has turned white."
+    },
+    {
+     "t": "Add the paprika, coriander and a pinch of cinnamon. {FRY 1}",
+     "fire": "low",
+     "ok": "The spices are fragrant.",
+     "why": "A minute brings out the spices; any longer and they scorch."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}) and stock and add the carrot ({Q carrot}) and sweet potato ({Q sweetpotato}). {BOIL 20}",
+     "fire": "low",
+     "ok": "The sweet potato is tender when pierced with a knife."
+    },
+    {
+     "t": "Add the raisins ({Q raisins}). {BOIL 5}",
+     "fire": "low",
+     "ok": "The raisins are plump and the soup thick and spiced."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Add chickpeas. Raisins — dried apricots."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["chicken", "in 2 cm große Würfel schneiden"],
-    ["carrot", "würfeln"],
-    ["sweetpotato", "schälen und würfeln"],
-    ["cilantro", "hacken"],
-    ["", "Brühe ansetzen: {ML 350} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chicken",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 350} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Hähnchen ({Q chicken}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "ok": "Das Hähnchen ist weiß."},
-    {"t": "Paprikapulver, Koriander und eine Prise Zimt dazugeben. {FRY 1}", "fire": "low", "why": "Eine Minute Hitze weckt die Gewürze; länger und sie verbrennen."},
-    {"t": "Tomaten ({Q tomatoescan}) und Brühe angießen, Karotte ({Q carrot}) und Süßkartoffel ({Q sweetpotato}) dazugeben. {BOIL 20}", "fire": "low"},
-    {"t": "Rosinen ({Q raisins}) dazugeben. {BOIL 5}", "fire": "low", "ok": "Die Rosinen sind prall, die Suppe dick und würzig."},
-    {"t": "Würzen und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Hähnchen ({Q chicken}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Hähnchen ist weiß."
+    },
+    {
+     "t": "Paprika, Koriander und eine Prise Zimt zugeben. {FRY 1}",
+     "fire": "low",
+     "ok": "Die Gewürze duften.",
+     "why": "Eine Minute entfaltet die Gewürze, länger und sie verbrennen."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}) und Brühe angießen, Karotte ({Q carrot}) und Süßkartoffel ({Q sweetpotato}) zugeben. {BOIL 20}",
+     "fire": "low",
+     "ok": "Die Süßkartoffel lässt sich leicht einstechen."
+    },
+    {
+     "t": "Die Rosinen ({Q raisins}) zugeben. {BOIL 5}",
+     "fire": "low",
+     "ok": "Die Rosinen sind aufgequollen, die Suppe ist dick und würzig."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Kichererbsen dazu. Rosinen — getrocknete Aprikosen."
+   "swap": "Kichererbsen dazugeben. Rosinen — getrocknete Aprikosen."
   }
  },
  "wb-bob-chorba": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["carrot", "нарежь кубиками"],
-    ["celery", "нарежь"],
-    ["bellpepper", "нарежь"],
-    ["tomato", "нарежь кубиками"],
-    ["chili", "оставь целым или разрежь вдоль"],
-    ["whitebeans", "слей"],
-    ["mint", "порежь; если есть сушёная — тоже хорошо"]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "chili",
+     "оставь целым или разрежь вдоль"
+    ],
+    [
+     "whitebeans",
+     "слей жидкость"
+    ],
+    [
+     "mint",
+     "мелко наруби; сушёная мята тоже подойдёт"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), морковь ({Q carrot}), сельдерей ({Q celery}) и перец ({Q bellpepper}) на масле ({Q oil}). {FRY 6}", "fire": "mid", "ok": "Овощи мягкие."},
-    {"t": "Добавь паприку, помидоры ({Q tomato}) и воду ({ML 400}). {BOIL 10}", "fire": "low"},
-    {"t": "Положи фасоль ({Q whitebeans}) и чили ({Q chili}). {BOIL 10}", "fire": "low", "ok": "Суп густой, часть фасоли разварилась."},
-    {"t": "Посоли и вмешай мяту ({Q mint}).", "why": "Мята — обязательный акцент болгарской боб чорбы."},
-    {"t": "Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), морковь ({Q carrot}), сельдерей ({Q celery}) и перец ({Q bellpepper}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Овощи мягкие."
+    },
+    {
+     "t": "Добавь паприку, помидоры ({Q tomato}) и воду ({ML 400}). {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Положи фасоль ({Q whitebeans}) и чили ({Q chili}). {BOIL 10}",
+     "fire": "low",
+     "ok": "Суп густой, часть фасоли разварилась."
+    },
+    {
+     "t": "Посоли и вмешай мяту ({Q mint}).",
+     "why": "Мята — обязательный акцент болгарской боб чорбы."
+    },
+    {
+     "t": "Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Добавь копчёную колбасу. Белая фасоль — пёстрой."
+   "swap": "Можно добавить копчёную колбасу. Белую фасоль — пёстрой."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["carrot", "dice"],
-    ["celery", "chop"],
-    ["bellpepper", "chop"],
-    ["tomato", "dice"],
-    ["chili", "leave whole or split lengthways"],
-    ["whitebeans", "drain"],
-    ["mint", "chop; dried mint works too"]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "chili",
+     "leave whole or slit lengthwise"
+    ],
+    [
+     "whitebeans",
+     "drain"
+    ],
+    [
+     "mint",
+     "chop finely; dried mint works too"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), carrot ({Q carrot}), celery ({Q celery}) and pepper ({Q bellpepper}) in the oil ({Q oil}). {FRY 6}", "fire": "mid", "ok": "The vegetables are soft."},
-    {"t": "Add the paprika, tomatoes ({Q tomato}) and water ({ML 400}). {BOIL 10}", "fire": "low"},
-    {"t": "Add the beans ({Q whitebeans}) and chilli ({Q chili}). {BOIL 10}", "fire": "low", "ok": "The soup is thick and some beans have broken down."},
-    {"t": "Salt and stir in the mint ({Q mint}).", "why": "Mint is the signature note of Bulgarian bean soup."},
-    {"t": "Serve with the bread ({Q bread})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), carrot ({Q carrot}), celery ({Q celery}) and bell pepper ({Q bellpepper}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The vegetables are soft."
+    },
+    {
+     "t": "Add the paprika, tomatoes ({Q tomato}) and water ({ML 400}). {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Add the beans ({Q whitebeans}) and chili ({Q chili}). {BOIL 10}",
+     "fire": "low",
+     "ok": "The soup is thick and some of the beans have broken down."
+    },
+    {
+     "t": "Salt and stir in the mint ({Q mint}).",
+     "why": "Mint is the essential accent in Bulgarian bob chorba."
+    },
+    {
+     "t": "Serve with the bread ({Q bread})."
+    }
    ],
-   "swap": "Add smoked sausage. White beans — borlotti."
+   "swap": "Add smoked sausage. White beans — pinto beans."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["carrot", "würfeln"],
-    ["celery", "hacken"],
-    ["bellpepper", "hacken"],
-    ["tomato", "würfeln"],
-    ["chili", "ganz lassen oder längs halbieren"],
-    ["whitebeans", "abgießen"],
-    ["mint", "hacken; getrocknete Minze geht auch"]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "ganz lassen oder längs aufschlitzen"
+    ],
+    [
+     "whitebeans",
+     "abtropfen lassen"
+    ],
+    [
+     "mint",
+     "fein hacken; getrocknete Minze geht auch"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Karotte ({Q carrot}), Sellerie ({Q celery}) und Paprika ({Q bellpepper}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "mid", "ok": "Das Gemüse ist weich."},
-    {"t": "Paprikapulver, Tomaten ({Q tomato}) und Wasser ({ML 400}) dazugeben. {BOIL 10}", "fire": "low"},
-    {"t": "Bohnen ({Q whitebeans}) und Chili ({Q chili}) dazugeben. {BOIL 10}", "fire": "low", "ok": "Die Suppe ist dick, ein Teil der Bohnen ist zerfallen."},
-    {"t": "Salzen und Minze ({Q mint}) unterrühren.", "why": "Minze ist die typische Note der bulgarischen Bohnensuppe."},
-    {"t": "Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Karotte ({Q carrot}), Sellerie ({Q celery}) und Paprika ({Q bellpepper}) anbraten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich."
+    },
+    {
+     "t": "Paprikapulver, Tomaten ({Q tomato}) und Wasser ({ML 400}) zugeben. {BOIL 10}",
+     "fire": "low"
+    },
+    {
+     "t": "Bohnen ({Q whitebeans}) und Chili ({Q chili}) zugeben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Suppe ist dick, ein Teil der Bohnen ist zerfallen."
+    },
+    {
+     "t": "Salzen und die Minze ({Q mint}) unterrühren.",
+     "why": "Minze ist der unverzichtbare Akzent der bulgarischen Bob Chorba."
+    },
+    {
+     "t": "Mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Räucherwurst dazu. Weiße Bohnen — Borlotti."
+   "swap": "Räucherwurst dazugeben. Weiße Bohnen — Wachtelbohnen."
   }
  }
 }
