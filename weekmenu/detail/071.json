@@ -2,285 +2,915 @@
  "wb-stuffed-portobello": {
   "ru": {
    "prep": [
-    ["quinoa", "промой в сите до прозрачной воды"],
-    ["mushrooms", "бери самые крупные; протри и выкрути ножки"],
-    ["mozzarella", "натри или нарежь мелко"],
-    ["garlic", "натри"],
-    ["tomato", "нарежь"],
-    ["lettuce", "промой"],
-    ["parsley", "порежь"],
-    ["", "Разогрей духовку и застели противень пергаментом."]
+    [
+     "quinoa",
+     "промой в сите до прозрачной воды"
+    ],
+    [
+     "mushrooms",
+     "возьми самые крупные, протри и выкрути ножки"
+    ],
+    [
+     "mozzarella",
+     "натри на крупной тёрке или мелко нарежь"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку и застели противень пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Залей киноа ({Q quinoa}) водой 1:2, посоли. {BOIL 15}", "fire": "min"},
-    {"t": "Сбрызни шляпки ({Q mushrooms}) уксусом изнутри и посоли.", "why": "Уксус добавляет кислинки и не даёт грибам потемнеть."},
-    {"t": "Смешай творог ({Q cottage}), моцареллу ({Q mozzarella}), яйцо ({Q egg}), сухари ({Q breadcrumbs}), чеснок, соль и перец.", "ok": "Начинка густая и держит форму."},
-    {"t": "Наполни шляпки горкой. {BAKE 200 20}", "ok": "Начинка схватилась и зарумянилась, грибы мягкие."},
-    {"t": "Посыпь петрушкой ({Q parsley})."},
-    {"t": "Подавай с киноа, помидором ({Q tomato}) и салатом ({Q lettuce})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) подсоленной водой — вдвое больше по объёму, — доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Зёрна прозрачные, видны белые колечки-ростки.",
+     "par": "Пока варится киноа, подготовь грибы."
+    },
+    {
+     "tool": "Противень",
+     "t": "Сбрызни шляпки ({Q mushrooms}) изнутри уксусом и посоли.",
+     "why": "Уксус добавляет кислинку и не даёт грибам потемнеть."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай творог ({Q cottage}), моцареллу ({Q mozzarella}), яйцо ({Q egg}), сухари ({Q breadcrumbs}), чеснок, соль и перец.",
+     "ok": "Начинка густая и держит форму."
+    },
+    {
+     "t": "Наполни шляпки начинкой с горкой и запекай. {BAKE 200 20}",
+     "ok": "Начинка схватилась и зарумянилась, грибы мягкие."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley})."
+    },
+    {
+     "t": "Подавай с киноа, помидором ({Q tomato}) и салатом ({Q lettuce})."
+    }
    ],
-   "swap": "Творог — рикоттой. Добавь шпинат в начинку."
+   "swap": "Творог — рикоттой. В начинку можно добавить шпинат."
   },
   "en": {
    "prep": [
-    ["quinoa", "rinse in a sieve until the water runs clear"],
-    ["mushrooms", "use the biggest; wipe and twist out the stalks"],
-    ["mozzarella", "grate or chop finely"],
-    ["garlic", "grate"],
-    ["tomato", "chop"],
-    ["lettuce", "rinse"],
-    ["parsley", "chop"],
-    ["", "Preheat the oven and line a tray with baking paper."]
+    [
+     "quinoa",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "mushrooms",
+     "use the largest ones; wipe clean and twist out the stems"
+    ],
+    [
+     "mozzarella",
+     "grate coarsely or chop finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "lettuce",
+     "wash and dry"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven and line a sheet pan with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Cover the quinoa ({Q quinoa}) with water at 1:2 and salt. {BOIL 15}", "fire": "min"},
-    {"t": "Sprinkle the inside of the caps ({Q mushrooms}) with vinegar and salt.", "why": "Vinegar adds tang and stops the mushrooms darkening."},
-    {"t": "Mix the cottage cheese ({Q cottage}), mozzarella ({Q mozzarella}), egg ({Q egg}), breadcrumbs ({Q breadcrumbs}), garlic, salt and pepper.", "ok": "The filling is thick and holds its shape."},
-    {"t": "Pile the filling into the caps. {BAKE 200 20}", "ok": "The filling is set and browned and the mushrooms soft."},
-    {"t": "Sprinkle with the parsley ({Q parsley})."},
-    {"t": "Serve with the quinoa, tomato ({Q tomato}) and lettuce ({Q lettuce})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with twice its volume of salted water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The grains are translucent with little white rings showing.",
+     "par": "While the quinoa cooks, prep the mushrooms."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "Sprinkle the inside of the mushroom caps ({Q mushrooms}) with vinegar and salt.",
+     "why": "Vinegar adds tang and keeps the mushrooms from darkening."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the cottage cheese ({Q cottage}), mozzarella ({Q mozzarella}), egg ({Q egg}), breadcrumbs ({Q breadcrumbs}), garlic, salt and pepper.",
+     "ok": "The filling is thick and holds its shape."
+    },
+    {
+     "t": "Pile the filling into the caps and bake. {BAKE 200 20}",
+     "ok": "The filling has set and browned and the mushrooms are tender."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley})."
+    },
+    {
+     "t": "Serve with the quinoa, tomato ({Q tomato}) and lettuce ({Q lettuce})."
+    }
    ],
    "swap": "Cottage cheese — ricotta. Add spinach to the filling."
   },
   "de": {
    "prep": [
-    ["quinoa", "im Sieb waschen, bis das Wasser klar ist"],
-    ["mushrooms", "die größten nehmen; abwischen und Stiele herausdrehen"],
-    ["mozzarella", "reiben oder fein hacken"],
-    ["garlic", "reiben"],
-    ["tomato", "schneiden"],
-    ["lettuce", "waschen"],
-    ["parsley", "hacken"],
-    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+    [
+     "quinoa",
+     "im Sieb waschen, bis das Wasser klar ist"
+    ],
+    [
+     "mushrooms",
+     "die größten nehmen, säubern und die Stiele herausdrehen"
+    ],
+    [
+     "mozzarella",
+     "grob reiben oder fein hacken"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "lettuce",
+     "waschen und trocken schleudern"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und ein Backblech mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Quinoa ({Q quinoa}) mit Wasser im Verhältnis 1:2 bedecken und salzen. {BOIL 15}", "fire": "min"},
-    {"t": "Die Pilzhüte ({Q mushrooms}) innen mit Essig beträufeln und salzen.", "why": "Essig bringt Säure und verhindert, dass die Pilze dunkel werden."},
-    {"t": "Hüttenkäse ({Q cottage}), Mozzarella ({Q mozzarella}), Ei ({Q egg}), Semmelbrösel ({Q breadcrumbs}), Knoblauch, Salz und Pfeffer mischen.", "ok": "Die Füllung ist dick und hält die Form."},
-    {"t": "Die Hüte hoch füllen. {BAKE 200 20}", "ok": "Die Füllung ist gestockt und gebräunt, die Pilze weich."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen."},
-    {"t": "Mit Quinoa, Tomate ({Q tomato}) und Salat ({Q lettuce}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Die Quinoa ({Q quinoa}) mit der doppelten Menge Salzwasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Die Körner sind glasig, kleine weiße Ringe sind zu sehen.",
+     "par": "Während die Quinoa gart, die Pilze vorbereiten."
+    },
+    {
+     "tool": "Backblech",
+     "t": "Die Pilzköpfe ({Q mushrooms}) innen mit Essig beträufeln und salzen.",
+     "why": "Essig bringt Säure und verhindert, dass die Pilze dunkel werden."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Hüttenkäse ({Q cottage}), Mozzarella ({Q mozzarella}), Ei ({Q egg}), Semmelbrösel ({Q breadcrumbs}), Knoblauch, Salz und Pfeffer vermengen.",
+     "ok": "Die Füllung ist dick und hält die Form."
+    },
+    {
+     "t": "Die Füllung in die Pilzköpfe häufen und backen. {BAKE 200 20}",
+     "ok": "Die Füllung ist gestockt und gebräunt, die Pilze sind weich."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen."
+    },
+    {
+     "t": "Mit Quinoa, Tomate ({Q tomato}) und Salat ({Q lettuce}) servieren."
+    }
    ],
-   "swap": "Hüttenkäse — Ricotta. Spinat in die Füllung."
+   "swap": "Hüttenkäse — Ricotta. Spinat in die Füllung geben."
   }
  },
  "wb-eggplant-parm": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кружками 1 см, посоли и через 15 минут промокни"],
-    ["egg", "взбей"],
-    ["garlic", "натри"],
-    ["mozzarella", "нарежь ломтиками"],
-    ["parmesan", "натри"],
-    ["", "Разогрей духовку."]
+    [
+     "eggplant",
+     "нарежь кружками 1 см, посоли и через 15 мин промокни"
+    ],
+    [
+     "egg",
+     "взбей"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "mozzarella",
+     "нарежь ломтиками"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Обмакни баклажаны ({Q eggplant}) в яйцо ({Q egg}) и сухари ({Q breadcrumbs}), сбрызни маслом ({Q oil}). {AIR 200 12}", "sub": ["Переверни на середине; готовь в 2 захода, если не помещается."], "ok": "Кружки золотистые и мягкие внутри.", "why": "Соль вытягивает горечь и лишнюю воду — баклажан не будет водянистым."},
-    {"t": "Прогрей томаты ({Q tomatoescan}) с чесноком ({Q garlic}) и солью. {STEW 5}", "fire": "low"},
-    {"t": "Выложи в форму слоями: соус, баклажаны, моцарелла ({Q mozzarella}), базилик ({Q basil}). Повтори, сверху соус и пармезан ({Q parmesan})."},
-    {"t": "{BAKE 200 20}", "ok": "Сыр пузырится и зарумянился."},
-    {"t": "Дай постоять 10 минут — так слои не расползутся при нарезке. Подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Две тарелки, аэрогриль",
+     "t": "Обмакни кружки баклажана ({Q eggplant}) в яйцо ({Q egg}), затем в сухари ({Q breadcrumbs}), сбрызни маслом ({Q oil}) и выложи в корзину. {AIR 200 12}",
+     "sub": [
+      "На середине переверни; если всё не помещается, готовь в 2 захода."
+     ],
+     "ok": "Кружки золотистые снаружи и мягкие внутри.",
+     "why": "Соль вытягивает горечь и лишнюю воду, и баклажан не будет водянистым.",
+     "warn": "Нет аэрогриля — запекай в духовке при 220 °C 20 мин."
+    },
+    {
+     "tool": "Ковшик",
+     "t": "Прогрей томаты ({Q tomatoescan}) с чесноком ({Q garlic}) и солью. {STEW 5}",
+     "fire": "low"
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи слоями соус, баклажаны, моцареллу ({Q mozzarella}) и базилик ({Q basil}). Повтори, а сверху выложи соус и пармезан ({Q parmesan})."
+    },
+    {
+     "t": "Запекай. {BAKE 200 20}",
+     "ok": "Сыр пузырится и зарумянился."
+    },
+    {
+     "t": "Дай постоять 10 мин, чтобы слои не расползлись при нарезке. Подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Аэрогриль — духовка 220 °C, 20 минут. Подавай с пастой."
+   "swap": "Хлеб — пастой."
   },
   "en": {
    "prep": [
-    ["eggplant", "slice 1 cm thick, salt and pat dry after 15 minutes"],
-    ["egg", "beat"],
-    ["garlic", "grate"],
-    ["mozzarella", "slice"],
-    ["parmesan", "grate"],
-    ["", "Preheat the oven."]
+    [
+     "eggplant",
+     "slice into 1 cm rounds, salt and blot dry after 15 min"
+    ],
+    [
+     "egg",
+     "beat"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "mozzarella",
+     "slice"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Dip the eggplant ({Q eggplant}) in the egg ({Q egg}) and breadcrumbs ({Q breadcrumbs}) and spray with the oil ({Q oil}). {AIR 200 12}", "sub": ["Turn halfway; cook in 2 batches if needed."], "ok": "The slices are golden and soft inside.", "why": "Salt draws out bitterness and water so the eggplant isn’t soggy."},
-    {"t": "Warm the tomatoes ({Q tomatoescan}) with the garlic ({Q garlic}) and salt. {STEW 5}", "fire": "low"},
-    {"t": "Layer in a dish: sauce, eggplant, mozzarella ({Q mozzarella}), basil ({Q basil}). Repeat, finishing with sauce and parmesan ({Q parmesan})."},
-    {"t": "{BAKE 200 20}", "ok": "The cheese is bubbling and browned."},
-    {"t": "Rest for 10 minutes so the layers hold when sliced. Serve with the bread ({Q bread})."}
+    {
+     "tool": "Two plates, air fryer",
+     "t": "Dip the eggplant slices ({Q eggplant}) in the egg ({Q egg}), then the breadcrumbs ({Q breadcrumbs}), drizzle with the oil ({Q oil}) and put in the basket. {AIR 200 12}",
+     "sub": [
+      "Flip halfway; cook in 2 batches if they don't fit."
+     ],
+     "ok": "The slices are golden outside and tender inside.",
+     "why": "Salting draws out bitterness and excess water so the eggplant isn't watery.",
+     "warn": "No air fryer? Bake at 220 °C for 20 min."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the tomatoes ({Q tomatoescan}) with the garlic ({Q garlic}) and salt. {STEW 5}",
+     "fire": "low"
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Layer sauce, eggplant, mozzarella ({Q mozzarella}) and basil ({Q basil}). Repeat and finish with sauce and the parmesan ({Q parmesan})."
+    },
+    {
+     "t": "Bake. {BAKE 200 20}",
+     "ok": "The cheese is bubbling and browned."
+    },
+    {
+     "t": "Let it rest for 10 min so the layers hold when cut. Serve with the bread ({Q bread})."
+    }
    ],
-   "swap": "No air fryer — oven at 220 °C for 20 minutes. Serve with pasta."
+   "swap": "Bread — pasta."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 1 cm dicke Scheiben schneiden, salzen und nach 15 Minuten trocken tupfen"],
-    ["egg", "verquirlen"],
-    ["garlic", "reiben"],
-    ["mozzarella", "in Scheiben schneiden"],
-    ["parmesan", "reiben"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "eggplant",
+     "in 1 cm dicke Scheiben schneiden, salzen und nach 15 Min. trocken tupfen"
+    ],
+    [
+     "egg",
+     "verquirlen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "mozzarella",
+     "in Scheiben schneiden"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Auberginen ({Q eggplant}) durch Ei ({Q egg}) und Semmelbrösel ({Q breadcrumbs}) ziehen und mit Öl ({Q oil}) besprühen. {AIR 200 12}", "sub": ["Nach der Hälfte wenden; bei Bedarf in 2 Runden."], "ok": "Die Scheiben sind goldbraun und innen weich.", "why": "Salz zieht Bitterstoffe und Wasser — die Aubergine wird nicht wässrig."},
-    {"t": "Tomaten ({Q tomatoescan}) mit Knoblauch ({Q garlic}) und Salz erwärmen. {STEW 5}", "fire": "low"},
-    {"t": "In eine Form schichten: Soße, Auberginen, Mozzarella ({Q mozzarella}), Basilikum ({Q basil}). Wiederholen, mit Soße und Parmesan ({Q parmesan}) abschließen."},
-    {"t": "{BAKE 200 20}", "ok": "Der Käse blubbert und ist gebräunt."},
-    {"t": "10 Minuten ruhen lassen, damit die Schichten beim Schneiden halten. Mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Zwei Teller, Heißluftfritteuse",
+     "t": "Die Auberginenscheiben ({Q eggplant}) durch das Ei ({Q egg}) ziehen, in Semmelbröseln ({Q breadcrumbs}) wenden, mit Öl ({Q oil}) beträufeln und in den Korb legen. {AIR 200 12}",
+     "sub": [
+      "Nach der Hälfte wenden; passt nicht alles hinein, in 2 Durchgängen garen."
+     ],
+     "ok": "Die Scheiben sind außen goldbraun und innen weich.",
+     "why": "Salz zieht Bitterstoffe und Wasser, so wird die Aubergine nicht wässrig.",
+     "warn": "Ohne Heißluftfritteuse im Ofen bei 220 °C 20 Min. backen."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Die Tomaten ({Q tomatoescan}) mit Knoblauch ({Q garlic}) und Salz erwärmen. {STEW 5}",
+     "fire": "low"
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Soße, Aubergine, Mozzarella ({Q mozzarella}) und Basilikum ({Q basil}) einschichten. Wiederholen und mit Soße und Parmesan ({Q parmesan}) abschließen."
+    },
+    {
+     "t": "Backen. {BAKE 200 20}",
+     "ok": "Der Käse blubbert und ist gebräunt."
+    },
+    {
+     "t": "10 Min. ruhen lassen, damit die Schichten beim Schneiden halten. Mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Ohne Heißluftfritteuse — Ofen 220 °C, 20 Minuten. Mit Pasta servieren."
+   "swap": "Brot — Pasta."
   }
  },
  "wb-eggplant-chickpea": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кубиками 2 см"],
-    ["bellpepper", "нарежь"],
-    ["garlic", "нарежь"],
-    ["mushrooms", "нарежь"],
-    ["chickpeas", "промой"],
-    ["broccoli", "разбери на мелкие соцветия"],
-    ["basil", "оборви листья"]
+    [
+     "eggplant",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "garlic",
+     "нарежь ломтиками"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ],
+    [
+     "broccoli",
+     "разбери на мелкие соцветия"
+    ],
+    [
+     "basil",
+     "оборви листья"
+    ]
    ],
    "steps": [
-    {"t": "Отвари булгур ({Q bulgur}) в подсоленной воде. {BOIL 12}", "fire": "low"},
-    {"t": "Обжарь перец ({Q bellpepper}), чеснок и баклажан ({Q eggplant}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Баклажан подрумянился."},
-    {"t": "Добавь грибы ({Q mushrooms}), томаты ({Q tomatoescan}) и травы. {STEW 10}", "fire": "low"},
-    {"t": "Вмешай нут ({Q chickpeas}) и брокколи ({Q broccoli}). {STEW 6}", "fire": "low", "sub": ["Под крышкой."], "ok": "Брокколи ярко-зелёная и мягкая."},
-    {"t": "Посоли, поперчи, посыпь базиликом ({Q basil}) и подавай с булгуром."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Отвари булгур ({Q bulgur}) в подсоленной воде. {BOIL 12}",
+     "fire": "low",
+     "ok": "Булгур мягкий и впитал воду.",
+     "par": "Пока варится булгур, готовь овощи."
+    },
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь перец ({Q bellpepper}), чеснок и баклажан ({Q eggplant}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Баклажан зарумянился."
+    },
+    {
+     "t": "Добавь грибы ({Q mushrooms}), томаты ({Q tomatoescan}) и травы. {STEW 10}",
+     "fire": "low",
+     "ok": "Соус загустел."
+    },
+    {
+     "t": "Вмешай нут ({Q chickpeas}) и брокколи ({Q broccoli}) и накрой крышкой. {STEW 6}",
+     "fire": "low",
+     "ok": "Брокколи ярко-зелёная и мягкая."
+    },
+    {
+     "t": "Посоли, поперчи, посыпь базиликом ({Q basil}) и подавай с булгуром."
+    }
    ],
-   "swap": "Булгур — кускусом или рисом. Добавь фету."
+   "swap": "Булгур — кускусом или рисом. Можно добавить фету."
   },
   "en": {
    "prep": [
-    ["eggplant", "cut into 2 cm cubes"],
-    ["bellpepper", "chop"],
-    ["garlic", "chop"],
-    ["mushrooms", "chop"],
-    ["chickpeas", "rinse"],
-    ["broccoli", "break into small florets"],
-    ["basil", "pick the leaves"]
+    [
+     "eggplant",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "bellpepper",
+     "cut into 2 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ],
+    [
+     "broccoli",
+     "break into small florets"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ]
    ],
    "steps": [
-    {"t": "Cook the bulgur ({Q bulgur}) in salted water. {BOIL 12}", "fire": "low"},
-    {"t": "Fry the pepper ({Q bellpepper}), garlic and eggplant ({Q eggplant}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The eggplant is browned."},
-    {"t": "Add the mushrooms ({Q mushrooms}), tomatoes ({Q tomatoescan}) and herbs. {STEW 10}", "fire": "low"},
-    {"t": "Stir in the chickpeas ({Q chickpeas}) and broccoli ({Q broccoli}). {STEW 6}", "fire": "low", "sub": ["Covered."], "ok": "The broccoli is bright green and tender."},
-    {"t": "Season, scatter with basil ({Q basil}) and serve with the bulgur."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cook the bulgur ({Q bulgur}) in salted water. {BOIL 12}",
+     "fire": "low",
+     "ok": "The bulgur is tender and has absorbed the water.",
+     "par": "While the bulgur cooks, make the vegetables."
+    },
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the bell pepper ({Q bellpepper}), garlic and eggplant ({Q eggplant}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The eggplant is browned."
+    },
+    {
+     "t": "Add the mushrooms ({Q mushrooms}), tomatoes ({Q tomatoescan}) and herbs. {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce has thickened."
+    },
+    {
+     "t": "Stir in the chickpeas ({Q chickpeas}) and broccoli ({Q broccoli}) and cover. {STEW 6}",
+     "fire": "low",
+     "ok": "The broccoli is bright green and tender."
+    },
+    {
+     "t": "Season with salt and pepper, scatter with basil ({Q basil}) and serve with the bulgur."
+    }
    ],
    "swap": "Bulgur — couscous or rice. Add feta."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 2 cm große Würfel schneiden"],
-    ["bellpepper", "hacken"],
-    ["garlic", "hacken"],
-    ["mushrooms", "hacken"],
-    ["chickpeas", "abspülen"],
-    ["broccoli", "in kleine Röschen teilen"],
-    ["basil", "Blätter abzupfen"]
+    [
+     "eggplant",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 2 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "in Scheiben schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ],
+    [
+     "broccoli",
+     "in kleine Röschen teilen"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ]
    ],
    "steps": [
-    {"t": "Bulgur ({Q bulgur}) in Salzwasser kochen. {BOIL 12}", "fire": "low"},
-    {"t": "Paprika ({Q bellpepper}), Knoblauch und Aubergine ({Q eggplant}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "ok": "Die Aubergine ist gebräunt."},
-    {"t": "Pilze ({Q mushrooms}), Tomaten ({Q tomatoescan}) und Kräuter dazugeben. {STEW 10}", "fire": "low"},
-    {"t": "Kichererbsen ({Q chickpeas}) und Brokkoli ({Q broccoli}) unterrühren. {STEW 6}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Der Brokkoli ist leuchtend grün und weich."},
-    {"t": "Würzen, mit Basilikum ({Q basil}) bestreuen und mit Bulgur servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Bulgur ({Q bulgur}) in Salzwasser garen. {BOIL 12}",
+     "fire": "low",
+     "ok": "Der Bulgur ist weich und hat das Wasser aufgenommen.",
+     "par": "Während der Bulgur gart, das Gemüse zubereiten."
+    },
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Paprika ({Q bellpepper}), Knoblauch und Aubergine ({Q eggplant}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Aubergine ist gebräunt."
+    },
+    {
+     "t": "Pilze ({Q mushrooms}), Tomaten ({Q tomatoescan}) und Kräuter zugeben. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt."
+    },
+    {
+     "t": "Kichererbsen ({Q chickpeas}) und Brokkoli ({Q broccoli}) unterrühren und zudecken. {STEW 6}",
+     "fire": "low",
+     "ok": "Der Brokkoli ist leuchtend grün und weich."
+    },
+    {
+     "t": "Salzen, pfeffern, mit Basilikum ({Q basil}) bestreuen und mit dem Bulgur servieren."
+    }
    ],
-   "swap": "Bulgur — Couscous oder Reis. Feta dazu."
+   "swap": "Bulgur — Couscous oder Reis. Feta dazugeben."
   }
  },
  "wb-pasta-norma": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кубиками 2 см"],
-    ["onion", "нарежь мелко"],
-    ["garlic", "нарежь тонко"],
-    ["feta", "раскроши"],
-    ["basil", "оборви листья"]
+    [
+     "eggplant",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "feta",
+     "раскроши"
+    ],
+    [
+     "basil",
+     "оборви листья"
+    ]
    ],
    "steps": [
-    {"t": "Смешай баклажан ({Q eggplant}) с половиной масла ({Q oil 1/2}) и солью. {AIR 200 12}", "sub": ["Встряхни на середине."], "ok": "Кубики золотистые и мягкие."},
-    {"t": "Обжарь лук ({Q onion}) и чеснок на оставшемся масле, добавь томаты ({Q tomatoescan}), травы и хлопья чили. {STEW 10}", "fire": "low", "ok": "Соус загустел."},
-    {"t": "Отвари пасту ({Q pasta}). {BOIL 10}", "fire": "high", "sub": ["Сохрани полстакана воды от варки."]},
-    {"t": "Вмешай баклажан и пасту в соус, при необходимости добавь немного воды от варки.", "ok": "Соус обволакивает пасту."},
-    {"t": "Посыпь раскрошенным сыром ({Q feta}) и базиликом ({Q basil}).", "why": "На Сицилии берут солёную рикотту — фета даёт похожую солёность."}
+    {
+     "tool": "Миска, аэрогриль",
+     "t": "Смешай баклажан ({Q eggplant}) с половиной масла ({Q oil 0.5}) и солью и выложи в корзину. {AIR 200 12}",
+     "sub": [
+      "На середине встряхни корзину."
+     ],
+     "ok": "Кубики золотистые и мягкие.",
+     "warn": "Нет аэрогриля — обжарь баклажан на сковороде с маслом 8 мин."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей оставшееся масло ({Q oil 0.5}), обжарь лук ({Q onion}) с чесноком и добавь томаты ({Q tomatoescan}), травы и хлопья чили. {STEW 10}",
+     "fire": "low",
+     "ok": "Соус загустел.",
+     "par": "Пока томится соус, отвари пасту."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Сохрани полстакана воды от варки."
+     ],
+     "ok": "Паста аль денте — упругая в середине."
+    },
+    {
+     "tool": "Щипцы",
+     "t": "Вмешай баклажан и пасту в соус и при необходимости добавь немного воды от варки.",
+     "ok": "Соус обволакивает пасту."
+    },
+    {
+     "t": "Посыпь раскрошенной фетой ({Q feta}) и базиликом ({Q basil}).",
+     "why": "На Сицилии берут солёную рикотту, а фета даёт похожую солёность."
+    }
    ],
-   "swap": "Аэрогриль — сковорода с маслом, 8 минут."
+   "swap": "Фету — пармезаном."
   },
   "en": {
    "prep": [
-    ["eggplant", "cut into 2 cm cubes"],
-    ["onion", "chop finely"],
-    ["garlic", "slice thinly"],
-    ["feta", "crumble"],
-    ["basil", "pick the leaves"]
+    [
+     "eggplant",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "feta",
+     "crumble"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ]
    ],
    "steps": [
-    {"t": "Toss the eggplant ({Q eggplant}) with half the oil ({Q oil 1/2}) and salt. {AIR 200 12}", "sub": ["Shake halfway."], "ok": "The cubes are golden and soft."},
-    {"t": "Fry the onion ({Q onion}) and garlic in the remaining oil, then add the tomatoes ({Q tomatoescan}), herbs and chilli flakes. {STEW 10}", "fire": "low", "ok": "The sauce has thickened."},
-    {"t": "Boil the pasta ({Q pasta}). {BOIL 10}", "fire": "high", "sub": ["Keep half a cup of the cooking water."]},
-    {"t": "Stir the eggplant and pasta into the sauce, loosening with a little cooking water if needed.", "ok": "The sauce coats the pasta."},
-    {"t": "Scatter with the crumbled cheese ({Q feta}) and basil ({Q basil}).", "why": "In Sicily they use salted ricotta — feta gives a similar saltiness."}
+    {
+     "tool": "Bowl, air fryer",
+     "t": "Toss the eggplant ({Q eggplant}) with half the oil ({Q oil 0.5}) and salt and put in the basket. {AIR 200 12}",
+     "sub": [
+      "Shake the basket halfway through."
+     ],
+     "ok": "The cubes are golden and soft.",
+     "warn": "No air fryer? Pan-fry the eggplant in oil for 8 min."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the remaining oil ({Q oil 0.5}), cook the onion ({Q onion}) and garlic and add the tomatoes ({Q tomatoescan}), herbs and chili flakes. {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce has thickened.",
+     "par": "While the sauce simmers, cook the pasta."
+    },
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Save half a cup of the cooking water."
+     ],
+     "ok": "The pasta is al dente — firm at the center."
+    },
+    {
+     "tool": "Tongs",
+     "t": "Toss the eggplant and pasta into the sauce, adding a little pasta water if needed.",
+     "ok": "The sauce coats the pasta."
+    },
+    {
+     "t": "Top with the crumbled feta ({Q feta}) and basil ({Q basil}).",
+     "why": "In Sicily they use salted ricotta; feta gives a similar saltiness."
+    }
    ],
-   "swap": "No air fryer — a pan with oil, 8 minutes."
+   "swap": "Feta — parmesan."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 2 cm große Würfel schneiden"],
-    ["onion", "fein hacken"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["feta", "zerbröseln"],
-    ["basil", "Blätter abzupfen"]
+    [
+     "eggplant",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "feta",
+     "zerbröseln"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ]
    ],
    "steps": [
-    {"t": "Aubergine ({Q eggplant}) mit der Hälfte des Öls ({Q oil 1/2}) und Salz mischen. {AIR 200 12}", "sub": ["Nach der Hälfte schütteln."], "ok": "Die Würfel sind goldbraun und weich."},
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im restlichen Öl braten, dann Tomaten ({Q tomatoescan}), Kräuter und Chiliflocken dazugeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt."},
-    {"t": "Pasta ({Q pasta}) kochen. {BOIL 10}", "fire": "high", "sub": ["Eine halbe Tasse Kochwasser aufheben."]},
-    {"t": "Aubergine und Pasta unter die Soße mischen, bei Bedarf mit etwas Kochwasser lockern.", "ok": "Die Soße überzieht die Pasta."},
-    {"t": "Mit zerbröseltem Käse ({Q feta}) und Basilikum ({Q basil}) bestreuen.", "why": "Auf Sizilien nimmt man gesalzenen Ricotta — Feta gibt eine ähnliche Würze."}
+    {
+     "tool": "Schüssel, Heißluftfritteuse",
+     "t": "Die Aubergine ({Q eggplant}) mit der Hälfte des Öls ({Q oil 0.5}) und Salz mischen und in den Korb geben. {AIR 200 12}",
+     "sub": [
+      "Nach der Hälfte der Zeit den Korb schütteln."
+     ],
+     "ok": "Die Würfel sind goldbraun und weich.",
+     "warn": "Ohne Heißluftfritteuse die Aubergine 8 Min. in der Pfanne mit Öl braten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das restliche Öl ({Q oil 0.5}) erhitzen, Zwiebel ({Q onion}) und Knoblauch anbraten und Tomaten ({Q tomatoescan}), Kräuter und Chiliflocken zugeben. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt.",
+     "par": "Während die Soße köchelt, die Pasta kochen."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Eine halbe Tasse Kochwasser aufheben."
+     ],
+     "ok": "Die Pasta ist al dente — in der Mitte noch bissfest."
+    },
+    {
+     "tool": "Zange",
+     "t": "Aubergine und Pasta in die Soße geben und bei Bedarf etwas Kochwasser zugeben.",
+     "ok": "Die Soße überzieht die Pasta."
+    },
+    {
+     "t": "Mit zerbröseltem Feta ({Q feta}) und Basilikum ({Q basil}) bestreuen.",
+     "why": "Auf Sizilien nimmt man gesalzenen Ricotta, Feta bringt eine ähnliche Salzigkeit."
+    }
    ],
-   "swap": "Ohne Heißluftfritteuse — Pfanne mit Öl, 8 Minuten."
+   "swap": "Feta — Parmesan."
   }
  },
  "wb-puttanesca": {
   "ru": {
    "prep": [
-    ["olives", "нарежь кольцами"],
-    ["capers", "промой"],
-    ["garlic", "нарежь тонко"],
-    ["parmesan", "натри"],
-    ["parsley", "порежь"]
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "capers",
+     "промой"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться спагетти ({Q spaghetti}) в подсоленной воде. {BOIL 10}", "fire": "high", "sub": ["Сохрани полстакана воды от варки."]},
-    {"t": "Прогрей чеснок и хлопья чили в масле ({Q oil}) 30 секунд.", "fire": "low", "ok": "Чеснок светлый и пахнет."},
-    {"t": "Добавь томаты ({Q tomatoescan}), маслины ({Q olives}) и каперсы ({Q capers}). {STEW 10}", "fire": "low", "ok": "Соус густой и пахнет оливками.", "why": "Маслины и каперсы солёные — соль добавляй только после пробы."},
-    {"t": "Вмешай спагетти с 2–3 ложками воды от варки.", "ok": "Соус блестит и обволакивает пасту."},
-    {"t": "Посыпь петрушкой ({Q parsley}) и пармезаном ({Q parmesan})."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари спагетти ({Q spaghetti}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Сохрани полстакана воды от варки."
+     ],
+     "ok": "Спагетти аль денте — упругие в середине.",
+     "par": "Пока варятся спагетти, готовь соус."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Прогрей чеснок с хлопьями чили в масле ({Q oil}) 30 секунд.",
+     "fire": "low",
+     "ok": "Чеснок светлый и дал аромат."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), маслины ({Q olives}) и каперсы ({Q capers}). {STEW 10}",
+     "fire": "low",
+     "ok": "Соус густой и пахнет оливками.",
+     "why": "Маслины и каперсы солёные, поэтому солить соус нужно только после пробы."
+    },
+    {
+     "tool": "Щипцы",
+     "t": "Вмешай спагетти и 2–3 ст. л. воды от варки.",
+     "ok": "Соус блестит и обволакивает пасту."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley}) и пармезаном ({Q parmesan})."
+    }
    ],
-   "swap": "Добавь анчоусы к чесноку для классического вкуса."
+   "swap": "Для классического вкуса добавь к чесноку анчоусы."
   },
   "en": {
    "prep": [
-    ["olives", "slice into rings"],
-    ["capers", "rinse"],
-    ["garlic", "slice thinly"],
-    ["parmesan", "grate"],
-    ["parsley", "chop"]
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "capers",
+     "rinse"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the spaghetti ({Q spaghetti}) on to boil in salted water. {BOIL 10}", "fire": "high", "sub": ["Keep half a cup of the cooking water."]},
-    {"t": "Warm the garlic and chilli flakes in the oil ({Q oil}) for 30 seconds.", "fire": "low", "ok": "The garlic is pale and fragrant."},
-    {"t": "Add the tomatoes ({Q tomatoescan}), olives ({Q olives}) and capers ({Q capers}). {STEW 10}", "fire": "low", "ok": "The sauce is thick and smells of olives.", "why": "Olives and capers are salty — only add salt after tasting."},
-    {"t": "Toss in the spaghetti with 2–3 spoons of the cooking water.", "ok": "The sauce is glossy and coats the pasta."},
-    {"t": "Sprinkle with the parsley ({Q parsley}) and parmesan ({Q parmesan})."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the spaghetti ({Q spaghetti}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Save half a cup of the cooking water."
+     ],
+     "ok": "The spaghetti is al dente — firm at the center.",
+     "par": "While the spaghetti cooks, make the sauce."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Warm the garlic and chili flakes in the oil ({Q oil}) for 30 seconds.",
+     "fire": "low",
+     "ok": "The garlic is pale and fragrant."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), olives ({Q olives}) and capers ({Q capers}). {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce is thick and smells of olives.",
+     "why": "Olives and capers are salty, so taste before adding any salt."
+    },
+    {
+     "tool": "Tongs",
+     "t": "Toss in the spaghetti with 2–3 tbsp of the pasta water.",
+     "ok": "The sauce is glossy and coats the pasta."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley}) and parmesan ({Q parmesan})."
+    }
    ],
-   "swap": "Add anchovies with the garlic for the classic flavour."
+   "swap": "Add anchovies with the garlic for the classic flavor."
   },
   "de": {
    "prep": [
-    ["olives", "in Ringe schneiden"],
-    ["capers", "abspülen"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["parmesan", "reiben"],
-    ["parsley", "hacken"]
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "capers",
+     "abspülen"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Spaghetti ({Q spaghetti}) in Salzwasser aufsetzen. {BOIL 10}", "fire": "high", "sub": ["Eine halbe Tasse Kochwasser aufheben."]},
-    {"t": "Knoblauch und Chiliflocken 30 Sekunden im Öl ({Q oil}) erwärmen.", "fire": "low", "ok": "Der Knoblauch ist hell und duftet."},
-    {"t": "Tomaten ({Q tomatoescan}), Oliven ({Q olives}) und Kapern ({Q capers}) dazugeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist dick und duftet nach Oliven.", "why": "Oliven und Kapern sind salzig — erst nach dem Abschmecken salzen."},
-    {"t": "Spaghetti mit 2–3 Löffeln Kochwasser unterheben.", "ok": "Die Soße glänzt und überzieht die Pasta."},
-    {"t": "Mit Petersilie ({Q parsley}) und Parmesan ({Q parmesan}) bestreuen."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Spaghetti ({Q spaghetti}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "sub": [
+      "Eine halbe Tasse Kochwasser aufheben."
+     ],
+     "ok": "Die Spaghetti sind al dente — in der Mitte noch bissfest.",
+     "par": "Während die Spaghetti kochen, die Soße zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Knoblauch und Chiliflocken 30 Sekunden im Öl ({Q oil}) erwärmen.",
+     "fire": "low",
+     "ok": "Der Knoblauch ist hell und duftet."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Oliven ({Q olives}) und Kapern ({Q capers}) zugeben. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist dick und duftet nach Oliven.",
+     "why": "Oliven und Kapern sind salzig — erst abschmecken, dann salzen."
+    },
+    {
+     "tool": "Zange",
+     "t": "Die Spaghetti mit 2–3 EL Kochwasser unterheben.",
+     "ok": "Die Soße glänzt und überzieht die Pasta."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) und Parmesan ({Q parmesan}) bestreuen."
+    }
    ],
    "swap": "Für den klassischen Geschmack Sardellen mit dem Knoblauch anbraten."
   }
@@ -288,51 +918,144 @@
  "wb-carbonara": {
   "ru": {
    "prep": [
-    ["turkeyham", "нарежь полосками"],
-    ["parmesan", "натри мелко"],
-    ["egg", "взбей в миске с пармезаном и щедрой щепоткой перца"]
+    [
+     "turkeyham",
+     "нарежь полосками"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "egg",
+     "взбей в миске с пармезаном и щедрой щепоткой перца"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться пасту ({Q pasta}) в подсоленной воде. {BOIL 10}", "fire": "high"},
-    {"t": "Обжарь ветчину ({Q turkeyham}) на масле ({Q oil}). {FRY 4}", "fire": "mid", "ok": "Края ветчины хрустят."},
-    {"t": "Проверь, что яйцо ({Q egg}) взбито с пармезаном ({Q parmesan}) и перцем в густую пасту."},
-    {"t": "Слей пасту, сохранив полстакана воды, переложи к ветчине и сними сковороду с огня.", "why": "Огонь — главный враг карбонары: яйцо свернётся в омлет."},
-    {"t": "Быстро вмешай яичную смесь и 2–3 ложки воды от варки, постоянно перемешивая.", "ok": "Соус кремовый и блестящий, без хлопьев яйца.", "why": "Тепло горячей пасты загущает яйцо до соуса, а вода не даёт ему схватиться."}
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "ok": "Паста аль денте — упругая в середине.",
+     "par": "Пока варится паста, обжарь ветчину."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь ветчину ({Q turkeyham}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Края ветчины хрустят."
+    },
+    {
+     "tool": "Миска",
+     "t": "Проверь, что яйцо ({Q egg}) взбито с пармезаном ({Q parmesan}) и перцем в густую пасту."
+    },
+    {
+     "t": "Слей пасту, сохранив полстакана воды, переложи к ветчине и сними сковороду с огня.",
+     "why": "Огонь — главный враг карбонары: на нём яйцо свернётся в омлет."
+    },
+    {
+     "tool": "Щипцы",
+     "t": "Быстро вмешай яичную смесь и 2–3 ст. л. воды от варки, постоянно перемешивая.",
+     "ok": "Соус кремовый и блестящий, без хлопьев яйца.",
+     "why": "Тепло горячей пасты загущает яйцо до соуса, а вода не даёт ему схватиться.",
+     "warn": "Если соус свернулся, сковорода была слишком горячей — в следующий раз подожди 1 мин после снятия с огня."
+    }
    ],
-   "fix": "Соус свернулся — сковорода была слишком горячей; в следующий раз подожди минуту после снятия с огня.",
-   "swap": "Ветчина — беконом. Пармезан — пекорино."
+   "swap": "Ветчину — беконом. Пармезан — пекорино."
   },
   "en": {
    "prep": [
-    ["turkeyham", "cut into strips"],
-    ["parmesan", "grate finely"],
-    ["egg", "beat in a bowl with the parmesan and a generous pinch of pepper"]
+    [
+     "turkeyham",
+     "cut into strips"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "egg",
+     "beat in a bowl with the parmesan and a generous pinch of pepper"
+    ]
    ],
    "steps": [
-    {"t": "Put the pasta ({Q pasta}) on to boil in salted water. {BOIL 10}", "fire": "high"},
-    {"t": "Fry the ham ({Q turkeyham}) in the oil ({Q oil}). {FRY 4}", "fire": "mid", "ok": "The ham edges are crisp."},
-    {"t": "Check the egg ({Q egg}) is beaten with the parmesan ({Q parmesan}) and pepper into a thick paste."},
-    {"t": "Drain the pasta, keeping half a cup of water, add it to the ham and take the pan off the heat.", "why": "Heat is carbonara’s enemy: the egg turns into an omelette."},
-    {"t": "Quickly stir in the egg mixture and 2–3 spoons of the cooking water, tossing constantly.", "ok": "The sauce is creamy and glossy with no egg curds.", "why": "The heat of the pasta thickens the egg into a sauce and the water stops it setting."}
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "ok": "The pasta is al dente — firm at the center.",
+     "par": "While the pasta cooks, fry the ham."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and fry the ham ({Q turkeyham}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The edges of the ham are crisp."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Check that the egg ({Q egg}) is beaten with the parmesan ({Q parmesan}) and pepper into a thick paste."
+    },
+    {
+     "t": "Drain the pasta, saving half a cup of the water, add it to the ham and take the skillet off the heat.",
+     "why": "Heat is carbonara's enemy: on the burner the egg scrambles."
+    },
+    {
+     "tool": "Tongs",
+     "t": "Quickly toss in the egg mixture and 2–3 tbsp of the pasta water, stirring constantly.",
+     "ok": "The sauce is creamy and glossy with no bits of scrambled egg.",
+     "why": "The heat of the pasta thickens the egg into a sauce, and the water keeps it from setting.",
+     "warn": "If the sauce scrambles, the pan was too hot — next time wait 1 min after taking it off the heat."
+    }
    ],
-   "fix": "Sauce scrambled — the pan was too hot; next time wait a minute after taking it off the heat.",
    "swap": "Ham — bacon. Parmesan — pecorino."
   },
   "de": {
    "prep": [
-    ["turkeyham", "in Streifen schneiden"],
-    ["parmesan", "fein reiben"],
-    ["egg", "in einer Schüssel mit Parmesan und einer großzügigen Prise Pfeffer verquirlen"]
+    [
+     "turkeyham",
+     "in Streifen schneiden"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "egg",
+     "in einer Schüssel mit dem Parmesan und einer kräftigen Prise Pfeffer verquirlen"
+    ]
    ],
    "steps": [
-    {"t": "Pasta ({Q pasta}) in Salzwasser aufsetzen. {BOIL 10}", "fire": "high"},
-    {"t": "Schinken ({Q turkeyham}) im Öl ({Q oil}) braten. {FRY 4}", "fire": "mid", "ok": "Die Ränder des Schinkens sind knusprig."},
-    {"t": "Prüfen, dass das Ei ({Q egg}) mit Parmesan ({Q parmesan}) und Pfeffer zu einer dicken Paste verquirlt ist."},
-    {"t": "Pasta abgießen, eine halbe Tasse Wasser aufheben, zum Schinken geben und die Pfanne vom Herd nehmen.", "why": "Hitze ist der Feind der Carbonara: das Ei wird zum Omelett."},
-    {"t": "Schnell die Eimischung und 2–3 Löffel Kochwasser unterrühren und ständig schwenken.", "ok": "Die Soße ist cremig und glänzend, ohne Eiflocken.", "why": "Die Wärme der Pasta dickt das Ei zur Soße ein, das Wasser verhindert das Stocken."}
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "ok": "Die Pasta ist al dente — in der Mitte noch bissfest.",
+     "par": "Während die Pasta kocht, den Schinken braten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Schinken ({Q turkeyham}) braten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Ränder des Schinkens sind knusprig."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Prüfen, dass das Ei ({Q egg}) mit Parmesan ({Q parmesan}) und Pfeffer zu einer dicken Paste verquirlt ist."
+    },
+    {
+     "t": "Die Pasta abgießen, eine halbe Tasse Wasser aufheben, zum Schinken geben und die Pfanne vom Herd nehmen.",
+     "why": "Hitze ist der Feind der Carbonara: Auf der Platte wird das Ei zu Rührei."
+    },
+    {
+     "tool": "Zange",
+     "t": "Die Eimischung und 2–3 EL Kochwasser zügig unterheben und ständig rühren.",
+     "ok": "Die Soße ist cremig und glänzend, ohne Eiflocken.",
+     "why": "Die Hitze der Pasta bindet das Ei zur Soße, das Wasser verhindert, dass es stockt.",
+     "warn": "Gerinnt die Soße, war die Pfanne zu heiß — beim nächsten Mal nach dem Herunternehmen 1 Min. warten."
+    }
    ],
-   "fix": "Soße geronnen — die Pfanne war zu heiß; nächstes Mal nach dem Abnehmen eine Minute warten.",
-   "swap": "Schinken — Speck. Parmesan — Pecorino."
+   "swap": "Schinken — Bacon. Parmesan — Pecorino."
   }
  }
 }
