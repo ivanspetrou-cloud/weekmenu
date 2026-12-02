@@ -2,176 +2,557 @@
  "wb-beef-noodle-soup": {
   "ru": {
    "prep": [
-    ["onion", "разрежь пополам"],
-    ["ginger", "нарежь толстыми ломтиками"],
-    ["cabbage", "нашинкуй очень тонко"],
-    ["cilantro", "порежь"],
-    ["greenonion", "порежь"],
-    ["mint", "оборви листья"],
-    ["lime", "нарежь дольками"]
+    [
+     "onion",
+     "разрежь пополам"
+    ],
+    [
+     "ginger",
+     "нарежь толстыми ломтиками"
+    ],
+    [
+     "cabbage",
+     "нашинкуй очень тонко"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "mint",
+     "оборви листья"
+    ],
+    [
+     "lime",
+     "нарежь дольками"
+    ]
    ],
    "steps": [
-    {"t": "Подпали лук ({Q onion}) и имбирь ({Q ginger}) срезом на сухой сковороде до чёрных пятен.", "fire": "high", "why": "Обожжённые лук и имбирь дают бульону дымный аромат, как в настоящем фо."},
-    {"t": "Залей говядину ({Q beef}) водой ({ML 600}), добавь лук, имбирь и бульонный кубик. {BOIL 50}", "fire": "low", "sub": ["Снимай пену в первые 10 минут.", "Кипение должно быть едва заметным."], "ok": "Мясо мягкое, бульон прозрачный."},
-    {"t": "Достань мясо, нарежь тонко поперёк волокон. Бульон процеди и приправь рыбным соусом ({Q fishsauce}), паприкой и хлопьями чили."},
-    {"t": "Замочи лапшу ({Q ricenoodles}) в горячей воде на 10 минут и слей."},
-    {"t": "Разложи по мискам лапшу, мясо и капусту ({Q cabbage}), залей кипящим бульоном.", "why": "Кипящий бульон прогреет мясо и слегка «сварит» капусту прямо в миске."},
-    {"t": "Добавь кинзу ({Q cilantro}), мяту ({Q mint}), зелёный лук ({Q greenonion}), чили ({Q chili}) и сок лайма ({Q lime})."}
+    {
+     "tool": "Сухая сковорода",
+     "t": "Положи лук ({Q onion}) и имбирь ({Q ginger}) срезом вниз на раскалённую сухую сковороду и держи, пока срез не покроется тёмными пятнами.",
+     "fire": "high",
+     "why": "Обожжённые лук и имбирь дают бульону дымный аромат, как в настоящем фо."
+    },
+    {
+     "tool": "Кастрюля, шумовка",
+     "t": "Залей говядину ({Q beef}) водой ({ML 600}), добавь лук, имбирь и бульонный кубик и доведи до кипения. Убавь огонь до едва заметного кипения. {BOIL 50}",
+     "fire": "low",
+     "sub": [
+      "В первые 10 мин снимай пену."
+     ],
+     "ok": "Мясо мягкое, бульон прозрачный."
+    },
+    {
+     "tool": "Сито",
+     "t": "Достань мясо и тонко нарежь поперёк волокон. Процеди бульон и приправь рыбным соусом ({Q fishsauce}), паприкой и хлопьями чили."
+    },
+    {
+     "tool": "Миска",
+     "t": "Замочи лапшу ({Q ricenoodles}) в горячей воде на 10 мин и слей."
+    },
+    {
+     "tool": "Глубокие миски",
+     "t": "Разложи по мискам лапшу, мясо и капусту ({Q cabbage}) и залей кипящим бульоном.",
+     "why": "Кипящий бульон прогреет мясо и слегка сварит капусту прямо в миске."
+    },
+    {
+     "t": "Добавь кинзу ({Q cilantro}), мяту ({Q mint}), зелёный лук ({Q greenonion}), чили ({Q chili}) и сок лайма ({Q lime})."
+    }
    ],
-   "swap": "Капуста — ростками сои. Говядина — курицей (варить 25 минут)."
+   "swap": "Капусту — ростками маша. Говядину — курицей: вари её 25 мин."
   },
   "en": {
    "prep": [
-    ["onion", "halve"],
-    ["ginger", "cut into thick slices"],
-    ["cabbage", "shred very finely"],
-    ["cilantro", "chop"],
-    ["greenonion", "chop"],
-    ["mint", "pick the leaves"],
-    ["lime", "cut into wedges"]
+    [
+     "onion",
+     "halve"
+    ],
+    [
+     "ginger",
+     "cut into thick slices"
+    ],
+    [
+     "cabbage",
+     "shred very thinly"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "mint",
+     "pick the leaves"
+    ],
+    [
+     "lime",
+     "cut into wedges"
+    ]
    ],
    "steps": [
-    {"t": "Char the onion ({Q onion}) and ginger ({Q ginger}) cut side down in a dry pan until blackened in spots.", "fire": "high", "why": "Charred onion and ginger give the broth a smoky aroma, like real pho."},
-    {"t": "Cover the beef ({Q beef}) with the water ({ML 600}) and add the onion, ginger and a stock cube. {BOIL 50}", "fire": "low", "sub": ["Skim off foam in the first 10 minutes.", "Keep it at a bare simmer."], "ok": "The meat is tender and the broth clear."},
-    {"t": "Lift out the meat and slice thinly across the grain. Strain the broth and season with the fish sauce ({Q fishsauce}), paprika and chilli flakes."},
-    {"t": "Soak the noodles ({Q ricenoodles}) in hot water for 10 minutes and drain."},
-    {"t": "Divide the noodles, beef and cabbage ({Q cabbage}) between bowls and pour over the boiling broth.", "why": "Boiling broth warms the meat and lightly cooks the cabbage in the bowl."},
-    {"t": "Add the cilantro ({Q cilantro}), mint ({Q mint}), green onion ({Q greenonion}), chilli ({Q chili}) and lime juice ({Q lime})."}
+    {
+     "tool": "Dry skillet",
+     "t": "Lay the onion ({Q onion}) and ginger ({Q ginger}) cut side down in a very hot dry skillet and leave until charred in spots.",
+     "fire": "high",
+     "why": "Charred onion and ginger give the broth the smoky aroma of real pho."
+    },
+    {
+     "tool": "Pot, skimmer",
+     "t": "Cover the beef ({Q beef}) with the water ({ML 600}), add the onion, ginger and stock cube and bring to a boil. Lower to the barest simmer. {BOIL 50}",
+     "fire": "low",
+     "sub": [
+      "Skim off the foam during the first 10 min."
+     ],
+     "ok": "The beef is tender and the broth clear."
+    },
+    {
+     "tool": "Sieve",
+     "t": "Lift out the beef and slice thinly across the grain. Strain the broth and season with the fish sauce ({Q fishsauce}), paprika and chili flakes."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Soak the noodles ({Q ricenoodles}) in hot water for 10 min and drain."
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Divide the noodles, beef and cabbage ({Q cabbage}) among the bowls and ladle over the boiling broth.",
+     "why": "Boiling broth warms the beef and lightly cooks the cabbage right in the bowl."
+    },
+    {
+     "t": "Top with the cilantro ({Q cilantro}), mint ({Q mint}), green onion ({Q greenonion}), chili ({Q chili}) and lime juice ({Q lime})."
+    }
    ],
-   "swap": "Cabbage — bean sprouts. Beef — chicken (simmer 25 minutes)."
+   "swap": "Cabbage — bean sprouts. Beef — chicken, simmered for 25 min."
   },
   "de": {
    "prep": [
-    ["onion", "halbieren"],
-    ["ginger", "in dicke Scheiben schneiden"],
-    ["cabbage", "sehr fein hobeln"],
-    ["cilantro", "hacken"],
-    ["greenonion", "hacken"],
-    ["mint", "Blätter abzupfen"],
-    ["lime", "in Spalten schneiden"]
+    [
+     "onion",
+     "halbieren"
+    ],
+    [
+     "ginger",
+     "in dicke Scheiben schneiden"
+    ],
+    [
+     "cabbage",
+     "sehr fein hobeln"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "mint",
+     "die Blätter abzupfen"
+    ],
+    [
+     "lime",
+     "in Spalten schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Ingwer ({Q ginger}) mit der Schnittfläche in einer trockenen Pfanne rösten, bis schwarze Stellen entstehen.", "fire": "high", "why": "Geröstete Zwiebel und Ingwer geben der Brühe ein rauchiges Aroma wie echtes Pho."},
-    {"t": "Rindfleisch ({Q beef}) mit Wasser ({ML 600}) bedecken, Zwiebel, Ingwer und einen Brühwürfel dazugeben. {BOIL 50}", "fire": "low", "sub": ["In den ersten 10 Minuten den Schaum abschöpfen.", "Nur leicht sieden lassen."], "ok": "Das Fleisch ist zart, die Brühe klar."},
-    {"t": "Fleisch herausnehmen und dünn quer zur Faser schneiden. Brühe abseihen und mit Fischsoße ({Q fishsauce}), Paprikapulver und Chiliflocken würzen."},
-    {"t": "Nudeln ({Q ricenoodles}) 10 Minuten in heißem Wasser einweichen und abgießen."},
-    {"t": "Nudeln, Fleisch und Kohl ({Q cabbage}) auf Schalen verteilen und mit kochender Brühe übergießen.", "why": "Die kochende Brühe wärmt das Fleisch und gart den Kohl in der Schale leicht."},
-    {"t": "Koriander ({Q cilantro}), Minze ({Q mint}), Frühlingszwiebel ({Q greenonion}), Chili ({Q chili}) und Limettensaft ({Q lime}) dazugeben."}
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Zwiebel ({Q onion}) und Ingwer ({Q ginger}) mit der Schnittfläche nach unten in eine sehr heiße trockene Pfanne legen, bis sie dunkle Röststellen haben.",
+     "fire": "high",
+     "why": "Angeröstete Zwiebel und Ingwer geben der Brühe das rauchige Aroma echter Pho."
+    },
+    {
+     "tool": "Topf, Schaumlöffel",
+     "t": "Das Rindfleisch ({Q beef}) mit dem Wasser ({ML 600}) bedecken, Zwiebel, Ingwer und Brühwürfel zugeben und aufkochen. Auf leisestes Sieden reduzieren. {BOIL 50}",
+     "fire": "low",
+     "sub": [
+      "In den ersten 10 Min. den Schaum abschöpfen."
+     ],
+     "ok": "Das Fleisch ist zart, die Brühe klar."
+    },
+    {
+     "tool": "Sieb",
+     "t": "Das Fleisch herausnehmen und quer zur Faser dünn aufschneiden. Die Brühe durchsieben und mit Fischsoße ({Q fishsauce}), Paprika und Chiliflocken würzen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Nudeln ({Q ricenoodles}) 10 Min. in heißem Wasser einweichen und abgießen."
+    },
+    {
+     "tool": "Tiefe Schalen",
+     "t": "Nudeln, Fleisch und Kohl ({Q cabbage}) auf die Schalen verteilen und mit kochender Brühe übergießen.",
+     "why": "Die kochende Brühe erwärmt das Fleisch und gart den Kohl direkt in der Schale leicht an."
+    },
+    {
+     "t": "Koriander ({Q cilantro}), Minze ({Q mint}), Frühlingszwiebel ({Q greenonion}), Chili ({Q chili}) und Limettensaft ({Q lime}) dazugeben."
+    }
    ],
-   "swap": "Kohl — Sojasprossen. Rind — Hähnchen (25 Minuten sieden)."
+   "swap": "Kohl — Mungbohnensprossen. Rind — Hähnchen, 25 Min. sieden lassen."
   }
  },
  "wb-beef-veg-soup": {
   "ru": {
    "prep": [
-    ["beef", "нарежь кубиками 2 см"],
-    ["onion", "нарежь"],
-    ["celery", "нарежь"],
-    ["carrot", "нарежь кружками"],
-    ["", "Разведи бульон: {ML 500} горячей воды с бульонным кубиком."]
+    [
+     "beef",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "carrot",
+     "нарежь кружками"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 500} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь говядину ({Q beef}) с луком ({Q onion}) на масле ({Q oil}) в кастрюле. {FRY 6}", "fire": "midhigh", "ok": "Мясо подрумянилось.", "why": "Обжаренное мясо даёт супу насыщенный цвет и вкус."},
-    {"t": "Влей бульон, добавь сельдерей ({Q celery}) и базилик. {BOIL 35}", "fire": "low", "sub": ["Под крышкой."], "ok": "Говядина почти мягкая."},
-    {"t": "Положи морковь ({Q carrot}) и томаты ({Q tomatoescan}). {BOIL 10}", "fire": "low"},
-    {"t": "Всыпь макароны ({Q pasta}). {BOIL 8}", "fire": "mid", "ok": "Макароны мягкие."},
-    {"t": "Вмешай шпинат ({Q spinach}), посоли и поперчи.", "par": "Макароны набухают в супе — на следующий день добавь немного воды."}
+    {
+     "tool": "Кастрюля с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь говядину ({Q beef}) с луком ({Q onion}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Мясо зарумянилось.",
+     "why": "Обжаренное мясо даёт супу насыщенный цвет и вкус."
+    },
+    {
+     "t": "Влей бульон, добавь сельдерей ({Q celery}) и базилик и накрой крышкой. {BOIL 35}",
+     "fire": "low",
+     "ok": "Говядина почти мягкая."
+    },
+    {
+     "t": "Добавь морковь ({Q carrot}) и томаты ({Q tomatoescan}). {BOIL 10}",
+     "fire": "low",
+     "ok": "Нож входит в морковь легко."
+    },
+    {
+     "t": "Всыпь макароны ({Q pasta}). {BOIL 8}",
+     "fire": "mid",
+     "ok": "Макароны мягкие."
+    },
+    {
+     "t": "Вмешай шпинат ({Q spinach}), посоли и поперчи.",
+     "par": "Макароны набухают в супе — на следующий день подлей немного воды."
+    }
    ],
    "swap": "Макароны — картофелем. Шпинат — капустой."
   },
   "en": {
    "prep": [
-    ["beef", "cut into 2 cm cubes"],
-    ["onion", "chop"],
-    ["celery", "chop"],
-    ["carrot", "slice into rounds"],
-    ["", "Make the stock: {ML 500} hot water with a stock cube."]
+    [
+     "beef",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "carrot",
+     "slice into rounds"
+    ],
+    [
+     "",
+     "Make the stock: {ML 500} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Brown the beef ({Q beef}) with the onion ({Q onion}) in the oil ({Q oil}) in a pot. {FRY 6}", "fire": "midhigh", "ok": "The meat is browned.", "why": "Browned meat gives the soup a rich colour and flavour."},
-    {"t": "Pour in the stock and add the celery ({Q celery}) and basil. {BOIL 35}", "fire": "low", "sub": ["Covered."], "ok": "The beef is nearly tender."},
-    {"t": "Add the carrot ({Q carrot}) and tomatoes ({Q tomatoescan}). {BOIL 10}", "fire": "low"},
-    {"t": "Add the pasta ({Q pasta}). {BOIL 8}", "fire": "mid", "ok": "The pasta is tender."},
-    {"t": "Stir in the spinach ({Q spinach}) and season.", "par": "The pasta swells in the soup — add a little water the next day."}
+    {
+     "tool": "Pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the beef ({Q beef}) with the onion ({Q onion}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The beef is browned.",
+     "why": "Browned beef gives the soup a rich color and flavor."
+    },
+    {
+     "t": "Pour in the stock, add the celery ({Q celery}) and basil and cover. {BOIL 35}",
+     "fire": "low",
+     "ok": "The beef is almost tender."
+    },
+    {
+     "t": "Add the carrot ({Q carrot}) and tomatoes ({Q tomatoescan}). {BOIL 10}",
+     "fire": "low",
+     "ok": "The carrots are tender when pierced with a knife."
+    },
+    {
+     "t": "Add the pasta ({Q pasta}). {BOIL 8}",
+     "fire": "mid",
+     "ok": "The pasta is tender."
+    },
+    {
+     "t": "Stir in the spinach ({Q spinach}) and season with salt and pepper.",
+     "par": "The pasta swells in the soup — add a little water the next day."
+    }
    ],
-   "swap": "Pasta — potato. Spinach — cabbage."
+   "swap": "Pasta — potatoes. Spinach — cabbage."
   },
   "de": {
    "prep": [
-    ["beef", "in 2 cm große Würfel schneiden"],
-    ["onion", "hacken"],
-    ["celery", "hacken"],
-    ["carrot", "in Scheiben schneiden"],
-    ["", "Brühe ansetzen: {ML 500} heißes Wasser mit Brühwürfel."]
+    [
+     "beef",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "carrot",
+     "in Scheiben schneiden"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 500} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Rindfleisch ({Q beef}) mit Zwiebel ({Q onion}) im Öl ({Q oil}) in einem Topf anbraten. {FRY 6}", "fire": "midhigh", "ok": "Das Fleisch ist gebräunt.", "why": "Angebratenes Fleisch gibt der Suppe kräftige Farbe und Geschmack."},
-    {"t": "Brühe angießen, Sellerie ({Q celery}) und Basilikum dazugeben. {BOIL 35}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Rindfleisch ist fast zart."},
-    {"t": "Karotte ({Q carrot}) und Tomaten ({Q tomatoescan}) dazugeben. {BOIL 10}", "fire": "low"},
-    {"t": "Nudeln ({Q pasta}) einstreuen. {BOIL 8}", "fire": "mid", "ok": "Die Nudeln sind weich."},
-    {"t": "Spinat ({Q spinach}) unterrühren, salzen und pfeffern.", "par": "Die Nudeln quellen in der Suppe — am nächsten Tag etwas Wasser dazugeben."}
+    {
+     "tool": "Topf mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Rindfleisch ({Q beef}) mit der Zwiebel ({Q onion}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist gebräunt.",
+     "why": "Angebratenes Fleisch gibt der Suppe kräftige Farbe und Geschmack."
+    },
+    {
+     "t": "Die Brühe angießen, Sellerie ({Q celery}) und Basilikum zugeben und zudecken. {BOIL 35}",
+     "fire": "low",
+     "ok": "Das Rindfleisch ist fast weich."
+    },
+    {
+     "t": "Karotte ({Q carrot}) und Tomaten ({Q tomatoescan}) zugeben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Karotten lassen sich leicht einstechen."
+    },
+    {
+     "t": "Die Nudeln ({Q pasta}) hineingeben. {BOIL 8}",
+     "fire": "mid",
+     "ok": "Die Nudeln sind weich."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) unterrühren, salzen und pfeffern.",
+     "par": "Die Nudeln quellen in der Suppe nach — am nächsten Tag etwas Wasser zugeben."
+    }
    ],
-   "swap": "Nudeln — Kartoffel. Spinat — Kohl."
+   "swap": "Nudeln — Kartoffeln. Spinat — Kohl."
   }
  },
  "wb-shorba": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["garlic", "нарежь мелко"],
-    ["beef", "нарежь мелкими кубиками 1 см"],
-    ["carrot", "нарежь кубиками"],
-    ["potato", "нарежь кубиками"],
-    ["chickpeas", "промой"],
-    ["mint", "порежь"],
-    ["lemon", "нарежь дольками"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "beef",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ],
+    [
+     "mint",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "нарежь дольками"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), чеснок и говядину ({Q beef}) на масле ({Q oil}) с зирой, кориандром, куркумой и хлопьями чили. {FRY 6}", "fire": "midhigh", "ok": "Мясо подрумянилось, специи пахнут."},
-    {"t": "Вмешай томатную пасту ({Q tomatopaste}), влей воду ({ML 500}), посоли. {BOIL 30}", "fire": "low", "sub": ["Под крышкой."]},
-    {"t": "Добавь морковь ({Q carrot}) и картофель ({Q potato}). {BOIL 10}", "fire": "low"},
-    {"t": "Всыпь мелкую пасту ({Q pasta}) и нут ({Q chickpeas}). {BOIL 8}", "fire": "mid", "ok": "Паста мягкая, суп загустел.", "why": "В Ливии берут мелкую пасту «лисан аль-асфур» — подойдут любые мелкие макароны."},
-    {"t": "Поперчи, посыпь мятой ({Q mint}) и подавай с долькой лимона ({Q lemon}).", "why": "Мята и лимон освежают пряный суп — их добавляют прямо перед едой."}
+    {
+     "tool": "Кастрюля с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), чеснок и говядину ({Q beef}) с зирой, кориандром, куркумой и хлопьями чили. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Мясо зарумянилось, специи дали аромат."
+    },
+    {
+     "t": "Вмешай томатную пасту ({Q tomatopaste}), влей воду ({ML 500}), посоли и накрой крышкой. {BOIL 30}",
+     "fire": "low",
+     "ok": "Мясо почти мягкое."
+    },
+    {
+     "t": "Добавь морковь ({Q carrot}) и картофель ({Q potato}). {BOIL 10}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко."
+    },
+    {
+     "t": "Всыпь мелкую пасту ({Q pasta}) и нут ({Q chickpeas}). {BOIL 8}",
+     "fire": "mid",
+     "ok": "Паста мягкая, суп загустел.",
+     "why": "В Ливии берут мелкую пасту «лисан аль-асфур», но подойдут любые мелкие макароны."
+    },
+    {
+     "t": "Поперчи, посыпь мятой ({Q mint}) и подавай с долькой лимона ({Q lemon}).",
+     "why": "Мята и лимон освежают пряный суп, поэтому их добавляют прямо перед едой."
+    }
    ],
-   "swap": "Говядина — бараниной. Паста — булгуром."
+   "swap": "Говядину — бараниной. Пасту — булгуром."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["garlic", "chop finely"],
-    ["beef", "cut into small 1 cm cubes"],
-    ["carrot", "dice"],
-    ["potato", "dice"],
-    ["chickpeas", "rinse"],
-    ["mint", "chop"],
-    ["lemon", "cut into wedges"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "beef",
+     "cut into 1 cm cubes"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "potato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ],
+    [
+     "mint",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "cut into wedges"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), garlic and beef ({Q beef}) in the oil ({Q oil}) with cumin, coriander, turmeric and chilli flakes. {FRY 6}", "fire": "midhigh", "ok": "The meat is browned and the spices fragrant."},
-    {"t": "Stir in the tomato paste ({Q tomatopaste}), add the water ({ML 500}) and salt. {BOIL 30}", "fire": "low", "sub": ["Covered."]},
-    {"t": "Add the carrot ({Q carrot}) and potato ({Q potato}). {BOIL 10}", "fire": "low"},
-    {"t": "Add the small pasta ({Q pasta}) and chickpeas ({Q chickpeas}). {BOIL 8}", "fire": "mid", "ok": "The pasta is soft and the soup thickened.", "why": "In Libya they use tiny “lisan al-asfour” pasta — any small pasta works."},
-    {"t": "Season with pepper, sprinkle with the mint ({Q mint}) and serve with a lemon wedge ({Q lemon}).", "why": "Mint and lemon freshen the spicy soup — add them just before eating."}
+    {
+     "tool": "Pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the onion ({Q onion}), garlic and beef ({Q beef}) with the cumin, coriander, turmeric and chili flakes. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The beef is browned and the spices fragrant."
+    },
+    {
+     "t": "Stir in the tomato paste ({Q tomatopaste}), pour in the water ({ML 500}), salt and cover. {BOIL 30}",
+     "fire": "low",
+     "ok": "The beef is almost tender."
+    },
+    {
+     "t": "Add the carrot ({Q carrot}) and potato ({Q potato}). {BOIL 10}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced with a knife."
+    },
+    {
+     "t": "Add the small pasta ({Q pasta}) and chickpeas ({Q chickpeas}). {BOIL 8}",
+     "fire": "mid",
+     "ok": "The pasta is tender and the soup has thickened.",
+     "why": "In Libya they use tiny lisan al-asfour pasta, but any small pasta works."
+    },
+    {
+     "t": "Season with pepper, sprinkle with mint ({Q mint}) and serve with a lemon wedge ({Q lemon}).",
+     "why": "Mint and lemon freshen the spiced soup, so they go in right before eating."
+    }
    ],
    "swap": "Beef — lamb. Pasta — bulgur."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["garlic", "fein hacken"],
-    ["beef", "in kleine 1-cm-Würfel schneiden"],
-    ["carrot", "würfeln"],
-    ["potato", "würfeln"],
-    ["chickpeas", "abspülen"],
-    ["mint", "hacken"],
-    ["lemon", "in Spalten schneiden"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "beef",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "potato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ],
+    [
+     "mint",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "in Spalten schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Knoblauch und Rindfleisch ({Q beef}) im Öl ({Q oil}) mit Kreuzkümmel, Koriander, Kurkuma und Chiliflocken braten. {FRY 6}", "fire": "midhigh", "ok": "Das Fleisch ist gebräunt, die Gewürze duften."},
-    {"t": "Tomatenmark ({Q tomatopaste}) einrühren, Wasser ({ML 500}) angießen und salzen. {BOIL 30}", "fire": "low", "sub": ["Mit Deckel."]},
-    {"t": "Karotte ({Q carrot}) und Kartoffel ({Q potato}) dazugeben. {BOIL 10}", "fire": "low"},
-    {"t": "Kleine Nudeln ({Q pasta}) und Kichererbsen ({Q chickpeas}) dazugeben. {BOIL 8}", "fire": "mid", "ok": "Die Nudeln sind weich, die Suppe eingedickt.", "why": "In Libyen nimmt man winzige „Lisan al-Asfour“-Nudeln — jede kleine Pasta geht."},
-    {"t": "Pfeffern, mit Minze ({Q mint}) bestreuen und mit einer Zitronenspalte ({Q lemon}) servieren.", "why": "Minze und Zitrone machen die würzige Suppe frisch — erst direkt vor dem Essen dazugeben."}
+    {
+     "tool": "Topf mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Knoblauch und Rindfleisch ({Q beef}) mit Kreuzkümmel, Koriander, Kurkuma und Chiliflocken anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist gebräunt, die Gewürze duften."
+    },
+    {
+     "t": "Tomatenmark ({Q tomatopaste}) einrühren, das Wasser ({ML 500}) angießen, salzen und zudecken. {BOIL 30}",
+     "fire": "low",
+     "ok": "Das Fleisch ist fast weich."
+    },
+    {
+     "t": "Karotte ({Q carrot}) und Kartoffel ({Q potato}) zugeben. {BOIL 10}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen."
+    },
+    {
+     "t": "Die kleinen Nudeln ({Q pasta}) und Kichererbsen ({Q chickpeas}) zugeben. {BOIL 8}",
+     "fire": "mid",
+     "ok": "Die Nudeln sind weich, die Suppe ist eingedickt.",
+     "why": "In Libyen nimmt man winzige Lisan-al-Asfour-Nudeln, aber jede kleine Pasta passt."
+    },
+    {
+     "t": "Pfeffern, mit Minze ({Q mint}) bestreuen und mit einer Zitronenspalte ({Q lemon}) servieren.",
+     "why": "Minze und Zitrone machen die würzige Suppe frisch, deshalb kommen sie erst vor dem Essen dazu."
+    }
    ],
    "swap": "Rind — Lamm. Nudeln — Bulgur."
   }
@@ -179,184 +560,556 @@
  "wb-goulash-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["beef", "нарежь кубиками 2 см"],
-    ["potato", "нарежь кубиками 2 см"],
-    ["bellpepper", "нарежь кубиками"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 500} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "beef",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 500} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) на масле ({Q oil}). {FRY 8}", "fire": "mid", "ok": "Лук золотистый.", "why": "Лука в гуляше много — он растворяется и делает суп густым."},
-    {"t": "Добавь говядину ({Q beef}), сними с огня, всыпь щедрую ложку паприки и томатную пасту ({Q tomatopaste}), перемешай.", "why": "Паприку кладём не на огне — она горит за секунды и горчит."},
-    {"t": "Влей бульон, положи тимьян и лавровый лист, верни на огонь. {STEW 40}", "fire": "low", "sub": ["Под крышкой."], "ok": "Мясо почти мягкое."},
-    {"t": "Добавь картофель ({Q potato}) и перец ({Q bellpepper}). {BOIL 15}", "fire": "low", "ok": "Картофель мягкий, суп густой и тёмно-красный."},
-    {"t": "Влей ложку уксуса, посоли, поперчи, посыпь петрушкой ({Q parsley}) и подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля с толстым дном и крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), помешивая. {FRY 8}",
+     "fire": "mid",
+     "ok": "Лук золотистый.",
+     "why": "Лука в гуляше много: он разваривается и делает суп густым."
+    },
+    {
+     "t": "Добавь говядину ({Q beef}), сними кастрюлю с огня, всыпь 1 ст. л. паприки с горкой и томатную пасту ({Q tomatopaste}) и перемешай.",
+     "warn": "Паприку не добавляют на огне — за секунды она сгорает и горчит."
+    },
+    {
+     "t": "Влей бульон, положи тимьян и лавровый лист, верни кастрюлю на огонь и накрой крышкой. {STEW 40}",
+     "fire": "low",
+     "ok": "Мясо почти мягкое."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и перец ({Q bellpepper}). {BOIL 15}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко, суп густой и тёмно-красный."
+    },
+    {
+     "t": "Влей 1 ст. л. уксуса, посоли, поперчи, посыпь петрушкой ({Q parsley}) и подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Добавь зубчик чеснока и тмин в конце, как в Венгрии."
+   "swap": "В конце добавь зубчик чеснока и тмин, как делают в Венгрии."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["beef", "cut into 2 cm cubes"],
-    ["potato", "cut into 2 cm cubes"],
-    ["bellpepper", "dice"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 500} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "beef",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "potato",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 500} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) in the oil ({Q oil}). {FRY 8}", "fire": "mid", "ok": "The onion is golden.", "why": "Goulash uses a lot of onion — it melts and thickens the soup."},
-    {"t": "Add the beef ({Q beef}), take off the heat, stir in a generous spoon of paprika and the tomato paste ({Q tomatopaste}).", "why": "Paprika goes in off the heat — it burns in seconds and turns bitter."},
-    {"t": "Pour in the stock, add thyme and bay leaf and return to the heat. {STEW 40}", "fire": "low", "sub": ["Covered."], "ok": "The meat is nearly tender."},
-    {"t": "Add the potatoes ({Q potato}) and pepper ({Q bellpepper}). {BOIL 15}", "fire": "low", "ok": "The potatoes are soft and the soup thick and dark red."},
-    {"t": "Add a spoon of vinegar, season, sprinkle with parsley ({Q parsley}) and serve with the bread ({Q bread})."}
+    {
+     "tool": "Heavy-bottomed pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), stirring. {FRY 8}",
+     "fire": "mid",
+     "ok": "The onion is golden.",
+     "why": "Goulash uses a lot of onion: it melts down and thickens the soup."
+    },
+    {
+     "t": "Add the beef ({Q beef}), take the pot off the heat, stir in a heaped tablespoon of paprika and the tomato paste ({Q tomatopaste}).",
+     "warn": "Paprika goes in off the heat — it burns in seconds and turns bitter."
+    },
+    {
+     "t": "Pour in the stock, add the thyme and bay leaf, return to the heat and cover. {STEW 40}",
+     "fire": "low",
+     "ok": "The beef is almost tender."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}) and bell pepper ({Q bellpepper}). {BOIL 15}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced and the soup is thick and deep red."
+    },
+    {
+     "t": "Add 1 tbsp vinegar, season with salt and pepper, sprinkle with parsley ({Q parsley}) and serve with the bread ({Q bread})."
+    }
    ],
-   "swap": "Add a garlic clove and caraway at the end, as in Hungary."
+   "swap": "Finish with a clove of garlic and caraway, as they do in Hungary."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["beef", "in 2 cm große Würfel schneiden"],
-    ["potato", "in 2 cm große Würfel schneiden"],
-    ["bellpepper", "würfeln"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 500} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "beef",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "potato",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 500} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) im Öl ({Q oil}) braten. {FRY 8}", "fire": "mid", "ok": "Die Zwiebel ist goldgelb.", "why": "Gulasch braucht viel Zwiebel — sie zerfällt und bindet die Suppe."},
-    {"t": "Rindfleisch ({Q beef}) dazugeben, vom Herd nehmen, einen großzügigen Löffel Paprikapulver und Tomatenmark ({Q tomatopaste}) einrühren.", "why": "Paprika kommt abseits der Hitze hinein — sie verbrennt in Sekunden und wird bitter."},
-    {"t": "Brühe angießen, Thymian und Lorbeer dazugeben und zurück auf den Herd. {STEW 40}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Fleisch ist fast zart."},
-    {"t": "Kartoffeln ({Q potato}) und Paprika ({Q bellpepper}) dazugeben. {BOIL 15}", "fire": "low", "ok": "Die Kartoffeln sind weich, die Suppe dick und dunkelrot."},
-    {"t": "Einen Löffel Essig dazugeben, würzen, mit Petersilie ({Q parsley}) bestreuen und mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf mit dickem Boden und Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren anbraten. {FRY 8}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldgelb.",
+     "why": "Gulasch braucht viel Zwiebel: Sie zerfällt und bindet die Suppe."
+    },
+    {
+     "t": "Das Rindfleisch ({Q beef}) zugeben, den Topf vom Herd nehmen, einen gehäuften EL Paprika und das Tomatenmark ({Q tomatopaste}) einrühren.",
+     "warn": "Paprika kommt neben dem Herd dazu — auf der Hitze verbrennt er in Sekunden und wird bitter."
+    },
+    {
+     "t": "Die Brühe angießen, Thymian und Lorbeerblatt zugeben, zurück auf den Herd stellen und zudecken. {STEW 40}",
+     "fire": "low",
+     "ok": "Das Fleisch ist fast weich."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}) und Paprika ({Q bellpepper}) zugeben. {BOIL 15}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen, die Suppe ist dick und dunkelrot."
+    },
+    {
+     "t": "1 EL Essig zugeben, salzen, pfeffern, mit Petersilie ({Q parsley}) bestreuen und mit Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Wie in Ungarn am Ende eine Knoblauchzehe und Kümmel dazu."
+   "swap": "Zum Schluss eine Knoblauchzehe und Kümmel zugeben, wie in Ungarn."
   }
  },
  "wb-kawlata": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["pork", "нарежь кубиками 2 см"],
-    ["cabbage", "нарежь крупно"],
-    ["potato", "нарежь кубиками"],
-    ["carrot", "нарежь кружками"],
-    ["pumpkin", "нарежь кубиками"],
-    ["zucchini", "нарежь кубиками"],
-    ["whitebeans", "слей"],
-    ["parmesan", "натри"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 500} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "pork",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "cabbage",
+     "крупно нарежь"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "carrot",
+     "нарежь кружками"
+    ],
+    [
+     "pumpkin",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "zucchini",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "whitebeans",
+     "слей жидкость"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 500} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и свинину ({Q pork}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Свинина подрумянилась."},
-    {"t": "Вмешай томатную пасту ({Q tomatopaste}), через минуту влей бульон."},
-    {"t": "Добавь капусту ({Q cabbage}), картофель ({Q potato}), морковь ({Q carrot}), тыкву ({Q pumpkin}) и кабачок ({Q zucchini}). {BOIL 30}", "fire": "low", "sub": ["Под крышкой."], "ok": "Овощи мягкие, тыква частично разварилась и загустила суп.", "why": "Кавлата — зимний мальтийский суп, где тыква работает как загуститель."},
-    {"t": "Положи фасоль ({Q whitebeans}), посоли, поперчи и прогрей 5 минут."},
-    {"t": "Подавай с пармезаном ({Q parmesan}) и петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) со свининой ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Свинина зарумянилась."
+    },
+    {
+     "t": "Вмешай томатную пасту ({Q tomatopaste}), через 1 мин влей бульон."
+    },
+    {
+     "t": "Добавь капусту ({Q cabbage}), картофель ({Q potato}), морковь ({Q carrot}), тыкву ({Q pumpkin}) и кабачок ({Q zucchini}) и накрой крышкой. {BOIL 30}",
+     "fire": "low",
+     "ok": "Овощи мягкие, тыква частично разварилась и загустила суп.",
+     "why": "Кавлата — зимний мальтийский суп, в котором тыква работает как загуститель."
+    },
+    {
+     "t": "Добавь фасоль ({Q whitebeans}), посоли, поперчи и прогрей 5 мин."
+    },
+    {
+     "t": "Подавай с пармезаном ({Q parmesan}) и петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Свинина — колбасками. Без мяса — тоже вкусно."
+   "swap": "Свинину — колбасками. Без мяса суп тоже вкусный."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["pork", "cut into 2 cm cubes"],
-    ["cabbage", "chop roughly"],
-    ["potato", "dice"],
-    ["carrot", "slice into rounds"],
-    ["pumpkin", "dice"],
-    ["zucchini", "dice"],
-    ["whitebeans", "drain"],
-    ["parmesan", "grate"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 500} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "pork",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "cabbage",
+     "chop roughly"
+    ],
+    [
+     "potato",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "carrot",
+     "slice into rounds"
+    ],
+    [
+     "pumpkin",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "zucchini",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "whitebeans",
+     "drain"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 500} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and pork ({Q pork}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The pork is browned."},
-    {"t": "Stir in the tomato paste ({Q tomatopaste}); after a minute pour in the stock."},
-    {"t": "Add the cabbage ({Q cabbage}), potato ({Q potato}), carrot ({Q carrot}), pumpkin ({Q pumpkin}) and zucchini ({Q zucchini}). {BOIL 30}", "fire": "low", "sub": ["Covered."], "ok": "The vegetables are soft and the pumpkin has partly broken down to thicken the soup.", "why": "Kawlata is a Maltese winter soup where pumpkin acts as the thickener."},
-    {"t": "Add the beans ({Q whitebeans}), season and heat for 5 minutes."},
-    {"t": "Serve with the parmesan ({Q parmesan}) and parsley ({Q parsley})."}
+    {
+     "tool": "Pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the onion ({Q onion}) and pork ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The pork is browned."
+    },
+    {
+     "t": "Stir in the tomato paste ({Q tomatopaste}); after 1 min pour in the stock."
+    },
+    {
+     "t": "Add the cabbage ({Q cabbage}), potatoes ({Q potato}), carrot ({Q carrot}), pumpkin ({Q pumpkin}) and zucchini ({Q zucchini}) and cover. {BOIL 30}",
+     "fire": "low",
+     "ok": "The vegetables are tender and the pumpkin has partly broken down to thicken the soup.",
+     "why": "Kawlata is a Maltese winter soup where the pumpkin does the thickening."
+    },
+    {
+     "t": "Add the beans ({Q whitebeans}), season with salt and pepper and heat for 5 min."
+    },
+    {
+     "t": "Serve with the parmesan ({Q parmesan}) and parsley ({Q parsley})."
+    }
    ],
-   "swap": "Pork — sausages. Without meat it’s good too."
+   "swap": "Pork — sausages. It's also good without meat."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["pork", "in 2 cm große Würfel schneiden"],
-    ["cabbage", "grob schneiden"],
-    ["potato", "würfeln"],
-    ["carrot", "in Scheiben schneiden"],
-    ["pumpkin", "würfeln"],
-    ["zucchini", "würfeln"],
-    ["whitebeans", "abgießen"],
-    ["parmesan", "reiben"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 500} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "pork",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "cabbage",
+     "grob schneiden"
+    ],
+    [
+     "potato",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in Scheiben schneiden"
+    ],
+    [
+     "pumpkin",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "zucchini",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "whitebeans",
+     "abtropfen lassen"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 500} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Schwein ({Q pork}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "ok": "Das Schwein ist gebräunt."},
-    {"t": "Tomatenmark ({Q tomatopaste}) einrühren, nach einer Minute die Brühe angießen."},
-    {"t": "Kohl ({Q cabbage}), Kartoffel ({Q potato}), Karotte ({Q carrot}), Kürbis ({Q pumpkin}) und Zucchini ({Q zucchini}) dazugeben. {BOIL 30}", "fire": "low", "sub": ["Mit Deckel."], "ok": "Das Gemüse ist weich, der Kürbis teilweise zerfallen und bindet die Suppe.", "why": "Kawlata ist eine maltesische Wintersuppe, in der der Kürbis bindet."},
-    {"t": "Bohnen ({Q whitebeans}) dazugeben, würzen und 5 Minuten erhitzen."},
-    {"t": "Mit Parmesan ({Q parmesan}) und Petersilie ({Q parsley}) servieren."}
+    {
+     "tool": "Topf mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Schweinefleisch ({Q pork}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist gebräunt."
+    },
+    {
+     "t": "Das Tomatenmark ({Q tomatopaste}) einrühren, nach 1 Min. die Brühe angießen."
+    },
+    {
+     "t": "Kohl ({Q cabbage}), Kartoffeln ({Q potato}), Karotte ({Q carrot}), Kürbis ({Q pumpkin}) und Zucchini ({Q zucchini}) zugeben und zudecken. {BOIL 30}",
+     "fire": "low",
+     "ok": "Das Gemüse ist weich, der Kürbis ist teilweise zerfallen und bindet die Suppe.",
+     "why": "Kawlata ist eine maltesische Wintersuppe, in der der Kürbis die Bindung übernimmt."
+    },
+    {
+     "t": "Die Bohnen ({Q whitebeans}) zugeben, salzen, pfeffern und 5 Min. erwärmen."
+    },
+    {
+     "t": "Mit Parmesan ({Q parmesan}) und Petersilie ({Q parsley}) servieren."
+    }
    ],
-   "swap": "Schwein — Würstchen. Ohne Fleisch auch lecker."
+   "swap": "Schwein — Bratwürstchen. Auch ohne Fleisch lecker."
   }
  },
  "wb-cullen-skink": {
   "ru": {
    "prep": [
-    ["potato", "очисти и нарежь"],
-    ["onion", "нарежь мелко"],
-    ["whitefish", "нарежь крупными кусками"],
-    ["smokedsalmon", "нарежь полосками"],
-    ["parsley", "порежь"]
+    [
+     "potato",
+     "очисти и нарежь кубиками"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "whitefish",
+     "нарежь крупными кусками"
+    ],
+    [
+     "smokedsalmon",
+     "нарежь полосками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Отвари картофель ({Q potato}) и разомни. {BOIL 15}", "fire": "mid"},
-    {"t": "Залей рыбу ({Q whitefish}) водой ({ML 200}), добавь лавровый лист и лук ({Q onion}). {BOIL 8}", "fire": "low", "ok": "Рыба белая и расслаивается."},
-    {"t": "Достань рыбу, разбери на крупные кусочки, удали кости. В отвар влей молоко ({Q milk}).", "fire": "low"},
-    {"t": "Вмешай пюре, верни рыбу, добавь лосось ({Q smokedsalmon}) и масло ({Q butter}) и прогрей, не кипятя.", "fire": "low", "ok": "Суп густой и кремовый.", "why": "Копчёная рыба — суть каллен скинка: традиционно это копчёная пикша."},
-    {"t": "Посоли по вкусу, поперчи, посыпь петрушкой ({Q parsley})."},
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread}) и подавай к супу."]}
+    {
+     "tool": "Кастрюля, толкушка",
+     "t": "Отвари картофель ({Q potato}) и разомни. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Пюре без комков.",
+     "par": "Пока варится картофель, свари рыбу."
+    },
+    {
+     "tool": "Сотейник, шумовка",
+     "t": "Залей рыбу ({Q whitefish}) водой ({ML 200}), добавь лавровый лист и лук ({Q onion}). {BOIL 8}",
+     "fire": "low",
+     "ok": "Рыба белая и расслаивается."
+    },
+    {
+     "t": "Достань рыбу, разбери её на крупные кусочки и удали кости. В отвар влей молоко ({Q milk}).",
+     "fire": "low"
+    },
+    {
+     "t": "Вмешай пюре, верни рыбу, добавь лосось ({Q smokedsalmon}) и сливочное масло ({Q butter}) и прогрей, не доводя до кипения.",
+     "fire": "low",
+     "ok": "Суп густой и кремовый.",
+     "why": "Копчёная рыба — суть каллен скинка: традиционно его варят с копчёной пикшей."
+    },
+    {
+     "t": "Посоли по вкусу, поперчи и посыпь петрушкой ({Q parsley})."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}) и подавай к супу. {TOAST}"
+    }
    ],
    "swap": "Лосось — копчёной скумбрией."
   },
   "en": {
    "prep": [
-    ["potato", "peel and chop"],
-    ["onion", "chop finely"],
-    ["whitefish", "cut into large pieces"],
-    ["smokedsalmon", "cut into strips"],
-    ["parsley", "chop"]
+    [
+     "potato",
+     "peel and dice"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "whitefish",
+     "cut into large pieces"
+    ],
+    [
+     "smokedsalmon",
+     "cut into strips"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Boil the potatoes ({Q potato}) and mash. {BOIL 15}", "fire": "mid"},
-    {"t": "Cover the fish ({Q whitefish}) with the water ({ML 200}) and add the bay leaf and onion ({Q onion}). {BOIL 8}", "fire": "low", "ok": "The fish is white and flakes."},
-    {"t": "Lift out the fish, break into large flakes and remove bones. Pour the milk ({Q milk}) into the cooking liquid.", "fire": "low"},
-    {"t": "Stir in the mash, return the fish, add the smoked salmon ({Q smokedsalmon}) and butter ({Q butter}) and heat without boiling.", "fire": "low", "ok": "The soup is thick and creamy.", "why": "Smoked fish is the soul of cullen skink — traditionally smoked haddock."},
-    {"t": "Salt to taste, season with pepper and sprinkle with parsley ({Q parsley})."},
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread}) to serve with the soup."]}
+    {
+     "tool": "Saucepan, potato masher",
+     "t": "Boil the potatoes ({Q potato}) and mash. {BOIL 15}",
+     "fire": "mid",
+     "ok": "The mash is smooth.",
+     "par": "While the potatoes cook, poach the fish."
+    },
+    {
+     "tool": "Sauté pan, slotted spoon",
+     "t": "Cover the fish ({Q whitefish}) with the water ({ML 200}) and add the bay leaf and onion ({Q onion}). {BOIL 8}",
+     "fire": "low",
+     "ok": "The fish is white and flakes."
+    },
+    {
+     "t": "Lift out the fish, break it into large flakes and remove any bones. Pour the milk ({Q milk}) into the poaching liquid.",
+     "fire": "low"
+    },
+    {
+     "t": "Stir in the mash, return the fish, add the smoked salmon ({Q smokedsalmon}) and butter ({Q butter}) and heat through without boiling.",
+     "fire": "low",
+     "ok": "The soup is thick and creamy.",
+     "why": "Smoked fish is the heart of cullen skink: traditionally it's made with smoked haddock."
+    },
+    {
+     "t": "Season with salt to taste and pepper and sprinkle with parsley ({Q parsley})."
+    },
+    {
+     "t": "Toast the bread ({Q bread}) and serve with the soup. {TOAST}"
+    }
    ],
-   "swap": "Salmon — smoked mackerel."
+   "swap": "Smoked salmon — smoked mackerel."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und schneiden"],
-    ["onion", "fein hacken"],
-    ["whitefish", "in große Stücke schneiden"],
-    ["smokedsalmon", "in Streifen schneiden"],
-    ["parsley", "hacken"]
+    [
+     "potato",
+     "schälen und würfeln"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "whitefish",
+     "in große Stücke schneiden"
+    ],
+    [
+     "smokedsalmon",
+     "in Streifen schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) kochen und stampfen. {BOIL 15}", "fire": "mid"},
-    {"t": "Fisch ({Q whitefish}) mit Wasser ({ML 200}) bedecken, Lorbeer und Zwiebel ({Q onion}) dazugeben. {BOIL 8}", "fire": "low", "ok": "Der Fisch ist weiß und zerfällt."},
-    {"t": "Fisch herausnehmen, in große Stücke zerteilen und Gräten entfernen. Milch ({Q milk}) in den Sud gießen.", "fire": "low"},
-    {"t": "Püree einrühren, Fisch zurückgeben, Räucherlachs ({Q smokedsalmon}) und Butter ({Q butter}) dazu und erhitzen, ohne zu kochen.", "fire": "low", "ok": "Die Suppe ist dick und cremig.", "why": "Räucherfisch ist die Seele von Cullen Skink — traditionell geräucherter Schellfisch."},
-    {"t": "Nach Geschmack salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."},
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten und zur Suppe reichen."]}
+    {
+     "tool": "Topf, Kartoffelstampfer",
+     "t": "Die Kartoffeln ({Q potato}) kochen und stampfen. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Das Püree ist glatt.",
+     "par": "Während die Kartoffeln garen, den Fisch pochieren."
+    },
+    {
+     "tool": "Schmorpfanne, Schaumlöffel",
+     "t": "Den Fisch ({Q whitefish}) mit dem Wasser ({ML 200}) bedecken, Lorbeerblatt und Zwiebel ({Q onion}) zugeben. {BOIL 8}",
+     "fire": "low",
+     "ok": "Der Fisch ist weiß und blättert auseinander."
+    },
+    {
+     "t": "Den Fisch herausnehmen, in große Stücke zerteilen und Gräten entfernen. Die Milch ({Q milk}) in den Sud gießen.",
+     "fire": "low"
+    },
+    {
+     "t": "Das Püree einrühren, den Fisch zurückgeben, Räucherlachs ({Q smokedsalmon}) und Butter ({Q butter}) zugeben und erwärmen, ohne zu kochen.",
+     "fire": "low",
+     "ok": "Die Suppe ist dick und cremig.",
+     "why": "Räucherfisch ist das Herz von Cullen Skink: Traditionell nimmt man geräucherten Schellfisch."
+    },
+    {
+     "t": "Nach Geschmack salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    },
+    {
+     "t": "Das Brot ({Q bread}) rösten und zur Suppe reichen. {TOAST}"
+    }
    ],
-   "swap": "Lachs — geräucherte Makrele."
+   "swap": "Räucherlachs — geräucherte Makrele."
   }
  }
 }

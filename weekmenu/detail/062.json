@@ -2,170 +2,539 @@
  "wb-shrimp-grits": {
   "ru": {
    "prep": [
-    ["cheese", "натри"],
-    ["onion", "нарежь мелко"],
-    ["bellpepper", "нарежь кубиками"],
-    ["garlic", "нарежь мелко"],
-    ["shrimp", "очисти и обсуши"],
-    ["greenonion", "порежь"]
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "shrimp",
+     "очисти и обсуши"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Доведи до кипения молоко ({Q milk}) с водой ({ML 100}) и солью, тонкой струйкой всыпь кукурузную крупу ({Q cornmeal}), мешая венчиком. {BOIL 12}", "fire": "low", "sub": ["Дальше мешай лопаткой каждую минуту."], "ok": "Каша густая и гладкая."},
-    {"t": "Вмешай сыр ({Q cheese}) и половину масла ({Q butter 1/2}).", "why": "Грицы — американская кукурузная каша; сыр делает её тягучей."},
-    {"t": "Обжарь лук ({Q onion}) и перец ({Q bellpepper}) на оставшемся масле. {FRY 4}", "fire": "mid"},
-    {"t": "Добавь чеснок и креветки ({Q shrimp}), сбрызни лимоном ({Q lemon}). {FRY 3}", "fire": "midhigh", "ok": "Креветки розовые и закрутились в «С»."},
-    {"t": "Выложи креветки на кашу, посыпь зелёным луком ({Q greenonion}) и щепоткой хлопьев чили."}
+    {
+     "tool": "Кастрюля с толстым дном, венчик, лопатка",
+     "t": "Доведи до кипения молоко ({Q milk}) с водой ({ML 100}) и солью и всыпь кукурузную крупу ({Q cornmeal}) тонкой струйкой, постоянно помешивая венчиком. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "Дальше помешивай лопаткой каждую минуту."
+     ],
+     "ok": "Каша густая и гладкая.",
+     "warn": "Каша брызгается — мешай лопаткой с длинной ручкой.",
+     "par": "Пока варится каша, готовь креветки."
+    },
+    {
+     "t": "Вмешай в кашу сыр ({Q cheese}) и половину сливочного масла ({Q butter 0.5}).",
+     "why": "Грицы — американская кукурузная каша, а сыр делает её тягучей."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи оставшееся масло ({Q butter 0.5}) и обжарь лук ({Q onion}) с перцем ({Q bellpepper}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным, перец мягкий."
+    },
+    {
+     "t": "Добавь чеснок и креветки ({Q shrimp}) и сбрызни лимоном ({Q lemon}). {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Креветки розовые и свернулись в букву «С»."
+    },
+    {
+     "t": "Выложи креветки на кашу и посыпь зелёным луком ({Q greenonion}) и щепоткой хлопьев чили."
+    }
    ],
-   "swap": "Добавь бекон к луку. Креветки — курицей."
+   "swap": "К луку можно добавить бекон. Креветки — курицей."
   },
   "en": {
    "prep": [
-    ["cheese", "grate"],
-    ["onion", "chop finely"],
-    ["bellpepper", "dice"],
-    ["garlic", "chop finely"],
-    ["shrimp", "peel and pat dry"],
-    ["greenonion", "chop"]
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "shrimp",
+     "peel and pat dry"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Bring the milk ({Q milk}) to the boil with the water ({ML 100}) and salt and pour in the cornmeal ({Q cornmeal}) in a thin stream, whisking. {BOIL 12}", "fire": "low", "sub": ["Then stir with a spatula every minute."], "ok": "The grits are thick and smooth."},
-    {"t": "Stir in the cheese ({Q cheese}) and half the butter ({Q butter 1/2}).", "why": "Grits are an American corn porridge; cheese makes them silky."},
-    {"t": "Fry the onion ({Q onion}) and pepper ({Q bellpepper}) in the remaining butter. {FRY 4}", "fire": "mid"},
-    {"t": "Add the garlic and shrimp ({Q shrimp}) and squeeze over the lemon ({Q lemon}). {FRY 3}", "fire": "midhigh", "ok": "The shrimp are pink and curled into a “C”."},
-    {"t": "Spoon the shrimp over the grits and sprinkle with the green onion ({Q greenonion}) and a pinch of chilli flakes."}
+    {
+     "tool": "Heavy-bottomed saucepan, whisk, spatula",
+     "t": "Bring the milk ({Q milk}), water ({ML 100}) and salt to a boil and pour in the cornmeal ({Q cornmeal}) in a thin stream, whisking constantly. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "After that, stir with a spatula every minute."
+     ],
+     "ok": "The grits are thick and smooth.",
+     "warn": "Grits spit — stir with a long-handled spatula.",
+     "par": "While the grits cook, make the shrimp."
+    },
+    {
+     "t": "Stir the cheese ({Q cheese}) and half the butter ({Q butter 0.5}) into the grits.",
+     "why": "Grits are American corn porridge; the cheese makes them rich and stretchy."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the remaining butter ({Q butter 0.5}) and cook the onion ({Q onion}) and bell pepper ({Q bellpepper}). {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is translucent and the pepper soft."
+    },
+    {
+     "t": "Add the garlic and shrimp ({Q shrimp}) and squeeze over the lemon ({Q lemon}). {FRY 3}",
+     "fire": "midhigh",
+     "ok": "The shrimp are pink and curled into a C."
+    },
+    {
+     "t": "Spoon the shrimp over the grits and sprinkle with green onion ({Q greenonion}) and a pinch of chili flakes."
+    }
    ],
    "swap": "Add bacon with the onion. Shrimp — chicken."
   },
   "de": {
    "prep": [
-    ["cheese", "reiben"],
-    ["onion", "fein hacken"],
-    ["bellpepper", "würfeln"],
-    ["garlic", "fein hacken"],
-    ["shrimp", "schälen und trocken tupfen"],
-    ["greenonion", "hacken"]
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "shrimp",
+     "schälen und trocken tupfen"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Milch ({Q milk}) mit Wasser ({ML 100}) und Salz aufkochen und den Maisgrieß ({Q cornmeal}) unter Rühren mit dem Schneebesen einrieseln lassen. {BOIL 12}", "fire": "low", "sub": ["Dann jede Minute mit dem Kochlöffel rühren."], "ok": "Der Brei ist dick und glatt."},
-    {"t": "Käse ({Q cheese}) und die Hälfte der Butter ({Q butter 1/2}) unterrühren.", "why": "Grits sind ein amerikanischer Maisbrei; Käse macht ihn schmelzig."},
-    {"t": "Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) in der restlichen Butter braten. {FRY 4}", "fire": "mid"},
-    {"t": "Knoblauch und Garnelen ({Q shrimp}) dazugeben, mit Zitrone ({Q lemon}) beträufeln. {FRY 3}", "fire": "midhigh", "ok": "Die Garnelen sind rosa und zu einem „C“ gekrümmt."},
-    {"t": "Garnelen auf den Brei geben und mit Frühlingszwiebel ({Q greenonion}) und einer Prise Chiliflocken bestreuen."}
+    {
+     "tool": "Topf mit dickem Boden, Schneebesen, Pfannenwender",
+     "t": "Milch ({Q milk}), Wasser ({ML 100}) und Salz aufkochen und den Maisgrieß ({Q cornmeal}) unter ständigem Rühren mit dem Schneebesen einrieseln lassen. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "Danach jede Minute mit dem Pfannenwender umrühren."
+     ],
+     "ok": "Der Brei ist dick und glatt.",
+     "warn": "Der Brei spritzt — mit einem langstieligen Pfannenwender rühren.",
+     "par": "Während der Brei gart, die Garnelen zubereiten."
+    },
+    {
+     "t": "Käse ({Q cheese}) und die Hälfte der Butter ({Q butter 0.5}) unter den Brei rühren.",
+     "why": "Grits sind ein amerikanischer Maisbrei, der Käse macht ihn cremig und zieht Fäden."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die restliche Butter ({Q butter 0.5}) schmelzen und Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) anbraten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Paprika weich."
+    },
+    {
+     "t": "Knoblauch und Garnelen ({Q shrimp}) zugeben und mit Zitrone ({Q lemon}) beträufeln. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Die Garnelen sind rosa und zu einem „C“ gebogen."
+    },
+    {
+     "t": "Die Garnelen auf den Brei geben und mit Frühlingszwiebel ({Q greenonion}) und einer Prise Chiliflocken bestreuen."
+    }
    ],
-   "swap": "Speck mit der Zwiebel braten. Garnelen — Hähnchen."
+   "swap": "Bacon mit der Zwiebel anbraten. Garnelen — Hähnchen."
   }
  },
  "wb-seafood-risotto": {
   "ru": {
    "prep": [
-    ["onion", "нарежь очень мелко"],
-    ["garlic", "нарежь мелко"],
-    ["shrimp", "очисти"],
-    ["whitefish", "нарежь кубиками 2 см"],
-    ["parsley", "порежь"],
-    ["", "Разведи бульон: {ML 250} горячей воды с бульонным кубиком; держи его горячим на соседней конфорке."]
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "shrimp",
+     "очисти"
+    ],
+    [
+     "whitefish",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 250} горячей воды и бульонный кубик. Держи его горячим на соседней конфорке."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}) до мягкости, всыпь рис ({Q arborio}) и прогрей минуту, помешивая.", "fire": "mid", "ok": "Зёрна стали полупрозрачными по краям.", "why": "Прогретый рис дольше держит форму и не превращается в кашу."},
-    {"t": "Вливай горячий бульон по половнику, помешивая, — следующий только когда предыдущий впитался. {STEW 18}", "fire": "low", "ok": "Рис кремовый, мягкий, но с лёгким зерном в центре.", "why": "Постоянное помешивание вытягивает крахмал — он и даёт кремовость без сливок."},
-    {"t": "Добавь рыбу ({Q whitefish}) и креветки ({Q shrimp}). {STEW 4}", "fire": "low", "ok": "Креветки розовые, рыба белая."},
-    {"t": "Сними с огня, вмешай сливочное масло ({Q butter}) и лимонный сок ({Q lemon}), посоли и поперчи. Накрой на 1 минуту."},
-    {"t": "Посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Сотейник с толстым дном, деревянная ложка",
+     "t": "Разогрей масло ({Q oil}), пассеруй лук ({Q onion}) с чесноком, затем всыпь рис ({Q arborio}) и прогрей 1 мин, помешивая.",
+     "fire": "mid",
+     "ok": "Зёрна стали полупрозрачными по краям.",
+     "why": "Прогретый рис дольше держит форму и не разваривается в кашу."
+    },
+    {
+     "tool": "Половник",
+     "t": "Вливай горячий бульон по половнику, помешивая; следующий добавляй, только когда предыдущий впитается. {STEW 18}",
+     "fire": "low",
+     "ok": "Рис кремовый и мягкий, но в центре зерна ещё чувствуется упругость.",
+     "why": "Помешивание вытягивает из риса крахмал — он и даёт кремовость без сливок."
+    },
+    {
+     "t": "Добавь рыбу ({Q whitefish}) и креветки ({Q shrimp}). {STEW 4}",
+     "fire": "low",
+     "ok": "Креветки розовые, рыба белая."
+    },
+    {
+     "t": "Сними с огня, вмешай сливочное масло ({Q butter}) и лимонный сок ({Q lemon}), посоли, поперчи и накрой крышкой на 1 мин."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Добавь горошек или цедру лимона. Рыба — кальмарами."
+   "swap": "Можно добавить горошек или лимонную цедру. Рыбу — кальмарами."
   },
   "en": {
    "prep": [
-    ["onion", "chop very finely"],
-    ["garlic", "chop finely"],
-    ["shrimp", "peel"],
-    ["whitefish", "cut into 2 cm cubes"],
-    ["parsley", "chop"],
-    ["", "Make the stock: {ML 250} hot water with a stock cube; keep it hot on the next burner."]
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "shrimp",
+     "peel"
+    ],
+    [
+     "whitefish",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 250} hot water with a stock cube. Keep it hot on the next burner."
+    ]
    ],
    "steps": [
-    {"t": "Soften the onion ({Q onion}) and garlic in the oil ({Q oil}), add the rice ({Q arborio}) and stir for a minute.", "fire": "mid", "ok": "The grains are translucent at the edges.", "why": "Toasted rice holds its shape longer and doesn’t turn to mush."},
-    {"t": "Add the hot stock a ladle at a time, stirring — the next only once the last is absorbed. {STEW 18}", "fire": "low", "ok": "The rice is creamy and soft with a slight bite in the centre.", "why": "Constant stirring releases starch, which gives creaminess without cream."},
-    {"t": "Add the fish ({Q whitefish}) and shrimp ({Q shrimp}). {STEW 4}", "fire": "low", "ok": "The shrimp are pink and the fish white."},
-    {"t": "Take off the heat, stir in the butter ({Q butter}) and lemon juice ({Q lemon}), season and cover for 1 minute."},
-    {"t": "Sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Heavy-bottomed sauté pan, wooden spoon",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) and garlic, then add the rice ({Q arborio}) and toast for 1 min, stirring.",
+     "fire": "mid",
+     "ok": "The grains are translucent at the edges.",
+     "why": "Toasted rice holds its shape longer and doesn't turn to mush."
+    },
+    {
+     "tool": "Ladle",
+     "t": "Add the hot stock a ladleful at a time, stirring; add the next only once the last has been absorbed. {STEW 18}",
+     "fire": "low",
+     "ok": "The rice is creamy and tender but still has a little bite at the center.",
+     "why": "Stirring releases the starch, which gives creaminess without cream."
+    },
+    {
+     "t": "Add the fish ({Q whitefish}) and shrimp ({Q shrimp}). {STEW 4}",
+     "fire": "low",
+     "ok": "The shrimp are pink and the fish white."
+    },
+    {
+     "t": "Take off the heat, stir in the butter ({Q butter}) and lemon juice ({Q lemon}), season with salt and pepper and cover for 1 min."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley})."
+    }
    ],
    "swap": "Add peas or lemon zest. Fish — squid."
   },
   "de": {
    "prep": [
-    ["onion", "sehr fein hacken"],
-    ["garlic", "fein hacken"],
-    ["shrimp", "schälen"],
-    ["whitefish", "in 2 cm große Würfel schneiden"],
-    ["parsley", "hacken"],
-    ["", "Brühe ansetzen: {ML 250} heißes Wasser mit Brühwürfel; auf der Nebenplatte heiß halten."]
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "shrimp",
+     "schälen"
+    ],
+    [
+     "whitefish",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 250} heißes Wasser mit einem Brühwürfel. Auf der Nachbarplatte heiß halten."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) weich dünsten, den Reis ({Q arborio}) dazugeben und eine Minute rühren.", "fire": "mid", "ok": "Die Körner sind am Rand glasig.", "why": "Angeschwitzter Reis behält länger die Form und wird nicht breiig."},
-    {"t": "Heiße Brühe kellenweise unter Rühren angießen — die nächste erst, wenn die vorige aufgesogen ist. {STEW 18}", "fire": "low", "ok": "Der Reis ist cremig und weich, mit leichtem Biss in der Mitte.", "why": "Ständiges Rühren löst Stärke — sie macht es cremig ohne Sahne."},
-    {"t": "Fisch ({Q whitefish}) und Garnelen ({Q shrimp}) dazugeben. {STEW 4}", "fire": "low", "ok": "Die Garnelen sind rosa, der Fisch weiß."},
-    {"t": "Vom Herd nehmen, Butter ({Q butter}) und Zitronensaft ({Q lemon}) unterrühren, würzen und 1 Minute zudecken."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Schmorpfanne mit dickem Boden, Kochlöffel",
+     "t": "Das Öl ({Q oil}) erhitzen, Zwiebel ({Q onion}) und Knoblauch andünsten, dann den Reis ({Q arborio}) zugeben und 1 Min. unter Rühren anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Körner sind an den Rändern glasig.",
+     "why": "Angeschwitzter Reis behält länger seine Form und wird nicht zu Brei."
+    },
+    {
+     "tool": "Schöpfkelle",
+     "t": "Die heiße Brühe kellenweise unter Rühren angießen; die nächste Kelle erst, wenn die vorige aufgesogen ist. {STEW 18}",
+     "fire": "low",
+     "ok": "Der Reis ist cremig und weich, hat in der Mitte aber noch leichten Biss.",
+     "why": "Durch das Rühren löst sich Stärke — sie macht das Risotto ohne Sahne cremig."
+    },
+    {
+     "t": "Fisch ({Q whitefish}) und Garnelen ({Q shrimp}) zugeben. {STEW 4}",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa, der Fisch weiß."
+    },
+    {
+     "t": "Vom Herd nehmen, Butter ({Q butter}) und Zitronensaft ({Q lemon}) unterrühren, salzen, pfeffern und 1 Min. zudecken."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Erbsen oder Zitronenschale dazu. Fisch — Tintenfisch."
+   "swap": "Erbsen oder Zitronenabrieb dazugeben. Fisch — Tintenfisch."
   }
  },
  "wb-shrimp-creole": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["bellpepper", "нарежь"],
-    ["celery", "нарежь"],
-    ["garlic", "нарежь мелко"],
-    ["shrimp", "очисти"],
-    ["rice", "промой до прозрачной воды"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кусочками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "shrimp",
+     "очисти"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь лук ({Q onion}), перец ({Q bellpepper}), сельдерей ({Q celery}) и чеснок на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие.", "why": "Лук, сельдерей и перец — «святая троица» креольской кухни."},
-    {"t": "Добавь томаты ({Q tomatoescan}), лавровый лист, паприку, хлопья чили, соль и перец. {STEW 15}", "fire": "low", "ok": "Соус густой и тёмно-красный."},
-    {"t": "Положи креветки ({Q shrimp}). {STEW 4}", "fire": "low", "ok": "Креветки розовые и упругие."},
-    {"t": "Убери лавровый лист, подавай с рисом и петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь соус."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), перец ({Q bellpepper}), сельдерей ({Q celery}) и чеснок. {FRY 5}",
+     "fire": "mid",
+     "ok": "Овощи мягкие.",
+     "why": "Лук, сельдерей и перец — «святая троица» креольской кухни."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), лавровый лист, паприку, хлопья чили, соль и перец. {STEW 15}",
+     "fire": "low",
+     "ok": "Соус густой и тёмно-красный."
+    },
+    {
+     "t": "Положи креветки ({Q shrimp}). {STEW 4}",
+     "fire": "low",
+     "ok": "Креветки розовые и упругие."
+    },
+    {
+     "t": "Убери лавровый лист и подавай с рисом и петрушкой ({Q parsley})."
+    }
    ],
    "swap": "Креветки — курицей или рыбой."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["bellpepper", "chop"],
-    ["celery", "chop"],
-    ["garlic", "chop finely"],
-    ["shrimp", "peel"],
-    ["rice", "rinse until the water runs clear"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "shrimp",
+     "peel"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the onion ({Q onion}), pepper ({Q bellpepper}), celery ({Q celery}) and garlic in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft.", "why": "Onion, celery and pepper are the “holy trinity” of Creole cooking."},
-    {"t": "Add the tomatoes ({Q tomatoescan}), bay leaf, paprika, chilli flakes, salt and pepper. {STEW 15}", "fire": "low", "ok": "The sauce is thick and dark red."},
-    {"t": "Add the shrimp ({Q shrimp}). {STEW 4}", "fire": "low", "ok": "The shrimp are pink and firm."},
-    {"t": "Remove the bay leaf and serve with the rice and parsley ({Q parsley})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the sauce."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), bell pepper ({Q bellpepper}), celery ({Q celery}) and garlic. {FRY 5}",
+     "fire": "mid",
+     "ok": "The vegetables are soft.",
+     "why": "Onion, celery and bell pepper are the holy trinity of Creole cooking."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), bay leaf, paprika, chili flakes, salt and pepper. {STEW 15}",
+     "fire": "low",
+     "ok": "The sauce is thick and deep red."
+    },
+    {
+     "t": "Add the shrimp ({Q shrimp}). {STEW 4}",
+     "fire": "low",
+     "ok": "The shrimp are pink and firm."
+    },
+    {
+     "t": "Remove the bay leaf and serve with the rice and parsley ({Q parsley})."
+    }
    ],
    "swap": "Shrimp — chicken or fish."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["bellpepper", "hacken"],
-    ["celery", "hacken"],
-    ["garlic", "fein hacken"],
-    ["shrimp", "schälen"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "shrimp",
+     "schälen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Zwiebel ({Q onion}), Paprika ({Q bellpepper}), Sellerie ({Q celery}) und Knoblauch im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich.", "why": "Zwiebel, Sellerie und Paprika sind die „heilige Dreifaltigkeit“ der kreolischen Küche."},
-    {"t": "Tomaten ({Q tomatoescan}), Lorbeer, Paprikapulver, Chiliflocken, Salz und Pfeffer dazugeben. {STEW 15}", "fire": "low", "ok": "Die Soße ist dick und dunkelrot."},
-    {"t": "Garnelen ({Q shrimp}) hineingeben. {STEW 4}", "fire": "low", "ok": "Die Garnelen sind rosa und fest."},
-    {"t": "Lorbeer entfernen und mit Reis und Petersilie ({Q parsley}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, die Soße zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Paprika ({Q bellpepper}), Sellerie ({Q celery}) und Knoblauch anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich.",
+     "why": "Zwiebel, Sellerie und Paprika sind die „heilige Dreifaltigkeit“ der kreolischen Küche."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Lorbeerblatt, Paprikapulver, Chiliflocken, Salz und Pfeffer zugeben. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Soße ist dick und dunkelrot."
+    },
+    {
+     "t": "Die Garnelen ({Q shrimp}) hineingeben. {STEW 4}",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa und fest."
+    },
+    {
+     "t": "Das Lorbeerblatt entfernen und mit Reis und Petersilie ({Q parsley}) servieren."
+    }
    ],
    "swap": "Garnelen — Hähnchen oder Fisch."
   }
@@ -173,67 +542,217 @@
  "wb-tom-kha": {
   "ru": {
    "prep": [
-    ["ginger", "нарежь тонкими ломтиками"],
-    ["onion", "нарежь дольками"],
-    ["chicken", "нарежь тонкими кусочками"],
-    ["mushrooms", "нарежь"],
-    ["tomato", "нарежь дольками"],
-    ["chili", "раздави ножом"],
-    ["cilantro", "порежь"],
-    ["rice", "промой до прозрачной воды"],
-    ["", "Разведи бульон: {ML 250} горячей воды с бульонным кубиком."]
+    [
+     "ginger",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "onion",
+     "нарежь перьями"
+    ],
+    [
+     "chicken",
+     "нарежь тонкими кусочками"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "chili",
+     "раздави плоской стороной ножа"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 250} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Доведи бульон до кипения с имбирём ({Q ginger}) и луком ({Q onion}).", "fire": "mid", "why": "Имбирь заменяет галангал — тайский корень с цитрусовым ароматом."},
-    {"t": "Добавь курицу ({Q chicken}) и грибы ({Q mushrooms}). {BOIL 8}", "fire": "low", "ok": "Курица белая внутри."},
-    {"t": "Влей кокосовое молоко ({Q coconutmilk}), положи помидор ({Q tomato}), чили ({Q chili}), рыбный соус ({Q fishsauce}) и сахар ({Q sugar}).", "fire": "low", "sub": ["Прогрей, не давая бурно кипеть."], "why": "При сильном кипении кокосовое молоко расслаивается."},
-    {"t": "Сними с огня и влей сок лайма ({Q lime}). Попробуй: суп должен быть кислым, солёным и чуть сладким."},
-    {"t": "Подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь суп."
+    },
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи бульон до кипения с имбирём ({Q ginger}) и луком ({Q onion}).",
+     "fire": "mid",
+     "why": "Имбирь заменяет галангал — тайский корень с цитрусовым ароматом."
+    },
+    {
+     "t": "Добавь курицу ({Q chicken}) и грибы ({Q mushrooms}). {BOIL 8}",
+     "fire": "low",
+     "ok": "Курица белая внутри."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}), положи помидор ({Q tomato}) и чили ({Q chili}), добавь рыбный соус ({Q fishsauce}) и сахар ({Q sugar}) и прогрей.",
+     "fire": "low",
+     "warn": "Не давай супу бурно кипеть, иначе кокосовое молоко расслоится."
+    },
+    {
+     "t": "Сними с огня и влей сок лайма ({Q lime}). Попробуй: суп должен быть кислым, солёным и слегка сладким."
+    },
+    {
+     "t": "Подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Курица — креветками. Для детей без чили."
+   "swap": "Курицу — креветками. Для детей не клади чили."
   },
   "en": {
    "prep": [
-    ["ginger", "slice thinly"],
-    ["onion", "cut into wedges"],
-    ["chicken", "slice thinly"],
-    ["mushrooms", "slice"],
-    ["tomato", "cut into wedges"],
-    ["chili", "crush with a knife"],
-    ["cilantro", "chop"],
-    ["rice", "rinse until the water runs clear"],
-    ["", "Make the stock: {ML 250} hot water with a stock cube."]
+    [
+     "ginger",
+     "slice thinly"
+    ],
+    [
+     "onion",
+     "slice into wedges"
+    ],
+    [
+     "chicken",
+     "slice thinly"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "chili",
+     "bruise with the flat of a knife"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "",
+     "Make the stock: {ML 250} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Bring the stock to the boil with the ginger ({Q ginger}) and onion ({Q onion}).", "fire": "mid", "why": "Ginger stands in for galangal, a Thai root with a citrusy aroma."},
-    {"t": "Add the chicken ({Q chicken}) and mushrooms ({Q mushrooms}). {BOIL 8}", "fire": "low", "ok": "The chicken is white inside."},
-    {"t": "Pour in the coconut milk ({Q coconutmilk}) and add the tomato ({Q tomato}), chilli ({Q chili}), fish sauce ({Q fishsauce}) and sugar ({Q sugar}).", "fire": "low", "sub": ["Heat through without a rolling boil."], "why": "Hard boiling splits coconut milk."},
-    {"t": "Take off the heat and add the lime juice ({Q lime}). Taste: it should be sour, salty and a little sweet."},
-    {"t": "Serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the soup."
+    },
+    {
+     "tool": "Pot",
+     "t": "Bring the stock to a boil with the ginger ({Q ginger}) and onion ({Q onion}).",
+     "fire": "mid",
+     "why": "Ginger stands in for galangal, a Thai root with a citrusy aroma."
+    },
+    {
+     "t": "Add the chicken ({Q chicken}) and mushrooms ({Q mushrooms}). {BOIL 8}",
+     "fire": "low",
+     "ok": "The chicken is white inside."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}), add the tomato ({Q tomato}) and chili ({Q chili}), then the fish sauce ({Q fishsauce}) and sugar ({Q sugar}), and heat through.",
+     "fire": "low",
+     "warn": "Don't let it boil hard, or the coconut milk splits."
+    },
+    {
+     "t": "Take off the heat and stir in the lime juice ({Q lime}). Taste: it should be sour, salty and a little sweet."
+    },
+    {
+     "t": "Serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Chicken — shrimp. For kids, no chilli."
+   "swap": "Chicken — shrimp. Leave out the chili for kids."
   },
   "de": {
    "prep": [
-    ["ginger", "in dünne Scheiben schneiden"],
-    ["onion", "in Spalten schneiden"],
-    ["chicken", "in dünne Stücke schneiden"],
-    ["mushrooms", "in Scheiben schneiden"],
-    ["tomato", "in Spalten schneiden"],
-    ["chili", "mit dem Messer andrücken"],
-    ["cilantro", "hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["", "Brühe ansetzen: {ML 250} heißes Wasser mit Brühwürfel."]
+    [
+     "ginger",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in Spalten schneiden"
+    ],
+    [
+     "chicken",
+     "in dünne Stücke schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "chili",
+     "mit der Messerseite andrücken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 250} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Brühe mit Ingwer ({Q ginger}) und Zwiebel ({Q onion}) aufkochen.", "fire": "mid", "why": "Ingwer ersetzt Galgant, eine thailändische Wurzel mit Zitrusaroma."},
-    {"t": "Hähnchen ({Q chicken}) und Pilze ({Q mushrooms}) dazugeben. {BOIL 8}", "fire": "low", "ok": "Das Hähnchen ist innen weiß."},
-    {"t": "Kokosmilch ({Q coconutmilk}) angießen, Tomate ({Q tomato}), Chili ({Q chili}), Fischsoße ({Q fishsauce}) und Zucker ({Q sugar}) dazugeben.", "fire": "low", "sub": ["Erhitzen, ohne sprudelnd zu kochen."], "why": "Bei starkem Kochen trennt sich die Kokosmilch."},
-    {"t": "Vom Herd nehmen und Limettensaft ({Q lime}) dazugeben. Abschmecken: sauer, salzig und leicht süß."},
-    {"t": "Mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, die Suppe kochen."
+    },
+    {
+     "tool": "Topf",
+     "t": "Die Brühe mit Ingwer ({Q ginger}) und Zwiebel ({Q onion}) aufkochen.",
+     "fire": "mid",
+     "why": "Ingwer ersetzt Galgant, eine thailändische Wurzel mit Zitrusaroma."
+    },
+    {
+     "t": "Hähnchen ({Q chicken}) und Pilze ({Q mushrooms}) zugeben. {BOIL 8}",
+     "fire": "low",
+     "ok": "Das Hähnchen ist innen weiß."
+    },
+    {
+     "t": "Kokosmilch ({Q coconutmilk}) angießen, Tomate ({Q tomato}) und Chili ({Q chili}) zugeben, dann Fischsoße ({Q fishsauce}) und Zucker ({Q sugar}), und erwärmen.",
+     "fire": "low",
+     "warn": "Nicht sprudelnd kochen lassen, sonst trennt sich die Kokosmilch."
+    },
+    {
+     "t": "Vom Herd nehmen und den Limettensaft ({Q lime}) einrühren. Abschmecken: sauer, salzig und leicht süß."
+    },
+    {
+     "t": "Mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
    "swap": "Hähnchen — Garnelen. Für Kinder ohne Chili."
   }
@@ -241,52 +760,160 @@
  "wb-corn-chicken-soup": {
   "ru": {
    "prep": [
-    ["chicken", "нарежь мелкими кубиками 1 см"],
-    ["ginger", "натри"],
-    ["egg", "взбей"],
-    ["greenonion", "порежь"],
-    ["", "Разведи бульон: {ML 350} горячей воды с бульонным кубиком. Крахмал ({Q starch}) разведи в 2 ложках холодной воды."]
+    [
+     "chicken",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "egg",
+     "взбей"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 350} горячей воды и бульонный кубик. Крахмал ({Q starch}) разведи в 2 ст. л. холодной воды."
+    ]
    ],
    "steps": [
-    {"t": "Доведи бульон до кипения с имбирём ({Q ginger}), положи курицу ({Q chicken}) и кукурузу ({Q corn}). {BOIL 8}", "fire": "low", "ok": "Курица белая внутри."},
-    {"t": "Отлей половину супа в чашу и пробей, затем верни в кастрюлю. {PUREE}", "why": "Пюрированная кукуруза делает суп густым и сладким."},
-    {"t": "Влей молоко ({Q milk}) и разведённый крахмал, помешивая, доведи до кипения.", "fire": "mid", "ok": "Суп чуть загустел и стал шелковистым."},
-    {"t": "Убавь огонь и тонкой струйкой влей яйцо ({Q egg}), медленно помешивая палочкой по кругу.", "fire": "low", "ok": "В супе появились тонкие нити яйца.", "why": "Медленная струйка в горячий суп даёт нежные «ленточки»."},
-    {"t": "Посоли, поперчи и посыпь зелёным луком ({Q greenonion})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи бульон до кипения с имбирём ({Q ginger}) и положи курицу ({Q chicken}) и кукурузу ({Q corn}). {BOIL 8}",
+     "fire": "low",
+     "ok": "Курица белая внутри."
+    },
+    {
+     "tool": "Блендер",
+     "t": "Отлей половину супа в чашу блендера, пробей и верни в кастрюлю. {PUREE}",
+     "why": "Пюрированная кукуруза делает суп густым и сладким."
+    },
+    {
+     "t": "Влей молоко ({Q milk}) и разведённый крахмал и доведи до кипения, помешивая.",
+     "fire": "mid",
+     "ok": "Суп слегка загустел и стал шелковистым."
+    },
+    {
+     "tool": "Палочка или вилка",
+     "t": "Убавь огонь и тонкой струйкой влей яйцо ({Q egg}), медленно помешивая по кругу.",
+     "fire": "low",
+     "ok": "В супе появились тонкие нити яйца.",
+     "why": "Тонкая струйка в горячем супе превращается в нежные «ленточки»."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь зелёным луком ({Q greenonion})."
+    }
    ],
-   "swap": "Курица — крабовыми палочками."
+   "swap": "Курицу — крабовыми палочками."
   },
   "en": {
    "prep": [
-    ["chicken", "cut into small 1 cm cubes"],
-    ["ginger", "grate"],
-    ["egg", "beat"],
-    ["greenonion", "chop"],
-    ["", "Make the stock: {ML 350} hot water with a stock cube. Mix the starch ({Q starch}) with 2 spoons of cold water."]
+    [
+     "chicken",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "egg",
+     "beat"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 350} hot water with a stock cube. Mix the starch ({Q starch}) with 2 tbsp cold water."
+    ]
    ],
    "steps": [
-    {"t": "Bring the stock to the boil with the ginger ({Q ginger}) and add the chicken ({Q chicken}) and corn ({Q corn}). {BOIL 8}", "fire": "low", "ok": "The chicken is white inside."},
-    {"t": "Pour half the soup into a blender and blitz, then return it to the pot. {PUREE}", "why": "Puréed corn makes the soup thick and sweet."},
-    {"t": "Pour in the milk ({Q milk}) and starch mix, stirring, and bring to the boil.", "fire": "mid", "ok": "The soup has thickened slightly and turned silky."},
-    {"t": "Lower the heat and pour in the egg ({Q egg}) in a thin stream, slowly stirring in circles with a chopstick.", "fire": "low", "ok": "Thin strands of egg have formed in the soup.", "why": "A slow stream into hot soup gives delicate ribbons."},
-    {"t": "Season and sprinkle with the green onion ({Q greenonion})."}
+    {
+     "tool": "Pot",
+     "t": "Bring the stock to a boil with the ginger ({Q ginger}) and add the chicken ({Q chicken}) and corn ({Q corn}). {BOIL 8}",
+     "fire": "low",
+     "ok": "The chicken is white inside."
+    },
+    {
+     "tool": "Blender",
+     "t": "Ladle half the soup into the blender, purée and return it to the pot. {PUREE}",
+     "why": "Puréed corn makes the soup thick and sweet."
+    },
+    {
+     "t": "Pour in the milk ({Q milk}) and the starch slurry and bring to a boil, stirring.",
+     "fire": "mid",
+     "ok": "The soup has thickened slightly and turned silky."
+    },
+    {
+     "tool": "Chopstick or fork",
+     "t": "Lower the heat and drizzle in the egg ({Q egg}) in a thin stream, stirring slowly in a circle.",
+     "fire": "low",
+     "ok": "Thin strands of egg float in the soup.",
+     "why": "A thin stream into hot soup turns into delicate ribbons."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with green onion ({Q greenonion})."
+    }
    ],
-   "swap": "Chicken — crab sticks."
+   "swap": "Chicken — imitation crab."
   },
   "de": {
    "prep": [
-    ["chicken", "in kleine 1-cm-Würfel schneiden"],
-    ["ginger", "reiben"],
-    ["egg", "verquirlen"],
-    ["greenonion", "hacken"],
-    ["", "Brühe ansetzen: {ML 350} heißes Wasser mit Brühwürfel. Stärke ({Q starch}) in 2 Löffeln kaltem Wasser anrühren."]
+    [
+     "chicken",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "egg",
+     "verquirlen"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 350} heißes Wasser mit einem Brühwürfel. Die Stärke ({Q starch}) mit 2 EL kaltem Wasser anrühren."
+    ]
    ],
    "steps": [
-    {"t": "Brühe mit Ingwer ({Q ginger}) aufkochen, Hähnchen ({Q chicken}) und Mais ({Q corn}) hineingeben. {BOIL 8}", "fire": "low", "ok": "Das Hähnchen ist innen weiß."},
-    {"t": "Die Hälfte der Suppe abnehmen, pürieren und zurück in den Topf geben. {PUREE}", "why": "Pürierter Mais macht die Suppe dick und süß."},
-    {"t": "Milch ({Q milk}) und angerührte Stärke unter Rühren dazugeben und aufkochen.", "fire": "mid", "ok": "Die Suppe ist leicht eingedickt und seidig."},
-    {"t": "Hitze reduzieren und das Ei ({Q egg}) in dünnem Strahl einlaufen lassen, dabei langsam mit einem Stäbchen im Kreis rühren.", "fire": "low", "ok": "In der Suppe haben sich feine Eifäden gebildet.", "why": "Ein langsamer Strahl in heiße Suppe ergibt zarte Fäden."},
-    {"t": "Salzen, pfeffern und mit Frühlingszwiebel ({Q greenonion}) bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Die Brühe mit Ingwer ({Q ginger}) aufkochen, Hähnchen ({Q chicken}) und Mais ({Q corn}) hineingeben. {BOIL 8}",
+     "fire": "low",
+     "ok": "Das Hähnchen ist innen weiß."
+    },
+    {
+     "tool": "Mixer",
+     "t": "Die Hälfte der Suppe in den Mixer geben, pürieren und zurück in den Topf gießen. {PUREE}",
+     "why": "Pürierter Mais macht die Suppe sämig und süß."
+    },
+    {
+     "t": "Milch ({Q milk}) und angerührte Stärke zugeben und unter Rühren aufkochen.",
+     "fire": "mid",
+     "ok": "Die Suppe ist leicht eingedickt und seidig."
+    },
+    {
+     "tool": "Stäbchen oder Gabel",
+     "t": "Die Hitze reduzieren und das Ei ({Q egg}) in dünnem Strahl einlaufen lassen, dabei langsam im Kreis rühren.",
+     "fire": "low",
+     "ok": "In der Suppe schwimmen feine Eifäden.",
+     "why": "Ein dünner Strahl in heißer Suppe wird zu zarten „Bändern“."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Frühlingszwiebel ({Q greenonion}) bestreuen."
+    }
    ],
    "swap": "Hähnchen — Surimi."
   }
@@ -294,63 +921,198 @@
  "wb-asopao": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["bellpepper", "нарежь мелко"],
-    ["garlic", "нарежь мелко"],
-    ["chicken", "нарежь полосками"],
-    ["rice", "промой"],
-    ["olives", "нарежь кольцами"],
-    ["cilantro", "порежь"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "chicken",
+     "нарежь полосками"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), перец ({Q bellpepper}) и чеснок на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие.", "why": "Эта смесь — пуэрториканский софрито, основа почти всех блюд."},
-    {"t": "Добавь курицу ({Q chicken}) и травы. {FRY 4}", "fire": "midhigh", "ok": "Курица побелела."},
-    {"t": "Влей томаты ({Q tomatoescan}) и бульон, всыпь рис ({Q rice}). {BOIL 20}", "fire": "low", "sub": ["Помешивай каждые 5 минут, чтобы рис не прилип."], "ok": "Рис мягкий, суп густой, как жидкое ризотто."},
-    {"t": "Добавь оливки ({Q olives}), посоли, поперчи и прогрей 2 минуты."},
-    {"t": "Подавай густым, посыпав кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), перец ({Q bellpepper}) и чеснок. {FRY 5}",
+     "fire": "mid",
+     "ok": "Овощи мягкие.",
+     "why": "Эта смесь — пуэрториканский софрито, основа почти всех местных блюд."
+    },
+    {
+     "t": "Добавь курицу ({Q chicken}) и травы. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "Курица побелела."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}) и бульон и всыпь рис ({Q rice}). {BOIL 20}",
+     "fire": "low",
+     "sub": [
+      "Помешивай каждые 5 мин, чтобы рис не прилип."
+     ],
+     "ok": "Рис мягкий, суп густой, как жидкое ризотто."
+    },
+    {
+     "t": "Добавь оливки ({Q olives}), посоли, поперчи и прогрей 2 мин."
+    },
+    {
+     "t": "Подавай густым и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь горошек. Курица — креветками."
+   "swap": "Можно добавить горошек. Курицу — креветками."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["bellpepper", "chop finely"],
-    ["garlic", "chop finely"],
-    ["chicken", "cut into strips"],
-    ["rice", "rinse"],
-    ["olives", "slice into rings"],
-    ["cilantro", "chop"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "chicken",
+     "cut into strips"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), pepper ({Q bellpepper}) and garlic in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft.", "why": "This mix is Puerto Rican sofrito, the base of nearly every dish."},
-    {"t": "Add the chicken ({Q chicken}) and herbs. {FRY 4}", "fire": "midhigh", "ok": "The chicken is white."},
-    {"t": "Pour in the tomatoes ({Q tomatoescan}) and stock and add the rice ({Q rice}). {BOIL 20}", "fire": "low", "sub": ["Stir every 5 minutes so the rice doesn’t stick."], "ok": "The rice is soft and the soup thick, like a loose risotto."},
-    {"t": "Add the olives ({Q olives}), season and heat for 2 minutes."},
-    {"t": "Serve thick, sprinkled with cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), bell pepper ({Q bellpepper}) and garlic. {FRY 5}",
+     "fire": "mid",
+     "ok": "The vegetables are soft.",
+     "why": "This mix is Puerto Rican sofrito, the base of almost every dish there."
+    },
+    {
+     "t": "Add the chicken ({Q chicken}) and herbs. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "The chicken has turned white."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}) and stock and add the rice ({Q rice}). {BOIL 20}",
+     "fire": "low",
+     "sub": [
+      "Stir every 5 min so the rice doesn't stick."
+     ],
+     "ok": "The rice is tender and the soup thick, like a loose risotto."
+    },
+    {
+     "t": "Add the olives ({Q olives}), season with salt and pepper and heat for 2 min."
+    },
+    {
+     "t": "Serve thick, sprinkled with cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Add peas. Chicken — shrimp."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["bellpepper", "fein hacken"],
-    ["garlic", "fein hacken"],
-    ["chicken", "in Streifen schneiden"],
-    ["rice", "waschen"],
-    ["olives", "in Ringe schneiden"],
-    ["cilantro", "hacken"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "chicken",
+     "in Streifen schneiden"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich.", "why": "Diese Mischung ist puerto-ricanischer Sofrito, die Basis fast aller Gerichte."},
-    {"t": "Hähnchen ({Q chicken}) und Kräuter dazugeben. {FRY 4}", "fire": "midhigh", "ok": "Das Hähnchen ist weiß."},
-    {"t": "Tomaten ({Q tomatoescan}) und Brühe angießen, Reis ({Q rice}) einstreuen. {BOIL 20}", "fire": "low", "sub": ["Alle 5 Minuten umrühren, damit der Reis nicht ansetzt."], "ok": "Der Reis ist weich, die Suppe dick wie ein flüssiges Risotto."},
-    {"t": "Oliven ({Q olives}) dazugeben, würzen und 2 Minuten erhitzen."},
-    {"t": "Dick servieren und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich.",
+     "why": "Diese Mischung ist puerto-ricanischer Sofrito, die Basis fast aller Gerichte dort."
+    },
+    {
+     "t": "Hähnchen ({Q chicken}) und Kräuter zugeben. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "Das Hähnchen ist weiß."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}) und Brühe angießen und den Reis ({Q rice}) einrühren. {BOIL 20}",
+     "fire": "low",
+     "sub": [
+      "Alle 5 Min. umrühren, damit der Reis nicht ansetzt."
+     ],
+     "ok": "Der Reis ist weich, die Suppe dick wie ein flüssiges Risotto."
+    },
+    {
+     "t": "Oliven ({Q olives}) zugeben, salzen, pfeffern und 2 Min. erwärmen."
+    },
+    {
+     "t": "Dick servieren und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Erbsen dazu. Hähnchen — Garnelen."
+   "swap": "Erbsen dazugeben. Hähnchen — Garnelen."
   }
  }
 }
