@@ -18,7 +18,7 @@ data class Calories(val bmr: Int, val tdee: Int, val kcal: Int, val protein: Int
 data class ShopItem(val key: String, val grams: Double)
 
 /** Итог дня для одного человека. */
-data class DayTotal(val person: Person, val kcal: Int, val protein: Int, val target: Int)
+data class DayTotal(val person: Person, val kcal: Int, val protein: Int, val target: Int, val fat: Int = 0, val carbs: Int = 0)
 
 data class PlanStats(val kcal: Int, val protein: Int, val proteinPerPerson: List<Int>, val cookDays: Int, val uniqueDishes: Int, val hours: Double)
 
@@ -141,14 +141,14 @@ class Planner(val catalog: Catalog, val state: AppState) {
     }
 
     fun dayTotals(plan: Plan, d: Int): List<DayTotal> = people.map { p ->
-        var k = 0.0; var pr = 0.0
+        var k = 0.0; var pr = 0.0; var fa = 0.0; var ca = 0.0
         for (s in Slot.entries) {
             val b = plan.ids(d, s).map { plan.batches[it] }.firstOrNull { p.id in it.who } ?: continue
             val r = catalog[b.rid] ?: continue
             val m = mult(p, r, s, plan)
-            k += r.kcal * m; pr += r.p * m
+            k += r.kcal * m; pr += r.p * m; fa += r.f * m; ca += r.c * m
         }
-        DayTotal(p, k.rndInt(), pr.rndInt(), calc(p)?.kcal ?: 0)
+        DayTotal(p, k.rndInt(), pr.rndInt(), calc(p)?.kcal ?: 0, fa.rndInt(), ca.rndInt())
     }
 
     fun stats(plan: Plan): PlanStats {

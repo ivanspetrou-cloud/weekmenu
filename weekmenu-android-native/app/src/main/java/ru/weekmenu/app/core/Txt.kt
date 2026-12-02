@@ -48,6 +48,7 @@ object Txt {
     fun of(total: Int) = Loc.pick("из ${Loc.nf(total)} ккал", "of ${Loc.nf(total)} kcal", "von ${Loc.nf(total)} kcal")
     fun ofWithProtein(total: Int, prot: Int) =
         Loc.pick("из ${Loc.nf(total)} ккал · белок $prot г", "of ${Loc.nf(total)} kcal · protein $prot g", "von ${Loc.nf(total)} kcal · Eiweiß $prot g")
+    fun ofKcal(total: Int) = Loc.pick("из ${Loc.nf(total)} ккал", "of ${Loc.nf(total)} kcal", "von ${Loc.nf(total)} kcal")
     fun dayTitle(d: LocalDate) = "${Loc.weekdayLong(d)}, ${Loc.dayMonth(d)}"
     fun cookedOn(d: LocalDate) =
         Loc.pick("Приготовлено в ${Loc.weekdayShort(d).lowercase()}", "Cooked on ${Loc.weekdayShort(d)}", "Gekocht am ${Loc.weekdayShort(d)}")

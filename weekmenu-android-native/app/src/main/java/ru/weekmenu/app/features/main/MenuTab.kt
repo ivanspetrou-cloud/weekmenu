@@ -38,6 +38,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
@@ -161,19 +164,18 @@ fun MenuTab(env: AppEnv) {
         }, label = "dayContent") { d ->
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Text(Txt.dayTitle(date(d)), style = Theme.title(22f))
-                // итоги дня
-                Column(Modifier.inkCard(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    pl.dayTotals(plan, d).forEach { tot ->
-                        val fr = tot.kcal.toDouble() / maxOf(1, tot.target)
-                        val ok = abs(1 - fr) <= 0.08
-                        val idx = env.state.people.indexOf(tot.person)
-                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                            Ring(fr, if (ok) Theme.leaf else Theme.cherry) { Avatar(tot.person.name, idx, 28.dp) }
-                            Column {
-                                Text(tot.person.name, style = Theme.body(14f, FontWeight.SemiBold, Theme.inkSoft))
-                                Text(Loc.nf(tot.kcal), style = Theme.body(22f, FontWeight.ExtraBold))
-                                Text(Txt.ofWithProtein(tot.target, tot.protein), style = Theme.small)
+                // итоги дня: по двое в ряд, между колонками и рядами — тонкие линии;
+                // один человек — во всю ширину, нечётный последний — в левой колонке
+                val totals = pl.dayTotals(plan, d)
+                Column(Modifier.inkCard(padding = 0.dp)) {
+                    totals.chunked(2).forEachIndexed { ri, pair ->
+                        if (ri > 0) Box(Modifier.fillMaxWidth().padding(horizontal = 16.dp).height(1.5.dp).background(Theme.line))
+                        Row(Modifier.height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
+                            pair.forEachIndexed { ci, tot ->
+                                if (ci > 0) Box(Modifier.padding(vertical = 14.dp).width(1.5.dp).fillMaxHeight().background(Theme.line))
+                                DayPerson(tot, env.state.people.indexOf(tot.person), Modifier.weight(1f))
                             }
+                            if (pair.size == 1 && totals.size > 1) Box(Modifier.weight(1f))
                         }
                     }
                 }
@@ -228,5 +230,22 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
                 .semantics { contentDescription = t("Заменить блюдо") },
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.AutoMirrored.Filled.CompareArrows, null, tint = Theme.ink, modifier = Modifier.size(18.dp)) }
+    }
+}
+
+/** Итог дня одного человека: имя, калории крупно, норма, БЖУ. Если день далеко от нормы — норма красным. */
+@Composable
+private fun DayPerson(tot: ru.weekmenu.app.core.DayTotal, idx: Int, modifier: Modifier) {
+    val fr = tot.kcal.toDouble() / maxOf(1, tot.target)
+    val ok = abs(1 - fr) <= 0.08
+    Column(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Avatar(tot.person.name, idx, 26.dp)
+            Text(tot.person.name, style = Theme.body(14.5f, FontWeight.SemiBold), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        }
+        Text(Loc.nf(tot.kcal), style = Theme.body(28f, FontWeight.ExtraBold), modifier = Modifier.padding(top = 6.dp))
+        Text(Txt.ofKcal(tot.target), style = Theme.small.copy(color = if (ok) Theme.inkSoft else Theme.cherry))
+        Text("${t("Б")} ${tot.protein} · ${t("Ж")} ${tot.fat} · ${t("У")} ${tot.carbs}",
+            style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft), modifier = Modifier.padding(top = 6.dp), maxLines = 1)
     }
 }
