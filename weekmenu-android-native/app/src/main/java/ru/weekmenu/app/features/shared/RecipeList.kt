@@ -27,6 +27,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
@@ -85,17 +87,30 @@ enum class RecipeFilter(val code: String) {
 /** Кто сейчас ставит оценки (для двоих и больше). */
 @Composable
 fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onSelect: (String) -> Unit) {
+    // как у сегментов: плашка выбранного переезжает к новому человеку, цвет подписи следует за ней
+    val n = people.size
+    val sel = people.indexOfFirst { it.id == selected }
+    val pos by androidx.compose.animation.core.animateFloatAsState(sel.coerceAtLeast(0).toFloat(),
+        spring(dampingRatio = 0.82f, stiffness = 520f), label = "voter")
+    val ink = Theme.ink; val onInk = Theme.onInk
     Row(
-        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape).padding(4.dp)
+        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+            .drawBehind {
+                if (sel < 0 || n == 0) return@drawBehind
+                val pad = 4.dp.toPx(); val gap = 4.dp.toPx()
+                val w = (size.width - pad * 2 - gap * (n - 1)) / n; val h = size.height - pad * 2
+                drawRoundRect(ink, topLeft = androidx.compose.ui.geometry.Offset(pad + pos * (w + gap), pad),
+                    size = androidx.compose.ui.geometry.Size(w, h), cornerRadius = androidx.compose.ui.geometry.CornerRadius(h / 2))
+            }
+            .padding(4.dp)
             .semantics { contentDescription = t("Кто сейчас выбирает") },
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         people.forEachIndexed { i, p ->
             val on = p.id == selected
-            val bg = animateColorAsState(if (on) Theme.ink else Color.Transparent, label = "voter").value
-            val fg = if (on) Theme.onInk else Theme.ink
+            val fg = androidx.compose.ui.graphics.lerp(ink, onInk, (1f - kotlin.math.abs(pos - i)).coerceIn(0f, 1f))
             Row(
-                Modifier.weight(1f).clip(CircleShape).background(bg).semantics { this.selected = on }
+                Modifier.weight(1f).clip(CircleShape).semantics { this.selected = on }
                     .clickable(role = Role.Tab) { if (!on) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); onSelect(p.id) }.padding(vertical = 6.dp, horizontal = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),

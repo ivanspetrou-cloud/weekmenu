@@ -308,10 +308,10 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
                 Text(if (inPlan) t("как в плане — всем на все приёмы") else t("граммы ниже пересчитаются"), style = Theme.small)
             }
             Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.edge, CircleShape), verticalAlignment = Alignment.CenterVertically) {
-                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).pressable { change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Remove, null, tint = Theme.ink) }
                 AnimatedContent(servings, label = "sv") { Text(Loc.dec(it), style = Theme.body(17f, FontWeight.ExtraBold), modifier = Modifier.widthIn(min = 40.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center) }
-                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); change(0.5) }.semantics { contentDescription = t("Больше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).pressable { change(0.5) }.semantics { contentDescription = t("Больше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Add, null, tint = Theme.ink) }
             }
         }
@@ -397,7 +397,7 @@ private fun ShortSteps(env: AppEnv, r: Recipe, done: Set<Int>, toggle: (Int) -> 
         r.steps.forEachIndexed { i, s ->
             val st = StepRenderer.render(s, env.state.kitchen)
             val isDone = i in done
-            Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.5f else 1f).semantics { selected = isDone }.clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 6.dp),
+            Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.5f else 1f).semantics { selected = isDone }.clip(RoundedCornerShape(12.dp)).clickable { ru.weekmenu.app.ui.Haptics.play(if (i in done) ru.weekmenu.app.ui.Haptics.Kind.OFF else ru.weekmenu.app.ui.Haptics.Kind.ON); toggle(i) }.padding(vertical = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 LineLead(15.5f, 34.dp) { StepNumber(i + 1, isDone, 0f) }
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -441,7 +441,7 @@ private fun DetailedSteps(
             val minutes = main.minutes + subs.sumOf { it.minutes }
             val isDone = i in done
             Row(Modifier.fillMaxWidth().alpha(if (isDone) 0.55f else 1f).semantics(mergeDescendants = true) { selected = isDone }
-                .clip(RoundedCornerShape(12.dp)).clickable { toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                .clip(RoundedCornerShape(12.dp)).clickable { ru.weekmenu.app.ui.Haptics.play(if (i in done) ru.weekmenu.app.ui.Haptics.Kind.OFF else ru.weekmenu.app.ui.Haptics.Kind.ON); toggle(i) }.padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 // номер стоит напротив первой строки действия, а не строки с посудой над ним
                 var toolH by remember(i) { androidx.compose.runtime.mutableIntStateOf(0) }
                 val toolTop = with(androidx.compose.ui.platform.LocalDensity.current) { if (s.tool != null && toolH > 0) toolH.toDp() + 7.dp else 0.dp }

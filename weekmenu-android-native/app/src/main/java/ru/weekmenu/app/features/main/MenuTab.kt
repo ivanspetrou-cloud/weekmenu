@@ -241,11 +241,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
                 }
             }, style = Theme.body(12.5f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
-        Box(
-            Modifier.size(38.dp).pressable { env.nav.open(Sheet.Swap(batchId)) }.clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.edge, CircleShape)
-                .semantics { contentDescription = t("Заменить блюдо") },
-            contentAlignment = Alignment.Center,
-        ) { Icon(Icons.AutoMirrored.Filled.CompareArrows, null, tint = Theme.ink, modifier = Modifier.size(18.dp)) }
+        ru.weekmenu.app.ui.CircleIconButton(Icons.AutoMirrored.Filled.CompareArrows, t("Заменить блюдо"), 40.dp, Theme.lemon) { env.nav.open(Sheet.Swap(batchId)) }
     }
 }
 

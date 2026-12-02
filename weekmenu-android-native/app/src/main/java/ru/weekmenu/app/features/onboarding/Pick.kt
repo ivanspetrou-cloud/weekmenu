@@ -367,7 +367,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                     // дотянули до порога (или вернули назад) — лёгкий щелчок: «отпускай, засчитается»
                                     if (was != abs(dragX) > threshold) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.THRESHOLD)
                                 }
-                            }.clickable { env.nav.open(Sheet.Recipe(r.id)) }
+                            }.clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); env.nav.open(Sheet.Recipe(r.id)) }
                                 .semantics {
                                     customActions = listOf(
                                         CustomAccessibilityAction(t("Нравится")) { fly(r, true); true },
@@ -404,10 +404,10 @@ private fun Deck(env: AppEnv, pick: PickState) {
                 // иначе при первой оценке блок становился выше и подпись над ним подпрыгивала
                 val undoAlpha by animateFloatAsState(if (pick.canUndo) 1f else 0f, tween(180), label = "undo")
                 run {
-                    Row(Modifier.graphicsLayer { alpha = undoAlpha }.clip(CircleShape).clickable(enabled = pick.canUndo && flyers.isEmpty()) {
+                    Row(Modifier.graphicsLayer { alpha = undoAlpha }.clip(CircleShape).pressable(enabled = pick.canUndo && flyers.isEmpty()) {
                         // вернувшаяся карточка прилетает с той стороны, куда улетела, сразу наверх стопки
                         val dir = if (pick.undoTarget()?.let { wentRight[it] } == false) -1f else 1f
-                        val rid = pick.undo() ?: return@clickable
+                        val rid = pick.undo() ?: return@pressable
                         depths[rid] = Depth(0f)
                         val a = Animatable(dir * edge())
                         enterX[rid] = a

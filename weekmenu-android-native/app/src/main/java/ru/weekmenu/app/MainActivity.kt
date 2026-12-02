@@ -267,10 +267,7 @@ private fun MainHost(env: AppEnv) {
     Column(Modifier.fillMaxSize().background(Theme.butter)) {
         Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = Theme.gutter, end = 10.dp, top = 6.dp, bottom = 2.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(tabs[nav.tab].first, style = Theme.title(20f), modifier = Modifier.weight(1f))
-            Box(Modifier.size(44.dp).clip(CircleShape).clickable { nav.open(Sheet.Settings) }
-                .semantics { contentDescription = t("Настройки") }, contentAlignment = Alignment.Center) {
-                Icon(Icons.Outlined.Tune, null, tint = Theme.ink)
-            }
+            ru.weekmenu.app.ui.CircleIconButton(Icons.Outlined.Tune, t("Настройки")) { nav.open(Sheet.Settings) }
         }
         Box(Modifier.weight(1f)) {
             AnimatedContent(nav.tab, transitionSpec = { fadeIn(tween(220)) togetherWith fadeOut(tween(120)) }, label = "tab") { i ->

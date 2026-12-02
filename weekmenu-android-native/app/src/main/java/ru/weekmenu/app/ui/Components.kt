@@ -45,6 +45,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.scale
@@ -141,11 +142,25 @@ fun InkCard(
 
 /** Нажатие с лёгким сжатием — для карточек-кнопок. */
 @Composable
-fun Modifier.pressable(enabled: Boolean = true, role: Role = Role.Button, onClick: () -> Unit): Modifier {
+/**
+ * Любая нажимаемая штука в приложении: чуть сжимается под пальцем и щёлкает вибро.
+ * haptic = false — когда вызывающий играет свой отклик (отметить/снять, лайк).
+ */
+fun Modifier.pressable(enabled: Boolean = true, role: Role = Role.Button, haptic: Boolean = true, onClick: () -> Unit): Modifier = composed {
     val src = remember { MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
-    val s by animateFloatAsState(if (pressed) 0.97f else 1f, spring(dampingRatio = 0.7f, stiffness = 700f), label = "press")
-    return this.scale(s).clickable(src, indication = null, enabled = enabled, role = role, onClick = onClick)
+    val s by animateFloatAsState(if (pressed) 0.96f else 1f, spring(dampingRatio = 0.7f, stiffness = 700f), label = "press")
+    this.scale(s).clickable(src, indication = null, enabled = enabled, role = role) { if (haptic) Haptics.play(Haptics.Kind.TICK); onClick() }
+}
+
+/** Круглая кнопка со значком: «назад», «закрыть», «настройки», «фильтры», «заменить» — везде одинаково. */
+@Composable
+fun CircleIconButton(icon: ImageVector, label: String, size: Dp = 44.dp, fill: Color = Theme.paper, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Box(
+        modifier.size(size).pressable(onClick = onClick).clip(CircleShape).background(fill).border(2.dp, Theme.edge, CircleShape)
+            .semantics { contentDescription = label },
+        contentAlignment = Alignment.Center,
+    ) { Icon(icon, null, tint = Theme.ink, modifier = Modifier.size(if (size < 42.dp) 18.dp else 22.dp)) }
 }
 
 // ── Кнопки ──
@@ -169,7 +184,7 @@ fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Th
             .clip(shape)
             .background(if (enabled) color else color.copy(alpha = 0.5f))
             .border(2.dp, Theme.edge, shape)
-            .clickable(src, null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .clickable(src, null, enabled = enabled, role = Role.Button) { Haptics.play(Haptics.Kind.TICK); onClick() }
             .padding(horizontal = 16.dp, vertical = 14.dp),
         contentAlignment = Alignment.Center,
     ) {
@@ -201,7 +216,7 @@ fun SecondaryButton(text: String, modifier: Modifier = Modifier, icon: ImageVect
 fun LinkButton(text: String, color: Color = Theme.cherry, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Text(
         text, style = Theme.body(15f, FontWeight.SemiBold, color).copy(textDecoration = TextDecoration.Underline),
-        modifier = modifier.clip(RoundedCornerShape(6.dp)).clickable(role = Role.Button, onClick = onClick).padding(2.dp),
+        modifier = modifier.clip(RoundedCornerShape(6.dp)).pressable(onClick = onClick).padding(2.dp),
     )
 }
 
@@ -214,7 +229,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
     Row(
         Modifier
             .semantics { this.selected = selected }
-            .pressable { Haptics.play(if (selected) Haptics.Kind.OFF else Haptics.Kind.ON); onClick() }
+            .pressable(haptic = false) { Haptics.play(if (selected) Haptics.Kind.OFF else Haptics.Kind.ON); onClick() }
             .clip(CircleShape)
             .background(bg)
             .border(2.dp, Theme.edge, CircleShape)

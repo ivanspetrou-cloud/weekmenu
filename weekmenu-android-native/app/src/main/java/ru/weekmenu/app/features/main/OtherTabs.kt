@@ -166,7 +166,7 @@ fun ShoppingTab(env: AppEnv) {
                         st.extra.forEach { x ->
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Box(Modifier.weight(1f)) { ShopRow(x.text, null, null, checked("x:" + x.id)) { toggle("x:" + x.id) } }
-                                Box(Modifier.size(40.dp).clip(CircleShape).clickable {
+                                Box(Modifier.size(40.dp).clip(CircleShape).pressable {
                                     env.update { s -> s.copy(extra = s.extra.filter { it.id != x.id }, checked = s.checked - ("x:" + x.id)) }
                                 }.semantics { contentDescription = t("Удалить") }, contentAlignment = Alignment.Center) {
                                     Icon(Icons.Filled.Close, null, tint = Theme.inkSoft, modifier = Modifier.size(16.dp))
@@ -223,7 +223,7 @@ fun ShoppingTab(env: AppEnv) {
 @Composable
 private fun GroupHeader(icon: String, title: String, done: Int, total: Int, collapsed: Boolean, onClick: () -> Unit) {
     val rot by animateFloatAsState(if (collapsed) -90f else 0f, label = "chev")
-    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick).semantics { heading() }.padding(vertical = 6.dp),
+    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); onClick() }.semantics { heading() }.padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(icon, style = Theme.body(20f))
         Text(title, style = Theme.body(16f, FontWeight.Bold), modifier = Modifier.weight(1f))
