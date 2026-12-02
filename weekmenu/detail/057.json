@@ -2,55 +2,181 @@
  "wb-garlic-pork-mushrooms": {
   "ru": {
    "prep": [
-    ["pork", "нарежь медальонами 1,5 см, посоли"],
-    ["mushrooms", "нарежь четвертинками"],
-    ["garlic", "нарежь тонко"],
-    ["ginger", "натри"],
-    ["broccoli", "разбери на соцветия"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "pork",
+     "нарежь медальонами толщиной 1,5 см и посоли"
+    ],
+    [
+     "mushrooms",
+     "разрежь на четвертинки"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "broccoli",
+     "разбери на соцветия"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min", "sub": ["Брокколи ({Q broccoli}) отвари отдельно 3 минуты в подсоленной воде."]},
-    {"t": "Обжарь свинину ({Q pork}) на масле ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "Медальоны с корочкой с двух сторон."},
-    {"t": "Добавь грибы ({Q mushrooms}), чеснок и имбирь ({Q ginger}). {FRY 4}", "fire": "high", "ok": "Грибы подрумянились."},
-    {"t": "Влей соевый соус ({Q soy}), мёд ({Q honey}), ложку уксуса и щепотку хлопьев чили. {STEW 5}", "fire": "low", "ok": "Соус уварился до глазури и блестит."},
-    {"t": "Подавай с рисом и брокколи, посыпь кунжутом ({Q sesame})."}
+    {
+     "tool": "Кастрюля с крышкой, ковшик",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Брокколи ({Q broccoli}) отдельно отвари в подсоленной воде 3 мин."
+     ],
+     "ok": "Рис впитал всю воду, брокколи ярко-зелёная.",
+     "par": "Пока варится рис, готовь свинину."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь свинину ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "У медальонов корочка с двух сторон."
+    },
+    {
+     "t": "Добавь грибы ({Q mushrooms}), чеснок и имбирь ({Q ginger}). {FRY 4}",
+     "fire": "high",
+     "ok": "Грибы зарумянились."
+    },
+    {
+     "t": "Влей соевый соус ({Q soy}), мёд ({Q honey}), 1 ст. л. уксуса и добавь щепотку хлопьев чили. {STEW 5}",
+     "fire": "low",
+     "ok": "Соус уварился до глазури и блестит."
+    },
+    {
+     "t": "Подавай с рисом и брокколи и посыпь кунжутом ({Q sesame})."
+    }
    ],
-   "swap": "Свинина — курицей. Брокколи — пак-чоем."
+   "swap": "Свинину — курицей. Брокколи — пак-чой."
   },
   "en": {
    "prep": [
-    ["pork", "cut into 1.5 cm medallions and salt"],
-    ["mushrooms", "quarter"],
-    ["garlic", "slice thinly"],
-    ["ginger", "grate"],
-    ["broccoli", "break into florets"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "pork",
+     "cut into 1.5 cm medallions and salt"
+    ],
+    [
+     "mushrooms",
+     "quarter"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "broccoli",
+     "break into florets"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min", "sub": ["Boil the broccoli ({Q broccoli}) separately in salted water for 3 minutes."]},
-    {"t": "Fry the pork ({Q pork}) in the oil ({Q oil}). {FRY 6}", "fire": "midhigh", "ok": "The medallions are crusted on both sides."},
-    {"t": "Add the mushrooms ({Q mushrooms}), garlic and ginger ({Q ginger}). {FRY 4}", "fire": "high", "ok": "The mushrooms are browned."},
-    {"t": "Pour in the soy sauce ({Q soy}), honey ({Q honey}), a spoon of vinegar and a pinch of chilli flakes. {STEW 5}", "fire": "low", "ok": "The sauce has reduced to a shiny glaze."},
-    {"t": "Serve with the rice and broccoli, sprinkled with sesame ({Q sesame})."}
+    {
+     "tool": "Saucepan with a lid, small pot",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Separately, cook the broccoli ({Q broccoli}) in salted water for 3 min."
+     ],
+     "ok": "The rice has absorbed the water and the broccoli is bright green.",
+     "par": "While the rice cooks, make the pork."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sear the pork ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The medallions are browned on both sides."
+    },
+    {
+     "t": "Add the mushrooms ({Q mushrooms}), garlic and ginger ({Q ginger}). {FRY 4}",
+     "fire": "high",
+     "ok": "The mushrooms are browned."
+    },
+    {
+     "t": "Pour in the soy sauce ({Q soy}), honey ({Q honey}) and 1 tbsp vinegar and add a pinch of chili flakes. {STEW 5}",
+     "fire": "low",
+     "ok": "The sauce has reduced to a shiny glaze."
+    },
+    {
+     "t": "Serve with the rice and broccoli, sprinkled with sesame seeds ({Q sesame})."
+    }
    ],
-   "swap": "Pork — chicken. Broccoli — pak choi."
+   "swap": "Pork — chicken. Broccoli — bok choy."
   },
   "de": {
    "prep": [
-    ["pork", "in 1,5 cm dicke Medaillons schneiden und salzen"],
-    ["mushrooms", "vierteln"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["ginger", "reiben"],
-    ["broccoli", "in Röschen teilen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "pork",
+     "in 1,5 cm dicke Medaillons schneiden und salzen"
+    ],
+    [
+     "mushrooms",
+     "vierteln"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "broccoli",
+     "in Röschen teilen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min", "sub": ["Brokkoli ({Q broccoli}) separat 3 Minuten in Salzwasser kochen."]},
-    {"t": "Schwein ({Q pork}) im Öl ({Q oil}) braten. {FRY 6}", "fire": "midhigh", "ok": "Die Medaillons haben auf beiden Seiten eine Kruste."},
-    {"t": "Pilze ({Q mushrooms}), Knoblauch und Ingwer ({Q ginger}) dazugeben. {FRY 4}", "fire": "high", "ok": "Die Pilze sind gebräunt."},
-    {"t": "Sojasoße ({Q soy}), Honig ({Q honey}), einen Löffel Essig und eine Prise Chiliflocken dazugeben. {STEW 5}", "fire": "low", "ok": "Die Soße ist zu einer glänzenden Glasur eingekocht."},
-    {"t": "Mit Reis und Brokkoli servieren und mit Sesam ({Q sesame}) bestreuen."}
+    {
+     "tool": "Topf mit Deckel, kleiner Topf",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "sub": [
+      "Den Brokkoli ({Q broccoli}) separat 3 Min. in Salzwasser garen."
+     ],
+     "ok": "Der Reis hat das Wasser aufgesogen, der Brokkoli ist leuchtend grün.",
+     "par": "Während der Reis gart, das Fleisch zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Schweinefleisch ({Q pork}) anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Medaillons sind beidseitig gebräunt."
+    },
+    {
+     "t": "Pilze ({Q mushrooms}), Knoblauch und Ingwer ({Q ginger}) zugeben. {FRY 4}",
+     "fire": "high",
+     "ok": "Die Pilze sind gebräunt."
+    },
+    {
+     "t": "Sojasoße ({Q soy}), Honig ({Q honey}) und 1 EL Essig angießen und eine Prise Chiliflocken zugeben. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Soße ist zu einer glänzenden Glasur eingekocht."
+    },
+    {
+     "t": "Mit Reis und Brokkoli servieren und mit Sesam ({Q sesame}) bestreuen."
+    }
    ],
    "swap": "Schwein — Hähnchen. Brokkoli — Pak Choi."
   }
@@ -58,297 +184,975 @@
  "wb-bicol-express": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["garlic", "нарежь мелко"],
-    ["pork", "нарежь кубиками 2 см"],
-    ["chili", "нарежь кольцами; для мягкой остроты удали семена"],
-    ["greenbeans", "нарежь кусочками 3 см"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "pork",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "chili",
+     "нарежь кольцами; для мягкой остроты удали семена"
+    ],
+    [
+     "greenbeans",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}). {FRY 3}", "fire": "mid"},
-    {"t": "Добавь свинину ({Q pork}). {FRY 6}", "fire": "midhigh", "ok": "Мясо побелело и слегка подрумянилось."},
-    {"t": "Влей кокосовое молоко ({Q coconutmilk}) и рыбный соус ({Q fishsauce}), добавь чили ({Q chili}). {STEW 20}", "fire": "low", "sub": ["Без крышки, помешивай."], "ok": "Соус уварился и загустел, по краям выступило масло.", "why": "Бикол экспресс — острое филиппинское блюдо; кокос смягчает жгучесть."},
-    {"t": "Положи фасоль ({Q greenbeans}) и готовь ещё 5 минут.", "fire": "low"},
-    {"t": "Подавай с рисом ({Q rice}), сваренным заранее. {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь свинину."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) с чесноком. {FRY 3}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным."
+    },
+    {
+     "t": "Добавь свинину ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Мясо побелело и слегка зарумянилось."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}) и рыбный соус ({Q fishsauce}), добавь чили ({Q chili}) и томи без крышки, помешивая. {STEW 20}",
+     "fire": "low",
+     "ok": "Соус уварился и загустел, по краям выступило масло.",
+     "why": "Бикол экспресс — острое филиппинское блюдо, и кокосовое молоко смягчает жгучесть."
+    },
+    {
+     "t": "Добавь фасоль ({Q greenbeans}) и готовь ещё 5 мин.",
+     "fire": "low",
+     "ok": "Фасоль ярко-зелёная и ещё упругая."
+    },
+    {
+     "t": "Подавай с рисом."
+    }
    ],
-   "swap": "Для детей возьми сладкий перец вместо чили."
+   "swap": "Для детей возьми болгарский перец вместо чили."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["garlic", "chop finely"],
-    ["pork", "cut into 2 cm cubes"],
-    ["chili", "slice into rings; deseed for milder heat"],
-    ["greenbeans", "cut into 3 cm pieces"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "pork",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "chili",
+     "slice into rings; seed them for milder heat"
+    ],
+    [
+     "greenbeans",
+     "cut into 3 cm pieces"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}). {FRY 3}", "fire": "mid"},
-    {"t": "Add the pork ({Q pork}). {FRY 6}", "fire": "midhigh", "ok": "The meat is white and lightly browned."},
-    {"t": "Pour in the coconut milk ({Q coconutmilk}) and fish sauce ({Q fishsauce}) and add the chilli ({Q chili}). {STEW 20}", "fire": "low", "sub": ["Uncovered, stirring."], "ok": "The sauce has reduced and thickened, with oil showing at the edges.", "why": "Bicol express is a fiery Filipino dish; coconut softens the heat."},
-    {"t": "Add the beans ({Q greenbeans}) and cook 5 minutes more.", "fire": "low"},
-    {"t": "Serve with rice ({Q rice}) cooked meanwhile. {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the pork."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) and garlic. {FRY 3}",
+     "fire": "mid",
+     "ok": "The onion is translucent."
+    },
+    {
+     "t": "Add the pork ({Q pork}). {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The pork has turned white and lightly browned."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}) and fish sauce ({Q fishsauce}), add the chili ({Q chili}) and simmer uncovered, stirring. {STEW 20}",
+     "fire": "low",
+     "ok": "The sauce has reduced and thickened and oil shows at the edges.",
+     "why": "Bicol express is a fiery Filipino dish; the coconut milk tempers the heat."
+    },
+    {
+     "t": "Add the green beans ({Q greenbeans}) and cook 5 min more.",
+     "fire": "low",
+     "ok": "The beans are bright green and still crisp-tender."
+    },
+    {
+     "t": "Serve with the rice."
+    }
    ],
-   "swap": "For kids use sweet pepper instead of chilli."
+   "swap": "For kids, use bell pepper instead of chili."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["garlic", "fein hacken"],
-    ["pork", "in 2 cm große Würfel schneiden"],
-    ["chili", "in Ringe schneiden; für mildere Schärfe entkernen"],
-    ["greenbeans", "in 3 cm lange Stücke schneiden"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "pork",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "chili",
+     "in Ringe schneiden; für mildere Schärfe entkernen"
+    ],
+    [
+     "greenbeans",
+     "in 3 cm lange Stücke schneiden"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) braten. {FRY 3}", "fire": "mid"},
-    {"t": "Schwein ({Q pork}) dazugeben. {FRY 6}", "fire": "midhigh", "ok": "Das Fleisch ist weiß und leicht gebräunt."},
-    {"t": "Kokosmilch ({Q coconutmilk}) und Fischsoße ({Q fishsauce}) angießen, Chili ({Q chili}) dazugeben. {STEW 20}", "fire": "low", "sub": ["Ohne Deckel, umrühren."], "ok": "Die Soße ist eingekocht und dick, am Rand tritt Öl aus.", "why": "Bicol Express ist ein scharfes philippinisches Gericht; Kokos mildert die Schärfe."},
-    {"t": "Bohnen ({Q greenbeans}) dazugeben und weitere 5 Minuten garen.", "fire": "low"},
-    {"t": "Mit inzwischen gekochtem Reis ({Q rice}) servieren. {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, das Fleisch zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Knoblauch andünsten. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig."
+    },
+    {
+     "t": "Das Schweinefleisch ({Q pork}) zugeben. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist weiß und leicht gebräunt."
+    },
+    {
+     "t": "Kokosmilch ({Q coconutmilk}) und Fischsoße ({Q fishsauce}) angießen, Chili ({Q chili}) zugeben und ohne Deckel unter Rühren köcheln lassen. {STEW 20}",
+     "fire": "low",
+     "ok": "Die Soße ist eingekocht und dick, am Rand tritt Öl aus.",
+     "why": "Bicol Express ist ein scharfes philippinisches Gericht, die Kokosmilch mildert die Schärfe."
+    },
+    {
+     "t": "Die Bohnen ({Q greenbeans}) zugeben und weitere 5 Min. garen.",
+     "fire": "low",
+     "ok": "Die Bohnen sind leuchtend grün und noch bissfest."
+    },
+    {
+     "t": "Mit Reis servieren."
+    }
    ],
-   "swap": "Für Kinder Paprika statt Chili."
+   "swap": "Für Kinder Paprika statt Chili nehmen."
   }
  },
  "wb-pinakbet": {
   "ru": {
    "prep": [
-    ["pork", "нарежь мелкими кусочками"],
-    ["onion", "нарежь"],
-    ["garlic", "нарежь мелко"],
-    ["tomato", "нарежь"],
-    ["pumpkin", "очисти и нарежь кубиками 3 см"],
-    ["sweetpotato", "очисти и нарежь кубиками 3 см"],
-    ["eggplant", "нарежь кубиками"],
-    ["zucchini", "нарежь кубиками"],
-    ["greenbeans", "нарежь кусочками 4 см"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "pork",
+     "нарежь мелкими кусочками"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "pumpkin",
+     "очисти и нарежь кубиками 3 см"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 3 см"
+    ],
+    [
+     "eggplant",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "zucchini",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "greenbeans",
+     "нарежь кусками 4 см"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь свинину ({Q pork}) на масле ({Q oil}), затем добавь лук ({Q onion}) и чеснок. {FRY 6}", "fire": "midhigh", "ok": "Мясо подрумянилось."},
-    {"t": "Вмешай помидор ({Q tomato}) и рыбный соус ({Q fishsauce}). {FRY 2}", "fire": "mid"},
-    {"t": "Добавь тыкву ({Q pumpkin}) и батат ({Q sweetpotato}), влей воду ({ML 100}). {STEW 10}", "fire": "low", "sub": ["Под крышкой."], "why": "Твёрдые овощи кладём первыми, нежные — позже, чтобы всё было готово одновременно."},
-    {"t": "Положи баклажан ({Q eggplant}), кабачок ({Q zucchini}) и фасоль ({Q greenbeans}). {STEW 10}", "fire": "low", "sub": ["Не мешай — встряхивай кастрюлю."], "ok": "Все овощи мягкие, но держат форму."},
-    {"t": "Подавай с рисом ({Q rice}). {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Кастрюля с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь свинину ({Q pork}), затем добавь лук ({Q onion}) и чеснок. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Мясо зарумянилось."
+    },
+    {
+     "t": "Вмешай помидор ({Q tomato}) и рыбный соус ({Q fishsauce}). {FRY 2}",
+     "fire": "mid",
+     "ok": "Помидор размяк."
+    },
+    {
+     "t": "Добавь тыкву ({Q pumpkin}) и батат ({Q sweetpotato}), влей воду ({ML 100}) и накрой крышкой. {STEW 10}",
+     "fire": "low",
+     "why": "Твёрдые овощи кладут первыми, а нежные позже, чтобы всё приготовилось одновременно.",
+     "par": "Пока тушатся овощи, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Добавь в рагу баклажан ({Q eggplant}), кабачок ({Q zucchini}) и фасоль ({Q greenbeans}) и туши под крышкой. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Не мешай — встряхивай кастрюлю."
+     ],
+     "ok": "Все овощи мягкие, но держат форму."
+    },
+    {
+     "t": "Подавай рагу с рисом."
+    }
    ],
-   "swap": "Вегетарианский вариант — без свинины, с соевым соусом вместо рыбного."
+   "swap": "Для вегетарианской версии не клади свинину, а рыбный соус замени соевым."
   },
   "en": {
    "prep": [
-    ["pork", "cut into small pieces"],
-    ["onion", "chop"],
-    ["garlic", "chop finely"],
-    ["tomato", "chop"],
-    ["pumpkin", "peel and cut into 3 cm cubes"],
-    ["sweetpotato", "peel and cut into 3 cm cubes"],
-    ["eggplant", "cube"],
-    ["zucchini", "cube"],
-    ["greenbeans", "cut into 4 cm pieces"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "pork",
+     "cut into small pieces"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "pumpkin",
+     "peel and cut into 3 cm cubes"
+    ],
+    [
+     "sweetpotato",
+     "peel and cut into 3 cm cubes"
+    ],
+    [
+     "eggplant",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "zucchini",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "greenbeans",
+     "cut into 4 cm pieces"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Fry the pork ({Q pork}) in the oil ({Q oil}), then add the onion ({Q onion}) and garlic. {FRY 6}", "fire": "midhigh", "ok": "The meat is browned."},
-    {"t": "Stir in the tomato ({Q tomato}) and fish sauce ({Q fishsauce}). {FRY 2}", "fire": "mid"},
-    {"t": "Add the pumpkin ({Q pumpkin}) and sweet potato ({Q sweetpotato}) and pour in the water ({ML 100}). {STEW 10}", "fire": "low", "sub": ["Covered."], "why": "Firm vegetables go in first and tender ones later so all are done together."},
-    {"t": "Add the eggplant ({Q eggplant}), zucchini ({Q zucchini}) and beans ({Q greenbeans}). {STEW 10}", "fire": "low", "sub": ["Don’t stir — shake the pot."], "ok": "All the vegetables are soft but hold their shape."},
-    {"t": "Serve with rice ({Q rice}). {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Pot with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the pork ({Q pork}), then add the onion ({Q onion}) and garlic. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The pork is browned."
+    },
+    {
+     "t": "Stir in the tomato ({Q tomato}) and fish sauce ({Q fishsauce}). {FRY 2}",
+     "fire": "mid",
+     "ok": "The tomato has softened."
+    },
+    {
+     "t": "Add the pumpkin ({Q pumpkin}) and sweet potato ({Q sweetpotato}), pour in the water ({ML 100}) and cover. {STEW 10}",
+     "fire": "low",
+     "why": "The firm vegetables go in first and the tender ones later, so everything is done at the same time.",
+     "par": "While the vegetables cook, make the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Add the eggplant ({Q eggplant}), zucchini ({Q zucchini}) and green beans ({Q greenbeans}) to the stew and cook covered. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Don't stir — shake the pot instead."
+     ],
+     "ok": "All the vegetables are tender but hold their shape."
+    },
+    {
+     "t": "Serve the stew with the rice."
+    }
    ],
-   "swap": "Vegetarian — no pork and soy sauce instead of fish sauce."
+   "swap": "For a vegetarian version, skip the pork and use soy sauce instead of fish sauce."
   },
   "de": {
    "prep": [
-    ["pork", "in kleine Stücke schneiden"],
-    ["onion", "hacken"],
-    ["garlic", "fein hacken"],
-    ["tomato", "hacken"],
-    ["pumpkin", "schälen und in 3 cm große Würfel schneiden"],
-    ["sweetpotato", "schälen und in 3 cm große Würfel schneiden"],
-    ["eggplant", "würfeln"],
-    ["zucchini", "würfeln"],
-    ["greenbeans", "in 4 cm lange Stücke schneiden"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "pork",
+     "in kleine Stücke schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "pumpkin",
+     "schälen und in 3 cm große Würfel schneiden"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 3 cm große Würfel schneiden"
+    ],
+    [
+     "eggplant",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "zucchini",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "greenbeans",
+     "in 4 cm lange Stücke schneiden"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Schwein ({Q pork}) im Öl ({Q oil}) braten, dann Zwiebel ({Q onion}) und Knoblauch dazugeben. {FRY 6}", "fire": "midhigh", "ok": "Das Fleisch ist gebräunt."},
-    {"t": "Tomate ({Q tomato}) und Fischsoße ({Q fishsauce}) unterrühren. {FRY 2}", "fire": "mid"},
-    {"t": "Kürbis ({Q pumpkin}) und Süßkartoffel ({Q sweetpotato}) dazugeben, Wasser ({ML 100}) angießen. {STEW 10}", "fire": "low", "sub": ["Mit Deckel."], "why": "Festes Gemüse kommt zuerst, zartes später, damit alles gleichzeitig gar ist."},
-    {"t": "Aubergine ({Q eggplant}), Zucchini ({Q zucchini}) und Bohnen ({Q greenbeans}) dazugeben. {STEW 10}", "fire": "low", "sub": ["Nicht rühren — den Topf schütteln."], "ok": "Alles Gemüse ist weich, behält aber die Form."},
-    {"t": "Mit Reis ({Q rice}) servieren. {BOIL 15}", "fire": "min"}
+    {
+     "tool": "Topf mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Schweinefleisch ({Q pork}) anbraten, dann Zwiebel ({Q onion}) und Knoblauch zugeben. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist gebräunt."
+    },
+    {
+     "t": "Tomate ({Q tomato}) und Fischsoße ({Q fishsauce}) einrühren. {FRY 2}",
+     "fire": "mid",
+     "ok": "Die Tomate ist weich geworden."
+    },
+    {
+     "t": "Kürbis ({Q pumpkin}) und Süßkartoffel ({Q sweetpotato}) zugeben, das Wasser ({ML 100}) angießen und zudecken. {STEW 10}",
+     "fire": "low",
+     "why": "Festes Gemüse kommt zuerst, zartes später, damit alles gleichzeitig gar ist.",
+     "par": "Während das Gemüse gart, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Aubergine ({Q eggplant}), Zucchini ({Q zucchini}) und Bohnen ({Q greenbeans}) in den Eintopf geben und zugedeckt garen. {STEW 10}",
+     "fire": "low",
+     "sub": [
+      "Nicht rühren — den Topf schwenken."
+     ],
+     "ok": "Alles Gemüse ist weich, behält aber seine Form."
+    },
+    {
+     "t": "Den Eintopf mit Reis servieren."
+    }
    ],
-   "swap": "Vegetarisch — ohne Schwein und mit Sojasoße statt Fischsoße."
+   "swap": "Vegetarisch: ohne Schweinefleisch und mit Sojasoße statt Fischsoße."
   }
  },
  "wb-tonkatsu": {
   "ru": {
    "prep": [
-    ["pork", "отбей под плёнкой до толщины 1 см, надрежь края, посоли и поперчи"],
-    ["egg", "взбей в тарелке"],
-    ["cabbage", "нашинкуй очень тонко и положи в холодную воду"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "pork",
+     "отбей под плёнкой до толщины 1 см, надрежь края, посоли и поперчи"
+    ],
+    [
+     "egg",
+     "взбей в глубокой тарелке"
+    ],
+    [
+     "cabbage",
+     "нашинкуй очень тонко и залей холодной водой"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Обваляй свинину ({Q pork}) в муке ({Q flour}), затем в яйце ({Q egg}) и плотно в сухарях ({Q breadcrumbs}). Сбрызни маслом ({Q oil}) с обеих сторон.", "why": "Надрезы по краю не дают отбивной скручиваться."},
-    {"t": "{AIR 200 14}", "sub": ["Переверни на середине."], "ok": "Панировка золотисто-хрустящая, сок прозрачный."},
-    {"t": "Отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Для соуса смешай томатную пасту ({Q tomatopaste}), соевый соус ({Q soy}), мёд ({Q honey}) и ложку воды.", "why": "Простая замена японского соуса тонкацу."},
-    {"t": "Дай отбивной постоять 2 минуты, нарежь полосками.", "why": "Если резать сразу — пар размочит панировку снизу."},
-    {"t": "Слей капусту ({Q cabbage}) и подавай с тонкацу, рисом и соусом, посыпав кунжутом ({Q sesame})."}
+    {
+     "tool": "Три тарелки",
+     "t": "Обваляй свинину ({Q pork}) в муке ({Q flour}), затем в яйце ({Q egg}) и плотно в сухарях ({Q breadcrumbs}). Сбрызни маслом ({Q oil}) с обеих сторон.",
+     "why": "Надрезы по краю не дают отбивной скручиваться."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи отбивную в корзину. {AIR 200 14}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Панировка золотистая и хрустящая, сок прозрачный.",
+     "warn": "Нет аэрогриля — жарь на сковороде по 4 мин с каждой стороны.",
+     "par": "Пока готовится свинина, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "tool": "Пиала",
+     "t": "Для соуса смешай томатную пасту ({Q tomatopaste}), соевый соус ({Q soy}), мёд ({Q honey}) и 1 ст. л. воды.",
+     "why": "Это простая замена японского соуса тонкацу."
+    },
+    {
+     "tool": "Решётка",
+     "t": "Дай отбивной постоять на решётке 2 мин и нарежь полосками.",
+     "why": "Если резать сразу, пар размочит панировку снизу."
+    },
+    {
+     "t": "Слей воду с капусты ({Q cabbage}) и подавай с тонкацу, рисом и соусом, посыпав кунжутом ({Q sesame})."
+    }
    ],
-   "swap": "Свинина — курицей (чикен-кацу). Аэрогриль — сковорода, по 4 минуты с каждой стороны."
+   "swap": "Свинину — курицей, получится чикен-кацу."
   },
   "en": {
    "prep": [
-    ["pork", "pound under cling film to 1 cm, nick the edges, season"],
-    ["egg", "beat in a shallow dish"],
-    ["cabbage", "shred very finely and drop into cold water"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "pork",
+     "pound under plastic wrap to 1 cm thick, nick the edges and season with salt and pepper"
+    ],
+    [
+     "egg",
+     "beat in a shallow bowl"
+    ],
+    [
+     "cabbage",
+     "shred very thinly and soak in cold water"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Coat the pork ({Q pork}) in the flour ({Q flour}), then the egg ({Q egg}) and press firmly into the breadcrumbs ({Q breadcrumbs}). Spray both sides with the oil ({Q oil}).", "why": "Nicking the edges stops the cutlet curling."},
-    {"t": "{AIR 200 14}", "sub": ["Turn halfway."], "ok": "The crumb is golden and crisp and the juices clear."},
-    {"t": "Cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "For the sauce mix the tomato paste ({Q tomatopaste}), soy sauce ({Q soy}), honey ({Q honey}) and a spoon of water.", "why": "A simple stand-in for Japanese tonkatsu sauce."},
-    {"t": "Rest the cutlet 2 minutes and slice into strips.", "why": "Cut at once and steam softens the crumb underneath."},
-    {"t": "Drain the cabbage ({Q cabbage}) and serve with the tonkatsu, rice and sauce, sprinkled with sesame ({Q sesame})."}
+    {
+     "tool": "Three shallow plates",
+     "t": "Dredge the pork ({Q pork}) in the flour ({Q flour}), then the egg ({Q egg}), then press firmly into the breadcrumbs ({Q breadcrumbs}). Drizzle both sides with the oil ({Q oil}).",
+     "why": "Nicking the edges keeps the cutlet from curling."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Put the cutlet in the basket. {AIR 200 14}",
+     "sub": [
+      "Flip halfway through."
+     ],
+     "ok": "The coating is golden and crisp and the juices run clear.",
+     "warn": "No air fryer? Pan-fry 4 min per side.",
+     "par": "While the pork cooks, make the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "tool": "Small bowl",
+     "t": "For the sauce, mix the tomato paste ({Q tomatopaste}), soy sauce ({Q soy}), honey ({Q honey}) and 1 tbsp water.",
+     "why": "A simple stand-in for Japanese tonkatsu sauce."
+    },
+    {
+     "tool": "Wire rack",
+     "t": "Let the cutlet rest on a rack for 2 min, then slice into strips.",
+     "why": "Cut right away, the steam softens the coating underneath."
+    },
+    {
+     "t": "Drain the cabbage ({Q cabbage}) and serve with the tonkatsu, rice and sauce, sprinkled with sesame seeds ({Q sesame})."
+    }
    ],
-   "swap": "Pork — chicken (chicken katsu). No air fryer — a pan, 4 minutes each side."
+   "swap": "Pork — chicken for chicken katsu."
   },
   "de": {
    "prep": [
-    ["pork", "unter Folie auf 1 cm plattieren, Ränder einschneiden, würzen"],
-    ["egg", "in einem tiefen Teller verquirlen"],
-    ["cabbage", "sehr fein hobeln und in kaltes Wasser legen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "pork",
+     "unter Folie auf 1 cm plattieren, die Ränder einschneiden, salzen und pfeffern"
+    ],
+    [
+     "egg",
+     "in einem tiefen Teller verquirlen"
+    ],
+    [
+     "cabbage",
+     "sehr fein hobeln und in kaltes Wasser legen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Schwein ({Q pork}) in Mehl ({Q flour}), dann in Ei ({Q egg}) wenden und fest in die Semmelbrösel ({Q breadcrumbs}) drücken. Beide Seiten mit Öl ({Q oil}) besprühen.", "why": "Die eingeschnittenen Ränder verhindern, dass sich das Schnitzel wölbt."},
-    {"t": "{AIR 200 14}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Panade ist goldbraun und knusprig, der Saft klar."},
-    {"t": "Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Für die Soße Tomatenmark ({Q tomatopaste}), Sojasoße ({Q soy}), Honig ({Q honey}) und einen Löffel Wasser verrühren.", "why": "Ein einfacher Ersatz für japanische Tonkatsu-Soße."},
-    {"t": "Das Schnitzel 2 Minuten ruhen lassen und in Streifen schneiden.", "why": "Sofort geschnitten weicht der Dampf die Panade unten auf."},
-    {"t": "Kohl ({Q cabbage}) abtropfen lassen und mit Tonkatsu, Reis und Soße servieren, mit Sesam ({Q sesame}) bestreut."}
+    {
+     "tool": "Drei Teller",
+     "t": "Das Schweinefleisch ({Q pork}) in Mehl ({Q flour}), dann in Ei ({Q egg}) wenden und fest in die Semmelbrösel ({Q breadcrumbs}) drücken. Beide Seiten mit dem Öl ({Q oil}) beträufeln.",
+     "why": "Die Einschnitte am Rand verhindern, dass sich das Schnitzel wölbt."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Das Schnitzel in den Korb legen. {AIR 200 14}",
+     "sub": [
+      "Nach der Hälfte der Zeit wenden."
+     ],
+     "ok": "Die Panade ist goldbraun und knusprig, der Saft klar.",
+     "warn": "Ohne Heißluftfritteuse in der Pfanne pro Seite 4 Min. braten.",
+     "par": "Während das Fleisch gart, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "tool": "Schälchen",
+     "t": "Für die Soße Tomatenmark ({Q tomatopaste}), Sojasoße ({Q soy}), Honig ({Q honey}) und 1 EL Wasser verrühren.",
+     "why": "Ein einfacher Ersatz für japanische Tonkatsu-Soße."
+    },
+    {
+     "tool": "Gitter",
+     "t": "Das Schnitzel 2 Min. auf einem Gitter ruhen lassen und in Streifen schneiden.",
+     "why": "Sofort geschnitten weicht der Dampf die Panade von unten auf."
+    },
+    {
+     "t": "Den Kohl ({Q cabbage}) abtropfen lassen und mit Tonkatsu, Reis und Soße servieren, mit Sesam ({Q sesame}) bestreut."
+    }
    ],
-   "swap": "Schwein — Hähnchen (Chicken Katsu). Ohne Heißluftfritteuse — Pfanne, je Seite 4 Minuten."
+   "swap": "Schwein — Hähnchen, dann heißt es Chicken Katsu."
   }
  },
  "wb-gyuvetch": {
   "ru": {
    "prep": [
-    ["beef", "нарежь кубиками 3 см"],
-    ["potato", "нарежь крупными кубиками"],
-    ["eggplant", "нарежь крупными кубиками"],
-    ["tomato", "нарежь крупно"],
-    ["bellpepper", "нарежь крупно"],
-    ["onion", "нарежь крупно"],
-    ["carrot", "нарежь толстыми кружками"],
-    ["parsley", "порежь"],
-    ["", "Разогрей духовку."]
+    [
+     "beef",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "potato",
+     "нарежь крупными кубиками"
+    ],
+    [
+     "eggplant",
+     "нарежь крупными кубиками"
+    ],
+    [
+     "tomato",
+     "крупно нарежь"
+    ],
+    [
+     "bellpepper",
+     "крупно нарежь"
+    ],
+    [
+     "onion",
+     "крупно нарежь"
+    ],
+    [
+     "carrot",
+     "нарежь толстыми кружками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Смешай говядину ({Q beef}) с соевым соусом ({Q soy}) и паприкой.", "why": "Соевый соус работает как соль и даёт мясу глубину вкуса."},
-    {"t": "Сложи мясо и овощи слоями в форму или горшочки: внизу картофель ({Q potato}) и морковь ({Q carrot}), затем мясо, сверху баклажан ({Q eggplant}), перец ({Q bellpepper}), лук ({Q onion}) и помидоры ({Q tomato})."},
-    {"t": "Сбрызни маслом ({Q oil}), посоли, поперчи, добавь травы и влей воду ({ML 100})."},
-    {"t": "Плотно накрой крышкой или фольгой. {BAKE 190 60}", "sub": ["Последние 10 минут — без крышки, чтобы верх подрумянился."], "ok": "Мясо мягкое, картофель разламывается, овощи томлёные.", "why": "Под крышкой всё тушится в собственном соку — так готовят гювеч на Балканах."},
-    {"t": "Посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Миска",
+     "t": "Смешай говядину ({Q beef}) с соевым соусом ({Q soy}) и паприкой.",
+     "why": "Соевый соус работает как соль и даёт мясу глубину вкуса."
+    },
+    {
+     "tool": "Форма или горшочки",
+     "t": "Сложи слоями: внизу картофель ({Q potato}) и морковь ({Q carrot}), затем мясо, сверху баклажан ({Q eggplant}), перец ({Q bellpepper}), лук ({Q onion}) и помидоры ({Q tomato})."
+    },
+    {
+     "t": "Сбрызни маслом ({Q oil}), посоли, поперчи, добавь травы и влей воду ({ML 100})."
+    },
+    {
+     "tool": "Крышка или фольга",
+     "t": "Плотно накрой крышкой или фольгой и запекай. {BAKE 190 60}",
+     "sub": [
+      "Последние 10 мин запекай без крышки, чтобы верх зарумянился."
+     ],
+     "ok": "Мясо мягкое, нож входит в картофель легко, овощи томлёные.",
+     "why": "Под крышкой всё тушится в собственном соку — так готовят гювеч на Балканах."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Говядина — свининой или курицей (тогда 40 минут)."
+   "swap": "Говядину — свининой или курицей: курицу запекай 40 мин."
   },
   "en": {
    "prep": [
-    ["beef", "cut into 3 cm cubes"],
-    ["potato", "cut into large cubes"],
-    ["eggplant", "cut into large cubes"],
-    ["tomato", "chop roughly"],
-    ["bellpepper", "chop roughly"],
-    ["onion", "chop roughly"],
-    ["carrot", "cut into thick rounds"],
-    ["parsley", "chop"],
-    ["", "Preheat the oven."]
+    [
+     "beef",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "potato",
+     "cut into large cubes"
+    ],
+    [
+     "eggplant",
+     "cut into large cubes"
+    ],
+    [
+     "tomato",
+     "chop roughly"
+    ],
+    [
+     "bellpepper",
+     "chop roughly"
+    ],
+    [
+     "onion",
+     "chop roughly"
+    ],
+    [
+     "carrot",
+     "cut into thick rounds"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Mix the beef ({Q beef}) with the soy sauce ({Q soy}) and paprika.", "why": "Soy sauce acts as salt and adds depth to the meat."},
-    {"t": "Layer the meat and vegetables in a dish or pots: potatoes ({Q potato}) and carrot ({Q carrot}) at the bottom, then the meat, then eggplant ({Q eggplant}), pepper ({Q bellpepper}), onion ({Q onion}) and tomatoes ({Q tomato})."},
-    {"t": "Drizzle with the oil ({Q oil}), season, add herbs and pour in the water ({ML 100})."},
-    {"t": "Cover tightly with a lid or foil. {BAKE 190 60}", "sub": ["Uncover for the last 10 minutes so the top browns."], "ok": "The meat is tender, the potatoes break apart and the vegetables are melting.", "why": "Covered, everything braises in its own juices — the Balkan way with gyuvech."},
-    {"t": "Sprinkle with the parsley ({Q parsley})."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the beef ({Q beef}) with the soy sauce ({Q soy}) and paprika.",
+     "why": "Soy sauce works as salt and adds depth to the meat."
+    },
+    {
+     "tool": "Baking dish or clay pots",
+     "t": "Layer: potatoes ({Q potato}) and carrot ({Q carrot}) on the bottom, then the beef, then the eggplant ({Q eggplant}), bell pepper ({Q bellpepper}), onion ({Q onion}) and tomatoes ({Q tomato}) on top."
+    },
+    {
+     "t": "Drizzle with the oil ({Q oil}), season with salt and pepper, add the herbs and pour in the water ({ML 100})."
+    },
+    {
+     "tool": "Lid or foil",
+     "t": "Cover tightly with a lid or foil and bake. {BAKE 190 60}",
+     "sub": [
+      "Uncover for the last 10 min to brown the top."
+     ],
+     "ok": "The beef is tender, the potatoes yield easily to a knife and the vegetables are meltingly soft.",
+     "why": "Covered, everything braises in its own juices — that's how gyuvech is made in the Balkans."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Beef — pork or chicken (then 40 minutes)."
+   "swap": "Beef — pork or chicken; bake chicken for 40 min."
   },
   "de": {
    "prep": [
-    ["beef", "in 3 cm große Würfel schneiden"],
-    ["potato", "in große Würfel schneiden"],
-    ["eggplant", "in große Würfel schneiden"],
-    ["tomato", "grob schneiden"],
-    ["bellpepper", "grob schneiden"],
-    ["onion", "grob schneiden"],
-    ["carrot", "in dicke Scheiben schneiden"],
-    ["parsley", "hacken"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "beef",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "potato",
+     "in große Würfel schneiden"
+    ],
+    [
+     "eggplant",
+     "in große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "grob schneiden"
+    ],
+    [
+     "bellpepper",
+     "grob schneiden"
+    ],
+    [
+     "onion",
+     "grob schneiden"
+    ],
+    [
+     "carrot",
+     "in dicke Scheiben schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Rindfleisch ({Q beef}) mit Sojasoße ({Q soy}) und Paprikapulver mischen.", "why": "Sojasoße wirkt wie Salz und gibt dem Fleisch Tiefe."},
-    {"t": "Fleisch und Gemüse in eine Form oder Töpfchen schichten: unten Kartoffeln ({Q potato}) und Karotte ({Q carrot}), dann das Fleisch, oben Aubergine ({Q eggplant}), Paprika ({Q bellpepper}), Zwiebel ({Q onion}) und Tomaten ({Q tomato})."},
-    {"t": "Mit Öl ({Q oil}) beträufeln, salzen, pfeffern, Kräuter dazugeben und Wasser ({ML 100}) angießen."},
-    {"t": "Fest mit Deckel oder Alufolie abdecken. {BAKE 190 60}", "sub": ["Die letzten 10 Minuten ohne Deckel, damit die Oberfläche bräunt."], "ok": "Das Fleisch ist zart, die Kartoffeln zerfallen, das Gemüse ist geschmort.", "why": "Zugedeckt schmort alles im eigenen Saft — so macht man Djuvec auf dem Balkan."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Schüssel",
+     "t": "Das Rindfleisch ({Q beef}) mit Sojasoße ({Q soy}) und Paprika mischen.",
+     "why": "Sojasoße wirkt wie Salz und gibt dem Fleisch Tiefe."
+    },
+    {
+     "tool": "Auflaufform oder Tontöpfe",
+     "t": "Schichten: unten Kartoffeln ({Q potato}) und Karotte ({Q carrot}), dann das Fleisch, oben Aubergine ({Q eggplant}), Paprika ({Q bellpepper}), Zwiebel ({Q onion}) und Tomaten ({Q tomato})."
+    },
+    {
+     "t": "Mit Öl ({Q oil}) beträufeln, salzen, pfeffern, Kräuter zugeben und das Wasser ({ML 100}) angießen."
+    },
+    {
+     "tool": "Deckel oder Alufolie",
+     "t": "Dicht mit Deckel oder Folie verschließen und garen. {BAKE 190 60}",
+     "sub": [
+      "Die letzten 10 Min. ohne Deckel, damit die Oberfläche bräunt."
+     ],
+     "ok": "Das Fleisch ist zart, die Kartoffeln lassen sich leicht einstechen, das Gemüse ist weich geschmort.",
+     "why": "Zugedeckt schmort alles im eigenen Saft — so macht man Djuvec auf dem Balkan."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
-   "swap": "Rind — Schwein oder Hähnchen (dann 40 Minuten)."
+   "swap": "Rind — Schwein oder Hähnchen; Hähnchen 40 Min. garen."
   }
  },
  "wb-lemon-thyme-fish": {
   "ru": {
    "prep": [
-    ["potato", "очисти; крупные разрежь пополам"],
-    ["lemon", "нарежь тонкими кружками"],
-    ["whitefish", "обсуши бумажным полотенцем"],
-    ["cucumber", "нарежь"],
-    ["dill", "порежь"],
-    ["", "Разогрей духовку."]
+    [
+     "potato",
+     "очисти; крупные клубни разрежь пополам"
+    ],
+    [
+     "lemon",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "whitefish",
+     "обсуши бумажным полотенцем"
+    ],
+    [
+     "cucumber",
+     "нарежь кружками"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться картофель ({Q potato}) в подсоленной воде. {BOIL 20}", "fire": "mid"},
-    {"t": "Выложи в форму кружки лимона ({Q lemon}), на них рыбу ({Q whitefish}), посоли, поперчи, добавь тимьян.", "why": "Лимонная подушка не даёт рыбе прилипнуть и ароматизирует снизу."},
-    {"t": "Полей маслом ({Q oil}) и 2 ложками воды. {BAKE 200 15}", "ok": "Рыба белая и легко расслаивается вилкой.", "why": "Белая рыба быстро пересыхает — проверяй с 12-й минуты."},
-    {"t": "Слей картофель и посыпь укропом ({Q dill})."},
-    {"t": "Подавай рыбу с картофелем и огурцом ({Q cucumber}), полив соком из формы."}
+    {
+     "tool": "Кастрюля",
+     "t": "Отвари картофель ({Q potato}) в подсоленной воде. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож входит в картофель легко.",
+     "par": "Пока варится картофель, запеки рыбу."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи в форму кружки лимона ({Q lemon}), на них — рыбу ({Q whitefish}). Посоли, поперчи и добавь тимьян.",
+     "why": "Лимонная подушка не даёт рыбе прилипнуть и ароматизирует её снизу."
+    },
+    {
+     "t": "Полей маслом ({Q oil}) и 2 ст. л. воды и запекай. {BAKE 200 15}",
+     "ok": "Рыба белая и легко расслаивается вилкой.",
+     "warn": "Белая рыба быстро пересыхает — проверяй её с 12-й минуты."
+    },
+    {
+     "t": "Слей воду с картофеля и посыпь его укропом ({Q dill})."
+    },
+    {
+     "t": "Подавай рыбу с картофелем и огурцом ({Q cucumber}), полив соком из формы."
+    }
    ],
    "swap": "Тимьян — розмарином или укропом. Картофель — рисом."
   },
   "en": {
    "prep": [
-    ["potato", "peel; halve large ones"],
-    ["lemon", "slice thinly"],
-    ["whitefish", "pat dry with paper towel"],
-    ["cucumber", "slice"],
-    ["dill", "chop"],
-    ["", "Preheat the oven."]
+    [
+     "potato",
+     "peel; halve large ones"
+    ],
+    [
+     "lemon",
+     "slice into thin rounds"
+    ],
+    [
+     "whitefish",
+     "pat dry with paper towels"
+    ],
+    [
+     "cucumber",
+     "slice into rounds"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Put the potatoes ({Q potato}) on to boil in salted water. {BOIL 20}", "fire": "mid"},
-    {"t": "Lay the lemon slices ({Q lemon}) in a dish with the fish ({Q whitefish}) on top; season and add thyme.", "why": "The lemon bed stops the fish sticking and flavours it from below."},
-    {"t": "Drizzle with the oil ({Q oil}) and 2 spoons of water. {BAKE 200 15}", "ok": "The fish is white and flakes easily with a fork.", "why": "White fish dries out fast — check from 12 minutes."},
-    {"t": "Drain the potatoes and sprinkle with the dill ({Q dill})."},
-    {"t": "Serve the fish with the potatoes and cucumber ({Q cucumber}), spooning over the juices."}
+    {
+     "tool": "Saucepan",
+     "t": "Cook the potatoes ({Q potato}) in salted water. {BOIL 20}",
+     "fire": "mid",
+     "ok": "The potatoes are tender when pierced with a knife.",
+     "par": "While the potatoes cook, bake the fish."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Lay the lemon slices ({Q lemon}) in the dish and the fish ({Q whitefish}) on top. Season with salt and pepper and add the thyme.",
+     "why": "The bed of lemon keeps the fish from sticking and perfumes it from below."
+    },
+    {
+     "t": "Drizzle with the oil ({Q oil}) and 2 tbsp water and bake. {BAKE 200 15}",
+     "ok": "The fish is white and flakes easily with a fork.",
+     "warn": "White fish dries out fast — start checking at 12 min."
+    },
+    {
+     "t": "Drain the potatoes and sprinkle with dill ({Q dill})."
+    },
+    {
+     "t": "Serve the fish with the potatoes and cucumber ({Q cucumber}), spooning over the juices from the dish."
+    }
    ],
    "swap": "Thyme — rosemary or dill. Potatoes — rice."
   },
   "de": {
    "prep": [
-    ["potato", "schälen; große halbieren"],
-    ["lemon", "in dünne Scheiben schneiden"],
-    ["whitefish", "mit Küchenpapier trocken tupfen"],
-    ["cucumber", "in Scheiben schneiden"],
-    ["dill", "hacken"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "potato",
+     "schälen; große halbieren"
+    ],
+    [
+     "lemon",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "whitefish",
+     "mit Küchenpapier trocken tupfen"
+    ],
+    [
+     "cucumber",
+     "in Scheiben schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) in Salzwasser aufsetzen. {BOIL 20}", "fire": "mid"},
-    {"t": "Zitronenscheiben ({Q lemon}) in eine Form legen, den Fisch ({Q whitefish}) darauf, salzen, pfeffern und Thymian dazugeben.", "why": "Das Zitronenbett verhindert Ankleben und aromatisiert von unten."},
-    {"t": "Mit Öl ({Q oil}) und 2 Löffeln Wasser beträufeln. {BAKE 200 15}", "ok": "Der Fisch ist weiß und zerfällt leicht mit der Gabel.", "why": "Weißer Fisch trocknet schnell aus — ab Minute 12 prüfen."},
-    {"t": "Kartoffeln abgießen und mit Dill ({Q dill}) bestreuen."},
-    {"t": "Fisch mit Kartoffeln und Gurke ({Q cucumber}) servieren, mit dem Saft aus der Form beträufeln."}
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) in Salzwasser garen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen.",
+     "par": "Während die Kartoffeln garen, den Fisch backen."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Zitronenscheiben ({Q lemon}) in die Form legen und den Fisch ({Q whitefish}) daraufsetzen. Salzen, pfeffern und Thymian dazugeben.",
+     "why": "Das Zitronenbett verhindert, dass der Fisch ansetzt, und aromatisiert ihn von unten."
+    },
+    {
+     "t": "Mit Öl ({Q oil}) und 2 EL Wasser beträufeln und backen. {BAKE 200 15}",
+     "ok": "Der Fisch ist weiß und lässt sich leicht mit der Gabel zerteilen.",
+     "warn": "Weißer Fisch trocknet schnell aus — ab Minute 12 prüfen."
+    },
+    {
+     "t": "Die Kartoffeln abgießen und mit Dill ({Q dill}) bestreuen."
+    },
+    {
+     "t": "Den Fisch mit Kartoffeln und Gurke ({Q cucumber}) servieren und mit dem Saft aus der Form beträufeln."
+    }
    ],
    "swap": "Thymian — Rosmarin oder Dill. Kartoffeln — Reis."
   }
