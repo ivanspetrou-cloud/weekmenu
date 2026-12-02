@@ -2,52 +2,157 @@
  "wb-bulgogi": {
   "ru": {
    "prep": [
-    ["beef", "подморозь 20 минут и нарежь как можно тоньше поперёк волокон"],
-    ["garlic", "натри"],
-    ["onion", "нарежь тонкими полукольцами"],
-    ["mushrooms", "нарежь тонко"],
-    ["greenonion", "нарежь кусочками 3 см, немного — мелко для подачи"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "beef",
+     "подморозь 20 мин и нарежь как можно тоньше поперёк волокон"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "greenonion",
+     "нарежь кусками 3 см; немного мелко наруби для подачи"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Смешай соевый соус ({Q soy}), сахар ({Q sugar}), масло ({Q oil}), чеснок ({Q garlic}) и перец. Замаринуй говядину ({Q beef}) с луком ({Q onion}) и грибами ({Q mushrooms}) на 20 минут.", "why": "В Корее в маринад кладут тёртую грушу; сахар даёт ту же карамельную корочку."},
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Сильно разогрей сковороду и обжарь мясо с овощами и зелёным луком ({Q greenonion}) в один слой. {FRY 5}", "fire": "high", "sub": ["Если всё не помещается — жарь в 2 захода."], "ok": "Мясо с карамельными краями, маринад уварился до глазури.", "why": "Переполненная сковорода остывает, и мясо тушится вместо обжаривания."},
-    {"t": "Подавай на рисе, посыпь зелёным луком и кунжутом ({Q sesame})."}
+    {
+     "tool": "Миска",
+     "t": "Смешай соевый соус ({Q soy}), сахар ({Q sugar}), масло ({Q oil}), чеснок ({Q garlic}) и перец. Замаринуй говядину ({Q beef}) с луком ({Q onion}) и грибами ({Q mushrooms}) на 20 мин.",
+     "why": "В Корее в маринад кладут тёртую грушу, а сахар даёт ту же карамельную корочку."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "tool": "Большая сковорода, щипцы",
+     "t": "Сильно разогрей сковороду и обжарь мясо с овощами и зелёным луком ({Q greenonion}) в один слой. {FRY 5}",
+     "fire": "high",
+     "ok": "Края мяса карамелизовались, маринад уварился до глазури.",
+     "warn": "Если всё не помещается в один слой — жарь в 2 захода: в переполненной сковороде мясо тушится, а не жарится."
+    },
+    {
+     "t": "Подавай на рисе и посыпь зелёным луком и кунжутом ({Q sesame})."
+    }
    ],
-   "swap": "Говядина — свининой. Подавай в листьях салата."
+   "swap": "Говядину — свининой. Можно подавать в листьях салата."
   },
   "en": {
    "prep": [
-    ["beef", "freeze for 20 minutes and slice as thinly as possible across the grain"],
-    ["garlic", "grate"],
-    ["onion", "slice thinly"],
-    ["mushrooms", "slice thinly"],
-    ["greenonion", "cut into 3 cm pieces, a little finely chopped for serving"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "beef",
+     "freeze for 20 min, then slice as thinly as possible across the grain"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "cut into 3 cm lengths; chop a little finely for serving"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Mix the soy sauce ({Q soy}), sugar ({Q sugar}), oil ({Q oil}), garlic ({Q garlic}) and pepper. Marinate the beef ({Q beef}) with the onion ({Q onion}) and mushrooms ({Q mushrooms}) for 20 minutes.", "why": "In Korea grated pear goes in the marinade; sugar gives the same caramel crust."},
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Heat a pan until very hot and fry the meat with the vegetables and green onion ({Q greenonion}) in a single layer. {FRY 5}", "fire": "high", "sub": ["If it doesn’t fit, cook in 2 batches."], "ok": "The meat has caramelised edges and the marinade has reduced to a glaze.", "why": "A crowded pan cools down and the meat stews instead of searing."},
-    {"t": "Serve on the rice, sprinkled with green onion and sesame ({Q sesame})."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the soy sauce ({Q soy}), sugar ({Q sugar}), oil ({Q oil}), garlic ({Q garlic}) and pepper. Marinate the beef ({Q beef}) with the onion ({Q onion}) and mushrooms ({Q mushrooms}) for 20 min.",
+     "why": "In Korea grated Asian pear goes into the marinade; sugar gives the same caramelized edges."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "tool": "Large skillet, tongs",
+     "t": "Get the skillet very hot and sear the meat, vegetables and green onion ({Q greenonion}) in a single layer. {FRY 5}",
+     "fire": "high",
+     "ok": "The meat has caramelized edges and the marinade has reduced to a glaze.",
+     "warn": "If it doesn't fit in one layer, cook in 2 batches: in a crowded pan the meat steams instead of searing."
+    },
+    {
+     "t": "Serve over the rice, sprinkled with green onion and sesame seeds ({Q sesame})."
+    }
    ],
    "swap": "Beef — pork. Serve in lettuce leaves."
   },
   "de": {
    "prep": [
-    ["beef", "20 Minuten anfrieren und so dünn wie möglich quer zur Faser schneiden"],
-    ["garlic", "reiben"],
-    ["onion", "in dünne Halbringe schneiden"],
-    ["mushrooms", "dünn schneiden"],
-    ["greenonion", "in 3 cm lange Stücke schneiden, etwas fein für zum Servieren"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "beef",
+     "20 Min. anfrieren und quer zur Faser so dünn wie möglich schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in 3 cm lange Stücke schneiden; etwas fein hacken zum Servieren"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Sojasoße ({Q soy}), Zucker ({Q sugar}), Öl ({Q oil}), Knoblauch ({Q garlic}) und Pfeffer mischen. Rindfleisch ({Q beef}) mit Zwiebel ({Q onion}) und Pilzen ({Q mushrooms}) 20 Minuten marinieren.", "why": "In Korea kommt geriebene Birne in die Marinade; Zucker gibt dieselbe Karamellkruste."},
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Eine Pfanne stark erhitzen und Fleisch mit Gemüse und Frühlingszwiebel ({Q greenonion}) in einer Lage braten. {FRY 5}", "fire": "high", "sub": ["Wenn nicht alles passt, in 2 Runden braten."], "ok": "Das Fleisch hat karamellisierte Ränder, die Marinade ist zu einer Glasur eingekocht.", "why": "Eine überfüllte Pfanne kühlt ab, und das Fleisch schmort statt zu braten."},
-    {"t": "Auf dem Reis servieren und mit Frühlingszwiebel und Sesam ({Q sesame}) bestreuen."}
+    {
+     "tool": "Schüssel",
+     "t": "Sojasoße ({Q soy}), Zucker ({Q sugar}), Öl ({Q oil}), Knoblauch ({Q garlic}) und Pfeffer verrühren. Das Rindfleisch ({Q beef}) mit Zwiebel ({Q onion}) und Pilzen ({Q mushrooms}) darin 20 Min. marinieren.",
+     "why": "In Korea kommt geriebene Nashi-Birne in die Marinade, Zucker sorgt für die gleiche karamellisierte Kruste."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "tool": "Große Pfanne, Zange",
+     "t": "Die Pfanne stark erhitzen und Fleisch, Gemüse und Frühlingszwiebel ({Q greenonion}) in einer Schicht anbraten. {FRY 5}",
+     "fire": "high",
+     "ok": "Die Fleischränder sind karamellisiert, die Marinade ist zu einer Glasur eingekocht.",
+     "warn": "Passt nicht alles in eine Schicht, in 2 Portionen braten: In einer vollen Pfanne dünstet das Fleisch, statt zu braten."
+    },
+    {
+     "t": "Auf dem Reis anrichten und mit Frühlingszwiebel und Sesam ({Q sesame}) bestreuen."
+    }
    ],
    "swap": "Rind — Schwein. In Salatblättern servieren."
   }
@@ -55,164 +160,530 @@
  "wb-gyudon": {
   "ru": {
    "prep": [
-    ["beef", "нарежь очень тонкими ломтиками поперёк волокон"],
-    ["onion", "нарежь дольками 1 см"],
-    ["ginger", "натри"],
-    ["greenonion", "мелко порежь"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "beef",
+     "нарежь очень тонкими ломтиками поперёк волокон"
+    ],
+    [
+     "onion",
+     "нарежь перьями толщиной 1 см"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Доведи до кипения воду ({ML 100}) с соевым соусом ({Q soy}), сахаром ({Q sugar}) и имбирём ({Q ginger}), положи лук ({Q onion}). {BOIL 3}", "fire": "mid", "ok": "Лук начал становиться прозрачным."},
-    {"t": "Добавь мясо ({Q beef}), разделяя ломтики. {STEW 5}", "fire": "low", "sub": ["Снимай пену."], "ok": "Мясо потеряло розовый цвет и пропиталось бульоном.", "why": "Тонкое мясо готовится за минуты — если передержать, станет жёстким."},
-    {"t": "Тем временем приготовь яйцо ({Q egg}) пашот или всмятку."},
-    {"t": "Выложи мясо с луком и немного бульона на рис, сверху яйцо и зелёный лук ({Q greenonion})."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь мясо."
+    },
+    {
+     "tool": "Сотейник, шумовка",
+     "t": "Доведи до кипения воду ({ML 100}) с соевым соусом ({Q soy}), сахаром ({Q sugar}) и имбирём ({Q ginger}) и положи лук ({Q onion}). {BOIL 3}",
+     "fire": "mid",
+     "ok": "Лук начал становиться полупрозрачным."
+    },
+    {
+     "t": "Добавь мясо ({Q beef}), разделяя ломтики, и томи. {STEW 5}",
+     "fire": "low",
+     "sub": [
+      "Снимай пену."
+     ],
+     "ok": "Мясо потеряло розовый цвет и пропиталось бульоном.",
+     "warn": "Тонкое мясо готовится за минуты — если передержать, оно станет жёстким."
+    },
+    {
+     "tool": "Ковшик",
+     "t": "Свари яйцо ({Q egg}) всмятку или пашот."
+    },
+    {
+     "tool": "Глубокие миски",
+     "t": "Выложи на рис мясо с луком и немного бульона, сверху — яйцо и зелёный лук ({Q greenonion})."
+    }
    ],
-   "swap": "Говядина — свининой (бутадон). Добавь маринованный имбирь."
+   "swap": "Говядину — свининой, получится бутадон. Можно добавить маринованный имбирь."
   },
   "en": {
    "prep": [
-    ["beef", "slice very thinly across the grain"],
-    ["onion", "cut into 1 cm wedges"],
-    ["ginger", "grate"],
-    ["greenonion", "chop finely"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "beef",
+     "slice very thinly across the grain"
+    ],
+    [
+     "onion",
+     "slice into 1 cm wedges"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Bring the water ({ML 100}) to the boil with the soy sauce ({Q soy}), sugar ({Q sugar}) and ginger ({Q ginger}) and add the onion ({Q onion}). {BOIL 3}", "fire": "mid", "ok": "The onion is starting to turn translucent."},
-    {"t": "Add the beef ({Q beef}), separating the slices. {STEW 5}", "fire": "low", "sub": ["Skim off any foam."], "ok": "The meat has lost its pink and soaked up the broth.", "why": "Thin beef cooks in minutes — overdo it and it toughens."},
-    {"t": "Meanwhile poach or soft-boil the egg ({Q egg})."},
-    {"t": "Spoon the beef, onion and a little broth over the rice and top with the egg and green onion ({Q greenonion})."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the beef."
+    },
+    {
+     "tool": "Sauté pan, skimmer",
+     "t": "Bring the water ({ML 100}), soy sauce ({Q soy}), sugar ({Q sugar}) and ginger ({Q ginger}) to a boil and add the onion ({Q onion}). {BOIL 3}",
+     "fire": "mid",
+     "ok": "The onion is starting to turn translucent."
+    },
+    {
+     "t": "Add the beef ({Q beef}), separating the slices, and simmer. {STEW 5}",
+     "fire": "low",
+     "sub": [
+      "Skim off any foam."
+     ],
+     "ok": "The meat has lost its pink color and soaked up the broth.",
+     "warn": "Thin beef cooks in minutes — overcook it and it turns tough."
+    },
+    {
+     "tool": "Small pot",
+     "t": "Cook the egg ({Q egg}) soft-boiled or poached."
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Spoon the beef, onion and a little broth over the rice and top with the egg and green onion ({Q greenonion})."
+    }
    ],
-   "swap": "Beef — pork (butadon). Add pickled ginger."
+   "swap": "Beef — pork for butadon. Add pickled ginger."
   },
   "de": {
    "prep": [
-    ["beef", "sehr dünn quer zur Faser schneiden"],
-    ["onion", "in 1 cm breite Spalten schneiden"],
-    ["ginger", "reiben"],
-    ["greenonion", "fein hacken"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "beef",
+     "quer zur Faser in sehr dünne Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm breite Spalten schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Wasser ({ML 100}) mit Sojasoße ({Q soy}), Zucker ({Q sugar}) und Ingwer ({Q ginger}) aufkochen und die Zwiebel ({Q onion}) hineingeben. {BOIL 3}", "fire": "mid", "ok": "Die Zwiebel wird langsam glasig."},
-    {"t": "Rindfleisch ({Q beef}) dazugeben und die Scheiben trennen. {STEW 5}", "fire": "low", "sub": ["Schaum abschöpfen."], "ok": "Das Fleisch ist nicht mehr rosa und hat die Brühe aufgenommen.", "why": "Dünnes Fleisch gart in Minuten — zu lange gegart wird es zäh."},
-    {"t": "Inzwischen das Ei ({Q egg}) pochieren oder weich kochen."},
-    {"t": "Fleisch mit Zwiebel und etwas Brühe auf den Reis geben, Ei und Frühlingszwiebel ({Q greenonion}) darauf."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, das Fleisch zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Schaumlöffel",
+     "t": "Wasser ({ML 100}) mit Sojasoße ({Q soy}), Zucker ({Q sugar}) und Ingwer ({Q ginger}) aufkochen und die Zwiebel ({Q onion}) hineingeben. {BOIL 3}",
+     "fire": "mid",
+     "ok": "Die Zwiebel wird langsam glasig."
+    },
+    {
+     "t": "Das Fleisch ({Q beef}) zugeben, die Scheiben dabei trennen, und köcheln lassen. {STEW 5}",
+     "fire": "low",
+     "sub": [
+      "Den Schaum abschöpfen."
+     ],
+     "ok": "Das Fleisch ist nicht mehr rosa und hat die Brühe aufgenommen.",
+     "warn": "Dünnes Fleisch gart in Minuten — zu lange gegart wird es zäh."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Das Ei ({Q egg}) weich kochen oder pochieren."
+    },
+    {
+     "tool": "Tiefe Schalen",
+     "t": "Fleisch, Zwiebel und etwas Brühe auf den Reis geben und mit Ei und Frühlingszwiebel ({Q greenonion}) belegen."
+    }
    ],
-   "swap": "Rind — Schwein (Butadon). Eingelegten Ingwer dazu."
+   "swap": "Rind — Schwein, dann heißt es Butadon. Eingelegten Ingwer dazugeben."
   }
  },
  "wb-lomo-saltado": {
   "ru": {
    "prep": [
-    ["potato", "нарежь брусочками 1 см и обсуши"],
-    ["beef", "нарежь полосками толщиной 1 см"],
-    ["onion", "нарежь толстыми дольками"],
-    ["tomato", "нарежь дольками"],
-    ["chili", "нарежь полосками"],
-    ["garlic", "нарежь мелко"],
-    ["cilantro", "порежь"]
+    [
+     "potato",
+     "нарежь брусочками 1 см и обсуши"
+    ],
+    [
+     "beef",
+     "нарежь полосками толщиной 1 см"
+    ],
+    [
+     "onion",
+     "нарежь толстыми перьями"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "chili",
+     "нарежь полосками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смешай картофель ({Q potato}) с третью масла ({Q oil 1/3}) и солью. {AIR 200 18}", "sub": ["Встряхни 2 раза."], "ok": "Картошка золотистая и хрустящая."},
-    {"t": "Посоли, поперчи говядину ({Q beef}) и обжарь на очень горячей сковороде с оставшимся маслом. {FRY 4}", "fire": "high", "ok": "Снаружи корочка, внутри ещё розово.", "why": "Ломо сальтадо — перуанское блюдо с китайской техникой: всё быстро на сильном огне."},
-    {"t": "Добавь лук ({Q onion}), чеснок и чили ({Q chili}), через минуту — помидоры ({Q tomato}), соевый соус ({Q soy}) и ложку уксуса. {FRY 3}", "fire": "high", "ok": "Лук ещё хрустит, помидоры чуть размягчились и дали соус."},
-    {"t": "Вмешай картофель прямо перед подачей и посыпь кинзой ({Q cilantro}).", "why": "Картошка впитает соус, но пусть останется хрустящей."}
+    {
+     "tool": "Миска, аэрогриль",
+     "t": "Смешай картофель ({Q potato}) с третью масла ({Q oil 0.33}) и солью и выложи в корзину. {AIR 200 18}",
+     "sub": [
+      "Встряхни корзину 2 раза."
+     ],
+     "ok": "Картофель золотистый и хрустящий.",
+     "warn": "Нет аэрогриля — запекай в духовке при 220 °C 25 мин."
+    },
+    {
+     "tool": "Вок или большая сковорода, щипцы",
+     "t": "Посоли и поперчи говядину ({Q beef}). Сильно разогрей оставшееся масло ({Q oil 0.67}) и обжарь мясо. {FRY 4}",
+     "fire": "high",
+     "ok": "Снаружи корочка, внутри мясо ещё розовое.",
+     "why": "Ломо сальтадо — перуанское блюдо с китайской техникой: всё быстро жарят на сильном огне."
+    },
+    {
+     "t": "Добавь лук ({Q onion}), чеснок и чили ({Q chili}), через минуту — помидоры ({Q tomato}), соевый соус ({Q soy}) и 1 ст. л. уксуса. {FRY 3}",
+     "fire": "high",
+     "ok": "Лук ещё упругий, помидоры слегка размягчились и дали соус."
+    },
+    {
+     "t": "Вмешай картофель прямо перед подачей и посыпь кинзой ({Q cilantro}).",
+     "why": "Картофель впитает соус, но должен остаться хрустящим."
+    }
    ],
-   "swap": "Подавай ещё и с рисом, как в Перу. Аэрогриль — духовка 220 °C, 25 минут."
+   "swap": "В Перу ломо сальтадо подают ещё и с рисом."
   },
   "en": {
    "prep": [
-    ["potato", "cut into 1 cm sticks and pat dry"],
-    ["beef", "cut into 1 cm strips"],
-    ["onion", "cut into thick wedges"],
-    ["tomato", "cut into wedges"],
-    ["chili", "cut into strips"],
-    ["garlic", "chop finely"],
-    ["cilantro", "chop"]
+    [
+     "potato",
+     "cut into 1 cm sticks and pat dry"
+    ],
+    [
+     "beef",
+     "cut into 1 cm strips"
+    ],
+    [
+     "onion",
+     "slice into thick wedges"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "chili",
+     "cut into strips"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Toss the potatoes ({Q potato}) with a third of the oil ({Q oil 1/3}) and salt. {AIR 200 18}", "sub": ["Shake twice."], "ok": "The fries are golden and crisp."},
-    {"t": "Season the beef ({Q beef}) and sear in a very hot pan with the remaining oil. {FRY 4}", "fire": "high", "ok": "Crust outside, still pink inside.", "why": "Lomo saltado is Peruvian with a Chinese technique: everything fast over high heat."},
-    {"t": "Add the onion ({Q onion}), garlic and chilli ({Q chili}); after a minute add the tomatoes ({Q tomato}), soy sauce ({Q soy}) and a spoon of vinegar. {FRY 3}", "fire": "high", "ok": "The onion still has crunch and the tomatoes have softened into a sauce."},
-    {"t": "Toss in the fries just before serving and sprinkle with cilantro ({Q cilantro}).", "why": "The fries soak up sauce but should stay crisp."}
+    {
+     "tool": "Bowl, air fryer",
+     "t": "Toss the potato ({Q potato}) with a third of the oil ({Q oil 0.33}) and salt and put in the basket. {AIR 200 18}",
+     "sub": [
+      "Shake the basket twice."
+     ],
+     "ok": "The fries are golden and crisp.",
+     "warn": "No air fryer? Bake at 220 °C for 25 min."
+    },
+    {
+     "tool": "Wok or large skillet, tongs",
+     "t": "Season the beef ({Q beef}) with salt and pepper. Heat the remaining oil ({Q oil 0.67}) until very hot and sear the beef. {FRY 4}",
+     "fire": "high",
+     "ok": "Seared outside and still pink inside.",
+     "why": "Lomo saltado is a Peruvian dish with a Chinese technique: everything cooks fast over high heat."
+    },
+    {
+     "t": "Add the onion ({Q onion}), garlic and chili ({Q chili}), then after a minute the tomatoes ({Q tomato}), soy sauce ({Q soy}) and 1 tbsp vinegar. {FRY 3}",
+     "fire": "high",
+     "ok": "The onion still has bite and the tomatoes have softened into a sauce."
+    },
+    {
+     "t": "Toss in the fries just before serving and sprinkle with cilantro ({Q cilantro}).",
+     "why": "The fries soak up the sauce but should stay crisp."
+    }
    ],
-   "swap": "Serve with rice too, as in Peru. No air fryer — oven at 220 °C for 25 minutes."
+   "swap": "In Peru it's also served with rice."
   },
   "de": {
    "prep": [
-    ["potato", "in 1 cm dicke Stifte schneiden und trocken tupfen"],
-    ["beef", "in 1 cm breite Streifen schneiden"],
-    ["onion", "in dicke Spalten schneiden"],
-    ["tomato", "in Spalten schneiden"],
-    ["chili", "in Streifen schneiden"],
-    ["garlic", "fein hacken"],
-    ["cilantro", "hacken"]
+    [
+     "potato",
+     "in 1 cm dicke Stifte schneiden und trocken tupfen"
+    ],
+    [
+     "beef",
+     "in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in dicke Spalten schneiden"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "chili",
+     "in Streifen schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) mit einem Drittel des Öls ({Q oil 1/3}) und Salz mischen. {AIR 200 18}", "sub": ["Zweimal schütteln."], "ok": "Die Pommes sind goldbraun und knusprig."},
-    {"t": "Rindfleisch ({Q beef}) würzen und in einer sehr heißen Pfanne im restlichen Öl scharf anbraten. {FRY 4}", "fire": "high", "ok": "Außen Kruste, innen noch rosa.", "why": "Lomo Saltado ist peruanisch mit chinesischer Technik: alles schnell bei starker Hitze."},
-    {"t": "Zwiebel ({Q onion}), Knoblauch und Chili ({Q chili}) dazugeben, nach einer Minute Tomaten ({Q tomato}), Sojasoße ({Q soy}) und einen Löffel Essig. {FRY 3}", "fire": "high", "ok": "Die Zwiebel hat noch Biss, die Tomaten sind weich und bilden eine Soße."},
-    {"t": "Die Pommes erst kurz vor dem Servieren unterheben und mit Koriander ({Q cilantro}) bestreuen.", "why": "Die Pommes nehmen Soße auf, sollen aber knusprig bleiben."}
+    {
+     "tool": "Schüssel, Heißluftfritteuse",
+     "t": "Die Kartoffel ({Q potato}) mit einem Drittel des Öls ({Q oil 0.33}) und Salz mischen und in den Korb geben. {AIR 200 18}",
+     "sub": [
+      "Den Korb zweimal schütteln."
+     ],
+     "ok": "Die Pommes sind goldbraun und knusprig.",
+     "warn": "Ohne Heißluftfritteuse im Ofen bei 220 °C 25 Min. backen."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Zange",
+     "t": "Das Rindfleisch ({Q beef}) salzen und pfeffern. Das restliche Öl ({Q oil 0.67}) stark erhitzen und das Fleisch anbraten. {FRY 4}",
+     "fire": "high",
+     "ok": "Außen gebräunt, innen noch rosa.",
+     "why": "Lomo saltado ist ein peruanisches Gericht mit chinesischer Technik: alles schnell bei starker Hitze."
+    },
+    {
+     "t": "Zwiebel ({Q onion}), Knoblauch und Chili ({Q chili}) zugeben, nach einer Minute Tomaten ({Q tomato}), Sojasoße ({Q soy}) und 1 EL Essig. {FRY 3}",
+     "fire": "high",
+     "ok": "Die Zwiebel hat noch Biss, die Tomaten sind weich geworden und bilden eine Soße."
+    },
+    {
+     "t": "Die Pommes erst kurz vor dem Servieren untermischen und mit Koriander ({Q cilantro}) bestreuen.",
+     "why": "Die Pommes nehmen Soße auf, sollen aber knusprig bleiben."
+    }
    ],
-   "swap": "Wie in Peru zusätzlich mit Reis servieren. Ohne Heißluftfritteuse — Ofen 220 °C, 25 Minuten."
+   "swap": "In Peru gibt es zusätzlich Reis dazu."
   }
  },
  "wb-picadillo": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["bellpepper", "нарежь мелко"],
-    ["garlic", "нарежь мелко"],
-    ["olives", "нарежь кольцами"],
-    ["rice", "промой до прозрачной воды"],
-    ["parsley", "порежь"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь лук ({Q onion}), перец ({Q bellpepper}) и чеснок на масле ({Q oil}). {FRY 5}", "fire": "mid", "ok": "Овощи мягкие."},
-    {"t": "Добавь фарш ({Q beefmince}), зиру и травы, жарь, разбивая комочки. {FRY 6}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумянился."},
-    {"t": "Вмешай томаты ({Q tomatoescan}), изюм ({Q raisins}), оливки ({Q olives}) и ложку уксуса. {STEW 15}", "fire": "low", "ok": "Соус загустел, изюм набух.", "why": "Сладкий изюм и солёные оливки — фирменный кубинский контраст."},
-    {"t": "Тем временем отвари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Посоли, поперчи и подавай с рисом, посыпав петрушкой ({Q parsley})."}
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}), перец ({Q bellpepper}) и чеснок. {FRY 5}",
+     "fire": "mid",
+     "ok": "Овощи мягкие."
+    },
+    {
+     "t": "Добавь фарш ({Q beefmince}), зиру и травы и жарь, разбивая комки. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый и зарумянился."
+    },
+    {
+     "t": "Вмешай томаты ({Q tomatoescan}), изюм ({Q raisins}), оливки ({Q olives}) и 1 ст. л. уксуса и накрой крышкой. {STEW 15}",
+     "fire": "low",
+     "ok": "Соус загустел, изюм набух.",
+     "why": "Сладкий изюм и солёные оливки — фирменный кубинский контраст.",
+     "par": "Пока томится фарш, свари рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Посоли, поперчи и подавай с рисом, посыпав петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Добавь картофель кубиками. Изюм можно не класть."
+   "swap": "Можно добавить картофель кубиками. Изюм можно не класть."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["bellpepper", "chop finely"],
-    ["garlic", "chop finely"],
-    ["olives", "slice into rings"],
-    ["rice", "rinse until the water runs clear"],
-    ["parsley", "chop"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the onion ({Q onion}), pepper ({Q bellpepper}) and garlic in the oil ({Q oil}). {FRY 5}", "fire": "mid", "ok": "The vegetables are soft."},
-    {"t": "Add the mince ({Q beefmince}), cumin and herbs and fry, breaking up lumps. {FRY 6}", "fire": "midhigh", "ok": "The mince is crumbly and browned."},
-    {"t": "Stir in the tomatoes ({Q tomatoescan}), raisins ({Q raisins}), olives ({Q olives}) and a spoon of vinegar. {STEW 15}", "fire": "low", "ok": "The sauce has thickened and the raisins plumped.", "why": "Sweet raisins and salty olives are the signature Cuban contrast."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Season and serve with the rice, sprinkled with parsley ({Q parsley})."}
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), bell pepper ({Q bellpepper}) and garlic. {FRY 5}",
+     "fire": "mid",
+     "ok": "The vegetables are soft."
+    },
+    {
+     "t": "Add the ground beef ({Q beefmince}), cumin and herbs and cook, breaking up the clumps. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly and browned."
+    },
+    {
+     "t": "Stir in the tomatoes ({Q tomatoescan}), raisins ({Q raisins}), olives ({Q olives}) and 1 tbsp vinegar and cover. {STEW 15}",
+     "fire": "low",
+     "ok": "The sauce has thickened and the raisins are plump.",
+     "why": "Sweet raisins against salty olives is the signature Cuban contrast.",
+     "par": "While it simmers, cook the rice."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Season with salt and pepper and serve with the rice, sprinkled with parsley ({Q parsley})."
+    }
    ],
-   "swap": "Add diced potato. You can leave out the raisins."
+   "swap": "Add diced potato. The raisins are optional."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["bellpepper", "fein hacken"],
-    ["garlic", "fein hacken"],
-    ["olives", "in Ringe schneiden"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["parsley", "hacken"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch im Öl ({Q oil}) braten. {FRY 5}", "fire": "mid", "ok": "Das Gemüse ist weich."},
-    {"t": "Hack ({Q beefmince}), Kreuzkümmel und Kräuter dazugeben und krümelig braten. {FRY 6}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt."},
-    {"t": "Tomaten ({Q tomatoescan}), Rosinen ({Q raisins}), Oliven ({Q olives}) und einen Löffel Essig unterrühren. {STEW 15}", "fire": "low", "ok": "Die Soße ist eingedickt, die Rosinen sind aufgequollen.", "why": "Süße Rosinen und salzige Oliven — der typisch kubanische Kontrast."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Salzen, pfeffern und mit Reis servieren, mit Petersilie ({Q parsley}) bestreut."}
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch anbraten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich."
+    },
+    {
+     "t": "Hackfleisch ({Q beefmince}), Kreuzkümmel und Kräuter zugeben und krümelig braten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und gebräunt."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Rosinen ({Q raisins}), Oliven ({Q olives}) und 1 EL Essig einrühren und zudecken. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt, die Rosinen sind aufgequollen.",
+     "why": "Süße Rosinen und salzige Oliven sind der typisch kubanische Kontrast.",
+     "par": "Während es köchelt, den Reis kochen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Salzen, pfeffern und mit Reis servieren, mit Petersilie ({Q parsley}) bestreut."
+    }
    ],
    "swap": "Kartoffelwürfel dazugeben. Die Rosinen kann man weglassen."
   }
@@ -220,101 +691,293 @@
  "wb-sloppy-joes": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["bellpepper", "нарежь мелко"],
-    ["garlic", "натри"],
-    ["bun", "разрежь пополам"],
-    ["cucumber", "нарежь кружками или палочками"]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "bun",
+     "разрежь пополам"
+    ],
+    [
+     "cucumber",
+     "нарежь кружками или брусочками"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь фарш ({Q beefmince}) с луком ({Q onion}), перцем ({Q bellpepper}) и чесноком без масла, разбивая комки. {FRY 8}", "fire": "midhigh", "ok": "Фарш рассыпчатый, без розового.", "why": "Фарш отдаёт свой жир — масло не нужно."},
-    {"t": "Добавь томатную пасту ({Q tomatopaste}), томаты ({Q tomatoescan}), горчицу ({Q mustard}), мёд ({Q honey}), паприку, ложку уксуса, соль и перец. {STEW 10}", "fire": "low", "ok": "Начинка густая и не стекает с ложки."},
-    {"t": "{TOAST}", "sub": ["Подсуши булочки ({Q bun}) срезом."], "why": "Подсушенный срез не размокнет от соуса."},
-    {"t": "Выложи фарш на булочки щедрой горкой, подавай с огурцом ({Q cucumber})."}
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Обжарь фарш ({Q beefmince}) с луком ({Q onion}), перцем ({Q bellpepper}) и чесноком без масла, разбивая комки. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый, без розовых участков.",
+     "why": "Фарш отдаёт собственный жир, поэтому масло не нужно."
+    },
+    {
+     "t": "Добавь томатную пасту ({Q tomatopaste}), томаты ({Q tomatoescan}), горчицу ({Q mustard}), мёд ({Q honey}), паприку, 1 ст. л. уксуса, соль и перец и накрой крышкой. {STEW 10}",
+     "fire": "low",
+     "ok": "Начинка густая и не стекает с ложки."
+    },
+    {
+     "t": "Подсуши булочки ({Q bun}) срезом. {TOAST}",
+     "why": "Подсушенный срез не размокнет от соуса."
+    },
+    {
+     "t": "Выложи фарш на булочки щедрой горкой и подавай с огурцом ({Q cucumber})."
+    }
    ],
-   "swap": "Говядина — индейкой. Добавь ломтик сыра на горячий фарш."
+   "swap": "Говядину — индейкой. На горячий фарш можно положить ломтик сыра."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["bellpepper", "chop finely"],
-    ["garlic", "grate"],
-    ["bun", "split"],
-    ["cucumber", "slice or cut into sticks"]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "bellpepper",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "bun",
+     "split"
+    ],
+    [
+     "cucumber",
+     "slice into rounds or sticks"
+    ]
    ],
    "steps": [
-    {"t": "Fry the mince ({Q beefmince}) with the onion ({Q onion}), pepper ({Q bellpepper}) and garlic without oil, breaking up lumps. {FRY 8}", "fire": "midhigh", "ok": "The mince is crumbly with no pink.", "why": "The mince releases its own fat — no oil needed."},
-    {"t": "Add the tomato paste ({Q tomatopaste}), tomatoes ({Q tomatoescan}), mustard ({Q mustard}), honey ({Q honey}), paprika, a spoon of vinegar, salt and pepper. {STEW 10}", "fire": "low", "ok": "The filling is thick and doesn’t drip off a spoon."},
-    {"t": "{TOAST}", "sub": ["Toast the cut sides of the buns ({Q bun})."], "why": "A toasted surface won’t go soggy with the sauce."},
-    {"t": "Pile the mince onto the buns and serve with the cucumber ({Q cucumber})."}
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Brown the ground beef ({Q beefmince}) with the onion ({Q onion}), bell pepper ({Q bellpepper}) and garlic without oil, breaking up the clumps. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly with no pink left.",
+     "why": "The beef releases its own fat, so no oil is needed."
+    },
+    {
+     "t": "Add the tomato paste ({Q tomatopaste}), tomatoes ({Q tomatoescan}), mustard ({Q mustard}), honey ({Q honey}), paprika, 1 tbsp vinegar, salt and pepper and cover. {STEW 10}",
+     "fire": "low",
+     "ok": "The filling is thick and doesn't run off the spoon."
+    },
+    {
+     "t": "Toast the cut sides of the buns ({Q bun}). {TOAST}",
+     "why": "A toasted surface won't go soggy from the sauce."
+    },
+    {
+     "t": "Pile the filling generously onto the buns and serve with the cucumber ({Q cucumber})."
+    }
    ],
-   "swap": "Beef — turkey. Add a slice of cheese on the hot mince."
+   "swap": "Beef — turkey. Lay a slice of cheese on the hot filling."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["bellpepper", "fein hacken"],
-    ["garlic", "reiben"],
-    ["bun", "aufschneiden"],
-    ["cucumber", "in Scheiben oder Stifte schneiden"]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "bun",
+     "aufschneiden"
+    ],
+    [
+     "cucumber",
+     "in Scheiben oder Stifte schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Hack ({Q beefmince}) mit Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch ohne Öl krümelig braten. {FRY 8}", "fire": "midhigh", "ok": "Das Hack ist krümelig, ohne Rosa.", "why": "Das Hack gibt eigenes Fett ab — Öl ist unnötig."},
-    {"t": "Tomatenmark ({Q tomatopaste}), Tomaten ({Q tomatoescan}), Senf ({Q mustard}), Honig ({Q honey}), Paprikapulver, einen Löffel Essig, Salz und Pfeffer dazugeben. {STEW 10}", "fire": "low", "ok": "Die Füllung ist dick und tropft nicht vom Löffel."},
-    {"t": "{TOAST}", "sub": ["Die Brötchen ({Q bun}) auf der Schnittfläche rösten."], "why": "Eine geröstete Schnittfläche weicht nicht durch."},
-    {"t": "Das Hack großzügig auf die Brötchen geben und mit Gurke ({Q cucumber}) servieren."}
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Das Hackfleisch ({Q beefmince}) mit Zwiebel ({Q onion}), Paprika ({Q bellpepper}) und Knoblauch ohne Öl krümelig anbraten. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und nicht mehr rosa.",
+     "why": "Das Hack gibt eigenes Fett ab, Öl ist nicht nötig."
+    },
+    {
+     "t": "Tomatenmark ({Q tomatopaste}), Tomaten ({Q tomatoescan}), Senf ({Q mustard}), Honig ({Q honey}), Paprika, 1 EL Essig, Salz und Pfeffer zugeben und zudecken. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Füllung ist dick und läuft nicht vom Löffel."
+    },
+    {
+     "t": "Die Brötchen ({Q bun}) auf der Schnittfläche rösten. {TOAST}",
+     "why": "Eine geröstete Schnittfläche weicht durch die Soße nicht auf."
+    },
+    {
+     "t": "Die Füllung großzügig auf die Brötchen geben und mit Gurke ({Q cucumber}) servieren."
+    }
    ],
-   "swap": "Rind — Pute. Eine Scheibe Käse auf das heiße Hack legen."
+   "swap": "Rind — Pute. Eine Scheibe Käse auf die heiße Füllung legen."
   }
  },
  "wb-italian-meatballs": {
   "ru": {
    "prep": [
-    ["parmesan", "натри"],
-    ["garlic", "натри"],
-    ["parsley", "мелко порежь"],
-    ["", "Разогрей духовку и застели противень пергаментом."]
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Включи духовку и застели противень пергаментом."
+    ]
    ],
    "steps": [
-    {"t": "Смешай фарш ({Q beefmince}), сухари ({Q breadcrumbs}), яйцо ({Q egg}), половину пармезана ({Q parmesan 1/2}), чеснок, петрушку ({Q parsley}), соль и перец.", "ok": "Масса липкая и держит форму.", "why": "Не вымешивай долго — иначе фрикадельки станут плотными."},
-    {"t": "Мокрыми руками скатай шарики размером с грецкий орех и выложи на противень. {BAKE 200 15}", "ok": "Фрикадельки подрумянились и держат форму."},
-    {"t": "Прогрей томаты ({Q tomatoescan}) с маслом ({Q oil}), травами и солью, положи фрикадельки. {STEW 10}", "fire": "low", "ok": "Соус загустел, фрикадельки пропитались."},
-    {"t": "Отвари пасту ({Q pasta}). {BOIL 10}", "fire": "high"},
-    {"t": "Подавай пасту с фрикадельками и соусом, посыпав оставшимся пармезаном и базиликом ({Q basil})."}
+    {
+     "tool": "Миска",
+     "t": "Смешай фарш ({Q beefmince}), сухари ({Q breadcrumbs}), яйцо ({Q egg}), половину пармезана ({Q parmesan 0.5}), чеснок, петрушку ({Q parsley}), соль и перец.",
+     "ok": "Масса липкая и держит форму.",
+     "warn": "Не вымешивай фарш долго, иначе фрикадельки станут плотными."
+    },
+    {
+     "tool": "Противень",
+     "t": "Мокрыми руками скатай шарики размером с грецкий орех, выложи на противень и запекай. {BAKE 200 15}",
+     "ok": "Фрикадельки зарумянились и держат форму."
+    },
+    {
+     "tool": "Сотейник",
+     "t": "Прогрей томаты ({Q tomatoescan}) с маслом ({Q oil}), травами и солью, положи фрикадельки и томи. {STEW 10}",
+     "fire": "low",
+     "ok": "Соус загустел, фрикадельки пропитались.",
+     "par": "Пока томятся фрикадельки, отвари пасту."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) в подсоленной воде. {BOIL 10}",
+     "fire": "high",
+     "ok": "Паста аль денте — упругая в середине."
+    },
+    {
+     "t": "Подавай пасту с фрикадельками и соусом, посыпав оставшимся пармезаном ({Q parmesan 0.5}) и базиликом ({Q basil})."
+    }
    ],
-   "swap": "Говядина — смесью говядины и свинины. Паста — хлебом."
+   "swap": "Говяжий фарш — смесью говядины и свинины. Пасту — хлебом."
   },
   "en": {
    "prep": [
-    ["parmesan", "grate"],
-    ["garlic", "grate"],
-    ["parsley", "chop finely"],
-    ["", "Preheat the oven and line a tray with baking paper."]
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Preheat the oven and line a sheet pan with parchment."
+    ]
    ],
    "steps": [
-    {"t": "Mix the mince ({Q beefmince}), breadcrumbs ({Q breadcrumbs}), egg ({Q egg}), half the parmesan ({Q parmesan 1/2}), garlic, parsley ({Q parsley}), salt and pepper.", "ok": "The mix is sticky and holds its shape.", "why": "Don’t overwork it or the meatballs turn dense."},
-    {"t": "With wet hands roll walnut-sized balls and put them on the tray. {BAKE 200 15}", "ok": "The meatballs are browned and hold their shape."},
-    {"t": "Heat the tomatoes ({Q tomatoescan}) with the oil ({Q oil}), herbs and salt and add the meatballs. {STEW 10}", "fire": "low", "ok": "The sauce has thickened and the meatballs soaked it up."},
-    {"t": "Boil the pasta ({Q pasta}). {BOIL 10}", "fire": "high"},
-    {"t": "Serve the pasta with the meatballs and sauce, sprinkled with the rest of the parmesan and the basil ({Q basil})."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the ground beef ({Q beefmince}), breadcrumbs ({Q breadcrumbs}), egg ({Q egg}), half the parmesan ({Q parmesan 0.5}), garlic, parsley ({Q parsley}), salt and pepper.",
+     "ok": "The mixture is sticky and holds its shape.",
+     "warn": "Don't overmix, or the meatballs turn dense."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "With wet hands, roll walnut-sized balls, set them on the sheet pan and bake. {BAKE 200 15}",
+     "ok": "The meatballs are browned and hold their shape."
+    },
+    {
+     "tool": "Sauté pan",
+     "t": "Warm the tomatoes ({Q tomatoescan}) with the oil ({Q oil}), herbs and salt, add the meatballs and simmer. {STEW 10}",
+     "fire": "low",
+     "ok": "The sauce has thickened and the meatballs have soaked it up.",
+     "par": "While the meatballs simmer, cook the pasta."
+    },
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 10}",
+     "fire": "high",
+     "ok": "The pasta is al dente — firm at the center."
+    },
+    {
+     "t": "Serve the pasta with the meatballs and sauce, topped with the remaining parmesan ({Q parmesan 0.5}) and basil ({Q basil})."
+    }
    ],
-   "swap": "Beef — a beef and pork mix. Pasta — bread."
+   "swap": "Ground beef — a beef and pork mix. Pasta — bread."
   },
   "de": {
    "prep": [
-    ["parmesan", "reiben"],
-    ["garlic", "reiben"],
-    ["parsley", "fein hacken"],
-    ["", "Den Ofen vorheizen und ein Blech mit Backpapier auslegen."]
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und ein Backblech mit Backpapier auslegen."
+    ]
    ],
    "steps": [
-    {"t": "Hack ({Q beefmince}), Semmelbrösel ({Q breadcrumbs}), Ei ({Q egg}), die Hälfte des Parmesans ({Q parmesan 1/2}), Knoblauch, Petersilie ({Q parsley}), Salz und Pfeffer mischen.", "ok": "Die Masse ist klebrig und hält die Form.", "why": "Nicht zu lange kneten, sonst werden die Bällchen fest."},
-    {"t": "Mit nassen Händen walnussgroße Bällchen formen und aufs Blech setzen. {BAKE 200 15}", "ok": "Die Bällchen sind gebräunt und halten die Form."},
-    {"t": "Tomaten ({Q tomatoescan}) mit Öl ({Q oil}), Kräutern und Salz erhitzen und die Bällchen hineingeben. {STEW 10}", "fire": "low", "ok": "Die Soße ist eingedickt, die Bällchen haben sie aufgenommen."},
-    {"t": "Pasta ({Q pasta}) kochen. {BOIL 10}", "fire": "high"},
-    {"t": "Pasta mit Bällchen und Soße servieren, mit restlichem Parmesan und Basilikum ({Q basil}) bestreuen."}
+    {
+     "tool": "Schüssel",
+     "t": "Hackfleisch ({Q beefmince}), Semmelbrösel ({Q breadcrumbs}), Ei ({Q egg}), die Hälfte des Parmesans ({Q parmesan 0.5}), Knoblauch, Petersilie ({Q parsley}), Salz und Pfeffer vermengen.",
+     "ok": "Die Masse ist klebrig und hält die Form.",
+     "warn": "Nicht zu lange kneten, sonst werden die Bällchen fest."
+    },
+    {
+     "tool": "Backblech",
+     "t": "Mit nassen Händen walnussgroße Bällchen formen, aufs Blech setzen und backen. {BAKE 200 15}",
+     "ok": "Die Bällchen sind gebräunt und halten die Form."
+    },
+    {
+     "tool": "Schmorpfanne",
+     "t": "Die Tomaten ({Q tomatoescan}) mit Öl ({Q oil}), Kräutern und Salz erwärmen, die Bällchen hineingeben und köcheln lassen. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt, die Bällchen haben sie aufgenommen.",
+     "par": "Während die Bällchen köcheln, die Pasta kochen."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) in Salzwasser kochen. {BOIL 10}",
+     "fire": "high",
+     "ok": "Die Pasta ist al dente — in der Mitte noch bissfest."
+    },
+    {
+     "t": "Die Pasta mit Bällchen und Soße servieren und mit dem restlichen Parmesan ({Q parmesan 0.5}) und Basilikum ({Q basil}) bestreuen."
+    }
    ],
-   "swap": "Rind — gemischtes Hack. Pasta — Brot."
+   "swap": "Rinderhack — gemischtes Hack. Pasta — Brot."
   }
  }
 }
