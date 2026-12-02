@@ -51,6 +51,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
+import ru.weekmenu.app.ui.Flow
+import androidx.compose.material.icons.outlined.Share
+import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
@@ -111,9 +115,13 @@ fun ShoppingTab(env: AppEnv) {
     val ctx = LocalContext.current
 
     data class Group(val cat: String, val title: String, val icon: String, val items: List<ru.weekmenu.app.core.ShopItem>)
-    val groups = pl.shopping(plan).map { (cat, items) ->
-        Group(cat, if (cat == "pantry") t("Проверь, есть ли дома") else env.catalog.categories[cat]?.current ?: cat, shopCategoryIcon[cat] ?: "", items)
-    }
+    val homeSet = st.home.toHashSet()
+    val shop = pl.shopping(plan)
+    val groups = shop.map { (cat, items) ->
+        Group(cat, if (cat == "pantry") t("Проверь, есть ли дома") else env.catalog.categories[cat]?.current ?: cat, shopCategoryIcon[cat] ?: "", items.filter { it.key !in homeSet })
+    }.filter { it.items.isNotEmpty() }
+    // уже есть дома — покупать не нужно; нажатие возвращает продукт в список
+    val atHome = shop.flatMap { it.second }.filter { it.key in homeSet }
     fun checked(k: String) = st.checked[k] == true
     // порядок строк обновляется не сразу: сначала видно, что пункт зачёркнут, потом он плавно уезжает вниз
     var sortChecked by remember { mutableStateOf(st.checked) }
@@ -129,7 +137,7 @@ fun ShoppingTab(env: AppEnv) {
         newItem = ""
         collapsed = collapsed - "mine"
     }
-    fun copyList() {
+    fun listText(): String {
         val parts = mutableListOf<String>()
         val own = st.extra.filter { !checked("x:" + it.id) }
         if (own.isNotEmpty()) parts += t("Своё") + ":\n" + own.joinToString("\n") { "— " + it.text }
@@ -137,7 +145,18 @@ fun ShoppingTab(env: AppEnv) {
             val lines = g.items.filter { !checked(it.key) }.map { "— ${env.catalog.ingredientName(it.key)}: ${pl.quantityText(it.key, it.grams)}" }
             if (lines.isNotEmpty()) parts += (if (g.cat == "pantry") t("Проверить дома") else g.title) + ":\n" + lines.joinToString("\n")
         }
-        (ctx.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText(t("Список покупок"), parts.joinToString("\n\n")))
+        return parts.joinToString("\n\n")
+    }
+    fun shareList() {
+        val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(android.content.Intent.EXTRA_SUBJECT, t("Список покупок"))
+            putExtra(android.content.Intent.EXTRA_TEXT, listText())
+        }
+        runCatching { ctx.startActivity(android.content.Intent.createChooser(send, t("Отправить список покупок"))) }
+    }
+    fun copyList() {
+        (ctx.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText(t("Список покупок"), listText()))
         ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.SUCCESS)
         env.toast(t("Список скопирован — вставь его в заметки или мессенджер"))
     }
@@ -147,7 +166,8 @@ fun ShoppingTab(env: AppEnv) {
             Column(Modifier.inkCard(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(Txt.bought(done, allKeys.size), style = Theme.body(16f, FontWeight.Bold), modifier = Modifier.weight(1f))
-                    SecondaryButton(t("Скопировать"), onClick = ::copyList)
+                    ru.weekmenu.app.ui.CircleIconButton(Icons.Outlined.ContentCopy, t("Скопировать"), 40.dp, modifier = Modifier.padding(end = 8.dp), onClick = ::copyList)
+                    SecondaryButton(t("Поделиться"), icon = Icons.Outlined.Share, onClick = ::shareList)
                 }
                 val frac by animateFloatAsState(done.toFloat() / maxOf(1, allKeys.size), label = "bought")
                 Box(Modifier.fillMaxWidth().height(10.dp).clip(CircleShape).background(Theme.ink.copy(alpha = 0.1f))) {
@@ -156,6 +176,13 @@ fun ShoppingTab(env: AppEnv) {
                 SmallText(t("На всю неделю, с учётом порций каждого."))
                 SmallText(Txt.shopTotal(pl.money(pl.planCost(plan, shopOnly = true)), pl.countryName))
             }
+        }
+        // что есть дома
+        item {
+            ru.weekmenu.app.ui.OptionRow(t("Что есть дома"),
+                if (st.home.isEmpty()) t("Отметь продукты из холодильника — их не будет в списке, а меню соберётся с ними")
+                else Loc.pick("Отмечено: ${st.home.size}", "Marked: ${st.home.size}", "Markiert: ${st.home.size}") + (if (atHome.isNotEmpty()) " · " + Loc.pick("из списка убрано: ${atHome.size}", "removed from list: ${atHome.size}", "aus der Liste: ${atHome.size}") else ""),
+                onClick = { env.nav.open(Sheet.Home) })
         }
         // своё
         item {
@@ -177,15 +204,14 @@ fun ShoppingTab(env: AppEnv) {
                         Row(Modifier.padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             BasicTextField(newItem, { newItem = it }, singleLine = true, textStyle = Theme.body(15.5f), cursorBrush = SolidColor(Theme.cherry),
                                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done), keyboardActions = KeyboardActions(onDone = { addExtra() }),
-                                modifier = Modifier.weight(1f).height(44.dp).clip(RoundedCornerShape(12.dp)).background(Theme.butter.copy(alpha = 0.6f))
-                                    .border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp)),
+                                modifier = Modifier.weight(1f).height(44.dp).inked(Theme.butter.copy(alpha = 0.6f), RoundedCornerShape(12.dp), 1.5.dp),
                                 decorationBox = { inner ->
                                     Box(Modifier.fillMaxSize().padding(horizontal = 12.dp), contentAlignment = Alignment.CenterStart) {
                                         if (newItem.isEmpty()) Text(t("Например, кофе"), style = Theme.body(15.5f, color = Theme.inkSoft.copy(alpha = 0.6f)), maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                                         inner()
                                     }
                                 })
-                            Box(Modifier.size(44.dp).pressable { addExtra() }.clip(CircleShape).background(Theme.cherry).border(2.dp, Theme.edge, CircleShape)
+                            Box(Modifier.size(44.dp).pressable { addExtra() }.inked(Theme.cherry, CircleShape, 2.dp)
                                 .semantics { contentDescription = t("Добавить") }, contentAlignment = Alignment.Center) {
                                 Icon(Icons.Filled.Add, null, tint = Color.White)
                             }
@@ -217,17 +243,28 @@ fun ShoppingTab(env: AppEnv) {
                 }
             }
         }
+        if (atHome.isNotEmpty()) item(key = "home") {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                GroupHeader("🏠", t("Уже есть дома"), 0, atHome.size, "home" !in collapsed, count = "${atHome.size}") { toggleGroup("home") }
+                AnimatedVisibility("home" in collapsed, enter = expandVertically() + fadeIn(), exit = shrinkVertically() + fadeOut()) {
+                    Column(Modifier.inkCard(radius = 18.dp, padding = 12.dp, shadow = 3.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        SmallText(t("Нажми, чтобы вернуть продукт в список покупок."))
+                        Flow(6.dp) { atHome.forEach { item -> Chip(env.catalog.ingredientName(item.key), true) { env.update { s -> s.copy(home = s.home - item.key) } } } }
+                    }
+                }
+            }
+        }
     }
 }
 
 @Composable
-private fun GroupHeader(icon: String, title: String, done: Int, total: Int, collapsed: Boolean, onClick: () -> Unit) {
+private fun GroupHeader(icon: String, title: String, done: Int, total: Int, collapsed: Boolean, count: String? = null, onClick: () -> Unit) {
     val rot by animateFloatAsState(if (collapsed) -90f else 0f, label = "chev")
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); onClick() }.semantics { heading() }.padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(icon, style = Theme.body(20f))
         Text(title, style = Theme.body(16f, FontWeight.Bold), modifier = Modifier.weight(1f))
-        Text("$done/$total", style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft))
+        Text(count ?: "$done/$total", style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft))
         Icon(Icons.Filled.KeyboardArrowDown, null, tint = Theme.ink, modifier = Modifier.rotate(rot))
     }
 }
@@ -237,7 +274,7 @@ private fun ShopRow(title: String, qty: String?, extra: String?, on: Boolean, on
     val box by animateColorAsState(if (on) Theme.leaf else Theme.paper, label = "box")
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(24.dp).clip(RoundedCornerShape(7.dp)).background(box).border(2.dp, Theme.edge, RoundedCornerShape(7.dp)), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(24.dp).inked(box, RoundedCornerShape(7.dp), 2.dp), contentAlignment = Alignment.Center) {
             if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(15.dp))
         }
         Text(title, style = Theme.body(15.5f, FontWeight.Medium).copy(textDecoration = if (on) TextDecoration.LineThrough else null),
@@ -276,7 +313,7 @@ fun CookingTab(env: AppEnv) {
                     val whenTxt = b.eat.joinToString(", ") { "${it.s.lower} ${Loc.weekdayShort(DateUtil.date(plan.start, it.d)).lowercase()}" }
                     val forWho = if (ppl.size < st.people.size) ppl.joinToString(", ") { it.name } else null
                     Row(Modifier.pressable { env.nav.open(Sheet.Recipe(r.id, b.id)) }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Box(Modifier.size(56.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(56.dp), 12.dp) }
+                        Box(Modifier.size(56.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(56.dp), 12.dp) }
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                             Text(r.name, style = Theme.body(15f, FontWeight.Bold))
                             Text(Txt.cookLine(pl.servings(b), forWho, r.time, whenTxt), style = Theme.body(12.5f, color = Theme.inkSoft))
@@ -297,10 +334,13 @@ fun RecipesTab(env: AppEnv) {
     var query by rememberSaveable { mutableStateOf("") }
     var filter by rememberSaveable { mutableStateOf(RecipeFilter.ALL) }
     var voter by rememberSaveable { mutableStateOf(st.people.firstOrNull()?.id ?: "") }
+    // выбранная подборка (id) — список показывает только её рецепты
+    var folderId by rememberSaveable { mutableStateOf<String?>(null) }
+    val folder = st.folders.firstOrNull { it.id == folderId }
     val pl = env.planner
     val coll = remember(Loc.lang) { Collator.getInstance(Loc.lang.locale) }
     // сначала то, что можно приготовить на этой кухне, дальше по алфавиту
-    val list = RecipeFilter.apply(env.catalog.all.filter { !it.isTakeaway }, filter, null, query, voter, pl)
+    val list = RecipeFilter.apply(env.catalog.all.filter { !it.isTakeaway && (folder == null || it.id in folder.rids) }, filter, null, query, voter, pl)
         .map { it to pl.missingDevices(it).size }
         .sortedWith { a, b -> if (a.second != b.second) a.second - b.second else coll.compare(a.first.name, b.first.name) }
         .map { it.first }
@@ -319,7 +359,7 @@ fun RecipesTab(env: AppEnv) {
             VoterBar(st.people, voter, { pid -> (st.votes[pid] ?: emptyMap()).values.count { it == 1 } }) { voter = it }
         }
         item {
-            Row(Modifier.fillMaxWidth().height(46.dp).clip(RoundedCornerShape(14.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(14.dp))
+            Row(Modifier.fillMaxWidth().height(46.dp).inked(Theme.paper, RoundedCornerShape(14.dp), 2.dp)
                 .padding(horizontal = 12.dp).semantics { contentDescription = t("Поиск рецепта") },
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Icon(Icons.Filled.Search, null, tint = Theme.inkSoft)
@@ -333,7 +373,26 @@ fun RecipesTab(env: AppEnv) {
                 items(RecipeFilter.entries.filter { st.people.size > 1 || it != RecipeFilter.MATCH }) { f -> Chip(f.title, filter == f) { filter = f } }
             }
         }
-        item { Text(Txt.recipes(list.size), style = Theme.small) }
+        // свои подборки: нажатие показывает только её рецепты, повторное — снимает
+        if (st.folders.isNotEmpty()) item {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                ru.weekmenu.app.ui.SectionLabel(t("Подборки"))
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp), contentPadding = PaddingValues(vertical = 2.dp)) {
+                    items(st.folders, key = { it.id }) { f ->
+                        Chip("${f.name} · ${f.rids.size}", folderId == f.id) { folderId = if (folderId == f.id) null else f.id }
+                    }
+                }
+            }
+        }
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(Txt.recipes(list.size), style = Theme.small, modifier = Modifier.weight(1f))
+                if (folder != null) ru.weekmenu.app.ui.LinkButton(t("Удалить подборку")) {
+                    env.update { s -> s.copy(folders = s.folders.filter { it.id != folder.id }) }
+                    folderId = null
+                }
+            }
+        }
         if (list.isEmpty()) item { SmallText(t("Ничего не нашлось."), Modifier.padding(top = 20.dp)) }
         items(list, key = { it.id }) { r ->
             RecipeRow(r, pl, voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { env.setVote(voter, r.id, it) })

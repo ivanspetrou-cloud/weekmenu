@@ -61,6 +61,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
+import androidx.compose.material.icons.filled.PlayArrow
+import ru.weekmenu.app.Sheet
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
@@ -153,18 +158,21 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
     fun render(text: String, sentence: Boolean = true) = DetailRenderer.render(text, st.kitchen, servings, sentence, ::amount)
     fun toggleStep(i: Int) { done = if (i in done) done - i else done + i }
 
-    Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(rememberScrollState())) {
+    // пошаговый режим заменяет содержимое шторки; отметки, таймеры и прокрутка рецепта сохраняются
+    var cooking by rememberSaveable(recipeId) { mutableStateOf(false) }
+    val scroll = rememberScrollState()
+    androidx.compose.animation.Crossfade(cooking, animationSpec = tween(220), label = "cook") { ck ->
+    if (ck) CookMode(env, r, if (detailed) detail else null, servings, done, timers, ::render, { i -> if (i !in done) done = done + i }) { cooking = false }
+    else Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(scroll)) {
         // квадрат, как сами рисунки, — блюдо целиком, без обрезанных краёв
         Box(Modifier.fillMaxWidth().aspectRatio(1f)) {
             DishImage(r.id, Modifier.fillMaxSize(), 0.dp)
             // полоска, за которую тянуть шторку, — прямо на картинке
             Box(
-                Modifier.align(Alignment.TopCenter).padding(top = 10.dp).size(42.dp, 5.dp).clip(CircleShape)
-                    .background(Color.White.copy(alpha = 0.9f)).border(1.dp, Theme.edge.copy(alpha = 0.35f), CircleShape)
+                Modifier.align(Alignment.TopCenter).padding(top = 10.dp).size(42.dp, 5.dp).inked(Color.White.copy(alpha = 0.9f), CircleShape, 1.dp, Theme.edge.copy(alpha = 0.35f))
             )
             Box(
-                Modifier.align(Alignment.TopEnd).padding(16.dp).size(40.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper)
-                    .border(2.dp, Theme.edge, CircleShape).semantics { contentDescription = t("Закрыть") },
+                Modifier.align(Alignment.TopEnd).padding(16.dp).size(40.dp).pressable(onClick = onClose).inked(Theme.paper, CircleShape, 2.dp).semantics { contentDescription = t("Закрыть") },
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Filled.Close, null, tint = Theme.ink) }
         }
@@ -189,6 +197,12 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                 Macro("${r.f}", t("жиры, г"), Theme.peach, Modifier.weight(1f))
                 Macro("${r.c}", t("углев., г"), Theme.mint, Modifier.weight(1f))
             }
+            // в подборку
+            val inFolders = st.folders.filter { r.id in it.rids }
+            ru.weekmenu.app.ui.SecondaryButton(
+                if (inFolders.isEmpty()) t("В подборку") else t("В подборках") + ": " + inFolders.joinToString(", ") { it.name },
+                icon = if (inFolders.isEmpty()) Icons.Outlined.BookmarkBorder else Icons.Filled.Bookmark,
+            ) { env.nav.open(Sheet.Collect(r.id)) }
             if (!r.isTakeaway) SmallText(Txt.perBase(if (r.weight > 0) Planner.grams(r.weight.toDouble()) else null, pl.whoCant(r).map { it.name }))
             if (batch != null) Portions(env, r, batch)
             if (r.isTakeaway) {
@@ -205,6 +219,7 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                         ) { detailed = it; prefs.edit().putBoolean(DETAIL_KEY, it).apply() }
                     }
                     SmallText(t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
+                    ru.weekmenu.app.ui.SecondaryButton(t("Готовить по шагам"), icon = Icons.Filled.PlayArrow) { cooking = true }
                     AnimatedContent(detailed && detail != null, transitionSpec = {
                         // старое гаснет быстро, новое проявляется чуть позже и подъезжает; высота меняется плавно
                         (fadeIn(tween(250, delayMillis = 90)) + androidx.compose.animation.slideInVertically(tween(300, delayMillis = 90)) { 40 }) togetherWith
@@ -246,13 +261,14 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
             }
         }
     }
+    }
 }
 
 private fun stepDone(i: Int) = Loc.pick("Шаг ${i + 1}: время вышло", "Step ${i + 1}: time’s up", "Schritt ${i + 1}: Zeit ist um")
 
 @Composable
 private fun Macro(v: String, label: String, c: Color, modifier: Modifier) {
-    Column(modifier.clip(RoundedCornerShape(14.dp)).background(c).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp)).padding(vertical = 10.dp),
+    Column(modifier.inked(c, RoundedCornerShape(14.dp), 1.5.dp).padding(vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(2.dp)) {
         Text(v, style = Theme.body(20f, FontWeight.ExtraBold))
         Text(label, style = Theme.body(11.5f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1)
@@ -306,7 +322,7 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(t("Ингредиенты"), style = Theme.title(20f))
         Row(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(18.dp))
+            Modifier.fillMaxWidth().inked(Theme.paper, RoundedCornerShape(18.dp), 2.dp)
                 .padding(start = 16.dp, end = 10.dp, top = 10.dp, bottom = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -314,7 +330,7 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
                 Text(t("Сколько порций"), style = Theme.body(16f, FontWeight.Bold))
                 Text(if (inPlan) t("как в плане — всем на все приёмы") else t("граммы ниже пересчитаются"), style = Theme.small)
             }
-            Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.edge, CircleShape), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.inked(Theme.butter, CircleShape, 2.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).pressable { change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Remove, null, tint = Theme.ink) }
                 AnimatedContent(servings, label = "sv") { Text(Loc.dec(it), style = Theme.body(17f, FontWeight.ExtraBold), modifier = Modifier.widthIn(min = 40.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center) }
@@ -493,12 +509,11 @@ private fun DetailedSteps(
 }
 
 @Composable
-private fun TimerButton(timers: StepTimers, i: Int, minutes: Int) {
+internal fun TimerButton(timers: StepTimers, i: Int, minutes: Int) {
     val running = timers.isRunning(i)
     val label = timers.remaining(i) ?: Loc.pick("Таймер ${Txt.minutes(minutes)}", "Timer ${Txt.minutes(minutes)}", "Timer ${Txt.minutes(minutes)}")
     Row(
-        Modifier.pressable { timers.toggle(i, minutes, stepDone(i)) }.clip(CircleShape).background(if (running) Theme.lemon else Theme.sky)
-            .border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 10.dp, vertical = 4.dp)
+        Modifier.pressable { timers.toggle(i, minutes, stepDone(i)) }.inked(if (running) Theme.lemon else Theme.sky, CircleShape, 1.5.dp).padding(horizontal = 10.dp, vertical = 4.dp)
             .semantics { contentDescription = if (running) Loc.pick("Остановить таймер", "Stop timer", "Timer stoppen") else Loc.pick("Запустить таймер", "Start timer", "Timer starten") },
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp),
     ) {

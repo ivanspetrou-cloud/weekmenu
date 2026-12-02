@@ -68,6 +68,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.ui.draw.alpha
@@ -217,6 +218,8 @@ fun AppRoot(env: AppEnv) {
                             Sheet.Language -> LanguageSheet(env, close)
                             Sheet.Country -> CountrySheet(env, close)
                             Sheet.PickFilters -> PickFiltersSheet(pick, close)
+                            is Sheet.Collect -> ru.weekmenu.app.features.main.CollectSheet(env, sheet.rid, close)
+                            Sheet.Home -> ru.weekmenu.app.features.main.HomeSheet(env, close)
                         }
                     }
                 }
@@ -353,7 +356,7 @@ private fun MatchBanner(toasts: Toasts) {
             Row(
                 Modifier.fillMaxWidth().height(44.dp)
                     // без тени — как у круглых кнопок шапки рядом
-                    .clip(shape).background(Theme.paper).border(2.dp, Theme.edge, shape).padding(horizontal = 12.dp)
+                    .inked(Theme.paper, shape, 2.dp).padding(horizontal = 12.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
             ) {

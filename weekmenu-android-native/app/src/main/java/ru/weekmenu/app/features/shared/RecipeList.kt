@@ -27,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.foundation.layout.heightIn
@@ -94,15 +95,15 @@ fun VoterBar(people: List<Person>, selected: String, likes: (String) -> Int, onS
         spring(dampingRatio = 0.82f, stiffness = 520f), label = "voter")
     val ink = Theme.ink; val onInk = Theme.onInk
     Row(
-        Modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+        Modifier.fillMaxWidth().inked(Theme.paper, CircleShape, 2.dp)
             .drawBehind {
                 if (sel < 0 || n == 0) return@drawBehind
-                val pad = 4.dp.toPx(); val gap = 4.dp.toPx()
+                val pad = 2.dp.toPx(); val gap = 4.dp.toPx()
                 val w = (size.width - pad * 2 - gap * (n - 1)) / n; val h = size.height - pad * 2
                 drawRoundRect(ink, topLeft = androidx.compose.ui.geometry.Offset(pad + pos * (w + gap), pad),
                     size = androidx.compose.ui.geometry.Size(w, h), cornerRadius = androidx.compose.ui.geometry.CornerRadius(h / 2))
             }
-            .padding(4.dp)
+            .padding(2.dp)
             .semantics { contentDescription = t("Кто сейчас выбирает") },
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
@@ -132,7 +133,7 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
         horizontalArrangement = Arrangement.spacedBy(12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) {
+        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).inked(null, RoundedCornerShape(14.dp), 1.5.dp)) {
             DishImage(recipe.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp)
         }
         // одна высота у всех карточек: название до 2 строк, строка с калориями и временем, строка пометок
@@ -172,7 +173,7 @@ fun VoteButton(like: Boolean, on: Boolean, onClick: () -> Unit) {
     val bg = if (on) (if (like) Theme.cherry else Theme.edge) else Theme.paper
     val fg = if (on) Color.White else if (like) Theme.cherry else Theme.ink
     Box(
-        Modifier.size(38.dp).scale(bump.value).clip(CircleShape).background(bg).border(2.dp, Theme.edge, CircleShape)
+        Modifier.size(38.dp).scale(bump.value).inked(bg, CircleShape, 2.dp)
             .semantics { contentDescription = if (like) t("Нравится") else t("Не нравится"); selected = on }
             .clickable(role = Role.Button) {
                 ru.weekmenu.app.ui.Haptics.play(if (on) ru.weekmenu.app.ui.Haptics.Kind.OFF else if (like) ru.weekmenu.app.ui.Haptics.Kind.LIKE else ru.weekmenu.app.ui.Haptics.Kind.NOPE)

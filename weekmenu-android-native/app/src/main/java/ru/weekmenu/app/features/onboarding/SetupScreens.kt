@@ -54,6 +54,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.foundation.layout.width
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.rotate
@@ -155,7 +156,7 @@ private fun HeroCard(id: String, w: androidx.compose.ui.unit.Dp, modifier: Modif
 @Composable
 private fun Bullet(n: Int, text: String) {
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(28.dp).clip(CircleShape).background(Theme.lemon).border(2.dp, Theme.edge, CircleShape), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(28.dp).inked(Theme.lemon, CircleShape, 2.dp), contentAlignment = Alignment.Center) {
             Text("$n", style = Theme.body(14f, FontWeight.ExtraBold))
         }
         Text(t(text), style = Theme.body(15.5f))
@@ -222,7 +223,7 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
             val dens = androidx.compose.ui.platform.LocalDensity.current
             Box {
                 Row(
-                    Modifier.fillMaxWidth().height(46.dp).onSizeChanged { fieldW = it.width }.clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(1.5.dp, Theme.edge, FieldShape)
+                    Modifier.fillMaxWidth().height(46.dp).onSizeChanged { fieldW = it.width }.inked(Theme.butter.copy(alpha = 0.6f), FieldShape, 1.5.dp)
                         .pressable { open = true }.padding(horizontal = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -282,7 +283,7 @@ fun Field(
     BasicTextField(
         value, onChange, singleLine = true, textStyle = style, cursorBrush = SolidColor(Theme.cherry),
         keyboardOptions = KeyboardOptions(capitalization = if (capitalize) KeyboardCapitalization.Words else KeyboardCapitalization.None, keyboardType = keyboard, autoCorrectEnabled = false),
-        modifier = modifier.height(46.dp).clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(if (invalid) 2.5.dp else 1.5.dp, if (invalid) Theme.cherry else Theme.edge, FieldShape),
+        modifier = modifier.height(46.dp).inked(Theme.butter.copy(alpha = 0.6f), FieldShape, if (invalid) 2.5.dp else 1.5.dp, if (invalid) Theme.cherry else Theme.edge),
         decorationBox = { inner ->
             Box(Modifier.fillMaxSize().padding(horizontal = 12.dp), contentAlignment = Alignment.CenterStart) {
                 if (value.isEmpty()) Text(placeholder, style = style.copy(color = Theme.inkSoft.copy(alpha = 0.55f)))
@@ -382,7 +383,7 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             ru.weekmenu.app.ui.DeviceIcon(d.id, 30.dp, fg)
                             Box(Modifier.weight(1f))
-                            Box(Modifier.size(24.dp).scale(sc).clip(CircleShape).background(if (on) Theme.leaf else Theme.paper).border(2.dp, Theme.edge, CircleShape),
+                            Box(Modifier.size(24.dp).scale(sc).inked(if (on) Theme.leaf else Theme.paper, CircleShape, 2.dp),
                                 contentAlignment = Alignment.Center) {
                                 if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(14.dp))
                             }
@@ -516,7 +517,7 @@ fun VariantsScreen(env: AppEnv, header: @Composable () -> Unit) {
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy((-10).dp)) {
                         item.images.take(6).forEach { id ->
-                            Box(Modifier.size(56.dp).clip(RoundedCornerShape(14.dp)).border(2.dp, Theme.edge, RoundedCornerShape(14.dp))) {
+                            Box(Modifier.size(56.dp).inked(null, RoundedCornerShape(14.dp), 2.dp)) {
                                 DishImage(id, Modifier.fillMaxSize(), 14.dp)
                             }
                         }

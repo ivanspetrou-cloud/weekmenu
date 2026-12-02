@@ -27,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -59,10 +60,10 @@ import kotlin.math.abs
 import kotlin.math.max
 
 @Composable
-private fun SheetHeader(title: String, onClose: () -> Unit, big: Float = 24f) {
+internal fun SheetHeader(title: String, onClose: () -> Unit, big: Float = 24f) {
     Row(Modifier.fillMaxWidth().padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(title, style = Theme.display(big), modifier = Modifier.weight(1f))
-        Box(Modifier.size(38.dp).pressable(onClick = onClose).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+        Box(Modifier.size(38.dp).pressable(onClick = onClose).inked(Theme.paper, CircleShape, 2.dp)
             .semantics { contentDescription = t("Закрыть") }, contentAlignment = Alignment.Center) {
             Icon(Icons.Filled.Close, null, tint = Theme.ink, modifier = Modifier.size(18.dp))
         }
@@ -70,7 +71,7 @@ private fun SheetHeader(title: String, onClose: () -> Unit, big: Float = 24f) {
 }
 
 @Composable
-private fun SheetColumn(content: @Composable () -> Unit) {
+internal fun SheetColumn(content: @Composable () -> Unit) {
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter).padding(bottom = 24.dp).navigationBarsPadding(),
         verticalArrangement = Arrangement.spacedBy(10.dp)) { content() }
 }
@@ -120,7 +121,7 @@ fun SwapSheet(env: AppEnv, batchId: Int, onClose: () -> Unit) {
 @Composable
 private fun SwapRow(r: Recipe, cur: Recipe, header: String?, match: Boolean) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(64.dp).clip(RoundedCornerShape(12.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(12.dp))) { DishImage(r.id, Modifier.size(64.dp), 12.dp) }
+        Box(Modifier.size(64.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(64.dp), 12.dp) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             if (header != null) Text(header, style = Theme.body(12f, FontWeight.Bold, Theme.inkSoft))
             Text(r.name, style = Theme.body(15f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -212,10 +213,12 @@ fun CountrySheet(env: AppEnv, onClose: () -> Unit) {
         SmallText(t("Цены продуктов примерные — чтобы сравнивать блюда и прикидывать бюджет недели."), Modifier.padding(bottom = 6.dp))
         listOf("de", "ru", "it").forEach { k ->
             val c = env.catalog.countries[k] ?: return@forEach
-            OptionRow(c.name.current, c.cur, selected = k == pl.country, onClick = {
+            // валюта — справа в той же строке, а не отдельной строкой под названием
+            val on = k == pl.country
+            OptionRow(c.name.current, null, selected = on, onClick = {
                 env.update { it.copy(prefs = it.prefs.copy(country = k)) }
                 onClose()
-            })
+            }) { Text(c.cur, style = ru.weekmenu.app.ui.Theme.body(18f, FontWeight.Bold, ru.weekmenu.app.ui.Theme.fg(on))) }
         }
     }
 }

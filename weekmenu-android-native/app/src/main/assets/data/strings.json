@@ -1299,6 +1299,98 @@
   "en": "E.g. coffee",
   "de": "Z. B. Kaffee"
  },
+ "Подборки": {
+  "en": "Collections",
+  "de": "Sammlungen"
+ },
+ "Собирай рецепты в свои подборки: «Быстрые ужины», «На праздник». Они появятся во вкладке «Рецепты».": {
+  "en": "Gather recipes into your own collections, like “Quick dinners” or “For the holidays”. They show up in the Recipes tab.",
+  "de": "Sammle Rezepte in eigenen Sammlungen, etwa „Schnelle Abendessen“ oder „Für Feiertage“. Sie erscheinen im Tab „Rezepte“."
+ },
+ "Отметь, в какие подборки положить рецепт.": {
+  "en": "Choose the collections for this recipe.",
+  "de": "Wähle die Sammlungen für dieses Rezept."
+ },
+ "Новая подборка": {
+  "en": "New collection",
+  "de": "Neue Sammlung"
+ },
+ "Например, быстрые ужины": {
+  "en": "E.g. quick dinners",
+  "de": "Z. B. schnelle Abendessen"
+ },
+ "Создать подборку": {
+  "en": "Create collection",
+  "de": "Sammlung anlegen"
+ },
+ "Что есть дома": {
+  "en": "At home",
+  "de": "Schon zu Hause"
+ },
+ "Отметь продукты, которые уже лежат дома. Их не будет в списке покупок, а при следующей сборке меню блюда из них пойдут первыми.": {
+  "en": "Mark what you already have at home. It won’t be on the shopping list, and the next menu will use it first.",
+  "de": "Markiere, was du schon zu Hause hast. Es fehlt dann auf der Einkaufsliste, und das nächste Menü verwendet es zuerst."
+ },
+ "Найти продукт": {
+  "en": "Find a product",
+  "de": "Produkt suchen"
+ },
+ "Уже дома": {
+  "en": "Already at home",
+  "de": "Schon da"
+ },
+ "Специи и прочее": {
+  "en": "Spices and more",
+  "de": "Gewürze und mehr"
+ },
+ "Поделиться": {
+  "en": "Share",
+  "de": "Teilen"
+ },
+ "Отправить список покупок": {
+  "en": "Send shopping list",
+  "de": "Einkaufsliste senden"
+ },
+ "Отметь продукты из холодильника — их не будет в списке, а меню соберётся с ними": {
+  "en": "Mark what’s in your fridge: it leaves the list, and the menu uses it",
+  "de": "Markiere, was im Kühlschrank ist: Es fällt von der Liste, und das Menü verwendet es"
+ },
+ "Уже есть дома": {
+  "en": "Already at home",
+  "de": "Schon zu Hause"
+ },
+ "Нажми, чтобы вернуть продукт в список покупок.": {
+  "en": "Tap to put an item back on the shopping list.",
+  "de": "Tippe, um ein Produkt wieder auf die Liste zu setzen."
+ },
+ "Удалить подборку": {
+  "en": "Delete collection",
+  "de": "Sammlung löschen"
+ },
+ "В подборку": {
+  "en": "Add to collection",
+  "de": "Zur Sammlung"
+ },
+ "В подборках": {
+  "en": "In collections",
+  "de": "In Sammlungen"
+ },
+ "Готовить по шагам": {
+  "en": "Cook step by step",
+  "de": "Schritt für Schritt kochen"
+ },
+ "Выйти из пошагового режима": {
+  "en": "Exit step-by-step mode",
+  "de": "Schrittmodus beenden"
+ },
+ "Подготовка": {
+  "en": "Prep",
+  "de": "Vorbereitung"
+ },
+ "Готово, дальше": {
+  "en": "Done, next",
+  "de": "Fertig, weiter"
+ },
  "Не гасить экран при готовке": {
   "en": "Keep screen on while cooking",
   "de": "Bildschirm beim Kochen anlassen"

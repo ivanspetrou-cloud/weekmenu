@@ -29,6 +29,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -49,7 +50,7 @@ fun WizardHeader(index: Int, total: Int, onBack: () -> Unit, endSpace: androidx.
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Box(
-            Modifier.size(44.dp).pressable(onClick = onBack).clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+            Modifier.size(44.dp).pressable(onClick = onBack).inked(Theme.paper, CircleShape, 2.dp)
                 .semantics { contentDescription = t("Назад") },
             contentAlignment = Alignment.Center,
         ) { Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Theme.ink) }

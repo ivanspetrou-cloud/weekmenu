@@ -88,6 +88,8 @@ sealed interface Sheet {
     data object Language : Sheet
     data object Country : Sheet
     data object PickFilters : Sheet
+    data class Collect(val rid: String) : Sheet
+    data object Home : Sheet
 }
 
 /**

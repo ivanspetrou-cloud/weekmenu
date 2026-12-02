@@ -32,6 +32,7 @@ class MenuGenerator private constructor(private val pl: Planner, private val key
     private val td = pl.people.sumOf { p -> Planner.calc(p)?.let { it.protein * 4.0 / it.kcal } ?: 0.25 } / n
     private val kAvg = pl.people.sumOf { (Planner.calc(it)?.kcal ?: 1800).toDouble() } / n
     private val sh = pl.shares()
+    private val home = pl.state.home.toHashSet()
     private val costRef: Double = pl.available().let { av -> av.sumOf { pl.costPortion(it) / max(60, it.kcal) } / max(1, av.size) }
 
     companion object {
@@ -78,6 +79,8 @@ class MenuGenerator private constructor(private val pl: Planner, private val key
         if (ctx.minKeeps > 0 && x.keeps < ctx.minKeeps) s -= 60
         if (x.id in ctx.avoid) s -= 25
         if (ctx.grp != null && ctx.grp.all { pl.okId(x, it) }) s += 0.5
+        // продукты, которые уже лежат дома, — в дело (за каждый до трёх)
+        if (home.isNotEmpty()) s += min(3, x.ingredients.count { it.g > 0 && it.k in home }) * 1.4
         return s
     }
 

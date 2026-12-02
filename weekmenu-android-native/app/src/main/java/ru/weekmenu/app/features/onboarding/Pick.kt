@@ -55,6 +55,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
@@ -189,8 +190,7 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
             header()
             Box(Modifier.align(Alignment.BottomEnd).padding(end = Theme.gutter, bottom = 4.dp)) {
                 Box(
-                    Modifier.size(44.dp).pressable { env.nav.open(Sheet.PickFilters) }.clip(CircleShape)
-                        .background(if (pick.hasFilters) Theme.lemon else Theme.paper).border(2.dp, Theme.edge, CircleShape)
+                    Modifier.size(44.dp).pressable { env.nav.open(Sheet.PickFilters) }.inked(if (pick.hasFilters) Theme.lemon else Theme.paper, CircleShape, 2.dp)
                         .semantics { contentDescription = t("Фильтры") },
                     contentAlignment = Alignment.Center,
                 ) { Icon(Icons.Filled.FilterList, null, tint = Theme.ink) }
@@ -430,7 +430,7 @@ private fun RoundButton(icon: androidx.compose.ui.graphics.vector.ImageVector, c
         Modifier.size(58.dp).alpha(if (enabled) 1f else 0.5f)
             .pressable(enabled = enabled, onClick = onClick)
             .drawBehind { drawCircle(Theme.edge, center = Offset(size.width / 2, size.height / 2 + 3.dp.toPx())) }
-            .clip(CircleShape).background(color).border(2.dp, Theme.edge, CircleShape)
+            .inked(color, CircleShape, 2.dp)
             .semantics { contentDescription = label },
         contentAlignment = Alignment.Center,
     ) { Icon(icon, null, tint = fg, modifier = Modifier.size(26.dp)) }
@@ -448,12 +448,12 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, swipe: () -> Fl
     Box(
         Modifier.fillMaxSize()
             .drawBehind { drawRoundRect(Theme.edge, topLeft = Offset(0f, 5.dp.toPx()), size = size, cornerRadius = CornerRadius(26.dp.toPx())) }
-            .clip(shape).background(Theme.paper).border(2.5.dp, Theme.edge, shape),
+            .inked(Theme.paper, shape, 2.5.dp),
     ) {
         DishImage(recipe.id, Modifier.fillMaxSize(), 26.dp)
         Column(
             Modifier.align(Alignment.BottomCenter).padding(12.dp).fillMaxWidth()
-                .clip(RoundedCornerShape(18.dp)).background(Theme.paper).border(2.dp, Theme.edge, RoundedCornerShape(18.dp)).padding(14.dp),
+                .inked(Theme.paper, RoundedCornerShape(18.dp), 2.dp).padding(14.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(recipe.name, style = Theme.title(20f), maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -469,7 +469,7 @@ private fun DeckCard(env: AppEnv, recipe: Recipe, voter: String, swipe: () -> Fl
         if (others.isNotEmpty()) Column(Modifier.padding(14.dp).graphicsLayer { alpha = 1f - abs(swipe()) }, verticalArrangement = Arrangement.spacedBy(6.dp)) {
             others.forEach { (name, yes) ->
                 Text(Txt.wants(name, yes), style = Theme.body(13f, FontWeight.Bold),
-                    modifier = Modifier.clip(CircleShape).background(if (yes) Theme.pink else Theme.paper).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 10.dp, vertical = 5.dp))
+                    modifier = Modifier.inked(if (yes) Theme.pink else Theme.paper, CircleShape, 1.5.dp).padding(horizontal = 10.dp, vertical = 5.dp))
             }
         }
         Stamp(t("ХОЧУ"), Theme.leaf, -14f, { swipe().coerceAtLeast(0f) }, Modifier.align(Alignment.TopStart).padding(22.dp))
@@ -486,7 +486,7 @@ private fun Stamp(text: String, c: Color, angle: Float, alpha: () -> Float, modi
         // без clip: у шрифта высокие буквы, обрезка по рамке срезала их сверху
         // поворот и прозрачность — в одном слое: если прозрачность снаружи, а поворот внутри,
         // повёрнутый штамп рисуется в неповёрнутый прямоугольник и обрезается по углам
-        modifier = modifier.graphicsLayer { rotationZ = angle; this.alpha = alpha() }.background(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp)).border(4.dp, c, RoundedCornerShape(10.dp))
+        modifier = modifier.graphicsLayer { rotationZ = angle; this.alpha = alpha() }.inked(Theme.paper.copy(alpha = 0.85f), RoundedCornerShape(10.dp), 4.dp, c)
             .padding(horizontal = 14.dp, vertical = 2.dp))
 }
 

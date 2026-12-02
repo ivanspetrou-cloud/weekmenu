@@ -124,10 +124,11 @@ fun Modifier.inkBackground(fill: Color = Theme.paper, radius: Dp = Theme.cardRad
             val sh = shadow.toPx()
             if (sh > 0) drawRoundRect(Theme.edge, topLeft = Offset(0f, sh), size = size, cornerRadius = r)
             // полупрозрачная заливка не должна пропускать тень — смешиваем с фоном экрана
-            drawRoundRect(if (fill.alpha < 1f) fill.compositeOver(Theme.butter) else fill, size = size, cornerRadius = r)
+            // сначала сплошная форма цвета обводки, заливка — внутри: светлые пиксели заливки не выглядывают по краю
             val sw = stroke.toPx()
-            drawRoundRect(Theme.edge, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
-                cornerRadius = CornerRadius(radius.toPx() - sw / 2), style = Stroke(sw))
+            drawRoundRect(Theme.edge, size = size, cornerRadius = r)
+            drawRoundRect(if (fill.alpha < 1f) fill.compositeOver(Theme.butter) else fill, topLeft = Offset(sw, sw),
+                size = Size(size.width - sw * 2, size.height - sw * 2), cornerRadius = CornerRadius(radius.toPx() - sw))
         }
 
 fun Modifier.inkCard(fill: Color = Theme.paper, radius: Dp = Theme.cardRadius, padding: Dp = 16.dp, shadow: Dp = 4.dp): Modifier =
@@ -158,7 +159,7 @@ fun Modifier.pressable(enabled: Boolean = true, role: Role = Role.Button, haptic
 @Composable
 fun CircleIconButton(icon: ImageVector, label: String, size: Dp = 44.dp, fill: Color = Theme.paper, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Box(
-        modifier.size(size).pressable(onClick = onClick).clip(CircleShape).background(fill).border(2.dp, Theme.edge, CircleShape)
+        modifier.size(size).pressable(onClick = onClick).inked(fill, CircleShape, 2.dp)
             .semantics { contentDescription = label },
         contentAlignment = Alignment.Center,
     ) { Icon(icon, null, tint = Theme.ink, modifier = Modifier.size(if (size < 42.dp) 18.dp else 22.dp)) }
@@ -182,9 +183,7 @@ fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Th
                 drawRoundRect(Theme.edge, topLeft = Offset(0f, 4.dp.toPx()), size = size, cornerRadius = r)
             }
             .offset(y = dy.dp)
-            .clip(shape)
-            .background(if (enabled) color else color.copy(alpha = 0.5f))
-            .border(2.dp, Theme.edge, shape)
+            .inked(if (enabled) color else color.copy(alpha = 0.5f), shape, 2.dp)
             .clickable(src, null, enabled = enabled, role = Role.Button) { Haptics.play(Haptics.Kind.TICK); onClick() }
             .padding(horizontal = 16.dp, vertical = 14.dp),
         contentAlignment = Alignment.Center,
@@ -201,9 +200,7 @@ fun SecondaryButton(text: String, modifier: Modifier = Modifier, icon: ImageVect
     Row(
         modifier
             .pressable(onClick = onClick)
-            .clip(CircleShape)
-            .background(Theme.paper)
-            .border(2.dp, Theme.edge, CircleShape)
+            .inked(Theme.paper, CircleShape, 2.dp)
             .padding(horizontal = 16.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -231,9 +228,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
         Modifier
             .semantics { this.selected = selected }
             .pressable(haptic = false) { Haptics.play(if (selected) Haptics.Kind.OFF else Haptics.Kind.ON); onClick() }
-            .clip(CircleShape)
-            .background(bg)
-            .border(2.dp, Theme.edge, CircleShape)
+            .inked(bg, CircleShape, 2.dp)
             .padding(horizontal = 13.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -246,7 +241,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
 @Composable
 fun Pill(text: String, fill: Color = Theme.paper, icon: ImageVector? = null) {
     Row(
-        Modifier.clip(CircleShape).background(fill).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),
+        Modifier.inked(fill, CircleShape, 1.5.dp).padding(horizontal = 8.dp, vertical = 3.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
@@ -272,15 +267,15 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
     val pos by animateFloatAsState(sel.coerceAtLeast(0).toFloat(), spring(dampingRatio = 0.82f, stiffness = 520f), label = "seg")
     val ink = Theme.ink; val onInk = Theme.onInk
     Row(
-        modifier.fillMaxWidth().clip(CircleShape).background(Theme.paper).border(2.dp, Theme.edge, CircleShape)
+        modifier.fillMaxWidth().inked(Theme.paper, CircleShape, 2.dp)
             .drawBehind {
                 if (sel < 0 || n == 0) return@drawBehind
-                val pad = 4.dp.toPx(); val gap = 4.dp.toPx()
+                val pad = 2.dp.toPx(); val gap = 4.dp.toPx()
                 val w = (size.width - pad * 2 - gap * (n - 1)) / n
                 val h = size.height - pad * 2
                 drawRoundRect(ink, topLeft = Offset(pad + pos * (w + gap), pad), size = Size(w, h), cornerRadius = CornerRadius(h / 2))
             }
-            .padding(4.dp),
+            .padding(2.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         options.forEachIndexed { i, (v, title) ->
@@ -337,6 +332,16 @@ fun ToggleRow(title: String, hint: String?, checked: Boolean, onChange: (Boolean
     }
 }
 
+/**
+ * Заливка с чернильной обводкой без светлой каймы.
+ * Обычные clip + background + border рисуют заливку до самого края, и её сглаженные пиксели
+ * выглядывают из-под обводки. Здесь снаружи — сплошная форма цвета обводки, заливка — внутри с отступом
+ * на толщину обводки, и содержимое обрезается по внутренней форме.
+ * fill = null — только обводка (например, вокруг картинки).
+ */
+fun Modifier.inked(fill: Color?, shape: androidx.compose.ui.graphics.Shape, width: Dp, edge: Color = Theme.edge): Modifier =
+    this.background(edge, shape).padding(width).clip(shape).let { if (fill != null) it.background(fill) else it }
+
 /** Перенос чипов по строкам. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -351,7 +356,7 @@ fun Avatar(name: String, index: Int, size: Dp = 34.dp) {
     val letter = name.trim().take(1).uppercase().ifEmpty { "?" }
     val fs = with(LocalDensity.current) { (size.toPx() * 0.45f).toSp() }
     Box(
-        Modifier.size(size).clip(CircleShape).background(Theme.personColor(index)).border(2.dp, Theme.edge, CircleShape),
+        Modifier.size(size).inked(Theme.personColor(index), CircleShape, 2.dp),
         contentAlignment = Alignment.Center,
     ) { Text(letter, style = Theme.body(14f, FontWeight.ExtraBold).copy(fontSize = fs)) }
 }
@@ -392,7 +397,7 @@ fun SectionLabel(text: String) {
 @Composable
 fun Note(text: String) {
     val shape = RoundedCornerShape(14.dp)
-    Text(text, style = Theme.body(14f), modifier = Modifier.fillMaxWidth().clip(shape).background(Theme.pink.copy(alpha = 0.6f)).border(1.5.dp, Theme.edge, shape).padding(12.dp))
+    Text(text, style = Theme.body(14f), modifier = Modifier.fillMaxWidth().inked(Theme.pink.copy(alpha = 0.6f), shape, 1.5.dp).padding(12.dp))
 }
 
 @Composable

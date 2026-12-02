@@ -82,6 +82,10 @@ data class Plan(
 @Serializable
 data class ExtraItem(val id: String, val text: String)
 
+/** Своя подборка рецептов: «Быстрые ужины», «На праздник». */
+@Serializable
+data class Folder(val id: String, val name: String, val rids: List<String> = emptyList())
+
 @Serializable
 data class AppState(
     val version: Int = 2,
@@ -98,6 +102,10 @@ data class AppState(
     /** Отмеченное в списке покупок: ключ продукта или "x:<id>" для своих пунктов. */
     val checked: Map<String, Boolean> = emptyMap(),
     val extra: List<ExtraItem> = emptyList(),
+    /** Подборки рецептов. */
+    val folders: List<Folder> = emptyList(),
+    /** Что уже есть дома: ключи продуктов. Не попадают в список покупок, блюда из них идут в меню первыми. */
+    val home: List<String> = emptyList(),
 ) {
     fun vote(pid: String, rid: String): Int = votes[pid]?.get(rid) ?: 0
     fun has(device: String) = kitchen[device] ?: false

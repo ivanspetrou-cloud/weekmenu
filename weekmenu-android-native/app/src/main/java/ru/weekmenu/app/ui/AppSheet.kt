@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
@@ -135,7 +136,9 @@ fun AppSheet(handle: Boolean, onClosed: () -> Unit, content: @Composable (close:
         )
         val top = with(density) { WindowInsets.statusBars.getTop(this).toDp() } + 12.dp
         Column(
+            // над клавиатурой: поле ввода в шторке не прячется под ней
             Modifier.align(Alignment.BottomCenter).fillMaxWidth()
+                .imePadding()
                 .heightIn(max = maxHeight - top)
                 .onSizeChanged { sheetH = it.height }
                 .graphicsLayer { translationY = if (sheetH > 0) y else screenH }

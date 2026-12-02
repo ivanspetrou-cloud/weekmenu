@@ -38,6 +38,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import ru.weekmenu.app.ui.inked
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.SpanStyle
@@ -136,7 +137,7 @@ fun MenuTab(env: AppEnv) {
                                 env.nav.menuDay = null
                                 env.update { it.copy(prefs = it.prefs.copy(start = iso)) }
                                 env.nav.rebuild()
-                            }.clip(CircleShape).background(Theme.lemon).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
+                            }.inked(Theme.lemon, CircleShape, 1.5.dp).padding(horizontal = 14.dp, vertical = 8.dp))
                     }
                 }
             }
@@ -150,8 +151,7 @@ fun MenuTab(env: AppEnv) {
                 val bg by animateColorAsState(if (on) (if (isToday) Theme.cherry else Theme.ink) else Theme.paper, label = "day")
                 val shape = RoundedCornerShape(14.dp)
                 Column(
-                    Modifier.weight(1f).clip(shape).background(bg)
-                        .border(if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.edge, shape)
+                    Modifier.weight(1f).inked(bg, shape, if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.edge)
                         .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
                         .clickable(role = Role.Tab) { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); setDay(i) }
                         .padding(vertical = 8.dp),
@@ -216,7 +216,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).clip(RoundedCornerShape(14.dp)).border(1.5.dp, Theme.edge, RoundedCornerShape(14.dp))) { DishImage(r.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp) }
+        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).inked(null, RoundedCornerShape(14.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp) }
         // та же высота, что у карточек в «Рецептах»: название, порции по людям, строка «время · пометка»
         Column(Modifier.weight(1f).heightIn(min = ru.weekmenu.app.ui.DishCardContent), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
             Text(r.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -224,7 +224,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
             val compact = portions.size > 2
             Flow(5.dp) {
                 portions.forEach { (p, i, kcal) ->
-                    Row(Modifier.clip(CircleShape).background(Theme.butter).border(1.dp, Theme.edge, CircleShape).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
+                    Row(Modifier.inked(Theme.butter, CircleShape, 1.dp).padding(start = 2.dp, end = 6.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         Avatar(p.name, i, 18.dp)
                         Text(if (compact) Loc.nf(kcal) else Txt.kcal(kcal), style = Theme.body(12f, FontWeight.SemiBold))
