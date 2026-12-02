@@ -90,5 +90,8 @@ if names:
     up = TMP + '/up'; os.makedirs(up, exist_ok=True)
     subprocess.run([ESRGAN, '-i', TMP, '-o', up, '-n', 'realesrgan-x4plus-anime', '-s', '4', '-f', 'png'], check=True, capture_output=True)
     for n in names:
-        Image.open(f'{up}/{n}.png').convert('RGB').resize((SIZE, SIZE), Image.LANCZOS).save(f'{OUT}/{n}.webp', quality=82, method=6)
+        u = Image.open(f'{up}/{n}.png').convert('RGB')
+        # по краю панели после увеличения остаётся 1–2 px светлой кромки от просвета сетки — срезаем 1,5% со всех сторон
+        m = round(u.width * 0.015)
+        u.crop((m, m, u.width - m, u.height - m)).resize((SIZE, SIZE), Image.LANCZOS).save(f'{OUT}/{n}.webp', quality=82, method=6)
 print('done')
