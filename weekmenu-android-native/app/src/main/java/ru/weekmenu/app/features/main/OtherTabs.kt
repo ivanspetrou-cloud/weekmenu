@@ -51,6 +51,17 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.key
+import kotlinx.coroutines.launch
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.animation.core.VectorConverter
+import androidx.compose.animation.core.Animatable
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.layout.positionInParent
+import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.composed
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
@@ -104,6 +115,9 @@ fun ShoppingTab(env: AppEnv) {
         Group(cat, if (cat == "pantry") t("Проверь, есть ли дома") else env.catalog.categories[cat]?.current ?: cat, shopCategoryIcon[cat] ?: "", items)
     }
     fun checked(k: String) = st.checked[k] == true
+    // порядок строк обновляется не сразу: сначала видно, что пункт зачёркнут, потом он плавно уезжает вниз
+    var sortChecked by remember { mutableStateOf(st.checked) }
+    LaunchedEffect(st.checked) { kotlinx.coroutines.delay(320); sortChecked = st.checked }
     val allKeys = groups.flatMap { g -> g.items.filter { it.grams > 0 }.map { it.key } } + st.extra.map { "x:" + it.id }
     val done = allKeys.count { checked(it) }
     fun toggle(k: String) { env.vibrate(longArrayOf(0, 8)); env.update { s -> s.copy(checked = if (s.checked[k] == true) s.checked - k else s.checked + (k to true)) } }
@@ -183,15 +197,21 @@ fun ShoppingTab(env: AppEnv) {
         items(groups, key = { it.cat }) { g ->
             val real = g.items.filter { it.grams > 0 || g.cat == "pantry" }
             val doneG = real.count { checked(it.key) }
-            val sorted = g.items.withIndex().sortedWith(compareBy({ checked(it.value.key) }, { it.index })).map { it.value }
+            val sorted = g.items.withIndex().sortedWith(compareBy({ sortChecked[it.value.key] == true }, { it.index })).map { it.value }
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 GroupHeader(g.icon, g.title, doneG, real.size, g.cat in collapsed) { toggleGroup(g.cat) }
                 AnimatedVisibility(g.cat !in collapsed, enter = expandVertically() + fadeIn(), exit = shrinkVertically() + fadeOut()) {
                     Column(Modifier.inkCard(radius = 18.dp, padding = 12.dp, shadow = 3.dp)) {
                         sorted.forEachIndexed { i, item ->
-                            val q = pl.quantity(item.key, item.grams)
-                            ShopRow(env.catalog.ingredientName(item.key), q.main, q.extra, checked(item.key)) { toggle(item.key) }
-                            if (i < sorted.lastIndex) HorizontalDivider(color = Theme.line)
+                            key(item.key) {
+                                val q = pl.quantity(item.key, item.grams)
+                                // разделитель — часть строки (сверху), чтобы ехал вместе с ней
+                                val line = Theme.line
+                                // фон как у карточки: проезжающая строка закрывает те, над которыми едет, а не просвечивает
+                                Box(Modifier.animatePlacement().background(Theme.paper).drawBehind { if (i > 0) drawRect(line, size = androidx.compose.ui.geometry.Size(size.width, 1.dp.toPx())) }) {
+                                    ShopRow(env.catalog.ingredientName(item.key), q.main, q.extra, checked(item.key)) { toggle(item.key) }
+                                }
+                            }
                         }
                     }
                 }
@@ -319,4 +339,23 @@ fun RecipesTab(env: AppEnv) {
             RecipeRow(r, pl, voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { env.setVote(voter, r.id, it) })
         }
     }
+}
+
+/** Строка плавно переезжает на новое место, когда список пересортировался (вместо мгновенного прыжка). */
+private fun Modifier.animatePlacement(): Modifier = composed {
+    val scope = rememberCoroutineScope()
+    var target by remember { mutableStateOf(androidx.compose.ui.unit.IntOffset.Zero) }
+    var anim by remember { mutableStateOf<Animatable<androidx.compose.ui.unit.IntOffset, androidx.compose.animation.core.AnimationVector2D>?>(null) }
+    this
+        .onPlaced { target = it.positionInParent().let { o -> androidx.compose.ui.unit.IntOffset(o.x.toInt(), o.y.toInt()) } }
+        .offset {
+            val a = anim ?: Animatable(target, androidx.compose.ui.unit.IntOffset.VectorConverter).also { anim = it }
+            if (a.targetValue != target) {
+                // далёкий переезд (в конец длинной группы) — дольше, чтобы строка была видна в пути, а не исчезала
+                val dist = kotlin.math.abs(target.y - a.value.y)
+                val ms = (280 + dist / 5).coerceAtMost(620)
+                scope.launch { a.animateTo(target, androidx.compose.animation.core.tween(ms, easing = androidx.compose.animation.core.FastOutSlowInEasing)) }
+            }
+            a.value - target
+        }
 }
