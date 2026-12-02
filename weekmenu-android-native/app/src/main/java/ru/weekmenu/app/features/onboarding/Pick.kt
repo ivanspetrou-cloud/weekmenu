@@ -216,13 +216,20 @@ private fun Deck(env: AppEnv, pick: PickState) {
     val density = LocalDensity.current
     val threshold = with(density) { 100.dp.toPx() }
 
-    fun fly(id: String, like: Boolean, width: Float) {
+    /** Бросок карточки: продолжает скорость пальца и останавливается сразу за краем экрана — без «телепорта». */
+    fun fly(id: String, like: Boolean, width: Float, velocity: Float = 0f) {
         if (flying != null) return
         flying = id
         env.vibrate(if (like) longArrayOf(0, 25) else longArrayOf(0, 12))
+        val dir = if (like) 1f else -1f
+        val edge = width * 1.3f
+        val v = dir * max(abs(velocity), 2200f)
         scope.launch {
-            launch { dy.animateTo(dy.value + 120f, tween(250)) }
-            dx.animateTo((if (like) 1 else -1) * (width + 600f), tween(250))
+            launch { dy.animateTo(dy.value + 60f, tween(320)) }
+            // ровное движение со скоростью броска: время = оставшийся путь / скорость, 200–320 мс
+            val dist = abs(dir * edge - dx.value)
+            val ms = (dist / abs(v) * 1000f).toInt().coerceIn(200, 320)
+            dx.animateTo(dir * edge, tween(ms, easing = androidx.compose.animation.core.LinearEasing))
             pick.swipe(id, like)
             dx.snapTo(0f); dy.snapTo(0f)
             flying = null
@@ -280,8 +287,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                         val vx = tracker.calculateVelocity().x
                                         val predicted = dx.value + vx * 0.25f
                                         when {
-                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, wPx)
-                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, wPx)
+                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, wPx, vx)
+                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, wPx, vx)
                                             else -> scope.launch {
                                                 launch { dy.animateTo(0f, spring(dampingRatio = 0.6f)) }
                                                 dx.animateTo(0f, spring(dampingRatio = 0.6f))
@@ -292,7 +299,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                 ) { change, amount ->
                                     change.consume()
                                     tracker.addPosition(change.uptimeMillis, change.position)
-                                    scope.launch { dx.snapTo(dx.value + amount.x); dy.snapTo(dy.value + amount.y) }
+                                    // запоздавшие события пальца не должны перебивать бросок
+                                    if (flying == null) scope.launch { dx.snapTo(dx.value + amount.x); dy.snapTo(dy.value + amount.y) }
                                 }
                             } else Modifier)
                             .clickable(enabled = isTop && flying == null) { env.nav.open(Sheet.Recipe(r.id)) }
