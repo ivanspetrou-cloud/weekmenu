@@ -2,149 +2,446 @@
  "wb-spinach-dip": {
   "ru": {
    "prep": [
-    ["garlic", "натри"],
-    ["parmesan", "натри"],
-    ["mozzarella", "натри"],
-    ["tortilla", "нарежь треугольниками"],
-    ["", "Разогрей духовку."]
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "mozzarella",
+     "натри на крупной тёрке"
+    ],
+    [
+     "tortilla",
+     "нарежь треугольниками"
+    ],
+    [
+     "",
+     "Включи духовку."
+    ]
    ],
    "steps": [
-    {"t": "Прогрей шпинат ({Q spinach}) на сухой сковороде. {FRY 3}", "fire": "mid", "sub": ["Остуди, отожми досуха и мелко порежь."], "ok": "Шпинат опал; из отжатого не капает.", "why": "Лишняя вода сделает дип жидким."},
-    {"t": "Смешай шпинат с творожным сыром ({Q curdcheese}), йогуртом ({Q yogurt}), чесноком ({Q garlic}), пармезаном ({Q parmesan}) и половиной моцареллы ({Q mozzarella 1/2}), посоли и поперчи."},
-    {"t": "Выложи в маленькую форму и посыпь оставшейся моцареллой. {BAKE 190 15}", "ok": "Дип пузырится, сыр подрумянился."},
-    {"t": "{AIR 180 6}", "sub": ["Запеки треугольники тортильи ({Q tortilla})."], "ok": "Чипсы хрустят."},
-    {"t": "Подавай дип горячим с чипсами."}
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей шпинат ({Q spinach}), помешивая. {FRY 3}",
+     "fire": "mid",
+     "sub": [
+      "Остуди, отожми досуха и мелко наруби."
+     ],
+     "ok": "Шпинат опал, при отжиме из него не капает.",
+     "why": "Лишняя вода сделает дип жидким."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай шпинат с творожным сыром ({Q curdcheese}), йогуртом ({Q yogurt}), чесноком ({Q garlic}), пармезаном ({Q parmesan}) и половиной моцареллы ({Q mozzarella 0.5}), посоли и поперчи."
+    },
+    {
+     "tool": "Маленькая форма для запекания",
+     "t": "Выложи дип в форму, посыпь оставшейся моцареллой ({Q mozzarella 0.5}) и запекай. {BAKE 190 15}",
+     "ok": "Дип пузырится, сыр зарумянился.",
+     "par": "Пока запекается дип, приготовь чипсы."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Выложи треугольники тортильи ({Q tortilla}) в корзину. {AIR 180 6}",
+     "ok": "Чипсы хрустят."
+    },
+    {
+     "t": "Подавай дип горячим с чипсами."
+    }
    ],
-   "swap": "Добавь артишоки. Чипсы — овощными палочками."
+   "swap": "Можно добавить артишоки. Чипсы — овощными палочками."
   },
   "en": {
    "prep": [
-    ["garlic", "grate"],
-    ["parmesan", "grate"],
-    ["mozzarella", "grate"],
-    ["tortilla", "cut into triangles"],
-    ["", "Preheat the oven."]
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "mozzarella",
+     "grate coarsely"
+    ],
+    [
+     "tortilla",
+     "cut into triangles"
+    ],
+    [
+     "",
+     "Preheat the oven."
+    ]
    ],
    "steps": [
-    {"t": "Wilt the spinach ({Q spinach}) in a dry pan. {FRY 3}", "fire": "mid", "sub": ["Cool, squeeze dry and chop finely."], "ok": "The spinach has wilted and nothing drips when squeezed.", "why": "Extra water makes the dip runny."},
-    {"t": "Mix the spinach with the cream cheese ({Q curdcheese}), yogurt ({Q yogurt}), garlic ({Q garlic}), parmesan ({Q parmesan}) and half the mozzarella ({Q mozzarella 1/2}) and season."},
-    {"t": "Spread in a small dish and top with the remaining mozzarella. {BAKE 190 15}", "ok": "The dip is bubbling and the cheese browned."},
-    {"t": "{AIR 180 6}", "sub": ["Bake the tortilla triangles ({Q tortilla})."], "ok": "The chips are crisp."},
-    {"t": "Serve the dip hot with the chips."}
+    {
+     "tool": "Dry skillet",
+     "t": "Wilt the spinach ({Q spinach}), stirring. {FRY 3}",
+     "fire": "mid",
+     "sub": [
+      "Cool, squeeze completely dry and chop finely."
+     ],
+     "ok": "The spinach has wilted and nothing drips when squeezed.",
+     "why": "Excess water makes the dip runny."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the spinach with the cream cheese ({Q curdcheese}), yogurt ({Q yogurt}), garlic ({Q garlic}), parmesan ({Q parmesan}) and half the mozzarella ({Q mozzarella 0.5}) and season with salt and pepper."
+    },
+    {
+     "tool": "Small baking dish",
+     "t": "Spoon into the dish, top with the remaining mozzarella ({Q mozzarella 0.5}) and bake. {BAKE 190 15}",
+     "ok": "The dip is bubbling and the cheese browned.",
+     "par": "While the dip bakes, make the chips."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Put the tortilla triangles ({Q tortilla}) in the basket. {AIR 180 6}",
+     "ok": "The chips are crisp."
+    },
+    {
+     "t": "Serve the dip hot with the chips."
+    }
    ],
    "swap": "Add artichokes. Chips — vegetable sticks."
   },
   "de": {
    "prep": [
-    ["garlic", "reiben"],
-    ["parmesan", "reiben"],
-    ["mozzarella", "reiben"],
-    ["tortilla", "in Dreiecke schneiden"],
-    ["", "Den Ofen vorheizen."]
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "mozzarella",
+     "grob reiben"
+    ],
+    [
+     "tortilla",
+     "in Dreiecke schneiden"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen."
+    ]
    ],
    "steps": [
-    {"t": "Spinat ({Q spinach}) in einer trockenen Pfanne zusammenfallen lassen. {FRY 3}", "fire": "mid", "sub": ["Abkühlen, gut ausdrücken und fein hacken."], "ok": "Der Spinat ist zusammengefallen, beim Ausdrücken tropft nichts mehr.", "why": "Zu viel Wasser macht den Dip flüssig."},
-    {"t": "Spinat mit Frischkäse ({Q curdcheese}), Joghurt ({Q yogurt}), Knoblauch ({Q garlic}), Parmesan ({Q parmesan}) und der Hälfte des Mozzarellas ({Q mozzarella 1/2}) mischen und würzen."},
-    {"t": "In eine kleine Form streichen und mit dem restlichen Mozzarella bestreuen. {BAKE 190 15}", "ok": "Der Dip blubbert, der Käse ist gebräunt."},
-    {"t": "{AIR 180 6}", "sub": ["Die Tortilladreiecke ({Q tortilla}) backen."], "ok": "Die Chips sind knusprig."},
-    {"t": "Den Dip heiß mit den Chips servieren."}
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Den Spinat ({Q spinach}) unter Rühren zusammenfallen lassen. {FRY 3}",
+     "fire": "mid",
+     "sub": [
+      "Abkühlen lassen, gründlich ausdrücken und fein hacken."
+     ],
+     "ok": "Der Spinat ist zusammengefallen, beim Ausdrücken tropft nichts mehr.",
+     "why": "Zu viel Wasser macht den Dip flüssig."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Den Spinat mit Frischkäse ({Q curdcheese}), Joghurt ({Q yogurt}), Knoblauch ({Q garlic}), Parmesan ({Q parmesan}) und der Hälfte des Mozzarellas ({Q mozzarella 0.5}) mischen, salzen und pfeffern."
+    },
+    {
+     "tool": "Kleine Auflaufform",
+     "t": "In die Form geben, mit dem restlichen Mozzarella ({Q mozzarella 0.5}) bestreuen und überbacken. {BAKE 190 15}",
+     "ok": "Der Dip blubbert, der Käse ist gebräunt.",
+     "par": "Während der Dip backt, die Chips zubereiten."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Tortilladreiecke ({Q tortilla}) in den Korb legen. {AIR 180 6}",
+     "ok": "Die Chips sind knusprig."
+    },
+    {
+     "t": "Den Dip heiß mit den Chips servieren."
+    }
    ],
-   "swap": "Artischocken dazu. Chips — Gemüsesticks."
+   "swap": "Artischocken dazugeben. Chips — Gemüsesticks."
   }
  },
  "wb-dhokla": {
   "ru": {
    "prep": [
-    ["ginger", "натри"],
-    ["chili", "мелко порежь"],
-    ["cilantro", "порежь"],
-    ["", "Смажь маслом небольшую форму, которая помещается в пароварку."]
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Смажь маслом небольшую форму, которая помещается в пароварку."
+    ]
    ],
    "steps": [
-    {"t": "Смешай нутовую муку ({Q chickpeaflour}), манку ({Q semolina}), сахар ({Q sugar}), соль, йогурт ({Q yogurt}), имбирь ({Q ginger}), чили ({Q chili}) и воду ({ML 60}).", "ok": "Тесто как густая сметана, без комков."},
-    {"t": "Дай постоять 10 минут, затем вмешай лимонный сок ({Q lemon}) и разрыхлитель ({Q bakingpowder}).", "ok": "Тесто запенилось и стало пышным.", "why": "Лимон и разрыхлитель дают пузыри — дхокла получается лёгкой, как губка."},
-    {"t": "Сразу вылей в форму. {STEAM 15}", "ok": "Зубочистка выходит сухой, пирог пружинит."},
-    {"t": "Прогрей кунжут ({Q sesame}) в масле ({Q oil}) 30 секунд и полей пирог.", "fire": "mid", "ok": "Кунжут потрескивает."},
-    {"t": "Нарежь квадратами и посыпь кинзой ({Q cilantro})."}
+    {
+     "tool": "Миска, венчик",
+     "t": "Смешай нутовую муку ({Q chickpeaflour}), манку ({Q semolina}), сахар ({Q sugar}), соль, йогурт ({Q yogurt}), имбирь ({Q ginger}), чили ({Q chili}) и воду ({ML 60}).",
+     "ok": "Тесто как густая сметана, без комков."
+    },
+    {
+     "t": "Дай тесту постоять 10 мин, затем вмешай лимонный сок ({Q lemon}) и разрыхлитель ({Q bakingpowder}).",
+     "ok": "Тесто запенилось и стало пышным.",
+     "why": "Лимон с разрыхлителем дают пузыри, и дхокла получается лёгкой, как губка."
+    },
+    {
+     "tool": "Пароварка",
+     "t": "Сразу вылей тесто в форму и готовь на пару. {STEAM 15}",
+     "ok": "Зубочистка выходит сухой, пирог пружинит.",
+     "warn": "Нет пароварки — поставь форму на решётку в кастрюлю с кипящей водой и накрой крышкой."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "Прогрей кунжут ({Q sesame}) в масле ({Q oil}) 30 секунд и полей пирог.",
+     "fire": "mid",
+     "ok": "Кунжут потрескивает."
+    },
+    {
+     "t": "Нарежь пирог квадратами и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Пароварка — кастрюля с водой и решёткой под крышкой."
+   "swap": "Манку можно не добавлять. Кинзу — зелёным луком."
   },
   "en": {
    "prep": [
-    ["ginger", "grate"],
-    ["chili", "chop finely"],
-    ["cilantro", "chop"],
-    ["", "Grease a small tin that fits in your steamer."]
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Grease a small pan that fits in your steamer."
+    ]
    ],
    "steps": [
-    {"t": "Mix the chickpea flour ({Q chickpeaflour}), semolina ({Q semolina}), sugar ({Q sugar}), salt, yogurt ({Q yogurt}), ginger ({Q ginger}), chilli ({Q chili}) and water ({ML 60}).", "ok": "The batter is like thick sour cream, with no lumps."},
-    {"t": "Rest for 10 minutes, then stir in the lemon juice ({Q lemon}) and baking powder ({Q bakingpowder}).", "ok": "The batter has foamed up and turned airy.", "why": "Lemon and baking powder create bubbles so dhokla comes out light as a sponge."},
-    {"t": "Pour straight into the tin. {STEAM 15}", "ok": "A toothpick comes out clean and the cake springs back."},
-    {"t": "Warm the sesame ({Q sesame}) in the oil ({Q oil}) for 30 seconds and pour over the cake.", "fire": "mid", "ok": "The sesame crackles."},
-    {"t": "Cut into squares and sprinkle with the cilantro ({Q cilantro})."}
+    {
+     "tool": "Bowl, whisk",
+     "t": "Mix the chickpea flour ({Q chickpeaflour}), semolina ({Q semolina}), sugar ({Q sugar}), salt, yogurt ({Q yogurt}), ginger ({Q ginger}), chili ({Q chili}) and water ({ML 60}).",
+     "ok": "The batter is like thick sour cream, with no lumps."
+    },
+    {
+     "t": "Let the batter rest for 10 min, then stir in the lemon juice ({Q lemon}) and baking powder ({Q bakingpowder}).",
+     "ok": "The batter has foamed and puffed up.",
+     "why": "Lemon and baking powder create bubbles, so the dhokla comes out light and spongy."
+    },
+    {
+     "tool": "Steamer",
+     "t": "Pour the batter into the pan right away and steam. {STEAM 15}",
+     "ok": "A toothpick comes out clean and the cake springs back.",
+     "warn": "No steamer? Set the pan on a rack in a pot of boiling water and cover."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the sesame seeds ({Q sesame}) in the oil ({Q oil}) for 30 seconds and pour over the cake.",
+     "fire": "mid",
+     "ok": "The sesame crackles."
+    },
+    {
+     "t": "Cut into squares and sprinkle with cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "No steamer — a pot of water with a rack and a lid."
+   "swap": "You can skip the semolina. Cilantro — green onion."
   },
   "de": {
    "prep": [
-    ["ginger", "reiben"],
-    ["chili", "fein hacken"],
-    ["cilantro", "hacken"],
-    ["", "Eine kleine Form einfetten, die in den Dämpfer passt."]
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Eine kleine Form, die in den Dampfgarer passt, einfetten."
+    ]
    ],
    "steps": [
-    {"t": "Kichererbsenmehl ({Q chickpeaflour}), Grieß ({Q semolina}), Zucker ({Q sugar}), Salz, Joghurt ({Q yogurt}), Ingwer ({Q ginger}), Chili ({Q chili}) und Wasser ({ML 60}) verrühren.", "ok": "Der Teig ist wie dicker Schmand, ohne Klümpchen."},
-    {"t": "10 Minuten ruhen lassen, dann Zitronensaft ({Q lemon}) und Backpulver ({Q bakingpowder}) unterrühren.", "ok": "Der Teig schäumt auf und wird luftig.", "why": "Zitrone und Backpulver erzeugen Bläschen — Dhokla wird leicht wie ein Schwamm."},
-    {"t": "Sofort in die Form gießen. {STEAM 15}", "ok": "Ein Zahnstocher kommt sauber heraus, der Kuchen federt zurück."},
-    {"t": "Sesam ({Q sesame}) 30 Sekunden im Öl ({Q oil}) erhitzen und über den Kuchen gießen.", "fire": "mid", "ok": "Der Sesam knistert."},
-    {"t": "In Quadrate schneiden und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Schüssel, Schneebesen",
+     "t": "Kichererbsenmehl ({Q chickpeaflour}), Grieß ({Q semolina}), Zucker ({Q sugar}), Salz, Joghurt ({Q yogurt}), Ingwer ({Q ginger}), Chili ({Q chili}) und Wasser ({ML 60}) verrühren.",
+     "ok": "Der Teig ist dick wie Schmand, ohne Klümpchen."
+    },
+    {
+     "t": "Den Teig 10 Min. ruhen lassen, dann Zitronensaft ({Q lemon}) und Backpulver ({Q bakingpowder}) unterrühren.",
+     "ok": "Der Teig schäumt und ist luftig.",
+     "why": "Zitrone und Backpulver bilden Bläschen, so wird Dhokla locker wie ein Schwamm."
+    },
+    {
+     "tool": "Dampfgarer",
+     "t": "Den Teig sofort in die Form gießen und dämpfen. {STEAM 15}",
+     "ok": "Ein Zahnstocher bleibt sauber, der Kuchen federt.",
+     "warn": "Ohne Dampfgarer die Form auf ein Gitter in einen Topf mit kochendem Wasser stellen und zudecken."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Den Sesam ({Q sesame}) 30 Sekunden im Öl ({Q oil}) erhitzen und über den Kuchen gießen.",
+     "fire": "mid",
+     "ok": "Der Sesam knistert."
+    },
+    {
+     "t": "In Quadrate schneiden und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Ohne Dämpfer — Topf mit Wasser, Gitter und Deckel."
+   "swap": "Den Grieß kann man weglassen. Koriander — Frühlingszwiebel."
   }
  },
  "wb-grilled-portobello": {
   "ru": {
    "prep": [
-    ["mushrooms", "бери крупные шляпки; протри и удали ножки"],
-    ["garlic", "натри"],
-    ["feta", "раскроши"],
-    ["arugula", "промой"]
+    [
+     "mushrooms",
+     "возьми крупные шляпки, протри и удали ножки"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "feta",
+     "раскроши"
+    ],
+    [
+     "arugula",
+     "промой и обсуши"
+    ]
    ],
    "steps": [
-    {"t": "Смешай масло ({Q oil}), чеснок ({Q garlic}), травы, соль и каплю уксуса."},
-    {"t": "Смажь шляпки грибов ({Q mushrooms}) со всех сторон. {GRILL 8}", "sub": ["Сначала пластинками вниз 4 минуты, затем переверни."], "ok": "Грибы мягкие, сочные, с полосками от гриля.", "why": "Крупные шляпки на гриле по текстуре похожи на мясо."},
-    {"t": "Выложи на рукколу ({Q arugula})."},
-    {"t": "Раскроши сверху фету ({Q feta}) и поперчи."}
+    {
+     "tool": "Миска",
+     "t": "Смешай масло ({Q oil}), чеснок ({Q garlic}), травы, соль и каплю уксуса."
+    },
+    {
+     "tool": "Кисточка, гриль-сковорода",
+     "t": "Смажь шляпки грибов ({Q mushrooms}) со всех сторон и жарь на гриле. {GRILL 8}",
+     "fire": "midhigh",
+     "sub": [
+      "Сначала 4 мин пластинками вниз, затем переверни."
+     ],
+     "ok": "Грибы мягкие и сочные, с полосками от гриля.",
+     "why": "Крупные шляпки на гриле по текстуре похожи на мясо."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Выложи грибы на рукколу ({Q arugula})."
+    },
+    {
+     "t": "Раскроши сверху фету ({Q feta}) и поперчи."
+    }
    ],
-   "swap": "Подавай в булочке как бургер. Фета — пармезаном."
+   "swap": "Можно подать в булочке, как бургер. Фету — пармезаном."
   },
   "en": {
    "prep": [
-    ["mushrooms", "use large caps; wipe and remove the stalks"],
-    ["garlic", "grate"],
-    ["feta", "crumble"],
-    ["arugula", "rinse"]
+    [
+     "mushrooms",
+     "use large caps; wipe clean and remove the stems"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "feta",
+     "crumble"
+    ],
+    [
+     "arugula",
+     "wash and dry"
+    ]
    ],
    "steps": [
-    {"t": "Mix the oil ({Q oil}), garlic ({Q garlic}), herbs, salt and a drop of vinegar."},
-    {"t": "Brush the mushroom caps ({Q mushrooms}) all over. {GRILL 8}", "sub": ["Gill side down for 4 minutes first, then turn."], "ok": "The mushrooms are soft and juicy with grill marks.", "why": "Big grilled caps have a meaty texture."},
-    {"t": "Lay on the arugula ({Q arugula})."},
-    {"t": "Crumble the feta ({Q feta}) over the top and season with pepper."}
+    {
+     "tool": "Bowl",
+     "t": "Mix the oil ({Q oil}), garlic ({Q garlic}), herbs, salt and a drop of vinegar."
+    },
+    {
+     "tool": "Pastry brush, grill pan",
+     "t": "Brush the mushroom caps ({Q mushrooms}) all over and grill. {GRILL 8}",
+     "fire": "midhigh",
+     "sub": [
+      "Grill gill side down for 4 min, then flip."
+     ],
+     "ok": "The mushrooms are tender and juicy with grill marks.",
+     "why": "Grilled large caps have an almost meaty texture."
+    },
+    {
+     "tool": "Plate",
+     "t": "Arrange the mushrooms on the arugula ({Q arugula})."
+    },
+    {
+     "t": "Crumble the feta ({Q feta}) on top and season with pepper."
+    }
    ],
-   "swap": "Serve in a bun as a burger. Feta — parmesan."
+   "swap": "Serve in a bun like a burger. Feta — parmesan."
   },
   "de": {
    "prep": [
-    ["mushrooms", "große Hüte nehmen; abwischen und Stiele entfernen"],
-    ["garlic", "reiben"],
-    ["feta", "zerbröseln"],
-    ["arugula", "waschen"]
+    [
+     "mushrooms",
+     "große Köpfe nehmen, säubern und die Stiele entfernen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "feta",
+     "zerbröseln"
+    ],
+    [
+     "arugula",
+     "waschen und trocken schleudern"
+    ]
    ],
    "steps": [
-    {"t": "Öl ({Q oil}), Knoblauch ({Q garlic}), Kräuter, Salz und einen Tropfen Essig verrühren."},
-    {"t": "Die Pilzhüte ({Q mushrooms}) rundum bestreichen. {GRILL 8}", "sub": ["Zuerst 4 Minuten mit den Lamellen nach unten, dann wenden."], "ok": "Die Pilze sind weich und saftig, mit Grillstreifen.", "why": "Große gegrillte Hüte haben eine fleischähnliche Konsistenz."},
-    {"t": "Auf die Rucola ({Q arugula}) legen."},
-    {"t": "Feta ({Q feta}) darüberbröseln und pfeffern."}
+    {
+     "tool": "Schüssel",
+     "t": "Öl ({Q oil}), Knoblauch ({Q garlic}), Kräuter, Salz und einen Spritzer Essig verrühren."
+    },
+    {
+     "tool": "Pinsel, Grillpfanne",
+     "t": "Die Pilzköpfe ({Q mushrooms}) rundum bestreichen und grillen. {GRILL 8}",
+     "fire": "midhigh",
+     "sub": [
+      "Zuerst 4 Min. mit den Lamellen nach unten, dann wenden."
+     ],
+     "ok": "Die Pilze sind weich und saftig, mit Grillstreifen.",
+     "why": "Gegrillte große Pilzköpfe haben eine fast fleischige Konsistenz."
+    },
+    {
+     "tool": "Teller",
+     "t": "Die Pilze auf dem Rucola ({Q arugula}) anrichten."
+    },
+    {
+     "t": "Den Feta ({Q feta}) darüberbröseln und pfeffern."
+    }
    ],
    "swap": "Im Brötchen als Burger servieren. Feta — Parmesan."
   }
@@ -152,172 +449,496 @@
  "wb-agedashi-tofu": {
   "ru": {
    "prep": [
-    ["tofu", "нарежь кубиками 3 см и хорошо промокни полотенцем"],
-    ["radish", "натри мелко и слегка отожми"],
-    ["ginger", "натри"],
-    ["greenonion", "мелко порежь"],
-    ["", "Разведи бульон: {ML 100} горячей воды с бульонным кубиком."]
+    [
+     "tofu",
+     "нарежь кубиками 3 см и хорошо промокни полотенцем"
+    ],
+    [
+     "radish",
+     "натри на мелкой тёрке и слегка отожми"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 100} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обваляй тофу ({Q tofu}) в крахмале ({Q starch}), стряхни лишнее.", "why": "Крахмал даёт тонкую хрустящую корочку, которая потом становится шелковистой в бульоне."},
-    {"t": "Сбрызни маслом ({Q oil}). {AIR 200 12}", "sub": ["Переверни на середине."], "ok": "Корочка светло-золотистая и хрустящая."},
-    {"t": "Прогрей бульон с соевым соусом ({Q soy}).", "fire": "low"},
-    {"t": "Выложи тофу в миску и полей бульоном прямо перед подачей."},
-    {"t": "Сверху положи тёртый редис ({Q radish}), имбирь ({Q ginger}) и зелёный лук ({Q greenonion})."}
+    {
+     "tool": "Тарелка",
+     "t": "Обваляй тофу ({Q tofu}) в крахмале ({Q starch}) и стряхни лишнее.",
+     "why": "Крахмал даёт тонкую хрустящую корочку, которая в бульоне становится шелковистой."
+    },
+    {
+     "tool": "Аэрогриль",
+     "t": "Сбрызни тофу маслом ({Q oil}) и выложи в корзину. {AIR 200 12}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Корочка светло-золотистая и хрустящая.",
+     "warn": "Нет аэрогриля — обжарь тофу на сковороде в масле."
+    },
+    {
+     "tool": "Ковшик",
+     "t": "Прогрей бульон с соевым соусом ({Q soy}).",
+     "fire": "low"
+    },
+    {
+     "tool": "Глубокие миски",
+     "t": "Выложи тофу в миски и полей бульоном прямо перед подачей."
+    },
+    {
+     "t": "Положи сверху тёртый редис ({Q radish}), имбирь ({Q ginger}) и зелёный лук ({Q greenonion})."
+    }
    ],
-   "swap": "Редис — дайконом, как в оригинале. Аэрогриль — сковорода с маслом."
+   "swap": "Редис — дайконом, как в оригинале."
   },
   "en": {
    "prep": [
-    ["tofu", "cut into 3 cm cubes and press well with a towel"],
-    ["radish", "grate finely and squeeze lightly"],
-    ["ginger", "grate"],
-    ["greenonion", "chop finely"],
-    ["", "Make the stock: {ML 100} hot water with a stock cube."]
+    [
+     "tofu",
+     "cut into 3 cm cubes and pat very dry with a towel"
+    ],
+    [
+     "radish",
+     "grate finely and squeeze lightly"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 100} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Coat the tofu ({Q tofu}) in the starch ({Q starch}), shaking off the excess.", "why": "Starch gives a thin crisp crust that turns silky in the broth."},
-    {"t": "Spray with the oil ({Q oil}). {AIR 200 12}", "sub": ["Turn halfway."], "ok": "The crust is pale golden and crisp."},
-    {"t": "Warm the stock with the soy sauce ({Q soy}).", "fire": "low"},
-    {"t": "Put the tofu in a bowl and pour over the broth just before serving."},
-    {"t": "Top with the grated radish ({Q radish}), ginger ({Q ginger}) and green onion ({Q greenonion})."}
+    {
+     "tool": "Plate",
+     "t": "Dredge the tofu ({Q tofu}) in the starch ({Q starch}) and shake off the excess.",
+     "why": "Starch gives a thin, crisp crust that turns silky in the broth."
+    },
+    {
+     "tool": "Air fryer",
+     "t": "Drizzle the tofu with the oil ({Q oil}) and put in the basket. {AIR 200 12}",
+     "sub": [
+      "Turn halfway through."
+     ],
+     "ok": "The crust is pale golden and crisp.",
+     "warn": "No air fryer? Pan-fry the tofu in oil."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the stock with the soy sauce ({Q soy}).",
+     "fire": "low"
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Put the tofu in bowls and pour over the broth just before serving."
+    },
+    {
+     "t": "Top with the grated radish ({Q radish}), ginger ({Q ginger}) and green onion ({Q greenonion})."
+    }
    ],
-   "swap": "Radish — daikon, as in the original. No air fryer — a pan with oil."
+   "swap": "Radish — daikon, as in the original."
   },
   "de": {
    "prep": [
-    ["tofu", "in 3 cm große Würfel schneiden und gut mit einem Tuch auspressen"],
-    ["radish", "fein reiben und leicht ausdrücken"],
-    ["ginger", "reiben"],
-    ["greenonion", "fein hacken"],
-    ["", "Brühe ansetzen: {ML 100} heißes Wasser mit Brühwürfel."]
+    [
+     "tofu",
+     "in 3 cm große Würfel schneiden und mit einem Tuch gründlich trocken tupfen"
+    ],
+    [
+     "radish",
+     "fein reiben und leicht ausdrücken"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 100} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Tofu ({Q tofu}) in Stärke ({Q starch}) wenden und Überschuss abklopfen.", "why": "Stärke ergibt eine dünne, knusprige Hülle, die in der Brühe seidig wird."},
-    {"t": "Mit Öl ({Q oil}) besprühen. {AIR 200 12}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Hülle ist hellgolden und knusprig."},
-    {"t": "Brühe mit Sojasoße ({Q soy}) erwärmen.", "fire": "low"},
-    {"t": "Tofu in eine Schale geben und erst kurz vor dem Servieren mit Brühe übergießen."},
-    {"t": "Mit geriebenen Radieschen ({Q radish}), Ingwer ({Q ginger}) und Frühlingszwiebel ({Q greenonion}) belegen."}
+    {
+     "tool": "Teller",
+     "t": "Den Tofu ({Q tofu}) in Stärke ({Q starch}) wenden und überschüssige abklopfen.",
+     "why": "Stärke ergibt eine dünne, knusprige Kruste, die in der Brühe seidig wird."
+    },
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Den Tofu mit Öl ({Q oil}) beträufeln und in den Korb legen. {AIR 200 12}",
+     "sub": [
+      "Nach der Hälfte wenden."
+     ],
+     "ok": "Die Kruste ist hellgolden und knusprig.",
+     "warn": "Ohne Heißluftfritteuse den Tofu in der Pfanne in Öl braten."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Die Brühe mit der Sojasoße ({Q soy}) erwärmen.",
+     "fire": "low"
+    },
+    {
+     "tool": "Tiefe Schalen",
+     "t": "Den Tofu in Schalen geben und erst kurz vor dem Servieren mit Brühe übergießen."
+    },
+    {
+     "t": "Mit geriebenem Rettich ({Q radish}), Ingwer ({Q ginger}) und Frühlingszwiebel ({Q greenonion}) belegen."
+    }
    ],
-   "swap": "Radieschen — Rettich, wie im Original. Ohne Heißluftfritteuse — Pfanne mit Öl."
+   "swap": "Radieschen — Daikon-Rettich, wie im Original."
   }
  },
  "wb-dahi-baingan": {
   "ru": {
    "prep": [
-    ["eggplant", "нарежь кружками 1 см и посоли"]
+    [
+     "eggplant",
+     "нарежь кружками 1 см и посоли"
+    ]
    ],
    "steps": [
-    {"t": "Смажь баклажан ({Q eggplant}) большей частью масла ({Q oil}). {AIR 200 12}", "sub": ["Переверни на середине."], "ok": "Кружки мягкие и золотистые."},
-    {"t": "Взбей йогурт ({Q yogurt}) с сахаром ({Q sugar}), солью и 2 ложками воды до гладкости.", "why": "Капля сахара смягчает кислоту йогурта."},
-    {"t": "Прогрей зиру и хлопья чили в оставшемся масле 20 секунд.", "fire": "mid", "ok": "Зира потрескивает и пахнет."},
-    {"t": "Выложи баклажан, полей йогуртом и сверху пряным маслом.", "par": "Подают тёплым или холодным, к рису или лепёшкам."}
+    {
+     "tool": "Кисточка, аэрогриль",
+     "t": "Смажь баклажан ({Q eggplant}) большей частью масла ({Q oil 0.8}) и выложи в корзину. {AIR 200 12}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Кружки мягкие и золотистые.",
+     "warn": "Нет аэрогриля — жарь на сковороде по 3 мин с каждой стороны."
+    },
+    {
+     "tool": "Миска, венчик",
+     "t": "Взбей йогурт ({Q yogurt}) с сахаром ({Q sugar}), солью и 2 ст. л. воды до гладкости.",
+     "why": "Капля сахара смягчает кислоту йогурта."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "Прогрей зиру и хлопья чили в оставшемся масле ({Q oil 0.2}) 20 секунд.",
+     "fire": "mid",
+     "ok": "Зира потрескивает и дала аромат."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Выложи баклажан, полей йогуртом, а сверху — пряным маслом.",
+     "par": "Блюдо подают тёплым или холодным, к рису или лепёшкам."
+    }
    ],
-   "swap": "Добавь мяту или кинзу. Аэрогриль — сковорода, по 3 минуты с каждой стороны."
+   "swap": "Можно добавить мяту или кинзу."
   },
   "en": {
    "prep": [
-    ["eggplant", "slice 1 cm thick and salt"]
+    [
+     "eggplant",
+     "slice into 1 cm rounds and salt"
+    ]
    ],
    "steps": [
-    {"t": "Brush the eggplant ({Q eggplant}) with most of the oil ({Q oil}). {AIR 200 12}", "sub": ["Turn halfway."], "ok": "The slices are soft and golden."},
-    {"t": "Whisk the yogurt ({Q yogurt}) with the sugar ({Q sugar}), salt and 2 spoons of water until smooth.", "why": "A pinch of sugar softens the yogurt’s tang."},
-    {"t": "Warm the cumin and chilli flakes in the remaining oil for 20 seconds.", "fire": "mid", "ok": "The cumin crackles and smells."},
-    {"t": "Arrange the eggplant, pour over the yogurt and drizzle with the spiced oil.", "par": "Serve warm or cold, with rice or flatbreads."}
+    {
+     "tool": "Pastry brush, air fryer",
+     "t": "Brush the eggplant ({Q eggplant}) with most of the oil ({Q oil 0.8}) and put in the basket. {AIR 200 12}",
+     "sub": [
+      "Turn halfway through."
+     ],
+     "ok": "The slices are soft and golden.",
+     "warn": "No air fryer? Pan-fry 3 min per side."
+    },
+    {
+     "tool": "Bowl, whisk",
+     "t": "Whisk the yogurt ({Q yogurt}) with the sugar ({Q sugar}), salt and 2 tbsp water until smooth.",
+     "why": "A touch of sugar softens the yogurt's tang."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the cumin and chili flakes in the remaining oil ({Q oil 0.2}) for 20 seconds.",
+     "fire": "mid",
+     "ok": "The cumin crackles and is fragrant."
+    },
+    {
+     "tool": "Plate",
+     "t": "Arrange the eggplant, spoon over the yogurt and drizzle with the spiced oil.",
+     "par": "Serve warm or cold, with rice or flatbread."
+    }
    ],
-   "swap": "Add mint or cilantro. No air fryer — a pan, 3 minutes each side."
+   "swap": "Add mint or cilantro."
   },
   "de": {
    "prep": [
-    ["eggplant", "in 1 cm dicke Scheiben schneiden und salzen"]
+    [
+     "eggplant",
+     "in 1 cm dicke Scheiben schneiden und salzen"
+    ]
    ],
    "steps": [
-    {"t": "Aubergine ({Q eggplant}) mit dem Großteil des Öls ({Q oil}) bestreichen. {AIR 200 12}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Scheiben sind weich und goldbraun."},
-    {"t": "Joghurt ({Q yogurt}) mit Zucker ({Q sugar}), Salz und 2 Löffeln Wasser glatt rühren.", "why": "Eine Prise Zucker mildert die Säure des Joghurts."},
-    {"t": "Kreuzkümmel und Chiliflocken 20 Sekunden im restlichen Öl erhitzen.", "fire": "mid", "ok": "Der Kreuzkümmel knistert und duftet."},
-    {"t": "Aubergine anrichten, mit Joghurt übergießen und mit dem Gewürzöl beträufeln.", "par": "Warm oder kalt servieren, zu Reis oder Fladenbrot."}
+    {
+     "tool": "Pinsel, Heißluftfritteuse",
+     "t": "Die Aubergine ({Q eggplant}) mit dem Großteil des Öls ({Q oil 0.8}) bestreichen und in den Korb legen. {AIR 200 12}",
+     "sub": [
+      "Nach der Hälfte wenden."
+     ],
+     "ok": "Die Scheiben sind weich und goldbraun.",
+     "warn": "Ohne Heißluftfritteuse in der Pfanne pro Seite 3 Min. braten."
+    },
+    {
+     "tool": "Schüssel, Schneebesen",
+     "t": "Joghurt ({Q yogurt}) mit Zucker ({Q sugar}), Salz und 2 EL Wasser glatt rühren.",
+     "why": "Etwas Zucker mildert die Säure des Joghurts."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Kreuzkümmel und Chiliflocken 20 Sekunden im restlichen Öl ({Q oil 0.2}) erhitzen.",
+     "fire": "mid",
+     "ok": "Der Kreuzkümmel knistert und duftet."
+    },
+    {
+     "tool": "Teller",
+     "t": "Die Aubergine anrichten, mit Joghurt übergießen und mit dem Gewürzöl beträufeln.",
+     "par": "Warm oder kalt servieren, zu Reis oder Fladenbrot."
+    }
    ],
-   "swap": "Minze oder Koriander dazu. Ohne Heißluftfritteuse — Pfanne, je Seite 3 Minuten."
+   "swap": "Minze oder Koriander dazugeben."
   }
  },
  "wb-chukauni": {
   "ru": {
    "prep": [
-    ["potato", "вымой, не очищая"],
-    ["onion", "нарежь очень мелко"],
-    ["chili", "мелко порежь"],
-    ["cilantro", "порежь"]
+    [
+     "potato",
+     "вымой, не очищая"
+    ],
+    [
+     "onion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Отвари картофель ({Q potato}) в мундире. {BOIL 15}", "fire": "mid", "sub": ["Остуди, очисти и нарежь кубиками 2 см."]},
-    {"t": "Смешай картофель с йогуртом ({Q yogurt}), луком ({Q onion}), чили ({Q chili}) и солью."},
-    {"t": "Прогрей куркуму и хлопья чили в масле ({Q oil}) 20 секунд и сразу влей в салат.", "fire": "mid", "ok": "Масло стало ярко-жёлтым и зашипело на йогурте.", "why": "Горячее пряное масло — это «тадка»: она окрашивает салат и даёт аромат."},
-    {"t": "Перемешай и посыпь кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Отвари картофель ({Q potato}) в мундире. {BOIL 15}",
+     "fire": "mid",
+     "sub": [
+      "Остуди, очисти и нарежь кубиками 2 см."
+     ],
+     "ok": "Нож входит в картофель легко."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай картофель с йогуртом ({Q yogurt}), луком ({Q onion}), чили ({Q chili}) и солью."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "Прогрей куркуму и хлопья чили в масле ({Q oil}) 20 секунд и сразу влей в салат.",
+     "fire": "mid",
+     "ok": "Масло стало ярко-жёлтым и зашипело на йогурте.",
+     "why": "Горячее пряное масло — это тадка: она окрашивает салат и даёт аромат."
+    },
+    {
+     "t": "Перемешай и посыпь кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь огурец или горошек. Йогурт — кефиром погуще."
+   "swap": "Можно добавить огурец или горошек. Йогурт — густым кефиром."
   },
   "en": {
    "prep": [
-    ["potato", "wash, leaving the skin on"],
-    ["onion", "chop very finely"],
-    ["chili", "chop finely"],
-    ["cilantro", "chop"]
+    [
+     "potato",
+     "scrub, leaving the skin on"
+    ],
+    [
+     "onion",
+     "dice very finely"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Boil the potatoes ({Q potato}) in their skins. {BOIL 15}", "fire": "mid", "sub": ["Cool, peel and cut into 2 cm cubes."]},
-    {"t": "Mix the potatoes with the yogurt ({Q yogurt}), onion ({Q onion}), chilli ({Q chili}) and salt."},
-    {"t": "Warm the turmeric and chilli flakes in the oil ({Q oil}) for 20 seconds and pour straight into the salad.", "fire": "mid", "ok": "The oil has turned bright yellow and sizzles on the yogurt.", "why": "Hot spiced oil is a “tadka”: it colours the salad and adds aroma."},
-    {"t": "Mix and sprinkle with the cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot",
+     "t": "Boil the potatoes ({Q potato}) in their skins. {BOIL 15}",
+     "fire": "mid",
+     "sub": [
+      "Cool, peel and cut into 2 cm cubes."
+     ],
+     "ok": "The potatoes are tender when pierced."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the potatoes with the yogurt ({Q yogurt}), onion ({Q onion}), chili ({Q chili}) and salt."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Warm the turmeric and chili flakes in the oil ({Q oil}) for 20 seconds and pour straight over the salad.",
+     "fire": "mid",
+     "ok": "The oil has turned bright yellow and sizzles on the yogurt.",
+     "why": "Hot spiced oil is a tadka: it colors the salad and adds aroma."
+    },
+    {
+     "t": "Toss and sprinkle with cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Add cucumber or peas. Yogurt — thick kefir."
   },
   "de": {
    "prep": [
-    ["potato", "waschen, ungeschält lassen"],
-    ["onion", "sehr fein hacken"],
-    ["chili", "fein hacken"],
-    ["cilantro", "hacken"]
+    [
+     "potato",
+     "abbürsten, nicht schälen"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffeln ({Q potato}) mit Schale kochen. {BOIL 15}", "fire": "mid", "sub": ["Abkühlen, schälen und in 2 cm große Würfel schneiden."]},
-    {"t": "Kartoffeln mit Joghurt ({Q yogurt}), Zwiebel ({Q onion}), Chili ({Q chili}) und Salz mischen."},
-    {"t": "Kurkuma und Chiliflocken 20 Sekunden im Öl ({Q oil}) erhitzen und sofort in den Salat gießen.", "fire": "mid", "ok": "Das Öl ist leuchtend gelb und zischt auf dem Joghurt.", "why": "Heißes Gewürzöl ist eine „Tadka“: es färbt den Salat und gibt Aroma."},
-    {"t": "Mischen und mit Koriander ({Q cilantro}) bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit Schale kochen. {BOIL 15}",
+     "fire": "mid",
+     "sub": [
+      "Abkühlen lassen, pellen und in 2 cm große Würfel schneiden."
+     ],
+     "ok": "Die Kartoffeln lassen sich leicht einstechen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Kartoffeln mit Joghurt ({Q yogurt}), Zwiebel ({Q onion}), Chili ({Q chili}) und Salz mischen."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "Kurkuma und Chiliflocken 20 Sekunden im Öl ({Q oil}) erhitzen und sofort über den Salat gießen.",
+     "fire": "mid",
+     "ok": "Das Öl ist leuchtend gelb und zischt auf dem Joghurt.",
+     "why": "Heißes Gewürzöl ist ein Tadka: Es färbt den Salat und gibt Aroma."
+    },
+    {
+     "t": "Durchmischen und mit Koriander ({Q cilantro}) bestreuen."
+    }
    ],
-   "swap": "Gurke oder Erbsen dazu. Joghurt — dicker Kefir."
+   "swap": "Gurke oder Erbsen dazugeben. Joghurt — dicker Kefir."
   }
  },
  "wb-pineapple-yogurt": {
   "ru": {
    "prep": [
-    ["pineapple", "слей сироп и обсуши кусочки бумажным полотенцем"]
+    [
+     "pineapple",
+     "слей сироп и обсуши кусочки бумажным полотенцем"
+    ]
    ],
    "steps": [
-    {"t": "Растопи масло ({Q butter}) с мёдом ({Q honey}), добавь ананас ({Q pineapple}) и щепотку ванили. {FRY 5}", "fire": "mid", "sub": ["Переворачивай кусочки, чтобы карамелизовались со всех сторон."], "ok": "Ананас золотисто-янтарный и блестит.", "why": "Сухой ананас карамелизуется, мокрый — просто варится."},
-    {"t": "Дай немного остыть, 2–3 минуты."},
-    {"t": "Подавай с йогуртом ({Q yogurt}), посыпав корицей."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) с мёдом ({Q honey}), добавь ананас ({Q pineapple}) и щепотку ванили. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Переворачивай кусочки, чтобы они карамелизовались со всех сторон."
+     ],
+     "ok": "Ананас золотисто-янтарный и блестит.",
+     "why": "Сухой ананас карамелизуется, а мокрый — просто варится."
+    },
+    {
+     "t": "Дай ананасу немного остыть, 2–3 мин."
+    },
+    {
+     "tool": "Пиалы",
+     "t": "Подавай с йогуртом ({Q yogurt}) и посыпь корицей."
+    }
    ],
    "swap": "Ананас — бананом или яблоком. Йогурт — мороженым."
   },
   "en": {
    "prep": [
-    ["pineapple", "drain off the syrup and pat dry with paper towel"]
+    [
+     "pineapple",
+     "drain off the syrup and pat the pieces dry with paper towels"
+    ]
    ],
    "steps": [
-    {"t": "Melt the butter ({Q butter}) with the honey ({Q honey}) and add the pineapple ({Q pineapple}) and a pinch of vanilla. {FRY 5}", "fire": "mid", "sub": ["Turn the pieces so they caramelise all over."], "ok": "The pineapple is golden amber and glossy.", "why": "Dry pineapple caramelises; wet pineapple just stews."},
-    {"t": "Let it cool slightly, 2–3 minutes."},
-    {"t": "Serve with the yogurt ({Q yogurt}), sprinkled with cinnamon."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Melt the butter ({Q butter}) with the honey ({Q honey}) and add the pineapple ({Q pineapple}) and a pinch of vanilla. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Turn the pieces so they caramelize on all sides."
+     ],
+     "ok": "The pineapple is golden amber and glossy.",
+     "why": "Dry pineapple caramelizes; wet pineapple just stews."
+    },
+    {
+     "t": "Let it cool slightly, 2–3 min."
+    },
+    {
+     "tool": "Bowls",
+     "t": "Serve with the yogurt ({Q yogurt}), sprinkled with cinnamon."
+    }
    ],
    "swap": "Pineapple — banana or apple. Yogurt — ice cream."
   },
   "de": {
    "prep": [
-    ["pineapple", "Sirup abgießen und mit Küchenpapier trocken tupfen"]
+    [
+     "pineapple",
+     "den Sirup abgießen und die Stücke mit Küchenpapier trocken tupfen"
+    ]
    ],
    "steps": [
-    {"t": "Butter ({Q butter}) mit Honig ({Q honey}) zerlassen, Ananas ({Q pineapple}) und eine Prise Vanille dazugeben. {FRY 5}", "fire": "mid", "sub": ["Die Stücke wenden, damit sie rundum karamellisieren."], "ok": "Die Ananas ist goldbernsteinfarben und glänzt.", "why": "Trockene Ananas karamellisiert, nasse kocht nur."},
-    {"t": "2–3 Minuten etwas abkühlen lassen."},
-    {"t": "Mit Joghurt ({Q yogurt}) servieren und mit Zimt bestreuen."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Die Butter ({Q butter}) mit dem Honig ({Q honey}) schmelzen, Ananas ({Q pineapple}) und eine Prise Vanille zugeben. {FRY 5}",
+     "fire": "mid",
+     "sub": [
+      "Die Stücke wenden, damit sie rundum karamellisieren."
+     ],
+     "ok": "Die Ananas ist goldbernsteinfarben und glänzt.",
+     "why": "Trockene Ananas karamellisiert, nasse kocht nur."
+    },
+    {
+     "t": "2–3 Min. etwas abkühlen lassen."
+    },
+    {
+     "tool": "Schälchen",
+     "t": "Mit Joghurt ({Q yogurt}) servieren und mit Zimt bestreuen."
+    }
    ],
    "swap": "Ananas — Banane oder Apfel. Joghurt — Eis."
   }
@@ -325,90 +946,237 @@
  "wb-marinated-cucumbers": {
   "ru": {
    "prep": [
-    ["cucumber", "нарежь тонкими кружками 3 мм"],
-    ["onion", "нарежь тонкими полукольцами"],
-    ["dill", "порежь"]
+    [
+     "cucumber",
+     "нарежь тонкими кружками 3 мм"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смешай 2 ложки уксуса, 3 ложки воды, сахар ({Q sugar}), соль и масло ({Q oil}) до растворения сахара."},
-    {"t": "Залей огурцы ({Q cucumber}) и лук ({Q onion}) маринадом, добавь укроп ({Q dill}) и перемешай.", "why": "Тонкая нарезка — маринад пропитывает огурцы за час, а не за сутки."},
-    {"t": "Убери в холодильник минимум на час.", "ok": "Огурцы хрустящие, кисло-сладкие, лук стал мягче.", "par": "В закрытой банке хранятся 4 дня — к мясу, картофелю, бутербродам."}
+    {
+     "tool": "Миска",
+     "t": "Размешай 2 ст. л. уксуса, 3 ст. л. воды, сахар ({Q sugar}), соль и масло ({Q oil}), пока сахар не растворится."
+    },
+    {
+     "tool": "Банка или контейнер",
+     "t": "Залей огурцы ({Q cucumber}) и лук ({Q onion}) маринадом, добавь укроп ({Q dill}) и перемешай.",
+     "why": "Тонко нарезанные огурцы пропитываются маринадом за час, а не за сутки."
+    },
+    {
+     "tool": "Холодильник",
+     "t": "Убери в холодильник минимум на 1 ч.",
+     "ok": "Огурцы хрустящие и кисло-сладкие, лук стал мягче.",
+     "par": "В закрытой банке огурцы хранятся 4 дня — к мясу, картофелю и бутербродам."
+    }
    ],
-   "swap": "Добавь чеснок или горчичные зёрна."
+   "swap": "Можно добавить чеснок или горчичные зёрна."
   },
   "en": {
    "prep": [
-    ["cucumber", "slice thinly (3 mm)"],
-    ["onion", "slice thinly"],
-    ["dill", "chop"]
+    [
+     "cucumber",
+     "slice into thin 3 mm rounds"
+    ],
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Mix 2 spoons of vinegar, 3 spoons of water, the sugar ({Q sugar}), salt and oil ({Q oil}) until the sugar dissolves."},
-    {"t": "Pour the marinade over the cucumber ({Q cucumber}) and onion ({Q onion}), add the dill ({Q dill}) and toss.", "why": "Thin slices pickle in an hour, not a day."},
-    {"t": "Chill for at least an hour.", "ok": "The cucumbers are crisp and sweet-sour and the onion has softened.", "par": "Keeps 4 days in a closed jar — for meat, potatoes and sandwiches."}
+    {
+     "tool": "Bowl",
+     "t": "Stir 2 tbsp vinegar, 3 tbsp water, the sugar ({Q sugar}), salt and oil ({Q oil}) until the sugar dissolves."
+    },
+    {
+     "tool": "Jar or container",
+     "t": "Pour the marinade over the cucumber ({Q cucumber}) and onion ({Q onion}), add the dill ({Q dill}) and toss.",
+     "why": "Thinly sliced, the cucumbers soak up the marinade in an hour rather than a day."
+    },
+    {
+     "tool": "Fridge",
+     "t": "Chill for at least 1 hour.",
+     "ok": "The cucumbers are crisp and sweet-sour and the onion has mellowed.",
+     "par": "Keeps for 4 days in a closed jar — great with meat, potatoes and sandwiches."
+    }
    ],
    "swap": "Add garlic or mustard seeds."
   },
   "de": {
    "prep": [
-    ["cucumber", "in dünne 3-mm-Scheiben schneiden"],
-    ["onion", "in dünne Halbringe schneiden"],
-    ["dill", "hacken"]
+    [
+     "cucumber",
+     "in 3 mm dünne Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "2 Löffel Essig, 3 Löffel Wasser, Zucker ({Q sugar}), Salz und Öl ({Q oil}) verrühren, bis sich der Zucker löst."},
-    {"t": "Marinade über Gurken ({Q cucumber}) und Zwiebel ({Q onion}) gießen, Dill ({Q dill}) dazugeben und mischen.", "why": "Dünne Scheiben ziehen in einer Stunde durch, nicht erst nach einem Tag."},
-    {"t": "Mindestens eine Stunde kühlen.", "ok": "Die Gurken sind knackig und süßsauer, die Zwiebel ist weicher.", "par": "Im geschlossenen Glas 4 Tage haltbar — zu Fleisch, Kartoffeln und Broten."}
+    {
+     "tool": "Schüssel",
+     "t": "2 EL Essig, 3 EL Wasser, Zucker ({Q sugar}), Salz und Öl ({Q oil}) verrühren, bis sich der Zucker gelöst hat."
+    },
+    {
+     "tool": "Glas oder Dose",
+     "t": "Gurke ({Q cucumber}) und Zwiebel ({Q onion}) mit der Marinade übergießen, Dill ({Q dill}) zugeben und mischen.",
+     "why": "Dünn geschnitten ziehen die Gurken in einer Stunde statt in einem Tag durch."
+    },
+    {
+     "tool": "Kühlschrank",
+     "t": "Mindestens 1 Std. kalt stellen.",
+     "ok": "Die Gurken sind knackig und süßsauer, die Zwiebel ist milder geworden.",
+     "par": "Hält sich im geschlossenen Glas 4 Tage — passt zu Fleisch, Kartoffeln und Broten."
+    }
    ],
-   "swap": "Knoblauch oder Senfkörner dazu."
+   "swap": "Knoblauch oder Senfkörner dazugeben."
   }
  },
  "wb-shrimp-bruschetta": {
   "ru": {
    "prep": [
-    ["baguette", "нарежь наискосок ломтиками 1,5 см"],
-    ["shrimp", "очисти и обсуши"],
-    ["garlic", "нарежь тонко"],
-    ["parsley", "мелко порежь"],
-    ["tomato", "нарежь тонкими кружками"]
+    [
+     "baguette",
+     "нарежь наискосок ломтиками 1,5 см"
+    ],
+    [
+     "shrimp",
+     "очисти и обсуши"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь тонкими кружками"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q baguette})."], "ok": "Ломтики хрустят снаружи."},
-    {"t": "Обжарь креветки ({Q shrimp}) с чесноком на масле ({Q oil}). {FRY 3}", "fire": "midhigh", "ok": "Креветки розовые и закрутились в «С»."},
-    {"t": "Сбрызни лимоном ({Q lemon}), посоли, поперчи и вмешай петрушку ({Q parsley})."},
-    {"t": "Выложи на хлеб кружки помидора ({Q tomato}), сверху креветки, полей соком со сковороды.", "why": "Чесночное масло со сковороды пропитает хлеб — не оставляй его."}
+    {
+     "t": "Подсуши хлеб ({Q baguette}). {TOAST}",
+     "ok": "Ломтики хрустят снаружи."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь креветки ({Q shrimp}) с чесноком. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Креветки розовые и свернулись в букву «С»."
+    },
+    {
+     "t": "Сбрызни лимонным соком ({Q lemon}), посоли, поперчи и вмешай петрушку ({Q parsley})."
+    },
+    {
+     "t": "Выложи на хлеб кружки помидора ({Q tomato}), сверху — креветки, и полей соком со сковороды.",
+     "why": "Чесночное масло со сковороды пропитает хлеб — не оставляй его."
+    }
    ],
-   "swap": "Креветки — авокадо для вегетарианского варианта."
+   "swap": "Креветки — авокадо для вегетарианской версии."
   },
   "en": {
    "prep": [
-    ["baguette", "slice on the diagonal 1.5 cm thick"],
-    ["shrimp", "peel and pat dry"],
-    ["garlic", "slice thinly"],
-    ["parsley", "chop finely"],
-    ["tomato", "slice thinly"]
+    [
+     "baguette",
+     "cut on the diagonal into 1.5 cm slices"
+    ],
+    [
+     "shrimp",
+     "peel and pat dry"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "slice into thin rounds"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q baguette})."], "ok": "The slices are crisp outside."},
-    {"t": "Fry the shrimp ({Q shrimp}) with the garlic in the oil ({Q oil}). {FRY 3}", "fire": "midhigh", "ok": "The shrimp are pink and curled into a “C”."},
-    {"t": "Squeeze over the lemon ({Q lemon}), season and stir in the parsley ({Q parsley})."},
-    {"t": "Lay tomato slices ({Q tomato}) on the bread, top with the shrimp and spoon over the pan juices.", "why": "The garlicky oil from the pan soaks into the bread — don’t leave it behind."}
+    {
+     "t": "Toast the bread ({Q baguette}). {TOAST}",
+     "ok": "The slices are crisp outside."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the shrimp ({Q shrimp}) with the garlic. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "The shrimp are pink and curled into a C."
+    },
+    {
+     "t": "Squeeze over the lemon juice ({Q lemon}), season with salt and pepper and stir in the parsley ({Q parsley})."
+    },
+    {
+     "t": "Top the toast with the tomato slices ({Q tomato}) and the shrimp and drizzle with the pan juices.",
+     "why": "The garlicky pan oil soaks into the bread — don't leave it behind."
+    }
    ],
    "swap": "Shrimp — avocado for a vegetarian version."
   },
   "de": {
    "prep": [
-    ["baguette", "schräg in 1,5 cm dicke Scheiben schneiden"],
-    ["shrimp", "schälen und trocken tupfen"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["parsley", "fein hacken"],
-    ["tomato", "in dünne Scheiben schneiden"]
+    [
+     "baguette",
+     "schräg in 1,5 cm dicke Scheiben schneiden"
+    ],
+    [
+     "shrimp",
+     "schälen und trocken tupfen"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "in dünne Scheiben schneiden"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q baguette}) rösten."], "ok": "Die Scheiben sind außen knusprig."},
-    {"t": "Garnelen ({Q shrimp}) mit Knoblauch im Öl ({Q oil}) braten. {FRY 3}", "fire": "midhigh", "ok": "Die Garnelen sind rosa und zu einem „C“ gekrümmt."},
-    {"t": "Mit Zitrone ({Q lemon}) beträufeln, würzen und Petersilie ({Q parsley}) unterrühren."},
-    {"t": "Tomatenscheiben ({Q tomato}) aufs Brot legen, Garnelen darauf und mit dem Bratensaft beträufeln.", "why": "Das Knoblauchöl aus der Pfanne zieht ins Brot — nicht zurücklassen."}
+    {
+     "t": "Das Brot ({Q baguette}) rösten. {TOAST}",
+     "ok": "Die Scheiben sind außen knusprig."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Garnelen ({Q shrimp}) mit dem Knoblauch anbraten. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Die Garnelen sind rosa und zu einem „C“ gebogen."
+    },
+    {
+     "t": "Mit Zitronensaft ({Q lemon}) beträufeln, salzen, pfeffern und die Petersilie ({Q parsley}) unterrühren."
+    },
+    {
+     "t": "Das Brot mit Tomatenscheiben ({Q tomato}) und Garnelen belegen und mit dem Bratfett beträufeln.",
+     "why": "Das Knoblauchöl aus der Pfanne zieht ins Brot — nicht in der Pfanne lassen."
+    }
    ],
    "swap": "Garnelen — Avocado für eine vegetarische Variante."
   }
