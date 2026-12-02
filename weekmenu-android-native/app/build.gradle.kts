@@ -33,6 +33,10 @@ android {
     kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true }
     androidResources { noCompress += listOf("json") }
+    // в Google Play картинки шагов приходят пакетом ресурсов (AAB);
+    // в отладочной сборке — прямо в APK, чтобы проверять на эмуляторе
+    assetPacks += listOf(":steps_pack")
+    sourceSets.getByName("debug").assets.srcDir("../steps_pack/src/main/assets")
 }
 
 dependencies {

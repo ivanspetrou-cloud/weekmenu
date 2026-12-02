@@ -106,7 +106,8 @@ fun CookMode(
             Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 val i = stepOf(page)
-                if (i >= 0) StepPicture(r.id, i)
+                // картинки нарисованы по подробным шагам — в кратком режиме номера шагов другие
+                if (i >= 0 && d != null) StepPicture(r.id, i)
                 if (i < 0 && d != null) PrepPage(env, r, d, servings, render)
                 else if (d != null) DetailedPage(d.steps[i], i, timers, render)
                 else {

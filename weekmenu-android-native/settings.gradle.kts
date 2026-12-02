@@ -6,3 +6,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "WeekMenu"
 include(":app")
+include(":steps_pack")
