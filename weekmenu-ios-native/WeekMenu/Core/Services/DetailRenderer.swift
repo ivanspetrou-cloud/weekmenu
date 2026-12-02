@@ -26,7 +26,7 @@ enum DetailRenderer {
         var minutes = 0
         var subs: [String] = []
         var last = 0
-        func plain(_ s: String) { if !s.isEmpty { segs.append(Segment(text: s, amount: false)) } }
+        func plain(_ s: String) { if !s.isEmpty { segs.append(Segment(text: nb(s), amount: false)) } }
         for m in re.matches(in: text, range: NSRange(location: 0, length: ns.length)) {
             plain(ns.substring(with: NSRange(location: last, length: m.range.location - last)))
             let op = ns.substring(with: m.range(at: 1))
@@ -34,14 +34,14 @@ enum DetailRenderer {
             switch op {
             case "Q":
                 let frac = args.count > 1 ? fraction(args[1]) : 1
-                segs.append(Segment(text: amount(args.first ?? "", frac), amount: true))
+                segs.append(Segment(text: nb(amount(args.first ?? "", frac)), amount: true))
             case "ML", "G":
                 let base = (Double(args.first ?? "") ?? 0) * servings
                 let step: Double = base < 50 ? 5 : 10
                 let v: Double = (base / step).rounded() * step
                 let unit = op == "ML" ? (v >= 1000 ? "л" : "мл") : (v >= 1000 ? "кг" : "г")
                 let shown = v >= 1000 ? Loc.dec(v / 1000) : String(Int(max(5, v)))
-                segs.append(Segment(text: "\(shown) \(Loc.unit(unit))", amount: true))
+                segs.append(Segment(text: "\(shown)\u{00A0}\(Loc.unit(unit))", amount: true))
             default:
                 guard let list = StepRenderer.devices[op] else { break }
                 let ints = args.compactMap { Int($0) }

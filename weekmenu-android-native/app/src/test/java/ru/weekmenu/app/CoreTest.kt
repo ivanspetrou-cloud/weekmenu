@@ -142,4 +142,12 @@ class CoreTest {
             assertEquals(st, back)
         }
     }
+
+    /** Число и единица не разрываются переносом строки. */
+    @Test fun nonBreakingUnits() {
+        val n = " "
+        assertEquals("разогрей при${n}160${n}°C 5–6${n}минут", ru.weekmenu.app.core.nb("разогрей при 160 °C 5–6 минут"))
+        assertEquals("Timer 15${n}Min.", ru.weekmenu.app.core.nb("Timer 15 Min."))
+        assertEquals("2 гостя", ru.weekmenu.app.core.nb("2 гостя"))
+    }
 }

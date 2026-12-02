@@ -92,16 +92,20 @@ private struct DeckView: View {
 
     private func card(_ r: Recipe, depth: Int, size: CGSize) -> some View {
         let isTop = depth == 0
-        let dx = isTop ? drag.width : 0
+        // смещение — только у карточки, которую тянут или которая улетает: новая верхняя не получает чужое смещение
+        let moving = r.id == (flying ?? vm.deck.first?.id)
+        let dx = isTop && moving ? drag.width : 0
         let progress = min(1, abs(dx) / 110)
         return DeckCard(recipe: r, planner: vm.planner, voter: vm.voter, likeOpacity: isTop && dx > 0 ? progress : 0, nopeOpacity: isTop && dx < 0 ? progress : 0)
             // нижние карточки выглядывают на 14/28 pt — оставляем им место, чтобы колода не наезжала на кнопки
             .frame(width: size.width, height: max(0, size.height - 34))
             .scaleEffect(scale(isTop: isTop, depth: depth))
-            .offset(x: isTop ? drag.width : 0, y: offsetY(isTop: isTop, depth: depth))
-            .rotationEffect(.degrees(isTop ? Double(drag.width / 16) : 0), anchor: .bottom)
+            .offset(x: dx, y: offsetY(isTop: isTop, depth: depth))
+            .rotationEffect(.degrees(Double(dx / 16)), anchor: .bottom)
             .opacity(depth > 2 ? 0 : 1)
             .zIndex(Double(10 - depth))
+            // улетевшая карточка исчезает сразу (она уже за краем), новая в конце стопки — проявляется
+            .transition(.asymmetric(insertion: .opacity.combined(with: .scale(scale: 0.92)), removal: .identity))
             .allowsHitTesting(isTop && flying == nil)
             .gesture(dragGesture(r.id, width: size.width))
             .onTapGesture { if isTop && drag == .zero { vm.onOpenRecipe?(r.id) } }

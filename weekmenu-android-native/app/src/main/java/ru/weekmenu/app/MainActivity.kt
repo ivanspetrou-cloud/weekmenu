@@ -71,6 +71,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.semantics.selected
@@ -213,7 +216,7 @@ fun AppRoot(env: AppEnv) {
                 }
             }
             ToastOverlay(env.toasts)
-            MatchOverlay(env.toasts.matchId)
+            MatchBanner(env.toasts)
         }
         BackHandler(enabled = nav.mode == Nav.Mode.ONBOARDING && (nav.steps.size > 1 || nav.editing || (nav.steps.lastOrNull() ?: Step.WELCOME) != Step.WELCOME)) {
             nav.back()
@@ -315,28 +318,34 @@ private fun ToastOverlay(toasts: Toasts) {
 
 /** «Совпадение» — сердечко выскакивает по центру, пульсирует и улетает вверх. */
 @Composable
-private fun MatchOverlay(id: Int) {
-    if (id == 0) return
-    val scale = remember(id) { Animatable(0.2f) }
-    val alpha = remember(id) { Animatable(0f) }
-    val dy = remember(id) { Animatable(0f) }
-    LaunchedEffect(id) {
-        launch { alpha.animateTo(1f, tween(150)) }
-        scale.animateTo(1.15f, spring(dampingRatio = 0.45f, stiffness = 300f))
-        scale.animateTo(1f, tween(180))
-        scale.animateTo(1.12f, tween(160)); scale.animateTo(1f, tween(160))
-        delay(500)
-        launch { dy.animateTo(-160f, tween(450)) }
-        alpha.animateTo(0f, tween(450))
+private fun MatchBanner(toasts: Toasts) {
+    // маленькая плашка сверху, где свободно: сердце «бьётся», через пару секунд плашка уезжает
+    val m = toasts.match
+    var last by remember { mutableStateOf<Toasts.Match?>(null) }
+    if (m != null) last = m
+    val beat = remember { Animatable(1f) }
+    LaunchedEffect(m?.id) {
+        if (m == null) return@LaunchedEffect
+        beat.snapTo(0.6f)
+        beat.animateTo(1.25f, spring(dampingRatio = 0.4f, stiffness = 500f))
+        beat.animateTo(1f, tween(160)); beat.animateTo(1.15f, tween(140)); beat.animateTo(1f, tween(140))
+        delay(1400)
+        toasts.matchShown(m.id)
     }
-    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-        Column(Modifier.alpha(alpha.value).scale(scale.value).padding(bottom = (-dy.value).dp), horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Box {
-                Icon(Icons.Filled.Favorite, null, tint = Theme.ink, modifier = Modifier.size(110.dp).padding(top = 4.dp))
-                Icon(Icons.Filled.Favorite, Loc.pick("Совпадение", "It’s a match", "Treffer"), tint = Theme.cherry, modifier = Modifier.size(110.dp).padding(bottom = 4.dp))
+    Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 8.dp), contentAlignment = Alignment.TopCenter) {
+        AnimatedVisibility(m != null, enter = slideInVertically(spring(dampingRatio = 0.7f)) { -it * 2 } + fadeIn(), exit = slideOutVertically(tween(250)) { -it * 2 } + fadeOut(tween(250))) {
+            val shape = RoundedCornerShape(50)
+            Row(
+                Modifier.padding(horizontal = 40.dp)
+                    .drawBehind { drawRoundRect(Theme.ink, topLeft = Offset(0f, 3.dp.toPx()), size = size, cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2)) }
+                    .clip(shape).background(Theme.paper).border(2.dp, Theme.ink, shape).padding(start = 10.dp, end = 16.dp, top = 7.dp, bottom = 7.dp)
+                    .semantics { liveRegion = LiveRegionMode.Polite },
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Icon(Icons.Filled.Favorite, null, tint = Theme.cherry, modifier = Modifier.size(22.dp).scale(beat.value))
+                Text(Loc.pick("Совпадение!", "It’s a match!", "Treffer!"), style = Theme.body(15f, FontWeight.ExtraBold))
+                last?.let { Text(it.dish, style = Theme.body(14f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis) }
             }
-            Text(Loc.pick("Совпадение", "It’s a match", "Treffer"), style = Theme.display(26f))
         }
     }
 }

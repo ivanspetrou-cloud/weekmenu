@@ -56,11 +56,12 @@ enum StepRenderer {
         out += ns.substring(from: last)
         out = out.trimmingCharacters(in: .whitespaces)
         if let l = out.last, !".!?…»)".contains(l) { out += "." }
-        return Rendered(text: out, substitutions: chips)
+        return Rendered(text: nb(out), substitutions: chips)
     }
 
     /// Как разогреть еду из контейнера тем, что есть.
-    static func reheat(kitchen: [String: Bool]) -> String {
+    static func reheat(kitchen: [String: Bool]) -> String { nb(reheatRaw(kitchen)) }
+    private static func reheatRaw(_ kitchen: [String: Bool]) -> String {
         if kitchen["microwave"] ?? false { return t("разогрей в микроволновке 2–3 минуты") }
         if kitchen["airfryer"] ?? false { return t("разогрей в аэрогриле при 160 °C 5–6 минут") }
         if kitchen["oven"] ?? false { return t("разогрей в духовке при 170 °C 10 минут под фольгой") }

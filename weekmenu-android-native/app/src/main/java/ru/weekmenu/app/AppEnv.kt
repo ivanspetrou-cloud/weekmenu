@@ -22,12 +22,15 @@ class Toasts {
     data class Msg(val id: Long, val text: String)
     var current by mutableStateOf<Msg?>(null)
         private set
-    var matchId by mutableIntStateOf(0)
+    /** Совпадение: плашка сверху. Обнуляется после показа, иначе при пересоздании экрана (смена языка) показалась бы снова. */
+    data class Match(val id: Long, val dish: String)
+    var match by mutableStateOf<Match?>(null)
         private set
 
     fun show(text: String) { current = Msg(System.nanoTime(), text) }
     fun hide(id: Long) { if (current?.id == id) current = null }
-    fun showMatch() { matchId++ }
+    fun showMatch(dish: String) { match = Match(System.nanoTime(), dish) }
+    fun matchShown(id: Long) { if (match?.id == id) match = null }
 }
 
 /** Зависимости приложения: каталог, хранилище, уведомления. Аналог AppEnvironment в iOS-версии. */
@@ -54,7 +57,7 @@ class AppEnv(val context: Context) {
         val r = catalog[rid]
         if (value == 1 && state.people.size > 1 && r != null && planner.isMatch(r)) {
             vibrate(longArrayOf(0, 30, 60, 40))
-            toasts.showMatch()
+            toasts.showMatch(r.name)
         }
     }
 
@@ -117,12 +120,14 @@ class Nav(private val env: AppEnv) {
 
     fun showOnboarding(step: Step, editing: Boolean) {
         this.editing = editing
+        browsing = false
         startStep = step
         steps.clear(); steps += step
         mode = Mode.ONBOARDING
     }
 
-    fun showMain() { editing = false; browsing = false; mode = Mode.MAIN }
+    // browsing не сбрасываем здесь: уходящий экран свайпов ещё доигрывает анимацию и иначе на миг показал бы полоски шагов настройки
+    fun showMain() { editing = false; mode = Mode.MAIN }
 
     /** Листать карточки из «Рецептов». Шаг в сохранённом состоянии не меняем. */
     fun browse() {

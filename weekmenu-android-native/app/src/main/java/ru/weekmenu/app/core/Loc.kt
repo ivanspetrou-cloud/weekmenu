@@ -143,6 +143,15 @@ object Loc {
 /** Короткая запись для перевода статичной строки. */
 fun t(ru: String) = Loc.t(ru)
 
+/**
+ * Неразрывные пробелы там, где перенос строки выглядит ошибкой: между числом и единицей
+ * («160 °C», «15 мин», «200 г»), а также «при 160», «at 160», «bei 160».
+ */
+private val nbUnit = Regex("""(\d) (?=(°C|°|ккал|kcal|мин\p{L}*|min\p{L}*|Min\p{L}*|ч|час\p{L}*|h|hour\p{L}*|Std\p{L}*|Stunde\p{L}*|г|g|мл|ml|кг|kg|л|l|шт|Stk|pcs|EL|TL|ст|tbsp|tsp|%|×)(?!\p{L}))""")
+private val nbBefore = Regex("""(?<!\p{L})(при|до|at|bei|auf|ca\.|≈|~) (?=\d)""")
+private const val NBSP = " "
+fun nb(s: String): String = nbBefore.replace(nbUnit.replace(s, "$1$NBSP"), "$1$NBSP")
+
 fun readAsset(c: Context, path: String): String = c.assets.open(path).bufferedReader(Charsets.UTF_8).use { it.readText() }
 
 /** Даты плана: yyyy-MM-dd, по местному времени. */

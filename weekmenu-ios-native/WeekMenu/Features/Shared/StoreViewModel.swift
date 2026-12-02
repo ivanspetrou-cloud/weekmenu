@@ -25,6 +25,6 @@ class StoreViewModel: ObservableObject {
             if value == 0 { m[rid] = nil } else { m[rid] = value }
             s.votes[pid] = m
         }
-        if value == 1, state.people.count > 1, let r = catalog[rid], planner.isMatch(r) { env.toast.showMatch() }
+        if value == 1, state.people.count > 1, let r = catalog[rid], planner.isMatch(r) { env.toast.showMatch(dish: r.name) }
     }
 }

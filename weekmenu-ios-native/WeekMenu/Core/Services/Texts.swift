@@ -2,9 +2,9 @@ import Foundation
 
 /// Строки с числами и именами на трёх языках (в веб-версии это были правила перевода по шаблонам).
 enum Txt {
-    static func kcal(_ n: Double) -> String { "\(Loc.nf(n)) " + Loc.pick("ккал", "kcal", "kcal") }
+    static func kcal(_ n: Double) -> String { "\(Loc.nf(n))\u{00A0}" + Loc.pick("ккал", "kcal", "kcal") }
     static func kcal(_ n: Int) -> String { kcal(Double(n)) }
-    static func minutes(_ n: Int) -> String { "\(n) " + Loc.unit("мин") }
+    static func minutes(_ n: Int) -> String { "\(n)\u{00A0}" + Loc.unit("мин") }
     static func hoursMinutes(_ m: Int) -> String {
         m >= 60 ? "\(m / 60) \(Loc.unit("ч")) \(m % 60) \(Loc.unit("мин"))" : minutes(m)
     }

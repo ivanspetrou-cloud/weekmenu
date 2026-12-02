@@ -60,77 +60,81 @@ final class ToastPresenter {
 }
 
 extension ToastPresenter {
-    /// «Совпадение» — сердечко выскакивает по центру, пульсирует и улетает вверх.
-    func showMatch() {
+    /// «Совпадение» — маленькая плашка сверху, где свободно: сердце «бьётся», через пару секунд плашка уезжает.
+    func showMatch(dish: String) {
         guard let window else { return }
-        let text = Loc.pick("Совпадение", "It’s a match", "Treffer")
+        current?.removeFromSuperview()
+        hideWork?.cancel()
+        let title = Loc.pick("Совпадение!", "It’s a match!", "Treffer!")
         Haptics.success()
-        UIAccessibility.post(notification: .announcement, argument: text)
+        UIAccessibility.post(notification: .announcement, argument: title + " " + dish)
 
-        let heart = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 96, weight: .bold)))
+        let heart = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 17, weight: .bold)))
         heart.tintColor = Theme.uiCherry
-        heart.layer.shadowColor = Theme.uiInk.cgColor
-        heart.layer.shadowOpacity = 1
-        heart.layer.shadowRadius = 0
-        heart.layer.shadowOffset = CGSize(width: 0, height: 4)
+        heart.setContentHuggingPriority(.required, for: .horizontal)
+        let t = UILabel()
+        t.text = title
+        t.font = UIFont.systemFont(ofSize: 15, weight: .heavy).rounded()
+        t.textColor = Theme.uiInk
+        t.setContentCompressionResistancePriority(.required, for: .horizontal)
+        let d = UILabel()
+        d.text = dish
+        d.font = UIFont.systemFont(ofSize: 14, weight: .semibold).rounded()
+        d.textColor = Theme.uiInk.withAlphaComponent(0.65)
+        d.lineBreakMode = .byTruncatingTail
+        let row = UIStackView(arrangedSubviews: [heart, t, d])
+        row.axis = .horizontal
+        row.alignment = .center
+        row.spacing = 8
+        row.translatesAutoresizingMaskIntoConstraints = false
 
-        let label = UILabel()
-        label.text = text
-        label.font = UIFont.systemFont(ofSize: 26, weight: .black).rounded()
-        label.textColor = Theme.uiInk
-
-        let stack = UIStackView(arrangedSubviews: [heart, label])
-        stack.axis = .vertical
-        stack.alignment = .center
-        stack.spacing = 10
-        stack.isUserInteractionEnabled = false
-        stack.translatesAutoresizingMaskIntoConstraints = false
-        window.addSubview(stack)
+        let box = UIView()
+        box.backgroundColor = Theme.uiPaper
+        box.layer.cornerRadius = 20
+        box.layer.cornerCurve = .continuous
+        box.layer.borderWidth = 2
+        box.layer.borderColor = Theme.uiInk.cgColor
+        box.layer.shadowColor = Theme.uiInk.cgColor
+        box.layer.shadowOpacity = 1
+        box.layer.shadowRadius = 0
+        box.layer.shadowOffset = CGSize(width: 0, height: 3)
+        box.isUserInteractionEnabled = false
+        box.translatesAutoresizingMaskIntoConstraints = false
+        box.addSubview(row)
+        window.addSubview(box)
         NSLayoutConstraint.activate([
-            stack.centerXAnchor.constraint(equalTo: window.centerXAnchor),
-            stack.centerYAnchor.constraint(equalTo: window.centerYAnchor, constant: -40),
+            row.leadingAnchor.constraint(equalTo: box.leadingAnchor, constant: 12),
+            row.trailingAnchor.constraint(equalTo: box.trailingAnchor, constant: -16),
+            row.topAnchor.constraint(equalTo: box.topAnchor, constant: 9),
+            row.bottomAnchor.constraint(equalTo: box.bottomAnchor, constant: -9),
+            box.centerXAnchor.constraint(equalTo: window.centerXAnchor),
+            box.leadingAnchor.constraint(greaterThanOrEqualTo: window.leadingAnchor, constant: 40),
+            box.trailingAnchor.constraint(lessThanOrEqualTo: window.trailingAnchor, constant: -40),
+            box.topAnchor.constraint(equalTo: window.safeAreaLayoutGuide.topAnchor, constant: 8),
         ])
+        current = box
 
-        // маленькие сердечки разлетаются в стороны
-        var bits: [UIView] = []
-        for i in 0..<8 {
-            let b = UIImageView(image: UIImage(systemName: "heart.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 18, weight: .bold)))
-            b.tintColor = [Theme.uiCherry, UIColor(red: 1, green: 0.776, blue: 0.835, alpha: 1)][i % 2]
-            b.isUserInteractionEnabled = false
-            b.translatesAutoresizingMaskIntoConstraints = false
-            window.insertSubview(b, belowSubview: stack)
-            NSLayoutConstraint.activate([b.centerXAnchor.constraint(equalTo: heart.centerXAnchor), b.centerYAnchor.constraint(equalTo: heart.centerYAnchor)])
-            b.alpha = 0
-            bits.append(b)
+        box.alpha = 0
+        box.transform = CGAffineTransform(translationX: 0, y: -40)
+        heart.transform = CGAffineTransform(scaleX: 0.5, y: 0.5)
+        UIView.animate(withDuration: 0.5, delay: 0, usingSpringWithDamping: 0.7, initialSpringVelocity: 0.6) {
+            box.alpha = 1
+            box.transform = .identity
         }
-        window.layoutIfNeeded()
-
-        stack.alpha = 0
-        heart.transform = CGAffineTransform(scaleX: 0.2, y: 0.2)
-        label.transform = CGAffineTransform(translationX: 0, y: 10)
-        UIView.animate(withDuration: 0.55, delay: 0, usingSpringWithDamping: 0.45, initialSpringVelocity: 0.8) {
-            stack.alpha = 1
+        UIView.animate(withDuration: 0.45, delay: 0.1, usingSpringWithDamping: 0.35, initialSpringVelocity: 1) {
             heart.transform = .identity
-            label.transform = .identity
         }
-        for (i, b) in bits.enumerated() {
-            let angle = Double(i) / Double(bits.count) * 2 * .pi
-            let dist: CGFloat = 90 + CGFloat(i % 3) * 14
-            UIView.animate(withDuration: 0.7, delay: 0.08, options: .curveEaseOut, animations: {
-                b.alpha = 1
-                b.transform = CGAffineTransform(translationX: CGFloat(cos(angle)) * dist, y: CGFloat(sin(angle)) * dist).rotated(by: CGFloat(angle / 3))
-            }, completion: { _ in
-                UIView.animate(withDuration: 0.3, animations: { b.alpha = 0 }, completion: { _ in b.removeFromSuperview() })
-            })
-        }
-        // пульс и уход
-        UIView.animate(withDuration: 0.18, delay: 0.6, options: [.autoreverse, .curveEaseInOut], animations: {
-            heart.transform = CGAffineTransform(scaleX: 1.12, y: 1.12)
+        UIView.animate(withDuration: 0.14, delay: 0.7, options: [.autoreverse, .curveEaseInOut], animations: {
+            heart.transform = CGAffineTransform(scaleX: 1.2, y: 1.2)
         }, completion: { _ in heart.transform = .identity })
-        UIView.animate(withDuration: 0.35, delay: 1.25, options: .curveEaseIn, animations: {
-            stack.alpha = 0
-            stack.transform = CGAffineTransform(translationX: 0, y: -40).scaledBy(x: 0.9, y: 0.9)
-        }, completion: { _ in stack.removeFromSuperview() })
+        let work = DispatchWorkItem { [weak box] in
+            UIView.animate(withDuration: 0.25, animations: {
+                box?.alpha = 0
+                box?.transform = CGAffineTransform(translationX: 0, y: -30)
+            }, completion: { _ in box?.removeFromSuperview() })
+        }
+        hideWork = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.2, execute: work)
     }
 }
 

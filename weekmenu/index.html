@@ -35,17 +35,13 @@ img{display:block;max-width:100%}
 #stage{flex:1;display:flex;flex-direction:column}
 .screen{flex:1;display:flex;flex-direction:column;animation:enter .36s var(--soft) both}
 .screen.leaving{animation:leave .16s var(--out) both}
-.matchfx{position:fixed;left:50%;top:42%;transform:translate(-50%,-50%);z-index:200;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none;animation:mfOut .35s 1.3s var(--out) forwards}
-.matchfx .mh{position:relative;width:110px;height:110px}
-.matchfx .mh>svg{width:110px;height:110px;fill:var(--cherry);stroke:var(--ink);stroke-width:1.6;filter:drop-shadow(0 4px 0 var(--ink));animation:mfPop .55s var(--spring) both,mfBeat .36s .62s ease-in-out}
-.matchfx i{position:absolute;left:41px;top:41px;width:28px;height:28px;opacity:0;animation:mfBit .75s .08s var(--out) forwards}
-.matchfx i svg{width:100%;height:100%;fill:var(--pink);stroke:var(--ink);stroke-width:2}
-.matchfx i:nth-child(odd) svg{fill:var(--cherry)}
-.matchfx b{font:800 22px/1 var(--display);color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:9px 18px;box-shadow:0 4px 0 var(--ink);animation:mfPop .5s .05s var(--spring) both}
-@keyframes mfPop{from{transform:scale(.2);opacity:0}to{transform:none;opacity:1}}
-@keyframes mfBeat{50%{transform:scale(1.12)}}
-@keyframes mfBit{0%{opacity:1;transform:rotate(var(--a)) translateX(0) scale(.4)}70%{opacity:1}100%{opacity:0;transform:rotate(var(--a)) translateX(var(--d)) scale(.8)}}
-@keyframes mfOut{to{opacity:0;transform:translate(-50%,-70%) scale(.9)}}
+.matchfx{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 10px);z-index:200;display:flex;align-items:center;gap:8px;max-width:calc(100% - 80px);padding:8px 16px 8px 12px;background:var(--paper);border:2px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);pointer-events:none;transform:translateX(-50%);animation:mfIn .5s var(--spring) both,mfOut .3s 2.05s var(--out) forwards}
+.matchfx svg{width:22px;height:22px;flex:none;fill:var(--cherry);animation:mfBeat .5s .1s var(--spring) both}
+.matchfx b{font:800 15px/1.2 var(--display);color:var(--ink);white-space:nowrap}
+.matchfx span{font-size:14px;font-weight:600;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@keyframes mfIn{from{opacity:0;transform:translate(-50%,-40px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes mfOut{to{opacity:0;transform:translate(-50%,-30px)}}
+@keyframes mfBeat{0%{transform:scale(.5)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion: reduce){.matchfx,.matchfx *{animation-duration:.01s!important;animation-delay:0s!important}.matchfx i{display:none}}
 @keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes leave{to{opacity:0;transform:translateY(-6px)}}

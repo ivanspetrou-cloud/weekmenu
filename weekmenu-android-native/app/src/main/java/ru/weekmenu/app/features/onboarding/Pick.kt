@@ -38,6 +38,7 @@ import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -239,8 +240,14 @@ private fun Deck(env: AppEnv, pick: PickState) {
             top.withIndex().reversed().forEach { (depth, r) ->
                 key(r.id) {
                     val isTop = depth == 0
-                    val progress = if (isTop) min(1f, abs(dx.value) / threshold) else 0f
-                    val nextProgress = min(1f, abs(dx.value) / threshold)
+                    // смещение — только у карточки, которую тянут или которая улетает; после свайпа новая верхняя
+                    // не должна на кадр получить чужое смещение (раньше из-за этого колода «дёргалась»)
+                    val moving = r.id == (flying ?: top.firstOrNull()?.id)
+                    val progress = if (isTop && moving) min(1f, abs(dx.value) / threshold) else 0f
+                    val nextProgress = if (flying != null && flying != top.firstOrNull()?.id) 1f else min(1f, abs(dx.value) / threshold)
+                    // новая карточка в конце стопки проявляется плавно
+                    val appear = remember(r.id) { Animatable(if (depth == 2) 0f else 1f) }
+                    LaunchedEffect(r.id) { appear.animateTo(1f, tween(260)) }
                     val targetScale = if (isTop) 1f else if (depth == 1) 0.95f + 0.05f * nextProgress else 0.9f
                     val sc by animateFloatAsState(targetScale, spring(dampingRatio = 0.75f), label = "deckScale")
                     val ty by animateFloatAsState(if (isTop) 0f else depth * 14f, spring(dampingRatio = 0.75f), label = "deckY")
@@ -249,10 +256,11 @@ private fun Deck(env: AppEnv, pick: PickState) {
                             .fillMaxSize()
                             // нижние карточки выглядывают на 14/28 dp — оставляем им место, чтобы колода не наезжала на кнопки
                             .padding(bottom = 34.dp)
-                            .offset { if (isTop) IntOffset(dx.value.roundToInt(), (dy.value * 0.25f).roundToInt()) else IntOffset(0, with(density) { ty.dp.roundToPx() }) }
+                            .offset { if (isTop && moving) IntOffset(dx.value.roundToInt(), (dy.value * 0.25f).roundToInt()) else IntOffset(0, with(density) { ty.dp.roundToPx() }) }
                             .graphicsLayer {
-                                scaleX = sc; scaleY = sc
-                                rotationZ = if (isTop) dx.value / with(density) { 16.dp.toPx() } else 0f
+                                scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
+                                alpha = appear.value
+                                rotationZ = if (isTop && moving) dx.value / with(density) { 16.dp.toPx() } else 0f
                                 transformOrigin = TransformOrigin(0.5f, 1f)
                             }
                             .then(if (isTop && flying == null) Modifier.pointerInput(r.id) {
@@ -287,8 +295,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                             },
                     ) {
                         DeckCard(env, r, pick.voter,
-                            likeAlpha = if (isTop && dx.value > 0) progress else 0f,
-                            nopeAlpha = if (isTop && dx.value < 0) progress else 0f)
+                            likeAlpha = if (isTop && moving && dx.value > 0) progress else 0f,
+                            nopeAlpha = if (isTop && moving && dx.value < 0) progress else 0f)
                     }
                 }
             }

@@ -409,6 +409,19 @@ const MON = ['янв','фев','мар','апр','мая','июн','июл','а�
 function dateOf(start, i){ const d = new Date(start+'T12:00:00'); d.setDate(d.getDate()+i); return d; }
 const dShort = d => `${d.getDate()} ${MON[d.getMonth()]}`;
 
+/* Неразрывные пробелы: «160 °C», «15 мин», «при 160» не разрываются переносом строки.
+   Применяется к тексту на экране уже после перевода (отдельный наблюдатель). */
+const NB_UNIT = /(\d) (?=(°C|°|ккал|kcal|мин\p{L}*|min\p{L}*|Min\p{L}*|ч|час\p{L}*|h|hour\p{L}*|Std\p{L}*|Stunde\p{L}*|г|g|мл|ml|кг|kg|л|l|шт|Stk|pcs|EL|TL|ст|tbsp|tsp|%|×)(?!\p{L}))/gu;
+const NB_BEFORE = /(?<!\p{L})(при|до|at|bei|auf|ca\.|≈|~) (?=\d)/gu;
+const nb = s => s.replace(NB_UNIT, '$1\u00A0').replace(NB_BEFORE, '$1\u00A0');
+(function(){
+  const fix = n => { if(n.nodeType===3){ const v=n.data, t=nb(v); if(t!==v) n.data=t; return; }
+    if(n.nodeType!==1 || n.tagName==='SCRIPT' || n.tagName==='STYLE' || n.tagName==='TEXTAREA' || n.tagName==='INPUT') return;
+    for(let c=n.firstChild; c; c=c.nextSibling) fix(c); };
+  const go = () => { fix(document.body); new MutationObserver(l=>l.forEach(m=>{ if(m.type==='characterData') fix(m.target); else m.addedNodes.forEach(fix); })).observe(document.body,{childList:true,subtree:true,characterData:true}); };
+  if(document.body) go(); else document.addEventListener('DOMContentLoaded', go);
+})();
+
 /* ───────── экраны ───────── */
 const stage = $('#stage');
 function go(render){
@@ -416,15 +429,14 @@ function go(render){
   const swap = () => { UI.refresh=null; stage.innerHTML=''; const el=document.createElement('section'); el.className='screen'; stage.appendChild(el); render(el); window.scrollTo(0,0); };
   if(old && !reduce){ old.classList.add('leaving'); setTimeout(swap, 190); } else swap();
 }
-/* совпадение: сердечко выскакивает по центру, вокруг разлетаются маленькие */
-function matchFx(){
+/* совпадение: маленькая плашка сверху, сердце «бьётся», через пару секунд плашка уезжает */
+function matchFx(r){
   const old = document.querySelector('.matchfx'); if(old) old.remove();
   const el = document.createElement('div'); el.className='matchfx'; el.setAttribute('role','status');
-  const H = '<svg viewBox="0 0 24 24"><path d="M12 20.5S3 15 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 15 12 20.5 12 20.5Z"/></svg>';
-  el.innerHTML = `<div class="mh">${H}${[...Array(8)].map((_,i)=>`<i style="--a:${i*45}deg;--d:${80+(i%3)*14}px">${H}</i>`).join('')}</div><b>Совпадение</b>`;
+  el.innerHTML = `<svg viewBox="0 0 24 24"><path d="M12 20.5S3 15 3 8.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 9 1.8C21 15 12 20.5 12 20.5Z"/></svg><b>${T('Совпадение!')}</b>${r?`<span>${esc(r.name)}</span>`:''}`;
   document.body.appendChild(el);
   try{ navigator.vibrate && navigator.vibrate([12,40,18]); }catch(e){}
-  setTimeout(()=>el.remove(), reduce?900:1700);
+  setTimeout(()=>el.remove(), reduce?900:2400);
 }
 function toast(t, ms){ const el=$('#toast'); el.textContent=t; el.classList.add('on'); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove('on'), ms||2600); }
 const WSTEPS = ['people','goals','kitchen','prefs','pick','variants'];
@@ -634,7 +646,7 @@ function rcard(r, opts){
 function bindCard(c, after){
   c.querySelectorAll('[data-vote]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); const id=b.dataset.vote, v=+b.dataset.v, vid=voterId(); const nv = V(vid,id)===v?0:v;
     setVote(vid, id, nv);
-    if(nv===1 && S.people.length>1 && isMatch(RX[id])) matchFx();
+    if(nv===1 && S.people.length>1 && isMatch(RX[id])) matchFx(RX[id]);
     const t=document.createElement('div'); t.innerHTML=rcard(RX[id]); const n=t.firstElementChild; c.replaceWith(n); bindCard(n, after); after&&after(); });
   const open=()=>openRecipe(c.dataset.open); c.onclick=open; c.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();open();} };
 }
@@ -675,7 +687,7 @@ function drawDeck(box, av, after){
     if(b1) b1.classList.remove('behind'); if(b2){ b2.classList.remove('behind2'); b2.classList.add('behind'); }
     UI.deckAnim = true;
     setVote(vid, rid, v);
-    if(v===1 && S.people.length>1 && isMatch(r)) matchFx();
+    if(v===1 && S.people.length>1 && isMatch(r)) matchFx(r);
     setTimeout(redraw, reduce?0:300); };
   let sx=0, sy=0, dx=0, on=false, horiz=null, moved=false;
   card.onpointerdown = e => { on=true; horiz=null; moved=false; sx=e.clientX; sy=e.clientY; dx=0; };
@@ -1048,7 +1060,7 @@ function openRecipe(id, batchId){
     bindHow(sh, r);
     sh.querySelectorAll('[data-rr]').forEach(row=>row.querySelectorAll('[data-rv]').forEach(btn=>btn.onclick=()=>{ const pid=row.dataset.rr, v=+btn.dataset.rv, nv=V(pid,r.id)===v?0:v; setVote(pid, r.id, nv);
       row.querySelectorAll('[data-rv]').forEach(x=>{ const on=+x.dataset.rv===nv; x.setAttribute('aria-pressed',on); if(x.classList.contains('like')) x.innerHTML = on?HEART:HEART_O; });
-      if(nv===1 && S.people.length>1 && isMatch(r)) matchFx(); UI.refresh && UI.refresh(); }));
+      if(nv===1 && S.people.length>1 && isMatch(r)) matchFx(r); UI.refresh && UI.refresh(); }));
     const del = sh.querySelector('#delai'); if(del) del.onclick = () => { S.custom = S.custom.filter(x=>x.id!==r.id); indexRecipes(); save(); close(); scApp(true); toast('Рецепт удалён'); };
   });
 }

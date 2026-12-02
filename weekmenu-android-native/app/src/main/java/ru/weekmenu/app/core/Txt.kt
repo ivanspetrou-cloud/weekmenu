@@ -5,9 +5,9 @@ import kotlin.math.ceil
 
 /** Строки с числами и именами на трёх языках. */
 object Txt {
-    fun kcal(n: Double) = "${Loc.nf(n)} " + Loc.pick("ккал", "kcal", "kcal")
+    fun kcal(n: Double) = "${Loc.nf(n)} " + Loc.pick("ккал", "kcal", "kcal")
     fun kcal(n: Int) = kcal(n.toDouble())
-    fun minutes(n: Int) = "$n " + Loc.unit("мин")
+    fun minutes(n: Int) = "$n " + Loc.unit("мин")
     fun hoursMinutes(m: Int) = if (m >= 60) "${m / 60} ${Loc.unit("ч")} ${m % 60} ${Loc.unit("мин")}" else minutes(m)
 
     fun dishes(n: Int) = "$n " + Loc.plural(n, listOf("блюдо", "блюда", "блюд"), listOf("dish", "dishes"), listOf("Gericht", "Gerichte"))

@@ -47,11 +47,12 @@ object StepRenderer {
         out.append(text.substring(last))
         var s = out.toString().trim()
         if (s.isNotEmpty() && s.last() !in ".!?…»)") s += "."
-        return Rendered(s, chips)
+        return Rendered(nb(s), chips)
     }
 
     /** Как разогреть еду из контейнера тем, что есть. */
-    fun reheat(kitchen: Map<String, Boolean>): String = when {
+    fun reheat(kitchen: Map<String, Boolean>): String = nb(reheatRaw(kitchen))
+    private fun reheatRaw(kitchen: Map<String, Boolean>): String = when {
         kitchen["microwave"] == true -> t("разогрей в микроволновке 2–3 минуты")
         kitchen["airfryer"] == true -> t("разогрей в аэрогриле при 160 °C 5–6 минут")
         kitchen["oven"] == true -> t("разогрей в духовке при 170 °C 10 минут под фольгой")
@@ -132,7 +133,7 @@ object DetailRenderer {
         var minutes = 0
         val subs = mutableListOf<String>()
         var last = 0
-        fun plain(s: String) { if (s.isNotEmpty()) segs += Segment(s, false) }
+        fun plain(s: String) { if (s.isNotEmpty()) segs += Segment(nb(s), false) }
         for (m in StepRenderer.re.findAll(text)) {
             plain(text.substring(last, m.range.first))
             val op = m.groupValues[1]
@@ -140,14 +141,14 @@ object DetailRenderer {
             when (op) {
                 "Q" -> {
                     val frac = args.getOrNull(1)?.let { parseFrac(it) } ?: 1.0
-                    segs += Segment(amount(args.firstOrNull() ?: "", frac), true)
+                    segs += Segment(nb(amount(args.firstOrNull() ?: "", frac)), true)
                 }
                 "ML", "G" -> {
                     val base = (args.firstOrNull()?.toDoubleOrNull() ?: 0.0) * servings
                     val v = if (base < 50) Math.round(base / 5) * 5.0 else Math.round(base / 10) * 10.0
                     val unit = if (op == "ML") (if (v >= 1000) "л" else "мл") else (if (v >= 1000) "кг" else "г")
                     val shown = if (v >= 1000) Loc.dec(v / 1000) else maxOf(5, v.toInt()).toString()
-                    segs += Segment("$shown ${Loc.unit(unit)}", true)
+                    segs += Segment("$shown ${Loc.unit(unit)}", true)
                 }
                 else -> {
                     val list = StepRenderer.devices[op]
