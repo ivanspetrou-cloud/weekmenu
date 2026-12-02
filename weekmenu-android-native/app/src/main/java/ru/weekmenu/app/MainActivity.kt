@@ -120,6 +120,7 @@ class WeekMenuApp : Application() {
         super.onCreate()
         Loc.init(this)
         ru.weekmenu.app.ui.Look.init(this)
+        ru.weekmenu.app.ui.Haptics.init(this)
         RecipeDetails.init(this)
     }
 }
@@ -314,7 +315,7 @@ private fun MainHost(env: AppEnv) {
                     val fg by androidx.compose.animation.animateColorAsState(if (on) Theme.onInk else Theme.inkSoft, tween(200), label = "tabFg")
                     Column(
                         Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(16.dp)).background(bg)
-                            .clickable(role = androidx.compose.ui.semantics.Role.Tab) { if (nav.tab != i) env.vibrate(longArrayOf(0, 8)); nav.tab = i }
+                            .clickable(role = androidx.compose.ui.semantics.Role.Tab) { if (nav.tab != i) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); nav.tab = i }
                             .semantics { selected = on },
                         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
                     ) {

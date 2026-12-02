@@ -198,7 +198,7 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
         }
         Column(Modifier.padding(horizontal = Theme.gutter).padding(bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(t("Что хочется?"), style = Theme.display(26f))
-            if (pick.twoOrMore) VoterBar(pick.people, pick.voter, pick::likeCount) { env.vibrate(); pick.voter = it }
+            if (pick.twoOrMore) VoterBar(pick.people, pick.voter, pick::likeCount) { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); pick.voter = it }
         }
         Box(Modifier.weight(1f)) {
             if (pick.mode == PickState.Mode.DECK) Deck(env, pick) else {
@@ -276,7 +276,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
     fun fly(r: Recipe, like: Boolean, velocity: Float = 0f) {
         if (flyers.any { it.recipe.id == r.id }) return
         back[0]?.cancel()
-        env.vibrate(if (like) longArrayOf(0, 25) else longArrayOf(0, 12))
+        ru.weekmenu.app.ui.Haptics.play(if (like) ru.weekmenu.app.ui.Haptics.Kind.LIKE else ru.weekmenu.app.ui.Haptics.Kind.NOPE)
         // нижние карточки начинают подъём с того места, где они нарисованы сейчас (во время свайпа они уже приподнялись)
         val np = min(1f, abs(dragX) / threshold)
         shown.drop(1).forEach { s -> depths[s.id]?.let { it.v = max(0f, it.v - np) } }
@@ -362,7 +362,10 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                 ) { change, amount ->
                                     change.consume()
                                     tracker.addPosition(change.uptimeMillis, change.position)
+                                    val was = abs(dragX) > threshold
                                     dragX += amount.x; dragY += amount.y
+                                    // дотянули до порога (или вернули назад) — лёгкий щелчок: «отпускай, засчитается»
+                                    if (was != abs(dragX) > threshold) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.THRESHOLD)
                                 }
                             }.clickable { env.nav.open(Sheet.Recipe(r.id)) }
                                 .semantics {

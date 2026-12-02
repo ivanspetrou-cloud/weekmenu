@@ -81,18 +81,20 @@ import kotlin.math.abs
 fun MenuTab(env: AppEnv) {
     val plan = env.state.plan ?: return
     val pl = env.planner
-    var day by rememberSaveable { mutableIntStateOf(0) }
-    var autoKey by rememberSaveable { mutableStateOf<String?>(null) }
     var today by remember { mutableStateOf(DateUtil.todayISO) }
     val todayIndex = DateUtil.todayIndex(plan.start).let { if (today.isNotEmpty()) it else it }
+    // выбранный день хранится в навигации, а не в экране: вкладка при переключении пересоздаётся,
+    // и раньше на кадр показывался понедельник, потом прыгало на сегодня. Новый план или новая дата — снова сегодня.
+    val dayKey = "${plan.key}|${plan.start}|$today"
+    val day = env.nav.menuDay?.takeIf { it.first == dayKey }?.second ?: (if (todayIndex in 0..6) todayIndex else 0)
+    fun setDay(v: Int) { env.nav.menuDay = dayKey to v }
+    // жест листания живёт дольше одного кадра — берём текущие значения, а не те, что были при его создании
+    val curDay = androidx.compose.runtime.rememberUpdatedState(day)
+    val curKey = androidx.compose.runtime.rememberUpdatedState(dayKey)
 
-    // при первом показе за день открываем сегодняшний день плана; при возврате в приложение — проверяем дату снова
+    // при возврате в приложение проверяем дату снова
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     LaunchedEffect(lifecycle) { lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) { today = DateUtil.todayISO } }
-    LaunchedEffect(plan.key, plan.start, today) {
-        val key = "${plan.key}|${plan.start}|$today"
-        if (autoKey != key) { autoKey = key; day = if (todayIndex in 0..6) todayIndex else 0 }
-    }
 
     val cookDays = plan.batches.filter { (env.catalog[it.rid]?.time ?: 0) > 6 && env.catalog[it.rid]?.isTakeaway != true }.map { it.cookDay }.toSet()
     fun date(i: Int): LocalDate = DateUtil.date(plan.start, i)
@@ -102,7 +104,7 @@ fun MenuTab(env: AppEnv) {
             .pointerInput(Unit) {
                 var acc = 0f
                 detectHorizontalDragGestures(onDragStart = { acc = 0f }, onDragEnd = {
-                    if (abs(acc) > 70.dp.toPx()) day = (day + if (acc < 0) 1 else -1).coerceIn(0, 6)
+                    if (abs(acc) > 70.dp.toPx()) env.nav.menuDay = curKey.value to (curDay.value + if (acc < 0) 1 else -1).coerceIn(0, 6)
                 }) { _, d -> acc += d }
             },
         verticalArrangement = Arrangement.spacedBy(14.dp),
@@ -127,7 +129,7 @@ fun MenuTab(env: AppEnv) {
                     opts.forEach { (iso, title) ->
                         Text(title, style = Theme.body(14f, FontWeight.SemiBold),
                             modifier = Modifier.pressable {
-                                autoKey = null
+                                env.nav.menuDay = null
                                 env.update { it.copy(prefs = it.prefs.copy(start = iso)) }
                                 env.nav.rebuild()
                             }.clip(CircleShape).background(Theme.lemon).border(1.5.dp, Theme.edge, CircleShape).padding(horizontal = 14.dp, vertical = 8.dp))
@@ -147,7 +149,7 @@ fun MenuTab(env: AppEnv) {
                     Modifier.weight(1f).clip(shape).background(bg)
                         .border(if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.edge, shape)
                         .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
-                        .clickable(role = Role.Tab) { env.vibrate(longArrayOf(0, 8)); day = i }
+                        .clickable(role = Role.Tab) { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); setDay(i) }
                         .padding(vertical = 8.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(2.dp),

@@ -171,9 +171,10 @@ fun SettingsSheet(env: AppEnv, onClose: () -> Unit) {
                 ru.weekmenu.app.ui.Look.chooseTheme(it)
             }
             Text(t("Вибрация"), style = ru.weekmenu.app.ui.Theme.body(15f, FontWeight.SemiBold), modifier = Modifier.padding(top = 6.dp))
-            ru.weekmenu.app.ui.Segmented(listOf(0 to t("Выкл"), 1 to t("Слабая"), 2 to t("Средняя"), 3 to t("Сильная")), ru.weekmenu.app.ui.Look.haptics) {
+            ru.weekmenu.app.ui.Segmented(listOf(0 to t("Выкл"), 1 to t("Слабая"), 2 to t("Средняя"), 3 to t("Сильная")), ru.weekmenu.app.ui.Look.haptics, haptic = false) {
+                // показываем выбранную силу «вкусным» откликом — как будет при лайке
                 ru.weekmenu.app.ui.Look.chooseHaptics(it)
-                env.vibrate(longArrayOf(0, 30))
+                ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.LIKE)
             }
             SmallText(t("При выборе телефон коротко вибрирует — так сразу понятна сила."))
         }

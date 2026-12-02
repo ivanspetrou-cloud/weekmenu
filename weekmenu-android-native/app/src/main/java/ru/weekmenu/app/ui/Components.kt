@@ -214,7 +214,7 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
     Row(
         Modifier
             .semantics { this.selected = selected }
-            .pressable(onClick = onClick)
+            .pressable { Haptics.play(if (selected) Haptics.Kind.OFF else Haptics.Kind.ON); onClick() }
             .clip(CircleShape)
             .background(bg)
             .border(2.dp, Theme.edge, CircleShape)
@@ -244,7 +244,7 @@ fun TimeTag(minutes: Int) = Pill(Txt.minutes(minutes), icon = Icons.Outlined.Sch
 
 /** Сегментированный выбор в стиле приложения: плашка выбранного пункта переезжает к новому, а не перекрашивается на месте. */
 @Composable
-fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, onSelect: (T) -> Unit) {
+fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifier = Modifier, haptic: Boolean = true, onSelect: (T) -> Unit) {
     val n = options.size
     val sel = options.indexOfFirst { it.first == selection }
     // позиция плашки в «пунктах»: 0 — первый, n-1 — последний; дробная во время переезда
@@ -269,7 +269,7 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
             Box(
                 Modifier.weight(1f).heightIn(min = 38.dp).clip(CircleShape)
                     .semantics { selected = on }
-                    .clickable(role = Role.Tab) { onSelect(v) },
+                    .clickable(role = Role.Tab) { if (v != selection && haptic) Haptics.play(Haptics.Kind.TICK); onSelect(v) },
                 contentAlignment = Alignment.Center,
             ) {
                 Text(title, style = Theme.body(14f, FontWeight.SemiBold, androidx.compose.ui.graphics.lerp(ink, onInk, if (sel < 0) 0f else k)),

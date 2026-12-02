@@ -56,7 +56,7 @@ class AppEnv(val context: Context) {
         }
         val r = catalog[rid]
         if (value == 1 && state.people.size > 1 && r != null && planner.isMatch(r)) {
-            vibrate(longArrayOf(0, 30, 60, 40))
+            ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.MATCH)
             toasts.showMatch(r.name)
         }
     }
@@ -109,6 +109,8 @@ class Nav(private val env: AppEnv) {
     var browsing by mutableStateOf(false)
         private set
     var tab by mutableIntStateOf(0)
+    /** Выбранный день во вкладке «Меню» (ключ плана и даты → индекс дня). */
+    var menuDay by mutableStateOf<Pair<String, Int>?>(null)
     val sheets = mutableStateListOf<Sheet>()
     /** Меняется при смене языка или сбросе — экраны пересоздаются. */
     var generation by mutableIntStateOf(0)

@@ -120,7 +120,7 @@ fun ShoppingTab(env: AppEnv) {
     LaunchedEffect(st.checked) { kotlinx.coroutines.delay(320); sortChecked = st.checked }
     val allKeys = groups.flatMap { g -> g.items.filter { it.grams > 0 }.map { it.key } } + st.extra.map { "x:" + it.id }
     val done = allKeys.count { checked(it) }
-    fun toggle(k: String) { env.vibrate(longArrayOf(0, 8)); env.update { s -> s.copy(checked = if (s.checked[k] == true) s.checked - k else s.checked + (k to true)) } }
+    fun toggle(k: String) { ru.weekmenu.app.ui.Haptics.play(if (st.checked[k] == true) ru.weekmenu.app.ui.Haptics.Kind.OFF else ru.weekmenu.app.ui.Haptics.Kind.ON); env.update { s -> s.copy(checked = if (s.checked[k] == true) s.checked - k else s.checked + (k to true)) } }
     fun toggleGroup(c: String) { collapsed = if (c in collapsed) collapsed - c else collapsed + c }
     fun addExtra() {
         val text = newItem.trim()
@@ -138,7 +138,7 @@ fun ShoppingTab(env: AppEnv) {
             if (lines.isNotEmpty()) parts += (if (g.cat == "pantry") t("Проверить дома") else g.title) + ":\n" + lines.joinToString("\n")
         }
         (ctx.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText(t("Список покупок"), parts.joinToString("\n\n")))
-        env.vibrate(longArrayOf(0, 20, 40, 20))
+        ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.SUCCESS)
         env.toast(t("Список скопирован — вставь его в заметки или мессенджер"))
     }
 

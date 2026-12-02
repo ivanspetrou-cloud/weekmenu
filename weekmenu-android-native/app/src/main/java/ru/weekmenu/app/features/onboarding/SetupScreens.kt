@@ -374,7 +374,7 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
                     val sc by animateFloatAsState(if (on) 1f else 0.85f, spring(dampingRatio = 0.6f), label = "chk")
                     Column(
                         Modifier.weight(1f)
-                            .pressable { env.vibrate(); env.update { s -> s.copy(kitchen = s.kitchen + (d.id to !(s.kitchen[d.id] ?: false))) } }
+                            .pressable { ru.weekmenu.app.ui.Haptics.play(if (on) ru.weekmenu.app.ui.Haptics.Kind.OFF else ru.weekmenu.app.ui.Haptics.Kind.ON); env.update { s -> s.copy(kitchen = s.kitchen + (d.id to !(s.kitchen[d.id] ?: false))) } }
                             .inkCard(fill, 18.dp, 12.dp, if (on) 4.dp else 2.dp)
                             .heightIn(min = 94.dp),
                         verticalArrangement = Arrangement.spacedBy(6.dp),

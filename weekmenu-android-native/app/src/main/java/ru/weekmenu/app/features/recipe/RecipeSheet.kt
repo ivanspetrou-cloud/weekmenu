@@ -308,10 +308,10 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
                 Text(if (inPlan) t("как в плане — всем на все приёмы") else t("граммы ниже пересчитаются"), style = Theme.small)
             }
             Row(Modifier.clip(CircleShape).background(Theme.butter).border(2.dp, Theme.edge, CircleShape), verticalAlignment = Alignment.CenterVertically) {
-                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { env.vibrate(longArrayOf(0, 8)); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); change(-0.5) }.semantics { contentDescription = t("Меньше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Remove, null, tint = Theme.ink) }
                 AnimatedContent(servings, label = "sv") { Text(Loc.dec(it), style = Theme.body(17f, FontWeight.ExtraBold), modifier = Modifier.widthIn(min = 40.dp), textAlign = androidx.compose.ui.text.style.TextAlign.Center) }
-                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { env.vibrate(longArrayOf(0, 8)); change(0.5) }.semantics { contentDescription = t("Больше порций") },
+                Box(Modifier.size(40.dp, 38.dp).clip(CircleShape).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); change(0.5) }.semantics { contentDescription = t("Больше порций") },
                     contentAlignment = Alignment.Center) { Icon(Icons.Filled.Add, null, tint = Theme.ink) }
             }
         }
