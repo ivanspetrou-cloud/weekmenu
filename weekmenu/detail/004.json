@@ -2,84 +2,210 @@
  "avo-toast": {
   "ru": {
    "prep": [
-    ["avocado", "разрежь вдоль до косточки, поверни половинки, достань косточку ложкой и вынь мякоть"],
-    ["cherry", "разрежь пополам"],
-    ["lemon", "выжми сок"]
+    [
+     "avocado",
+     "разрежь вдоль до косточки, поверни половинки в разные стороны, вынь косточку ложкой и выскреби мякоть"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "lemon",
+     "выжми сок"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "ok": "Хлеб золотистый и хрустит по краям, но в середине ещё мягкий."},
-    {"t": "Разомни авокадо ({Q avocado}) вилкой с лимонным соком, солью и перцем — оставь небольшие кусочки.", "why": "Лимон не даёт авокадо потемнеть и освежает вкус."},
-    {"t": "Разогрей сковороду с каплей масла ({Q oil}), вбей яйцо ({Q egg}). {FRY 3}", "fire": "mid", "ok": "Белок белый и схватился, края кружевные, желток жидкий.", "why": "Хочешь твёрдый желток — накрой крышкой на последнюю минуту."},
-    {"t": "Намажь тост авокадо, сверху положи яйцо и половинки черри ({Q cherry}), посыпь хлопьями чили и щепоткой соли.", "why": "Собирай перед самой подачей — иначе хлеб размокнет."}
+    {
+     "tool": "Тостер или сковорода",
+     "t": "{TOAST}",
+     "ok": "Хлеб золотистый и хрустит по краям, но в середине ещё мягкий."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни авокадо ({Q avocado}) вилкой с лимонным соком, солью и перцем, оставив небольшие кусочки.",
+     "why": "Лимонный сок не даёт авокадо потемнеть и освежает вкус."
+    },
+    {
+     "tool": "Небольшая сковорода, лопатка",
+     "t": "Разогрей сковороду с каплей масла ({Q oil}) и аккуратно разбей в неё яйцо ({Q egg}). {FRY 3}",
+     "fire": "mid",
+     "ok": "Белок побелел и схватился, края стали кружевными, желток жидкий.",
+     "why": "Если любишь твёрдый желток — накрой сковороду крышкой на последнюю минуту.",
+     "warn": "Если белок сразу шипит и пузырится — сковорода перегрета: сними её с огня на 20 секунд."
+    },
+    {
+     "t": "Намажь тост авокадо, сверху положи яйцо и половинки черри ({Q cherry}), посыпь хлопьями чили и щепоткой соли.",
+     "why": "Собирай тост перед самой подачей, иначе хлеб размокнет."
+    }
    ],
-   "fix": "Авокадо твёрдое и не разминается — натри на тёрке или порежь тонкими ломтиками. Яйцо прилипло — сковорода была недостаточно горячей.",
-   "swap": "Яйцо — творожным сыром или лососем. Черри — редисом. Чили — паприкой."
+   "fix": "Авокадо твёрдое и не разминается — натри его на тёрке или нарежь тонкими ломтиками. Яйцо прилипло — сковорода была недостаточно горячей.",
+   "swap": "Яйцо — творожным сыром или лососем. Черри — редисом. Хлопья чили — паприкой."
   },
   "en": {
    "prep": [
-    ["avocado", "cut lengthways to the stone, twist the halves apart, lift out the stone with a spoon and scoop out the flesh"],
-    ["cherry", "halve"],
-    ["lemon", "squeeze the juice"]
+    [
+     "avocado",
+     "cut lengthwise around the pit, twist the halves apart, lift out the pit with a spoon and scoop out the flesh"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "lemon",
+     "squeeze the juice"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "ok": "The bread is golden and crisp at the edges but still soft in the middle."},
-    {"t": "Mash the avocado ({Q avocado}) with a fork with the lemon juice, salt and pepper — leave a few small chunks.", "why": "Lemon stops the avocado browning and freshens the flavour."},
-    {"t": "Heat a pan with a drop of oil ({Q oil}) and crack in the egg ({Q egg}). {FRY 3}", "fire": "mid", "ok": "The white is set with lacy edges and the yolk is runny.", "why": "For a firm yolk, cover with a lid for the last minute."},
-    {"t": "Spread the avocado on the toast, top with the egg and the halved cherry tomatoes ({Q cherry}), sprinkle with chilli flakes and a pinch of salt.", "why": "Assemble right before serving or the bread goes soggy."}
+    {
+     "tool": "Toaster or skillet",
+     "t": "{TOAST}",
+     "ok": "The bread is golden and crisp at the edges but still soft in the middle."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the avocado ({Q avocado}) with a fork together with the lemon juice, salt and pepper, leaving some small chunks.",
+     "why": "Lemon juice keeps the avocado from browning and brightens the flavor."
+    },
+    {
+     "tool": "Small skillet, spatula",
+     "t": "Heat the skillet with a drop of oil ({Q oil}) and gently crack in the egg ({Q egg}). {FRY 3}",
+     "fire": "mid",
+     "ok": "The white is set, the edges lacy and the yolk still runny.",
+     "why": "For a firm yolk, cover the pan for the last minute.",
+     "warn": "If the white spits and bubbles straight away, the pan is too hot — take it off the heat for 20 seconds."
+    },
+    {
+     "t": "Spread the toast with the avocado, top with the egg and the halved cherry tomatoes ({Q cherry}), and sprinkle with chili flakes and a pinch of salt.",
+     "why": "Assemble right before serving or the bread goes soggy."
+    }
    ],
-   "fix": "Avocado too hard to mash — grate it or slice it thinly. Egg stuck — the pan wasn’t hot enough.",
-   "swap": "Egg — cream cheese or salmon. Cherry tomatoes — radishes. Chilli — paprika."
+   "fix": "Avocado too firm to mash — grate it or slice it thinly. Egg stuck — the pan wasn't hot enough.",
+   "swap": "Egg — cream cheese or smoked salmon. Cherry tomatoes — radishes. Chili flakes — paprika."
   },
   "de": {
    "prep": [
-    ["avocado", "längs bis zum Kern einschneiden, die Hälften gegeneinander drehen, den Kern mit einem Löffel herausheben und das Fruchtfleisch auslösen"],
-    ["cherry", "halbieren"],
-    ["lemon", "auspressen"]
+    [
+     "avocado",
+     "längs bis zum Kern einschneiden, die Hälften gegeneinander drehen, den Kern mit einem Löffel herausheben und das Fruchtfleisch herauslösen"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "lemon",
+     "auspressen"
+    ]
    ],
    "steps": [
-    {"t": "{TOAST}", "ok": "Das Brot ist goldbraun und am Rand knusprig, innen aber noch weich."},
-    {"t": "Die Avocado ({Q avocado}) mit Zitronensaft, Salz und Pfeffer mit der Gabel zerdrücken — ein paar kleine Stücke lassen.", "why": "Zitrone verhindert, dass die Avocado braun wird, und macht den Geschmack frischer."},
-    {"t": "Eine Pfanne mit einem Tropfen Öl ({Q oil}) erhitzen und das Ei ({Q egg}) hineinschlagen. {FRY 3}", "fire": "mid", "ok": "Das Eiweiß ist gestockt mit knusprigem Rand, das Eigelb flüssig.", "why": "Für festes Eigelb in der letzten Minute einen Deckel auflegen."},
-    {"t": "Das Brot mit Avocado bestreichen, Ei und halbierte Kirschtomaten ({Q cherry}) darauflegen, mit Chiliflocken und einer Prise Salz bestreuen.", "why": "Erst kurz vor dem Servieren belegen, sonst weicht das Brot durch."}
+    {
+     "tool": "Toaster oder Pfanne",
+     "t": "{TOAST}",
+     "ok": "Das Brot ist goldbraun und am Rand knusprig, innen aber noch weich."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Avocado ({Q avocado}) mit Zitronensaft, Salz und Pfeffer mit der Gabel zerdrücken, dabei kleine Stückchen lassen.",
+     "why": "Zitronensaft verhindert, dass die Avocado braun wird, und macht den Geschmack frischer."
+    },
+    {
+     "tool": "Kleine Pfanne, Pfannenwender",
+     "t": "Die Pfanne mit einem Tropfen Öl ({Q oil}) erhitzen und das Ei ({Q egg}) vorsichtig hineinschlagen. {FRY 3}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist gestockt, die Ränder sind spitzenartig, das Eigelb noch flüssig.",
+     "why": "Wer das Eigelb fest mag, legt für die letzte Minute einen Deckel auf.",
+     "warn": "Spritzt und blubbert das Eiweiß sofort, ist die Pfanne zu heiß — 20 Sekunden vom Herd nehmen."
+    },
+    {
+     "t": "Den Toast mit Avocado bestreichen, Ei und halbierte Kirschtomaten ({Q cherry}) darauflegen, mit Chiliflocken und einer Prise Salz bestreuen.",
+     "why": "Erst direkt vor dem Servieren belegen, sonst weicht das Brot durch."
+    }
    ],
-   "fix": "Avocado zu hart zum Zerdrücken — reiben oder in dünne Scheiben schneiden. Ei klebt — die Pfanne war nicht heiß genug.",
-   "swap": "Ei — Frischkäse oder Lachs. Kirschtomaten — Radieschen. Chili — Paprikapulver."
+   "fix": "Avocado zu hart zum Zerdrücken — reiben oder in dünne Scheiben schneiden. Ei klebt fest — die Pfanne war nicht heiß genug.",
+   "swap": "Ei — Frischkäse oder Räucherlachs. Kirschtomaten — Radieschen. Chiliflocken — Paprikapulver."
   }
  },
  "cottage-bowl": {
   "ru": {
    "prep": [
-    ["banana", "нарежь кружками толщиной 5 мм"],
-    ["nuts", "поломай руками; если есть 3 минуты — подсуши на сухой сковороде, станут ароматнее"]
+    [
+     "banana",
+     "нарежь кружками толщиной 5 мм"
+    ],
+    [
+     "nuts",
+     "разломай руками; если есть 3 мин — подсуши на сухой сковороде, так они станут ароматнее"
+    ]
    ],
    "steps": [
-    {"t": "Выложи творог ({Q cottage}) в миску. Любишь понежнее — разомни вилкой с ложкой йогурта или молока.", "why": "Зернистый творог сытнее держится на ложке, размятый — похож на крем."},
-    {"t": "Разложи сверху банан ({Q banana}) и орехи ({Q nuts})."},
-    {"t": "Полей мёдом ({Q honey}) и посыпь щепоткой корицы.", "ok": "Мёд лучше тонкой струйкой по всему верху — так сладость распределится ровно."}
+    {
+     "tool": "Миска, вилка",
+     "t": "Выложи творог ({Q cottage}) в миску. Если любишь понежнее — разомни его вилкой с ложкой йогурта или молока.",
+     "why": "Зернистый творог сытнее, размятый — похож на крем."
+    },
+    {
+     "t": "Разложи сверху банан ({Q banana}) и орехи ({Q nuts})."
+    },
+    {
+     "t": "Полей мёдом ({Q honey}) тонкой струйкой по всей поверхности и посыпь щепоткой корицы.",
+     "why": "Тонкая струйка распределяет сладость равномерно."
+    }
    ],
    "swap": "Банан — ягодами или яблоком. Грецкие орехи — миндалём или семечками. Мёд — вареньем."
   },
   "en": {
    "prep": [
-    ["banana", "slice into 5 mm rounds"],
-    ["nuts", "break by hand; if you have 3 minutes, toast them in a dry pan for more flavour"]
+    [
+     "banana",
+     "slice into 5 mm rounds"
+    ],
+    [
+     "nuts",
+     "break up with your hands; if you have 3 min, toast them in a dry skillet for more flavor"
+    ]
    ],
    "steps": [
-    {"t": "Put the cottage cheese ({Q cottage}) in a bowl. If you like it smoother, mash it with a fork and a spoonful of yogurt or milk.", "why": "Grainy curd is more filling and holds on the spoon; mashed, it’s like a cream."},
-    {"t": "Arrange the banana ({Q banana}) and nuts ({Q nuts}) on top."},
-    {"t": "Drizzle with honey ({Q honey}) and sprinkle with a pinch of cinnamon.", "ok": "Drizzle the honey in a thin stream over the whole top so the sweetness spreads evenly."}
+    {
+     "tool": "Bowl, fork",
+     "t": "Spoon the cottage cheese ({Q cottage}) into a bowl. For a smoother texture, mash it with a fork and a spoonful of yogurt or milk.",
+     "why": "Curdy cottage cheese is more filling; mashed, it turns almost creamy."
+    },
+    {
+     "t": "Top with the banana ({Q banana}) and nuts ({Q nuts})."
+    },
+    {
+     "t": "Drizzle the honey ({Q honey}) in a thin stream over the whole surface and dust with a pinch of cinnamon.",
+     "why": "A thin stream spreads the sweetness evenly."
+    }
    ],
    "swap": "Banana — berries or apple. Walnuts — almonds or seeds. Honey — jam."
   },
   "de": {
    "prep": [
-    ["banana", "in 5 mm dicke Scheiben schneiden"],
-    ["nuts", "mit den Händen zerbrechen; wer 3 Minuten hat, röstet sie in einer trockenen Pfanne — dann duften sie mehr"]
+    [
+     "banana",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "nuts",
+     "mit den Händen zerbrechen; wenn 3 Min. Zeit sind, in einer trockenen Pfanne anrösten — so werden sie aromatischer"
+    ]
    ],
    "steps": [
-    {"t": "Den Quark ({Q cottage}) in eine Schale geben. Wer ihn cremiger mag, zerdrückt ihn mit einem Löffel Joghurt oder Milch.", "why": "Körniger Quark sättigt mehr und hält auf dem Löffel; zerdrückt ist er wie eine Creme."},
-    {"t": "Banane ({Q banana}) und Nüsse ({Q nuts}) darauf verteilen."},
-    {"t": "Mit Honig ({Q honey}) beträufeln und mit einer Prise Zimt bestreuen.", "ok": "Den Honig in dünnem Strahl über alles geben, damit sich die Süße gleichmäßig verteilt."}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Den Hüttenkäse ({Q cottage}) in eine Schüssel geben. Wer es cremiger mag, zerdrückt ihn mit der Gabel und einem Löffel Joghurt oder Milch.",
+     "why": "Körniger Hüttenkäse sättigt mehr, zerdrückt wird er fast cremig."
+    },
+    {
+     "t": "Banane ({Q banana}) und Nüsse ({Q nuts}) darauf verteilen."
+    },
+    {
+     "t": "Den Honig ({Q honey}) in einem dünnen Faden über die ganze Oberfläche träufeln und mit einer Prise Zimt bestäuben.",
+     "why": "Ein dünner Faden verteilt die Süße gleichmäßig."
+    }
    ],
    "swap": "Banane — Beeren oder Apfel. Walnüsse — Mandeln oder Kerne. Honig — Marmelade."
   }
@@ -87,138 +213,387 @@
  "yogurt-bowl": {
   "ru": {
    "prep": [
-    ["berries", "замороженные переложи в миску с вечера в холодильник или подогрей 30 секунд в микроволновке"]
+    [
+     "berries",
+     "замороженные с вечера переложи в миску и убери в холодильник или прогрей 30 секунд в микроволновке"
+    ]
    ],
    "steps": [
-    {"t": "Выложи йогурт ({Q yogurt}) в миску и разровняй ложкой.", "why": "Густой греческий йогурт держит топпинги сверху, жидкий — нет."},
-    {"t": "Посыпь сверху хлопья ({Q oats}) и чиа ({Q chia}), разложи ягоды ({Q berries}).", "sub": ["Хочешь, чтобы хлопья хрустели, — посыпь прямо перед едой.", "Хочешь мягче — смешай с йогуртом и дай постоять 10 минут."]},
-    {"t": "Полей мёдом ({Q honey}).", "ok": "Если ягоды кислые — мёда можно чуть больше."}
+    {
+     "tool": "Миска, ложка",
+     "t": "Выложи йогурт ({Q yogurt}) в миску и разровняй ложкой.",
+     "why": "Густой греческий йогурт удерживает топпинги сверху, жидкий — нет."
+    },
+    {
+     "t": "Посыпь хлопьями ({Q oats}) и семенами чиа ({Q chia}), разложи сверху ягоды ({Q berries}).",
+     "sub": [
+      "Чтобы хлопья хрустели, посыпь их прямо перед едой.",
+      "Чтобы были мягче, вмешай их в йогурт и дай постоять 10 мин."
+     ]
+    },
+    {
+     "t": "Полей мёдом ({Q honey}).",
+     "why": "Если ягоды кислые, мёда можно взять чуть больше."
+    }
    ],
    "swap": "Хлопья — гранолой или мюсли без сахара. Чиа — молотым льном. Йогурт — скиром или творогом, размятым с молоком."
   },
   "en": {
    "prep": [
-    ["berries", "move frozen berries to a bowl in the fridge the night before or warm them for 30 seconds in the microwave"]
+    [
+     "berries",
+     "move frozen berries to the fridge the night before, or microwave them for 30 seconds"
+    ]
    ],
    "steps": [
-    {"t": "Spoon the yogurt ({Q yogurt}) into a bowl and smooth it out.", "why": "Thick Greek yogurt holds toppings on top, runny yogurt doesn’t."},
-    {"t": "Sprinkle over the oats ({Q oats}) and chia ({Q chia}) and arrange the berries ({Q berries}).", "sub": ["For crunchy oats, sprinkle them on just before eating.", "For softer ones, mix them into the yogurt and leave for 10 minutes."]},
-    {"t": "Drizzle with honey ({Q honey}).", "ok": "If the berries are sour, add a little more honey."}
+    {
+     "tool": "Bowl, spoon",
+     "t": "Spoon the yogurt ({Q yogurt}) into a bowl and smooth the top.",
+     "why": "Thick Greek yogurt holds the toppings on top; a runny one won't."
+    },
+    {
+     "t": "Sprinkle over the oats ({Q oats}) and chia seeds ({Q chia}) and arrange the berries ({Q berries}) on top.",
+     "sub": [
+      "For crunchy oats, add them just before eating.",
+      "For softer oats, stir them into the yogurt and let stand for 10 min."
+     ]
+    },
+    {
+     "t": "Drizzle with honey ({Q honey}).",
+     "why": "If the berries are tart, use a little more honey."
+    }
    ],
-   "swap": "Oats — granola or unsweetened muesli. Chia — ground flaxseed. Yogurt — skyr or cottage cheese mashed with milk."
+   "swap": "Oats — granola or unsweetened muesli. Chia — ground flaxseed. Yogurt — skyr, or cottage cheese mashed with a little milk."
   },
   "de": {
    "prep": [
-    ["berries", "TK-Beeren am Vorabend in einer Schale in den Kühlschrank stellen oder 30 Sekunden in der Mikrowelle erwärmen"]
+    [
+     "berries",
+     "TK-Beeren am Vorabend in einer Schüssel in den Kühlschrank stellen oder 30 Sekunden in der Mikrowelle antauen"
+    ]
    ],
    "steps": [
-    {"t": "Den Joghurt ({Q yogurt}) in eine Schale geben und glatt streichen.", "why": "Dicker griechischer Joghurt hält das Topping oben, flüssiger nicht."},
-    {"t": "Haferflocken ({Q oats}) und Chia ({Q chia}) darüberstreuen und die Beeren ({Q berries}) verteilen.", "sub": ["Für knusprige Flocken erst direkt vor dem Essen darüberstreuen.", "Für weichere Flocken unter den Joghurt mischen und 10 Minuten stehen lassen."]},
-    {"t": "Mit Honig ({Q honey}) beträufeln.", "ok": "Sind die Beeren sauer, etwas mehr Honig nehmen."}
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Den Joghurt ({Q yogurt}) in eine Schüssel geben und mit dem Löffel glatt streichen.",
+     "why": "Dicker griechischer Joghurt hält die Toppings oben, flüssiger nicht."
+    },
+    {
+     "t": "Mit Haferflocken ({Q oats}) und Chiasamen ({Q chia}) bestreuen und die Beeren ({Q berries}) darauf verteilen.",
+     "sub": [
+      "Für knusprige Flocken erst direkt vor dem Essen darüberstreuen.",
+      "Für weichere Flocken unter den Joghurt rühren und 10 Min. quellen lassen."
+     ]
+    },
+    {
+     "t": "Mit Honig ({Q honey}) beträufeln.",
+     "why": "Sind die Beeren sauer, etwas mehr Honig nehmen."
+    }
    ],
-   "swap": "Haferflocken — Granola oder ungesüßtes Müsli. Chia — geschroteter Leinsamen. Joghurt — Skyr oder mit Milch glattgerührter Quark."
+   "swap": "Haferflocken — Granola oder ungesüßtes Müsli. Chiasamen — geschroteter Leinsamen. Joghurt — Skyr oder mit Milch zerdrückter Hüttenkäse."
   }
  },
  "buckwheat-egg": {
   "ru": {
    "prep": [
-    ["buckwheat", "переберите, если есть тёмные зёрна, и промой до прозрачной воды"],
-    ["cucumber", "нарежь кружками или брусочками"],
-    ["greenonion", "мелко порежь"]
+    [
+     "buckwheat",
+     "переберите от тёмных зёрен и промой до прозрачной воды"
+    ],
+    [
+     "cucumber",
+     "нарежь кружками или брусочками"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Залей гречку ({Q buckwheat}) водой ({ML 100}), посоли и доведи до кипения. Убавь огонь до минимума и накрой крышкой. {BOIL 15}", "fire": "min", "ok": "Вода впиталась, на поверхности появились «ямки».", "why": "Не мешай и не открывай крышку — гречка станет рассыпчатой, а не кашей.", "par": "Пока варится гречка — свари яйцо."},
-    {"t": "Сними гречку с огня и оставь под крышкой ещё 5 минут."},
-    {"t": "Опусти яйцо ({Q egg}) ложкой в кипящую воду. {BOIL 9}", "sub": ["Сразу переложи в холодную воду на 2–3 минуты — так скорлупа легко снимется."], "ok": "Желток плотный, без синевы по краю.", "why": "Хочешь желток «в мешочек» — вари 6–7 минут."},
-    {"t": "Заправь гречку маслом ({Q butter}), выложи с половинками яйца и огурцом ({Q cucumber}), посыпь зелёным луком."}
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей гречку ({Q buckwheat}) водой ({ML 100}), посоли и доведи до кипения. Убавь огонь до минимального и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Вода впиталась, на поверхности появились небольшие углубления.",
+     "par": "Пока варится гречка, свари яйцо — шаг 3.",
+     "warn": "Не мешай и не открывай крышку, иначе гречка получится вязкой, а не рассыпчатой."
+    },
+    {
+     "t": "Сними гречку с огня и оставь под крышкой ещё на 5 мин.",
+     "why": "Крупа дойдёт на пару и станет рассыпчатой."
+    },
+    {
+     "tool": "Ковшик, ложка, миска с холодной водой",
+     "t": "Опусти яйцо ({Q egg}) ложкой в кипящую воду. {BOIL 9}",
+     "sub": [
+      "Сразу переложи яйцо в холодную воду на 2–3 мин — так скорлупа легко снимется."
+     ],
+     "ok": "Желток плотный, без сероватой каймы.",
+     "why": "Для желтка «в мешочек» вари 6–7 мин.",
+     "warn": "Если яйцо треснуло в воде — добавь в воду щепотку соли, белок быстро схватится и не вытечет."
+    },
+    {
+     "t": "Заправь гречку сливочным маслом ({Q butter}), выложи с половинками яйца и огурцом ({Q cucumber}), посыпь зелёным луком."
+    }
    ],
-   "fix": "Гречка пригорела — в следующий раз огонь ниже и чуть больше воды. Осталась вода — подержи без крышки на слабом огне 2 минуты.",
+   "fix": "Гречка пригорела — в следующий раз убавь огонь и добавь чуть больше воды. Осталась вода — подержи без крышки на слабом огне 2 мин.",
    "swap": "Сливочное масло — оливковым. Огурец — квашеной капустой или помидором. Яйцо — творогом."
   },
   "en": {
    "prep": [
-    ["buckwheat", "pick out any dark grains and rinse until the water runs clear"],
-    ["cucumber", "slice into rounds or sticks"],
-    ["greenonion", "chop finely"]
+    [
+     "buckwheat",
+     "pick out any dark grains and rinse until the water runs clear"
+    ],
+    [
+     "cucumber",
+     "slice into rounds or sticks"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Cover the buckwheat ({Q buckwheat}) with water ({ML 100}), add salt and bring to the boil. Turn the heat right down and cover. {BOIL 15}", "fire": "min", "ok": "The water has been absorbed and little craters have appeared on the surface.", "why": "Don’t stir or lift the lid — the buckwheat will be fluffy instead of mushy.", "par": "While the buckwheat cooks, boil the egg."},
-    {"t": "Take the buckwheat off the heat and leave covered for another 5 minutes."},
-    {"t": "Lower the egg ({Q egg}) into boiling water with a spoon. {BOIL 9}", "sub": ["Move it straight into cold water for 2–3 minutes — the shell will come off easily."], "ok": "The yolk is firm with no grey ring.", "why": "For a jammy yolk, cook for 6–7 minutes."},
-    {"t": "Stir the butter ({Q butter}) into the buckwheat and serve with the halved egg and cucumber ({Q cucumber}), sprinkled with spring onion."}
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the buckwheat ({Q buckwheat}) with the water ({ML 100}), add salt and bring to a boil. Turn the heat to the lowest setting and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The water has been absorbed and small craters appear on the surface.",
+     "par": "While the buckwheat cooks, boil the egg (step 3).",
+     "warn": "Don't stir or lift the lid, or the buckwheat turns mushy instead of fluffy."
+    },
+    {
+     "t": "Take the buckwheat off the heat and leave it covered for 5 more minutes.",
+     "why": "The grains finish in the steam and separate nicely."
+    },
+    {
+     "tool": "Small pot, spoon, bowl of cold water",
+     "t": "Lower the egg ({Q egg}) into boiling water with a spoon. {BOIL 9}",
+     "sub": [
+      "Move it straight into cold water for 2–3 min so the shell comes off easily."
+     ],
+     "ok": "The yolk is firm with no greyish ring.",
+     "why": "For a jammy yolk, cook 6–7 min.",
+     "warn": "If the egg cracks in the water, add a pinch of salt — the white sets quickly and won't leak."
+    },
+    {
+     "t": "Stir the butter ({Q butter}) into the buckwheat and serve with the halved egg and the cucumber ({Q cucumber}), sprinkled with green onion."
+    }
    ],
-   "fix": "Buckwheat caught — next time lower heat and a little more water. Water left over — leave uncovered on low heat for 2 minutes.",
+   "fix": "Buckwheat scorched — next time use lower heat and a little more water. Water left over — leave it uncovered on low heat for 2 min.",
    "swap": "Butter — olive oil. Cucumber — sauerkraut or tomato. Egg — cottage cheese."
   },
   "de": {
    "prep": [
-    ["buckwheat", "dunkle Körner aussortieren und waschen, bis das Wasser klar ist"],
-    ["cucumber", "in Scheiben oder Stifte schneiden"],
-    ["greenonion", "fein schneiden"]
+    [
+     "buckwheat",
+     "dunkle Körner aussortieren und spülen, bis das Wasser klar ist"
+    ],
+    [
+     "cucumber",
+     "in Scheiben oder Stifte schneiden"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Den Buchweizen ({Q buckwheat}) mit Wasser ({ML 100}) bedecken, salzen und aufkochen. Die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 15}", "fire": "min", "ok": "Das Wasser ist aufgesogen, an der Oberfläche sind kleine Krater entstanden.", "why": "Nicht rühren und den Deckel nicht heben — so wird der Buchweizen locker statt breiig.", "par": "Während der Buchweizen kocht, das Ei kochen."},
-    {"t": "Den Buchweizen vom Herd nehmen und weitere 5 Minuten zugedeckt stehen lassen."},
-    {"t": "Das Ei ({Q egg}) mit einem Löffel in kochendes Wasser legen. {BOIL 9}", "sub": ["Sofort 2–3 Minuten in kaltes Wasser legen — dann lässt es sich leicht schälen."], "ok": "Das Eigelb ist fest, ohne grauen Rand.", "why": "Für wachsweiches Eigelb 6–7 Minuten kochen."},
-    {"t": "Butter ({Q butter}) unter den Buchweizen rühren und mit dem halbierten Ei und der Gurke ({Q cucumber}) anrichten, mit Frühlingszwiebeln bestreuen."}
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Buchweizen ({Q buckwheat}) mit dem Wasser ({ML 100}) bedecken, salzen und aufkochen. Die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, an der Oberfläche zeigen sich kleine Mulden.",
+     "par": "Während der Buchweizen gart, das Ei kochen (Schritt 3).",
+     "warn": "Nicht umrühren und den Deckel nicht abnehmen, sonst wird der Buchweizen breiig statt locker."
+    },
+    {
+     "t": "Den Buchweizen vom Herd nehmen und zugedeckt noch 5 Min. ziehen lassen.",
+     "why": "Im Dampf garen die Körner nach und werden locker."
+    },
+    {
+     "tool": "Kleiner Topf, Löffel, Schüssel mit kaltem Wasser",
+     "t": "Das Ei ({Q egg}) mit einem Löffel in kochendes Wasser geben. {BOIL 9}",
+     "sub": [
+      "Sofort 2–3 Min. in kaltes Wasser legen — so lässt sich die Schale leicht lösen."
+     ],
+     "ok": "Das Eigelb ist fest, ohne grauen Rand.",
+     "why": "Für ein wachsweiches Eigelb 6–7 Min. kochen.",
+     "warn": "Platzt das Ei im Wasser, eine Prise Salz zugeben — das Eiweiß stockt schnell und läuft nicht aus."
+    },
+    {
+     "t": "Den Buchweizen mit Butter ({Q butter}) verfeinern und mit dem halbierten Ei und der Gurke ({Q cucumber}) anrichten, mit Frühlingszwiebel bestreuen."
+    }
    ],
-   "fix": "Buchweizen angebrannt — nächstes Mal weniger Hitze und etwas mehr Wasser. Wasser übrig — ohne Deckel 2 Minuten bei schwacher Hitze stehen lassen.",
-   "swap": "Butter — Olivenöl. Gurke — Sauerkraut oder Tomate. Ei — Quark."
+   "fix": "Buchweizen angebrannt — beim nächsten Mal weniger Hitze und etwas mehr Wasser. Wasser übrig — ohne Deckel 2 Min. bei schwacher Hitze stehen lassen.",
+   "swap": "Butter — Olivenöl. Gurke — Sauerkraut oder Tomate. Ei — Hüttenkäse."
   }
  },
  "egg-muffins": {
   "ru": {
    "prep": [
-    ["", "Возьми силиконовую форму для маффинов (или бумажные капсулы в металлической), каждую ячейку смажь каплей масла."],
-    ["bellpepper", "удали семена, нарежь кубиками 5 мм"],
-    ["spinach", "мелко порежь"],
-    ["greenonion", "мелко порежь"],
-    ["cheese", "натри"]
+    [
+     "",
+     "Возьми силиконовую форму для маффинов или бумажные капсулы в металлической форме, каждую ячейку смажь каплей масла."
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь кубиками 5 мм"
+    ],
+    [
+     "spinach",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Взбей яйца ({Q egg}) с солью и перцем вилкой до однородности.", "why": "Не взбивай в пену — маффины поднимутся и сразу опадут."},
-    {"t": "Вмешай перец ({Q bellpepper}), шпинат ({Q spinach}), зелёный лук и сыр ({Q cheese}).", "ok": "Овощей много, яйцо их только связывает — так и задумано."},
-    {"t": "Разлей по формочкам на 3/4 высоты, сверху перемешай ложкой, чтобы овощи распределились.", "why": "Если налить до края, маффины выйдут за край и прилипнут."},
-    {"t": "{BAKE 180 20}", "ok": "Верх упругий и не блестит, зубочистка из центра выходит сухой.", "why": "Маффины сильно поднимутся и чуть осядут при остывании — это нормально."},
-    {"t": "Дай остыть 5 минут в форме, затем достань и переложи в контейнер.", "sub": ["Утром разогрей в микроволновке 30–40 секунд или ешь холодными."]}
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) вилкой с солью и перцем до однородности.",
+     "why": "Не взбивай в пену: маффины сильно поднимутся и сразу опадут."
+    },
+    {
+     "t": "Вмешай перец ({Q bellpepper}), шпинат ({Q spinach}), зелёный лук и сыр ({Q cheese}).",
+     "ok": "Овощей много, а яйцо их только связывает — так и задумано."
+    },
+    {
+     "tool": "Форма для маффинов, ложка",
+     "t": "Разлей массу по ячейкам на 3/4 высоты и перемешай ложкой в каждой, чтобы овощи распределились равномерно.",
+     "warn": "Если налить до края, маффины поднимутся через край и прилипнут к форме."
+    },
+    {
+     "tool": "Духовка или аэрогриль",
+     "t": "{BAKE 180 20}",
+     "ok": "Верх упругий и матовый, зубочистка из центра выходит сухой.",
+     "why": "Маффины сильно поднимаются и немного оседают при остывании — это нормально."
+    },
+    {
+     "tool": "Контейнер",
+     "t": "Дай маффинам остыть в форме 5 мин, затем достань и переложи в контейнер.",
+     "sub": [
+      "Утром разогрей в микроволновке 30–40 секунд или ешь холодными."
+     ]
+    }
    ],
-   "fix": "Прилипли — в следующий раз смазывай формочки лучше или используй бумажные капсулы. Сырые в центре — ещё 3–5 минут.",
-   "swap": "Перец — помидорами (удали семена) или кабачком. Шпинат — брокколи. Сыр — фетой."
+   "fix": "Прилипли — в следующий раз тщательнее смазывай ячейки или используй бумажные капсулы. Сырые в центре — запекай ещё 3–5 мин.",
+   "swap": "Болгарский перец — помидорами без семян или кабачком. Шпинат — брокколи. Сыр — фетой."
   },
   "en": {
    "prep": [
-    ["", "Use a silicone muffin tray (or paper cases in a metal tin) and grease each cup with a drop of oil."],
-    ["bellpepper", "remove the seeds and cut into 5 mm dice"],
-    ["spinach", "chop finely"],
-    ["greenonion", "chop finely"],
-    ["cheese", "grate"]
+    [
+     "",
+     "Use a silicone muffin pan, or paper liners in a metal pan; grease each cup with a drop of oil."
+    ],
+    [
+     "bellpepper",
+     "seed and cut into 5 mm dice"
+    ],
+    [
+     "spinach",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ]
    ],
    "steps": [
-    {"t": "Beat the eggs ({Q egg}) with salt and pepper with a fork until even.", "why": "Don’t whisk to a froth — the muffins will rise and then collapse."},
-    {"t": "Stir in the pepper ({Q bellpepper}), spinach ({Q spinach}), spring onion and cheese ({Q cheese}).", "ok": "There are lots of vegetables and the egg just binds them — that’s the idea."},
-    {"t": "Fill the cups three-quarters full and stir each with a spoon so the vegetables spread evenly.", "why": "Filled to the brim, the muffins spill over the edge and stick."},
-    {"t": "{BAKE 180 20}", "ok": "The tops are springy and no longer shiny, and a toothpick from the centre comes out dry.", "why": "They rise a lot and sink a little as they cool — that’s normal."},
-    {"t": "Let them cool in the tray for 5 minutes, then take them out and put them in a container.", "sub": ["In the morning warm them in the microwave for 30–40 seconds or eat them cold."]}
+    {
+     "tool": "Bowl, fork",
+     "t": "Whisk the eggs ({Q egg}) with salt and pepper using a fork until smooth.",
+     "why": "Don't beat them to a foam: the muffins would puff up and collapse straight away."
+    },
+    {
+     "t": "Stir in the bell pepper ({Q bellpepper}), spinach ({Q spinach}), green onion and cheese ({Q cheese}).",
+     "ok": "It's mostly vegetables held together by egg — that's the idea."
+    },
+    {
+     "tool": "Muffin pan, spoon",
+     "t": "Divide the mixture between the cups, filling them three-quarters full, and stir each one with a spoon so the vegetables are evenly spread.",
+     "warn": "Filled to the brim, the muffins rise over the edge and stick to the pan."
+    },
+    {
+     "tool": "Oven or air fryer",
+     "t": "{BAKE 180 20}",
+     "ok": "The tops are springy and matte, and a toothpick from the center comes out clean.",
+     "why": "They rise a lot and sink a little as they cool — that's normal."
+    },
+    {
+     "tool": "Container",
+     "t": "Let the muffins cool in the pan for 5 min, then lift them out into a container.",
+     "sub": [
+      "In the morning, microwave for 30–40 seconds or eat them cold."
+     ]
+    }
    ],
-   "fix": "Stuck — grease the cups better next time or use paper cases. Raw in the middle — another 3–5 minutes.",
-   "swap": "Pepper — deseeded tomatoes or courgette. Spinach — broccoli. Cheese — feta."
+   "fix": "They stuck — grease the cups more thoroughly next time or use paper liners. Raw in the middle — bake 3–5 min more.",
+   "swap": "Bell pepper — seeded tomatoes or zucchini. Spinach — broccoli. Cheese — feta."
   },
   "de": {
    "prep": [
-    ["", "Eine Silikon-Muffinform (oder Papierförmchen in einem Blech) nehmen und jede Mulde mit etwas Öl einfetten."],
-    ["bellpepper", "entkernen und in 5 mm große Würfel schneiden"],
-    ["spinach", "fein hacken"],
-    ["greenonion", "fein schneiden"],
-    ["cheese", "reiben"]
+    [
+     "",
+     "Eine Silikon-Muffinform oder Papierförmchen in einer Metallform verwenden, jede Mulde mit einem Tropfen Öl einfetten."
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 5 mm große Würfel schneiden"
+    ],
+    [
+     "spinach",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ]
    ],
    "steps": [
-    {"t": "Die Eier ({Q egg}) mit Salz und Pfeffer mit einer Gabel glatt verquirlen.", "why": "Nicht schaumig schlagen — sonst gehen die Muffins auf und fallen zusammen."},
-    {"t": "Paprika ({Q bellpepper}), Spinat ({Q spinach}), Frühlingszwiebeln und Käse ({Q cheese}) unterrühren.", "ok": "Es ist viel Gemüse, das Ei bindet es nur — genau so soll es sein."},
-    {"t": "Die Förmchen zu drei Vierteln füllen und mit einem Löffel umrühren, damit sich das Gemüse verteilt.", "why": "Bis zum Rand gefüllt laufen die Muffins über und kleben fest."},
-    {"t": "{BAKE 180 20}", "ok": "Die Oberfläche ist elastisch und glänzt nicht mehr, ein Zahnstocher aus der Mitte kommt trocken heraus.", "why": "Sie gehen stark auf und sinken beim Abkühlen etwas zusammen — das ist normal."},
-    {"t": "5 Minuten in der Form abkühlen lassen, dann herauslösen und in eine Dose legen.", "sub": ["Morgens 30–40 Sekunden in der Mikrowelle erwärmen oder kalt essen."]}
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Salz und Pfeffer mit der Gabel glatt verquirlen.",
+     "why": "Nicht schaumig schlagen: Die Muffins würden stark aufgehen und sofort zusammenfallen."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}), Spinat ({Q spinach}), Frühlingszwiebel und Käse ({Q cheese}) unterrühren.",
+     "ok": "Es ist viel Gemüse, das Ei hält es nur zusammen — so soll es sein."
+    },
+    {
+     "tool": "Muffinform, Löffel",
+     "t": "Die Masse zu drei Vierteln in die Mulden füllen und in jeder mit einem Löffel umrühren, damit sich das Gemüse gleichmäßig verteilt.",
+     "warn": "Randvoll gefüllt laufen die Muffins über und kleben an der Form fest."
+    },
+    {
+     "tool": "Backofen oder Heißluftfritteuse",
+     "t": "{BAKE 180 20}",
+     "ok": "Die Oberfläche ist fest und matt, ein Zahnstocher aus der Mitte kommt sauber heraus.",
+     "why": "Die Muffins gehen stark auf und sinken beim Abkühlen etwas ein — das ist normal."
+    },
+    {
+     "tool": "Vorratsdose",
+     "t": "Die Muffins 5 Min. in der Form abkühlen lassen, dann herauslösen und in eine Dose legen.",
+     "sub": [
+      "Morgens 30–40 Sekunden in der Mikrowelle erwärmen oder kalt essen."
+     ]
+    }
    ],
-   "fix": "Kleben fest — nächstes Mal besser einfetten oder Papierförmchen nehmen. In der Mitte roh — weitere 3–5 Minuten.",
+   "fix": "Sie kleben fest — die Mulden beim nächsten Mal gründlicher einfetten oder Papierförmchen nehmen. Innen noch roh — 3–5 Min. weiterbacken.",
    "swap": "Paprika — entkernte Tomaten oder Zucchini. Spinat — Brokkoli. Käse — Feta."
   }
  }

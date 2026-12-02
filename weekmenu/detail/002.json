@@ -2,57 +2,180 @@
  "salmon-sweetpotato": {
   "ru": {
    "prep": [
-    ["sweetpotato", "хорошо помой щёткой (кожуру можно оставить), разрежь вдоль на дольки толщиной 1,5 см — одинаковые, чтобы пропеклись одновременно"],
-    ["salmon", "достань из холодильника за 10 минут, промокни бумажным полотенцем"],
-    ["greenbeans", "отрежь кончики; замороженную не размораживай"],
-    ["dill", "мелко порежь"],
-    ["lemon", "разрежь пополам"]
+    [
+     "salmon",
+     "достань из холодильника за 10 мин до готовки и промокни бумажным полотенцем"
+    ],
+    [
+     "sweetpotato",
+     "вымой щёткой (кожуру можно оставить) и разрежь вдоль на дольки толщиной 1,5 см — одинаковые, чтобы пропеклись одновременно"
+    ],
+    [
+     "greenbeans",
+     "срежь кончики; замороженную не размораживай"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "разрежь пополам"
+    ]
    ],
    "steps": [
-    {"t": "Перемешай батат в миске с половиной масла ({Q oil 0.5}), паприкой и щепоткой соли — руками, чтобы каждая долька была в масле.", "why": "Масло даёт румяную корочку, без него батат подсохнет и станет жёстким по краям."},
-    {"t": "Разложи дольки в один слой с промежутками. {AIR 200 20}", "ok": "Края подрумянились, вилка входит в дольку без усилия.", "why": "Если дольки лежат друг на друге, они готовятся на пару и не румянятся — лучше в две партии.", "par": "Пока готовится батат — подготовь лосось и фасоль."},
-    {"t": "Лосось посоли, поперчи и сбрызни лимоном. Положи кожей вниз. {BAKE 200 14}", "sub": ["Если есть место — положи лосось к батату за это время до его готовности, тогда всё будет готово одновременно.", "Если места нет — готовь лосось сразу после батата, а батат накрой фольгой."], "ok": "Мякоть стала непрозрачной и легко расслаивается вилкой; в самом центре может остаться чуть розовым.", "why": "Лишние 2–3 минуты сушат рыбу — лучше проверить чуть раньше."},
-    {"t": "Фасоль приготовь на пару. {STEAM 6}", "ok": "Ярко-зелёная и чуть хрустит.", "why": "Сразу сними с пара — передержанная фасоль сереет и становится мягкой."},
-    {"t": "Разложи батат, лосось и фасоль по тарелкам, полей остатком масла ({Q oil 0.5}), посыпь укропом и подай с долькой лимона."}
+    {
+     "tool": "Миска",
+     "t": "Перемешай батат руками с половиной масла ({Q oil 0.5}), паприкой и щепоткой соли, чтобы каждая долька покрылась маслом.",
+     "why": "Масло даёт румяную корочку, без него края подсохнут и станут жёсткими."
+    },
+    {
+     "tool": "Аэрогриль или противень",
+     "t": "Разложи дольки в один слой с промежутками. {AIR 200 20}",
+     "ok": "Края зарумянились, вилка входит в дольку без усилия.",
+     "par": "Пока батат готовится, приправь лосось и подготовь фасоль.",
+     "warn": "Если дольки лежат друг на друге, они готовятся на пару и не румянятся — разложи в две партии."
+    },
+    {
+     "tool": "Аэрогриль или противень",
+     "t": "Посоли и поперчи лосось, сбрызни лимоном и положи кожей вниз. {BAKE 200 14}",
+     "sub": [
+      "Если есть место, положи лосось к батату за 14 мин до его готовности — всё будет готово одновременно.",
+      "Если места нет, готовь лосось сразу после батата, а батат накрой фольгой."
+     ],
+     "ok": "Мякоть стала непрозрачной и легко расслаивается вилкой; в самом центре может остаться чуть розовой.",
+     "warn": "Лишние 2–3 мин пересушивают рыбу — проверь на 2 мин раньше срока."
+    },
+    {
+     "tool": "Пароварка или дуршлаг над кастрюлей",
+     "t": "Приготовь фасоль на пару. {STEAM 6}",
+     "ok": "Фасоль ярко-зелёная и слегка хрустит.",
+     "warn": "Сразу сними с пара: передержанная фасоль сереет и становится мягкой."
+    },
+    {
+     "t": "Разложи батат, лосось и фасоль по тарелкам, полей оставшимся маслом ({Q oil 0.5}), посыпь укропом и подай с половинкой лимона."
+    }
    ],
-   "fix": "Батат мягкий, но не румяный — ещё 3–5 минут при 200 °C. Лосось вышел сухим — в следующий раз на 2 минуты меньше или толще кусок.",
-   "swap": "Лосось — треской (на 2–3 минуты меньше) или куриным бедром (на 8–10 минут дольше, до прозрачного сока). Батат — картофелем (на 5 минут дольше)."
+   "fix": "Батат мягкий, но не зарумянился — ещё 3–5 мин при 200 °C. Лосось вышел сухим — в следующий раз готовь на 2 мин меньше или возьми кусок толще.",
+   "swap": "Лосось — треской (на 2–3 мин меньше) или куриным бедром (на 8–10 мин дольше, до прозрачного сока). Батат — картофелем (на 5 мин дольше)."
   },
   "en": {
    "prep": [
-    ["sweetpotato", "scrub well (you can leave the skin on) and cut lengthways into 1.5 cm wedges of the same size so they cook evenly"],
-    ["salmon", "take out of the fridge 10 minutes ahead and pat dry with paper towel"],
-    ["greenbeans", "trim the ends; don’t thaw frozen beans"],
-    ["dill", "chop finely"],
-    ["lemon", "cut in half"]
+    [
+     "salmon",
+     "take out of the fridge 10 min before cooking and pat dry with paper towels"
+    ],
+    [
+     "sweetpotato",
+     "scrub well (the skin can stay on) and cut lengthwise into 1.5 cm wedges of even size so they cook at the same rate"
+    ],
+    [
+     "greenbeans",
+     "trim the ends; use frozen beans straight from the freezer"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "halve"
+    ]
    ],
    "steps": [
-    {"t": "Toss the sweet potato in a bowl with half the oil ({Q oil 0.5}), paprika and a pinch of salt — use your hands so every wedge is coated.", "why": "The oil gives a golden crust; without it the sweet potato dries out and turns tough at the edges."},
-    {"t": "Spread the wedges in a single layer with gaps between them. {AIR 200 20}", "ok": "The edges are golden and a fork slides in without effort.", "why": "Wedges piled on top of each other steam instead of browning — better cook in two batches.", "par": "While the sweet potato cooks, prepare the salmon and beans."},
-    {"t": "Season the salmon with salt and pepper and squeeze over some lemon. Place it skin side down. {BAKE 200 14}", "sub": ["If there’s room, add the salmon to the sweet potato for its final minutes so everything is ready at once.", "If there’s no room, cook the salmon right after the sweet potato and cover the sweet potato with foil."], "ok": "The flesh has turned opaque and flakes easily with a fork; the very centre may stay slightly pink.", "why": "An extra 2–3 minutes dries the fish — better check a little early."},
-    {"t": "Steam the green beans. {STEAM 6}", "ok": "Bright green with a slight crunch.", "why": "Take them off the steam straight away — overcooked beans turn grey and soft."},
-    {"t": "Divide the sweet potato, salmon and beans between plates, drizzle with the rest of the oil ({Q oil 0.5}), sprinkle with dill and serve with a lemon wedge."}
+    {
+     "tool": "Bowl",
+     "t": "Toss the sweet potato with half the oil ({Q oil 0.5}), the paprika and a pinch of salt with your hands until every wedge is coated.",
+     "why": "The oil gives a golden crust; without it the edges dry out and turn tough."
+    },
+    {
+     "tool": "Air fryer or sheet pan",
+     "t": "Spread the wedges in a single layer with space between them. {AIR 200 20}",
+     "ok": "The edges are golden and a fork slides in easily.",
+     "par": "While the sweet potato cooks, season the salmon and prep the beans.",
+     "warn": "Wedges piled on top of each other steam instead of browning — cook in two batches."
+    },
+    {
+     "tool": "Air fryer or sheet pan",
+     "t": "Season the salmon with salt and pepper, squeeze over some lemon and place skin side down. {BAKE 200 14}",
+     "sub": [
+      "If there is room, add the salmon 14 min before the sweet potato is done so everything finishes together.",
+      "If not, cook the salmon right after the sweet potato and keep the wedges under foil."
+     ],
+     "ok": "The flesh is opaque and flakes easily with a fork; the very center can stay slightly pink.",
+     "warn": "Two or three extra minutes dry the fish out — check 2 min early."
+    },
+    {
+     "tool": "Steamer or a colander over a pot",
+     "t": "Steam the green beans. {STEAM 6}",
+     "ok": "The beans are bright green with a slight bite.",
+     "warn": "Take them off the steam right away: overcooked beans turn grey and soft."
+    },
+    {
+     "t": "Divide the sweet potato, salmon and beans between plates, drizzle with the remaining oil ({Q oil 0.5}), scatter over the dill and serve with the lemon halves."
+    }
    ],
-   "fix": "Sweet potato soft but not browned — another 3–5 minutes at 200 °C. Salmon came out dry — next time 2 minutes less or a thicker piece.",
-   "swap": "Salmon — cod (2–3 minutes less) or chicken thigh (8–10 minutes longer, until the juices run clear). Sweet potato — potatoes (5 minutes longer)."
+   "fix": "Sweet potato soft but pale — 3–5 min more at 200 °C. Salmon came out dry — next time cook 2 min less or use a thicker piece.",
+   "swap": "Salmon — cod (2–3 min less) or chicken thigh (8–10 min longer, until the juices run clear). Sweet potato — potato (5 min longer)."
   },
   "de": {
    "prep": [
-    ["sweetpotato", "gründlich abbürsten (die Schale kann dranbleiben) und längs in gleich große, 1,5 cm dicke Spalten schneiden, damit sie gleichzeitig gar werden"],
-    ["salmon", "10 Minuten vorher aus dem Kühlschrank nehmen und mit Küchenpapier trocken tupfen"],
-    ["greenbeans", "die Enden abschneiden; TK-Bohnen nicht auftauen"],
-    ["dill", "fein hacken"],
-    ["lemon", "halbieren"]
+    [
+     "salmon",
+     "10 Min. vor dem Kochen aus dem Kühlschrank nehmen und mit Küchenpapier trocken tupfen"
+    ],
+    [
+     "sweetpotato",
+     "gründlich abbürsten (die Schale kann dranbleiben) und längs in 1,5 cm dicke Spalten schneiden — gleich groß, damit sie gleichzeitig garen"
+    ],
+    [
+     "greenbeans",
+     "die Enden abschneiden; TK-Bohnen nicht auftauen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "halbieren"
+    ]
    ],
    "steps": [
-    {"t": "Die Süßkartoffel in einer Schüssel mit der Hälfte des Öls ({Q oil 0.5}), Paprikapulver und einer Prise Salz mischen — mit den Händen, damit jede Spalte Öl abbekommt.", "why": "Das Öl sorgt für eine goldene Kruste; ohne trocknet die Süßkartoffel aus und wird an den Rändern zäh."},
-    {"t": "Die Spalten in einer Lage mit Abstand verteilen. {AIR 200 20}", "ok": "Die Ränder sind gebräunt, eine Gabel gleitet mühelos hinein.", "why": "Liegen die Spalten übereinander, dämpfen sie statt zu bräunen — lieber in zwei Portionen.", "par": "Während die Süßkartoffel gart, Lachs und Bohnen vorbereiten."},
-    {"t": "Den Lachs salzen, pfeffern und mit Zitrone beträufeln. Mit der Hautseite nach unten legen. {BAKE 200 14}", "sub": ["Wenn Platz ist, den Lachs für die letzten Minuten zur Süßkartoffel legen — dann ist alles gleichzeitig fertig.", "Wenn kein Platz ist, den Lachs direkt nach der Süßkartoffel garen und die Süßkartoffel mit Folie abdecken."], "ok": "Das Fleisch ist nicht mehr glasig und zerfällt leicht mit der Gabel; ganz in der Mitte darf es leicht rosa bleiben.", "why": "2–3 Minuten zu viel machen den Fisch trocken — lieber etwas früher prüfen."},
-    {"t": "Die Bohnen dämpfen. {STEAM 6}", "ok": "Leuchtend grün und noch leicht knackig.", "why": "Sofort vom Dampf nehmen — zu lange gegarte Bohnen werden grau und weich."},
-    {"t": "Süßkartoffel, Lachs und Bohnen auf Teller verteilen, mit dem restlichen Öl ({Q oil 0.5}) beträufeln, mit Dill bestreuen und mit einer Zitronenspalte servieren."}
+    {
+     "tool": "Schüssel",
+     "t": "Die Süßkartoffel mit der Hälfte des Öls ({Q oil 0.5}), Paprikapulver und einer Prise Salz mit den Händen vermengen, bis jede Spalte mit Öl überzogen ist.",
+     "why": "Das Öl sorgt für eine goldbraune Kruste; ohne trocknen die Ränder aus und werden zäh."
+    },
+    {
+     "tool": "Heißluftfritteuse oder Backblech",
+     "t": "Die Spalten in einer Lage mit Abstand verteilen. {AIR 200 20}",
+     "ok": "Die Ränder sind gebräunt, eine Gabel gleitet mühelos hinein.",
+     "par": "Während die Süßkartoffel gart, den Lachs würzen und die Bohnen vorbereiten.",
+     "warn": "Liegen die Spalten übereinander, dämpfen sie statt zu bräunen — lieber in zwei Portionen garen."
+    },
+    {
+     "tool": "Heißluftfritteuse oder Backblech",
+     "t": "Den Lachs salzen, pfeffern, mit Zitrone beträufeln und mit der Hautseite nach unten legen. {BAKE 200 14}",
+     "sub": [
+      "Ist Platz, den Lachs 14 Min. vor Garende zur Süßkartoffel legen — dann ist alles gleichzeitig fertig.",
+      "Ist kein Platz, den Lachs direkt nach der Süßkartoffel garen und diese mit Folie abdecken."
+     ],
+     "ok": "Das Fleisch ist nicht mehr glasig und zerfällt leicht mit der Gabel; ganz innen darf es leicht rosa bleiben.",
+     "warn": "2–3 Min. zu viel machen den Fisch trocken — 2 Min. früher prüfen."
+    },
+    {
+     "tool": "Dampfgarer oder Sieb über einem Topf",
+     "t": "Die Bohnen dämpfen. {STEAM 6}",
+     "ok": "Die Bohnen sind leuchtend grün und noch knackig.",
+     "warn": "Sofort vom Dampf nehmen: zu lange gegarte Bohnen werden grau und weich."
+    },
+    {
+     "t": "Süßkartoffel, Lachs und Bohnen auf Tellern anrichten, mit dem restlichen Öl ({Q oil 0.5}) beträufeln, mit Dill bestreuen und mit den Zitronenhälften servieren."
+    }
    ],
-   "fix": "Süßkartoffel weich, aber nicht gebräunt — weitere 3–5 Minuten bei 200 °C. Lachs zu trocken — nächstes Mal 2 Minuten kürzer oder ein dickeres Stück.",
-   "swap": "Lachs — Kabeljau (2–3 Minuten kürzer) oder Hähnchenschenkel (8–10 Minuten länger, bis der Saft klar ist). Süßkartoffel — Kartoffeln (5 Minuten länger)."
+   "fix": "Süßkartoffel weich, aber nicht gebräunt — noch 3–5 Min. bei 200 °C. Lachs trocken geworden — beim nächsten Mal 2 Min. kürzer garen oder ein dickeres Stück nehmen.",
+   "swap": "Lachs — Kabeljau (2–3 Min. kürzer) oder Hähnchenschenkel (8–10 Min. länger, bis der Fleischsaft klar ist). Süßkartoffel — Kartoffel (5 Min. länger)."
   }
  }
 }
