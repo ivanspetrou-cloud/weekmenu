@@ -68,6 +68,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
@@ -134,7 +136,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge(
             statusBarStyle = SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
-            navigationBarStyle = SystemBarStyle.light(Theme.butter.toArgb(), Theme.butter.toArgb()),
+            navigationBarStyle = SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
         )
         // Не по savedInstanceState: если Андроид выгрузил процесс в фоне, активити восстанавливается
         // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
@@ -148,7 +150,8 @@ class MainActivity : ComponentActivity() {
                 val bar = Theme.butter.toArgb()
                 enableEdgeToEdge(
                     statusBarStyle = if (dark) SystemBarStyle.dark(Color.Transparent.toArgb()) else SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
-                    navigationBarStyle = if (dark) SystemBarStyle.dark(bar) else SystemBarStyle.light(bar, bar),
+                    navigationBarStyle = // прозрачная: под полоской жестов видна наша нижняя панель, а не другой цвет
+                    if (dark) SystemBarStyle.dark(Color.Transparent.toArgb()) else SystemBarStyle.light(Color.Transparent.toArgb(), Color.Transparent.toArgb()),
                 )
             }
             MaterialTheme(colorScheme = lightColorScheme(primary = Theme.cherry, background = Theme.butter, surface = Theme.butter, onSurface = Theme.ink)) {
@@ -280,9 +283,16 @@ private fun MainHost(env: AppEnv) {
             }
         }
         // нижняя панель: выбранная вкладка — тёмная плашка вокруг иконки и подписи
-        Column(Modifier.fillMaxWidth().background(Theme.paper).navigationBarsPadding()) {
+        // при жестовой навигации полоска жестов прозрачная и панель видна до самого низа экрана —
+        // тогда плашку центрируем по всей видимой высоте, иначе снизу отступ выглядел вдвое больше, чем сверху.
+        // С кнопками навигации панель кнопок своя, непрозрачная — центрируем над ней.
+        val navInset = androidx.compose.foundation.layout.WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+        val gestures = navInset < 32.dp
+        val half = if (gestures) navInset / 2 else 0.dp
+        Column(Modifier.fillMaxWidth().background(Theme.paper).then(if (gestures) Modifier else Modifier.navigationBarsPadding())) {
             Box(Modifier.fillMaxWidth().height(2.dp).background(Theme.ink.copy(alpha = 0.12f)))
-            Row(Modifier.fillMaxWidth().height(72.dp).padding(start = 16.dp, end = 16.dp, top = 6.dp, bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(Modifier.fillMaxWidth().height(72.dp + if (gestures) navInset else 0.dp)
+                .padding(start = 16.dp, end = 16.dp, top = 9.dp + half, bottom = 9.dp + half), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 tabs.forEachIndexed { i, (_, label, icon) ->
                     val on = nav.tab == i
                     val bg by androidx.compose.animation.animateColorAsState(if (on) Theme.ink else Color.Transparent, tween(200), label = "tabBg")

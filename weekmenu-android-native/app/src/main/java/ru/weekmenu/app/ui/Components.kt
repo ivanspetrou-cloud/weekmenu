@@ -105,7 +105,8 @@ fun DishImage(id: String, modifier: Modifier = Modifier, corner: Dp = 16.dp) {
     val img = remember(id) { DishImages.load(ctx, id) }
     val shape = RoundedCornerShape(corner)
     if (img != null) {
-        Image(img, contentDescription = null, contentScale = ContentScale.Crop, modifier = modifier.clip(shape))
+        // картинки 896 px ужимаются до ~200: без сглаживания при уменьшении по чёрным контурам шла «рябь»
+        Image(img, contentDescription = null, contentScale = ContentScale.Crop, filterQuality = androidx.compose.ui.graphics.FilterQuality.High, modifier = modifier.clip(shape))
     } else {
         Box(modifier.clip(shape).background(Theme.lemon), contentAlignment = Alignment.Center) {
             Icon(Icons.Outlined.Restaurant, null, tint = Theme.ink)
