@@ -2,196 +2,562 @@
  "wb-tarator": {
   "ru": {
    "prep": [
-    ["cucumber", "нарежь мелкими кубиками и посоли"],
-    ["garlic", "натри"],
-    ["dill", "мелко порежь"],
-    ["nuts", "крупно поруби"]
+    [
+     "cucumber",
+     "нарежь кубиками 5 мм и посоли"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "nuts",
+     "крупно наруби"
+    ]
    ],
    "steps": [
-    {"t": "Разведи йогурт ({Q yogurt}) холодной водой ({ML 100}) до консистенции кефира.", "why": "Таратор — болгарский суп, он должен быть жидким и освежающим."},
-    {"t": "Добавь огурец ({Q cucumber}), чеснок ({Q garlic}), укроп ({Q dill}), масло ({Q oil}) и каплю уксуса."},
-    {"t": "Охлади 15 минут; можно добавить пару кубиков льда.", "ok": "Суп ледяной."},
-    {"t": "Посыпь орехами ({Q nuts}) и подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Большая миска, венчик",
+     "t": "Разведи йогурт ({Q yogurt}) холодной водой ({ML 100}) до консистенции кефира.",
+     "why": "Таратор — болгарский суп, он должен быть жидким и освежающим."
+    },
+    {
+     "t": "Добавь огурец ({Q cucumber}), чеснок ({Q garlic}), укроп ({Q dill}), масло ({Q oil}) и каплю уксуса."
+    },
+    {
+     "tool": "Холодильник",
+     "t": "Охлади суп 15 мин; можно добавить пару кубиков льда.",
+     "ok": "Суп ледяной."
+    },
+    {
+     "t": "Посыпь орехами ({Q nuts}) и подавай с хлебом ({Q bread})."
+    }
    ],
    "swap": "Йогурт — кефиром, тогда воду не добавляй."
   },
   "en": {
    "prep": [
-    ["cucumber", "dice small and salt"],
-    ["garlic", "grate"],
-    ["dill", "chop finely"],
-    ["nuts", "chop roughly"]
+    [
+     "cucumber",
+     "dice into 5 mm cubes and salt"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "nuts",
+     "chop roughly"
+    ]
    ],
    "steps": [
-    {"t": "Thin the yogurt ({Q yogurt}) with cold water ({ML 100}) to the thickness of kefir.", "why": "Tarator is a Bulgarian soup — it should be thin and refreshing."},
-    {"t": "Add the cucumber ({Q cucumber}), garlic ({Q garlic}), dill ({Q dill}), oil ({Q oil}) and a drop of vinegar."},
-    {"t": "Chill for 15 minutes; you can add a couple of ice cubes.", "ok": "The soup is ice-cold."},
-    {"t": "Sprinkle with the nuts ({Q nuts}) and serve with the bread ({Q bread})."}
+    {
+     "tool": "Large bowl, whisk",
+     "t": "Thin the yogurt ({Q yogurt}) with the cold water ({ML 100}) to the consistency of kefir.",
+     "why": "Tarator is a Bulgarian soup — it should be thin and refreshing."
+    },
+    {
+     "t": "Add the cucumber ({Q cucumber}), garlic ({Q garlic}), dill ({Q dill}), oil ({Q oil}) and a drop of vinegar."
+    },
+    {
+     "tool": "Fridge",
+     "t": "Chill for 15 min; you can add a couple of ice cubes.",
+     "ok": "The soup is ice-cold."
+    },
+    {
+     "t": "Sprinkle with the walnuts ({Q nuts}) and serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Yogurt — kefir; then skip the water."
   },
   "de": {
    "prep": [
-    ["cucumber", "klein würfeln und salzen"],
-    ["garlic", "reiben"],
-    ["dill", "fein hacken"],
-    ["nuts", "grob hacken"]
+    [
+     "cucumber",
+     "in 5 mm große Würfel schneiden und salzen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "nuts",
+     "grob hacken"
+    ]
    ],
    "steps": [
-    {"t": "Joghurt ({Q yogurt}) mit kaltem Wasser ({ML 100}) auf Kefir-Konsistenz verdünnen.", "why": "Tarator ist eine bulgarische Suppe — sie soll dünn und erfrischend sein."},
-    {"t": "Gurke ({Q cucumber}), Knoblauch ({Q garlic}), Dill ({Q dill}), Öl ({Q oil}) und einen Tropfen Essig dazugeben."},
-    {"t": "15 Minuten kühlen; man kann ein paar Eiswürfel dazugeben.", "ok": "Die Suppe ist eiskalt."},
-    {"t": "Mit Nüssen ({Q nuts}) bestreuen und mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Große Schüssel, Schneebesen",
+     "t": "Den Joghurt ({Q yogurt}) mit dem kalten Wasser ({ML 100}) auf Kefir-Konsistenz verdünnen.",
+     "why": "Tarator ist eine bulgarische Suppe — sie soll dünn und erfrischend sein."
+    },
+    {
+     "t": "Gurke ({Q cucumber}), Knoblauch ({Q garlic}), Dill ({Q dill}), Öl ({Q oil}) und einen Spritzer Essig zugeben."
+    },
+    {
+     "tool": "Kühlschrank",
+     "t": "15 Min. kalt stellen; nach Belieben ein paar Eiswürfel zugeben.",
+     "ok": "Die Suppe ist eiskalt."
+    },
+    {
+     "t": "Mit den Walnüssen ({Q nuts}) bestreuen und mit dem Brot ({Q bread}) servieren."
+    }
    ],
-   "swap": "Joghurt — Kefir; dann kein Wasser dazu."
+   "swap": "Joghurt — Kefir; dann kein Wasser zugeben."
   }
  },
  "wb-vichyssoise": {
   "ru": {
    "prep": [
-    ["leek", "возьми белую и светло-зелёную часть, нарежь кольцами и промой от песка"],
-    ["potato", "нарежь кубиками"],
-    ["greenonion", "мелко порежь"],
-    ["", "Разведи бульон: {ML 300} горячей воды с бульонным кубиком."]
+    [
+     "leek",
+     "возьми белую и светло-зелёную часть, нарежь кольцами и промой от песка"
+    ],
+    [
+     "potato",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 300} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Томи порей ({Q leek}) на масле ({Q butter}) с щепоткой соли. {FRY 8}", "fire": "low", "ok": "Порей мягкий и прозрачный, не подрумянился.", "why": "Суп должен остаться белым — поэтому порей томим, а не жарим."},
-    {"t": "Добавь картофель ({Q potato}) и бульон. {BOIL 20}", "fire": "low", "ok": "Картофель разваливается."},
-    {"t": "{PUREE}", "ok": "Суп гладкий, без кусочков."},
-    {"t": "Влей молоко ({Q milk}) и сливки ({Q cream}), посоли, поперчи и прогрей, не кипятя.", "fire": "low"},
-    {"t": "Подавай горячим или охлаждённым, посыпав зелёным луком ({Q greenonion}).", "par": "Классический вишисуаз подают холодным — отличный летний суп."}
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и томи порей ({Q leek}) со щепоткой соли. {FRY 8}",
+     "fire": "low",
+     "ok": "Порей мягкий и полупрозрачный, но не зарумянился.",
+     "why": "Суп должен остаться белым, поэтому порей томят, а не жарят."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и бульон. {BOIL 20}",
+     "fire": "low",
+     "ok": "Картофель разваливается."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Пробей суп до гладкости. {PUREE}",
+     "ok": "Суп гладкий, без кусочков."
+    },
+    {
+     "t": "Влей молоко ({Q milk}) и сливки ({Q cream}), посоли, поперчи и прогрей, не доводя до кипения.",
+     "fire": "low"
+    },
+    {
+     "t": "Подавай горячим или охлаждённым и посыпь зелёным луком ({Q greenonion}).",
+     "par": "Классический вишисуаз подают холодным — это отличный летний суп."
+    }
    ],
-   "swap": "Порей — обычным луком (вкус будет резче)."
+   "swap": "Порей — репчатым луком: вкус будет резче."
   },
   "en": {
    "prep": [
-    ["leek", "use the white and pale green part; slice and rinse out grit"],
-    ["potato", "dice"],
-    ["greenonion", "chop finely"],
-    ["", "Make the stock: {ML 300} hot water with a stock cube."]
+    [
+     "leek",
+     "use the white and pale green parts; slice into rings and rinse off any grit"
+    ],
+    [
+     "potato",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 300} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Sweat the leek ({Q leek}) in the butter ({Q butter}) with a pinch of salt. {FRY 8}", "fire": "low", "ok": "The leek is soft and translucent, not browned.", "why": "The soup should stay white — so the leek is sweated, not fried."},
-    {"t": "Add the potatoes ({Q potato}) and stock. {BOIL 20}", "fire": "low", "ok": "The potatoes fall apart."},
-    {"t": "{PUREE}", "ok": "The soup is smooth with no lumps."},
-    {"t": "Pour in the milk ({Q milk}) and cream ({Q cream}), season and heat without boiling.", "fire": "low"},
-    {"t": "Serve hot or chilled, sprinkled with green onion ({Q greenonion}).", "par": "Classic vichyssoise is served cold — a great summer soup."}
+    {
+     "tool": "Heavy-bottomed pot, spatula",
+     "t": "Melt the butter ({Q butter}) and sweat the leek ({Q leek}) with a pinch of salt. {FRY 8}",
+     "fire": "low",
+     "ok": "The leek is soft and translucent but not browned.",
+     "why": "The soup should stay white, so the leek is sweated, not browned."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}) and stock. {BOIL 20}",
+     "fire": "low",
+     "ok": "The potatoes are falling apart."
+    },
+    {
+     "tool": "Immersion blender",
+     "t": "Blend the soup until smooth. {PUREE}",
+     "ok": "The soup is smooth with no lumps."
+    },
+    {
+     "t": "Pour in the milk ({Q milk}) and cream ({Q cream}), season with salt and pepper and heat through without boiling.",
+     "fire": "low"
+    },
+    {
+     "t": "Serve hot or chilled, sprinkled with green onion ({Q greenonion}).",
+     "par": "Classic vichyssoise is served cold — a great summer soup."
+    }
    ],
-   "swap": "Leek — ordinary onion (the flavour will be sharper)."
+   "swap": "Leek — yellow onion; the flavor will be sharper."
   },
   "de": {
    "prep": [
-    ["leek", "den weißen und hellgrünen Teil in Ringe schneiden und Sand auswaschen"],
-    ["potato", "würfeln"],
-    ["greenonion", "fein hacken"],
-    ["", "Brühe ansetzen: {ML 300} heißes Wasser mit Brühwürfel."]
+    [
+     "leek",
+     "den weißen und hellgrünen Teil in Ringe schneiden und gründlich waschen"
+    ],
+    [
+     "potato",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 300} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Lauch ({Q leek}) in Butter ({Q butter}) mit einer Prise Salz dünsten. {FRY 8}", "fire": "low", "ok": "Der Lauch ist weich und glasig, nicht gebräunt.", "why": "Die Suppe soll weiß bleiben — deshalb dünsten, nicht braten."},
-    {"t": "Kartoffeln ({Q potato}) und Brühe dazugeben. {BOIL 20}", "fire": "low", "ok": "Die Kartoffeln zerfallen."},
-    {"t": "{PUREE}", "ok": "Die Suppe ist glatt, ohne Stückchen."},
-    {"t": "Milch ({Q milk}) und Sahne ({Q cream}) angießen, würzen und erhitzen, ohne zu kochen.", "fire": "low"},
-    {"t": "Heiß oder gekühlt mit Frühlingszwiebel ({Q greenonion}) bestreut servieren.", "par": "Klassische Vichyssoise wird kalt serviert — eine tolle Sommersuppe."}
+    {
+     "tool": "Topf mit dickem Boden, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und den Lauch ({Q leek}) mit einer Prise Salz andünsten. {FRY 8}",
+     "fire": "low",
+     "ok": "Der Lauch ist weich und glasig, aber nicht gebräunt.",
+     "why": "Die Suppe soll weiß bleiben, deshalb wird der Lauch gedünstet, nicht gebraten."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}) und Brühe zugeben. {BOIL 20}",
+     "fire": "low",
+     "ok": "Die Kartoffeln zerfallen."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Die Suppe glatt pürieren. {PUREE}",
+     "ok": "Die Suppe ist glatt, ohne Stückchen."
+    },
+    {
+     "t": "Milch ({Q milk}) und Sahne ({Q cream}) angießen, salzen, pfeffern und erwärmen, ohne zu kochen.",
+     "fire": "low"
+    },
+    {
+     "t": "Heiß oder gekühlt servieren und mit Frühlingszwiebel ({Q greenonion}) bestreuen.",
+     "par": "Klassische Vichyssoise wird kalt serviert — eine tolle Sommersuppe."
+    }
    ],
-   "swap": "Lauch — normale Zwiebel (schmeckt schärfer)."
+   "swap": "Lauch — Zwiebel; der Geschmack wird kräftiger."
   }
  },
  "wb-onion-soup": {
   "ru": {
    "prep": [
-    ["onion", "нарежь тонкими полукольцами — его очень много, так и нужно"],
-    ["bread", "нарежь ломтиками и подсуши"],
-    ["cheese", "натри"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь тонкими полукольцами — его очень много, так и нужно"
+    ],
+    [
+     "bread",
+     "нарежь ломтиками и подсуши"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Томи лук ({Q onion}) на масле ({Q butter}) с щепоткой соли. {FRY 30}", "fire": "low", "sub": ["Первые 10 минут под крышкой.", "Потом без крышки, помешивая каждые 3–4 минуты.", "Если лук прилипает — плесни ложку воды и соскреби налёт."], "ok": "Лук тёмно-карамельный, мягкий, объём уменьшился втрое.", "why": "Терпение — весь секрет: быстро на сильном огне лук сгорит, а не карамелизуется."},
-    {"t": "Всыпь муку ({Q flour}) и перемешай 1 минуту."},
-    {"t": "Влей горячий бульон, добавь тимьян, лавровый лист и щепотку муската. {BOIL 15}", "fire": "low", "ok": "Суп коричневый и ароматный."},
-    {"t": "Посоли, поперчи, убери лавровый лист. Разлей по огнеупорным мискам, сверху положи хлеб ({Q bread}) и сыр ({Q cheese})."},
-    {"t": "{BAKE 220 6}", "ok": "Сыр расплавился и подрумянился пятнами."}
+    {
+     "tool": "Кастрюля с толстым дном и крышкой, лопатка",
+     "t": "Растопи сливочное масло ({Q butter}) и томи лук ({Q onion}) со щепоткой соли. {FRY 30}",
+     "fire": "low",
+     "sub": [
+      "Первые 10 мин держи под крышкой.",
+      "Потом сними крышку и помешивай каждые 3–4 мин."
+     ],
+     "ok": "Лук тёмно-карамельный и мягкий, объём уменьшился втрое.",
+     "why": "Весь секрет в терпении: на сильном огне лук сгорит, а не карамелизуется.",
+     "warn": "Если лук прилипает — плесни 1 ст. л. воды и соскреби налёт со дна."
+    },
+    {
+     "t": "Всыпь муку ({Q flour}) и прогрей, помешивая, 1 мин."
+    },
+    {
+     "t": "Влей горячий бульон, добавь тимьян, лавровый лист и щепотку мускатного ореха. {BOIL 15}",
+     "fire": "low",
+     "ok": "Суп коричневый и ароматный."
+    },
+    {
+     "tool": "Огнеупорные миски",
+     "t": "Посоли, поперчи и убери лавровый лист. Разлей суп по огнеупорным мискам и положи сверху хлеб ({Q bread}) и сыр ({Q cheese})."
+    },
+    {
+     "t": "Запекай. {BAKE 220 6}",
+     "ok": "Сыр расплавился и местами зарумянился."
+    }
    ],
-   "swap": "Нет огнеупорных мисок — сделай сырные тосты в духовке и положи их в суп."
+   "swap": "Если нет огнеупорных мисок, сделай сырные тосты в духовке и положи их в суп."
   },
   "en": {
    "prep": [
-    ["onion", "slice thinly — there’s a lot, that’s right"],
-    ["bread", "slice and toast lightly"],
-    ["cheese", "grate"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "slice into thin half-moons — it's a lot, and it needs to be"
+    ],
+    [
+     "bread",
+     "slice and toast lightly"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Cook the onions ({Q onion}) slowly in the butter ({Q butter}) with a pinch of salt. {FRY 30}", "fire": "low", "sub": ["Covered for the first 10 minutes.", "Then uncovered, stirring every 3–4 minutes.", "If they stick, add a spoon of water and scrape up the brown bits."], "ok": "The onions are dark caramel, soft and reduced to a third.", "why": "Patience is the whole secret: rushed on high heat the onions burn instead of caramelising."},
-    {"t": "Sprinkle in the flour ({Q flour}) and stir for 1 minute."},
-    {"t": "Pour in the hot stock and add thyme, bay leaf and a pinch of nutmeg. {BOIL 15}", "fire": "low", "ok": "The soup is brown and fragrant."},
-    {"t": "Season and remove the bay leaf. Ladle into ovenproof bowls and top with the bread ({Q bread}) and cheese ({Q cheese})."},
-    {"t": "{BAKE 220 6}", "ok": "The cheese has melted and browned in spots."}
+    {
+     "tool": "Heavy-bottomed pot with a lid, spatula",
+     "t": "Melt the butter ({Q butter}) and cook the onion ({Q onion}) gently with a pinch of salt. {FRY 30}",
+     "fire": "low",
+     "sub": [
+      "Keep the lid on for the first 10 min.",
+      "Then uncover and stir every 3–4 min."
+     ],
+     "ok": "The onion is deep caramel and soft and has shrunk to a third.",
+     "why": "Patience is the whole secret: rushed over high heat, the onion burns instead of caramelizing.",
+     "warn": "If the onion sticks, splash in 1 tbsp water and scrape up the brown bits."
+    },
+    {
+     "t": "Sprinkle in the flour ({Q flour}) and stir for 1 min."
+    },
+    {
+     "t": "Pour in the hot stock and add the thyme, bay leaf and a pinch of nutmeg. {BOIL 15}",
+     "fire": "low",
+     "ok": "The soup is brown and fragrant."
+    },
+    {
+     "tool": "Ovenproof bowls",
+     "t": "Season with salt and pepper and remove the bay leaf. Ladle into ovenproof bowls and top with the bread ({Q bread}) and cheese ({Q cheese})."
+    },
+    {
+     "t": "Bake. {BAKE 220 6}",
+     "ok": "The cheese has melted and browned in spots."
+    }
    ],
-   "swap": "No ovenproof bowls — make cheese toasts in the oven and float them on the soup."
+   "swap": "No ovenproof bowls? Make cheese toasts in the oven and float them on the soup."
   },
   "de": {
    "prep": [
-    ["onion", "in dünne Halbringe schneiden — es ist viel, das ist richtig"],
-    ["bread", "in Scheiben schneiden und leicht rösten"],
-    ["cheese", "reiben"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in dünne Halbringe schneiden — es ist sehr viel, und das muss so sein"
+    ],
+    [
+     "bread",
+     "in Scheiben schneiden und leicht rösten"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Zwiebeln ({Q onion}) in Butter ({Q butter}) mit einer Prise Salz langsam garen. {FRY 30}", "fire": "low", "sub": ["Die ersten 10 Minuten mit Deckel.", "Dann ohne Deckel, alle 3–4 Minuten umrühren.", "Wenn sie ansetzen, einen Löffel Wasser dazugeben und den Bratensatz lösen."], "ok": "Die Zwiebeln sind dunkel karamellisiert, weich und auf ein Drittel geschrumpft.", "why": "Geduld ist das ganze Geheimnis: bei starker Hitze verbrennen die Zwiebeln, statt zu karamellisieren."},
-    {"t": "Mehl ({Q flour}) einstreuen und 1 Minute rühren."},
-    {"t": "Heiße Brühe angießen, Thymian, Lorbeer und eine Prise Muskat dazugeben. {BOIL 15}", "fire": "low", "ok": "Die Suppe ist braun und duftet."},
-    {"t": "Würzen und Lorbeer entfernen. In ofenfeste Schalen füllen, Brot ({Q bread}) und Käse ({Q cheese}) darauflegen."},
-    {"t": "{BAKE 220 6}", "ok": "Der Käse ist geschmolzen und stellenweise gebräunt."}
+    {
+     "tool": "Topf mit dickem Boden und Deckel, Pfannenwender",
+     "t": "Die Butter ({Q butter}) schmelzen und die Zwiebeln ({Q onion}) mit einer Prise Salz langsam schmoren. {FRY 30}",
+     "fire": "low",
+     "sub": [
+      "Die ersten 10 Min. mit Deckel.",
+      "Dann ohne Deckel und alle 3–4 Min. umrühren."
+     ],
+     "ok": "Die Zwiebeln sind dunkel karamellisiert und weich, auf ein Drittel geschrumpft.",
+     "why": "Geduld ist das ganze Geheimnis: Bei starker Hitze verbrennen die Zwiebeln, statt zu karamellisieren.",
+     "warn": "Setzen sie an, 1 EL Wasser zugeben und den Bratensatz vom Boden lösen."
+    },
+    {
+     "t": "Das Mehl ({Q flour}) darüberstäuben und 1 Min. unter Rühren anschwitzen."
+    },
+    {
+     "t": "Die heiße Brühe angießen, Thymian, Lorbeerblatt und eine Prise Muskat zugeben. {BOIL 15}",
+     "fire": "low",
+     "ok": "Die Suppe ist braun und duftet."
+    },
+    {
+     "tool": "Ofenfeste Schalen",
+     "t": "Salzen, pfeffern und das Lorbeerblatt entfernen. In ofenfeste Schalen füllen und mit Brot ({Q bread}) und Käse ({Q cheese}) belegen."
+    },
+    {
+     "t": "Überbacken. {BAKE 220 6}",
+     "ok": "Der Käse ist geschmolzen und stellenweise gebräunt."
+    }
    ],
-   "swap": "Ohne ofenfeste Schalen — Käsetoasts im Ofen backen und auf die Suppe legen."
+   "swap": "Ohne ofenfeste Schalen Käsetoasts im Ofen backen und auf die Suppe legen."
   }
  },
  "wb-garlic-soup": {
   "ru": {
    "prep": [
-    ["garlic", "очисти и мелко порежь"],
-    ["egg", "отдели белок от желтка"],
-    ["parsley", "порежь"]
+    [
+     "garlic",
+     "очисти и мелко наруби"
+    ],
+    [
+     "egg",
+     "отдели белок от желтка"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Томи чеснок ({Q garlic}) на масле ({Q oil}). {FRY 4}", "fire": "low", "ok": "Чеснок мягкий и светлый, сладко пахнет.", "why": "Потемневший чеснок горчит — тогда суп испорчен."},
-    {"t": "Вмешай муку ({Q flour}), влей горячую воду ({ML 400}) и посоли. {BOIL 15}", "fire": "low"},
-    {"t": "Слегка взбей белок ({Q egg}) и влей в кипящий суп тонкой струйкой, помешивая.", "ok": "Белок свернулся тонкими нитями."},
-    {"t": "Смешай желток с ложкой уксуса и ложкой горячего супа, влей в кастрюлю и сразу сними с огня.", "why": "Так желток загустит суп и не свернётся."},
-    {"t": "{TOAST}", "sub": ["Подсуши хлеб ({Q bread})."]},
-    {"t": "Положи хлеб в миску, залей супом, поперчи и посыпь петрушкой ({Q parsley})."}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и томи чеснок ({Q garlic}). {FRY 4}",
+     "fire": "low",
+     "ok": "Чеснок мягкий и светлый, сладко пахнет.",
+     "warn": "Потемневший чеснок горчит и испортит суп."
+    },
+    {
+     "t": "Вмешай муку ({Q flour}), влей горячую воду ({ML 400}) и посоли. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Вилка",
+     "t": "Слегка взбей белок ({Q egg}) и влей в кипящий суп тонкой струйкой, помешивая.",
+     "ok": "Белок свернулся тонкими нитями."
+    },
+    {
+     "tool": "Чашка",
+     "t": "Смешай желток с 1 ст. л. уксуса и ложкой горячего супа, влей в кастрюлю и сразу сними с огня.",
+     "why": "Так желток загустит суп и не свернётся."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}"
+    },
+    {
+     "tool": "Глубокие миски",
+     "t": "Положи хлеб в миски, залей супом, поперчи и посыпь петрушкой ({Q parsley})."
+    }
    ],
-   "swap": "Добавь помидор, как в испанской «сопа де ахо»."
+   "swap": "Добавь помидор, как в испанском «сопа де ахо»."
   },
   "en": {
    "prep": [
-    ["garlic", "peel and chop finely"],
-    ["egg", "separate the white from the yolk"],
-    ["parsley", "chop"]
+    [
+     "garlic",
+     "peel and chop finely"
+    ],
+    [
+     "egg",
+     "separate the white from the yolk"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Sweat the garlic ({Q garlic}) in the oil ({Q oil}). {FRY 4}", "fire": "low", "ok": "The garlic is soft and pale and smells sweet.", "why": "Browned garlic is bitter — it would spoil the soup."},
-    {"t": "Stir in the flour ({Q flour}), pour in the hot water ({ML 400}) and salt. {BOIL 15}", "fire": "low"},
-    {"t": "Lightly beat the egg white ({Q egg}) and pour into the boiling soup in a thin stream, stirring.", "ok": "The white has set in thin strands."},
-    {"t": "Mix the yolk with a spoon of vinegar and a spoon of hot soup, stir into the pot and take off the heat at once.", "why": "This way the yolk thickens the soup without curdling."},
-    {"t": "{TOAST}", "sub": ["Toast the bread ({Q bread})."]},
-    {"t": "Put the bread in bowls, ladle over the soup, season with pepper and sprinkle with parsley ({Q parsley})."}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the garlic ({Q garlic}) gently. {FRY 4}",
+     "fire": "low",
+     "ok": "The garlic is soft and pale and smells sweet.",
+     "warn": "Browned garlic turns bitter and ruins the soup."
+    },
+    {
+     "t": "Stir in the flour ({Q flour}), pour in the hot water ({ML 400}) and salt. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Fork",
+     "t": "Lightly beat the egg white ({Q egg}) and drizzle it into the boiling soup, stirring.",
+     "ok": "The white has set into thin strands."
+    },
+    {
+     "tool": "Cup",
+     "t": "Mix the yolk with 1 tbsp vinegar and a spoonful of hot soup, stir into the pot and take it off the heat right away.",
+     "why": "This way the yolk thickens the soup without scrambling."
+    },
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}"
+    },
+    {
+     "tool": "Deep bowls",
+     "t": "Put the bread in the bowls, ladle over the soup, season with pepper and sprinkle with parsley ({Q parsley})."
+    }
    ],
    "swap": "Add tomato, as in Spanish sopa de ajo."
   },
   "de": {
    "prep": [
-    ["garlic", "schälen und fein hacken"],
-    ["egg", "Eiweiß und Eigelb trennen"],
-    ["parsley", "hacken"]
+    [
+     "garlic",
+     "schälen und fein hacken"
+    ],
+    [
+     "egg",
+     "Eiweiß und Eigelb trennen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Knoblauch ({Q garlic}) im Öl ({Q oil}) dünsten. {FRY 4}", "fire": "low", "ok": "Der Knoblauch ist weich und hell und duftet süß.", "why": "Gebräunter Knoblauch ist bitter — das verdirbt die Suppe."},
-    {"t": "Mehl ({Q flour}) einrühren, heißes Wasser ({ML 400}) angießen und salzen. {BOIL 15}", "fire": "low"},
-    {"t": "Eiweiß ({Q egg}) leicht verquirlen und unter Rühren in dünnem Strahl in die kochende Suppe gießen.", "ok": "Das Eiweiß ist zu dünnen Fäden gestockt."},
-    {"t": "Eigelb mit einem Löffel Essig und einem Löffel heißer Suppe verrühren, in den Topf geben und sofort vom Herd nehmen.", "why": "So bindet das Eigelb die Suppe, ohne zu gerinnen."},
-    {"t": "{TOAST}", "sub": ["Das Brot ({Q bread}) rösten."]},
-    {"t": "Brot in Schalen legen, mit Suppe übergießen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Knoblauch ({Q garlic}) sanft dünsten. {FRY 4}",
+     "fire": "low",
+     "ok": "Der Knoblauch ist weich und hell und duftet süßlich.",
+     "warn": "Gebräunter Knoblauch wird bitter und verdirbt die Suppe."
+    },
+    {
+     "t": "Das Mehl ({Q flour}) einrühren, das heiße Wasser ({ML 400}) angießen und salzen. {BOIL 15}",
+     "fire": "low"
+    },
+    {
+     "tool": "Gabel",
+     "t": "Das Eiweiß ({Q egg}) leicht verquirlen und in dünnem Strahl unter Rühren in die kochende Suppe gießen.",
+     "ok": "Das Eiweiß ist zu feinen Fäden gestockt."
+    },
+    {
+     "tool": "Tasse",
+     "t": "Das Eigelb mit 1 EL Essig und einem Löffel heißer Suppe verrühren, in den Topf geben und sofort vom Herd nehmen.",
+     "why": "So bindet das Eigelb die Suppe, ohne zu gerinnen."
+    },
+    {
+     "t": "Das Brot ({Q bread}) rösten. {TOAST}"
+    },
+    {
+     "tool": "Tiefe Schalen",
+     "t": "Das Brot in die Schalen legen, mit Suppe übergießen, pfeffern und mit Petersilie ({Q parsley}) bestreuen."
+    }
    ],
    "swap": "Tomate dazugeben, wie bei der spanischen Sopa de Ajo."
   }
@@ -199,49 +565,136 @@
  "wb-stracciatella": {
   "ru": {
    "prep": [
-    ["parmesan", "натри мелко"],
-    ["parsley", "мелко порежь"],
-    ["spinach", "промой"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком (лучше куриным)."]
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "spinach",
+     "промой"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик, лучше куриный."
+    ]
    ],
    "steps": [
-    {"t": "Доведи бульон до кипения.", "fire": "mid"},
-    {"t": "Взбей яйца ({Q egg}) с пармезаном ({Q parmesan}), манкой ({Q semolina}), петрушкой ({Q parsley}) и щепоткой муската."},
-    {"t": "Влей смесь в кипящий бульон, помешивая вилкой. {BOIL 3}", "fire": "mid", "ok": "Яйцо собралось в нежные «лоскутки».", "why": "«Страчателла» по-итальянски — «маленькие лоскутки»."},
-    {"t": "Добавь шпинат ({Q spinach}) и сними с огня.", "ok": "Шпинат опал."},
-    {"t": "Поперчи и подавай с хлебом ({Q bread})."}
+    {
+     "tool": "Кастрюля",
+     "t": "Доведи бульон до кипения.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) с пармезаном ({Q parmesan}), манкой ({Q semolina}), петрушкой ({Q parsley}) и щепоткой мускатного ореха."
+    },
+    {
+     "t": "Влей смесь в кипящий бульон, помешивая вилкой. {BOIL 3}",
+     "fire": "mid",
+     "ok": "Яйцо собралось в нежные хлопья.",
+     "why": "«Страчателла» по-итальянски значит «маленькие лоскутки»."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}) и сними с огня.",
+     "ok": "Шпинат опал."
+    },
+    {
+     "t": "Поперчи и подавай с хлебом ({Q bread})."
+    }
    ],
-   "swap": "Шпинат — горошком. Манка — панировочными сухарями."
+   "swap": "Шпинат — горошком. Манку — панировочными сухарями."
   },
   "en": {
    "prep": [
-    ["parmesan", "grate finely"],
-    ["parsley", "chop finely"],
-    ["spinach", "rinse"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube (chicken is best)."]
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "spinach",
+     "wash"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube, ideally chicken."
+    ]
    ],
    "steps": [
-    {"t": "Bring the stock to the boil.", "fire": "mid"},
-    {"t": "Beat the eggs ({Q egg}) with the parmesan ({Q parmesan}), semolina ({Q semolina}), parsley ({Q parsley}) and a pinch of nutmeg."},
-    {"t": "Pour the mix into the boiling stock, stirring with a fork. {BOIL 3}", "fire": "mid", "ok": "The egg has come together in soft “rags”.", "why": "“Stracciatella” means “little rags” in Italian."},
-    {"t": "Add the spinach ({Q spinach}) and take off the heat.", "ok": "The spinach has wilted."},
-    {"t": "Season with pepper and serve with the bread ({Q bread})."}
+    {
+     "tool": "Pot",
+     "t": "Bring the stock to a boil.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Beat the eggs ({Q egg}) with the parmesan ({Q parmesan}), semolina ({Q semolina}), parsley ({Q parsley}) and a pinch of nutmeg."
+    },
+    {
+     "t": "Pour the mixture into the boiling stock, stirring with a fork. {BOIL 3}",
+     "fire": "mid",
+     "ok": "The egg has gathered into delicate shreds.",
+     "why": "Stracciatella means little rags in Italian."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}) and take off the heat.",
+     "ok": "The spinach has wilted."
+    },
+    {
+     "t": "Season with pepper and serve with the bread ({Q bread})."
+    }
    ],
    "swap": "Spinach — peas. Semolina — breadcrumbs."
   },
   "de": {
    "prep": [
-    ["parmesan", "fein reiben"],
-    ["parsley", "fein hacken"],
-    ["spinach", "waschen"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel (am besten Hühnerbrühe)."]
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "spinach",
+     "waschen"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel, am besten Hühnerbrühe."
+    ]
    ],
    "steps": [
-    {"t": "Die Brühe aufkochen.", "fire": "mid"},
-    {"t": "Eier ({Q egg}) mit Parmesan ({Q parmesan}), Grieß ({Q semolina}), Petersilie ({Q parsley}) und einer Prise Muskat verquirlen."},
-    {"t": "Die Mischung unter Rühren mit der Gabel in die kochende Brühe gießen. {BOIL 3}", "fire": "mid", "ok": "Das Ei ist zu zarten „Fetzen“ gestockt.", "why": "„Stracciatella“ heißt auf Italienisch „kleine Fetzen“."},
-    {"t": "Spinat ({Q spinach}) dazugeben und vom Herd nehmen.", "ok": "Der Spinat ist zusammengefallen."},
-    {"t": "Pfeffern und mit Brot ({Q bread}) servieren."}
+    {
+     "tool": "Topf",
+     "t": "Die Brühe aufkochen.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Parmesan ({Q parmesan}), Grieß ({Q semolina}), Petersilie ({Q parsley}) und einer Prise Muskat verquirlen."
+    },
+    {
+     "t": "Die Mischung unter Rühren mit der Gabel in die kochende Brühe gießen. {BOIL 3}",
+     "fire": "mid",
+     "ok": "Das Ei ist zu zarten Flocken gestockt.",
+     "why": "Stracciatella heißt auf Italienisch „kleine Fetzen“."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) zugeben und vom Herd nehmen.",
+     "ok": "Der Spinat ist zusammengefallen."
+    },
+    {
+     "t": "Pfeffern und mit dem Brot ({Q bread}) servieren."
+    }
    ],
    "swap": "Spinat — Erbsen. Grieß — Semmelbrösel."
   }
@@ -249,54 +702,162 @@
  "wb-zuppa-toscana": {
   "ru": {
    "prep": [
-    ["onion", "нарежь мелко"],
-    ["garlic", "нарежь мелко"],
-    ["potato", "нарежь тонкими ломтиками 5 мм"],
-    ["kale", "удали жёсткие стебли, листья нарежь полосками"],
-    ["", "Разведи бульон: {ML 400} горячей воды с бульонным кубиком."]
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "potato",
+     "нарежь тонкими ломтиками 5 мм"
+    ],
+    [
+     "kale",
+     "удали жёсткие стебли, листья нарежь полосками"
+    ],
+    [
+     "",
+     "Разведи бульон: {ML 400} горячей воды и бульонный кубик."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь фарш ({Q turkeymince}) на масле ({Q oil}) с травами и хлопьями чили, разбивая комочки. {FRY 6}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумяненный.", "why": "Травы с чили имитируют итальянскую колбасу, которую кладут в оригинал."},
-    {"t": "Добавь лук ({Q onion}) и чеснок. {FRY 3}", "fire": "mid"},
-    {"t": "Влей бульон, положи картофель ({Q potato}). {BOIL 15}", "fire": "low", "ok": "Картофель мягкий."},
-    {"t": "Добавь кейл ({Q kale}). {BOIL 5}", "fire": "low", "ok": "Кейл мягкий, но ярко-зелёный."},
-    {"t": "Влей сливки ({Q cream}), прогрей, посоли и поперчи.", "fire": "low"}
+    {
+     "tool": "Кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь фарш ({Q turkeymince}) с травами и хлопьями чили, разбивая комки. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый и зарумянился.",
+     "why": "Травы с чили заменяют итальянскую колбасу, которую кладут в оригинальный рецепт."
+    },
+    {
+     "t": "Добавь лук ({Q onion}) и чеснок. {FRY 3}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным."
+    },
+    {
+     "t": "Влей бульон и положи картофель ({Q potato}). {BOIL 15}",
+     "fire": "low",
+     "ok": "Нож входит в картофель легко."
+    },
+    {
+     "t": "Добавь кейл ({Q kale}). {BOIL 5}",
+     "fire": "low",
+     "ok": "Кейл мягкий, но ярко-зелёный."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), прогрей, посоли и поперчи.",
+     "fire": "low"
+    }
    ],
-   "swap": "Кейл — шпинатом (добавь в самом конце). Индейка — свиной колбасой."
+   "swap": "Кейл — шпинатом: добавь его в самом конце. Индейку — свиной колбасой."
   },
   "en": {
    "prep": [
-    ["onion", "chop finely"],
-    ["garlic", "chop finely"],
-    ["potato", "slice thinly (5 mm)"],
-    ["kale", "strip out the tough stems and cut the leaves into ribbons"],
-    ["", "Make the stock: {ML 400} hot water with a stock cube."]
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "potato",
+     "slice thinly, 5 mm"
+    ],
+    [
+     "kale",
+     "strip out the tough stems and cut the leaves into ribbons"
+    ],
+    [
+     "",
+     "Make the stock: {ML 400} hot water with a stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Fry the mince ({Q turkeymince}) in the oil ({Q oil}) with herbs and chilli flakes, breaking up lumps. {FRY 6}", "fire": "midhigh", "ok": "The mince is crumbly and browned.", "why": "Herbs and chilli mimic the Italian sausage used in the original."},
-    {"t": "Add the onion ({Q onion}) and garlic. {FRY 3}", "fire": "mid"},
-    {"t": "Pour in the stock and add the potatoes ({Q potato}). {BOIL 15}", "fire": "low", "ok": "The potatoes are tender."},
-    {"t": "Add the kale ({Q kale}). {BOIL 5}", "fire": "low", "ok": "The kale is soft but bright green."},
-    {"t": "Pour in the cream ({Q cream}), heat through and season.", "fire": "low"}
+    {
+     "tool": "Pot, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the ground turkey ({Q turkeymince}) with the herbs and chili flakes, breaking up the clumps. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly and browned.",
+     "why": "Herbs and chili mimic the Italian sausage used in the original."
+    },
+    {
+     "t": "Add the onion ({Q onion}) and garlic. {FRY 3}",
+     "fire": "mid",
+     "ok": "The onion is translucent."
+    },
+    {
+     "t": "Pour in the stock and add the potatoes ({Q potato}). {BOIL 15}",
+     "fire": "low",
+     "ok": "The potatoes are tender when pierced with a knife."
+    },
+    {
+     "t": "Add the kale ({Q kale}). {BOIL 5}",
+     "fire": "low",
+     "ok": "The kale is tender but still bright green."
+    },
+    {
+     "t": "Pour in the cream ({Q cream}), heat through and season with salt and pepper.",
+     "fire": "low"
+    }
    ],
-   "swap": "Kale — spinach (add right at the end). Turkey — pork sausage."
+   "swap": "Kale — spinach, added at the very end. Turkey — pork sausage."
   },
   "de": {
    "prep": [
-    ["onion", "fein hacken"],
-    ["garlic", "fein hacken"],
-    ["potato", "in dünne 5-mm-Scheiben schneiden"],
-    ["kale", "harte Stiele entfernen und die Blätter in Streifen schneiden"],
-    ["", "Brühe ansetzen: {ML 400} heißes Wasser mit Brühwürfel."]
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "potato",
+     "in 5 mm dünne Scheiben schneiden"
+    ],
+    [
+     "kale",
+     "die harten Stiele entfernen, die Blätter in Streifen schneiden"
+    ],
+    [
+     "",
+     "Brühe ansetzen: {ML 400} heißes Wasser mit einem Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Hack ({Q turkeymince}) im Öl ({Q oil}) mit Kräutern und Chiliflocken krümelig braten. {FRY 6}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt.", "why": "Kräuter und Chili imitieren die italienische Wurst aus dem Original."},
-    {"t": "Zwiebel ({Q onion}) und Knoblauch dazugeben. {FRY 3}", "fire": "mid"},
-    {"t": "Brühe angießen und die Kartoffeln ({Q potato}) hineingeben. {BOIL 15}", "fire": "low", "ok": "Die Kartoffeln sind weich."},
-    {"t": "Grünkohl ({Q kale}) dazugeben. {BOIL 5}", "fire": "low", "ok": "Der Grünkohl ist weich, aber leuchtend grün."},
-    {"t": "Sahne ({Q cream}) angießen, erhitzen und würzen.", "fire": "low"}
+    {
+     "tool": "Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Putenhack ({Q turkeymince}) mit Kräutern und Chiliflocken krümelig anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und gebräunt.",
+     "why": "Kräuter und Chili ersetzen die italienische Wurst aus dem Originalrezept."
+    },
+    {
+     "t": "Zwiebel ({Q onion}) und Knoblauch zugeben. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig."
+    },
+    {
+     "t": "Die Brühe angießen und die Kartoffeln ({Q potato}) zugeben. {BOIL 15}",
+     "fire": "low",
+     "ok": "Die Kartoffeln lassen sich leicht einstechen."
+    },
+    {
+     "t": "Den Grünkohl ({Q kale}) zugeben. {BOIL 5}",
+     "fire": "low",
+     "ok": "Der Grünkohl ist weich, aber noch leuchtend grün."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) angießen, erwärmen, salzen und pfeffern.",
+     "fire": "low"
+    }
    ],
-   "swap": "Grünkohl — Spinat (ganz zum Schluss). Pute — Schweinswurst."
+   "swap": "Grünkohl — Spinat, erst ganz zum Schluss zugeben. Pute — Schweinswurst."
   }
  }
 }
