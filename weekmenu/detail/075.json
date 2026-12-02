@@ -2,52 +2,172 @@
  "wb-blackeyed-kale": {
   "ru": {
    "prep": [
-    ["onion", "нарежь"],
-    ["garlic", "нарежь тонко"],
-    ["kale", "удали жёсткие стебли, листья нарежь полосками"],
-    ["whitebeans", "слей"],
-    ["rice", "промой до прозрачной воды"]
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "kale",
+     "удали жёсткие стебли, листья нарежь полосками"
+    ],
+    [
+     "whitebeans",
+     "слей жидкость"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ]
    ],
    "steps": [
-    {"t": "Поставь вариться рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}). {FRY 4}", "fire": "mid", "ok": "Лук мягкий."},
-    {"t": "Добавь томаты ({Q tomatoescan}), лавровый лист и хлопья чили. {STEW 8}", "fire": "low", "ok": "Соус чуть загустел."},
-    {"t": "Положи фасоль ({Q whitebeans}) и кейл ({Q kale}), посоли. {STEW 8}", "fire": "low", "sub": ["Под крышкой, перемешай через 3 минуты."], "ok": "Кейл мягкий и тёмно-зелёный.", "why": "Кейл жёстче шпината — ему нужно несколько минут тушения."},
-    {"t": "Убери лавровый лист, поперчи и подавай с рисом."}
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду.",
+     "par": "Пока варится рис, готовь фасоль."
+    },
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) с чесноком. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), лавровый лист и хлопья чили. {STEW 8}",
+     "fire": "low",
+     "ok": "Соус слегка загустел."
+    },
+    {
+     "t": "Положи фасоль ({Q whitebeans}) и кейл ({Q kale}), посоли и накрой крышкой. {STEW 8}",
+     "fire": "low",
+     "sub": [
+      "Через 3 мин перемешай."
+     ],
+     "ok": "Кейл мягкий и тёмно-зелёный.",
+     "why": "Кейл жёстче шпината, поэтому его тушат несколько минут."
+    },
+    {
+     "t": "Убери лавровый лист, поперчи и подавай с рисом."
+    }
    ],
    "swap": "Кейл — шпинатом или белокочанной капустой."
   },
   "en": {
    "prep": [
-    ["onion", "chop"],
-    ["garlic", "slice thinly"],
-    ["kale", "strip out the tough stems and cut the leaves into ribbons"],
-    ["whitebeans", "drain"],
-    ["rice", "rinse until the water runs clear"]
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "kale",
+     "strip out the tough stems and cut the leaves into ribbons"
+    ],
+    [
+     "whitebeans",
+     "drain"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ]
    ],
    "steps": [
-    {"t": "Put the rice ({Q rice}) on to cook. {BOIL 15}", "fire": "min"},
-    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}). {FRY 4}", "fire": "mid", "ok": "The onion is soft."},
-    {"t": "Add the tomatoes ({Q tomatoescan}), bay leaf and chilli flakes. {STEW 8}", "fire": "low", "ok": "The sauce has thickened slightly."},
-    {"t": "Add the beans ({Q whitebeans}) and kale ({Q kale}) and salt. {STEW 8}", "fire": "low", "sub": ["Covered; stir after 3 minutes."], "ok": "The kale is tender and dark green.", "why": "Kale is tougher than spinach — it needs a few minutes of braising."},
-    {"t": "Remove the bay leaf, season with pepper and serve with the rice."}
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water.",
+     "par": "While the rice cooks, make the beans."
+    },
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and garlic. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), bay leaf and chili flakes. {STEW 8}",
+     "fire": "low",
+     "ok": "The sauce has thickened slightly."
+    },
+    {
+     "t": "Add the beans ({Q whitebeans}) and kale ({Q kale}), salt and cover. {STEW 8}",
+     "fire": "low",
+     "sub": [
+      "Stir after 3 min."
+     ],
+     "ok": "The kale is tender and dark green.",
+     "why": "Kale is tougher than spinach, so it needs a few minutes of braising."
+    },
+    {
+     "t": "Remove the bay leaf, season with pepper and serve with the rice."
+    }
    ],
-   "swap": "Kale — spinach or white cabbage."
+   "swap": "Kale — spinach or green cabbage."
   },
   "de": {
    "prep": [
-    ["onion", "hacken"],
-    ["garlic", "in dünne Scheiben schneiden"],
-    ["kale", "harte Stiele entfernen und die Blätter in Streifen schneiden"],
-    ["whitebeans", "abgießen"],
-    ["rice", "waschen, bis das Wasser klar ist"]
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "kale",
+     "die harten Stiele entfernen, die Blätter in Streifen schneiden"
+    ],
+    [
+     "whitebeans",
+     "abtropfen lassen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) aufsetzen. {BOIL 15}", "fire": "min"},
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) braten. {FRY 4}", "fire": "mid", "ok": "Die Zwiebel ist weich."},
-    {"t": "Tomaten ({Q tomatoescan}), Lorbeer und Chiliflocken dazugeben. {STEW 8}", "fire": "low", "ok": "Die Soße ist leicht eingedickt."},
-    {"t": "Bohnen ({Q whitebeans}) und Grünkohl ({Q kale}) dazugeben und salzen. {STEW 8}", "fire": "low", "sub": ["Mit Deckel; nach 3 Minuten umrühren."], "ok": "Der Grünkohl ist weich und dunkelgrün.", "why": "Grünkohl ist fester als Spinat — er braucht ein paar Minuten Schmorzeit."},
-    {"t": "Lorbeer entfernen, pfeffern und mit Reis servieren."}
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen.",
+     "par": "Während der Reis gart, die Bohnen zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Knoblauch anbraten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Lorbeerblatt und Chiliflocken zugeben. {STEW 8}",
+     "fire": "low",
+     "ok": "Die Soße ist leicht eingedickt."
+    },
+    {
+     "t": "Bohnen ({Q whitebeans}) und Grünkohl ({Q kale}) zugeben, salzen und zudecken. {STEW 8}",
+     "fire": "low",
+     "sub": [
+      "Nach 3 Min. umrühren."
+     ],
+     "ok": "Der Grünkohl ist weich und dunkelgrün.",
+     "why": "Grünkohl ist fester als Spinat und braucht ein paar Minuten Schmorzeit."
+    },
+    {
+     "t": "Das Lorbeerblatt entfernen, pfeffern und mit Reis servieren."
+    }
    ],
    "swap": "Grünkohl — Spinat oder Weißkohl."
   }
@@ -55,120 +175,393 @@
  "wb-veg-soft-tacos": {
   "ru": {
    "prep": [
-    ["mushrooms", "мелко поруби"],
-    ["onion", "нарежь мелко"],
-    ["garlic", "натри"],
-    ["beans", "слей и промой"],
-    ["tomato", "нарежь кубиками"],
-    ["lettuce", "нарежь полосками"],
-    ["cheese", "натри"],
-    ["cilantro", "порежь"]
+    [
+     "mushrooms",
+     "мелко наруби"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 5 мм"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "beans",
+     "слей и промой"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "lettuce",
+     "нарежь полосками"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Обжарь грибы ({Q mushrooms}) с луком ({Q onion}) и чесноком на масле ({Q oil}) с паприкой, хлопьями чили и солью. {FRY 8}", "fire": "high", "ok": "Грибы тёмные, жидкость полностью выпарилась.", "why": "Мелко рубленные и хорошо обжаренные грибы по текстуре похожи на фарш."},
-    {"t": "Разомни фасоль ({Q beans}) и прогрей с ложкой воды. {FRY 3}", "fire": "low", "ok": "Пюре густое и горячее."},
-    {"t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны."},
-    {"t": "Собери тако: фасоль, грибы, салат ({Q lettuce}), помидор ({Q tomato}), сыр ({Q cheese}), йогурт ({Q yogurt}) и кинза ({Q cilantro})."}
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь грибы ({Q mushrooms}) с луком ({Q onion}) и чесноком, паприкой, хлопьями чили и солью. {FRY 8}",
+     "fire": "high",
+     "ok": "Грибы потемнели, жидкость полностью выпарилась.",
+     "why": "Мелко нарубленные и хорошо обжаренные грибы по текстуре похожи на фарш."
+    },
+    {
+     "tool": "Ковшик, вилка",
+     "t": "Разомни фасоль ({Q beans}) и прогрей её с 1 ст. л. воды. {FRY 3}",
+     "fire": "low",
+     "ok": "Пюре густое и горячее."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны."
+    },
+    {
+     "t": "Собери тако: фасоль, грибы, салат ({Q lettuce}), помидор ({Q tomato}), сыр ({Q cheese}), йогурт ({Q yogurt}) и кинза ({Q cilantro})."
+    }
    ],
-   "swap": "Добавь авокадо или кукурузу. Йогурт — сметаной."
+   "swap": "Можно добавить авокадо или кукурузу. Йогурт — сметаной."
   },
   "en": {
    "prep": [
-    ["mushrooms", "chop finely"],
-    ["onion", "chop finely"],
-    ["garlic", "grate"],
-    ["beans", "drain and rinse"],
-    ["tomato", "dice"],
-    ["lettuce", "shred"],
-    ["cheese", "grate"],
-    ["cilantro", "chop"]
+    [
+     "mushrooms",
+     "chop finely"
+    ],
+    [
+     "onion",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "beans",
+     "drain and rinse"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "lettuce",
+     "cut into ribbons"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Fry the mushrooms ({Q mushrooms}) with the onion ({Q onion}) and garlic in the oil ({Q oil}) with paprika, chilli flakes and salt. {FRY 8}", "fire": "high", "ok": "The mushrooms are dark and all the liquid has gone.", "why": "Finely chopped, well-browned mushrooms have a mince-like texture."},
-    {"t": "Mash the beans ({Q beans}) and warm with a spoon of water. {FRY 3}", "fire": "low", "ok": "The mash is thick and hot."},
-    {"t": "Warm the tortillas ({Q tortilla}) in a dry pan for 20 seconds each side."},
-    {"t": "Build the tacos: beans, mushrooms, lettuce ({Q lettuce}), tomato ({Q tomato}), cheese ({Q cheese}), yogurt ({Q yogurt}) and cilantro ({Q cilantro})."}
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the mushrooms ({Q mushrooms}) with the onion ({Q onion}), garlic, paprika, chili flakes and salt. {FRY 8}",
+     "fire": "high",
+     "ok": "The mushrooms are dark and all the liquid has cooked off.",
+     "why": "Finely chopped, well-browned mushrooms have a texture close to ground meat."
+    },
+    {
+     "tool": "Small pot, fork",
+     "t": "Mash the beans ({Q beans}) and warm them with 1 tbsp water. {FRY 3}",
+     "fire": "low",
+     "ok": "The mash is thick and hot."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortillas ({Q tortilla}) in a dry skillet for 20 seconds per side."
+    },
+    {
+     "t": "Build the tacos: beans, mushrooms, lettuce ({Q lettuce}), tomato ({Q tomato}), cheese ({Q cheese}), yogurt ({Q yogurt}) and cilantro ({Q cilantro})."
+    }
    ],
    "swap": "Add avocado or corn. Yogurt — sour cream."
   },
   "de": {
    "prep": [
-    ["mushrooms", "fein hacken"],
-    ["onion", "fein hacken"],
-    ["garlic", "reiben"],
-    ["beans", "abgießen und abspülen"],
-    ["tomato", "würfeln"],
-    ["lettuce", "in Streifen schneiden"],
-    ["cheese", "reiben"],
-    ["cilantro", "hacken"]
+    [
+     "mushrooms",
+     "fein hacken"
+    ],
+    [
+     "onion",
+     "in 5 mm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "beans",
+     "abgießen und abspülen"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "lettuce",
+     "in Streifen schneiden"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Pilze ({Q mushrooms}) mit Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) mit Paprikapulver, Chiliflocken und Salz braten. {FRY 8}", "fire": "high", "ok": "Die Pilze sind dunkel, die Flüssigkeit ist ganz verdampft.", "why": "Fein gehackte, gut gebräunte Pilze haben eine hackähnliche Konsistenz."},
-    {"t": "Bohnen ({Q beans}) zerdrücken und mit einem Löffel Wasser erwärmen. {FRY 3}", "fire": "low", "ok": "Das Püree ist dick und heiß."},
-    {"t": "Tortillas ({Q tortilla}) je Seite 20 Sekunden in einer trockenen Pfanne erwärmen."},
-    {"t": "Tacos füllen: Bohnen, Pilze, Salat ({Q lettuce}), Tomate ({Q tomato}), Käse ({Q cheese}), Joghurt ({Q yogurt}) und Koriander ({Q cilantro})."}
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Pilze ({Q mushrooms}) mit Zwiebel ({Q onion}), Knoblauch, Paprika, Chiliflocken und Salz anbraten. {FRY 8}",
+     "fire": "high",
+     "ok": "Die Pilze sind dunkel, die Flüssigkeit ist ganz verdampft.",
+     "why": "Fein gehackte, gut gebratene Pilze erinnern in der Konsistenz an Hackfleisch."
+    },
+    {
+     "tool": "Kleiner Topf, Gabel",
+     "t": "Die Bohnen ({Q beans}) zerdrücken und mit 1 EL Wasser erwärmen. {FRY 3}",
+     "fire": "low",
+     "ok": "Das Mus ist dick und heiß."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortillas ({Q tortilla}) in einer trockenen Pfanne pro Seite 20 Sekunden erwärmen."
+    },
+    {
+     "t": "Tacos belegen: Bohnen, Pilze, Salat ({Q lettuce}), Tomate ({Q tomato}), Käse ({Q cheese}), Joghurt ({Q yogurt}) und Koriander ({Q cilantro})."
+    }
    ],
-   "swap": "Avocado oder Mais dazu. Joghurt — Schmand."
+   "swap": "Avocado oder Mais dazugeben. Joghurt — Schmand."
   }
  },
  "wb-egg-roast": {
   "ru": {
    "prep": [
-    ["onion", "нарежь тонкими полукольцами"],
-    ["tomato", "нарежь мелко"],
-    ["ginger", "натри"],
-    ["garlic", "натри"],
-    ["chili", "разрежь вдоль"],
-    ["rice", "промой до прозрачной воды"],
-    ["cilantro", "порежь"]
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "chili",
+     "разрежь вдоль"
+    ],
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Опусти яйца ({Q egg}) в кипящую воду. {BOIL 10}", "fire": "mid", "sub": ["Остуди в холодной воде и очисти."]},
-    {"t": "Томи лук ({Q onion}) на масле ({Q oil}). {FRY 10}", "fire": "mid", "ok": "Лук золотисто-коричневый и мягкий.", "why": "Яичное «роуст» держится на хорошо обжаренном луке — он даёт сладость и густоту."},
-    {"t": "Добавь имбирь ({Q ginger}), чеснок, чили ({Q chili}), кориандр, куркуму и хлопья чили, через минуту — помидоры ({Q tomato}). {STEW 8}", "fire": "low", "ok": "Соус густой, масло отделяется по краям."},
-    {"t": "Сделай на яйцах по 3–4 неглубоких надреза, положи в соус и прогрей, поливая. {STEW 4}", "fire": "low", "why": "Через надрезы соус пропитывает белок."},
-    {"t": "Тем временем свари рис ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Посоли и подавай с рисом и кинзой ({Q cilantro})."}
+    {
+     "tool": "Кастрюля, миска с холодной водой",
+     "t": "Опусти яйца ({Q egg}) в кипящую воду. {BOIL 10}",
+     "fire": "mid",
+     "sub": [
+      "Остуди в холодной воде и очисти."
+     ]
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей масло ({Q oil}) и томи лук ({Q onion}), помешивая. {FRY 10}",
+     "fire": "mid",
+     "ok": "Лук золотисто-коричневый и мягкий.",
+     "why": "Яичный роуст держится на хорошо обжаренном луке: он даёт сладость и густоту.",
+     "par": "Пока обжаривается лук, поставь вариться рис."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой, доведи до кипения, убавь огонь и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Рис впитал всю воду."
+    },
+    {
+     "t": "Добавь к луку имбирь ({Q ginger}), чеснок, чили ({Q chili}), кориандр, куркуму и хлопья чили, через минуту — помидоры ({Q tomato}). {STEW 8}",
+     "fire": "low",
+     "ok": "Соус густой, по краям отделяется масло."
+    },
+    {
+     "tool": "Нож",
+     "t": "Сделай на каждом яйце 3–4 неглубоких надреза, положи яйца в соус и прогрей, поливая соусом. {STEW 4}",
+     "fire": "low",
+     "why": "Через надрезы соус пропитывает белок."
+    },
+    {
+     "t": "Посоли и подавай с рисом и кинзой ({Q cilantro})."
+    }
    ],
-   "swap": "Рис — лепёшками. Добавь горошек в соус."
+   "swap": "Рис — лепёшками. В соус можно добавить горошек."
   },
   "en": {
    "prep": [
-    ["onion", "slice thinly"],
-    ["tomato", "chop finely"],
-    ["ginger", "grate"],
-    ["garlic", "grate"],
-    ["chili", "split lengthways"],
-    ["rice", "rinse until the water runs clear"],
-    ["cilantro", "chop"]
+    [
+     "onion",
+     "slice into thin half-moons"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "chili",
+     "slit lengthwise"
+    ],
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Lower the eggs ({Q egg}) into boiling water. {BOIL 10}", "fire": "mid", "sub": ["Cool in cold water and peel."]},
-    {"t": "Cook the onion ({Q onion}) slowly in the oil ({Q oil}). {FRY 10}", "fire": "mid", "ok": "The onion is golden brown and soft.", "why": "Egg roast relies on well-browned onion for sweetness and body."},
-    {"t": "Add the ginger ({Q ginger}), garlic, chilli ({Q chili}), coriander, turmeric and chilli flakes; after a minute add the tomatoes ({Q tomato}). {STEW 8}", "fire": "low", "ok": "The sauce is thick and the oil separating at the edges."},
-    {"t": "Make 3–4 shallow cuts in each egg, add to the sauce and heat, spooning it over. {STEW 4}", "fire": "low", "why": "The cuts let the sauce soak into the white."},
-    {"t": "Meanwhile cook the rice ({Q rice}). {BOIL 15}", "fire": "min"},
-    {"t": "Salt and serve with the rice and cilantro ({Q cilantro})."}
+    {
+     "tool": "Pot, bowl of cold water",
+     "t": "Lower the eggs ({Q egg}) into boiling water. {BOIL 10}",
+     "fire": "mid",
+     "sub": [
+      "Cool in cold water and peel."
+     ]
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}), stirring. {FRY 10}",
+     "fire": "mid",
+     "ok": "The onion is golden brown and soft.",
+     "why": "Egg roast depends on well-browned onion: it brings sweetness and body.",
+     "par": "While the onion cooks, put the rice on."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with water, bring to a boil, lower the heat and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "The rice has absorbed all the water."
+    },
+    {
+     "t": "Add the ginger ({Q ginger}), garlic, chili ({Q chili}), coriander, turmeric and chili flakes to the onion, then after a minute the tomatoes ({Q tomato}). {STEW 8}",
+     "fire": "low",
+     "ok": "The sauce is thick and oil is separating at the edges."
+    },
+    {
+     "tool": "Knife",
+     "t": "Make 3–4 shallow cuts in each egg, nestle them in the sauce and heat through, spooning sauce over. {STEW 4}",
+     "fire": "low",
+     "why": "The cuts let the sauce soak into the whites."
+    },
+    {
+     "t": "Salt and serve with the rice and cilantro ({Q cilantro})."
+    }
    ],
-   "swap": "Rice — flatbreads. Add peas to the sauce."
+   "swap": "Rice — flatbread. Add peas to the sauce."
   },
   "de": {
    "prep": [
-    ["onion", "in dünne Halbringe schneiden"],
-    ["tomato", "fein hacken"],
-    ["ginger", "reiben"],
-    ["garlic", "reiben"],
-    ["chili", "längs halbieren"],
-    ["rice", "waschen, bis das Wasser klar ist"],
-    ["cilantro", "hacken"]
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "chili",
+     "längs aufschlitzen"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser klar ist"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Die Eier ({Q egg}) in kochendes Wasser legen. {BOIL 10}", "fire": "mid", "sub": ["In kaltem Wasser abkühlen und schälen."]},
-    {"t": "Die Zwiebel ({Q onion}) im Öl ({Q oil}) langsam garen. {FRY 10}", "fire": "mid", "ok": "Die Zwiebel ist goldbraun und weich.", "why": "Egg Roast lebt von gut gebräunter Zwiebel — sie gibt Süße und Bindung."},
-    {"t": "Ingwer ({Q ginger}), Knoblauch, Chili ({Q chili}), Koriander, Kurkuma und Chiliflocken dazugeben, nach einer Minute die Tomaten ({Q tomato}). {STEW 8}", "fire": "low", "ok": "Die Soße ist dick, am Rand tritt Öl aus."},
-    {"t": "Jedes Ei 3–4 Mal flach einschneiden, in die Soße legen und erwärmen, dabei begießen. {STEW 4}", "fire": "low", "why": "Durch die Einschnitte zieht die Soße ins Eiweiß."},
-    {"t": "Inzwischen den Reis ({Q rice}) kochen. {BOIL 15}", "fire": "min"},
-    {"t": "Salzen und mit Reis und Koriander ({Q cilantro}) servieren."}
+    {
+     "tool": "Topf, Schüssel mit kaltem Wasser",
+     "t": "Die Eier ({Q egg}) in kochendes Wasser legen. {BOIL 10}",
+     "fire": "mid",
+     "sub": [
+      "In kaltem Wasser abschrecken und schälen."
+     ]
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren schmoren. {FRY 10}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldbraun und weich.",
+     "why": "Egg Roast lebt von gut gebräunter Zwiebel: Sie bringt Süße und Bindung.",
+     "par": "Während die Zwiebel brät, den Reis aufsetzen."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser bedecken, aufkochen, die Hitze reduzieren und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Der Reis hat das Wasser ganz aufgesogen."
+    },
+    {
+     "t": "Ingwer ({Q ginger}), Knoblauch, Chili ({Q chili}), Koriander, Kurkuma und Chiliflocken zur Zwiebel geben, nach einer Minute die Tomaten ({Q tomato}). {STEW 8}",
+     "fire": "low",
+     "ok": "Die Soße ist dick, am Rand tritt Öl aus."
+    },
+    {
+     "tool": "Messer",
+     "t": "Jedes Ei 3–4-mal flach einschneiden, in die Soße legen und unter Übergießen erwärmen. {STEW 4}",
+     "fire": "low",
+     "why": "Durch die Einschnitte zieht die Soße ins Eiweiß."
+    },
+    {
+     "t": "Salzen und mit Reis und Koriander ({Q cilantro}) servieren."
+    }
    ],
    "swap": "Reis — Fladenbrot. Erbsen in die Soße geben."
   }
@@ -176,172 +569,475 @@
  "wb-greek-salad": {
   "ru": {
    "prep": [
-    ["tomato", "нарежь крупными дольками"],
-    ["cucumber", "нарежь толстыми полукружьями"],
-    ["redonion", "нарежь тонкими полукольцами"],
-    ["bellpepper", "нарежь кольцами"],
-    ["feta", "оставь одним пластом"]
+    [
+     "tomato",
+     "нарежь крупными дольками"
+    ],
+    [
+     "cucumber",
+     "нарежь толстыми полукружьями"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "bellpepper",
+     "нарежь кольцами"
+    ],
+    [
+     "feta",
+     "оставь одним куском"
+    ]
    ],
    "steps": [
-    {"t": "Сложи помидоры ({Q tomato}), огурцы ({Q cucumber}), перец ({Q bellpepper}) и лук ({Q redonion}) в миску.", "why": "Крупная нарезка — по-гречески: овощи остаются сочными и хрустящими."},
-    {"t": "Добавь маслины ({Q olives}) и слегка посоли."},
-    {"t": "Сверху положи пласт феты ({Q feta}) целиком."},
-    {"t": "Полей маслом ({Q oil}) и каплей уксуса, посыпь сушёным орегано."},
-    {"t": "Подавай с хлебом ({Q bread}) — им собирают сок с тарелки."}
+    {
+     "tool": "Миска",
+     "t": "Сложи в миску помидоры ({Q tomato}), огурцы ({Q cucumber}), перец ({Q bellpepper}) и лук ({Q redonion}).",
+     "why": "Крупная нарезка — по-гречески: овощи остаются сочными и хрустящими."
+    },
+    {
+     "t": "Добавь маслины ({Q olives}) и слегка посоли."
+    },
+    {
+     "t": "Положи сверху фету ({Q feta}) целым куском."
+    },
+    {
+     "t": "Полей маслом ({Q oil}) и каплей уксуса и посыпь сушёным орегано."
+    },
+    {
+     "t": "Подавай с хлебом ({Q bread}) — им собирают сок с тарелки."
+    }
    ],
-   "swap": "Добавь каперсы. Фета — брынзой."
+   "swap": "Можно добавить каперсы. Фету — брынзой."
   },
   "en": {
    "prep": [
-    ["tomato", "cut into large wedges"],
-    ["cucumber", "cut into thick half-moons"],
-    ["redonion", "slice thinly"],
-    ["bellpepper", "slice into rings"],
-    ["feta", "leave as one slab"]
+    [
+     "tomato",
+     "cut into large wedges"
+    ],
+    [
+     "cucumber",
+     "cut into thick half-moons"
+    ],
+    [
+     "redonion",
+     "slice into thin half-moons"
+    ],
+    [
+     "bellpepper",
+     "slice into rings"
+    ],
+    [
+     "feta",
+     "leave in one block"
+    ]
    ],
    "steps": [
-    {"t": "Put the tomatoes ({Q tomato}), cucumber ({Q cucumber}), pepper ({Q bellpepper}) and onion ({Q redonion}) in a bowl.", "why": "Chunky cuts are the Greek way: the vegetables stay juicy and crunchy."},
-    {"t": "Add the olives ({Q olives}) and salt lightly."},
-    {"t": "Lay the slab of feta ({Q feta}) on top whole."},
-    {"t": "Drizzle with the oil ({Q oil}) and a drop of vinegar and sprinkle with dried oregano."},
-    {"t": "Serve with the bread ({Q bread}) to mop up the juices."}
+    {
+     "tool": "Bowl",
+     "t": "Put the tomatoes ({Q tomato}), cucumber ({Q cucumber}), bell pepper ({Q bellpepper}) and onion ({Q redonion}) in a bowl.",
+     "why": "A chunky cut is the Greek way: the vegetables stay juicy and crisp."
+    },
+    {
+     "t": "Add the olives ({Q olives}) and a little salt."
+    },
+    {
+     "t": "Lay the feta ({Q feta}) on top in one piece."
+    },
+    {
+     "t": "Drizzle with the oil ({Q oil}) and a drop of vinegar and sprinkle with dried oregano."
+    },
+    {
+     "t": "Serve with the bread ({Q bread}) to mop up the juices."
+    }
    ],
-   "swap": "Add capers. Feta — any brined cheese."
+   "swap": "Add capers. Feta — sheep's cheese."
   },
   "de": {
    "prep": [
-    ["tomato", "in große Spalten schneiden"],
-    ["cucumber", "in dicke Halbmonde schneiden"],
-    ["redonion", "in dünne Halbringe schneiden"],
-    ["bellpepper", "in Ringe schneiden"],
-    ["feta", "als ganzes Stück lassen"]
+    [
+     "tomato",
+     "in große Spalten schneiden"
+    ],
+    [
+     "cucumber",
+     "in dicke Halbscheiben schneiden"
+    ],
+    [
+     "redonion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "bellpepper",
+     "in Ringe schneiden"
+    ],
+    [
+     "feta",
+     "am Stück lassen"
+    ]
    ],
    "steps": [
-    {"t": "Tomaten ({Q tomato}), Gurke ({Q cucumber}), Paprika ({Q bellpepper}) und Zwiebel ({Q redonion}) in eine Schüssel geben.", "why": "Grob geschnitten ist griechisch: das Gemüse bleibt saftig und knackig."},
-    {"t": "Oliven ({Q olives}) dazugeben und leicht salzen."},
-    {"t": "Das Stück Feta ({Q feta}) im Ganzen obenauf legen."},
-    {"t": "Mit Öl ({Q oil}) und einem Tropfen Essig beträufeln und mit getrocknetem Oregano bestreuen."},
-    {"t": "Mit Brot ({Q bread}) servieren, um den Saft aufzutunken."}
+    {
+     "tool": "Schüssel",
+     "t": "Tomaten ({Q tomato}), Gurke ({Q cucumber}), Paprika ({Q bellpepper}) und Zwiebel ({Q redonion}) in eine Schüssel geben.",
+     "why": "Grob geschnitten wie in Griechenland bleibt das Gemüse saftig und knackig."
+    },
+    {
+     "t": "Oliven ({Q olives}) zugeben und leicht salzen."
+    },
+    {
+     "t": "Den Feta ({Q feta}) am Stück obenauf legen."
+    },
+    {
+     "t": "Mit Öl ({Q oil}) und einem Spritzer Essig beträufeln und mit getrocknetem Oregano bestreuen."
+    },
+    {
+     "t": "Mit Brot ({Q bread}) servieren, um den Saft aufzutunken."
+    }
    ],
-   "swap": "Kapern dazu. Feta — Schafskäse."
+   "swap": "Kapern dazugeben. Feta — Schafskäse."
   }
  },
  "wb-fattoush": {
   "ru": {
    "prep": [
-    ["pita", "разорви на кусочки 3 см"],
-    ["lettuce", "нарежь крупно"],
-    ["cucumber", "нарежь"],
-    ["tomato", "нарежь"],
-    ["greenonion", "нарежь"],
-    ["parsley", "оборви листья"],
-    ["mint", "оборви листья"],
-    ["garlic", "натри"],
-    ["chickpeas", "промой"]
+    [
+     "pita",
+     "разорви на кусочки 3 см"
+    ],
+    [
+     "lettuce",
+     "крупно нарежь"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "greenonion",
+     "нарежь кольцами"
+    ],
+    [
+     "parsley",
+     "оборви листья"
+    ],
+    [
+     "mint",
+     "оборви листья"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "chickpeas",
+     "промой"
+    ]
    ],
    "steps": [
-    {"t": "{AIR 180 6}", "sub": ["Подсуши кусочки питы ({Q pita}), сбрызнув каплей масла."], "ok": "Пита хрустит, как чипсы."},
-    {"t": "Смешай лимонный сок ({Q lemon}), масло ({Q oil}), чеснок ({Q garlic}), соль и перец.", "why": "Если есть сумах — добавь щепотку: он даёт фаттушу характерную кислинку."},
-    {"t": "Соедини салат ({Q lettuce}), огурец ({Q cucumber}), помидоры ({Q tomato}), зелёный лук ({Q greenonion}), петрушку ({Q parsley}), мяту ({Q mint}), нут ({Q chickpeas}) и заправку."},
-    {"t": "В последний момент добавь хрустящую питу и перемешай.", "why": "Пита должна остаться хрустящей — в этом смысл фаттуша."}
+    {
+     "tool": "Аэрогриль",
+     "t": "Сбрызни кусочки питы ({Q pita}) каплей масла и выложи в корзину. {AIR 180 6}",
+     "ok": "Пита хрустит, как чипсы."
+    },
+    {
+     "tool": "Небольшая миска",
+     "t": "Смешай лимонный сок ({Q lemon}), масло ({Q oil}), чеснок ({Q garlic}), соль и перец.",
+     "why": "Если есть сумах, добавь щепотку: он даёт фаттушу характерную кислинку."
+    },
+    {
+     "tool": "Большая миска",
+     "t": "Соедини салат ({Q lettuce}), огурец ({Q cucumber}), помидоры ({Q tomato}), зелёный лук ({Q greenonion}), петрушку ({Q parsley}), мяту ({Q mint}), нут ({Q chickpeas}) и заправку."
+    },
+    {
+     "t": "В последний момент добавь хрустящую питу и перемешай.",
+     "why": "Пита должна остаться хрустящей — в этом весь смысл фаттуша."
+    }
    ],
-   "swap": "Добавь редис или курицу."
+   "swap": "Можно добавить редис или курицу."
   },
   "en": {
    "prep": [
-    ["pita", "tear into 3 cm pieces"],
-    ["lettuce", "chop roughly"],
-    ["cucumber", "chop"],
-    ["tomato", "chop"],
-    ["greenonion", "chop"],
-    ["parsley", "pick the leaves"],
-    ["mint", "pick the leaves"],
-    ["garlic", "grate"],
-    ["chickpeas", "rinse"]
+    [
+     "pita",
+     "tear into 3 cm pieces"
+    ],
+    [
+     "lettuce",
+     "chop roughly"
+    ],
+    [
+     "cucumber",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "tomato",
+     "dice into 1.5 cm cubes"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "parsley",
+     "pick the leaves"
+    ],
+    [
+     "mint",
+     "pick the leaves"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "chickpeas",
+     "rinse"
+    ]
    ],
    "steps": [
-    {"t": "{AIR 180 6}", "sub": ["Toast the pita pieces ({Q pita}) with a drizzle of oil."], "ok": "The pita is crunchy like crisps."},
-    {"t": "Mix the lemon juice ({Q lemon}), oil ({Q oil}), garlic ({Q garlic}), salt and pepper.", "why": "If you have sumac, add a pinch: it gives fattoush its signature tang."},
-    {"t": "Combine the lettuce ({Q lettuce}), cucumber ({Q cucumber}), tomatoes ({Q tomato}), green onion ({Q greenonion}), parsley ({Q parsley}), mint ({Q mint}), chickpeas ({Q chickpeas}) and dressing."},
-    {"t": "Add the crispy pita at the last moment and toss.", "why": "The pita should stay crunchy — that’s the point of fattoush."}
+    {
+     "tool": "Air fryer",
+     "t": "Drizzle the pita pieces ({Q pita}) with a little oil and put in the basket. {AIR 180 6}",
+     "ok": "The pita is crisp like chips."
+    },
+    {
+     "tool": "Small bowl",
+     "t": "Whisk the lemon juice ({Q lemon}), oil ({Q oil}), garlic ({Q garlic}), salt and pepper.",
+     "why": "If you have sumac, add a pinch: it gives fattoush its signature tang."
+    },
+    {
+     "tool": "Large bowl",
+     "t": "Toss the lettuce ({Q lettuce}), cucumber ({Q cucumber}), tomatoes ({Q tomato}), green onion ({Q greenonion}), parsley ({Q parsley}), mint ({Q mint}), chickpeas ({Q chickpeas}) and dressing."
+    },
+    {
+     "t": "Add the crisp pita at the last moment and toss.",
+     "why": "The pita should stay crunchy — that's the whole point of fattoush."
+    }
    ],
    "swap": "Add radishes or chicken."
   },
   "de": {
    "prep": [
-    ["pita", "in 3 cm große Stücke zupfen"],
-    ["lettuce", "grob schneiden"],
-    ["cucumber", "schneiden"],
-    ["tomato", "schneiden"],
-    ["greenonion", "schneiden"],
-    ["parsley", "Blätter abzupfen"],
-    ["mint", "Blätter abzupfen"],
-    ["garlic", "reiben"],
-    ["chickpeas", "abspülen"]
+    [
+     "pita",
+     "in 3 cm große Stücke zupfen"
+    ],
+    [
+     "lettuce",
+     "grob schneiden"
+    ],
+    [
+     "cucumber",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "parsley",
+     "die Blätter abzupfen"
+    ],
+    [
+     "mint",
+     "die Blätter abzupfen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "chickpeas",
+     "abspülen"
+    ]
    ],
    "steps": [
-    {"t": "{AIR 180 6}", "sub": ["Die Pitastücke ({Q pita}) mit einem Tropfen Öl rösten."], "ok": "Die Pita ist knusprig wie Chips."},
-    {"t": "Zitronensaft ({Q lemon}), Öl ({Q oil}), Knoblauch ({Q garlic}), Salz und Pfeffer verrühren.", "why": "Wer Sumach hat, gibt eine Prise dazu: er gibt Fattoush die typische Säure."},
-    {"t": "Salat ({Q lettuce}), Gurke ({Q cucumber}), Tomaten ({Q tomato}), Frühlingszwiebel ({Q greenonion}), Petersilie ({Q parsley}), Minze ({Q mint}), Kichererbsen ({Q chickpeas}) und Dressing mischen."},
-    {"t": "Die knusprige Pita erst im letzten Moment untermischen.", "why": "Die Pita soll knusprig bleiben — darum geht es bei Fattoush."}
+    {
+     "tool": "Heißluftfritteuse",
+     "t": "Die Pitastücke ({Q pita}) mit etwas Öl beträufeln und in den Korb geben. {AIR 180 6}",
+     "ok": "Die Pita ist knusprig wie Chips."
+    },
+    {
+     "tool": "Kleine Schüssel",
+     "t": "Zitronensaft ({Q lemon}), Öl ({Q oil}), Knoblauch ({Q garlic}), Salz und Pfeffer verrühren.",
+     "why": "Wer Sumach hat, gibt eine Prise dazu: Er bringt die typische Säure in den Fattoush."
+    },
+    {
+     "tool": "Große Schüssel",
+     "t": "Salat ({Q lettuce}), Gurke ({Q cucumber}), Tomaten ({Q tomato}), Frühlingszwiebel ({Q greenonion}), Petersilie ({Q parsley}), Minze ({Q mint}), Kichererbsen ({Q chickpeas}) und Dressing mischen."
+    },
+    {
+     "t": "Die knusprige Pita erst ganz zum Schluss untermischen.",
+     "why": "Die Pita soll knusprig bleiben — darum geht es bei Fattoush."
+    }
    ],
-   "swap": "Radieschen oder Hähnchen dazu."
+   "swap": "Radieschen oder Hähnchen dazugeben."
   }
  },
  "wb-three-bean-salad": {
   "ru": {
    "prep": [
-    ["beans", "слей и промой"],
-    ["blackbeans", "слей и промой"],
-    ["whitebeans", "слей и промой"],
-    ["corn", "слей"],
-    ["tomato", "нарежь кубиками"],
-    ["redonion", "нарежь очень мелко"],
-    ["parsley", "порежь"]
+    [
+     "beans",
+     "слей и промой"
+    ],
+    [
+     "blackbeans",
+     "слей и промой"
+    ],
+    [
+     "whitebeans",
+     "слей и промой"
+    ],
+    [
+     "corn",
+     "слей жидкость"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "redonion",
+     "нарежь очень мелкими кубиками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Смешай масло ({Q oil}), 1–2 ложки уксуса, сушёные травы, соль и перец."},
-    {"t": "Соедини красную ({Q beans}), чёрную ({Q blackbeans}) и белую ({Q whitebeans}) фасоль, кукурузу ({Q corn}), помидор ({Q tomato}) и лук ({Q redonion}) с заправкой."},
-    {"t": "Дай постоять 15 минут.", "why": "Фасоль впитывает заправку — салат становится вкуснее со временем."},
-    {"t": "Посыпь петрушкой ({Q parsley}).", "par": "Хранится 3 дня — отличный обед с собой."}
+    {
+     "tool": "Небольшая миска",
+     "t": "Смешай масло ({Q oil}), 1–2 ст. л. уксуса, сушёные травы, соль и перец."
+    },
+    {
+     "tool": "Большая миска",
+     "t": "Соедини красную ({Q beans}), чёрную ({Q blackbeans}) и белую ({Q whitebeans}) фасоль, кукурузу ({Q corn}), помидор ({Q tomato}) и лук ({Q redonion}) с заправкой."
+    },
+    {
+     "t": "Дай салату постоять 15 мин.",
+     "why": "Фасоль впитывает заправку, и со временем салат становится вкуснее."
+    },
+    {
+     "t": "Посыпь петрушкой ({Q parsley}).",
+     "par": "Салат хранится 3 дня — это отличный обед с собой."
+    }
    ],
-   "swap": "Добавь сладкий перец, тунец или фету."
+   "swap": "Можно добавить болгарский перец, тунец или фету."
   },
   "en": {
    "prep": [
-    ["beans", "drain and rinse"],
-    ["blackbeans", "drain and rinse"],
-    ["whitebeans", "drain and rinse"],
-    ["corn", "drain"],
-    ["tomato", "dice"],
-    ["redonion", "chop very finely"],
-    ["parsley", "chop"]
+    [
+     "beans",
+     "drain and rinse"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "whitebeans",
+     "drain and rinse"
+    ],
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "redonion",
+     "dice very finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Mix the oil ({Q oil}), 1–2 spoons of vinegar, dried herbs, salt and pepper."},
-    {"t": "Combine the kidney ({Q beans}), black ({Q blackbeans}) and white ({Q whitebeans}) beans, corn ({Q corn}), tomato ({Q tomato}) and onion ({Q redonion}) with the dressing."},
-    {"t": "Leave for 15 minutes.", "why": "The beans soak up the dressing — the salad gets better with time."},
-    {"t": "Sprinkle with the parsley ({Q parsley}).", "par": "Keeps 3 days — a great packed lunch."}
+    {
+     "tool": "Small bowl",
+     "t": "Whisk the oil ({Q oil}), 1–2 tbsp vinegar, dried herbs, salt and pepper."
+    },
+    {
+     "tool": "Large bowl",
+     "t": "Toss the kidney ({Q beans}), black ({Q blackbeans}) and white beans ({Q whitebeans}), corn ({Q corn}), tomato ({Q tomato}) and onion ({Q redonion}) with the dressing."
+    },
+    {
+     "t": "Let the salad stand for 15 min.",
+     "why": "The beans soak up the dressing, so the salad gets better as it sits."
+    },
+    {
+     "t": "Sprinkle with parsley ({Q parsley}).",
+     "par": "Keeps for 3 days — a great packed lunch."
+    }
    ],
-   "swap": "Add pepper, tuna or feta."
+   "swap": "Add bell pepper, tuna or feta."
   },
   "de": {
    "prep": [
-    ["beans", "abgießen und abspülen"],
-    ["blackbeans", "abgießen und abspülen"],
-    ["whitebeans", "abgießen und abspülen"],
-    ["corn", "abtropfen lassen"],
-    ["tomato", "würfeln"],
-    ["redonion", "sehr fein hacken"],
-    ["parsley", "hacken"]
+    [
+     "beans",
+     "abgießen und abspülen"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "whitebeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "corn",
+     "abtropfen lassen"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "sehr fein würfeln"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Öl ({Q oil}), 1–2 Löffel Essig, getrocknete Kräuter, Salz und Pfeffer verrühren."},
-    {"t": "Kidney- ({Q beans}), schwarze ({Q blackbeans}) und weiße ({Q whitebeans}) Bohnen, Mais ({Q corn}), Tomate ({Q tomato}) und Zwiebel ({Q redonion}) mit dem Dressing mischen."},
-    {"t": "15 Minuten ziehen lassen.", "why": "Die Bohnen nehmen das Dressing auf — der Salat wird mit der Zeit besser."},
-    {"t": "Mit Petersilie ({Q parsley}) bestreuen.", "par": "Hält 3 Tage — ideal zum Mitnehmen."}
+    {
+     "tool": "Kleine Schüssel",
+     "t": "Öl ({Q oil}), 1–2 EL Essig, getrocknete Kräuter, Salz und Pfeffer verrühren."
+    },
+    {
+     "tool": "Große Schüssel",
+     "t": "Kidney- ({Q beans}), schwarze ({Q blackbeans}) und weiße Bohnen ({Q whitebeans}), Mais ({Q corn}), Tomate ({Q tomato}) und Zwiebel ({Q redonion}) mit dem Dressing mischen."
+    },
+    {
+     "t": "Den Salat 15 Min. ziehen lassen.",
+     "why": "Die Bohnen nehmen das Dressing auf, mit der Zeit wird der Salat besser."
+    },
+    {
+     "t": "Mit Petersilie ({Q parsley}) bestreuen.",
+     "par": "Hält sich 3 Tage — ein tolles Mittagessen zum Mitnehmen."
+    }
    ],
-   "swap": "Paprika, Thunfisch oder Feta dazu."
+   "swap": "Paprika, Thunfisch oder Feta dazugeben."
   }
  }
 }
