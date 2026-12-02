@@ -2,55 +2,172 @@
  "wb-banh-mi": {
   "ru": {
    "prep": [
-    ["carrot", "нарежь тонкой соломкой"],
-    ["radish", "нарежь тонкой соломкой"],
-    ["cucumber", "нарежь длинными тонкими полосками"],
-    ["cilantro", "оборви веточки"],
-    ["chili", "нарежь кольцами"],
-    ["baguette", "разрежь вдоль, не прорезая до конца"]
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "radish",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "cucumber",
+     "нарежь длинными тонкими полосками"
+    ],
+    [
+     "cilantro",
+     "оборви веточки"
+    ],
+    [
+     "chili",
+     "нарежь кольцами"
+    ],
+    [
+     "baguette",
+     "разрежь вдоль, не прорезая до конца"
+    ]
    ],
    "steps": [
-    {"t": "Залей морковь ({Q carrot}) и редис ({Q radish}) смесью 2 ложек уксуса, сахара ({Q sugar}), щепотки соли и 2 ложек тёплой воды на 15 минут.", "ok": "Овощи чуть размякли и стали кисло-сладкими.", "why": "Быстрые пикули — это то, что делает бань ми бань ми."},
-    {"t": "Смажь курицу ({Q chicken}) соевым соусом ({Q soy}). {GRILL 10}", "sub": ["Переверни на середине.", "Дай постоять 3 минуты и нарежь тонко."], "ok": "Сок прозрачный."},
-    {"t": "{TOAST}", "sub": ["Подсуши багет ({Q baguette})."], "ok": "Корка хрустит, мякиш тёплый."},
-    {"t": "Смажь хлеб майонезом ({Q mayo}), выложи курицу, отжатые маринованные овощи и огурец ({Q cucumber})."},
-    {"t": "Добавь кинзу ({Q cilantro}) и кольца чили ({Q chili})."}
+    {
+     "tool": "Миска",
+     "t": "Залей морковь ({Q carrot}) и редис ({Q radish}) смесью 2 ст. л. уксуса, сахара ({Q sugar}), щепотки соли и 2 ст. л. тёплой воды и оставь на 15 мин.",
+     "ok": "Овощи слегка размякли и стали кисло-сладкими.",
+     "why": "Быстрые маринованные овощи — то, что делает бань ми бань ми."
+    },
+    {
+     "tool": "Гриль-сковорода",
+     "t": "Смажь курицу ({Q chicken}) соевым соусом ({Q soy}) и жарь на гриле. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "На середине переверни.",
+      "Дай постоять 3 мин и тонко нарежь."
+     ],
+     "ok": "Сок прозрачный."
+    },
+    {
+     "t": "Подсуши багет ({Q baguette}). {TOAST}",
+     "ok": "Корка хрустит, мякиш тёплый."
+    },
+    {
+     "t": "Смажь хлеб майонезом ({Q mayo}) и выложи курицу, отжатые маринованные овощи и огурец ({Q cucumber})."
+    },
+    {
+     "t": "Добавь кинзу ({Q cilantro}) и кольца чили ({Q chili})."
+    }
    ],
-   "swap": "Курица — свининой или тофу. Редис — дайконом."
+   "swap": "Курицу — свининой или тофу. Редис — дайконом."
   },
   "en": {
    "prep": [
-    ["carrot", "cut into thin matchsticks"],
-    ["radish", "cut into thin matchsticks"],
-    ["cucumber", "cut into long thin strips"],
-    ["cilantro", "pick sprigs"],
-    ["chili", "slice into rings"],
-    ["baguette", "split lengthways without cutting right through"]
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "radish",
+     "cut into thin matchsticks"
+    ],
+    [
+     "cucumber",
+     "cut into long thin strips"
+    ],
+    [
+     "cilantro",
+     "pick the sprigs"
+    ],
+    [
+     "chili",
+     "slice into rings"
+    ],
+    [
+     "baguette",
+     "split lengthwise without cutting all the way through"
+    ]
    ],
    "steps": [
-    {"t": "Cover the carrot ({Q carrot}) and radish ({Q radish}) with 2 spoons of vinegar, the sugar ({Q sugar}), a pinch of salt and 2 spoons of warm water for 15 minutes.", "ok": "The vegetables have softened slightly and turned sweet-sour.", "why": "Quick pickles are what make a banh mi a banh mi."},
-    {"t": "Brush the chicken ({Q chicken}) with the soy sauce ({Q soy}). {GRILL 10}", "sub": ["Turn halfway.", "Rest 3 minutes and slice thinly."], "ok": "The juices run clear."},
-    {"t": "{TOAST}", "sub": ["Toast the baguette ({Q baguette})."], "ok": "The crust is crisp and the inside warm."},
-    {"t": "Spread the bread with the mayo ({Q mayo}) and fill with the chicken, drained pickles and cucumber ({Q cucumber})."},
-    {"t": "Add the cilantro ({Q cilantro}) and chilli rings ({Q chili})."}
+    {
+     "tool": "Bowl",
+     "t": "Cover the carrot ({Q carrot}) and radish ({Q radish}) with 2 tbsp vinegar, the sugar ({Q sugar}), a pinch of salt and 2 tbsp warm water and leave for 15 min.",
+     "ok": "The vegetables have softened slightly and taste sweet-sour.",
+     "why": "Quick pickles are what make a banh mi a banh mi."
+    },
+    {
+     "tool": "Grill pan",
+     "t": "Brush the chicken ({Q chicken}) with the soy sauce ({Q soy}) and grill. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Turn halfway through.",
+      "Rest for 3 min and slice thinly."
+     ],
+     "ok": "The juices run clear."
+    },
+    {
+     "t": "Toast the baguette ({Q baguette}). {TOAST}",
+     "ok": "The crust is crisp and the crumb warm."
+    },
+    {
+     "t": "Spread the bread with the mayo ({Q mayo}) and fill with the chicken, drained pickles and cucumber ({Q cucumber})."
+    },
+    {
+     "t": "Add the cilantro ({Q cilantro}) and chili rings ({Q chili})."
+    }
    ],
    "swap": "Chicken — pork or tofu. Radish — daikon."
   },
   "de": {
    "prep": [
-    ["carrot", "in feine Stifte schneiden"],
-    ["radish", "in feine Stifte schneiden"],
-    ["cucumber", "in lange dünne Streifen schneiden"],
-    ["cilantro", "Zweige abzupfen"],
-    ["chili", "in Ringe schneiden"],
-    ["baguette", "längs aufschneiden, aber nicht ganz durch"]
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "radish",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "cucumber",
+     "in lange dünne Streifen schneiden"
+    ],
+    [
+     "cilantro",
+     "die Zweige abzupfen"
+    ],
+    [
+     "chili",
+     "in Ringe schneiden"
+    ],
+    [
+     "baguette",
+     "längs aufschneiden, aber nicht ganz durch"
+    ]
    ],
    "steps": [
-    {"t": "Karotte ({Q carrot}) und Radieschen ({Q radish}) mit 2 Löffeln Essig, Zucker ({Q sugar}), einer Prise Salz und 2 Löffeln warmem Wasser 15 Minuten einlegen.", "ok": "Das Gemüse ist leicht weich und süßsauer.", "why": "Die schnellen Pickles machen ein Banh Mi erst zum Banh Mi."},
-    {"t": "Hähnchen ({Q chicken}) mit Sojasoße ({Q soy}) bestreichen. {GRILL 10}", "sub": ["Nach der Hälfte wenden.", "3 Minuten ruhen lassen und dünn schneiden."], "ok": "Der Saft ist klar."},
-    {"t": "{TOAST}", "sub": ["Das Baguette ({Q baguette}) rösten."], "ok": "Die Kruste ist knusprig, innen warm."},
-    {"t": "Brot mit Mayo ({Q mayo}) bestreichen und mit Hähnchen, abgetropften Pickles und Gurke ({Q cucumber}) füllen."},
-    {"t": "Koriander ({Q cilantro}) und Chiliringe ({Q chili}) dazugeben."}
+    {
+     "tool": "Schüssel",
+     "t": "Karotte ({Q carrot}) und Radieschen ({Q radish}) mit 2 EL Essig, dem Zucker ({Q sugar}), einer Prise Salz und 2 EL warmem Wasser übergießen und 15 Min. ziehen lassen.",
+     "ok": "Das Gemüse ist etwas weicher und schmeckt süßsauer.",
+     "why": "Schnell eingelegtes Gemüse macht ein Banh Mi erst zum Banh Mi."
+    },
+    {
+     "tool": "Grillpfanne",
+     "t": "Das Hähnchen ({Q chicken}) mit Sojasoße ({Q soy}) bestreichen und grillen. {GRILL 10}",
+     "fire": "midhigh",
+     "sub": [
+      "Nach der Hälfte wenden.",
+      "3 Min. ruhen lassen und dünn aufschneiden."
+     ],
+     "ok": "Der Saft ist klar."
+    },
+    {
+     "t": "Das Baguette ({Q baguette}) rösten. {TOAST}",
+     "ok": "Die Kruste ist knusprig, die Krume warm."
+    },
+    {
+     "t": "Das Brot mit Mayonnaise ({Q mayo}) bestreichen und mit Hähnchen, abgetropftem Gemüse und Gurke ({Q cucumber}) füllen."
+    },
+    {
+     "t": "Koriander ({Q cilantro}) und Chiliringe ({Q chili}) dazugeben."
+    }
    ],
    "swap": "Hähnchen — Schwein oder Tofu. Radieschen — Rettich."
   }
@@ -58,102 +175,327 @@
  "wb-sukuma-wiki": {
   "ru": {
    "prep": [
-    ["kale", "удали жёсткие стебли, листья нарежь тонкими полосками"],
-    ["onion", "нарежь"],
-    ["garlic", "нарежь мелко"],
-    ["tomato", "нарежь мелко"],
-    ["", "Разведи немного бульона: 3 ложки горячей воды с щепоткой бульонного кубика."]
+    [
+     "kale",
+     "удали жёсткие стебли, листья нарежь тонкими полосками"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "",
+     "Разведи немного бульона: 3 ст. л. горячей воды и щепотка бульонного кубика."
+    ]
    ],
    "steps": [
-    {"t": "Доведи до кипения подсоленную воду ({ML 200}) и тонкой струйкой всыпь кукурузную крупу ({Q cornmeal}), мешая. {BOIL 12}", "fire": "low", "sub": ["Мешай лопаткой каждую минуту, прижимая комки к стенке."], "ok": "Каша очень густая и отходит от стенок.", "why": "Это угали — густая восточноафриканская каша, её едят руками вместо хлеба."},
-    {"t": "Обжарь лук ({Q onion}) и чеснок на масле ({Q oil}), добавь фарш ({Q beefmince}), кориандр, паприку и карри. {FRY 7}", "fire": "midhigh", "ok": "Фарш рассыпчатый и подрумянился."},
-    {"t": "Вмешай помидоры ({Q tomato}). {FRY 3}", "fire": "mid"},
-    {"t": "Добавь кейл ({Q kale}) и бульон, посоли. {STEW 6}", "fire": "low", "ok": "Кейл опал, но ещё ярко-зелёный.", "why": "«Сукума вики» на суахили — «растянуть неделю»: немного мяса и много зелени."},
-    {"t": "Подавай с кашей."}
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Доведи до кипения подсоленную воду ({ML 200}) и всыпь кукурузную крупу ({Q cornmeal}) тонкой струйкой, помешивая. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "Мешай лопаткой каждую минуту, прижимая комки к стенке."
+     ],
+     "ok": "Каша очень густая и отходит от стенок.",
+     "why": "Это угали — густая восточноафриканская каша, которую едят руками вместо хлеба.",
+     "par": "Пока варится каша, готовь кейл."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), обжарь лук ({Q onion}) с чесноком и добавь фарш ({Q beefmince}), кориандр, паприку и карри. {FRY 7}",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый и зарумянился."
+    },
+    {
+     "t": "Вмешай помидоры ({Q tomato}). {FRY 3}",
+     "fire": "mid",
+     "ok": "Помидоры размякли."
+    },
+    {
+     "t": "Добавь кейл ({Q kale}) и бульон и посоли. {STEW 6}",
+     "fire": "low",
+     "ok": "Кейл опал, но ещё ярко-зелёный.",
+     "why": "«Сукума вики» на суахили значит «растянуть неделю»: немного мяса и много зелени."
+    },
+    {
+     "t": "Подавай с кашей."
+    }
    ],
-   "swap": "Кейл — белокочанной капустой или шпинатом. Без мяса тоже традиционно."
+   "swap": "Кейл — белокочанной капустой или шпинатом. Без мяса блюдо тоже традиционное."
   },
   "en": {
    "prep": [
-    ["kale", "strip out the tough stems and shred the leaves finely"],
-    ["onion", "chop"],
-    ["garlic", "chop finely"],
-    ["tomato", "chop finely"],
-    ["", "Make a little stock: 3 spoons of hot water with a pinch of stock cube."]
+    [
+     "kale",
+     "strip out the tough stems and cut the leaves into thin ribbons"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "",
+     "Make a little stock: 3 tbsp hot water with a pinch of stock cube."
+    ]
    ],
    "steps": [
-    {"t": "Bring salted water ({ML 200}) to the boil and pour in the cornmeal ({Q cornmeal}) in a thin stream, stirring. {BOIL 12}", "fire": "low", "sub": ["Stir every minute, pressing lumps against the side."], "ok": "The porridge is very thick and pulls away from the sides.", "why": "This is ugali — a stiff East African porridge eaten by hand instead of bread."},
-    {"t": "Fry the onion ({Q onion}) and garlic in the oil ({Q oil}), then add the mince ({Q beefmince}), coriander, paprika and curry powder. {FRY 7}", "fire": "midhigh", "ok": "The mince is crumbly and browned."},
-    {"t": "Stir in the tomatoes ({Q tomato}). {FRY 3}", "fire": "mid"},
-    {"t": "Add the kale ({Q kale}) and stock and salt. {STEW 6}", "fire": "low", "ok": "The kale has wilted but is still bright green.", "why": "“Sukuma wiki” is Swahili for “stretch the week”: a little meat and lots of greens."},
-    {"t": "Serve with the porridge."}
+    {
+     "tool": "Heavy-bottomed saucepan, spatula",
+     "t": "Bring the salted water ({ML 200}) to a boil and pour in the cornmeal ({Q cornmeal}) in a thin stream, stirring. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "Stir with a spatula every minute, pressing lumps against the side."
+     ],
+     "ok": "The porridge is very thick and pulls away from the sides.",
+     "why": "This is ugali, a thick East African porridge eaten by hand in place of bread.",
+     "par": "While the ugali cooks, make the kale."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}), cook the onion ({Q onion}) and garlic and add the ground beef ({Q beefmince}), coriander, paprika and curry powder. {FRY 7}",
+     "fire": "midhigh",
+     "ok": "The meat is crumbly and browned."
+    },
+    {
+     "t": "Stir in the tomatoes ({Q tomato}). {FRY 3}",
+     "fire": "mid",
+     "ok": "The tomatoes have softened."
+    },
+    {
+     "t": "Add the kale ({Q kale}) and stock and salt. {STEW 6}",
+     "fire": "low",
+     "ok": "The kale has wilted but is still bright green.",
+     "why": "Sukuma wiki means stretch the week in Swahili: a little meat and lots of greens."
+    },
+    {
+     "t": "Serve with the ugali."
+    }
    ],
-   "swap": "Kale — white cabbage or spinach. Meat-free is traditional too."
+   "swap": "Kale — green cabbage or spinach. It's also traditional without meat."
   },
   "de": {
    "prep": [
-    ["kale", "harte Stiele entfernen und die Blätter fein schneiden"],
-    ["onion", "hacken"],
-    ["garlic", "fein hacken"],
-    ["tomato", "fein hacken"],
-    ["", "Etwas Brühe ansetzen: 3 Löffel heißes Wasser mit einer Prise Brühwürfel."]
+    [
+     "kale",
+     "die harten Stiele entfernen, die Blätter in feine Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "",
+     "Etwas Brühe ansetzen: 3 EL heißes Wasser mit einer Prise Brühwürfel."
+    ]
    ],
    "steps": [
-    {"t": "Salzwasser ({ML 200}) aufkochen und den Maisgrieß ({Q cornmeal}) unter Rühren einrieseln lassen. {BOIL 12}", "fire": "low", "sub": ["Jede Minute rühren und Klümpchen an der Wand zerdrücken."], "ok": "Der Brei ist sehr dick und löst sich vom Rand.", "why": "Das ist Ugali — ein fester ostafrikanischer Brei, der statt Brot mit den Händen gegessen wird."},
-    {"t": "Zwiebel ({Q onion}) und Knoblauch im Öl ({Q oil}) braten, dann Hack ({Q beefmince}), Koriander, Paprikapulver und Currypulver dazugeben. {FRY 7}", "fire": "midhigh", "ok": "Das Hack ist krümelig und gebräunt."},
-    {"t": "Tomaten ({Q tomato}) unterrühren. {FRY 3}", "fire": "mid"},
-    {"t": "Grünkohl ({Q kale}) und Brühe dazugeben und salzen. {STEW 6}", "fire": "low", "ok": "Der Grünkohl ist zusammengefallen, aber noch leuchtend grün.", "why": "„Sukuma Wiki“ heißt auf Suaheli „die Woche strecken“: wenig Fleisch und viel Grün."},
-    {"t": "Mit dem Brei servieren."}
+    {
+     "tool": "Topf mit dickem Boden, Pfannenwender",
+     "t": "Das Salzwasser ({ML 200}) aufkochen und den Maisgrieß ({Q cornmeal}) unter Rühren einrieseln lassen. {BOIL 12}",
+     "fire": "low",
+     "sub": [
+      "Jede Minute mit dem Pfannenwender rühren und Klümpchen am Rand zerdrücken."
+     ],
+     "ok": "Der Brei ist sehr dick und löst sich vom Topfrand.",
+     "why": "Das ist Ugali, ein dicker ostafrikanischer Brei, den man statt Brot mit den Händen isst.",
+     "par": "Während der Brei gart, den Grünkohl zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, Zwiebel ({Q onion}) und Knoblauch anbraten und Hackfleisch ({Q beefmince}), Koriander, Paprika und Currypulver zugeben. {FRY 7}",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und gebräunt."
+    },
+    {
+     "t": "Die Tomaten ({Q tomato}) unterrühren. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind weich."
+    },
+    {
+     "t": "Grünkohl ({Q kale}) und Brühe zugeben und salzen. {STEW 6}",
+     "fire": "low",
+     "ok": "Der Grünkohl ist zusammengefallen, aber noch leuchtend grün.",
+     "why": "Sukuma Wiki heißt auf Suaheli „die Woche strecken“: wenig Fleisch und viel Grün."
+    },
+    {
+     "t": "Mit dem Ugali servieren."
+    }
    ],
-   "swap": "Grünkohl — Weißkohl oder Spinat. Ohne Fleisch ist es auch traditionell."
+   "swap": "Grünkohl — Weißkohl oder Spinat. Auch ohne Fleisch traditionell."
   }
  },
  "wb-potato-zucchini-pancakes": {
   "ru": {
    "prep": [
-    ["potato", "очисти"],
-    ["zucchini", "вымой"],
-    ["kale", "удали стебли и мелко нарежь"],
-    ["greenonion", "мелко порежь"],
-    ["dill", "мелко порежь"]
+    [
+     "potato",
+     "очисти"
+    ],
+    [
+     "zucchini",
+     "вымой"
+    ],
+    [
+     "kale",
+     "удали стебли и мелко нарежь"
+    ],
+    [
+     "greenonion",
+     "мелко наруби"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ]
    ],
    "steps": [
-    {"t": "Натри картофель ({Q potato}) и кабачок ({Q zucchini}) на крупной тёрке, посоли и через 10 минут отожми руками или через полотенце.", "ok": "Масса сухая, из неё почти не капает.", "why": "Лишняя влага — главная причина, почему оладьи разваливаются и не румянятся."},
-    {"t": "Смешай овощи с кейлом ({Q kale}), зелёным луком ({Q greenonion}), укропом ({Q dill}), яйцами ({Q egg}), мукой ({Q flour}) и перцем."},
-    {"t": "Разогрей масло ({Q oil}) и выкладывай ложкой небольшие оладьи, приплющивая их. {FRY 12}", "fire": "mid", "sub": ["По 3 минуты с каждой стороны на партию.", "Не переворачивай, пока низ не схватится."], "ok": "Оладьи золотисто-коричневые и хрустят по краям."},
-    {"t": "Подавай горячими со сметаной ({Q sourcream})."}
+    {
+     "tool": "Крупная тёрка, полотенце",
+     "t": "Натри картофель ({Q potato}) и кабачок ({Q zucchini}) на крупной тёрке, посоли и через 10 мин отожми руками или через полотенце.",
+     "ok": "Масса сухая, из неё почти не капает.",
+     "why": "Лишняя влага — главная причина, почему оладьи разваливаются и не румянятся."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай овощи с кейлом ({Q kale}), зелёным луком ({Q greenonion}), укропом ({Q dill}), яйцами ({Q egg}), мукой ({Q flour}) и перцем."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), выкладывай массу ложкой небольшими оладьями и слегка приплющивай. {FRY 12}",
+     "fire": "mid",
+     "sub": [
+      "Жарь каждую партию по 3 мин с каждой стороны."
+     ],
+     "ok": "Оладьи золотисто-коричневые и хрустят по краям.",
+     "warn": "Не переворачивай оладьи, пока низ не схватится, — иначе они развалятся."
+    },
+    {
+     "t": "Подавай горячими со сметаной ({Q sourcream})."
+    }
    ],
-   "swap": "Кейл — шпинатом. Сметана — йогуртом с чесноком."
+   "swap": "Кейл — шпинатом. Сметану — йогуртом с чесноком."
   },
   "en": {
    "prep": [
-    ["potato", "peel"],
-    ["zucchini", "wash"],
-    ["kale", "remove the stems and chop finely"],
-    ["greenonion", "chop finely"],
-    ["dill", "chop finely"]
+    [
+     "potato",
+     "peel"
+    ],
+    [
+     "zucchini",
+     "wash"
+    ],
+    [
+     "kale",
+     "strip out the stems and chop finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ]
    ],
    "steps": [
-    {"t": "Coarsely grate the potato ({Q potato}) and zucchini ({Q zucchini}), salt, and after 10 minutes squeeze dry by hand or in a towel.", "ok": "The mix is dry and barely drips.", "why": "Excess moisture is the main reason fritters fall apart and don’t brown."},
-    {"t": "Mix the vegetables with the kale ({Q kale}), green onion ({Q greenonion}), dill ({Q dill}), eggs ({Q egg}), flour ({Q flour}) and pepper."},
-    {"t": "Heat the oil ({Q oil}) and drop in spoonfuls of the mix, flattening them. {FRY 12}", "fire": "mid", "sub": ["3 minutes each side per batch.", "Don’t flip until the underside has set."], "ok": "The fritters are golden brown and crisp at the edges."},
-    {"t": "Serve hot with the sour cream ({Q sourcream})."}
+    {
+     "tool": "Box grater, towel",
+     "t": "Coarsely grate the potato ({Q potato}) and zucchini ({Q zucchini}), salt and after 10 min squeeze dry with your hands or in a towel.",
+     "ok": "The mixture is dry with almost nothing dripping.",
+     "why": "Excess moisture is the main reason fritters fall apart and don't brown."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the vegetables with the kale ({Q kale}), green onion ({Q greenonion}), dill ({Q dill}), eggs ({Q egg}), flour ({Q flour}) and pepper."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}), drop in spoonfuls of the mixture and flatten slightly. {FRY 12}",
+     "fire": "mid",
+     "sub": [
+      "Cook each batch 3 min per side."
+     ],
+     "ok": "The fritters are golden brown and crisp at the edges.",
+     "warn": "Don't flip until the underside has set, or they'll fall apart."
+    },
+    {
+     "t": "Serve hot with the sour cream ({Q sourcream})."
+    }
    ],
-   "swap": "Kale — spinach. Sour cream — garlicky yogurt."
+   "swap": "Kale — spinach. Sour cream — garlic yogurt."
   },
   "de": {
    "prep": [
-    ["potato", "schälen"],
-    ["zucchini", "waschen"],
-    ["kale", "Stiele entfernen und fein hacken"],
-    ["greenonion", "fein hacken"],
-    ["dill", "fein hacken"]
+    [
+     "potato",
+     "schälen"
+    ],
+    [
+     "zucchini",
+     "waschen"
+    ],
+    [
+     "kale",
+     "die Stiele entfernen und fein hacken"
+    ],
+    [
+     "greenonion",
+     "fein hacken"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ]
    ],
    "steps": [
-    {"t": "Kartoffel ({Q potato}) und Zucchini ({Q zucchini}) grob reiben, salzen und nach 10 Minuten mit den Händen oder in einem Tuch ausdrücken.", "ok": "Die Masse ist trocken und tropft kaum.", "why": "Zu viel Feuchtigkeit ist der Hauptgrund, warum Puffer zerfallen und nicht bräunen."},
-    {"t": "Gemüse mit Grünkohl ({Q kale}), Frühlingszwiebel ({Q greenonion}), Dill ({Q dill}), Eiern ({Q egg}), Mehl ({Q flour}) und Pfeffer mischen."},
-    {"t": "Öl ({Q oil}) erhitzen, löffelweise kleine Puffer hineingeben und flach drücken. {FRY 12}", "fire": "mid", "sub": ["Pro Runde je Seite 3 Minuten.", "Erst wenden, wenn die Unterseite fest ist."], "ok": "Die Puffer sind goldbraun und am Rand knusprig."},
-    {"t": "Heiß mit Schmand ({Q sourcream}) servieren."}
+    {
+     "tool": "Grobe Reibe, Küchentuch",
+     "t": "Kartoffel ({Q potato}) und Zucchini ({Q zucchini}) grob reiben, salzen und nach 10 Min. mit den Händen oder in einem Tuch ausdrücken.",
+     "ok": "Die Masse ist trocken, es tropft kaum noch.",
+     "why": "Zu viel Feuchtigkeit ist der Hauptgrund, warum Puffer zerfallen und nicht bräunen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Das Gemüse mit Grünkohl ({Q kale}), Frühlingszwiebel ({Q greenonion}), Dill ({Q dill}), Eiern ({Q egg}), Mehl ({Q flour}) und Pfeffer vermengen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, die Masse löffelweise hineingeben und leicht flach drücken. {FRY 12}",
+     "fire": "mid",
+     "sub": [
+      "Jede Portion pro Seite 3 Min. braten."
+     ],
+     "ok": "Die Puffer sind goldbraun und am Rand knusprig.",
+     "warn": "Erst wenden, wenn die Unterseite fest ist, sonst zerfallen sie."
+    },
+    {
+     "t": "Heiß mit Schmand ({Q sourcream}) servieren."
+    }
    ],
    "swap": "Grünkohl — Spinat. Schmand — Knoblauchjoghurt."
   }
@@ -161,152 +503,443 @@
  "wb-bean-oat-spread": {
   "ru": {
    "prep": [
-    ["beans", "слей и промой"],
-    ["garlic", "очисти"],
-    ["cucumber", "нарежь палочками"]
+    [
+     "beans",
+     "слей и промой"
+    ],
+    [
+     "garlic",
+     "очисти"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ]
    ],
    "steps": [
-    {"t": "Подрумянь хлопья ({Q oats}) на сухой сковороде. {FRY 3}", "fire": "mid", "ok": "Хлопья золотистые и пахнут орехом.", "why": "Обжаренные хлопья дают намазке плотность и ореховый вкус."},
-    {"t": "Сложи фасоль ({Q beans}), хлопья, масло ({Q oil}), чеснок ({Q garlic}), травы, соль и перец в чашу. {BLEND}", "ok": "Паста гладкая и густая."},
-    {"t": "Если паста слишком густая, добавь ложку воды и снова перемешай."},
-    {"t": "Намажь на хлебцы ({Q crispbread}) и подавай с огурцом ({Q cucumber}).", "par": "В закрытой банке хранится 4 дня."}
+    {
+     "tool": "Сухая сковорода, лопатка",
+     "t": "Подрумянь хлопья ({Q oats}), помешивая. {FRY 3}",
+     "fire": "mid",
+     "ok": "Хлопья золотистые и пахнут орехом.",
+     "why": "Обжаренные хлопья делают намазку плотной и дают ореховый вкус."
+    },
+    {
+     "tool": "Блендер",
+     "t": "Сложи в чашу фасоль ({Q beans}), хлопья, масло ({Q oil}), чеснок ({Q garlic}), травы, соль и перец. {BLEND}",
+     "ok": "Паста гладкая и густая.",
+     "warn": "Если паста слишком густая — добавь 1 ст. л. воды и снова пробей."
+    },
+    {
+     "t": "Намажь на хлебцы ({Q crispbread}) и подавай с огурцом ({Q cucumber}).",
+     "par": "В закрытой банке намазка хранится 4 дня."
+    }
    ],
-   "swap": "Фасоль — нутом. Добавь копчёную паприку."
+   "swap": "Фасоль — нутом. Можно добавить копчёную паприку."
   },
   "en": {
    "prep": [
-    ["beans", "drain and rinse"],
-    ["garlic", "peel"],
-    ["cucumber", "cut into sticks"]
+    [
+     "beans",
+     "drain and rinse"
+    ],
+    [
+     "garlic",
+     "peel"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ]
    ],
    "steps": [
-    {"t": "Toast the oats ({Q oats}) in a dry pan. {FRY 3}", "fire": "mid", "ok": "The oats are golden and smell nutty.", "why": "Toasted oats give the spread body and a nutty flavour."},
-    {"t": "Put the beans ({Q beans}), oats, oil ({Q oil}), garlic ({Q garlic}), herbs, salt and pepper in a blender. {BLEND}", "ok": "The spread is smooth and thick."},
-    {"t": "If it’s too thick, add a spoon of water and blend again."},
-    {"t": "Spread on the crispbread ({Q crispbread}) and serve with the cucumber ({Q cucumber}).", "par": "Keeps 4 days in a closed jar."}
+    {
+     "tool": "Dry skillet, spatula",
+     "t": "Toast the oats ({Q oats}), stirring. {FRY 3}",
+     "fire": "mid",
+     "ok": "The oats are golden and smell nutty.",
+     "why": "Toasted oats give the spread body and a nutty flavor."
+    },
+    {
+     "tool": "Blender",
+     "t": "Put the beans ({Q beans}), oats, oil ({Q oil}), garlic ({Q garlic}), herbs, salt and pepper in the blender. {BLEND}",
+     "ok": "The spread is smooth and thick.",
+     "warn": "If it's too thick, add 1 tbsp water and blend again."
+    },
+    {
+     "t": "Spread on the crispbread ({Q crispbread}) and serve with the cucumber ({Q cucumber}).",
+     "par": "Keeps for 4 days in a closed jar."
+    }
    ],
    "swap": "Beans — chickpeas. Add smoked paprika."
   },
   "de": {
    "prep": [
-    ["beans", "abgießen und abspülen"],
-    ["garlic", "schälen"],
-    ["cucumber", "in Stifte schneiden"]
+    [
+     "beans",
+     "abgießen und abspülen"
+    ],
+    [
+     "garlic",
+     "schälen"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ]
    ],
    "steps": [
-    {"t": "Haferflocken ({Q oats}) in einer trockenen Pfanne rösten. {FRY 3}", "fire": "mid", "ok": "Die Flocken sind goldbraun und duften nussig.", "why": "Geröstete Flocken geben dem Aufstrich Festigkeit und Nussaroma."},
-    {"t": "Bohnen ({Q beans}), Flocken, Öl ({Q oil}), Knoblauch ({Q garlic}), Kräuter, Salz und Pfeffer in den Mixer geben. {BLEND}", "ok": "Der Aufstrich ist glatt und dick."},
-    {"t": "Ist er zu dick, einen Löffel Wasser dazugeben und nochmals mixen."},
-    {"t": "Auf Knäckebrot ({Q crispbread}) streichen und mit Gurke ({Q cucumber}) servieren.", "par": "Im geschlossenen Glas 4 Tage haltbar."}
+    {
+     "tool": "Trockene Pfanne, Pfannenwender",
+     "t": "Die Haferflocken ({Q oats}) unter Rühren rösten. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Flocken sind goldgelb und duften nussig.",
+     "why": "Geröstete Flocken machen den Aufstrich fester und nussig."
+    },
+    {
+     "tool": "Mixer",
+     "t": "Bohnen ({Q beans}), Flocken, Öl ({Q oil}), Knoblauch ({Q garlic}), Kräuter, Salz und Pfeffer in den Mixer geben. {BLEND}",
+     "ok": "Der Aufstrich ist glatt und dick.",
+     "warn": "Ist er zu dick, 1 EL Wasser zugeben und nochmals mixen."
+    },
+    {
+     "t": "Aufs Knäckebrot ({Q crispbread}) streichen und mit Gurke ({Q cucumber}) servieren.",
+     "par": "Hält sich im geschlossenen Glas 4 Tage."
+    }
    ],
-   "swap": "Bohnen — Kichererbsen. Geräuchertes Paprikapulver dazu."
+   "swap": "Bohnen — Kichererbsen. Geräuchertes Paprikapulver dazugeben."
   }
  },
  "wb-baked-spring-rolls": {
   "ru": {
    "prep": [
-    ["cabbage", "нашинкуй тонко"],
-    ["carrot", "нарежь тонкой соломкой"],
-    ["leek", "нарежь тонкими полосками"],
-    ["mushrooms", "нарежь тонко"],
-    ["ginger", "натри"],
-    ["garlic", "натри"],
-    ["", "Налей тёплую воду в широкую миску и положи рядом влажную доску."]
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "leek",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "",
+     "Налей тёплую воду в широкую миску и положи рядом влажную доску."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь капусту ({Q cabbage}), морковь ({Q carrot}), порей ({Q leek}) и грибы ({Q mushrooms}) с имбирём и чесноком на половине масла ({Q oil 1/2}), влей соевый соус ({Q soy}). {FRY 5}", "fire": "high", "ok": "Овощи мягкие, жидкости не осталось.", "why": "Мокрая начинка размочит бумагу — роллы порвутся."},
-    {"t": "Остуди начинку 5 минут."},
-    {"t": "Окуни лист рисовой бумаги ({Q ricepaper}) в воду на 10 секунд, положи ложку начинки и плотно сверни, подогнув бока.", "sub": ["Для прочности можно взять два листа."]},
-    {"t": "Выложи роллы швом вниз и смажь оставшимся маслом. {AIR 200 10}", "sub": ["Переверни на середине."], "ok": "Роллы золотистые и хрустят."},
-    {"t": "Подавай с соевым соусом."}
+    {
+     "tool": "Вок или сковорода, лопатка",
+     "t": "Сильно разогрей половину масла ({Q oil 0.5}), обжарь капусту ({Q cabbage}), морковь ({Q carrot}), порей ({Q leek}) и грибы ({Q mushrooms}) с имбирём и чесноком и влей соевый соус ({Q soy}). {FRY 5}",
+     "fire": "high",
+     "ok": "Овощи мягкие, жидкости не осталось.",
+     "warn": "Мокрая начинка размочит бумагу, и роллы порвутся."
+    },
+    {
+     "tool": "Тарелка",
+     "t": "Остуди начинку 5 мин."
+    },
+    {
+     "tool": "Широкая миска, влажная доска",
+     "t": "Окуни лист рисовой бумаги ({Q ricepaper}) в воду на 10 секунд, положи ложку начинки, подогни боковые края и плотно сверни.",
+     "sub": [
+      "Для прочности можно взять два листа."
+     ]
+    },
+    {
+     "tool": "Кисточка, аэрогриль",
+     "t": "Выложи роллы швом вниз, смажь оставшимся маслом ({Q oil 0.5}) и готовь. {AIR 200 10}",
+     "sub": [
+      "На середине переверни."
+     ],
+     "ok": "Роллы золотистые и хрустят.",
+     "warn": "Нет аэрогриля — запекай в духовке при 220 °C 15 мин."
+    },
+    {
+     "t": "Подавай с соевым соусом."
+    }
    ],
-   "swap": "Добавь креветки или курицу в начинку. Аэрогриль — духовка 220 °C, 15 минут."
+   "swap": "В начинку можно добавить креветки или курицу."
   },
   "en": {
    "prep": [
-    ["cabbage", "shred thinly"],
-    ["carrot", "cut into thin matchsticks"],
-    ["leek", "cut into thin strips"],
-    ["mushrooms", "slice thinly"],
-    ["ginger", "grate"],
-    ["garlic", "grate"],
-    ["", "Fill a wide bowl with warm water and put a damp board next to it."]
+    [
+     "cabbage",
+     "shred thinly"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "leek",
+     "cut into thin strips"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "",
+     "Fill a wide bowl with warm water and set a damp cutting board next to it."
+    ]
    ],
    "steps": [
-    {"t": "Stir-fry the cabbage ({Q cabbage}), carrot ({Q carrot}), leek ({Q leek}) and mushrooms ({Q mushrooms}) with the ginger and garlic in half the oil ({Q oil 1/2}), then add the soy sauce ({Q soy}). {FRY 5}", "fire": "high", "ok": "The vegetables are soft and no liquid is left.", "why": "A wet filling soaks the paper and the rolls tear."},
-    {"t": "Cool the filling for 5 minutes."},
-    {"t": "Dip a rice paper sheet ({Q ricepaper}) in the water for 10 seconds, add a spoon of filling and roll up tightly, tucking in the sides.", "sub": ["Use two sheets for extra strength."]},
-    {"t": "Lay the rolls seam side down and brush with the remaining oil. {AIR 200 10}", "sub": ["Turn halfway."], "ok": "The rolls are golden and crisp."},
-    {"t": "Serve with soy sauce."}
+    {
+     "tool": "Wok or skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) until very hot, stir-fry the cabbage ({Q cabbage}), carrot ({Q carrot}), leek ({Q leek}) and mushrooms ({Q mushrooms}) with the ginger and garlic and add the soy sauce ({Q soy}). {FRY 5}",
+     "fire": "high",
+     "ok": "The vegetables are soft and no liquid is left.",
+     "warn": "A wet filling soaks the rice paper and the rolls tear."
+    },
+    {
+     "tool": "Plate",
+     "t": "Let the filling cool for 5 min."
+    },
+    {
+     "tool": "Wide bowl, damp board",
+     "t": "Dip a rice paper sheet ({Q ricepaper}) in the water for 10 seconds, add a spoonful of filling, fold in the sides and roll up tightly.",
+     "sub": [
+      "Use two sheets for extra strength."
+     ]
+    },
+    {
+     "tool": "Pastry brush, air fryer",
+     "t": "Lay the rolls seam side down, brush with the remaining oil ({Q oil 0.5}) and cook. {AIR 200 10}",
+     "sub": [
+      "Turn halfway through."
+     ],
+     "ok": "The rolls are golden and crisp.",
+     "warn": "No air fryer? Bake at 220 °C for 15 min."
+    },
+    {
+     "t": "Serve with soy sauce."
+    }
    ],
-   "swap": "Add shrimp or chicken to the filling. No air fryer — oven at 220 °C for 15 minutes."
+   "swap": "Add shrimp or chicken to the filling."
   },
   "de": {
    "prep": [
-    ["cabbage", "fein hobeln"],
-    ["carrot", "in feine Stifte schneiden"],
-    ["leek", "in dünne Streifen schneiden"],
-    ["mushrooms", "dünn schneiden"],
-    ["ginger", "reiben"],
-    ["garlic", "reiben"],
-    ["", "Eine breite Schüssel mit warmem Wasser füllen und ein feuchtes Brett danebenlegen."]
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "leek",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Eine breite Schüssel mit warmem Wasser füllen und ein feuchtes Brett daneben legen."
+    ]
    ],
    "steps": [
-    {"t": "Kohl ({Q cabbage}), Karotte ({Q carrot}), Lauch ({Q leek}) und Pilze ({Q mushrooms}) mit Ingwer und Knoblauch in der Hälfte des Öls ({Q oil 1/2}) braten, dann Sojasoße ({Q soy}) dazugeben. {FRY 5}", "fire": "high", "ok": "Das Gemüse ist weich, keine Flüssigkeit mehr.", "why": "Nasse Füllung weicht das Papier auf, und die Röllchen reißen."},
-    {"t": "Die Füllung 5 Minuten abkühlen lassen."},
-    {"t": "Ein Reispapierblatt ({Q ricepaper}) 10 Sekunden ins Wasser tauchen, einen Löffel Füllung daraufgeben und fest aufrollen, dabei die Seiten einschlagen.", "sub": ["Für mehr Stabilität zwei Blätter nehmen."]},
-    {"t": "Röllchen mit der Naht nach unten legen und mit dem restlichen Öl bestreichen. {AIR 200 10}", "sub": ["Nach der Hälfte wenden."], "ok": "Die Röllchen sind goldbraun und knusprig."},
-    {"t": "Mit Sojasoße servieren."}
+    {
+     "tool": "Wok oder Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) stark erhitzen, Kohl ({Q cabbage}), Karotte ({Q carrot}), Lauch ({Q leek}) und Pilze ({Q mushrooms}) mit Ingwer und Knoblauch pfannenrühren und die Sojasoße ({Q soy}) zugeben. {FRY 5}",
+     "fire": "high",
+     "ok": "Das Gemüse ist weich, keine Flüssigkeit mehr in der Pfanne.",
+     "warn": "Eine nasse Füllung weicht das Reispapier auf und die Rollen reißen."
+    },
+    {
+     "tool": "Teller",
+     "t": "Die Füllung 5 Min. abkühlen lassen."
+    },
+    {
+     "tool": "Breite Schüssel, feuchtes Brett",
+     "t": "Ein Reispapierblatt ({Q ricepaper}) 10 Sekunden ins Wasser tauchen, einen Löffel Füllung daraufgeben, die Seiten einschlagen und fest aufrollen.",
+     "sub": [
+      "Für mehr Stabilität zwei Blätter nehmen."
+     ]
+    },
+    {
+     "tool": "Pinsel, Heißluftfritteuse",
+     "t": "Die Rollen mit der Naht nach unten einlegen, mit dem restlichen Öl ({Q oil 0.5}) bestreichen und garen. {AIR 200 10}",
+     "sub": [
+      "Nach der Hälfte wenden."
+     ],
+     "ok": "Die Rollen sind goldbraun und knusprig.",
+     "warn": "Ohne Heißluftfritteuse im Ofen bei 220 °C 15 Min. backen."
+    },
+    {
+     "t": "Mit Sojasoße servieren."
+    }
    ],
-   "swap": "Garnelen oder Hähnchen in die Füllung. Ohne Heißluftfritteuse — Ofen 220 °C, 15 Minuten."
+   "swap": "Garnelen oder Hähnchen in die Füllung geben."
   }
  },
  "wb-fruit-pouches": {
   "ru": {
    "prep": [
-    ["apple", "удали сердцевину и нарежь дольками"],
-    ["pear", "удали сердцевину и нарежь дольками"],
-    ["ginger", "натри"],
-    ["lemon", "сними цедру и выжми сок"],
-    ["", "Разогрей духовку и отрежь лист фольги 30×30 см на порцию."]
+    [
+     "apple",
+     "удали сердцевину и нарежь дольками"
+    ],
+    [
+     "pear",
+     "удали сердцевину и нарежь дольками"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "lemon",
+     "сними цедру и выжми сок"
+    ],
+    [
+     "",
+     "Включи духовку и отрежь лист фольги 30×30 см на порцию."
+    ]
    ],
    "steps": [
-    {"t": "Выложи яблоко ({Q apple}), грушу ({Q pear}) и ягоды ({Q berries}) в центр фольги."},
-    {"t": "Добавь имбирь ({Q ginger}), лимонную цедру и сок ({Q lemon}), корицу, мёд ({Q honey}) и кусочек масла ({Q butter})."},
-    {"t": "Плотно заверни конверт, защипнув края. {BAKE 200 15}", "ok": "Фрукты мягкие, внутри сладкий сироп.", "why": "В закрытом конверте фрукты томятся в собственном соку с пряностями."},
-    {"t": "Аккуратно раскрой (выйдет горячий пар) и подавай тёплыми.", "par": "Хороши с йогуртом или ложкой мороженого."}
+    {
+     "tool": "Фольга",
+     "t": "Выложи в центр фольги яблоко ({Q apple}), грушу ({Q pear}) и ягоды ({Q berries})."
+    },
+    {
+     "t": "Добавь имбирь ({Q ginger}), лимонную цедру и сок ({Q lemon}), корицу, мёд ({Q honey}) и кусочек сливочного масла ({Q butter})."
+    },
+    {
+     "tool": "Противень",
+     "t": "Плотно заверни конверт, защипнув края, и запекай. {BAKE 200 15}",
+     "ok": "Фрукты мягкие, внутри сладкий сироп.",
+     "why": "В закрытом конверте фрукты томятся в собственном соку с пряностями."
+    },
+    {
+     "t": "Аккуратно раскрой конверт и подавай фрукты тёплыми.",
+     "warn": "При раскрытии выходит горячий пар — открывай от себя.",
+     "par": "Фрукты хороши с йогуртом или ложкой мороженого."
+    }
    ],
-   "swap": "Груша — персиком. Мёд — кленовым сиропом."
+   "swap": "Грушу — персиком. Мёд — кленовым сиропом."
   },
   "en": {
    "prep": [
-    ["apple", "core and cut into wedges"],
-    ["pear", "core and cut into wedges"],
-    ["ginger", "grate"],
-    ["lemon", "zest and squeeze"],
-    ["", "Preheat the oven and cut a 30×30 cm sheet of foil per serving."]
+    [
+     "apple",
+     "core and cut into wedges"
+    ],
+    [
+     "pear",
+     "core and cut into wedges"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "lemon",
+     "zest and squeeze the juice"
+    ],
+    [
+     "",
+     "Preheat the oven and cut a 30×30 cm sheet of foil per portion."
+    ]
    ],
    "steps": [
-    {"t": "Pile the apple ({Q apple}), pear ({Q pear}) and berries ({Q berries}) in the centre of the foil."},
-    {"t": "Add the ginger ({Q ginger}), lemon zest and juice ({Q lemon}), cinnamon, honey ({Q honey}) and a knob of butter ({Q butter})."},
-    {"t": "Fold into a tight parcel, crimping the edges. {BAKE 200 15}", "ok": "The fruit is soft with a sweet syrup inside.", "why": "In a sealed parcel the fruit stews in its own juices with the spices."},
-    {"t": "Open carefully (hot steam escapes) and serve warm.", "par": "Lovely with yogurt or a scoop of ice cream."}
+    {
+     "tool": "Foil",
+     "t": "Pile the apple ({Q apple}), pear ({Q pear}) and berries ({Q berries}) in the center of the foil."
+    },
+    {
+     "t": "Add the ginger ({Q ginger}), lemon zest and juice ({Q lemon}), cinnamon, honey ({Q honey}) and a knob of butter ({Q butter})."
+    },
+    {
+     "tool": "Sheet pan",
+     "t": "Fold into a tight parcel, crimping the edges, and bake. {BAKE 200 15}",
+     "ok": "The fruit is soft with a sweet syrup inside.",
+     "why": "Sealed in the parcel, the fruit stews in its own juices with the spices."
+    },
+    {
+     "t": "Open the parcel carefully and serve the fruit warm.",
+     "warn": "Hot steam escapes — open it away from you.",
+     "par": "Lovely with yogurt or a scoop of ice cream."
+    }
    ],
    "swap": "Pear — peach. Honey — maple syrup."
   },
   "de": {
    "prep": [
-    ["apple", "entkernen und in Spalten schneiden"],
-    ["pear", "entkernen und in Spalten schneiden"],
-    ["ginger", "reiben"],
-    ["lemon", "Schale abreiben und auspressen"],
-    ["", "Den Ofen vorheizen und pro Portion ein Stück Alufolie 30×30 cm zuschneiden."]
+    [
+     "apple",
+     "entkernen und in Spalten schneiden"
+    ],
+    [
+     "pear",
+     "entkernen und in Spalten schneiden"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "lemon",
+     "die Schale abreiben und den Saft auspressen"
+    ],
+    [
+     "",
+     "Den Ofen vorheizen und pro Portion ein 30×30 cm großes Stück Alufolie zuschneiden."
+    ]
    ],
    "steps": [
-    {"t": "Apfel ({Q apple}), Birne ({Q pear}) und Beeren ({Q berries}) in die Mitte der Folie legen."},
-    {"t": "Ingwer ({Q ginger}), Zitronenschale und -saft ({Q lemon}), Zimt, Honig ({Q honey}) und ein Stück Butter ({Q butter}) dazugeben."},
-    {"t": "Zu einem dichten Päckchen falten und die Ränder zusammendrücken. {BAKE 200 15}", "ok": "Das Obst ist weich, innen ist ein süßer Sirup.", "why": "Im geschlossenen Päckchen schmort das Obst im eigenen Saft mit den Gewürzen."},
-    {"t": "Vorsichtig öffnen (heißer Dampf entweicht) und warm servieren.", "par": "Lecker mit Joghurt oder einer Kugel Eis."}
+    {
+     "tool": "Alufolie",
+     "t": "Apfel ({Q apple}), Birne ({Q pear}) und Beeren ({Q berries}) in die Mitte der Folie geben."
+    },
+    {
+     "t": "Ingwer ({Q ginger}), Zitronenabrieb und -saft ({Q lemon}), Zimt, Honig ({Q honey}) und ein Stück Butter ({Q butter}) dazugeben."
+    },
+    {
+     "tool": "Backblech",
+     "t": "Zu einem dichten Päckchen falten, die Ränder fest zusammendrücken und backen. {BAKE 200 15}",
+     "ok": "Das Obst ist weich, innen hat sich süßer Sirup gebildet.",
+     "why": "Im geschlossenen Päckchen gart das Obst im eigenen Saft mit den Gewürzen."
+    },
+    {
+     "t": "Das Päckchen vorsichtig öffnen und das Obst warm servieren.",
+     "warn": "Heißer Dampf tritt aus — vom Körper weg öffnen.",
+     "par": "Passt gut zu Joghurt oder einer Kugel Eis."
+    }
    ],
    "swap": "Birne — Pfirsich. Honig — Ahornsirup."
   }
