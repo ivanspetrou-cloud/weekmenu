@@ -38,7 +38,8 @@ android {
     assetPacks += listOf(":steps_pack")
     sourceSets.getByName("debug").assets.srcDir("../steps_pack/src/main/assets")
     // полный APK для ручной установки: ./gradlew assembleRelease -PwithSteps
-    if (project.hasProperty("withSteps")) sourceSets.getByName("release").assets.srcDir("../steps_pack/src/main/assets")
+    if (project.hasProperty("withSteps")) sourceSets.getByName("release").assets.srcDir(
+        (project.findProperty("stepsDir") as String?) ?: "../steps_pack/src/main/assets")
 }
 
 dependencies {
