@@ -250,9 +250,12 @@ private fun Deck(env: AppEnv, pick: PickState) {
                     // новая карточка в конце стопки проявляется плавно
                     val appear = remember(r.id) { Animatable(if (depth == 2) 0f else 1f) }
                     LaunchedEffect(r.id) { appear.animateTo(1f, tween(260)) }
-                    val targetScale = if (isTop) 1f else if (depth == 1) 0.95f + 0.05f * nextProgress else 0.9f
-                    val sc by animateFloatAsState(targetScale, spring(dampingRatio = 0.75f), label = "deckScale")
-                    val ty by animateFloatAsState(if (isTop) 0f else depth * 14f, spring(dampingRatio = 0.75f), label = "deckY")
+                    // нижние карточки поднимаются на одну ступень уже во время перетаскивания/улёта верхней —
+                    // к моменту, когда оценка записана и стопка сдвигается, они уже на своих местах, рывка нет
+                    val targetScale = if (isTop) 1f else 1f - 0.05f * (depth - nextProgress)
+                    val targetY = if (isTop) 0f else 14f * (depth - nextProgress)
+                    val sc by animateFloatAsState(targetScale, spring(dampingRatio = 0.85f, stiffness = 600f), label = "deckScale")
+                    val ty by animateFloatAsState(targetY, spring(dampingRatio = 0.85f, stiffness = 600f), label = "deckY")
                     Box(
                         Modifier
                             .fillMaxSize()
