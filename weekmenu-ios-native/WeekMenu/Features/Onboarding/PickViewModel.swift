@@ -4,7 +4,13 @@ import Foundation
 final class PickViewModel: StoreViewModel {
     enum Mode { case deck, list }
 
-    @Published var voter: String = ""
+    /// Кто сейчас оценивает; если этого человека удалили — первый из оставшихся
+    /// (иначе колода показывалась одному, а оценки писались удалённому, и карточка «возвращалась»).
+    @Published private var picked: String = ""
+    var voter: String {
+        get { people.first { $0.id == picked }?.id ?? people.first?.id ?? "" }
+        set { picked = newValue }
+    }
     @Published var filter: RecipeFilter = .all
     @Published var satiety: Satiety?
     @Published var mode: Mode = .deck
@@ -21,7 +27,7 @@ final class PickViewModel: StoreViewModel {
 
     override init(env: AppEnvironment) {
         super.init(env: env)
-        voter = env.store.state.people.first?.id ?? ""
+        picked = env.store.state.people.first?.id ?? ""
     }
 
     var people: [Person] { state.people }

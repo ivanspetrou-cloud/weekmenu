@@ -86,6 +86,16 @@ object DishImages {
         val bmp = runCatching { ctx.assets.open("dishes/$id.webp").use { BitmapFactory.decodeStream(it) } }.getOrNull() ?: return null
         return bmp.asImageBitmap().also { cache.put(id, it) }
     }
+    fun cached(id: String): ImageBitmap? = cache.get(id)
+}
+
+/** Заранее (в фоне) разжимает картинки, чтобы следующая карточка не тормозила кадр, в котором появляется. */
+@Composable
+fun PrefetchDishImages(ids: List<String>) {
+    val ctx = LocalContext.current
+    androidx.compose.runtime.LaunchedEffect(ids) {
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { ids.forEach { DishImages.load(ctx, it) } }
+    }
 }
 
 @Composable

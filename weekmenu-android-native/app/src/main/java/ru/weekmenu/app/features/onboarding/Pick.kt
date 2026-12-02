@@ -103,7 +103,12 @@ import kotlin.math.roundToInt
 class PickState(private val env: AppEnv) {
     enum class Mode { DECK, LIST }
 
-    var voter by mutableStateOf(env.state.people.firstOrNull()?.id ?: "")
+    // кто сейчас оценивает; если этого человека удалили — первый из оставшихся
+    // (иначе колода показывалась одному, а оценки писались удалённому, и карточка «возвращалась»)
+    private var picked by mutableStateOf(env.state.people.firstOrNull()?.id ?: "")
+    var voter: String
+        get() = env.state.people.firstOrNull { it.id == picked }?.id ?: env.state.people.firstOrNull()?.id ?: ""
+        set(v) { picked = v }
     var filter by mutableStateOf(RecipeFilter.ALL)
     var satiety by mutableStateOf<Satiety?>(null)
     var mode by mutableStateOf(Mode.DECK)
@@ -209,6 +214,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
     // колоду пересчитываем только при смене оценок/фильтров, а не на каждом кадре перетаскивания
     val deck by remember(pick) { derivedStateOf { pick.deck() } }
     val top = deck.take(3)
+    // картинки следующих карточек разжимаем заранее в фоне
+    ru.weekmenu.app.ui.PrefetchDishImages(deck.take(7).map { it.id })
     val scope = rememberCoroutineScope()
     val dx = remember { Animatable(0f) }
     val dy = remember { Animatable(0f) }
@@ -216,20 +223,24 @@ private fun Deck(env: AppEnv, pick: PickState) {
     var gone by remember { mutableStateOf<String?>(null) }
     val density = LocalDensity.current
     val threshold = with(density) { 100.dp.toPx() }
+    val maxTilt = 14f
+    var areaW by remember { mutableStateOf(1080f) }
+    var areaH by remember { mutableStateOf(1600f) }
 
     /** Бросок карточки: продолжает скорость пальца и останавливается сразу за краем экрана — без «телепорта». */
-    fun fly(id: String, like: Boolean, width: Float, velocity: Float = 0f) {
+    fun fly(id: String, like: Boolean, velocity: Float = 0f) {
         if (flying != null) return
         flying = id
         env.vibrate(if (like) longArrayOf(0, 25) else longArrayOf(0, 12))
         val dir = if (like) 1f else -1f
-        val edge = width * 1.3f
+        // за край целиком: ширина плюс то, на что выступает верхний угол при наклоне
+        val edge = areaW * 1.05f + areaH * kotlin.math.sin(Math.toRadians(maxTilt.toDouble())).toFloat()
         val v = dir * max(abs(velocity), 2200f)
         scope.launch {
             launch { dy.animateTo(dy.value + 60f, tween(320)) }
             // ровное движение со скоростью броска: время = оставшийся путь / скорость, 200–320 мс
             val dist = abs(dir * edge - dx.value)
-            val ms = (dist / abs(v) * 1000f).toInt().coerceIn(200, 320)
+            val ms = (dist / abs(v) * 1000f).toInt().coerceIn(180, 300)
             dx.animateTo(dir * edge, tween(ms, easing = androidx.compose.animation.core.LinearEasing))
             // улетевшая карточка невидима, пока сбрасывается её смещение: иначе на кадр «прилетала» обратно в центр
             gone = id
@@ -244,7 +255,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
 
     Column(Modifier.fillMaxSize().padding(horizontal = Theme.gutter), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
-            val wPx = with(density) { maxWidth.toPx() }
+            areaW = with(density) { maxWidth.toPx() }
+            areaH = with(density) { maxHeight.toPx() }
             if (top.isEmpty()) {
                 Column(Modifier.align(Alignment.Center).inkCard().padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("🎉", style = Theme.body(44f))
@@ -282,7 +294,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                 val sc = if (isTop) 1f else 1f - 0.05f * (depth - np())
                                 scaleX = sc * (0.92f + 0.08f * appear.value); scaleY = scaleX
                                 alpha = if (r.id == gone) 0f else appear.value
-                                rotationZ = if (isTop && moving) dx.value / with(density) { 16.dp.toPx() } else 0f
+                                rotationZ = if (isTop && moving) (dx.value / with(density) { 16.dp.toPx() }).coerceIn(-maxTilt, maxTilt) else 0f
                                 transformOrigin = TransformOrigin(0.5f, 1f)
                             }
                             .then(if (isTop && flying == null) Modifier.pointerInput(r.id) {
@@ -293,8 +305,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                                         val vx = tracker.calculateVelocity().x
                                         val predicted = dx.value + vx * 0.25f
                                         when {
-                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, wPx, vx)
-                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, wPx, vx)
+                                            abs(dx.value) > threshold -> fly(r.id, dx.value > 0, vx)
+                                            abs(predicted) > threshold * 2.6f -> fly(r.id, predicted > 0, vx)
                                             else -> scope.launch {
                                                 launch { dy.animateTo(0f, spring(dampingRatio = 0.6f)) }
                                                 dx.animateTo(0f, spring(dampingRatio = 0.6f))
@@ -312,8 +324,8 @@ private fun Deck(env: AppEnv, pick: PickState) {
                             .clickable(enabled = isTop && flying == null) { env.nav.open(Sheet.Recipe(r.id)) }
                             .semantics {
                                 customActions = listOf(
-                                    CustomAccessibilityAction(t("Нравится")) { fly(r.id, true, wPx); true },
-                                    CustomAccessibilityAction(t("Не нравится")) { fly(r.id, false, wPx); true },
+                                    CustomAccessibilityAction(t("Нравится")) { fly(r.id, true); true },
+                                    CustomAccessibilityAction(t("Не нравится")) { fly(r.id, false); true },
                                 )
                             },
                     ) {
@@ -326,7 +338,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
         // кнопки под колодой
         val topId = top.firstOrNull()?.id
         Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(18.dp)) {
-            RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topId != null) { topId?.let { fly(it, false, 1200f) } }
+            RoundButton(Icons.Filled.Close, Theme.paper, Theme.ink, t("Не нравится"), enabled = topId != null) { topId?.let { fly(it, false) } }
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(t("← не хочу · хочу →"), style = Theme.body(13f, FontWeight.SemiBold, Theme.inkSoft))
                 AnimatedVisibility(pick.canUndo, enter = fadeIn(), exit = fadeOut()) {
@@ -337,7 +349,7 @@ private fun Deck(env: AppEnv, pick: PickState) {
                     }
                 }
             }
-            RoundButton(Icons.Filled.Favorite, Theme.cherry, Color.White, t("Нравится"), enabled = topId != null) { topId?.let { fly(it, true, 1200f) } }
+            RoundButton(Icons.Filled.Favorite, Theme.cherry, Color.White, t("Нравится"), enabled = topId != null) { topId?.let { fly(it, true) } }
         }
     }
 }

@@ -41,7 +41,6 @@ import androidx.compose.material.icons.outlined.OutdoorGrill
 import androidx.compose.material.icons.outlined.SoupKitchen
 import androidx.compose.material.icons.outlined.UnfoldMore
 import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -52,6 +51,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.layout.width
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
@@ -217,21 +218,37 @@ private fun PersonCard(vm: PeopleVM, index: Int, person: Person) {
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(t("Активность в среднем за день"), style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft))
             var open by remember { mutableStateOf(false) }
+            var fieldW by remember { mutableStateOf(0) }
+            val dens = androidx.compose.ui.platform.LocalDensity.current
             Box {
                 Row(
-                    Modifier.fillMaxWidth().height(46.dp).clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(1.5.dp, Theme.edge, FieldShape)
+                    Modifier.fillMaxWidth().height(46.dp).onSizeChanged { fieldW = it.width }.clip(FieldShape).background(Theme.butter.copy(alpha = 0.6f)).border(1.5.dp, Theme.edge, FieldShape)
                         .pressable { open = true }.padding(horizontal = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(Activity.of(person.activity).title, style = Theme.body(16f, FontWeight.SemiBold), modifier = Modifier.weight(1f))
                     Icon(Icons.Outlined.UnfoldMore, null, tint = Theme.ink)
                 }
-                DropdownMenu(open, { open = false }, Modifier.background(Theme.paper)) {
+                // список в стиле приложения: ширина поля, чернильная обводка, выбранный пункт подсвечен и с галочкой
+                DropdownMenu(open, { open = false },
+                    Modifier.width(with(dens) { fieldW.toDp() }).padding(horizontal = 6.dp),
+                    offset = androidx.compose.ui.unit.DpOffset(0.dp, 6.dp),
+                    shape = FieldShape, containerColor = Theme.paper,
+                    border = androidx.compose.foundation.BorderStroke(1.5.dp, Theme.edge),
+                    shadowElevation = 6.dp, tonalElevation = 0.dp,
+                ) {
                     Activity.all.forEach { a ->
-                        DropdownMenuItem(
-                            text = { Column { Text(a.title, style = Theme.body(15f, FontWeight.SemiBold)); Text(a.hint, style = Theme.small) } },
-                            onClick = { open = false; vm.edit(index) { it.copy(activity = a.factor) } },
-                        )
+                        val sel = a.factor == Activity.of(person.activity).factor
+                        Row(
+                            Modifier.fillMaxWidth().padding(vertical = 2.dp).clip(RoundedCornerShape(12.dp))
+                                .background(if (sel) Theme.mint else Color.Transparent)
+                                .pressable { open = false; vm.edit(index) { it.copy(activity = a.factor) } }
+                                .padding(horizontal = 12.dp, vertical = 9.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Column(Modifier.weight(1f)) { Text(a.title, style = Theme.body(15f, FontWeight.SemiBold)); Text(a.hint, style = Theme.small) }
+                            if (sel) Icon(Icons.Filled.Check, null, tint = Theme.ink, modifier = Modifier.size(20.dp))
+                        }
                     }
                 }
             }

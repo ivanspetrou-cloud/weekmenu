@@ -174,7 +174,7 @@ fun SettingsSheet(env: AppEnv, onClose: () -> Unit) {
                 ru.weekmenu.app.ui.Look.chooseHaptics(it)
                 env.vibrate(longArrayOf(0, 30))
             }
-            SmallText(t("При выборе телефон коротко вибрирует — сразу слышно силу."))
+            SmallText(t("При выборе телефон коротко вибрирует — так сразу понятна сила."))
         }
         Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
             AnimatedContent(armed, label = "reset") { a ->

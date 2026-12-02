@@ -42,9 +42,9 @@ import ru.weekmenu.app.ui.pressable
 
 /** Верх шагов настройки: «назад» и полоска прогресса. */
 @Composable
-fun WizardHeader(index: Int, total: Int, onBack: () -> Unit) {
+fun WizardHeader(index: Int, total: Int, onBack: () -> Unit, endSpace: androidx.compose.ui.unit.Dp = 0.dp) {
     Row(
-        Modifier.fillMaxWidth().statusBarsPadding().padding(start = Theme.gutter, end = Theme.gutter, top = 6.dp, bottom = 4.dp),
+        Modifier.fillMaxWidth().statusBarsPadding().padding(start = Theme.gutter, end = Theme.gutter + endSpace, top = 6.dp, bottom = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {

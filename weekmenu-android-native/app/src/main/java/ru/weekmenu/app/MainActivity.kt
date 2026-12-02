@@ -206,9 +206,21 @@ fun AppRoot(env: AppEnv) {
             nav.sheets.toList().forEach { sheet ->
                 key(sheet) {
                     val full = sheet is Sheet.Recipe
-                    val state = rememberModalBottomSheetState(skipPartiallyExpanded = full)
+                    // без «полуоткрытого» состояния: иначе низ короткой шторки (кнопка «Готово») уезжал под системную панель
+                    val state = rememberModalBottomSheetState(skipPartiallyExpanded = true)
                     val scope = androidx.compose.runtime.rememberCoroutineScope()
                     val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { nav.sheets.remove(sheet) } }
+                    // у шторки своё окно, и значки его системных панелей Material берёт из системной темы, а не из нашей:
+                    // подменяем ночной режим, чтобы в тёмной теме приложения не было светлой полосы снизу и тёмных значков сверху
+                    val baseConf = androidx.compose.ui.platform.LocalConfiguration.current
+                    val dark = ru.weekmenu.app.ui.Look.dark
+                    val conf = remember(baseConf, dark) {
+                        android.content.res.Configuration(baseConf).apply {
+                            uiMode = (uiMode and android.content.res.Configuration.UI_MODE_NIGHT_MASK.inv()) or
+                                (if (dark) android.content.res.Configuration.UI_MODE_NIGHT_YES else android.content.res.Configuration.UI_MODE_NIGHT_NO)
+                        }
+                    }
+                    androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalConfiguration provides conf) {
                     ModalBottomSheet(
                         onDismissRequest = { nav.sheets.remove(sheet) }, sheetState = state, containerColor = Theme.butter,
                         // шторка не залезает под строку состояния и вырез камеры
@@ -224,6 +236,7 @@ fun AppRoot(env: AppEnv) {
                             Sheet.Country -> CountrySheet(env, close)
                             Sheet.PickFilters -> PickFiltersSheet(pick, close)
                         }
+                    }
                     }
                 }
             }
@@ -249,7 +262,9 @@ private fun OnboardingHost(env: AppEnv, pick: PickState) {
         (slideInHorizontally(tween(320, easing = FastOutSlowInEasing)) { it * dir } + fadeIn(tween(200))) togetherWith
             (slideOutHorizontally(tween(320, easing = FastOutSlowInEasing)) { -it / 3 * dir } + fadeOut(tween(200)))
     }, label = "step") { s ->
-        val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), if (nav.browsing) 0 else Step.wizard.size, nav::back) }
+        val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), if (nav.browsing) 0 else Step.wizard.size, nav::back,
+            // на экране выбора справа стоит кнопка фильтров — полоса шагов заканчивается перед ней
+            endSpace = if (s == Step.PICK) 44.dp + 14.dp else 0.dp) }
         when (s) {
             Step.WELCOME, Step.APP -> WelcomeScreen { nav.go(Step.PEOPLE) }
             Step.PEOPLE -> PeopleScreen(env, header)
@@ -317,8 +332,9 @@ private fun MainHost(env: AppEnv) {
 private fun ToastOverlay(toasts: Toasts) {
     val msg = toasts.current
     LaunchedEffect(msg?.id) { if (msg != null) { delay(2600); toasts.hide(msg.id) } }
-    Box(Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 20.dp, vertical = 8.dp), contentAlignment = Alignment.TopCenter) {
-        AnimatedVisibility(msg != null, enter = slideInVertically(spring(dampingRatio = 0.75f)) { -it } + fadeIn(), exit = slideOutVertically { -it / 2 } + fadeOut()) {
+    // снизу, над нижней панелью и главной кнопкой — сверху тост закрывал заголовок и кнопки шапки
+    Box(Modifier.fillMaxSize().navigationBarsPadding().padding(start = 20.dp, end = 20.dp, bottom = 96.dp), contentAlignment = Alignment.BottomCenter) {
+        AnimatedVisibility(msg != null, enter = slideInVertically(spring(dampingRatio = 0.75f)) { it / 2 } + fadeIn(), exit = slideOutVertically { it / 2 } + fadeOut()) {
             var last by remember { mutableStateOf("") }
             if (msg != null) last = msg.text
             Text(last, style = Theme.body(15f, FontWeight.SemiBold, Theme.paper), textAlign = TextAlign.Center,
@@ -351,7 +367,7 @@ private fun MatchBanner(toasts: Toasts) {
             val shape = RoundedCornerShape(50)
             Row(
                 Modifier.fillMaxWidth().height(44.dp)
-                    .drawBehind { drawRoundRect(Theme.edge, topLeft = Offset(0f, 3.dp.toPx()), size = size, cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2)) }
+                    // без тени — как у круглых кнопок шапки рядом
                     .clip(shape).background(Theme.paper).border(2.dp, Theme.edge, shape).padding(horizontal = 12.dp)
                     .semantics { liveRegion = LiveRegionMode.Polite },
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
