@@ -2,99 +2,291 @@
  "wb-congee": {
   "ru": {
    "prep": [
-    ["rice", "промой 2–3 раза"],
-    ["ginger", "нарежь тонкими ломтиками"],
-    ["greenonion", "нарежь кольцами"],
-    ["cilantro", "порви листья"],
-    ["", "Нужна кастрюля с толстым дном."]
+    [
+     "rice",
+     "промой 2–3 раза"
+    ],
+    [
+     "ginger",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "greenonion",
+     "нарежь кольцами"
+    ],
+    [
+     "cilantro",
+     "оборви листья"
+    ],
+    [
+     "",
+     "Нужна кастрюля с толстым дном."
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) водой или бульоном ({ML 600}), добавь имбирь ({Q ginger}).", "why": "Рис много — 1 к 10 по объёму: так получается шелковистая каша, а не плов."},
-    {"t": "Доведи до кипения, убавь огонь до минимума и вари, часто помешивая по дну. {BOIL 45}", "fire": "min", "sub": ["За 15 минут до конца положи в кашу курицу ({Q chicken}) целым куском."], "ok": "Рис разварился в густую однородную кашу, зёрен почти не видно.", "why": "Конджи легко пригорает — мешай каждые 5 минут."},
-    {"t": "Достань курицу, разбери вилками на волокна и верни. Приправь соевым соусом ({Q soy}) и перцем."},
-    {"t": "Разложи по мискам, посыпь зелёным луком ({Q greenonion}), кинзой и кунжутом ({Q sesame})."}
+    {
+     "tool": "Кастрюля с толстым дном",
+     "t": "Залей рис ({Q rice}) водой или бульоном ({ML 600}) и добавь имбирь ({Q ginger}).",
+     "why": "Жидкости много — в 10 раз больше риса по объёму: так получается шелковистая каша, а не рассыпчатый рис."
+    },
+    {
+     "tool": "Деревянная ложка",
+     "t": "Доведи до кипения, убавь огонь до минимального и вари, часто помешивая по дну. {BOIL 45}",
+     "fire": "min",
+     "sub": [
+      "За 15 мин до конца положи в кашу курицу ({Q chicken}) целым куском."
+     ],
+     "ok": "Рис разварился в густую однородную кашу, зёрен почти не видно.",
+     "warn": "Конджи легко пригорает — помешивай каждые 5 мин."
+    },
+    {
+     "tool": "Две вилки",
+     "t": "Достань курицу, разбери её вилками на волокна и верни в кашу. Приправь соевым соусом ({Q soy}) и перцем."
+    },
+    {
+     "tool": "Пиалы",
+     "t": "Разложи по пиалам и посыпь зелёным луком ({Q greenonion}), кинзой и кунжутом ({Q sesame})."
+    }
    ],
-   "fix": "Густо — добавь кипятка или бульона. Жидко — ещё 10 минут без крышки.",
-   "swap": "Курица — яйцом пашот или грибами. Добавь каплю кунжутного масла при подаче."
+   "fix": "Каша слишком густая — добавь кипятка или бульона. Жидкая — вари ещё 10 мин без крышки.",
+   "swap": "Курицу — яйцом пашот или грибами. При подаче можно добавить каплю кунжутного масла."
   },
   "en": {
    "prep": [
-    ["rice", "rinse 2–3 times"],
-    ["ginger", "slice thinly"],
-    ["greenonion", "slice into rings"],
-    ["cilantro", "tear the leaves"],
-    ["", "You need a heavy-based pot."]
+    [
+     "rice",
+     "rinse 2–3 times"
+    ],
+    [
+     "ginger",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "cilantro",
+     "pick the leaves"
+    ],
+    [
+     "",
+     "You need a heavy-bottomed pot."
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) with water or stock ({ML 600}) and add the ginger ({Q ginger}).", "why": "Lots of liquid — 1 to 10 by volume — gives a silky porridge, not pilaf."},
-    {"t": "Bring to the boil, turn the heat right down and cook, stirring the bottom often. {BOIL 45}", "fire": "min", "sub": ["15 minutes before the end, add the chicken ({Q chicken}) in one piece."], "ok": "The rice has broken down into a thick, smooth porridge with hardly any whole grains.", "why": "Congee catches easily — stir every 5 minutes."},
-    {"t": "Take out the chicken, shred it with forks and return it. Season with soy sauce ({Q soy}) and pepper."},
-    {"t": "Ladle into bowls and sprinkle with spring onion ({Q greenonion}), coriander and sesame ({Q sesame})."}
+    {
+     "tool": "Heavy-bottomed pot",
+     "t": "Cover the rice ({Q rice}) with water or stock ({ML 600}) and add the ginger ({Q ginger}).",
+     "why": "There's a lot of liquid — ten times the rice by volume — which turns it into a silky porridge rather than fluffy rice."
+    },
+    {
+     "tool": "Wooden spoon",
+     "t": "Bring to a boil, turn the heat to the lowest setting and cook, stirring along the bottom often. {BOIL 45}",
+     "fire": "min",
+     "sub": [
+      "15 min before the end, add the chicken ({Q chicken}) in one piece."
+     ],
+     "ok": "The rice has broken down into a thick, smooth porridge with hardly any whole grains.",
+     "warn": "Congee catches easily — stir every 5 min."
+    },
+    {
+     "tool": "Two forks",
+     "t": "Lift out the chicken, shred it with forks and return it to the pot. Season with soy sauce ({Q soy}) and pepper."
+    },
+    {
+     "tool": "Bowls",
+     "t": "Ladle into bowls and top with green onion ({Q greenonion}), cilantro and sesame seeds ({Q sesame})."
+    }
    ],
-   "fix": "Too thick — add boiling water or stock. Too thin — 10 more minutes uncovered.",
-   "swap": "Chicken — a poached egg or mushrooms. Add a drop of sesame oil when serving."
+   "fix": "Too thick — add boiling water or stock. Too thin — cook 10 min more uncovered.",
+   "swap": "Chicken — a poached egg or mushrooms. A drop of sesame oil when serving is a good addition."
   },
   "de": {
    "prep": [
-    ["rice", "2–3 Mal waschen"],
-    ["ginger", "in dünne Scheiben schneiden"],
-    ["greenonion", "in Ringe schneiden"],
-    ["cilantro", "Blätter zupfen"],
-    ["", "Einen Topf mit dickem Boden nehmen."]
+    [
+     "rice",
+     "2–3-mal waschen"
+    ],
+    [
+     "ginger",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "cilantro",
+     "die Blätter abzupfen"
+    ],
+    [
+     "",
+     "Es braucht einen Topf mit dickem Boden."
+    ]
    ],
    "steps": [
-    {"t": "Den Reis ({Q rice}) mit Wasser oder Brühe ({ML 600}) bedecken und den Ingwer ({Q ginger}) dazugeben.", "why": "Viel Flüssigkeit — 1 zu 10 nach Volumen — ergibt einen seidigen Brei statt Pilaw."},
-    {"t": "Aufkochen, auf kleinste Stufe stellen und unter häufigem Rühren über den Boden kochen. {BOIL 45}", "fire": "min", "sub": ["15 Minuten vor Ende das Hähnchen ({Q chicken}) im Ganzen hineingeben."], "ok": "Der Reis ist zu einem dicken, glatten Brei zerfallen, kaum noch ganze Körner.", "why": "Congee brennt leicht an — alle 5 Minuten umrühren."},
-    {"t": "Das Hähnchen herausnehmen, mit Gabeln zerzupfen und zurückgeben. Mit Sojasoße ({Q soy}) und Pfeffer würzen."},
-    {"t": "In Schalen füllen und mit Frühlingszwiebeln ({Q greenonion}), Koriander und Sesam ({Q sesame}) bestreuen."}
+    {
+     "tool": "Topf mit dickem Boden",
+     "t": "Den Reis ({Q rice}) mit Wasser oder Brühe ({ML 600}) bedecken und den Ingwer ({Q ginger}) zugeben.",
+     "why": "Es ist viel Flüssigkeit — zehnmal so viel wie Reis nach Volumen: So wird daraus ein seidiger Brei statt lockerer Reis."
+    },
+    {
+     "tool": "Holzlöffel",
+     "t": "Aufkochen, die Hitze auf die kleinste Stufe stellen und unter häufigem Rühren am Boden garen. {BOIL 45}",
+     "fire": "min",
+     "sub": [
+      "15 Min. vor Ende das Hähnchen ({Q chicken}) im Ganzen hineinlegen."
+     ],
+     "ok": "Der Reis ist zu einem dicken, glatten Brei zerfallen, kaum noch ganze Körner.",
+     "warn": "Congee brennt leicht an — alle 5 Min. umrühren."
+    },
+    {
+     "tool": "Zwei Gabeln",
+     "t": "Das Hähnchen herausnehmen, mit den Gabeln zerpflücken und zurückgeben. Mit Sojasoße ({Q soy}) und Pfeffer abschmecken."
+    },
+    {
+     "tool": "Schalen",
+     "t": "In Schalen füllen und mit Frühlingszwiebel ({Q greenonion}), Koriander und Sesam ({Q sesame}) bestreuen."
+    }
    ],
-   "fix": "Zu dick — kochendes Wasser oder Brühe dazu. Zu dünn — noch 10 Minuten ohne Deckel.",
-   "swap": "Hähnchen — pochiertes Ei oder Pilze. Beim Servieren einen Tropfen Sesamöl dazu."
+   "fix": "Zu dick — kochendes Wasser oder Brühe zugeben. Zu dünn — ohne Deckel noch 10 Min. kochen.",
+   "swap": "Hähnchen — pochiertes Ei oder Pilze. Ein Tropfen Sesamöl beim Servieren passt gut."
   }
  },
  "wb-khara-pongal": {
   "ru": {
    "prep": [
-    ["rice", "промой вместе с чечевицей"],
-    ["ginger", "натри"],
-    ["cilantro", "мелко порежь"],
-    ["", "Чёрный перец смели крупно — в ступке или раздави ножом."]
+    [
+     "rice",
+     "промой вместе с чечевицей"
+    ],
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Крупно измельчи чёрный перец — в ступке или раздави ножом."
+    ]
    ],
    "steps": [
-    {"t": "Залей рис ({Q rice}) и чечевицу ({Q lentils}) водой ({ML 300}), добавь куркуму и соль.", "why": "Понгал — мягкая густая каша, поэтому воды много."},
-    {"t": "Доведи до кипения и вари, помешивая. {BOIL 20}", "fire": "low", "ok": "Рис и чечевица разварились в мягкую густую кашу.", "why": "Если густеет слишком рано — подлей горячей воды."},
-    {"t": "Растопи масло ({Q butter}), обжарь зиру, перец, имбирь и кешью ({Q cashew}). {FRY 2}", "fire": "mid", "ok": "Зира потрескивает, кешью золотистый.", "why": "Это «темпер» — ароматное масло, главный вкус блюда."},
-    {"t": "Влей ароматное масло в кашу, перемешай, посыпь кинзой."}
+    {
+     "tool": "Кастрюля",
+     "t": "Залей рис ({Q rice}) и чечевицу ({Q lentils}) водой ({ML 300}), добавь куркуму и соль.",
+     "why": "Понгал — мягкая густая каша, поэтому воды много."
+    },
+    {
+     "tool": "Ложка",
+     "t": "Доведи до кипения и вари, помешивая. {BOIL 20}",
+     "fire": "low",
+     "ok": "Рис и чечевица разварились в мягкую густую кашу.",
+     "warn": "Если каша загустеет слишком рано — подлей горячей воды."
+    },
+    {
+     "tool": "Небольшая сковорода",
+     "t": "Растопи сливочное масло ({Q butter}) и обжарь зиру, перец, имбирь и кешью ({Q cashew}). {FRY 2}",
+     "fire": "mid",
+     "ok": "Зира потрескивает, кешью золотистый.",
+     "why": "Это темперирование: ароматное масло даёт блюду главный вкус."
+    },
+    {
+     "t": "Влей ароматное масло в кашу, перемешай и посыпь кинзой."
+    }
    ],
    "swap": "Кешью — арахисом. Сливочное масло — топлёным (гхи)."
   },
   "en": {
    "prep": [
-    ["rice", "rinse together with the lentils"],
-    ["ginger", "grate"],
-    ["cilantro", "chop finely"],
-    ["", "Crack the black pepper coarsely — in a mortar or crushed with a knife."]
+    [
+     "rice",
+     "rinse together with the lentils"
+    ],
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Crack the black pepper coarsely in a mortar or with the flat of a knife."
+    ]
    ],
    "steps": [
-    {"t": "Cover the rice ({Q rice}) and lentils ({Q lentils}) with water ({ML 300}) and add turmeric and salt.", "why": "Pongal is a soft, thick porridge — hence plenty of water."},
-    {"t": "Bring to the boil and cook, stirring. {BOIL 20}", "fire": "low", "ok": "The rice and lentils have broken down into a soft, thick porridge.", "why": "If it thickens too early, add hot water."},
-    {"t": "Melt the butter ({Q butter}) and fry the cumin, pepper, ginger and cashews ({Q cashew}). {FRY 2}", "fire": "mid", "ok": "The cumin crackles and the cashews are golden.", "why": "This is the tempering — fragrant fat that carries the main flavour."},
-    {"t": "Pour the fragrant butter into the porridge, stir and sprinkle with coriander."}
+    {
+     "tool": "Saucepan",
+     "t": "Cover the rice ({Q rice}) and lentils ({Q lentils}) with the water ({ML 300}) and add the turmeric and salt.",
+     "why": "Pongal is a soft, thick porridge, so it takes plenty of water."
+    },
+    {
+     "tool": "Spoon",
+     "t": "Bring to a boil and cook, stirring. {BOIL 20}",
+     "fire": "low",
+     "ok": "The rice and lentils have broken down into a soft, thick porridge.",
+     "warn": "If it thickens too early, add a little hot water."
+    },
+    {
+     "tool": "Small skillet",
+     "t": "Melt the butter ({Q butter}) and fry the cumin, pepper, ginger and cashews ({Q cashew}). {FRY 2}",
+     "fire": "mid",
+     "ok": "The cumin crackles and the cashews are golden.",
+     "why": "This is the tempering: the fragrant butter carries the main flavor of the dish."
+    },
+    {
+     "t": "Pour the fragrant butter into the porridge, stir and sprinkle with cilantro."
+    }
    ],
    "swap": "Cashews — peanuts. Butter — ghee."
   },
   "de": {
    "prep": [
-    ["rice", "zusammen mit den Linsen waschen"],
-    ["ginger", "reiben"],
-    ["cilantro", "fein hacken"],
-    ["", "Schwarzen Pfeffer grob zerstoßen — im Mörser oder mit dem Messer."]
+    [
+     "rice",
+     "zusammen mit den Linsen waschen"
+    ],
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den schwarzen Pfeffer im Mörser oder mit der Messerseite grob zerstoßen."
+    ]
    ],
    "steps": [
-    {"t": "Reis ({Q rice}) und Linsen ({Q lentils}) mit Wasser ({ML 300}) bedecken, Kurkuma und Salz dazugeben.", "why": "Pongal ist ein weicher, dicker Brei — deshalb viel Wasser."},
-    {"t": "Aufkochen und unter Rühren kochen. {BOIL 20}", "fire": "low", "ok": "Reis und Linsen sind zu einem weichen, dicken Brei zerfallen.", "why": "Wird er zu früh dick, heißes Wasser nachgießen."},
-    {"t": "Die Butter ({Q butter}) schmelzen und Kreuzkümmel, Pfeffer, Ingwer und Cashews ({Q cashew}) anrösten. {FRY 2}", "fire": "mid", "ok": "Der Kreuzkümmel knistert, die Cashews sind goldbraun.", "why": "Das ist das Tempering — aromatisches Fett, das den Hauptgeschmack trägt."},
-    {"t": "Das aromatische Fett in den Brei gießen, umrühren und mit Koriander bestreuen."}
+    {
+     "tool": "Topf",
+     "t": "Reis ({Q rice}) und Linsen ({Q lentils}) mit dem Wasser ({ML 300}) bedecken, Kurkuma und Salz zugeben.",
+     "why": "Pongal ist ein weicher, dicker Brei, deshalb braucht es viel Wasser."
+    },
+    {
+     "tool": "Löffel",
+     "t": "Aufkochen und unter Rühren garen. {BOIL 20}",
+     "fire": "low",
+     "ok": "Reis und Linsen sind zu einem weichen, dicken Brei zerfallen.",
+     "warn": "Dickt er zu früh ein, etwas heißes Wasser zugeben."
+    },
+    {
+     "tool": "Kleine Pfanne",
+     "t": "Die Butter ({Q butter}) schmelzen und Kreuzkümmel, Pfeffer, Ingwer und Cashewkerne ({Q cashew}) darin anrösten. {FRY 2}",
+     "fire": "mid",
+     "ok": "Der Kreuzkümmel knistert, die Cashews sind goldgelb.",
+     "why": "Das ist das Tempern: Die aromatische Butter trägt den Hauptgeschmack."
+    },
+    {
+     "t": "Die aromatische Butter in den Brei gießen, umrühren und mit Koriander bestreuen."
+    }
    ],
    "swap": "Cashews — Erdnüsse. Butter — Ghee."
   }
@@ -102,192 +294,564 @@
  "wb-upma": {
   "ru": {
    "prep": [
-    ["ginger", "натри"],
-    ["chili", "мелко порежь"],
-    ["cilantro", "мелко порежь"],
-    ["", "Вскипяти чайник."]
+    [
+     "ginger",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "chili",
+     "мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Вскипяти чайник."
+    ]
    ],
    "steps": [
-    {"t": "Обжарь манку ({Q semolina}) на сухой сковороде, помешивая, и пересыпь в миску. {FRY 4}", "fire": "mid", "ok": "Манка светло-золотистая и пахнет орехом.", "why": "Обжаренная манка не слипнется комками."},
-    {"t": "Разогрей масло ({Q oil}), обжарь арахис ({Q peanuts}), имбирь и чили, затем добавь овощи ({Q frozenmix}). {FRY 5}", "fire": "mid", "ok": "Арахис золотистый, овощи оттаяли и прогрелись."},
-    {"t": "Влей горячую воду ({ML 200}), посоли и доведи до кипения.", "fire": "high"},
-    {"t": "Убавь огонь и всыпь манку тонкой струйкой, постоянно помешивая. Накрой. {STEW 3}", "fire": "low", "ok": "Манка впитала воду, упма рассыпчатая и пышная."},
-    {"t": "Сбрызни лимоном ({Q lemon}), посыпь кинзой и перемешай вилкой."}
+    {
+     "tool": "Сухая сковорода, лопатка, миска",
+     "t": "Обжарь манку ({Q semolina}) на сухой сковороде, помешивая, и пересыпь в миску. {FRY 4}",
+     "fire": "mid",
+     "ok": "Манка светло-золотистая и пахнет орехом.",
+     "why": "Обжаренная манка не слипается комками."
+    },
+    {
+     "t": "Разогрей масло ({Q oil}), обжарь арахис ({Q peanuts}), имбирь и чили, затем добавь овощную смесь ({Q frozenmix}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Арахис золотистый, овощи оттаяли и прогрелись."
+    },
+    {
+     "t": "Влей горячую воду ({ML 200}), посоли и доведи до кипения.",
+     "fire": "high"
+    },
+    {
+     "tool": "Крышка",
+     "t": "Убавь огонь и всыпь манку тонкой струйкой, постоянно помешивая, затем накрой крышкой. {STEW 3}",
+     "fire": "low",
+     "ok": "Манка впитала воду, упма рассыпчатая и пышная.",
+     "warn": "Если всыпать манку разом, она собьётся в комки."
+    },
+    {
+     "tool": "Вилка",
+     "t": "Сбрызни лимонным соком ({Q lemon}), посыпь кинзой и перемешай вилкой."
+    }
    ],
-   "swap": "Овощная смесь — любыми мелко нарезанными овощами. Арахис — кешью."
+   "swap": "Овощную смесь — любыми мелко нарезанными овощами. Арахис — кешью."
   },
   "en": {
    "prep": [
-    ["ginger", "grate"],
-    ["chili", "chop finely"],
-    ["cilantro", "chop finely"],
-    ["", "Boil the kettle."]
+    [
+     "ginger",
+     "grate finely"
+    ],
+    [
+     "chili",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Boil the kettle."
+    ]
    ],
    "steps": [
-    {"t": "Toast the semolina ({Q semolina}) in a dry pan, stirring, then tip into a bowl. {FRY 4}", "fire": "mid", "ok": "The semolina is pale golden and smells nutty.", "why": "Toasted semolina won’t clump."},
-    {"t": "Heat the oil ({Q oil}) and fry the peanuts ({Q peanuts}), ginger and chilli, then add the vegetables ({Q frozenmix}). {FRY 5}", "fire": "mid", "ok": "The peanuts are golden and the vegetables thawed and hot."},
-    {"t": "Pour in hot water ({ML 200}), salt and bring to the boil.", "fire": "high"},
-    {"t": "Lower the heat and pour in the semolina in a thin stream, stirring constantly. Cover. {STEW 3}", "fire": "low", "ok": "The semolina has absorbed the water and the upma is fluffy and separate."},
-    {"t": "Squeeze over the lemon ({Q lemon}), sprinkle with coriander and fluff with a fork."}
+    {
+     "tool": "Dry skillet, spatula, bowl",
+     "t": "Toast the semolina ({Q semolina}) in a dry skillet, stirring, then tip it into a bowl. {FRY 4}",
+     "fire": "mid",
+     "ok": "The semolina is pale golden and smells nutty.",
+     "why": "Toasted semolina doesn't clump."
+    },
+    {
+     "t": "Heat the oil ({Q oil}), fry the peanuts ({Q peanuts}), ginger and chili, then add the mixed vegetables ({Q frozenmix}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The peanuts are golden and the vegetables thawed and hot."
+    },
+    {
+     "t": "Pour in the hot water ({ML 200}), add salt and bring to a boil.",
+     "fire": "high"
+    },
+    {
+     "tool": "Lid",
+     "t": "Lower the heat and pour in the semolina in a thin stream, stirring constantly, then cover. {STEW 3}",
+     "fire": "low",
+     "ok": "The semolina has absorbed the water and the upma is fluffy and loose.",
+     "warn": "Tip the semolina in all at once and it turns lumpy."
+    },
+    {
+     "tool": "Fork",
+     "t": "Squeeze over the lemon juice ({Q lemon}), sprinkle with cilantro and fluff with a fork."
+    }
    ],
-   "swap": "Frozen mix — any finely chopped vegetables. Peanuts — cashews."
+   "swap": "Mixed vegetables — any finely chopped vegetables. Peanuts — cashews."
   },
   "de": {
    "prep": [
-    ["ginger", "reiben"],
-    ["chili", "fein hacken"],
-    ["cilantro", "fein hacken"],
-    ["", "Wasserkocher anstellen."]
+    [
+     "ginger",
+     "fein reiben"
+    ],
+    [
+     "chili",
+     "fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Wasserkocher anstellen."
+    ]
    ],
    "steps": [
-    {"t": "Den Grieß ({Q semolina}) in einer trockenen Pfanne unter Rühren rösten und in eine Schale geben. {FRY 4}", "fire": "mid", "ok": "Der Grieß ist hellgolden und duftet nussig.", "why": "Gerösteter Grieß verklumpt nicht."},
-    {"t": "Das Öl ({Q oil}) erhitzen, Erdnüsse ({Q peanuts}), Ingwer und Chili anrösten, dann das Gemüse ({Q frozenmix}) dazugeben. {FRY 5}", "fire": "mid", "ok": "Die Erdnüsse sind goldbraun, das Gemüse aufgetaut und heiß."},
-    {"t": "Heißes Wasser ({ML 200}) angießen, salzen und aufkochen.", "fire": "high"},
-    {"t": "Hitze reduzieren und den Grieß in dünnem Strahl unter ständigem Rühren einstreuen. Zudecken. {STEW 3}", "fire": "low", "ok": "Der Grieß hat das Wasser aufgesogen, das Upma ist locker."},
-    {"t": "Mit Zitrone ({Q lemon}) beträufeln, mit Koriander bestreuen und mit der Gabel auflockern."}
+    {
+     "tool": "Trockene Pfanne, Pfannenwender, Schüssel",
+     "t": "Den Grieß ({Q semolina}) in einer trockenen Pfanne unter Rühren rösten und in eine Schüssel geben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Der Grieß ist hellgolden und duftet nussig.",
+     "why": "Gerösteter Grieß klumpt nicht."
+    },
+    {
+     "t": "Das Öl ({Q oil}) erhitzen, Erdnüsse ({Q peanuts}), Ingwer und Chili anbraten, dann das Mischgemüse ({Q frozenmix}) zugeben. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Erdnüsse sind goldgelb, das Gemüse aufgetaut und heiß."
+    },
+    {
+     "t": "Das heiße Wasser ({ML 200}) angießen, salzen und aufkochen.",
+     "fire": "high"
+    },
+    {
+     "tool": "Deckel",
+     "t": "Die Hitze reduzieren, den Grieß unter ständigem Rühren in dünnem Strahl einrieseln lassen und zudecken. {STEW 3}",
+     "fire": "low",
+     "ok": "Der Grieß hat das Wasser aufgesogen, die Upma ist locker und luftig.",
+     "warn": "Wird der Grieß auf einmal hineingeschüttet, klumpt er."
+    },
+    {
+     "tool": "Gabel",
+     "t": "Mit Zitronensaft ({Q lemon}) beträufeln, mit Koriander bestreuen und mit der Gabel auflockern."
+    }
    ],
-   "swap": "TK-Gemüse — beliebiges fein geschnittenes Gemüse. Erdnüsse — Cashews."
+   "swap": "Mischgemüse — beliebiges fein geschnittenes Gemüse. Erdnüsse — Cashews."
   }
  },
  "wb-polenta-parmesan": {
   "ru": {
    "prep": [
-    ["cherry", "разрежь пополам"],
-    ["parmesan", "натри"]
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "parmesan",
+     "натри на мелкой тёрке"
+    ]
    ],
    "steps": [
-    {"t": "Доведи до кипения молоко ({Q milk}) с водой ({ML 100}) и солью.", "fire": "mid", "why": "Следи — молоко убегает."},
-    {"t": "Всыпь крупу ({Q cornmeal}) тонкой струйкой, постоянно помешивая венчиком.", "why": "Если всыпать разом — получатся комки."},
-    {"t": "Убавь огонь и вари, помешивая ложкой. {BOIL 12}", "fire": "low", "ok": "Каша густая и отходит от стенок кастрюли.", "why": "Полента «плюётся» — мешай длинной ложкой."},
-    {"t": "Сними с огня, вмешай масло ({Q butter}) и половину пармезана ({Q parmesan 0.5})."},
-    {"t": "Выложи в тарелку, сверху черри ({Q cherry}), остаток пармезана ({Q parmesan 0.5}), базилик и молотый перец."}
+    {
+     "tool": "Кастрюля с толстым дном",
+     "t": "Доведи до кипения молоко ({Q milk}) с водой ({ML 100}) и солью.",
+     "fire": "mid",
+     "warn": "Следи за кастрюлей — молоко легко убегает."
+    },
+    {
+     "tool": "Венчик",
+     "t": "Всыпь крупу ({Q cornmeal}) тонкой струйкой, постоянно помешивая венчиком.",
+     "why": "Если всыпать крупу разом, получатся комки."
+    },
+    {
+     "tool": "Длинная ложка",
+     "t": "Убавь огонь и вари, помешивая ложкой. {BOIL 12}",
+     "fire": "low",
+     "ok": "Каша густая и отходит от стенок кастрюли.",
+     "warn": "Полента брызгается — помешивай ложкой с длинной ручкой."
+    },
+    {
+     "t": "Сними с огня и вмешай сливочное масло ({Q butter}) и половину пармезана ({Q parmesan 0.5})."
+    },
+    {
+     "t": "Выложи в тарелку, сверху — черри ({Q cherry}), оставшийся пармезан ({Q parmesan 0.5}), базилик и молотый перец."
+    }
    ],
-   "swap": "Черри — обжаренными грибами. Молоко — бульоном (будет несладко-сливочно)."
+   "swap": "Черри — обжаренными грибами. Молоко — бульоном (вкус станет солёным и сливочным)."
   },
   "en": {
    "prep": [
-    ["cherry", "halve"],
-    ["parmesan", "grate"]
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ]
    ],
    "steps": [
-    {"t": "Bring the milk ({Q milk}) to the boil with water ({ML 100}) and salt.", "fire": "mid", "why": "Watch it — milk boils over."},
-    {"t": "Pour in the cornmeal ({Q cornmeal}) in a thin stream, whisking constantly.", "why": "Tipped in all at once, it goes lumpy."},
-    {"t": "Lower the heat and cook, stirring with a spoon. {BOIL 12}", "fire": "low", "ok": "The polenta is thick and pulls away from the sides of the pan.", "why": "Polenta spits — stir with a long spoon."},
-    {"t": "Take off the heat and stir in the butter ({Q butter}) and half the parmesan ({Q parmesan 0.5})."},
-    {"t": "Spoon onto a plate and top with the cherry tomatoes ({Q cherry}), the rest of the parmesan ({Q parmesan 0.5}), basil and black pepper."}
+    {
+     "tool": "Heavy-bottomed saucepan",
+     "t": "Bring the milk ({Q milk}), water ({ML 100}) and salt to a boil.",
+     "fire": "mid",
+     "warn": "Watch the pan — milk boils over easily."
+    },
+    {
+     "tool": "Whisk",
+     "t": "Pour in the cornmeal ({Q cornmeal}) in a thin stream, whisking constantly.",
+     "why": "Tip it in all at once and you get lumps."
+    },
+    {
+     "tool": "Long-handled spoon",
+     "t": "Lower the heat and cook, stirring with the spoon. {BOIL 12}",
+     "fire": "low",
+     "ok": "The polenta is thick and pulls away from the sides of the pan.",
+     "warn": "Polenta spits — stir with a long-handled spoon."
+    },
+    {
+     "t": "Take off the heat and stir in the butter ({Q butter}) and half the parmesan ({Q parmesan 0.5})."
+    },
+    {
+     "t": "Spoon into a bowl and top with the cherry tomatoes ({Q cherry}), the remaining parmesan ({Q parmesan 0.5}), basil and black pepper."
+    }
    ],
-   "swap": "Cherry tomatoes — fried mushrooms. Milk — stock (for a savoury version)."
+   "swap": "Cherry tomatoes — sautéed mushrooms. Milk — stock (for a savory, creamy version)."
   },
   "de": {
    "prep": [
-    ["cherry", "halbieren"],
-    ["parmesan", "reiben"]
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ]
    ],
    "steps": [
-    {"t": "Milch ({Q milk}) mit Wasser ({ML 100}) und Salz aufkochen.", "fire": "mid", "why": "Aufpassen — Milch kocht über."},
-    {"t": "Den Maisgrieß ({Q cornmeal}) in dünnem Strahl unter ständigem Schlagen mit dem Schneebesen einrieseln lassen.", "why": "Auf einmal hineingegeben wird er klumpig."},
-    {"t": "Hitze reduzieren und unter Rühren mit einem Löffel kochen. {BOIL 12}", "fire": "low", "ok": "Die Polenta ist dick und löst sich vom Topfrand.", "why": "Polenta spritzt — mit einem langen Löffel rühren."},
-    {"t": "Vom Herd nehmen, Butter ({Q butter}) und die Hälfte des Parmesans ({Q parmesan 0.5}) unterrühren."},
-    {"t": "Auf einen Teller geben und mit Kirschtomaten ({Q cherry}), dem restlichen Parmesan ({Q parmesan 0.5}), Basilikum und Pfeffer belegen."}
+    {
+     "tool": "Topf mit dickem Boden",
+     "t": "Milch ({Q milk}), Wasser ({ML 100}) und Salz aufkochen.",
+     "fire": "mid",
+     "warn": "Den Topf im Auge behalten — Milch kocht leicht über."
+    },
+    {
+     "tool": "Schneebesen",
+     "t": "Den Maisgrieß ({Q cornmeal}) unter ständigem Rühren mit dem Schneebesen in dünnem Strahl einrieseln lassen.",
+     "why": "Auf einmal hineingeschüttet bilden sich Klümpchen."
+    },
+    {
+     "tool": "Langer Löffel",
+     "t": "Die Hitze reduzieren und unter Rühren garen. {BOIL 12}",
+     "fire": "low",
+     "ok": "Die Polenta ist dick und löst sich vom Topfrand.",
+     "warn": "Polenta spritzt — mit einem langstieligen Löffel rühren."
+    },
+    {
+     "t": "Vom Herd nehmen, Butter ({Q butter}) und die Hälfte des Parmesans ({Q parmesan 0.5}) unterrühren."
+    },
+    {
+     "t": "In eine Schale geben und mit Kirschtomaten ({Q cherry}), dem restlichen Parmesan ({Q parmesan 0.5}), Basilikum und schwarzem Pfeffer garnieren."
+    }
    ],
-   "swap": "Kirschtomaten — gebratene Pilze. Milch — Brühe (herzhafte Variante)."
+   "swap": "Kirschtomaten — gebratene Pilze. Milch — Brühe (für eine herzhaft-cremige Variante)."
   }
  },
  "wb-savory-oats-lentils": {
   "ru": {
    "prep": [
-    ["lentils", "промой"],
-    ["greenonion", "нарежь кольцами"],
-    ["", "Разведи бульонный кубик в горячей воде."]
+    [
+     "lentils",
+     "промой"
+    ],
+    [
+     "greenonion",
+     "нарежь кольцами"
+    ],
+    [
+     "",
+     "Разведи бульонный кубик в горячей воде."
+    ]
    ],
    "steps": [
-    {"t": "Залей чечевицу ({Q lentils}) бульоном ({ML 300}) и вари. {BOIL 8}", "fire": "mid", "ok": "Чечевица почти мягкая.", "par": "Пока варится чечевица — поставь яйцо."},
-    {"t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 7}", "sub": ["Остуди в холодной воде и разрежь пополам."], "ok": "Желток густой, но мягкий."},
-    {"t": "Добавь к чечевице хлопья ({Q oats}) и вари, помешивая. {BOIL 4}", "fire": "low", "ok": "Каша густая и кремовая."},
-    {"t": "Приправь мёдом ({Q honey}), солью и хлопьями чили. Выложи, сверху яйцо и зелёный лук."}
+    {
+     "tool": "Кастрюля",
+     "t": "Залей чечевицу ({Q lentils}) бульоном ({ML 300}) и вари. {BOIL 8}",
+     "fire": "mid",
+     "ok": "Чечевица почти мягкая.",
+     "par": "Пока варится чечевица, свари яйцо."
+    },
+    {
+     "tool": "Ковшик, миска с холодной водой",
+     "t": "Опусти яйцо ({Q egg}) в кипящую воду. {BOIL 7}",
+     "sub": [
+      "Остуди его в холодной воде и разрежь пополам."
+     ],
+     "ok": "Желток густой, но мягкий."
+    },
+    {
+     "t": "Добавь к чечевице хлопья ({Q oats}) и вари, помешивая. {BOIL 4}",
+     "fire": "low",
+     "ok": "Каша густая и кремовая.",
+     "warn": "Хлопья быстро впитывают жидкость — если каша загустела слишком сильно, подлей горячей воды."
+    },
+    {
+     "tool": "Глубокая тарелка",
+     "t": "Приправь мёдом ({Q honey}), солью и хлопьями чили. Выложи в тарелку, сверху — яйцо и зелёный лук."
+    }
    ],
-   "swap": "Яйцо — сыром или авокадо. Мёд можно убрать — будет чисто солёная каша."
+   "swap": "Яйцо — сыром или авокадо. Без мёда каша получится полностью солёной."
   },
   "en": {
    "prep": [
-    ["lentils", "rinse"],
-    ["greenonion", "slice into rings"],
-    ["", "Dissolve the stock cube in hot water."]
+    [
+     "lentils",
+     "rinse"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "",
+     "Dissolve the stock cube in hot water."
+    ]
    ],
    "steps": [
-    {"t": "Cover the lentils ({Q lentils}) with the stock ({ML 300}) and cook. {BOIL 8}", "fire": "mid", "ok": "The lentils are almost soft.", "par": "While the lentils cook, put the egg on."},
-    {"t": "Lower the egg ({Q egg}) into boiling water. {BOIL 7}", "sub": ["Cool in cold water and halve."], "ok": "The yolk is thick but soft."},
-    {"t": "Add the oats ({Q oats}) to the lentils and cook, stirring. {BOIL 4}", "fire": "low", "ok": "The porridge is thick and creamy."},
-    {"t": "Season with the honey ({Q honey}), salt and chilli flakes. Spoon out and top with the egg and spring onion."}
+    {
+     "tool": "Saucepan",
+     "t": "Cover the lentils ({Q lentils}) with the stock ({ML 300}) and cook. {BOIL 8}",
+     "fire": "mid",
+     "ok": "The lentils are almost tender.",
+     "par": "While the lentils cook, boil the egg."
+    },
+    {
+     "tool": "Small pot, bowl of cold water",
+     "t": "Lower the egg ({Q egg}) into boiling water. {BOIL 7}",
+     "sub": [
+      "Cool it in cold water and halve."
+     ],
+     "ok": "The yolk is thick but soft."
+    },
+    {
+     "t": "Add the oats ({Q oats}) to the lentils and cook, stirring. {BOIL 4}",
+     "fire": "low",
+     "ok": "The porridge is thick and creamy.",
+     "warn": "Oats soak up liquid fast — if it gets too thick, add some hot water."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Season with the honey ({Q honey}), salt and chili flakes. Spoon into a bowl and top with the egg and green onion."
+    }
    ],
-   "swap": "Egg — cheese or avocado. Leave out the honey for a purely savoury bowl."
+   "swap": "Egg — cheese or avocado. Leave out the honey for a fully savory porridge."
   },
   "de": {
    "prep": [
-    ["lentils", "waschen"],
-    ["greenonion", "in Ringe schneiden"],
-    ["", "Den Brühwürfel in heißem Wasser auflösen."]
+    [
+     "lentils",
+     "waschen"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "",
+     "Den Brühwürfel in heißem Wasser auflösen."
+    ]
    ],
    "steps": [
-    {"t": "Die Linsen ({Q lentils}) mit Brühe ({ML 300}) bedecken und kochen. {BOIL 8}", "fire": "mid", "ok": "Die Linsen sind fast weich.", "par": "Während die Linsen kochen, das Ei aufsetzen."},
-    {"t": "Das Ei ({Q egg}) in kochendes Wasser legen. {BOIL 7}", "sub": ["In kaltem Wasser abkühlen und halbieren."], "ok": "Das Eigelb ist dick, aber weich."},
-    {"t": "Die Haferflocken ({Q oats}) zu den Linsen geben und unter Rühren kochen. {BOIL 4}", "fire": "low", "ok": "Der Brei ist dick und cremig."},
-    {"t": "Mit Honig ({Q honey}), Salz und Chiliflocken würzen. Anrichten, Ei und Frühlingszwiebeln darauf."}
+    {
+     "tool": "Topf",
+     "t": "Die Linsen ({Q lentils}) mit der Brühe ({ML 300}) bedecken und garen. {BOIL 8}",
+     "fire": "mid",
+     "ok": "Die Linsen sind fast weich.",
+     "par": "Während die Linsen garen, das Ei kochen."
+    },
+    {
+     "tool": "Kleiner Topf, Schüssel mit kaltem Wasser",
+     "t": "Das Ei ({Q egg}) in kochendes Wasser geben. {BOIL 7}",
+     "sub": [
+      "In kaltem Wasser abkühlen und halbieren."
+     ],
+     "ok": "Das Eigelb ist dick, aber weich."
+    },
+    {
+     "t": "Die Haferflocken ({Q oats}) zu den Linsen geben und unter Rühren garen. {BOIL 4}",
+     "fire": "low",
+     "ok": "Der Brei ist dick und cremig.",
+     "warn": "Haferflocken saugen schnell Flüssigkeit — wird er zu dick, etwas heißes Wasser zugeben."
+    },
+    {
+     "tool": "Schale",
+     "t": "Mit Honig ({Q honey}), Salz und Chiliflocken abschmecken. In eine Schale geben und mit dem Ei und Frühlingszwiebel belegen."
+    }
    ],
-   "swap": "Ei — Käse oder Avocado. Ohne Honig wird es ein rein herzhafter Brei."
+   "swap": "Ei — Käse oder Avocado. Ohne Honig wird der Brei ganz herzhaft."
   }
  },
  "wb-breakfast-burrito": {
   "ru": {
    "prep": [
-    ["potato", "очисти, нарежь мелкими кубиками 1 см"],
-    ["tomato", "нарежь мелко"],
-    ["cilantro", "мелко порежь"],
-    ["cheese", "натри"],
-    ["egg", "взбей с солью"]
+    [
+     "potato",
+     "очисти и нарежь мелкими кубиками 1 см"
+    ],
+    [
+     "tomato",
+     "мелко нарежь"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "egg",
+     "взбей с солью"
+    ]
    ],
    "steps": [
-    {"t": "Разогрей масло ({Q oil}), обжарь картофель ({Q potato}), помешивая. {FRY 10}", "fire": "mid", "ok": "Картофель мягкий внутри и золотистый снаружи.", "why": "Если не мягчает — накрой крышкой на 3 минуты."},
-    {"t": "Влей яйца ({Q egg}) и помешивай. {FRY 3}", "fire": "low", "ok": "Яйца схватились мягкими хлопьями."},
-    {"t": "Быстрая сальса: смешай помидор ({Q tomato}), кинзу и щепотку соли."},
-    {"t": "Выложи начинку полосой на тортилью ({Q tortilla}), посыпь сыром ({Q cheese}), добавь сальсу. Подогни бока и сверни."},
-    {"t": "Подрумянь на сухой сковороде швом вниз, затем переверни. {FRY 2}", "fire": "mid", "ok": "Тортилья хрустит, сыр расплавился."}
+    {
+     "tool": "Сковорода с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь картофель ({Q potato}), помешивая. {FRY 10}",
+     "fire": "mid",
+     "ok": "Картофель мягкий внутри и золотистый снаружи.",
+     "warn": "Если картофель не становится мягким — накрой сковороду крышкой на 3 мин."
+    },
+    {
+     "t": "Влей яйца ({Q egg}) и помешивай. {FRY 3}",
+     "fire": "low",
+     "ok": "Яйца схватились мягкими хлопьями."
+    },
+    {
+     "tool": "Миска",
+     "t": "Для быстрой сальсы смешай помидор ({Q tomato}), кинзу и щепотку соли."
+    },
+    {
+     "t": "Выложи начинку полосой на тортилью ({Q tortilla}), посыпь сыром ({Q cheese}) и добавь сальсу. Подверни боковые края и сверни."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Подрумянь буррито на сухой сковороде швом вниз, затем переверни. {FRY 2}",
+     "fire": "mid",
+     "ok": "Тортилья хрустит, сыр расплавился."
+    }
    ],
-   "swap": "Картофель — фасолью. Добавь ветчину или авокадо."
+   "swap": "Картофель — фасолью. Можно добавить ветчину или авокадо."
   },
   "en": {
    "prep": [
-    ["potato", "peel and cut into small 1 cm dice"],
-    ["tomato", "chop finely"],
-    ["cilantro", "chop finely"],
-    ["cheese", "grate"],
-    ["egg", "beat with salt"]
+    [
+     "potato",
+     "peel and cut into small 1 cm dice"
+    ],
+    [
+     "tomato",
+     "chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "egg",
+     "beat with salt"
+    ]
    ],
    "steps": [
-    {"t": "Heat the oil ({Q oil}) and fry the potatoes ({Q potato}), stirring. {FRY 10}", "fire": "mid", "ok": "The potatoes are soft inside and golden outside.", "why": "If they don’t soften, cover for 3 minutes."},
-    {"t": "Pour in the eggs ({Q egg}) and stir. {FRY 3}", "fire": "low", "ok": "The eggs have set in soft curds."},
-    {"t": "Quick salsa: mix the tomato ({Q tomato}), coriander and a pinch of salt."},
-    {"t": "Lay the filling in a strip on the tortilla ({Q tortilla}), sprinkle with cheese ({Q cheese}) and add the salsa. Fold in the sides and roll up."},
-    {"t": "Toast in a dry pan seam side down, then turn. {FRY 2}", "fire": "mid", "ok": "The tortilla is crisp and the cheese melted."}
+    {
+     "tool": "Skillet with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and fry the potato ({Q potato}), stirring. {FRY 10}",
+     "fire": "mid",
+     "ok": "The potato is soft inside and golden outside.",
+     "warn": "If the potato won't soften, cover the pan for 3 min."
+    },
+    {
+     "t": "Pour in the eggs ({Q egg}) and stir. {FRY 3}",
+     "fire": "low",
+     "ok": "The eggs have set into soft curds."
+    },
+    {
+     "tool": "Bowl",
+     "t": "For a quick salsa, mix the tomato ({Q tomato}), cilantro and a pinch of salt."
+    },
+    {
+     "t": "Spoon the filling in a strip on the tortilla ({Q tortilla}), sprinkle with the cheese ({Q cheese}) and add the salsa. Fold in the sides and roll up."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Brown the burrito seam side down in a dry skillet, then turn it. {FRY 2}",
+     "fire": "mid",
+     "ok": "The tortilla is crisp and the cheese has melted."
+    }
    ],
-   "swap": "Potatoes — beans. Add ham or avocado."
+   "swap": "Potato — beans. Ham or avocado are good additions."
   },
   "de": {
    "prep": [
-    ["potato", "schälen und in kleine 1 cm Würfel schneiden"],
-    ["tomato", "fein hacken"],
-    ["cilantro", "fein hacken"],
-    ["cheese", "reiben"],
-    ["egg", "mit Salz verquirlen"]
+    [
+     "potato",
+     "schälen und in kleine, 1 cm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "fein schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "egg",
+     "mit Salz verquirlen"
+    ]
    ],
    "steps": [
-    {"t": "Das Öl ({Q oil}) erhitzen und die Kartoffeln ({Q potato}) unter Rühren braten. {FRY 10}", "fire": "mid", "ok": "Die Kartoffeln sind innen weich und außen goldbraun.", "why": "Werden sie nicht weich, 3 Minuten zudecken."},
-    {"t": "Die Eier ({Q egg}) dazugießen und rühren. {FRY 3}", "fire": "low", "ok": "Die Eier sind in weichen Flocken gestockt."},
-    {"t": "Schnelle Salsa: Tomate ({Q tomato}), Koriander und eine Prise Salz mischen."},
-    {"t": "Die Füllung als Streifen auf die Tortilla ({Q tortilla}) geben, mit Käse ({Q cheese}) bestreuen und Salsa dazu. Seiten einschlagen und aufrollen."},
-    {"t": "In einer trockenen Pfanne mit der Naht nach unten anrösten, dann wenden. {FRY 2}", "fire": "mid", "ok": "Die Tortilla ist knusprig, der Käse geschmolzen."}
+    {
+     "tool": "Pfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Kartoffel ({Q potato}) unter Rühren braten. {FRY 10}",
+     "fire": "mid",
+     "ok": "Die Kartoffel ist innen weich und außen goldbraun.",
+     "warn": "Wird die Kartoffel nicht weich, die Pfanne 3 Min. zudecken."
+    },
+    {
+     "t": "Die Eier ({Q egg}) angießen und rühren. {FRY 3}",
+     "fire": "low",
+     "ok": "Die Eier sind zu weichen Flocken gestockt."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Für eine schnelle Salsa Tomate ({Q tomato}), Koriander und eine Prise Salz mischen."
+    },
+    {
+     "t": "Die Füllung als Streifen auf die Tortilla ({Q tortilla}) geben, mit Käse ({Q cheese}) bestreuen und die Salsa darauf verteilen. Die Seiten einschlagen und aufrollen."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Den Burrito mit der Naht nach unten in einer trockenen Pfanne anbräunen, dann wenden. {FRY 2}",
+     "fire": "mid",
+     "ok": "Die Tortilla ist knusprig, der Käse geschmolzen."
+    }
    ],
-   "swap": "Kartoffeln — Bohnen. Schinken oder Avocado dazu."
+   "swap": "Kartoffel — Bohnen. Schinken oder Avocado passen dazu."
   }
  }
 }
