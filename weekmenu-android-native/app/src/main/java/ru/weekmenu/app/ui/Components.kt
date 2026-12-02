@@ -324,9 +324,10 @@ fun ToggleRow(title: String, hint: String?, checked: Boolean, onChange: (Boolean
         androidx.compose.foundation.Canvas(Modifier.size(52.dp, 32.dp)) {
             val sw = 2.dp.toPx()
             val r = size.height / 2
-            drawRoundRect(track, cornerRadius = CornerRadius(r))
-            drawRoundRect(edge, topLeft = Offset(sw / 2, sw / 2), size = Size(size.width - sw, size.height - sw),
-                cornerRadius = CornerRadius(r - sw / 2), style = androidx.compose.ui.graphics.drawscope.Stroke(sw))
+            // сначала тёмный «пятак» во весь размер, поверх — заливка внутри обводки:
+            // так на внешнем краю сглаживаются только тёмные пиксели, без светлой каймы
+            drawRoundRect(edge, cornerRadius = CornerRadius(r))
+            drawRoundRect(track, topLeft = Offset(sw, sw), size = Size(size.width - sw * 2, size.height - sw * 2), cornerRadius = CornerRadius(r - sw))
             val gap = 4.dp.toPx()
             val kr = r - sw - gap
             val x0 = sw + gap + kr
