@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.recipe
 
+import androidx.compose.material.icons.filled.Lock
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -200,12 +201,14 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
             // в подборку
             val inFolders = st.folders.filter { r.id in it.rids }
             ru.weekmenu.app.ui.SecondaryButton(
-                if (inFolders.isEmpty()) t("В подборку") else t("В подборках") + ": " + inFolders.joinToString(", ") { it.name },
-                icon = if (inFolders.isEmpty()) Icons.Outlined.BookmarkBorder else Icons.Filled.Bookmark,
-            ) { env.nav.open(Sheet.Collect(r.id)) }
+                if (inFolders.isEmpty()) t("В подборку") + (if (ru.weekmenu.app.core.Pro.active) "" else " · Pro") else t("В подборках") + ": " + inFolders.joinToString(", ") { it.name },
+                icon = if (!ru.weekmenu.app.core.Pro.active) Icons.Filled.Lock else if (inFolders.isEmpty()) Icons.Outlined.BookmarkBorder else Icons.Filled.Bookmark,
+            ) { env.pro { env.nav.open(Sheet.Collect(r.id)) } }
             if (!r.isTakeaway) SmallText(Txt.perBase(if (r.weight > 0) Planner.grams(r.weight.toDouble()) else null, pl.whoCant(r).map { it.name }))
             if (batch != null) Portions(env, r, batch)
-            if (r.isTakeaway) {
+            if (!ru.weekmenu.app.core.Pro.active && !env.catalog.isFree(r)) {
+                LockedRecipe(env, batch?.id)
+            } else if (r.isTakeaway) {
                 Note(t("Это готовая еда из заведения — покупать продукты и готовить не нужно. Чтобы неделя осталась в норме по калориям, порции остальных блюд чуть меньше."))
             } else {
                 Ingredients(env, r, servings, batch != null) { servings = (servings + it).coerceIn(0.5, 30.0) }
@@ -220,7 +223,7 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                         ) { detailed = it; prefs.edit().putBoolean(DETAIL_KEY, it).apply() }
                     }
                     SmallText(t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
-                    ru.weekmenu.app.ui.SecondaryButton(t("Готовить по шагам"), icon = Icons.Filled.PlayArrow) { cooking = true }
+                    ru.weekmenu.app.ui.SecondaryButton(t("Готовить по шагам") + if (ru.weekmenu.app.core.Pro.active) "" else " · Pro", icon = if (ru.weekmenu.app.core.Pro.active) Icons.Filled.PlayArrow else Icons.Filled.Lock) { env.pro { cooking = true } }
                     AnimatedContent(detailed && detail != null, transitionSpec = {
                         // старое гаснет быстро, новое проявляется чуть позже и подъезжает; высота меняется плавно
                         (fadeIn(tween(250, delayMillis = 90)) + androidx.compose.animation.slideInVertically(tween(300, delayMillis = 90)) { 40 }) togetherWith
@@ -533,3 +536,18 @@ private fun Boxed(title: String, text: DetailRenderer.Rendered) {
     }
 }
 
+
+/** Рецепт из Pro в бесплатной версии: продукты и шаги закрыты, можно открыть Pro или заменить блюдо. */
+@Composable
+private fun LockedRecipe(env: AppEnv, batchId: Int?) {
+    Column(Modifier.fillMaxWidth().inkCard(Theme.lilac), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Icon(Icons.Filled.Lock, null, tint = Theme.ink, modifier = Modifier.size(22.dp))
+            Text(t("Рецепт из Pro"), style = Theme.title(19f))
+        }
+        Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 150 рецептов, и меню собирается из них."),
+            style = Theme.body(14.5f, color = Theme.inkSoft))
+        ru.weekmenu.app.ui.PrimaryButton(t("Открыть Pro"), Modifier.fillMaxWidth()) { env.nav.open(Sheet.Paywall) }
+        if (batchId != null) ru.weekmenu.app.ui.SecondaryButton(t("Заменить блюдо"), Modifier.fillMaxWidth()) { env.nav.close(); env.nav.open(Sheet.Swap(batchId)) }
+    }
+}

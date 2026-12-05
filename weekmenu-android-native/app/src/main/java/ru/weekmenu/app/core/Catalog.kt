@@ -100,6 +100,8 @@ class Catalog(read: (String) -> String) {
     val categories: Map<String, Tri>
     val countries: Map<String, Country>
     val prices: Map<String, List<Double>>
+    /** Рецепты бесплатной версии; остальные — в Pro. Пустой список — все бесплатные. */
+    val free: Set<String>
     private val recipes = LinkedHashMap<String, Recipe>()
 
     companion object {
@@ -118,6 +120,7 @@ class Catalog(read: (String) -> String) {
         val table = load("prices") { json.decodeFromString<PriceTable>(it) }
         countries = table?.countries ?: emptyMap()
         prices = table?.prices ?: emptyMap()
+        free = (load("free") { json.decodeFromString<List<String>>(it) } ?: emptyList()).toHashSet()
         (load("recipes") { json.decodeFromString<List<RawRecipe>>(it) } ?: emptyList()).forEach { add(prepare(it)) }
         (load("takeaway") { json.decodeFromString<List<RawTakeaway>>(it) } ?: emptyList()).forEach { add(prepare(it)) }
     }
@@ -127,6 +130,9 @@ class Catalog(read: (String) -> String) {
     val all: List<Recipe> get() = recipes.values.toList()
     val takeaways: List<Recipe> get() = recipes.values.filter { it.isTakeaway }
     operator fun get(id: String): Recipe? = recipes[id]
+
+    /** Рецепт есть в бесплатной версии (готовая еда из заведения — всегда). */
+    fun isFree(r: Recipe) = free.isEmpty() || r.isTakeaway || r.id in free
 
     fun ingredientName(k: String) = ingredients[k]?.name?.current ?: k
 

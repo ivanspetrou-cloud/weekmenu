@@ -39,6 +39,7 @@ class AppEnv(val context: Context) {
     val store = StateStore(context)
     val toasts = Toasts()
     val nav = Nav(this)
+    val billing = Billing(context) { toasts.show(it) }
 
     val state: AppState get() = store.state
     /** Снимок предметной логики на текущее состояние. */
@@ -46,6 +47,9 @@ class AppEnv(val context: Context) {
 
     fun update(change: (AppState) -> AppState) = store.update(change)
     fun toast(text: String) = toasts.show(text)
+
+    /** Функция из Pro: если открыт — выполнить, иначе показать экран оплаты. */
+    fun pro(action: () -> Unit) { if (ru.weekmenu.app.core.Pro.active) action() else nav.open(Sheet.Paywall) }
 
     /** Поставить оценку; если вышло совпадение — показать сердечко. */
     fun setVote(pid: String, rid: String, value: Int) {
@@ -90,6 +94,7 @@ sealed interface Sheet {
     data object PickFilters : Sheet
     data class Collect(val rid: String) : Sheet
     data object Home : Sheet
+    data object Paywall : Sheet
 }
 
 /**

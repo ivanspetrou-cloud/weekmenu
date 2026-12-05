@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.onboarding
 
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateDpAsState
@@ -198,7 +199,11 @@ fun PeopleScreen(env: AppEnv, header: @Composable () -> Unit) {
         vm.people.forEachIndexed { i, p ->
             androidx.compose.runtime.key(p.id) { PersonCard(vm, i, p) }
         }
-        if (vm.canAdd) SecondaryButton(t("Добавить человека"), icon = Icons.Filled.Add, onClick = vm::add)
+        // в бесплатной версии — двое; третий и дальше — в Pro
+        if (vm.canAdd) {
+            val locked = !ru.weekmenu.app.core.Pro.active && vm.people.size >= ru.weekmenu.app.core.Pro.FREE_PEOPLE
+            SecondaryButton(t("Добавить человека") + if (locked) " · Pro" else "", icon = if (locked) Icons.Filled.Lock else Icons.Filled.Add) { env.pro(vm::add) }
+        }
     }
 }
 
@@ -500,9 +505,11 @@ fun VariantsScreen(env: AppEnv, header: @Composable () -> Unit) {
             }
         }
         items.forEachIndexed { i, item ->
+            val locked = !ru.weekmenu.app.core.Pro.active && item.variant.id in ru.weekmenu.app.core.Pro.proVariants
             AnimatedVisibility(true, enter = fadeIn() + scaleIn(initialScale = 0.95f)) {
                 Column(
                     Modifier.pressable {
+                        if (locked) { env.nav.open(ru.weekmenu.app.Sheet.Paywall); return@pressable }
                         env.update { s -> s.copy(plan = item.plan, checked = s.checked.filterKeys { it.startsWith("x:") }) }
                         env.nav.finish()
                     }.inkCard(),
@@ -510,7 +517,10 @@ fun VariantsScreen(env: AppEnv, header: @Composable () -> Unit) {
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                            Text(item.variant.title, style = Theme.title(21f))
+                            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Text(item.variant.title, style = Theme.title(21f))
+                                if (locked) ru.weekmenu.app.ui.Pill("Pro", Theme.lilac, Icons.Filled.Lock)
+                            }
                             Text(item.variant.hint, style = Theme.body(13.5f, color = Theme.inkSoft))
                         }
                         Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = Theme.ink)

@@ -1,5 +1,7 @@
 package ru.weekmenu.app
 
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import android.app.Application
 import android.content.Context
 import android.os.Bundle
@@ -123,6 +125,7 @@ class WeekMenuApp : Application() {
         super.onCreate()
         Loc.init(this)
         ru.weekmenu.app.ui.Look.init(this)
+        ru.weekmenu.app.core.Pro.init(this)
         ru.weekmenu.app.ui.Haptics.init(this)
         RecipeDetails.init(this)
     }
@@ -142,6 +145,7 @@ class MainActivity : ComponentActivity() {
         // Не по savedInstanceState: если Андроид выгрузил процесс в фоне, активити восстанавливается
         // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
         if (!env.nav.started && !migrating) startup()
+        env.billing.connect()
         setContent {
             val look = ru.weekmenu.app.ui.Look
             look.systemDark = androidx.compose.foundation.isSystemInDarkTheme()
@@ -159,6 +163,12 @@ class MainActivity : ComponentActivity() {
                 if (migrating) Migrating() else AppRoot(env)
             }
         }
+    }
+
+    // покупка могла пройти или закончиться, пока приложение было в фоне
+    override fun onResume() {
+        super.onResume()
+        lifecycleScope.launch { env.billing.refresh() }
     }
 
     /** Первый запуск после обновления со старой веб-версии — забираем её данные. */
@@ -220,6 +230,7 @@ fun AppRoot(env: AppEnv) {
                             Sheet.PickFilters -> PickFiltersSheet(pick, close)
                             is Sheet.Collect -> ru.weekmenu.app.features.main.CollectSheet(env, sheet.rid, close)
                             Sheet.Home -> ru.weekmenu.app.features.main.HomeSheet(env, close)
+                            Sheet.Paywall -> ru.weekmenu.app.features.main.PaywallSheet(env, close)
                         }
                     }
                 }

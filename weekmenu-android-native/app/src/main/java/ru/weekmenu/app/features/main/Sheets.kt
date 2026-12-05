@@ -156,7 +156,9 @@ fun SettingsSheet(env: AppEnv, onClose: () -> Unit) {
     var armed by remember { mutableStateOf(false) }
     SheetColumn {
         SheetHeader(t("Настройки"), onClose)
-        SmallText(t("После изменений меню соберётся заново."), Modifier.padding(bottom = 6.dp))
+        OptionRow("Pro", if (ru.weekmenu.app.core.Pro.active) t("Открыт — спасибо!") else t("Все рецепты, готовка по шагам, вся семья"),
+            selected = ru.weekmenu.app.core.Pro.active, onClick = { env.nav.open(Sheet.Paywall) })
+        SmallText(t("После изменений меню соберётся заново."), Modifier.padding(top = 6.dp, bottom = 6.dp))
         OptionRow(t("Люди"), st.people.joinToString(", ") { it.name }, onClick = { env.nav.edit(Step.PEOPLE) })
         OptionRow(t("Цели и калораж"), st.people.joinToString(" · ") { "${it.name}: ${Txt.kcal(Planner.calc(it)?.kcal ?: 0)}" }, onClick = { env.nav.edit(Step.GOALS) })
         OptionRow(t("Кухня"), Device.all.filter { st.has(it.id) }.joinToString(", ") { it.title }, onClick = { env.nav.edit(Step.KITCHEN) })

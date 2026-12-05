@@ -28,7 +28,7 @@ data class Qty(val main: String, val extra: String?)
  * Предметная логика поверх снимка состояния: кто что ест, порции, калории, цены, покупки.
  * Лёгкий объект — создаётся заново на каждый расчёт.
  */
-class Planner(val catalog: Catalog, val state: AppState) {
+class Planner(val catalog: Catalog, val state: AppState, /** Pro открыт: доступны все рецепты. */ val pro: Boolean = Pro.active) {
     val people get() = state.people
     val kitchen get() = state.kitchen
 
@@ -54,7 +54,7 @@ class Planner(val catalog: Catalog, val state: AppState) {
 
     /** Рецепты, которые можно приготовить на этой кухне за отведённое время и которые кто-то ест. */
     fun available(ignoreVotes: Boolean = false) = catalog.all.filter { r ->
-        !r.isTakeaway && missingDevices(r).isEmpty() && r.time <= state.prefs.maxTime &&
+        !r.isTakeaway && (pro || catalog.isFree(r)) && missingDevices(r).isEmpty() && r.time <= state.prefs.maxTime &&
             people.any { if (ignoreVotes) okFor(r, it) else okEat(r, it) }
     }
 

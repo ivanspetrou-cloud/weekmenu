@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.shared
 
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -142,6 +143,8 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
             Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                 Pill(Txt.kcal(recipe.kcal), Theme.satietyColor(recipe.satiety))
                 TimeTag(recipe.time)
+                // рецепт из Pro в бесплатной версии
+                if (!pl.pro && !pl.catalog.isFree(recipe)) Pill("Pro", Theme.lilac, androidx.compose.material.icons.Icons.Filled.Lock)
             }
             val match = pl.people.size > 1 && pl.isMatch(recipe)
             val cant = pl.whoCant(recipe).takeIf { it.isNotEmpty() && it.size < pl.people.size }

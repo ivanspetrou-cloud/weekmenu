@@ -179,10 +179,10 @@ fun ShoppingTab(env: AppEnv) {
         }
         // что есть дома
         item {
-            ru.weekmenu.app.ui.OptionRow(t("Что есть дома"),
+            ru.weekmenu.app.ui.OptionRow(t("Что есть дома") + if (ru.weekmenu.app.core.Pro.active) "" else " · Pro",
                 if (st.home.isEmpty()) t("Отметь продукты из холодильника — их не будет в списке, а меню соберётся с ними")
                 else Loc.pick("Отмечено: ${st.home.size}", "Marked: ${st.home.size}", "Markiert: ${st.home.size}") + (if (atHome.isNotEmpty()) " · " + Loc.pick("из списка убрано: ${atHome.size}", "removed from list: ${atHome.size}", "aus der Liste: ${atHome.size}") else ""),
-                onClick = { env.nav.open(Sheet.Home) })
+                onClick = { env.pro { env.nav.open(Sheet.Home) } })
         }
         // своё
         item {

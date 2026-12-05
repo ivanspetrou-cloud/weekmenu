@@ -65,7 +65,7 @@ class CoreTest {
     @Test fun generatorMatchesWeb() {
         val s = Migration.convert(webState)!!.copy(votes = emptyMap())
         val web = s.plan!!
-        val plan = MenuGenerator.generate(Planner(catalog, s), web.key, web.seed)
+        val plan = MenuGenerator.generate(Planner(catalog, s, pro = true), web.key, web.seed)
         assertEquals(web.batches.map { it.rid }, plan.batches.map { it.rid })
         assertEquals(web.days, plan.days)
     }
@@ -79,7 +79,7 @@ class CoreTest {
         for (style in listOf("daily", "leftovers", "prep")) for (lang in Lang.entries) {
             Loc.initForTest(read("data/strings.json"), lang)
             val st = AppState(people = people).let { it.copy(prefs = it.prefs.copy(style = style)) }
-            val pl = Planner(catalog, st)
+            val pl = Planner(catalog, st, pro = true)
             for (v in MenuVariant.all) {
                 val plan = MenuGenerator.generate(pl, v.id, 3)
                 for (d in 0 until 7) for (slot in Slot.entries) {
@@ -88,7 +88,7 @@ class CoreTest {
                     // каждый человек ест хотя бы одно блюдо в приём
                     for (p in people) assertTrue(ids.any { p.id in plan.batches[it].who })
                 }
-                val pl2 = Planner(catalog, st.copy(plan = plan))
+                val pl2 = Planner(catalog, st.copy(plan = plan), pro = true)
                 pl2.stats(plan); pl2.shopping(plan); pl2.planCost(plan)
                 // ограничения соблюдены
                 for (b in plan.batches) for (p in pl2.peopleOf(b)) assertTrue(pl2.okFor(catalog[b.rid]!!, p))
@@ -104,7 +104,7 @@ class CoreTest {
             mapOf("stove" to true, "oven" to true, "multicooker" to true, "steamer" to true, "blender" to true, "handblender" to true, "grillpan" to true, "toaster" to true),
         )
         val st = AppState()
-        val pl = Planner(catalog, st)
+        val pl = Planner(catalog, st, pro = true)
         for (lang in Lang.entries) {
             Loc.initForTest(read("data/strings.json"), lang)
             for (r in catalog.all.filter { !it.isTakeaway }) {
@@ -135,7 +135,7 @@ class CoreTest {
         )
         for (style in listOf("daily", "leftovers", "prep")) {
             var st = AppState(people = people).let { it.copy(prefs = it.prefs.copy(style = style)) }
-            val plan = MenuGenerator.generate(Planner(catalog, st), "fast", 7)
+            val plan = MenuGenerator.generate(Planner(catalog, st, pro = true), "fast", 7)
             st = st.copy(step = ru.weekmenu.app.core.Step.APP, plan = plan, votes = mapOf("a" to mapOf("oat-berry" to 1)), checked = mapOf("x:1" to true))
             val text = json.encodeToString(AppState.serializer(), st)
             val back = json.decodeFromString<AppState>(text)

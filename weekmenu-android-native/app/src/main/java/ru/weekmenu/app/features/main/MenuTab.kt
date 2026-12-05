@@ -1,5 +1,6 @@
 package ru.weekmenu.app.features.main
 
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.spring
@@ -179,7 +180,7 @@ fun MenuTab(env: AppEnv) {
                         Row(Modifier.height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
                             pair.forEachIndexed { ci, tot ->
                                 if (ci > 0) Box(Modifier.padding(vertical = 14.dp).width(1.5.dp).fillMaxHeight().background(Theme.line))
-                                DayPerson(tot, env.state.people.indexOf(tot.person), Modifier.weight(1f))
+                                DayPerson(tot, env.state.people.indexOf(tot.person), Modifier.weight(1f)) { env.nav.open(ru.weekmenu.app.Sheet.Paywall) }
                             }
                             if (pair.size == 1 && totals.size > 1) Box(Modifier.weight(1f))
                         }
@@ -247,7 +248,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
 
 /** Итог дня одного человека: имя, калории крупно, норма, БЖУ. Если день далеко от нормы — норма красным. */
 @Composable
-private fun DayPerson(tot: ru.weekmenu.app.core.DayTotal, idx: Int, modifier: Modifier) {
+private fun DayPerson(tot: ru.weekmenu.app.core.DayTotal, idx: Int, modifier: Modifier, onLocked: () -> Unit) {
     val fr = tot.kcal.toDouble() / maxOf(1, tot.target)
     val ok = abs(1 - fr) <= 0.08
     Column(modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -257,7 +258,13 @@ private fun DayPerson(tot: ru.weekmenu.app.core.DayTotal, idx: Int, modifier: Mo
         }
         Text(Loc.nf(tot.kcal), style = Theme.body(28f, FontWeight.ExtraBold), modifier = Modifier.padding(top = 6.dp))
         Text(Txt.ofKcal(tot.target), style = Theme.small.copy(color = if (ok) Theme.inkSoft else Theme.cherry))
-        Text("${t("Б")} ${tot.protein} · ${t("Ж")} ${tot.fat} · ${t("У")} ${tot.carbs}",
+        // белки, жиры, углеводы за день — в Pro; в бесплатной версии — подсказка с замочком
+        if (ru.weekmenu.app.core.Pro.active) Text("${t("Б")} ${tot.protein} · ${t("Ж")} ${tot.fat} · ${t("У")} ${tot.carbs}",
             style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft), modifier = Modifier.padding(top = 6.dp), maxLines = 1)
+        else Row(Modifier.padding(top = 6.dp).then(Modifier.pressable(onClick = onLocked)), verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            androidx.compose.material3.Icon(androidx.compose.material.icons.Icons.Filled.Lock, null, tint = Theme.inkSoft, modifier = Modifier.size(14.dp))
+            Text("${t("Б")} · ${t("Ж")} · ${t("У")} · Pro", style = Theme.body(13.5f, FontWeight.SemiBold, Theme.inkSoft), maxLines = 1)
+        }
     }
 }
