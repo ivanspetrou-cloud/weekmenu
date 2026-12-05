@@ -77,7 +77,7 @@ struct CookModeView: View {
         self.vm = vm
         self.timers = vm.timers
         self.onExit = onExit
-        let d = vm.detailed ? vm.detail : nil
+        let d = vm.detail
         let hasPrep = !(d?.prep.isEmpty ?? true)
         let count = d?.steps.count ?? vm.recipe.steps.count
         let pages = count + (hasPrep ? 1 : 0)
@@ -89,8 +89,8 @@ struct CookModeView: View {
         _page = State(initialValue: min(max(0, first), max(0, pages - 1)))
     }
 
-    /// Подробный рецепт — только в режиме «Подробно»: в кратком номера шагов другие.
-    private var detail: RecipeDetail? { vm.detailed ? vm.detail : nil }
+    /// Готовка по шагам — всегда подробно и с картинками, что бы ни было выбрано для списка шагов.
+    private var detail: RecipeDetail? { vm.detail }
     private var hasPrep: Bool { !(detail?.prep.isEmpty ?? true) }
     private var stepCount: Int { detail?.steps.count ?? vm.recipe.steps.count }
     private var pages: Int { stepCount + (hasPrep ? 1 : 0) }
