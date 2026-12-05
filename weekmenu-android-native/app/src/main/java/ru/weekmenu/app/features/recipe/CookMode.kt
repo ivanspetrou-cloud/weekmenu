@@ -1,5 +1,8 @@
 package ru.weekmenu.app.features.recipe
 
+import androidx.compose.animation.togetherWith
+import androidx.compose.animation.core.tween
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -92,18 +95,28 @@ fun CookMode(
             Text(r.name, style = Theme.body(15f, FontWeight.Bold, Theme.inkSoft), maxLines = 1, overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.Center, modifier = Modifier.weight(1f).padding(horizontal = 10.dp))
             val s = stepOf(pager.currentPage)
-            Text(if (s < 0) t("Подготовка") else "${s + 1} / $stepCount", style = Theme.body(14f, FontWeight.Bold, Theme.inkSoft).copy(fontFeatureSettings = "tnum"))
+            // номер шага прокручивается, как на табло: вперёд — снизу вверх, назад — сверху вниз
+            androidx.compose.animation.AnimatedContent(s, transitionSpec = {
+                val up = targetState > initialState
+                (androidx.compose.animation.slideInVertically(tween(ru.weekmenu.app.ui.Motion.MEDIUM, easing = ru.weekmenu.app.ui.Motion.EmphasizedDecelerate)) { if (up) it else -it } + androidx.compose.animation.fadeIn(tween(ru.weekmenu.app.ui.Motion.MEDIUM))) togetherWith
+                    (androidx.compose.animation.slideOutVertically(tween(ru.weekmenu.app.ui.Motion.SHORT, easing = ru.weekmenu.app.ui.Motion.EmphasizedAccelerate)) { if (up) -it else it } + androidx.compose.animation.fadeOut(tween(ru.weekmenu.app.ui.Motion.SHORT)))
+            }, label = "stepNo") { v ->
+                Text(if (v < 0) t("Подготовка") else "${v + 1} / $stepCount", style = Theme.body(14f, FontWeight.Bold, Theme.inkSoft).copy(fontFeatureSettings = "tnum"))
+            }
         }
         // прогресс — где ты сейчас: до текущего шага включительно; назад — полоска укорачивается
         Row(Modifier.fillMaxWidth().padding(horizontal = Theme.gutter, vertical = 14.dp), horizontalArrangement = Arrangement.spacedBy(5.dp)) {
             for (i in 0 until stepCount) {
                 val on = i <= stepOf(pager.currentPage)
-                val c by animateColorAsState(if (on) Theme.cherry else Theme.ink.copy(alpha = 0.15f), label = "seg")
+                val c by animateColorAsState(if (on) Theme.cherry else Theme.ink.copy(alpha = 0.15f), ru.weekmenu.app.ui.Motion.color, label = "seg")
                 Box(Modifier.weight(1f).height(6.dp).clip(CircleShape).background(c))
             }
         }
         HorizontalPager(pager, Modifier.weight(1f).fillMaxWidth(), beyondViewportPageCount = 1) { page ->
-            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 8.dp),
+            // уходящий шаг чуть уменьшается и бледнеет, приходящий — наоборот: листание ощущается объёмным
+            val off = kotlin.math.abs((pager.currentPage - page) + pager.currentPageOffsetFraction).coerceIn(0f, 1f)
+            Column(Modifier.fillMaxSize().graphicsLayer { alpha = 1f - off * 0.45f; scaleX = 1f - off * 0.06f; scaleY = 1f - off * 0.06f }
+                .verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 val i = stepOf(page)
                 // картинки нарисованы по подробным шагам — в кратком режиме номера шагов другие
@@ -124,7 +137,7 @@ fun CookMode(
         Row(Modifier.fillMaxWidth().padding(start = Theme.gutter, end = Theme.gutter, top = 8.dp, bottom = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             // на первом экране «Назад» некуда — кнопка заметно приглушена
             PrimaryButton("← " + t("Назад"), Modifier.weight(0.38f).alpha(if (pager.currentPage > 0) 1f else 0.35f), color = Theme.paper, textColor = Theme.ink, enabled = pager.currentPage > 0) {
-                scope.launch { pager.animateScrollToPage(pager.currentPage - 1) }
+                scope.launch { pager.animateScrollToPage(pager.currentPage - 1, animationSpec = androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.LONG, easing = ru.weekmenu.app.ui.Motion.Emphasized)) }
             }
             val label = when {
                 i < 0 -> t("Начать") + " →"
@@ -133,7 +146,7 @@ fun CookMode(
             }
             PrimaryButton(label, Modifier.weight(0.62f)) {
                 if (i >= 0 && i !in done) { Haptics.play(Haptics.Kind.ON); markDone(i) }
-                if (last) onExit() else scope.launch { pager.animateScrollToPage(pager.currentPage + 1) }
+                if (last) onExit() else scope.launch { pager.animateScrollToPage(pager.currentPage + 1, animationSpec = androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.LONG, easing = ru.weekmenu.app.ui.Motion.Emphasized)) }
             }
         }
     }

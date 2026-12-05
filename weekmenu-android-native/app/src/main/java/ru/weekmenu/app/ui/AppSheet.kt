@@ -73,7 +73,7 @@ fun AppSheet(handle: Boolean, onClosed: () -> Unit, content: @Composable (close:
         fun animateTo(target: Float, velocity: Float = 0f, then: () -> Unit = {}) {
             anim[0]?.cancel()
             anim[0] = scope.launch {
-                animate(y, target, velocity, spring(dampingRatio = 1f, stiffness = 420f, visibilityThreshold = 1f)) { v, _ -> y = v }
+                animate(y, target, velocity, spring(dampingRatio = 0.92f, stiffness = 380f, visibilityThreshold = 1f)) { v, _ -> y = v }
                 then()
             }
         }
@@ -86,7 +86,7 @@ fun AppSheet(handle: Boolean, onClosed: () -> Unit, content: @Composable (close:
                 val to = max(sheetH, 1).toFloat()
                 val ms = (180 + (to - y) / max(1f, to) * 140).toInt()
                 if (velocity > 1200f) animate(y, to, velocity, spring(dampingRatio = 1f, stiffness = 600f, visibilityThreshold = 2f)) { v, _ -> y = v }
-                else animate(y, to, animationSpec = tween(ms, easing = FastOutSlowInEasing)) { v, _ -> y = v }
+                else animate(y, to, animationSpec = tween(ms, easing = ru.weekmenu.app.ui.Motion.EmphasizedAccelerate)) { v, _ -> y = v }
                 onClosed()
             }
         }

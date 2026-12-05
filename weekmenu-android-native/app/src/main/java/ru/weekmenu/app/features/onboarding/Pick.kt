@@ -207,7 +207,7 @@ fun PickScreen(env: AppEnv, pick: PickState, header: @Composable () -> Unit) {
                     verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     if (items.isEmpty()) item { SmallText(t("Здесь пусто. Попробуй другой фильтр."), Modifier.padding(top = 30.dp)) }
                     items(items, key = { it.id }) { r ->
-                        RecipeRow(r, env.planner, pick.voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { pick.vote(r.id, it) })
+                        Box(Modifier.animateItem()) { RecipeRow(r, env.planner, pick.voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { pick.vote(r.id, it) }) }
                     }
                 }
             }

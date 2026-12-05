@@ -1,5 +1,8 @@
 package ru.weekmenu.app.features.main
 
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
@@ -145,29 +148,58 @@ fun MenuTab(env: AppEnv) {
         } else if (todayIndex < 0) {
             SmallText(Loc.pick("Меню ещё не началось — первый день впереди.", "This menu hasn’t started yet — day one is ahead.", "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."))
         }
-        // дни недели
-        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        // дни недели: плашка выбранного дня одна и переезжает к нажатому, вытягиваясь в пути, как на нижней панели
+        val lead by androidx.compose.animation.core.animateFloatAsState(day.toFloat(),
+            androidx.compose.animation.core.spring(dampingRatio = 0.8f, stiffness = 700f), label = "dayLead")
+        val trail by androidx.compose.animation.core.animateFloatAsState(day.toFloat(),
+            androidx.compose.animation.core.spring(dampingRatio = 0.9f, stiffness = 260f), label = "dayTrail")
+        val left = minOf(lead, trail); val right = maxOf(lead, trail) + 1f
+        val pillColor by animateColorAsState(if (day == todayIndex) Theme.cherry else Theme.ink, ru.weekmenu.app.ui.Motion.color, label = "dayPill")
+        val paper = Theme.paper; val edge = Theme.edge; val cherry = Theme.cherry
+        // карточки дней и плашка рисуются одним слоем: обводка — сплошная форма, заливка — внутри с отступом на толщину обводки
+        Row(Modifier.drawBehind {
+            val gap = 6.dp.toPx(); val n = 7
+            val w = (size.width - gap * (n - 1)) / n
+            val rr = 14.dp.toPx()
+            fun card(x: Float, width: Float, stroke: Float, line: Color, fill: Color) {
+                drawRoundRect(line, topLeft = androidx.compose.ui.geometry.Offset(x, 0f), size = androidx.compose.ui.geometry.Size(width, size.height), cornerRadius = androidx.compose.ui.geometry.CornerRadius(rr))
+                drawRoundRect(fill, topLeft = androidx.compose.ui.geometry.Offset(x + stroke, stroke), size = androidx.compose.ui.geometry.Size(width - stroke * 2, size.height - stroke * 2),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(rr - stroke))
+            }
+            for (k in 0 until n) {
+                val today = k == todayIndex
+                card(k * (w + gap), w, (if (today) 2.5.dp else 1.5.dp).toPx(), if (today) cherry else edge, paper)
+            }
+            val x0 = left * (w + gap); val x1 = right * (w + gap) - gap
+            card(x0, x1 - x0, 1.5.dp.toPx(), edge, pillColor)
+        }, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             for (i in 0 until 7) {
                 val d = date(i); val on = day == i; val isToday = todayIndex == i
-                val bg by animateColorAsState(if (on) (if (isToday) Theme.cherry else Theme.ink) else Theme.paper, label = "day")
+                // насколько плашка сейчас под этим днём: 1 — целиком, 0 — нет
+                val k = (minOf(right, i + 1f) - maxOf(left, i.toFloat())).coerceIn(0f, 1f)  // какая доля пункта под плашкой
                 val shape = RoundedCornerShape(14.dp)
+                val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+                val pressed by src.collectIsPressedAsState()
+                val press by androidx.compose.animation.core.animateFloatAsState(if (pressed) 0.92f else 1f,
+                    if (pressed) ru.weekmenu.app.ui.Motion.snappy() else ru.weekmenu.app.ui.Motion.release(), label = "dayPress")
+                val weekday = androidx.compose.ui.graphics.lerp(Theme.ink, Theme.onInk, k)
+                val num = androidx.compose.ui.graphics.lerp(if (isToday) Theme.cherry else Theme.ink, Theme.onInk, k)
                 Column(
-                    Modifier.weight(1f).inked(bg, shape, if (!on && isToday) 2.5.dp else 1.5.dp, if (!on && isToday) Theme.cherry else Theme.edge)
+                    Modifier.weight(1f).graphicsLayer { scaleX = press; scaleY = press }
                         .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
-                        .clickable(role = Role.Tab) { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); setDay(i) }
+                        .clickable(src, indication = null, role = Role.Tab) { if (!on) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); setDay(i) }
                         .padding(vertical = 8.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(2.dp),
                 ) {
-                    Text(Loc.weekdayShort(d), style = Theme.body(12.5f, FontWeight.Bold, if (on) Theme.onInk else Theme.ink))
-                    Text("${d.dayOfMonth}", style = Theme.body(17f, FontWeight.ExtraBold, if (on) Theme.onInk else if (isToday) Theme.cherry else Theme.ink))
-                    Box(Modifier.size(5.dp).clip(CircleShape).background(if (i in cookDays) (if (on) Theme.lemon else Theme.cherry) else Color.Transparent))
+                    Text(Loc.weekdayShort(d), style = Theme.body(12.5f, FontWeight.Bold, weekday))
+                    Text("${d.dayOfMonth}", style = Theme.body(17f, FontWeight.ExtraBold, num))
+                    Box(Modifier.size(5.dp).clip(CircleShape).background(if (i in cookDays) androidx.compose.ui.graphics.lerp(Theme.cherry, Theme.lemon, k) else Color.Transparent))
                 }
             }
         }
         AnimatedContent(day, transitionSpec = {
-            val dir = if (targetState > initialState) 1 else -1
-            (slideInHorizontally { it / 6 * dir } + fadeIn()) togetherWith (slideOutHorizontally { -it / 6 * dir } + fadeOut())
+            ru.weekmenu.app.ui.Motion.sharedAxisX(if (targetState > initialState) 1 else -1, 0.1f)
         }, label = "dayContent") { d ->
             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Text(Txt.dayTitle(date(d)), style = Theme.title(22f))

@@ -224,9 +224,9 @@ fun ShoppingTab(env: AppEnv) {
             val real = g.items.filter { it.grams > 0 || g.cat == "pantry" }
             val doneG = real.count { checked(it.key) }
             val sorted = g.items.withIndex().sortedWith(compareBy({ sortChecked[it.value.key] == true }, { it.index })).map { it.value }
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Column(Modifier.animateItem(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 GroupHeader(g.icon, g.title, doneG, real.size, g.cat in collapsed) { toggleGroup(g.cat) }
-                AnimatedVisibility(g.cat !in collapsed, enter = expandVertically() + fadeIn(), exit = shrinkVertically() + fadeOut()) {
+                AnimatedVisibility(g.cat !in collapsed, enter = ru.weekmenu.app.ui.Motion.expand, exit = ru.weekmenu.app.ui.Motion.collapse) {
                     Column(Modifier.inkCard(radius = 18.dp, padding = 12.dp, shadow = 3.dp)) {
                         sorted.forEachIndexed { i, item ->
                             key(item.key) {
@@ -244,9 +244,9 @@ fun ShoppingTab(env: AppEnv) {
             }
         }
         if (atHome.isNotEmpty()) item(key = "home") {
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Column(Modifier.animateItem(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 GroupHeader("🏠", t("Уже есть дома"), 0, atHome.size, "home" !in collapsed, count = "${atHome.size}") { toggleGroup("home") }
-                AnimatedVisibility("home" in collapsed, enter = expandVertically() + fadeIn(), exit = shrinkVertically() + fadeOut()) {
+                AnimatedVisibility("home" in collapsed, enter = ru.weekmenu.app.ui.Motion.expand, exit = ru.weekmenu.app.ui.Motion.collapse) {
                     Column(Modifier.inkCard(radius = 18.dp, padding = 12.dp, shadow = 3.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         SmallText(t("Нажми, чтобы вернуть продукт в список покупок."))
                         Flow(6.dp) { atHome.forEach { item -> Chip(env.catalog.ingredientName(item.key), true) { env.update { s -> s.copy(home = s.home - item.key) } } } }
@@ -259,7 +259,7 @@ fun ShoppingTab(env: AppEnv) {
 
 @Composable
 private fun GroupHeader(icon: String, title: String, done: Int, total: Int, collapsed: Boolean, count: String? = null, onClick: () -> Unit) {
-    val rot by animateFloatAsState(if (collapsed) -90f else 0f, label = "chev")
+    val rot by animateFloatAsState(if (collapsed) -90f else 0f, ru.weekmenu.app.ui.Motion.smooth(), label = "chev")
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable { ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); onClick() }.semantics { heading() }.padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(icon, style = Theme.body(20f))
@@ -271,15 +271,20 @@ private fun GroupHeader(icon: String, title: String, done: Int, total: Int, coll
 
 @Composable
 private fun ShopRow(title: String, qty: String?, extra: String?, on: Boolean, onClick: () -> Unit) {
-    val box by animateColorAsState(if (on) Theme.leaf else Theme.paper, label = "box")
+    val box by animateColorAsState(if (on) Theme.leaf else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "box")
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).semantics { selected = on }.clickable(onClick = onClick).padding(vertical = 9.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        // галочка выскакивает с лёгким отскоком, текст плавно бледнеет
+        val dim by animateFloatAsState(if (on) 0.5f else 1f, androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.MEDIUM, easing = ru.weekmenu.app.ui.Motion.Standard), label = "dim")
         Box(Modifier.size(24.dp).inked(box, RoundedCornerShape(7.dp), 2.dp), contentAlignment = Alignment.Center) {
-            if (on) Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(15.dp))
+            androidx.compose.animation.AnimatedVisibility(on, enter = androidx.compose.animation.scaleIn(ru.weekmenu.app.ui.Motion.bouncy(), initialScale = 0.3f) + fadeIn(androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.SHORT)),
+                exit = androidx.compose.animation.scaleOut(androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.SHORT, easing = ru.weekmenu.app.ui.Motion.EmphasizedAccelerate), targetScale = 0.5f) + fadeOut(androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.SHORT))) {
+                Icon(Icons.Filled.Check, null, tint = Theme.onLeaf, modifier = Modifier.size(15.dp))
+            }
         }
         Text(title, style = Theme.body(15.5f, FontWeight.Medium).copy(textDecoration = if (on) TextDecoration.LineThrough else null),
-            modifier = Modifier.weight(1f).alpha(if (on) 0.5f else 1f))
-        if (qty != null) Column(Modifier.alpha(if (on) 0.5f else 1f), horizontalAlignment = Alignment.End) {
+            modifier = Modifier.weight(1f).alpha(dim))
+        if (qty != null) Column(Modifier.alpha(dim), horizontalAlignment = Alignment.End) {
             Text(qty, style = Theme.body(14.5f, FontWeight.Bold))
             if (extra != null) Text(extra, style = Theme.body(12f, color = Theme.inkSoft))
         }
@@ -394,8 +399,9 @@ fun RecipesTab(env: AppEnv) {
             }
         }
         if (list.isEmpty()) item { SmallText(t("Ничего не нашлось."), Modifier.padding(top = 20.dp)) }
+        // при поиске и смене фильтра карточки съезжаются и проявляются, а не перескакивают
         items(list, key = { it.id }) { r ->
-            RecipeRow(r, pl, voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { env.setVote(voter, r.id, it) })
+            Box(Modifier.animateItem()) { RecipeRow(r, pl, voter, onOpen = { env.nav.open(Sheet.Recipe(r.id)) }, onVote = { env.setVote(voter, r.id, it) }) }
         }
     }
 }

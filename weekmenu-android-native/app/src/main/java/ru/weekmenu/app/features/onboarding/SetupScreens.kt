@@ -374,9 +374,9 @@ fun KitchenScreen(env: AppEnv, header: @Composable () -> Unit) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 row.forEach { d ->
                     val on = env.state.has(d.id)
-                    val fill = androidx.compose.animation.animateColorAsState(if (on) Theme.selected else Theme.paper, label = "dev").value
-                    val fg = androidx.compose.animation.animateColorAsState(Theme.fg(on), label = "devFg").value
-                    val soft = androidx.compose.animation.animateColorAsState(Theme.fgSoft(on), label = "devSoft").value
+                    val fill = androidx.compose.animation.animateColorAsState(if (on) Theme.selected else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "dev").value
+                    val fg = androidx.compose.animation.animateColorAsState(Theme.fg(on), ru.weekmenu.app.ui.Motion.color, label = "devFg").value
+                    val soft = androidx.compose.animation.animateColorAsState(Theme.fgSoft(on), ru.weekmenu.app.ui.Motion.color, label = "devSoft").value
                     val sc by animateFloatAsState(if (on) 1f else 0.85f, spring(dampingRatio = 0.6f), label = "chk")
                     Column(
                         Modifier.weight(1f)

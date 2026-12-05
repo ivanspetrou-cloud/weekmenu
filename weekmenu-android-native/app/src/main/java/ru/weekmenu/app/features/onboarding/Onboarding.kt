@@ -56,7 +56,7 @@ fun WizardHeader(index: Int, total: Int, onBack: () -> Unit, endSpace: androidx.
         ) { Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Theme.ink) }
         Row(Modifier.weight(1f).semantics { contentDescription = "${index + 1} / $total" }, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
             for (k in 0 until total) {
-                val c = animateColorAsState(if (k <= index) Theme.cherry else Theme.ink.copy(alpha = 0.15f), label = "bar").value
+                val c = animateColorAsState(if (k <= index) Theme.cherry else Theme.ink.copy(alpha = 0.15f), ru.weekmenu.app.ui.Motion.color, label = "bar").value
                 Box(Modifier.weight(1f).height(6.dp).clip(CircleShape).background(c))
             }
         }

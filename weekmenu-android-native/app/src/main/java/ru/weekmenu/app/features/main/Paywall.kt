@@ -159,7 +159,7 @@ private fun Feature(icon: ImageVector, title: String, hint: String) {
 
 @Composable
 private fun PlanRow(title: String, price: String, per: String, badge: String?, selected: Boolean, onClick: () -> Unit) {
-    val fill by animateColorAsState(if (selected) Theme.selected else Theme.paper, label = "plan")
+    val fill by animateColorAsState(if (selected) Theme.selected else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "plan")
     Box(Modifier.padding(top = if (badge != null) 8.dp else 0.dp)) {
         Row(
             Modifier.fillMaxWidth().semantics { this.selected = selected }

@@ -1,5 +1,9 @@
 package ru.weekmenu.app
 
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Size
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
 import android.app.Application
@@ -214,7 +218,7 @@ fun AppRoot(env: AppEnv) {
         val focus = androidx.compose.ui.platform.LocalFocusManager.current
         // тап по пустому месту — убрать клавиатуру
         Box(Modifier.fillMaxSize().background(Theme.butter).pointerInput(Unit) { detectTapGestures { focus.clearFocus() } }) {
-            AnimatedContent(nav.mode, transitionSpec = { fadeIn(tween(300)) togetherWith fadeOut(tween(200)) }, label = "mode") { mode ->
+            AnimatedContent(nav.mode, transitionSpec = { ru.weekmenu.app.ui.Motion.fadeThrough() }, label = "mode") { mode ->
                 if (mode == Nav.Mode.MAIN) MainHost(env) else OnboardingHost(env, pick)
             }
             // шторки
@@ -253,9 +257,8 @@ private fun OnboardingHost(env: AppEnv, pick: PickState) {
     val focus = androidx.compose.ui.platform.LocalFocusManager.current
     LaunchedEffect(nav.steps.size) { prevDepth = nav.steps.size; focus.clearFocus() }
     AnimatedContent(step, transitionSpec = {
-        val dir = if (forward) 1 else -1
-        (slideInHorizontally(tween(320, easing = FastOutSlowInEasing)) { it * dir } + fadeIn(tween(200))) togetherWith
-            (slideOutHorizontally(tween(320, easing = FastOutSlowInEasing)) { -it / 3 * dir } + fadeOut(tween(200)))
+        // шаги настройки — общая ось X: вперёд — новый шаг въезжает справа, назад — слева
+        ru.weekmenu.app.ui.Motion.sharedAxisX(if (forward) 1 else -1, 0.18f)
     }, label = "step") { s ->
         val header: @Composable () -> Unit = { WizardHeader(Step.wizard.indexOf(s).coerceAtLeast(0), if (nav.browsing) 0 else Step.wizard.size, nav::back,
             // на экране выбора справа стоит кнопка фильтров — полоса шагов заканчивается перед ней
@@ -283,11 +286,15 @@ private fun MainHost(env: AppEnv) {
     )
     Column(Modifier.fillMaxSize().background(Theme.butter)) {
         Row(Modifier.fillMaxWidth().statusBarsPadding().padding(start = Theme.gutter, end = 10.dp, top = 6.dp, bottom = 2.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(tabs[nav.tab].first, style = Theme.title(20f), modifier = Modifier.weight(1f))
+            // заголовок вкладки сменяется вместе с ней: старый гаснет, новый проявляется
+            AnimatedContent(nav.tab, Modifier.weight(1f), transitionSpec = { ru.weekmenu.app.ui.Motion.fadeThrough() }, contentAlignment = Alignment.CenterStart, label = "tabTitle") { i ->
+                Text(tabs[i].first, style = Theme.title(20f))
+            }
             ru.weekmenu.app.ui.CircleIconButton(Icons.Outlined.Tune, t("Настройки")) { nav.open(Sheet.Settings) }
         }
         Box(Modifier.weight(1f)) {
-            AnimatedContent(nav.tab, transitionSpec = { fadeIn(tween(220)) togetherWith fadeOut(tween(120)) }, label = "tab") { i ->
+            // вкладки — общая ось: новая чуть въезжает со стороны своей кнопки
+            AnimatedContent(nav.tab, transitionSpec = { with(ru.weekmenu.app.ui.Motion) { sharedAxisX(dir(), 0.08f) } }, label = "tab") { i ->
                 when (i) {
                     0 -> MenuTab(env)
                     1 -> ShoppingTab(env)
@@ -305,19 +312,49 @@ private fun MainHost(env: AppEnv) {
         val half = if (gestures) navInset / 2 else 0.dp
         Column(Modifier.fillMaxWidth().background(Theme.paper).then(if (gestures) Modifier else Modifier.navigationBarsPadding())) {
             Box(Modifier.fillMaxWidth().height(2.dp).background(Theme.ink.copy(alpha = 0.12f)))
+            // плашка выбранной вкладки — одна на всю панель и переезжает к нажатой. Передний край едет быстрее
+            // заднего, поэтому в пути плашка вытягивается, а на месте снова собирается — как капля.
+            val lead by androidx.compose.animation.core.animateFloatAsState(nav.tab.toFloat(),
+                androidx.compose.animation.core.spring(dampingRatio = 0.8f, stiffness = 700f), label = "tabLead")
+            val trail by androidx.compose.animation.core.animateFloatAsState(nav.tab.toFloat(),
+                androidx.compose.animation.core.spring(dampingRatio = 0.9f, stiffness = 260f), label = "tabTrail")
+            val left = minOf(lead, trail); val right = maxOf(lead, trail) + 1f
+                val ink = Theme.ink; val onInk = Theme.onInk; val soft = Theme.inkSoft
+            val n = tabs.size
             Row(Modifier.fillMaxWidth().height(72.dp + if (gestures) navInset else 0.dp)
-                .padding(start = 16.dp, end = 16.dp, top = 9.dp + half, bottom = 9.dp + half), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                .padding(start = 16.dp, end = 16.dp, top = 9.dp + half, bottom = 9.dp + half)
+                .drawBehind {
+                    val gap = 6.dp.toPx()
+                    val w = (size.width - gap * (n - 1)) / n
+                    val x0 = left * (w + gap); val x1 = right * (w + gap) - gap
+                    drawRoundRect(ink, topLeft = Offset(x0, 0f), size = Size(x1 - x0, size.height), cornerRadius = CornerRadius(16.dp.toPx()))
+                },
+                horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 tabs.forEachIndexed { i, (_, label, icon) ->
                     val on = nav.tab == i
-                    val bg by androidx.compose.animation.animateColorAsState(if (on) Theme.ink else Color.Transparent, tween(200), label = "tabBg")
-                    val fg by androidx.compose.animation.animateColorAsState(if (on) Theme.onInk else Theme.inkSoft, tween(200), label = "tabFg")
+                    // цвет значка и подписи следует за плашкой: светлеет, когда она под ними
+                    val k = (minOf(right, i + 1f) - maxOf(left, i.toFloat())).coerceIn(0f, 1f)  // какая доля пункта под плашкой
+                    val fg = androidx.compose.ui.graphics.lerp(soft, onInk, k)
+                    // значок выбранной вкладки чуть «подпрыгивает»
+                    val pop = remember { androidx.compose.animation.core.Animatable(1f) }
+                    var seen by remember { mutableStateOf(false) }
+                    LaunchedEffect(on) {
+                        if (on && seen) { pop.snapTo(0.78f); pop.animateTo(1f, ru.weekmenu.app.ui.Motion.bouncy()) }
+                        seen = true
+                    }
+                    val src = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+                    val pressed by src.collectIsPressedAsState()
+                    val press by androidx.compose.animation.core.animateFloatAsState(if (pressed) 0.92f else 1f,
+                        if (pressed) ru.weekmenu.app.ui.Motion.snappy() else ru.weekmenu.app.ui.Motion.release(), label = "tabPress")
                     Column(
-                        Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(16.dp)).background(bg)
-                            .clickable(role = androidx.compose.ui.semantics.Role.Tab) { if (nav.tab != i) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); nav.tab = i }
+                        Modifier.weight(1f).fillMaxHeight().graphicsLayer { scaleX = press; scaleY = press }
+                            .clickable(src, indication = null, role = androidx.compose.ui.semantics.Role.Tab) {
+                                if (nav.tab != i) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); nav.tab = i
+                            }
                             .semantics { selected = on },
                         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
                     ) {
-                        Icon(icon, null, tint = fg, modifier = Modifier.size(24.dp))
+                        Icon(icon, null, tint = fg, modifier = Modifier.size(24.dp).graphicsLayer { scaleX = pop.value; scaleY = pop.value })
                         Text(label, style = Theme.body(12f, FontWeight.Bold, fg), maxLines = 1)
                     }
                 }
@@ -333,7 +370,7 @@ private fun ToastOverlay(toasts: Toasts) {
     LaunchedEffect(msg?.id) { if (msg != null) { delay(2600); toasts.hide(msg.id) } }
     // снизу, над нижней панелью и главной кнопкой — сверху тост закрывал заголовок и кнопки шапки
     Box(Modifier.fillMaxSize().navigationBarsPadding().padding(start = 20.dp, end = 20.dp, bottom = 96.dp), contentAlignment = Alignment.BottomCenter) {
-        AnimatedVisibility(msg != null, enter = slideInVertically(spring(dampingRatio = 0.75f)) { it / 2 } + fadeIn(), exit = slideOutVertically { it / 2 } + fadeOut()) {
+        AnimatedVisibility(msg != null, enter = ru.weekmenu.app.ui.Motion.riseIn, exit = ru.weekmenu.app.ui.Motion.sinkOut) {
             var last by remember { mutableStateOf("") }
             if (msg != null) last = msg.text
             Text(last, style = Theme.body(15f, FontWeight.SemiBold, Theme.onInk), textAlign = TextAlign.Center,
@@ -362,7 +399,7 @@ private fun MatchBanner(toasts: Toasts) {
     // высота и верх — как у круглых кнопок шапки (44 dp, отступ 6 dp), по бокам — ровно до этих кнопок, не заходя на них
     Box(Modifier.fillMaxSize().statusBarsPadding().padding(top = 6.dp, start = Theme.gutter + 44.dp + 10.dp, end = Theme.gutter + 44.dp + 10.dp),
         contentAlignment = Alignment.TopCenter) {
-        AnimatedVisibility(m != null, enter = slideInVertically(spring(dampingRatio = 0.7f)) { -it * 2 } + fadeIn(), exit = slideOutVertically(tween(250)) { -it * 2 } + fadeOut(tween(250))) {
+        AnimatedVisibility(m != null, enter = ru.weekmenu.app.ui.Motion.dropIn, exit = ru.weekmenu.app.ui.Motion.liftOut) {
             val shape = RoundedCornerShape(50)
             Row(
                 Modifier.fillMaxWidth().height(44.dp)

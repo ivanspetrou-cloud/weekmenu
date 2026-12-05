@@ -151,7 +151,7 @@ fun InkCard(
 fun Modifier.pressable(enabled: Boolean = true, role: Role = Role.Button, haptic: Boolean = true, onClick: () -> Unit): Modifier = composed {
     val src = remember { MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
-    val s by animateFloatAsState(if (pressed) 0.96f else 1f, spring(dampingRatio = 0.7f, stiffness = 700f), label = "press")
+    val s by animateFloatAsState(if (pressed) ru.weekmenu.app.ui.Motion.PRESS_SCALE else 1f, if (pressed) ru.weekmenu.app.ui.Motion.snappy() else ru.weekmenu.app.ui.Motion.release(), label = "press")
     this.scale(s).clickable(src, indication = null, enabled = enabled, role = role) { if (haptic) Haptics.play(Haptics.Kind.TICK); onClick() }
 }
 
@@ -171,7 +171,7 @@ fun CircleIconButton(icon: ImageVector, label: String, size: Dp = 44.dp, fill: C
 fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Theme.cherry, textColor: Color = Color.White, enabled: Boolean = true, onClick: () -> Unit) {
     val src = remember { MutableInteractionSource() }
     val pressed by src.collectIsPressedAsState()
-    val dy by animateFloatAsState(if (pressed) 3f else 0f, spring(dampingRatio = 0.6f, stiffness = 800f), label = "dy")
+    val dy by animateFloatAsState(if (pressed) 3f else 0f, if (pressed) ru.weekmenu.app.ui.Motion.snappy() else ru.weekmenu.app.ui.Motion.release(), label = "dy")
     val shape = RoundedCornerShape(18.dp)
     Box(
         modifier
@@ -189,7 +189,7 @@ fun PrimaryButton(text: String, modifier: Modifier = Modifier, color: Color = Th
         contentAlignment = Alignment.Center,
     ) {
         // подпись меняется плавно (например, счётчик «· 51 совпадение»), а не скачком
-        androidx.compose.animation.Crossfade(text, animationSpec = androidx.compose.animation.core.tween(180), label = "label") { t ->
+        androidx.compose.animation.AnimatedContent(text, transitionSpec = { ru.weekmenu.app.ui.Motion.fadeThrough() }, label = "label") { t ->
             Text(t, style = Theme.body(17f, FontWeight.Bold, textColor), textAlign = TextAlign.Center)
         }
     }
@@ -222,8 +222,8 @@ fun LinkButton(text: String, color: Color = Theme.cherry, modifier: Modifier = M
 
 @Composable
 fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: () -> Unit) {
-    val bg by animateColorAsState(if (selected) (if (negative) Theme.cherry else Theme.selected) else Theme.paper, label = "chip")
-    val fg by animateColorAsState(if (selected && negative) Color.White else Theme.fg(selected), label = "chipFg")
+    val bg by animateColorAsState(if (selected) (if (negative) Theme.cherry else Theme.selected) else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "chip")
+    val fg by animateColorAsState(if (selected && negative) Color.White else Theme.fg(selected), ru.weekmenu.app.ui.Motion.color, label = "chipFg")
     Row(
         Modifier
             .semantics { this.selected = selected }
@@ -233,7 +233,12 @@ fun Chip(text: String, selected: Boolean, negative: Boolean = false, onClick: ()
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        if (selected) Icon(if (negative) Icons.Filled.Close else Icons.Filled.Check, null, tint = fg, modifier = Modifier.size(14.dp))
+        // значок отметки выезжает и раздвигает чип, а не появляется скачком
+        androidx.compose.animation.AnimatedVisibility(selected,
+            enter = androidx.compose.animation.expandHorizontally(ru.weekmenu.app.ui.Motion.smooth()) + androidx.compose.animation.scaleIn(ru.weekmenu.app.ui.Motion.bouncy(), initialScale = 0.4f) + androidx.compose.animation.fadeIn(),
+            exit = androidx.compose.animation.shrinkHorizontally(tween(ru.weekmenu.app.ui.Motion.MEDIUM, easing = ru.weekmenu.app.ui.Motion.Emphasized)) + androidx.compose.animation.fadeOut(tween(ru.weekmenu.app.ui.Motion.SHORT))) {
+            Icon(if (negative) Icons.Filled.Close else Icons.Filled.Check, null, tint = fg, modifier = Modifier.size(14.dp))
+        }
         Text(text, style = Theme.body(14.5f, FontWeight.SemiBold, fg))
     }
 }
@@ -264,7 +269,7 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
     val n = options.size
     val sel = options.indexOfFirst { it.first == selection }
     // позиция плашки в «пунктах»: 0 — первый, n-1 — последний; дробная во время переезда
-    val pos by animateFloatAsState(sel.coerceAtLeast(0).toFloat(), spring(dampingRatio = 0.82f, stiffness = 520f), label = "seg")
+    val pos by animateFloatAsState(sel.coerceAtLeast(0).toFloat(), ru.weekmenu.app.ui.Motion.smooth(), label = "seg")
     val ink = Theme.ink; val onInk = Theme.onInk
     Row(
         modifier.fillMaxWidth().inked(Theme.paper, CircleShape, 2.dp)
@@ -301,9 +306,9 @@ fun <T> Segmented(options: List<Pair<T, String>>, selection: T, modifier: Modifi
  */
 @Composable
 fun ToggleRow(title: String, hint: String?, checked: Boolean, onChange: (Boolean) -> Unit) {
-    val pos by animateFloatAsState(if (checked) 1f else 0f, spring(dampingRatio = 0.75f, stiffness = 600f), label = "toggle")
-    val track by animateColorAsState(if (checked) Theme.ink else Theme.paper, label = "track")
-    val knob by animateColorAsState(if (checked) Theme.onInk else Theme.ink, label = "knob")
+    val pos by animateFloatAsState(if (checked) 1f else 0f, ru.weekmenu.app.ui.Motion.smooth(), label = "toggle")
+    val track by animateColorAsState(if (checked) Theme.ink else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "track")
+    val knob by animateColorAsState(if (checked) Theme.onInk else Theme.ink, ru.weekmenu.app.ui.Motion.color, label = "knob")
     Row(
         Modifier.fillMaxWidth().semantics { this.selected = checked }
             .pressable(role = Role.Switch, haptic = false) { Haptics.play(if (checked) Haptics.Kind.OFF else Haptics.Kind.ON); onChange(!checked) }
@@ -411,9 +416,9 @@ fun OptionRow(
     title: String, subtitle: String? = null, selected: Boolean = false, disabled: Boolean = false,
     onClick: () -> Unit, trailing: @Composable RowScope.() -> Unit = {},
 ) {
-    val fill by animateColorAsState(if (selected) Theme.selected else Theme.paper, label = "opt")
-    val fg by animateColorAsState(Theme.fg(selected), label = "optFg")
-    val soft by animateColorAsState(Theme.fgSoft(selected), label = "optSoft")
+    val fill by animateColorAsState(if (selected) Theme.selected else Theme.paper, ru.weekmenu.app.ui.Motion.color, label = "opt")
+    val fg by animateColorAsState(Theme.fg(selected), ru.weekmenu.app.ui.Motion.color, label = "optFg")
+    val soft by animateColorAsState(Theme.fgSoft(selected), ru.weekmenu.app.ui.Motion.color, label = "optSoft")
     Row(
         Modifier
             .semantics { this.selected = selected }

@@ -1,6 +1,7 @@
 package ru.weekmenu.app.features.recipe
 
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.animation.core.VisibilityThreshold
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -162,7 +163,7 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
     // пошаговый режим заменяет содержимое шторки; отметки, таймеры и прокрутка рецепта сохраняются
     var cooking by rememberSaveable(recipeId) { mutableStateOf(false) }
     val scroll = rememberScrollState()
-    androidx.compose.animation.Crossfade(cooking, animationSpec = tween(220), label = "cook") { ck ->
+    androidx.compose.animation.AnimatedContent(cooking, transitionSpec = { ru.weekmenu.app.ui.Motion.fadeThrough() }, label = "cook") { ck ->
     if (ck) CookMode(env, r, if (detailed) detail else null, servings, done, timers, ::render, { i -> if (i !in done) done = done + i }) { cooking = false }
     else Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(scroll)) {
         // квадрат, как сами рисунки, — блюдо целиком, без обрезанных краёв
@@ -226,8 +227,9 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
                     ru.weekmenu.app.ui.SecondaryButton(t("Готовить по шагам") + if (ru.weekmenu.app.core.Pro.active) "" else " · Pro", icon = if (ru.weekmenu.app.core.Pro.active) Icons.Filled.PlayArrow else Icons.Filled.Lock) { env.pro { cooking = true } }
                     AnimatedContent(detailed && detail != null, transitionSpec = {
                         // старое гаснет быстро, новое проявляется чуть позже и подъезжает; высота меняется плавно
-                        (fadeIn(tween(250, delayMillis = 90)) + androidx.compose.animation.slideInVertically(tween(300, delayMillis = 90)) { 40 }) togetherWith
-                            fadeOut(tween(90)) using androidx.compose.animation.SizeTransform(clip = false) { _, _ -> tween(320, easing = androidx.compose.animation.core.FastOutSlowInEasing) }
+                        (fadeIn(tween(ru.weekmenu.app.ui.Motion.MEDIUM, delayMillis = 70, easing = ru.weekmenu.app.ui.Motion.EmphasizedDecelerate)) +
+                            androidx.compose.animation.slideInVertically(tween(ru.weekmenu.app.ui.Motion.LONG, delayMillis = 70, easing = ru.weekmenu.app.ui.Motion.EmphasizedDecelerate)) { 40 }) togetherWith
+                            fadeOut(tween(90, easing = ru.weekmenu.app.ui.Motion.EmphasizedAccelerate)) using androidx.compose.animation.SizeTransform(clip = false) { _, _ -> ru.weekmenu.app.ui.Motion.smooth(androidx.compose.ui.unit.IntSize.VisibilityThreshold) }
                     }, label = "mode") { det ->
                         if (det && detail != null) DetailedSteps(env, r, detail, servings, done, timers, ::render, ::toggleStep)
                         else ShortSteps(env, r, done, ::toggleStep)
@@ -361,7 +363,7 @@ private fun Ingredients(env: AppEnv, r: Recipe, servings: Double, inPlan: Boolea
 /** Номер шага в кружке; во время таймера вокруг него заполняется красное кольцо. */
 @Composable
 fun StepNumber(n: Int, done: Boolean, progress: Float) {
-    val fill by animateColorAsState(if (done) Theme.leaf else Theme.ink, label = "num")
+    val fill by animateColorAsState(if (done) Theme.leaf else Theme.ink, ru.weekmenu.app.ui.Motion.color, label = "num")
     val p by animateFloatAsState(progress, tween(500), label = "ring")
     Box(Modifier.size(34.dp), contentAlignment = Alignment.Center) {
         if (p > 0f && !done) Canvas(Modifier.size(34.dp)) {
