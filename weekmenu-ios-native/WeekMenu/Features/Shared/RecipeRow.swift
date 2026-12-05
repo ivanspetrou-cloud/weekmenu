@@ -98,6 +98,8 @@ struct RecipeRow: View {
                 HStack(spacing: 5) {
                     Pill(text: Txt.kcal(recipe.kcal), fill: Theme.satietyColor(recipe.satiety))
                     TimeTag(minutes: recipe.time)
+                    // рецепт из Pro в бесплатной версии
+                    if !planner.pro && !planner.catalog.isFree(recipe) { Pill(text: "Pro", fill: Theme.lilac, icon: "lock.fill") }
                 }
                 marks
             }

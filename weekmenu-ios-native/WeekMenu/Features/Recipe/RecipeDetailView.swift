@@ -7,6 +7,8 @@ final class RecipeDetailViewModel: StoreViewModel {
     @Published var doneSteps: Set<Int> = []
     var onClose: (() -> Void)?
     var onOpenLink: ((URL) -> Void)?
+    /// Закрыть рецепт и открыть замену блюда (для рецептов из Pro в бесплатной версии).
+    var onSwap: ((Int) -> Void)?
     /// Подробный рецепт, если он уже написан для этого блюда.
     let detail: RecipeDetail?
     let timers: StepTimers
@@ -34,6 +36,8 @@ final class RecipeDetailViewModel: StoreViewModel {
     }
 
     var recipe: Recipe { catalog[recipeId]! }
+    /// Рецепт из Pro, а Pro не открыт: продукты и шаги закрыты.
+    var locked: Bool { !Pro.shared.active && !catalog.isFree(recipe) }
 
     // MARK: подробный режим
 
@@ -207,7 +211,9 @@ struct RecipeDetailView: View {
                     }
                     if !r.isTakeaway { SmallText(text: vm.perBaseNote) }
                     if let p = vm.portions { portionBlock(p) }
-                    if r.isTakeaway {
+                    if vm.locked {
+                        lockedCard
+                    } else if r.isTakeaway {
                         Note(text: t("Это готовая еда из заведения — покупать продукты и готовить не нужно. Чтобы неделя осталась в норме по калориям, порции остальных блюд чуть меньше."))
                     } else {
                         ingredientsBlock
@@ -236,18 +242,48 @@ struct RecipeDetailView: View {
         }
     }
 
-    /// «В подборку» / «В подборках: …» — открывает список подборок.
+    /// «В подборку» / «В подборках: …» — открывает список подборок. Подборки — в Pro.
     private var collectButton: some View {
         let names = vm.folderNames
-        return Button { collecting = true } label: {
+        let pro = Pro.shared.active
+        var title: String
+        if names.isEmpty {
+            title = t("В подборку")
+            if !pro { title += " · Pro" }
+        } else {
+            title = t("В подборках") + ": " + names.joined(separator: ", ")
+        }
+        let icon: String
+        if !pro { icon = "lock.fill" } else { icon = names.isEmpty ? "bookmark" : "bookmark.fill" }
+        return Button { Pro.gate { collecting = true } } label: {
             Label {
-                Text(names.isEmpty ? t("В подборку") : t("В подборках") + ": " + names.joined(separator: ", "))
-                    .lineLimit(2).multilineTextAlignment(.leading)
+                Text(title).lineLimit(2).multilineTextAlignment(.leading)
             } icon: {
-                Image(systemName: names.isEmpty ? "bookmark" : "bookmark.fill").font(.system(size: 14, weight: .bold))
+                Image(systemName: icon).font(.system(size: 14, weight: .bold))
             }
         }
         .buttonStyle(SecondaryButtonStyle())
+    }
+
+    /// Рецепт из Pro в бесплатной версии: продукты и шаги закрыты, можно открыть Pro или заменить блюдо.
+    private var lockedCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 10) {
+                Image(systemName: "lock.fill").font(.system(size: 19, weight: .bold)).foregroundColor(Theme.ink)
+                Text(t("Рецепт из Pro")).font(Theme.title(19)).foregroundColor(Theme.ink)
+            }
+            Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 150 рецептов, и меню собирается из них."))
+                .font(Theme.body(14.5)).foregroundColor(Theme.inkSoft).fixedSize(horizontal: false, vertical: true)
+            Button(t("Открыть Pro")) { PaywallPresenter.show() }
+                .buttonStyle(PrimaryButtonStyle())
+            if let b = vm.batchId, vm.batch != nil {
+                Button { vm.onSwap?(b) } label: {
+                    Text(t("Заменить блюдо")).frame(maxWidth: .infinity)
+                }
+                .buttonStyle(SecondaryButtonStyle())
+            }
+        }
+        .inkCard(fill: Theme.lilac)
     }
 
     private func sourceLabel(title: String, license: String?) -> Text {
@@ -359,8 +395,8 @@ struct RecipeDetailView: View {
                 }
             }
             SmallText(text: t("Нажимай на шаг, когда он сделан, — так не собьёшься."))
-            Button { cooking = true } label: {
-                Label(t("Готовить по шагам"), systemImage: "play.fill")
+            Button { Pro.gate { cooking = true } } label: {
+                Label(t("Готовить по шагам") + (Pro.shared.active ? "" : " · Pro"), systemImage: Pro.shared.active ? "play.fill" : "lock.fill")
             }
             .buttonStyle(SecondaryButtonStyle())
             if vm.detailed, let d = vm.detail {

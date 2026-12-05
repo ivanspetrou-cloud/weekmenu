@@ -142,7 +142,8 @@ struct ShoppingView: View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 12) {
                 head
-                OptionRow(title: t("Что есть дома"), subtitle: vm.homeLine, action: { vm.onOpenHome?() })
+                OptionRow(title: t("Что есть дома") + (Pro.shared.active ? "" : " · Pro"), subtitle: vm.homeLine,
+                          action: { Pro.gate { vm.onOpenHome?() } })
                 mine
                 ForEach(vm.groups) { g in category(g) }
                 if !vm.atHome.isEmpty { homeGroup }

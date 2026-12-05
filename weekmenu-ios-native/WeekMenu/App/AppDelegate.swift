@@ -7,6 +7,10 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         NavigationStyle.apply()
+        // покупки: сообщения — тостами, слушаем App Store с самого запуска
+        let toast = env.toast
+        ProStore.shared.onMessage = { toast.show($0) }
+        ProStore.shared.start()
         return true
     }
 
@@ -39,6 +43,11 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     @objc private func hideKeyboard() { window?.endEditing(true) }
+
+    // покупка могла пройти или закончиться, пока приложение было в фоне
+    func sceneWillEnterForeground(_ scene: UIScene) {
+        Task { _ = await ProStore.shared.refresh() }
+    }
 
     func sceneDidEnterBackground(_ scene: UIScene) {
         (UIApplication.shared.delegate as? AppDelegate)?.env.store.flush()

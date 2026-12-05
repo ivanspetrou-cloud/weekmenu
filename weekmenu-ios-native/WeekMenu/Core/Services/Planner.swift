@@ -43,6 +43,8 @@ struct PlanStats {
 struct Planner {
     let catalog: Catalog
     let state: AppState
+    /// Pro открыт: доступны все рецепты.
+    var pro: Bool = Pro.shared.active
 
     var people: [Person] { state.people }
     var kitchen: [String: Bool] { state.kitchen }
@@ -70,7 +72,7 @@ struct Planner {
     /// Рецепты, которые можно приготовить на этой кухне за отведённое время и которые кто-то ест.
     func available(ignoreVotes: Bool = false) -> [Recipe] {
         catalog.all.filter { r in
-            !r.isTakeaway && missingDevices(r).isEmpty && r.time <= state.prefs.maxTime
+            !r.isTakeaway && (pro || catalog.isFree(r)) && missingDevices(r).isEmpty && r.time <= state.prefs.maxTime
                 && people.contains { ignoreVotes ? okFor(r, $0) : okEat(r, $0) }
         }
     }

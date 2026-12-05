@@ -52,6 +52,9 @@ final class VariantsViewModel: StoreViewModel {
         onChosen?()
     }
 
+    /// Вариант меню только для Pro, а Pro не открыт.
+    func locked(_ item: Item) -> Bool { !Pro.shared.active && Pro.proVariants.contains(item.variant.id) }
+
     func proteinLine(_ st: PlanStats) -> String {
         Txt.proteinPerDay(state.people.enumerated().map { i, p in "\(p.name) \(i < st.proteinPerPerson.count ? st.proteinPerPerson[i] : 0) " + Loc.unit("г") }.joined(separator: ", "))
     }
@@ -77,7 +80,9 @@ struct VariantsView: View {
                         }
                     }
                     ForEach(Array(vm.items.enumerated()), id: \.element.id) { i, item in
-                        Button { vm.choose(item) } label: { card(item) }
+                        Button {
+                            if vm.locked(item) { PaywallPresenter.show() } else { vm.choose(item) }
+                        } label: { card(item) }
                             .buttonStyle(PressableStyle())
                             .transition(.move(edge: .bottom).combined(with: .opacity))
                             .animation(.spring(response: 0.5, dampingFraction: 0.8).delay(Double(i) * 0.06), value: vm.items.count)
@@ -100,7 +105,10 @@ struct VariantsView: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline) {
                 VStack(alignment: .leading, spacing: 3) {
-                    Text(item.variant.title).font(Theme.title(21)).foregroundColor(Theme.ink)
+                    HStack(spacing: 8) {
+                        Text(item.variant.title).font(Theme.title(21)).foregroundColor(Theme.ink)
+                        if vm.locked(item) { Pill(text: "Pro", fill: Theme.lilac, icon: "lock.fill") }
+                    }
                     Text(item.variant.hint).font(Theme.body(13.5)).foregroundColor(Theme.inkSoft).multilineTextAlignment(.leading)
                 }
                 Spacer()

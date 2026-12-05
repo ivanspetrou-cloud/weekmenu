@@ -16,6 +16,9 @@ final class RecipeRouter {
         let vc = HostingController(rootView: RecipeDetailView(vm: vm))
         vm.onClose = { [weak vc] in vc?.dismiss(animated: true) }
         vm.onOpenLink = { url in UIApplication.shared.open(url) }
+        vm.onSwap = { [weak vc] batch in
+            vc?.dismiss(animated: true) { self.showSwap(batch: batch) }
+        }
         presenter.presentSheet(vc)
     }
 

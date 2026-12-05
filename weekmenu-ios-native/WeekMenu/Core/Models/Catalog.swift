@@ -134,6 +134,8 @@ final class Catalog {
     let categories: [String: Tri]
     let countries: [String: Country]
     let prices: [String: [Double]]
+    /// Рецепты бесплатной версии; остальные — в Pro. Пустой список — все бесплатные.
+    let free: Set<String>
     private(set) var recipes: [String: Recipe] = [:]
     /// Порядок рецептов как в исходных данных — для стабильной генерации.
     private(set) var order: [String] = []
@@ -149,6 +151,8 @@ final class Catalog {
         let table: PriceTable? = bundle.decodeJSON("prices")
         countries = table?.countries ?? [:]
         prices = table?.prices ?? [:]
+        let freeList: [String] = bundle.decodeJSON("free") ?? []
+        free = Set(freeList)
         let raw: [RawRecipe] = bundle.decodeJSON("recipes") ?? []
         let out: [RawTakeaway] = bundle.decodeJSON("takeaway") ?? []
         for r in raw { add(prepare(r)) }
@@ -163,6 +167,9 @@ final class Catalog {
     var all: [Recipe] { order.compactMap { recipes[$0] } }
     var takeaways: [Recipe] { all.filter(\.isTakeaway) }
     subscript(id: String) -> Recipe? { recipes[id] }
+
+    /// Рецепт есть в бесплатной версии (готовая еда из заведения — всегда).
+    func isFree(_ r: Recipe) -> Bool { free.isEmpty || r.isTakeaway || free.contains(r.id) }
 
     func ingredientName(_ k: String) -> String { ingredients[k]?.name.current ?? k }
 

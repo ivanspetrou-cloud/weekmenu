@@ -237,10 +237,24 @@ struct MenuView: View {
                 .padding(.top, 6)
             Text(target).font(Theme.small).foregroundColor(ok ? Theme.inkSoft : Theme.cherry)
                 .lineLimit(1).minimumScaleFactor(0.8)
-            Text(macros)
-                .font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
-                .lineLimit(1).minimumScaleFactor(0.75)
+            // белки, жиры, углеводы за день — в Pro; в бесплатной версии — подсказка с замочком
+            if Pro.shared.active {
+                Text(macros)
+                    .font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
+                    .lineLimit(1).minimumScaleFactor(0.75)
+                    .padding(.top, 6)
+            } else {
+                Button { PaywallPresenter.show() } label: {
+                    HStack(spacing: 4) {
+                        Image(systemName: "lock.fill").font(.system(size: 11, weight: .bold))
+                        Text("\(t("Б")) · \(t("Ж")) · \(t("У")) · Pro").lineLimit(1).minimumScaleFactor(0.75)
+                    }
+                    .font(Theme.body(13.5, .semibold)).foregroundColor(Theme.inkSoft)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(PressableStyle())
                 .padding(.top, 6)
+            }
         }
         .padding(16)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)

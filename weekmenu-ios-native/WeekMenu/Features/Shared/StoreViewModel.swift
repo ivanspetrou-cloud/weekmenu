@@ -5,10 +5,13 @@ import Foundation
 class StoreViewModel: ObservableObject {
     let env: AppEnvironment
     private var bag: AnyCancellable?
+    private var proBag: AnyCancellable?
 
     init(env: AppEnvironment) {
         self.env = env
         bag = env.store.objectWillChange.sink { [weak self] _ in self?.objectWillChange.send() }
+        // открыли или закрыли Pro — экраны перерисовываются (замочки, рецепты)
+        proBag = Pro.shared.objectWillChange.sink { [weak self] _ in self?.objectWillChange.send() }
     }
 
     var state: AppState { env.store.state }

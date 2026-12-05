@@ -9,7 +9,9 @@ final class PeopleViewModel: StoreViewModel {
     }
 
     var people: [Person] { state.people }
-    var canAdd: Bool { people.count < 6 }
+    var canAdd: Bool { people.count < Pro.maxPeople }
+    /// В бесплатной версии — двое; третий и дальше — в Pro.
+    var addLocked: Bool { !Pro.shared.active && people.count >= Pro.freePeople }
     var canRemove: Bool { people.count > 1 }
 
     func edit(_ i: Int, _ change: (inout Person) -> Void) {
@@ -52,8 +54,10 @@ struct PeopleView: View {
                             .transition(.asymmetric(insertion: .scale(scale: 0.9).combined(with: .opacity), removal: .opacity))
                     }
                     if vm.canAdd {
-                        Button { withAnimation(.spring()) { vm.add() } } label: {
-                            Label(t("Добавить человека"), systemImage: "plus")
+                        Button {
+                            if vm.addLocked { PaywallPresenter.show() } else { withAnimation(.spring()) { vm.add() } }
+                        } label: {
+                            Label(t("Добавить человека") + (vm.addLocked ? " · Pro" : ""), systemImage: vm.addLocked ? "lock.fill" : "plus")
                         }
                         .buttonStyle(SecondaryButtonStyle())
                     }

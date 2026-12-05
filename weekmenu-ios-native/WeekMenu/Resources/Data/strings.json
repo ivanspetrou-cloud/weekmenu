@@ -1450,5 +1450,173 @@
  "Добавить": {
   "en": "Add",
   "de": "Hinzufügen"
+ },
+ "Pro открыт. Спасибо!": {
+  "en": "Pro unlocked. Thank you!",
+  "de": "Pro freigeschaltet. Danke!"
+ },
+ "Оплата ещё идёт — Pro откроется, как только она пройдёт.": {
+  "en": "Your payment is still processing — Pro will unlock as soon as it goes through.",
+  "de": "Die Zahlung läuft noch — Pro wird freigeschaltet, sobald sie durch ist."
+ },
+ "Не получилось оплатить. Попробуй ещё раз.": {
+  "en": "The payment didn’t go through. Try again.",
+  "de": "Die Zahlung hat nicht geklappt. Versuch es noch einmal."
+ },
+ "Восстановить покупки": {
+  "en": "Restore purchases",
+  "de": "Käufe wiederherstellen"
+ },
+ "Pro восстановлен": {
+  "en": "Pro restored",
+  "de": "Pro wiederhergestellt"
+ },
+ "Готовь больше,\nдумай меньше": {
+  "en": "Cook more,\nthink less",
+  "de": "Mehr kochen,\nweniger grübeln"
+ },
+ "Pro уже открыт на этом телефоне. Спасибо, что поддерживаешь приложение!": {
+  "en": "Pro is already unlocked on this phone. Thanks for supporting the app!",
+  "de": "Pro ist auf diesem Handy schon freigeschaltet. Danke, dass du die App unterstützt!"
+ },
+ "Первые 7 дней бесплатно, потом — выбранный тариф.": {
+  "en": "First 7 days free, then the plan you pick.",
+  "de": "Die ersten 7 Tage gratis, danach der gewählte Tarif."
+ },
+ "Один платёж — и всё открыто навсегда.": {
+  "en": "Pay once and everything stays unlocked for good.",
+  "de": "Einmal zahlen, und alles bleibt für immer freigeschaltet."
+ },
+ "Все 440 рецептов": {
+  "en": "All 440 recipes",
+  "de": "Alle 440 Rezepte"
+ },
+ "В бесплатной версии — 150": {
+  "en": "150 in the free version",
+  "de": "150 in der Gratisversion"
+ },
+ "Готовка по шагам с картинками": {
+  "en": "Step-by-step cooking with pictures",
+  "de": "Schritt für Schritt kochen, mit Bildern"
+ },
+ "Каждый шаг крупно, с рисунком — не собьёшься": {
+  "en": "Every step big and illustrated, so you never lose your place",
+  "de": "Jeder Schritt groß und bebildert, so verlierst du nie den Faden"
+ },
+ "Вся семья — до 6 человек": {
+  "en": "The whole family, up to 6 people",
+  "de": "Die ganze Familie, bis zu 6 Personen"
+ },
+ "В бесплатной версии — двое": {
+  "en": "2 people in the free version",
+  "de": "2 Personen in der Gratisversion"
+ },
+ "Меню «Больше белка» и «Быстро и просто»": {
+  "en": "“More protein” and “Quick and easy” menus",
+  "de": "Menüs „Mehr Eiweiß“ und „Schnell und einfach“"
+ },
+ "И белки, жиры, углеводы за каждый день": {
+  "en": "Plus protein, fat and carbs for every day",
+  "de": "Dazu Eiweiß, Fett und Kohlenhydrate für jeden Tag"
+ },
+ "Что есть дома и подборки": {
+  "en": "What’s at home and collections",
+  "de": "Schon zu Hause und Sammlungen"
+ },
+ "Меню из запасов и свои списки рецептов": {
+  "en": "Menus built around what you have, plus your own recipe lists",
+  "de": "Menüs aus deinen Vorräten und eigene Rezeptlisten"
+ },
+ "На месяц": {
+  "en": "Monthly",
+  "de": "Monatlich"
+ },
+ "в месяц": {
+  "en": "a month",
+  "de": "im Monat"
+ },
+ "На год": {
+  "en": "Yearly",
+  "de": "Jährlich"
+ },
+ "в год": {
+  "en": "a year",
+  "de": "im Jahr"
+ },
+ "Выгоднее всего": {
+  "en": "Best value",
+  "de": "Am günstigsten"
+ },
+ "Навсегда": {
+  "en": "Lifetime",
+  "de": "Für immer"
+ },
+ "один платёж": {
+  "en": "pay once",
+  "de": "einmalig"
+ },
+ "Попробовать 7 дней бесплатно": {
+  "en": "Try 7 days free",
+  "de": "7 Tage gratis testen"
+ },
+ "Купить навсегда": {
+  "en": "Buy for life",
+  "de": "Für immer kaufen"
+ },
+ "Отладка: магазина нет, Pro включён": {
+  "en": "Debug: no store, Pro turned on",
+  "de": "Debug: kein Store, Pro eingeschaltet"
+ },
+ "Отладка: выключить Pro": {
+  "en": "Debug: turn Pro off",
+  "de": "Debug: Pro ausschalten"
+ },
+ "Отладка: включить Pro": {
+  "en": "Debug: turn Pro on",
+  "de": "Debug: Pro einschalten"
+ },
+ "Рецепт из Pro": {
+  "en": "Pro recipe",
+  "de": "Pro-Rezept"
+ },
+ "Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 150 рецептов, и меню собирается из них.": {
+  "en": "The ingredients and steps for this dish are in Pro. The free version has 150 recipes, and menus are built from those.",
+  "de": "Zutaten und Schritte für dieses Gericht gibt es in Pro. Die Gratisversion hat 150 Rezepte, und die Menüs entstehen daraus."
+ },
+ "Открыть Pro": {
+  "en": "Get Pro",
+  "de": "Pro holen"
+ },
+ "Открыт — спасибо!": {
+  "en": "Unlocked, thank you!",
+  "de": "Freigeschaltet, danke!"
+ },
+ "Все рецепты, готовка по шагам, вся семья": {
+  "en": "All recipes, step-by-step cooking, the whole family",
+  "de": "Alle Rezepte, Schritt für Schritt kochen, die ganze Familie"
+ },
+ "Покупок на этом аккаунте App Store не найдено": {
+  "en": "No purchases found on this App Store account",
+  "de": "Keine Käufe in diesem App-Store-Konto gefunden"
+ },
+ "App Store сейчас недоступен. Попробуй позже.": {
+  "en": "The App Store isn’t available right now. Try again later.",
+  "de": "Der App Store ist gerade nicht erreichbar. Versuch es später noch einmal."
+ },
+ "Покупки пока недоступны. Проверь, что вошёл в App Store, и попробуй позже.": {
+  "en": "Purchases aren’t available yet. Check that you’re signed in to the App Store and try again later.",
+  "de": "Käufe sind noch nicht verfügbar. Prüfe, ob du im App Store angemeldet bist, und versuch es später noch einmal."
+ },
+ "Без подписки: платишь один раз, Pro остаётся с тобой и на новом телефоне с тем же Apple ID.": {
+  "en": "No subscription: pay once, and Pro stays with you, even on a new phone with the same Apple ID.",
+  "de": "Kein Abo: einmal zahlen, und Pro bleibt dir, auch auf einem neuen Handy mit derselben Apple-ID."
+ },
+ "Управлять подпиской в App Store": {
+  "en": "Manage subscription in the App Store",
+  "de": "Abo im App Store verwalten"
+ },
+ "Pro уже открыт на этом iPhone. Спасибо, что поддерживаешь приложение!": {
+  "en": "Pro is already unlocked on this iPhone. Thanks for supporting the app!",
+  "de": "Pro ist auf diesem iPhone schon freigeschaltet. Danke, dass du die App unterstützt!"
  }
 }

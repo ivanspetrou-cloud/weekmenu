@@ -35,7 +35,12 @@ struct SettingsView: View {
                     CircleIconButton(systemName: "xmark", label: t("Закрыть")) { vm.onClose?() }
                 }
                 .padding(.top, 20)
-                SmallText(text: t("После изменений меню соберётся заново.")).padding(.bottom, 6)
+                // Group: больше 10 элементов в одном ViewBuilder до iOS 17 не собирается
+                Group {
+                    OptionRow(title: "Pro", subtitle: Pro.shared.active ? t("Открыт — спасибо!") : t("Все рецепты, готовка по шагам, вся семья"),
+                              selected: Pro.shared.active, action: { PaywallPresenter.show() })
+                    SmallText(text: t("После изменений меню соберётся заново.")).padding(.top, 6).padding(.bottom, 6)
+                }
                 OptionRow(title: t("Люди"), subtitle: vm.peopleLine, action: { vm.onEdit?(.people) })
                 OptionRow(title: t("Цели и калораж"), subtitle: vm.goalsLine, action: { vm.onEdit?(.goals) })
                 OptionRow(title: t("Кухня"), subtitle: vm.kitchenLine, action: { vm.onEdit?(.kitchen) })
