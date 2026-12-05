@@ -63,6 +63,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.launch
 import ru.weekmenu.app.AppEnv
 import ru.weekmenu.app.Sheet
 import ru.weekmenu.app.core.DateUtil
@@ -96,10 +97,21 @@ fun MenuTab(env: AppEnv) {
     // и раньше на кадр показывался понедельник, потом прыгало на сегодня. Новый план или новая дата — снова сегодня.
     val dayKey = "${plan.key}|${plan.start}|$today"
     val day = env.nav.menuDay?.takeIf { it.first == dayKey }?.second ?: (if (todayIndex in 0..6) todayIndex else 0)
-    fun setDay(v: Int) { env.nav.menuDay = dayKey to v }
     // жест листания живёт дольше одного кадра — берём текущие значения, а не те, что были при его создании
     val curDay = androidx.compose.runtime.rememberUpdatedState(day)
     val curKey = androidx.compose.runtime.rememberUpdatedState(dayKey)
+
+    // дни — страницы: свайп ведёт содержимое за пальцем, нажатие на день пролистывает к нему
+    val pager = androidx.compose.foundation.pager.rememberPagerState(initialPage = day) { 7 }
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    // остановились на странице — это и есть выбранный день
+    LaunchedEffect(pager) {
+        androidx.compose.runtime.snapshotFlow { pager.settledPage }.collect { if (it != curDay.value) env.nav.menuDay = curKey.value to it }
+    }
+    // день сменился не листанием (новый план, наступило завтра) — встать на него без анимации
+    LaunchedEffect(day) { if (!pager.isScrollInProgress && pager.settledPage != day) pager.scrollToPage(day) }
+    // куда едет плашка: целевая страница во время пролистывания
+    val sel = pager.targetPage
 
     // при возврате в приложение проверяем дату снова
     val lifecycle = LocalLifecycleOwner.current.lifecycle
@@ -107,17 +119,15 @@ fun MenuTab(env: AppEnv) {
 
     val cookDays = plan.batches.filter { (env.catalog[it.rid]?.time ?: 0) > 6 && env.catalog[it.rid]?.isTakeaway != true }.map { it.cookDay }.toSet()
     fun date(i: Int): LocalDate = DateUtil.date(plan.start, i)
+    // картинки всей недели — заранее, в фоне: при смене дня ничего не разжимается в кадре перехода
+    ru.weekmenu.app.ui.PrefetchDishImages(remember(plan) { plan.batches.map { it.rid }.distinct() }, small = true)
 
     Column(
-        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Theme.gutter, vertical = 10.dp)
-            .pointerInput(Unit) {
-                var acc = 0f
-                detectHorizontalDragGestures(onDragStart = { acc = 0f }, onDragEnd = {
-                    if (abs(acc) > 70.dp.toPx()) env.nav.menuDay = curKey.value to (curDay.value + if (acc < 0) 1 else -1).coerceIn(0, 6)
-                }) { _, d -> acc += d }
-            },
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(vertical = 10.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
+      // всё, кроме страниц дней, — с полями по краям; страницы — во всю ширину, чтобы уезжать за край экрана
+      Column(Modifier.padding(horizontal = Theme.gutter), verticalArrangement = Arrangement.spacedBy(14.dp)) {
         MenuVariant.of(plan.key)?.let { v ->
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(Txt.variantName(v.title), style = Theme.small)
@@ -149,12 +159,14 @@ fun MenuTab(env: AppEnv) {
             SmallText(Loc.pick("Меню ещё не началось — первый день впереди.", "This menu hasn’t started yet — day one is ahead.", "Dieses Menü hat noch nicht begonnen — der erste Tag liegt noch vor dir."))
         }
         // дни недели: плашка выбранного дня одна и переезжает к нажатому, вытягиваясь в пути, как на нижней панели
-        val lead by androidx.compose.animation.core.animateFloatAsState(day.toFloat(),
+        // положение плашки — непрерывное положение листания: при свайпе она едет вместе с пальцем
+        val pos = pager.currentPage + pager.currentPageOffsetFraction
+        val lead by androidx.compose.animation.core.animateFloatAsState(pos,
             androidx.compose.animation.core.spring(dampingRatio = 0.8f, stiffness = 700f), label = "dayLead")
-        val trail by androidx.compose.animation.core.animateFloatAsState(day.toFloat(),
+        val trail by androidx.compose.animation.core.animateFloatAsState(pos,
             androidx.compose.animation.core.spring(dampingRatio = 0.9f, stiffness = 260f), label = "dayTrail")
         val left = minOf(lead, trail); val right = maxOf(lead, trail) + 1f
-        val pillColor by animateColorAsState(if (day == todayIndex) Theme.cherry else Theme.ink, ru.weekmenu.app.ui.Motion.color, label = "dayPill")
+        val pillColor by animateColorAsState(if (sel == todayIndex) Theme.cherry else Theme.ink, ru.weekmenu.app.ui.Motion.color, label = "dayPill")
         val paper = Theme.paper; val edge = Theme.edge; val cherry = Theme.cherry
         // карточки дней и плашка рисуются одним слоем: обводка — сплошная форма, заливка — внутри с отступом на толщину обводки
         Row(Modifier.drawBehind {
@@ -174,7 +186,7 @@ fun MenuTab(env: AppEnv) {
             card(x0, x1 - x0, 1.5.dp.toPx(), edge, pillColor)
         }, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             for (i in 0 until 7) {
-                val d = date(i); val on = day == i; val isToday = todayIndex == i
+                val d = date(i); val on = sel == i; val isToday = todayIndex == i
                 // насколько плашка сейчас под этим днём: 1 — целиком, 0 — нет
                 val k = (minOf(right, i + 1f) - maxOf(left, i.toFloat())).coerceIn(0f, 1f)  // какая доля пункта под плашкой
                 val shape = RoundedCornerShape(14.dp)
@@ -187,7 +199,10 @@ fun MenuTab(env: AppEnv) {
                 Column(
                     Modifier.weight(1f).graphicsLayer { scaleX = press; scaleY = press }
                         .semantics { selected = on; contentDescription = Txt.dayTitle(d) + if (isToday) ", " + Loc.pick("сегодня", "today", "heute") else "" }
-                        .clickable(src, indication = null, role = Role.Tab) { if (!on) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK); setDay(i) }
+                        .clickable(src, indication = null, role = Role.Tab) {
+                            if (!on) ru.weekmenu.app.ui.Haptics.play(ru.weekmenu.app.ui.Haptics.Kind.TICK)
+                            scope.launch { pager.animateScrollToPage(i, animationSpec = androidx.compose.animation.core.tween(ru.weekmenu.app.ui.Motion.LONG, easing = ru.weekmenu.app.ui.Motion.Emphasized)) }
+                        }
                         .padding(vertical = 8.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(2.dp),
@@ -198,10 +213,10 @@ fun MenuTab(env: AppEnv) {
                 }
             }
         }
-        AnimatedContent(day, transitionSpec = {
-            ru.weekmenu.app.ui.Motion.sharedAxisX(if (targetState > initialState) 1 else -1, 0.1f)
-        }, label = "dayContent") { d ->
-            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+      }
+        // соседние дни собраны заранее — при листании ничего не строится в кадре
+        androidx.compose.foundation.pager.HorizontalPager(pager, Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top, beyondViewportPageCount = 1) { d ->
+            Column(Modifier.padding(horizontal = Theme.gutter), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Text(Txt.dayTitle(date(d)), style = Theme.title(22f))
                 // итоги дня: по двое в ряд, между колонками и рядами — тонкие линии;
                 // один человек — во всю ширину, нечётный последний — в левой колонке
@@ -249,7 +264,7 @@ private fun MealCard(env: AppEnv, batchId: Int, r: ru.weekmenu.app.core.Recipe, 
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).inked(null, RoundedCornerShape(14.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp) }
+        Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).inked(null, RoundedCornerShape(14.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp, small = true) }
         // та же высота, что у карточек в «Рецептах»: название, порции по людям, строка «время · пометка»
         Column(Modifier.weight(1f).heightIn(min = ru.weekmenu.app.ui.DishCardContent), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
             Text(r.name, style = Theme.body(15.5f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)

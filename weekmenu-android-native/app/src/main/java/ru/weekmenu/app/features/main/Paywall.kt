@@ -115,7 +115,7 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
             ) {
                 val act = ctx.activity()
                 if (act == null || !env.billing.buy(act, plan)) {
-                    if (BuildConfig.DEBUG) { Pro.forceDebug(true); env.toast(t("Отладка: магазина нет, Pro включён")) }
+                    if (BuildConfig.PRO_TOGGLE) { Pro.forceDebug(true); env.toast(t("Отладка: магазина нет, Pro включён")) }
                     else env.toast(t("Покупки пока недоступны. Проверь, что вошёл в Google Play, и попробуй позже."))
                 }
             }
@@ -136,7 +136,7 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
                 runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/account/subscriptions?package=${ctx.packageName}"))) }
             }
         }
-        if (BuildConfig.DEBUG) Box(Modifier.fillMaxWidth().padding(top = 8.dp), contentAlignment = Alignment.Center) {
+        if (BuildConfig.PRO_TOGGLE) Box(Modifier.fillMaxWidth().padding(top = 8.dp), contentAlignment = Alignment.Center) {
             LinkButton(if (Pro.active) t("Отладка: выключить Pro") else t("Отладка: включить Pro"), color = Theme.inkSoft) {
                 Pro.forceDebug(!Pro.active)
             }

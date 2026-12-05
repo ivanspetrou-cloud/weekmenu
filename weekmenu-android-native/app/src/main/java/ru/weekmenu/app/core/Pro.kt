@@ -42,7 +42,8 @@ object Pro {
         app = context.applicationContext
         val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         owned = p.getBoolean("owned", false)
-        debug = if (p.contains("debug")) p.getBoolean("debug", false) else null
+        // в магазинной сборке отладочный переключатель не действует, даже если остался от тестовой
+        debug = if (ru.weekmenu.app.BuildConfig.PRO_TOGGLE && p.contains("debug")) p.getBoolean("debug", false) else null
     }
 
     fun markOwned(v: Boolean) {

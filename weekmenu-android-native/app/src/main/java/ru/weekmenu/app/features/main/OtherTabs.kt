@@ -318,7 +318,7 @@ fun CookingTab(env: AppEnv) {
                     val whenTxt = b.eat.joinToString(", ") { "${it.s.lower} ${Loc.weekdayShort(DateUtil.date(plan.start, it.d)).lowercase()}" }
                     val forWho = if (ppl.size < st.people.size) ppl.joinToString(", ") { it.name } else null
                     Row(Modifier.pressable { env.nav.open(Sheet.Recipe(r.id, b.id)) }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Box(Modifier.size(56.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(56.dp), 12.dp) }
+                        Box(Modifier.size(56.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(56.dp), 12.dp, small = true) }
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                             Text(r.name, style = Theme.body(15f, FontWeight.Bold))
                             Text(Txt.cookLine(pl.servings(b), forWho, r.time, whenTxt), style = Theme.body(12.5f, color = Theme.inkSoft))

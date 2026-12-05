@@ -164,7 +164,8 @@ fun RecipeSheet(env: AppEnv, recipeId: String, batchId: Int?, onClose: () -> Uni
     var cooking by rememberSaveable(recipeId) { mutableStateOf(false) }
     val scroll = rememberScrollState()
     androidx.compose.animation.AnimatedContent(cooking, transitionSpec = { ru.weekmenu.app.ui.Motion.fadeThrough() }, label = "cook") { ck ->
-    if (ck) CookMode(env, r, if (detailed) detail else null, servings, done, timers, ::render, { i -> if (i !in done) done = done + i }) { cooking = false }
+    // готовка по шагам — всегда подробно и с картинками, что бы ни было выбрано для списка шагов
+    if (ck) CookMode(env, r, detail, servings, done, timers, ::render, { i -> if (i !in done) done = done + i }) { cooking = false }
     else Column(Modifier.fillMaxSize().background(Theme.butter).verticalScroll(scroll)) {
         // квадрат, как сами рисунки, — блюдо целиком, без обрезанных краёв
         Box(Modifier.fillMaxWidth().aspectRatio(1f)) {

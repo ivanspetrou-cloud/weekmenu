@@ -135,7 +135,7 @@ fun RecipeRow(recipe: Recipe, pl: Planner, voter: String?, showVotes: Boolean = 
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(Modifier.size(ru.weekmenu.app.ui.DishCardImage).inked(null, RoundedCornerShape(14.dp), 1.5.dp)) {
-            DishImage(recipe.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp)
+            DishImage(recipe.id, Modifier.size(ru.weekmenu.app.ui.DishCardImage), 14.dp, small = true)
         }
         // одна высота у всех карточек: название до 2 строк, строка с калориями и временем, строка пометок
         Column(Modifier.weight(1f).heightIn(min = ru.weekmenu.app.ui.DishCardContent), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {

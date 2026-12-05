@@ -59,6 +59,10 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -81,34 +85,63 @@ import ru.weekmenu.app.core.Txt
 
 /** Картинки блюд лежат в assets/dishes/<id>.webp — кешируем декодированные. */
 object DishImages {
-    private val cache = LruCache<String, ImageBitmap>(80)
-    fun load(ctx: android.content.Context, id: String): ImageBitmap? {
-        cache.get(id)?.let { return it }
-        val bmp = runCatching { ctx.assets.open("dishes/$id.webp").use { BitmapFactory.decodeStream(it) } }.getOrNull() ?: return null
-        return bmp.asImageBitmap().also { cache.put(id, it) }
+    // кеш по объёму памяти, а не по штукам: одна полная картинка 896 px — 3 МБ, уменьшенная — 0,8 МБ
+    private val cache = object : LruCache<String, ImageBitmap>(64 * 1024 * 1024) {
+        override fun sizeOf(key: String, value: ImageBitmap) = value.asAndroidBitmap().byteCount
     }
-    fun cached(id: String): ImageBitmap? = cache.get(id)
+    private val missing = java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
+    private fun key(id: String, small: Boolean) = if (small) "$id@s" else id
+
+    /** Разжать картинку (долго — вызывать не на главном потоке). small — вдвое меньше, для карточек в списках. */
+    fun load(ctx: android.content.Context, id: String, small: Boolean = false): ImageBitmap? {
+        val k = key(id, small)
+        cache.get(k)?.let { return it }
+        if (id in missing) return null
+        val opts = BitmapFactory.Options().apply { if (small) inSampleSize = 2 }
+        val bmp = runCatching { ctx.assets.open("dishes/$id.webp").use { BitmapFactory.decodeStream(it, null, opts) } }.getOrNull()
+        if (bmp == null) { missing += id; return null }
+        // загрузить в видеопамять сразу, а не в первом кадре, где картинка появится
+        bmp.prepareToDraw()
+        return bmp.asImageBitmap().also { cache.put(k, it) }
+    }
+    fun cached(id: String, small: Boolean = false): ImageBitmap? = cache.get(key(id, small))
+    fun isMissing(id: String) = id in missing
 }
 
 /** Заранее (в фоне) разжимает картинки, чтобы следующая карточка не тормозила кадр, в котором появляется. */
 @Composable
-fun PrefetchDishImages(ids: List<String>) {
+fun PrefetchDishImages(ids: List<String>, small: Boolean = false) {
     val ctx = LocalContext.current
-    androidx.compose.runtime.LaunchedEffect(ids) {
-        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { ids.forEach { DishImages.load(ctx, it) } }
+    androidx.compose.runtime.LaunchedEffect(ids, small) {
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { ids.forEach { DishImages.load(ctx, it, small) } }
     }
 }
 
+/**
+ * Картинка блюда. Разжимается в фоне: в кадре перехода или прокрутки ничего не декодируется.
+ * Если картинка уже в кеше — сразу на месте; если нет — проявляется за 150 мс поверх подложки.
+ */
 @Composable
-fun DishImage(id: String, modifier: Modifier = Modifier, corner: Dp = 16.dp) {
+fun DishImage(id: String, modifier: Modifier = Modifier, corner: Dp = 16.dp, small: Boolean = false) {
     val ctx = LocalContext.current
-    val img = remember(id) { DishImages.load(ctx, id) }
+    // пока грузится большая — показываем уменьшенную, если она уже есть
+    var img by androidx.compose.runtime.remember(id, small) { androidx.compose.runtime.mutableStateOf(DishImages.cached(id, small) ?: DishImages.cached(id, true)) }
+    val ready = androidx.compose.runtime.remember(id, small) { mutableStateOf(DishImages.cached(id, small) != null) }
+    val alpha = androidx.compose.runtime.remember(id, small) { Animatable(if (img != null) 1f else 0f) }
+    LaunchedEffect(id, small) {
+        if (ready.value) return@LaunchedEffect
+        val full = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { DishImages.load(ctx, id, small) }
+        ready.value = true
+        if (full != null) { img = full; alpha.animateTo(1f, tween(Motion.SHORT, easing = Motion.EmphasizedDecelerate)) }
+    }
     val shape = RoundedCornerShape(corner)
-    if (img != null) {
-        // картинки 896 px ужимаются до ~200: без сглаживания при уменьшении по чёрным контурам шла «рябь»
-        Image(img, contentDescription = null, contentScale = ContentScale.Crop, filterQuality = androidx.compose.ui.graphics.FilterQuality.High, modifier = modifier.clip(shape))
-    } else {
-        Box(modifier.clip(shape).background(Theme.lemon), contentAlignment = Alignment.Center) {
+    Box(modifier.clip(shape).background(Theme.lemon), contentAlignment = Alignment.Center) {
+        val bmp = img
+        if (bmp != null) {
+            // картинки 896 px ужимаются до ~200: без сглаживания при уменьшении по чёрным контурам шла «рябь»
+            Image(bmp, contentDescription = null, contentScale = ContentScale.Crop, filterQuality = androidx.compose.ui.graphics.FilterQuality.High,
+                modifier = Modifier.matchParentSize().graphicsLayer { this.alpha = alpha.value })
+        } else if (ready.value || DishImages.isMissing(id)) {
             Icon(Icons.Outlined.Restaurant, null, tint = Theme.ink)
         }
     }

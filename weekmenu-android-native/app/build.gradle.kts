@@ -13,11 +13,15 @@ android {
         applicationId = "ru.weekmenu.app"
         minSdk = 23
         targetSdk = 35
-        versionCode = 3
-        versionName = "2.1"
+        versionCode = 4
+        versionName = "2.2"
     }
     buildTypes {
+        // переключатель Pro без покупки: в отладке всегда, в релизе — только в тестовой сборке
+        // ./gradlew assembleRelease -PwithSteps -PproToggle
+        debug { buildConfigField("boolean", "PRO_TOGGLE", "true") }
         release {
+            buildConfigField("boolean", "PRO_TOGGLE", if (project.hasProperty("proToggle")) "true" else "false")
             isMinifyEnabled = true
             isShrinkResources = true
             // та же подпись, что у прежних сборок: ставится поверх и сохраняет данные

@@ -121,7 +121,7 @@ fun SwapSheet(env: AppEnv, batchId: Int, onClose: () -> Unit) {
 @Composable
 private fun SwapRow(r: Recipe, cur: Recipe, header: String?, match: Boolean) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Box(Modifier.size(64.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(64.dp), 12.dp) }
+        Box(Modifier.size(64.dp).inked(null, RoundedCornerShape(12.dp), 1.5.dp)) { DishImage(r.id, Modifier.size(64.dp), 12.dp, small = true) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             if (header != null) Text(header, style = Theme.body(12f, FontWeight.Bold, Theme.inkSoft))
             Text(r.name, style = Theme.body(15f, FontWeight.Bold), maxLines = 2, overflow = TextOverflow.Ellipsis)

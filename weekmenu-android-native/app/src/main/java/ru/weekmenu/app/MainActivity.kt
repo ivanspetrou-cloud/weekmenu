@@ -140,6 +140,22 @@ class MainActivity : ComponentActivity() {
     /** Идёт перенос данных из старой веб-версии. */
     private var migrating by mutableStateOf(false)
 
+    /**
+     * Самая высокая частота экрана (90/120 Гц) при том же разрешении. Без этого некоторые оболочки
+     * (Honor, Huawei, Xiaomi) держат приложения не из своего списка на 60 Гц.
+     */
+    private fun preferHighRefreshRate() {
+        if (android.os.Build.VERSION.SDK_INT < 23) return
+        @Suppress("DEPRECATION")
+        val d = (if (android.os.Build.VERSION.SDK_INT >= 30) this.display else windowManager.defaultDisplay) ?: return
+        val cur = d.mode
+        val best = d.supportedModes
+            .filter { it.physicalWidth == cur.physicalWidth && it.physicalHeight == cur.physicalHeight }
+            .maxByOrNull { it.refreshRate } ?: return
+        if (best.refreshRate <= cur.refreshRate + 1f && best.modeId == cur.modeId) return
+        window.attributes = window.attributes.also { it.preferredDisplayModeId = best.modeId }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge(
@@ -150,6 +166,7 @@ class MainActivity : ComponentActivity() {
         // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
         if (!env.nav.started && !migrating) startup()
         env.billing.connect()
+        preferHighRefreshRate()
         setContent {
             val look = ru.weekmenu.app.ui.Look
             look.systemDark = androidx.compose.foundation.isSystemInDarkTheme()

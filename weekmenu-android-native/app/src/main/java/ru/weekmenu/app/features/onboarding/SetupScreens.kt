@@ -528,7 +528,7 @@ fun VariantsScreen(env: AppEnv, header: @Composable () -> Unit) {
                     Row(horizontalArrangement = Arrangement.spacedBy((-10).dp)) {
                         item.images.take(6).forEach { id ->
                             Box(Modifier.size(56.dp).inked(null, RoundedCornerShape(14.dp), 2.dp)) {
-                                DishImage(id, Modifier.fillMaxSize(), 14.dp)
+                                DishImage(id, Modifier.fillMaxSize(), 14.dp, small = true)
                             }
                         }
                     }
