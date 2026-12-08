@@ -30,6 +30,8 @@ final class MenuGenerator {
     private let costRef: Double
     /// Продукты, которые уже лежат дома.
     private let home: Set<String>
+    /// Сколько недель назад блюдо было в меню: 1 — в текущем (его и заменяем).
+    private let ago: [String: Int]
 
     init(planner: Planner, key: String, seed: Int) {
         pl = planner
@@ -46,6 +48,11 @@ final class MenuGenerator {
         kAvg = people.reduce(0) { $0 + Double(Planner.calc($1)?.kcal ?? 1800) } / n
         sh = planner.shares()
         home = Set(planner.state.home)
+        // текущее меню — то, что сейчас заменяем, дальше — недели до него
+        var ago: [String: Int] = [:]
+        for b in planner.state.plan?.batches ?? [] { ago[b.rid] = 1 }
+        for (i, ids) in planner.state.recent.enumerated() { for id in ids where ago[id] == nil { ago[id] = i + 2 } }
+        self.ago = ago
         let av = planner.available()
         costRef = av.reduce(0) { $0 + planner.costPortion($1) / Double(max(60, $1.kcal)) } / Double(max(1, av.count))
         plan = Plan(key: key, seed: seed, start: planner.state.prefs.start, days: Array(repeating: [:], count: 7), batches: [])
@@ -96,6 +103,8 @@ final class MenuGenerator {
         if slot == .b || slot == .s { s -= Double(x.time) / (key == "fast" ? 8 : 18) }
         if let share = sh[slot], share > 0 { s -= abs(log(kAvg * share / Double(max(60, x.kcal)))) * 3.5 }
         if let pm = prevMain, pm.id == x.id { s -= 9 }
+        // недавние недели: чем ближе, тем реже повторяем (любимое всеми всё равно пробьётся)
+        if let a = ago[x.id] { s -= a == 1 ? 7 : a == 2 ? 4.5 : 2.5 }
         if slot == .l && x.isSoup { s += 0.8 }
         if slot == .d && x.isSoup { s -= 0.6 }
         if ctx.minKeeps > 0 && x.keeps < ctx.minKeeps { s -= 60 }

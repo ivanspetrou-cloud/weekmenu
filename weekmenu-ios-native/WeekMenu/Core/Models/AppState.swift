@@ -103,13 +103,29 @@ struct AppState: Codable, Equatable {
     var folders: [Folder] = []
     /// Что уже есть дома: ключи продуктов. Не попадают в список покупок, блюда из них идут в меню первыми.
     var home: [String] = []
+    /// Блюда прошлых недель, новые сначала: генератор реже их повторяет.
+    var recent: [[String]] = []
 
     func vote(_ pid: String, _ rid: String) -> Int { votes[pid]?[rid] ?? 0 }
     func has(_ device: String) -> Bool { kitchen[device] ?? false }
+
+    /// Поставить новое меню, запомнив текущее (храним три недели).
+    mutating func setPlan(_ p: Plan) {
+        func dishes(_ x: Plan?) -> [String] {
+            var out: [String] = []
+            for b in x?.batches ?? [] where !out.contains(b.rid) { out.append(b.rid) }
+            return out
+        }
+        let old = dishes(plan)
+        if !old.isEmpty && old != dishes(p) {
+            recent = Array(([old] + recent).prefix(3))
+        }
+        plan = p
+    }
 }
 
 extension AppState {
-    private enum Keys: String, CodingKey { case version, step, people, kitchen, prefs, votes, plan, checked, extra, folders, home }
+    private enum Keys: String, CodingKey { case version, step, people, kitchen, prefs, votes, plan, checked, extra, folders, home, recent }
 
     /// Ручное чтение: поля, которых нет в старом сохранении (folders, home), берутся по умолчанию,
     /// иначе синтезированный декодер падает и сохранённое меню теряется.
@@ -127,6 +143,7 @@ extension AppState {
         extra = try c.decodeIfPresent([ExtraItem].self, forKey: .extra) ?? d.extra
         folders = (try? c.decodeIfPresent([Folder].self, forKey: .folders)) ?? []
         home = (try? c.decodeIfPresent([String].self, forKey: .home)) ?? []
+        recent = (try? c.decodeIfPresent([[String]].self, forKey: .recent)) ?? []
     }
 
     func encode(to encoder: Encoder) throws {
@@ -142,6 +159,7 @@ extension AppState {
         try c.encode(extra, forKey: .extra)
         try c.encode(folders, forKey: .folders)
         try c.encode(home, forKey: .home)
+        try c.encode(recent, forKey: .recent)
     }
 
     private static var blank: AppState { AppState() }

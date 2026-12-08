@@ -78,7 +78,7 @@ struct PaywallView: View {
 
     private var features: some View {
         VStack(alignment: .leading, spacing: 11) {
-            feature("fork.knife", t("Все 440 рецептов"), t("В бесплатной версии — 150"))
+            feature("fork.knife", t("Все 500+ рецептов"), t("В бесплатной версии — 190"))
             feature("photo.on.rectangle", t("Готовка по шагам с картинками"), t("Каждый шаг крупно, с рисунком — не собьёшься"))
             feature("person.3", t("Вся семья — до 6 человек"), t("В бесплатной версии — двое"))
             feature("chart.bar", t("Меню «Больше белка» и «Быстро и просто»"), t("И белки, жиры, углеводы за каждый день"))

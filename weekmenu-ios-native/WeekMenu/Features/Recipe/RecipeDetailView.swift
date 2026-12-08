@@ -272,7 +272,7 @@ struct RecipeDetailView: View {
                 Image(systemName: "lock.fill").font(.system(size: 19, weight: .bold)).foregroundColor(Theme.ink)
                 Text(t("Рецепт из Pro")).font(Theme.title(19)).foregroundColor(Theme.ink)
             }
-            Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 150 рецептов, и меню собирается из них."))
+            Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 190 рецептов, и меню собирается из них."))
                 .font(Theme.body(14.5)).foregroundColor(Theme.inkSoft).fixedSize(horizontal: false, vertical: true)
             Button(t("Открыть Pro")) { PaywallPresenter.show() }
                 .buttonStyle(PrimaryButtonStyle())

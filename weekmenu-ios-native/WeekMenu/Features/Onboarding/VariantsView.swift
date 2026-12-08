@@ -46,7 +46,7 @@ final class VariantsViewModel: StoreViewModel {
 
     func choose(_ item: Item) {
         update { s in
-            s.plan = item.plan
+            s.setPlan(item.plan)
             s.checked = s.checked.filter { $0.key.hasPrefix("x:") }
         }
         onChosen?()
