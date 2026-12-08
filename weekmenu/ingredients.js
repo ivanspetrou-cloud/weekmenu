@@ -54,6 +54,7 @@ window.ING = {
  pear:['Груши',57,0.4,0.1,15,'fruit',170,'шт'],
  raisins:['Изюм',299,3,0.5,79,'fruit'],
  pineapple:['Ананас консервированный (в соку)',60,0.4,0.1,15,'fruit'],
+ mango:['Манго',60,0.8,0.4,15,'fruit',300,'шт'],
  // Мясо и птица
  chicken:['Куриное филе',110,23,1.5,0,'meat',null,null,'meat poultry'],
  chickenthigh:['Куриное бедро без кожи и кости',125,19.5,5,0,'meat',null,null,'meat poultry'],
@@ -75,6 +76,8 @@ window.ING = {
  milk:['Молоко 1,5%',44,3,1.5,4.8,'dairy',null,null,'dairy'],
  kefir:['Кефир 1%',40,3,1,4,'dairy',null,null,'dairy'],
  yogurt:['Греческий йогурт 2%',73,10,2,3.6,'dairy',null,null,'dairy'],
+ plantmilk:['Растительное молоко (соевое или овсяное)',43,2.3,1.6,4.5,'dairy'],
+ soyyogurt:['Соевый йогурт без сахара',50,4,2.4,2.6,'dairy',null,null,'legume'],
  cottage:['Творог 5%',121,17,5,1.8,'dairy',null,null,'dairy cottage'],
  cheese:['Сыр полутвёрдый',350,25,27,1,'dairy',null,null,'dairy'],
  mozzarella:['Моцарелла',250,22,17,2,'dairy',null,null,'dairy'],
@@ -118,6 +121,7 @@ window.ING = {
  // Бобовые, тофу, орехи
  lentils:['Чечевица красная',358,24,2,60,'legume',null,null,'legume'],
  chickpeas:['Нут консервированный',139,7,2.6,22,'legume',240,'банк.','legume'],
+ hummus:['Хумус',240,7,18,13,'legume',null,null,'legume'],
  beans:['Фасоль красная консерв.',110,7,0.5,20,'legume',240,'банк.','legume'],
  tofu:['Тофу',144,15.5,8.5,2.8,'legume',null,null,'legume'],
  peanutbutter:['Арахисовая паста',588,25,50,20,'legume',null,null,'nuts'],
@@ -140,6 +144,7 @@ window.ING = {
  tomatopaste:['Томатная паста',82,4.3,0.5,19,'sauce'],
  soy:['Соевый соус',53,8,0.6,5,'sauce',null,null,'gluten'],
  honey:['Мёд',304,0.3,0,82,'sauce'],
+ maple:['Кленовый сироп',260,0,0.1,67,'sauce'],
  mustard:['Горчица',66,4,3.3,6,'sauce'],
  coconutmilk:['Кокосовое молоко (лайт)',70,0.7,6.5,2.5,'sauce',400,'банк.'],
  olives:['Оливки',115,0.8,11,6,'sauce'],

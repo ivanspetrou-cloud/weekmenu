@@ -1,0 +1,1653 @@
+{
+ "gf-beef-hash": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь кубиками 1,5 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска для микроволновки, тарелка",
+     "t": "Сложи картофель ({Q potato}) в миску, добавь 2 ст. л. воды, накрой тарелкой и подержи в микроволновке на полной мощности 5–6 мин. Слей воду и дай пару отойти 1 мин.",
+     "ok": "Нож входит в кубик с небольшим усилием — картофель почти готов, но не разваливается.",
+     "why": "Сырой картофель на сковороде жарится 20–25 мин; после микроволновки ему нужно лишь зарумяниться."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей две трети масла ({Q oil 0.67}), выложи картофель в один слой и жарь, переворачивая раз в 3 мин. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые и хрустят со всех сторон.",
+     "warn": "Не мешай постоянно — корочка образуется, только пока картофель лежит неподвижно."
+    },
+    {
+     "t": "Сдвинь картофель к краю, в освободившуюся часть выложи фарш ({Q beefmince}), лук ({Q onion}) и перец ({Q bellpepper}). Жарь, разбивая фарш лопаткой на мелкие кусочки. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Фарш коричневый, без розовых участков, жидкость выпарилась."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), паприку и тимьян, посоли, поперчи и перемешай всё вместе. Прогрей 1 мин.",
+     "ok": "Специи дали аромат, чеснок не потемнел."
+    },
+    {
+     "tool": "Небольшая сковорода",
+     "t": "Во второй сковороде разогрей оставшееся масло ({Q oil 0.33}), разбей яйцо ({Q egg}) и жарь, пока белок не схватится. {FRY 3}",
+     "fire": "mid",
+     "ok": "Белок белый и плотный, желток блестит и дрожит.",
+     "par": "Можно сделать это, пока жарится фарш."
+    },
+    {
+     "t": "Выложи хэш на тарелку, сверху — яичницу, посоли желток и посыпь петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Картофель прилипает — значит, сковорода недостаточно горячая или его рано начали переворачивать: подожди, корочка отойдёт сама. Хэш суховат — добавь 1–2 ст. л. воды и сразу сними с огня.",
+   "swap": "Говяжий фарш — фаршем из индейки. Болгарский перец — кабачком. Готовый хэш без яйца хранится 1–2 дня; яйцо жарь свежим."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and dice into 1.5 cm cubes"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Microwave-safe bowl, plate",
+     "t": "Put the potatoes ({Q potato}) in a bowl with 2 tbsp water, cover with a plate and microwave on full power for 5–6 minutes. Drain and let the steam escape for a minute.",
+     "ok": "A knife goes in with slight resistance — almost cooked but not falling apart.",
+     "why": "Raw potatoes need 20–25 minutes in the pan; par-cooked, they only need to brown."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat two thirds of the oil ({Q oil 0.67}), spread the potatoes in a single layer and fry, turning every 3 minutes. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden and crisp on all sides.",
+     "warn": "Don’t stir constantly — the crust only forms while the potatoes sit still."
+    },
+    {
+     "t": "Push the potatoes to one side and add the mince ({Q beefmince}), onion ({Q onion}) and pepper ({Q bellpepper}) to the free space. Cook, breaking the meat into small pieces. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The beef is brown with no pink left and the liquid has evaporated."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), paprika and thyme, season with salt and pepper and toss everything together. Cook for 1 minute.",
+     "ok": "The spices are fragrant and the garlic hasn’t darkened."
+    },
+    {
+     "tool": "Small skillet",
+     "t": "In a second pan, heat the rest of the oil ({Q oil 0.33}), crack in the egg ({Q egg}) and fry until the white is set. {FRY 3}",
+     "fire": "mid",
+     "ok": "The white is opaque and firm, the yolk glossy and wobbly.",
+     "par": "You can do this while the beef cooks."
+    },
+    {
+     "t": "Spoon the hash onto a plate, top with the egg, salt the yolk and sprinkle with parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Potatoes sticking — the pan wasn’t hot enough or you turned them too soon; wait and they’ll release once crusted. Hash a little dry — add 1–2 tbsp water and take it off the heat.",
+   "swap": "Beef mince — turkey mince. Bell pepper — zucchini. The hash without the egg keeps 1–2 days; fry the egg fresh."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Mikrowellenfeste Schüssel, Teller",
+     "t": "Die Kartoffeln ({Q potato}) mit 2 EL Wasser in eine Schüssel geben, mit einem Teller abdecken und 5–6 Minuten bei voller Leistung in der Mikrowelle garen. Abgießen und 1 Minute ausdampfen lassen.",
+     "ok": "Ein Messer gleitet mit leichtem Widerstand hinein — fast gar, aber nicht zerfallen.",
+     "why": "Rohe Kartoffeln brauchen in der Pfanne 20–25 Minuten, vorgegart müssen sie nur noch bräunen."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Zwei Drittel des Öls ({Q oil 0.67}) erhitzen, die Kartoffeln in einer Lage hineingeben und alle 3 Minuten wenden. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind rundum goldbraun und knusprig.",
+     "warn": "Nicht ständig rühren — eine Kruste bildet sich nur, wenn die Kartoffeln ruhig liegen."
+    },
+    {
+     "t": "Die Kartoffeln zur Seite schieben, Hackfleisch ({Q beefmince}), Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) in die freie Stelle geben und braten, dabei das Fleisch klein zerteilen. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist braun, nirgends mehr rosa, die Flüssigkeit ist verdampft."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Paprikapulver und Thymian zugeben, salzen, pfeffern und alles vermengen. 1 Minute weiterbraten.",
+     "ok": "Die Gewürze duften, der Knoblauch ist nicht dunkel geworden."
+    },
+    {
+     "tool": "Kleine Pfanne",
+     "t": "In einer zweiten Pfanne das restliche Öl ({Q oil 0.33}) erhitzen, das Ei ({Q egg}) hineinschlagen und braten, bis das Eiweiß gestockt ist. {FRY 3}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist weiß und fest, das Eigelb glänzt und wackelt.",
+     "par": "Das geht gut, während das Hackfleisch brät."
+    },
+    {
+     "t": "Den Hash auf einen Teller geben, das Spiegelei darauflegen, das Eigelb salzen und mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Kartoffeln kleben fest — die Pfanne war nicht heiß genug oder es wurde zu früh gewendet; abwarten, mit Kruste lösen sie sich von selbst. Hash zu trocken — 1–2 EL Wasser zugeben und vom Herd nehmen.",
+   "swap": "Rinderhack — Putenhack. Paprika — Zucchini. Ohne Ei hält sich der Hash 1–2 Tage; das Ei frisch braten."
+  }
+ },
+ "gf-chicken-paprika-rice": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет почти прозрачной"
+    ],
+    [
+     "chicken",
+     "обсуши и нарежь полосками толщиной 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками 1 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиками"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Сложи рис ({Q rice}) в кастрюлю, влей {ML 140} воды, добавь бульонный порошок ({Q bouillon}) и щепотку соли. Доведи до кипения, накрой крышкой и вари на слабом огне 12 мин.",
+     "fire": "low",
+     "ok": "Вода впиталась, рисинки мягкие и отдельные.",
+     "warn": "Не открывай крышку, пока рис варится, — пар нужен для готовности."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять 5 мин под крышкой, затем разрыхли вилкой.",
+     "par": "Пока рис варится и отдыхает, обжарь курицу и овощи."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и обжарь курицу ({Q chicken}) в один слой, переворачивая один раз. {FRY 6} Посоли, посыпь паприкой и переложи на тарелку.",
+     "fire": "midhigh",
+     "ok": "Полоски золотистые снаружи, на разрезе белые, без розового.",
+     "why": "Если выложить курицу горкой, она пустит сок и потушится, а не обжарится."
+    },
+    {
+     "t": "На оставшемся масле ({Q oil 0.5}) пассеруй лук ({Q onion}) 2 мин, затем добавь перец ({Q bellpepper}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Перец стал ярким и мягким, но ещё хрустит на зубах."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), томатную пасту ({Q tomatopaste}) и паприку, перемешай и прогрей 1 мин.",
+     "ok": "Паста потемнела на тон и обволокла овощи.",
+     "warn": "Паприка горчит, если пригорит, — держи огонь средним."
+    },
+    {
+     "t": "Добавь горошек ({Q peas}) и рис, перемешай и жарь 2–3 мин. Верни курицу с соком, всыпь зелёный лук ({Q greenonion}) и петрушку ({Q parsley}), посоли и поперчи.",
+     "fire": "midhigh",
+     "ok": "Рис равномерно окрасился, всё горячее, горошек ярко-зелёный."
+    }
+   ],
+   "fix": "Рис слипся — в следующий раз промывай его лучше; сейчас обжарь на сильном огне без помешивания 1–2 мин. Пресно — добавь соль, щепотку паприки и пару капель лимонного сока.",
+   "swap": "Куриную грудку — бёдрами. Горошек — кукурузой. Любители могут подать с ложкой сметаны (тогда блюдо не безмолочное). Бульонный кубик выбирай с пометкой «без глютена»."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs almost clear"
+    ],
+    [
+     "chicken",
+     "pat dry and cut into 1 cm strips"
+    ],
+    [
+     "bellpepper",
+     "cut into 1 cm strips"
+    ],
+    [
+     "onion",
+     "dice"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Put the rice ({Q rice}) in a saucepan with {ML 140} water, the stock powder ({Q bouillon}) and a pinch of salt. Bring to a boil, cover and cook over low heat for 12 minutes.",
+     "fire": "low",
+     "ok": "The water is absorbed and the grains are tender and separate.",
+     "warn": "Keep the lid on while it cooks — the steam finishes the rice."
+    },
+    {
+     "t": "Take the rice off the heat, let it stand covered for 5 minutes, then fluff with a fork.",
+     "par": "While the rice cooks and rests, fry the chicken and vegetables."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and fry the chicken ({Q chicken}) in a single layer, turning once. {FRY 6} Season with salt and paprika and move to a plate.",
+     "fire": "midhigh",
+     "ok": "The strips are golden outside and white with no pink inside.",
+     "why": "Piled up, the chicken releases juice and stews instead of browning."
+    },
+    {
+     "t": "In the remaining oil ({Q oil 0.5}), cook the onion ({Q onion}) for 2 minutes, then add the peppers ({Q bellpepper}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The peppers are bright and soft but still have some bite."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), tomato paste ({Q tomatopaste}) and paprika, stir and cook for 1 minute.",
+     "ok": "The paste has darkened a shade and coats the vegetables.",
+     "warn": "Paprika turns bitter if it scorches — keep the heat at medium."
+    },
+    {
+     "t": "Add the peas ({Q peas}) and rice, stir and fry for 2–3 minutes. Return the chicken with its juices, add the spring onions ({Q greenonion}) and parsley ({Q parsley}) and season with salt and pepper.",
+     "fire": "midhigh",
+     "ok": "The rice is evenly coloured, everything is hot and the peas are bright green."
+    }
+   ],
+   "fix": "Rice clumpy — rinse it better next time; for now fry over high heat without stirring for 1–2 minutes. Bland — add salt, a pinch of paprika and a few drops of lemon juice.",
+   "swap": "Chicken breast — thighs. Peas — sweetcorn. Serve with a spoonful of sour cream if you like (then it isn’t dairy-free). Choose a stock powder labelled gluten-free."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser fast klar ist"
+    ],
+    [
+     "chicken",
+     "trocken tupfen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "onion",
+     "würfeln"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 140} Wasser, dem Brühpulver ({Q bouillon}) und einer Prise Salz in einen Topf geben. Aufkochen, zudecken und bei kleiner Hitze 12 Minuten garen.",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, die Körner sind weich und locker.",
+     "warn": "Den Deckel beim Garen geschlossen lassen — der Dampf gart den Reis fertig."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen, zugedeckt 5 Minuten quellen lassen und mit einer Gabel auflockern.",
+     "par": "Während der Reis gart und quillt, Hähnchen und Gemüse braten."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und das Hähnchen ({Q chicken}) in einer Lage braten, dabei einmal wenden. {FRY 6} Salzen, mit Paprikapulver bestreuen und auf einen Teller geben.",
+     "fire": "midhigh",
+     "ok": "Die Streifen sind außen goldbraun und innen weiß, ohne Rosa.",
+     "why": "Aufgehäuft gibt das Fleisch Saft ab und dünstet, statt zu bräunen."
+    },
+    {
+     "t": "Im restlichen Öl ({Q oil 0.5}) die Zwiebel ({Q onion}) 2 Minuten andünsten, dann die Paprika ({Q bellpepper}) zugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Paprika leuchtet, ist weich, hat aber noch Biss."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Tomatenmark ({Q tomatopaste}) und Paprikapulver einrühren und 1 Minute anschwitzen.",
+     "ok": "Das Tomatenmark ist eine Spur dunkler und überzieht das Gemüse.",
+     "warn": "Paprikapulver wird bitter, wenn es verbrennt — bei mittlerer Hitze bleiben."
+    },
+    {
+     "t": "Erbsen ({Q peas}) und Reis zugeben, umrühren und 2–3 Minuten braten. Das Hähnchen mit dem Bratensaft zurückgeben, Frühlingszwiebeln ({Q greenonion}) und Petersilie ({Q parsley}) untermischen, salzen und pfeffern.",
+     "fire": "midhigh",
+     "ok": "Der Reis ist gleichmäßig gefärbt, alles ist heiß, die Erbsen sind leuchtend grün."
+    }
+   ],
+   "fix": "Reis klebt — beim nächsten Mal gründlicher waschen; jetzt 1–2 Minuten bei starker Hitze ohne Rühren braten. Fad — Salz, eine Prise Paprikapulver und ein paar Tropfen Zitronensaft.",
+   "swap": "Hähnchenbrust — Hähnchenschenkel. Erbsen — Mais. Wer mag, serviert einen Klecks Schmand dazu (dann nicht mehr milchfrei). Brühpulver mit dem Hinweis „glutenfrei“ wählen."
+  }
+ },
+ "gf-larb-gai": {
+  "ru": {
+   "prep": [
+    [
+     "redonion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "mint",
+     "сорви листья и крупно наруби"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ],
+    [
+     "lime",
+     "выжми сок"
+    ],
+    [
+     "lettuce",
+     "разбери на листья, промой и обсуши"
+    ],
+    [
+     "cucumber",
+     "нарежь брусками"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Отложи из риса десятую часть ({Q rice 0.1}) для порошка. Остальной рис ({Q rice 0.9}) промой, залей {ML 130} воды, доведи до кипения, накрой и вари на слабом огне 12 мин, затем дай постоять 5 мин под крышкой.",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Пока варится рис, сделай рисовый порошок и нарежь зелень."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Обжарь отложенный рис на сухой сковороде, постоянно встряхивая, 4–5 мин.",
+     "fire": "mid",
+     "ok": "Зёрна тёмно-золотистые, пахнут попкорном и орехом.",
+     "warn": "Последняя минута решает: светлый рис не даст вкуса, а подгоревший горчит."
+    },
+    {
+     "tool": "Ступка или кофемолка",
+     "t": "Пересыпь рис на тарелку, остуди 2 мин и измельчи в ступке или кофемолке.",
+     "ok": "Получился крупный порошок, как кукурузная крупа, с отдельными кусочками.",
+     "why": "Именно мелкие хрустящие крупинки дают ларбу ореховый вкус и связывают заправку."
+    },
+    {
+     "t": "Выложи фарш ({Q chickenmince}) в ту же сковороду, влей 2–3 ст. л. воды и готовь без масла, разбивая лопаткой на мелкую крошку. {FRY 5}",
+     "fire": "mid",
+     "ok": "Розового цвета нигде нет, фарш рассыпчатый, на дне осталось чуть-чуть сока.",
+     "why": "Вода не даёт фаршу слипнуться в комки, и он остаётся нежным — так делают в Таиланде."
+    },
+    {
+     "t": "Сними с огня и дай остыть 2 мин. Вмешай рыбный соус ({Q fishsauce}), сок лайма ({Q lime}), сахар ({Q sugar}) и хлопья чили.",
+     "why": "В кипящем фарше лайм теряет свежесть, а рисовый порошок размокает."
+    },
+    {
+     "t": "Добавь красный лук ({Q redonion}), зелёный лук ({Q greenonion}), мяту ({Q mint}), кинзу ({Q cilantro}) и рисовый порошок и перемешай. Попробуй и при необходимости добавь лайма или рыбного соуса.",
+     "ok": "Вкус яркий: сначала кислый и солёный, потом острый, мята освежает."
+    },
+    {
+     "t": "Подавай тёплым с рисом, листьями салата ({Q lettuce}) и огурцом ({Q cucumber}) — ларб удобно заворачивать в лист."
+    }
+   ],
+   "fix": "Слишком солёно — добавь сок лайма и щепотку сахара. Пресно — ещё немного рыбного соуса. Слишком остро — больше огурца и риса на тарелке.",
+   "swap": "Куриный фарш — фаршем из индейки или свинины. Красный лук — шалотом. Рыбный соус проверь по этикетке: в некоторых марках есть пшеничные добавки."
+  },
+  "en": {
+   "prep": [
+    [
+     "redonion",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "mint",
+     "pick the leaves and chop roughly"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ],
+    [
+     "lime",
+     "juice"
+    ],
+    [
+     "lettuce",
+     "separate the leaves, wash and dry"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Set aside a tenth of the rice ({Q rice 0.1}) for the powder. Rinse the rest ({Q rice 0.9}), add {ML 130} water, bring to a boil, cover and cook over low heat for 12 minutes, then let it stand covered for 5 minutes.",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "While the rice cooks, make the rice powder and prep the herbs."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Toast the reserved rice in a dry pan, shaking constantly, for 4–5 minutes.",
+     "fire": "mid",
+     "ok": "The grains are deep golden and smell of popcorn and nuts.",
+     "warn": "The last minute matters: pale rice adds no flavour, burnt rice is bitter."
+    },
+    {
+     "tool": "Mortar and pestle or spice grinder",
+     "t": "Tip the rice onto a plate, cool for 2 minutes and grind in a mortar or spice grinder.",
+     "ok": "A coarse powder, like polenta, with a few bigger bits.",
+     "why": "Those small crunchy bits give larb its nutty flavour and bind the dressing."
+    },
+    {
+     "t": "Put the mince ({Q chickenmince}) in the same pan with 2–3 tbsp water and cook without oil, breaking it into fine crumbs. {FRY 5}",
+     "fire": "mid",
+     "ok": "No pink anywhere, the mince is crumbly and just a little juice is left.",
+     "why": "The water keeps the mince from clumping and keeps it tender — the Thai way."
+    },
+    {
+     "t": "Take off the heat and cool for 2 minutes. Stir in the fish sauce ({Q fishsauce}), lime juice ({Q lime}), sugar ({Q sugar}) and chili flakes.",
+     "why": "Piping-hot mince dulls the lime and turns the rice powder soggy."
+    },
+    {
+     "t": "Add the red onion ({Q redonion}), spring onions ({Q greenonion}), mint ({Q mint}), coriander ({Q cilantro}) and rice powder and toss. Taste and add more lime or fish sauce if needed.",
+     "ok": "Bright flavour: sour and salty first, then heat, with fresh mint."
+    },
+    {
+     "t": "Serve warm with the rice, lettuce leaves ({Q lettuce}) and cucumber ({Q cucumber}) — larb is good wrapped in a leaf."
+    }
+   ],
+   "fix": "Too salty — add lime juice and a pinch of sugar. Flat — a little more fish sauce. Too hot — more cucumber and rice on the plate.",
+   "swap": "Chicken mince — turkey or pork mince. Red onion — shallots. Check the fish sauce label: some brands contain wheat."
+  },
+  "de": {
+   "prep": [
+    [
+     "redonion",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "mint",
+     "Blätter abzupfen und grob hacken"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ],
+    [
+     "lime",
+     "auspressen"
+    ],
+    [
+     "lettuce",
+     "in Blätter teilen, waschen und trocken schleudern"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Ein Zehntel des Reises ({Q rice 0.1}) für das Pulver beiseitestellen. Den Rest ({Q rice 0.9}) waschen, mit {ML 130} Wasser aufkochen, zudecken und bei kleiner Hitze 12 Minuten garen, dann zugedeckt 5 Minuten quellen lassen.",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Während der Reis gart, das Reispulver herstellen und die Kräuter vorbereiten."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Den beiseitegestellten Reis in einer trockenen Pfanne unter ständigem Schwenken 4–5 Minuten rösten.",
+     "fire": "mid",
+     "ok": "Die Körner sind tief goldbraun und duften nach Popcorn und Nüssen.",
+     "warn": "Die letzte Minute entscheidet: blasser Reis bringt keinen Geschmack, verbrannter wird bitter."
+    },
+    {
+     "tool": "Mörser oder Gewürzmühle",
+     "t": "Den Reis auf einen Teller geben, 2 Minuten abkühlen lassen und im Mörser oder in der Gewürzmühle mahlen.",
+     "ok": "Ein grobes Pulver wie Polenta, mit einzelnen größeren Stückchen.",
+     "why": "Gerade die knusprigen Stückchen geben Larb den nussigen Geschmack und binden das Dressing."
+    },
+    {
+     "t": "Das Hackfleisch ({Q chickenmince}) mit 2–3 EL Wasser in dieselbe Pfanne geben und ohne Öl garen, dabei fein zerkrümeln. {FRY 5}",
+     "fire": "mid",
+     "ok": "Nirgends mehr Rosa, das Hack ist krümelig, nur noch wenig Saft in der Pfanne.",
+     "why": "Das Wasser verhindert Klumpen und hält das Fleisch zart — so macht man es in Thailand."
+    },
+    {
+     "t": "Vom Herd nehmen und 2 Minuten abkühlen lassen. Fischsoße ({Q fishsauce}), Limettensaft ({Q lime}), Zucker ({Q sugar}) und Chiliflocken einrühren.",
+     "why": "Im kochend heißen Hack verliert die Limette ihre Frische und das Reispulver weicht auf."
+    },
+    {
+     "t": "Rote Zwiebel ({Q redonion}), Frühlingszwiebeln ({Q greenonion}), Minze ({Q mint}), Koriander ({Q cilantro}) und Reispulver untermischen. Abschmecken und nach Bedarf mehr Limette oder Fischsoße zugeben.",
+     "ok": "Kräftiger Geschmack: zuerst sauer und salzig, dann scharf, die Minze erfrischt."
+    },
+    {
+     "t": "Lauwarm mit Reis, Salatblättern ({Q lettuce}) und Gurke ({Q cucumber}) servieren — Larb lässt sich gut in ein Salatblatt wickeln."
+    }
+   ],
+   "fix": "Zu salzig — Limettensaft und eine Prise Zucker zugeben. Fad — etwas mehr Fischsoße. Zu scharf — mehr Gurke und Reis dazu.",
+   "swap": "Hähnchenhack — Puten- oder Schweinehack. Rote Zwiebel — Schalotten. Bei der Fischsoße aufs Etikett schauen: Manche Marken enthalten Weizen."
+  }
+ },
+ "gf-turkey-piccata": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь кусками 3 см"
+    ],
+    [
+     "turkey",
+     "нарежь поперёк волокон пластинами 1 см"
+    ],
+    [
+     "lemon",
+     "выжми сок"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульонный порошок в 80 мл горячей воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной подсоленной водой и доведи до кипения. {BOIL 15}",
+     "sub": [
+      "За 5 мин до конца добавь стручковую фасоль ({Q greenbeans})."
+     ],
+     "fire": "mid",
+     "ok": "Нож легко входит в картофель, фасоль ярко-зелёная и мягкая.",
+     "par": "Пока варится картофель, отбей и обжарь индейку."
+    },
+    {
+     "tool": "Плёнка, скалка",
+     "t": "Положи пластины индейки ({Q turkey}) между двумя листами плёнки и отбей скалкой или дном сковороды до толщины 5 мм.",
+     "why": "Тонкое мясо готово за 4 мин и остаётся сочным; толстое пересохнет снаружи, пока прожарится внутри."
+    },
+    {
+     "t": "Посоли, поперчи и обваляй индейку в крахмале ({Q starch}), хорошо стряхни лишнее.",
+     "warn": "Обваливай прямо перед жаркой — от влаги мяса крахмал намокает и не даёт корочки."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь индейку в один слой, по 2 мин с каждой стороны. {FRY 4} Переложи на тарелку.",
+     "fire": "high",
+     "ok": "Отбивные золотистые, на разрезе белые, без розового."
+    },
+    {
+     "t": "Убавь огонь, добавь чеснок ({Q garlic}) на 30 секунд, затем влей бульон, сок лимона ({Q lemon}) и всыпь каперсы ({Q capers}). Соскреби лопаткой пригар со дна и уваривай 2 мин.",
+     "fire": "mid",
+     "ok": "Соус слегка загустел и стал глянцевым.",
+     "why": "Крахмал с отбивных, оставшийся на сковороде, сам загущает соус."
+    },
+    {
+     "t": "Верни индейку вместе с выделившимся соком в соус и прогрей 1 мин, переворачивая. Посыпь петрушкой ({Q parsley}). Подавай с картофелем и фасолью, полив соусом."
+    }
+   ],
+   "fix": "Соус слишком кислый — добавь 1–2 ст. л. воды. Слишком жидкий — уваривай ещё минуту. Индейка жёсткая — отбивай тоньше и не держи на огне дольше 2 мин с каждой стороны.",
+   "swap": "Индейку — куриной грудкой. Для более сливочного соуса добавь в конце 10 г сливочного масла (тогда блюдо не безмолочное). Бульонный порошок бери с пометкой «без глютена»."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and cut into 3 cm chunks"
+    ],
+    [
+     "turkey",
+     "slice across the grain 1 cm thick"
+    ],
+    [
+     "lemon",
+     "juice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Dissolve the stock powder in 80 ml hot water."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold salted water and bring to a boil. {BOIL 15}",
+     "sub": [
+      "Add the green beans ({Q greenbeans}) for the last 5 minutes."
+     ],
+     "fire": "mid",
+     "ok": "A knife slides easily into the potatoes; the beans are bright green and tender.",
+     "par": "While the potatoes cook, pound and fry the turkey."
+    },
+    {
+     "tool": "Cling film, rolling pin",
+     "t": "Put the turkey slices ({Q turkey}) between two sheets of cling film and pound them to 5 mm with a rolling pin or the base of a pan.",
+     "why": "Thin meat cooks in 4 minutes and stays juicy; thick pieces dry out outside before the middle is done."
+    },
+    {
+     "t": "Season with salt and pepper and dust with the cornstarch ({Q starch}), shaking off the excess well.",
+     "warn": "Dust right before frying — moisture from the meat soaks the starch and stops it crisping."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and fry the turkey in a single layer, 2 minutes per side. {FRY 4} Move to a plate.",
+     "fire": "high",
+     "ok": "The cutlets are golden and white inside with no pink."
+    },
+    {
+     "t": "Lower the heat, add the garlic ({Q garlic}) for 30 seconds, then pour in the stock and lemon juice ({Q lemon}) and add the capers ({Q capers}). Scrape up the browned bits and simmer for 2 minutes.",
+     "fire": "mid",
+     "ok": "The sauce has thickened slightly and looks glossy.",
+     "why": "The starch left in the pan from the cutlets thickens the sauce on its own."
+    },
+    {
+     "t": "Return the turkey and its juices to the sauce and heat for 1 minute, turning. Sprinkle with parsley ({Q parsley}). Serve with the potatoes and beans, spooning over the sauce."
+    }
+   ],
+   "fix": "Sauce too sharp — add 1–2 tbsp water. Too thin — simmer a minute longer. Turkey tough — pound it thinner and don’t cook it more than 2 minutes per side.",
+   "swap": "Turkey — chicken breast. For a richer sauce, stir in 10 g butter at the end (then it isn’t dairy-free). Choose a stock powder labelled gluten-free."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen und in 3 cm große Stücke schneiden"
+    ],
+    [
+     "turkey",
+     "quer zur Faser in 1 cm dicke Scheiben schneiden"
+    ],
+    [
+     "lemon",
+     "auspressen"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Das Brühpulver in 80 ml heißem Wasser auflösen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Salzwasser bedecken und aufkochen. {BOIL 15}",
+     "sub": [
+      "Die grünen Bohnen ({Q greenbeans}) für die letzten 5 Minuten zugeben."
+     ],
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht in die Kartoffeln, die Bohnen sind leuchtend grün und weich.",
+     "par": "Während die Kartoffeln garen, die Pute plattieren und braten."
+    },
+    {
+     "tool": "Frischhaltefolie, Nudelholz",
+     "t": "Die Putenscheiben ({Q turkey}) zwischen zwei Lagen Frischhaltefolie legen und mit einem Nudelholz oder Topfboden auf 5 mm plattieren.",
+     "why": "Dünnes Fleisch ist in 4 Minuten gar und bleibt saftig; dicke Stücke werden außen trocken, bevor sie innen gar sind."
+    },
+    {
+     "t": "Salzen, pfeffern, mit der Speisestärke ({Q starch}) bestäuben und überschüssige gut abklopfen.",
+     "warn": "Erst direkt vor dem Braten bestäuben — sonst zieht die Stärke Feuchtigkeit und wird nicht knusprig."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Pute in einer Lage pro Seite 2 Minuten braten. {FRY 4} Auf einen Teller geben.",
+     "fire": "high",
+     "ok": "Die Schnitzel sind goldbraun und innen weiß, ohne Rosa."
+    },
+    {
+     "t": "Die Hitze reduzieren, den Knoblauch ({Q garlic}) 30 Sekunden anschwitzen, dann Brühe und Zitronensaft ({Q lemon}) angießen und die Kapern ({Q capers}) zugeben. Den Bratsatz lösen und 2 Minuten köcheln.",
+     "fire": "mid",
+     "ok": "Die Soße hat leicht gebunden und glänzt.",
+     "why": "Die Stärke vom Fleisch, die in der Pfanne bleibt, bindet die Soße von selbst."
+    },
+    {
+     "t": "Die Pute mit dem ausgetretenen Saft zurück in die Soße geben und unter Wenden 1 Minute erhitzen. Mit Petersilie ({Q parsley}) bestreuen. Mit Kartoffeln und Bohnen servieren und die Soße darübergeben."
+    }
+   ],
+   "fix": "Soße zu sauer — 1–2 EL Wasser zugeben. Zu dünn — eine Minute länger köcheln. Pute zäh — dünner plattieren und pro Seite höchstens 2 Minuten braten.",
+   "swap": "Pute — Hähnchenbrust. Für eine vollere Soße zum Schluss 10 g Butter einrühren (dann nicht mehr milchfrei). Brühpulver mit dem Hinweis „glutenfrei“ wählen."
+  }
+ },
+ "gf-sweetpotato-beef": {
+  "ru": {
+   "prep": [
+    [
+     "sweetpotato",
+     "вымой щёткой и обсуши"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Тарелка, вилка",
+     "t": "Проколи батат ({Q sweetpotato}) вилкой 6–8 раз со всех сторон, положи на тарелку и готовь в микроволновке на полной мощности 10–12 мин, перевернув на середине.",
+     "ok": "Батат мягкий при нажатии, нож входит в самую толстую часть без сопротивления.",
+     "par": "Пока готовится батат, сделай начинку.",
+     "warn": "Не пропускай проколы — пар внутри может разорвать кожицу."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) 3 мин. Добавь фарш ({Q beefmince}) и жарь, разбивая лопаткой на мелкие кусочки. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Фарш коричневый, без розового, жидкость выпарилась."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), зиру, паприку, хлопья чили и томатную пасту ({Q tomatopaste}) и прогрей, помешивая, 1 мин.",
+     "fire": "mid",
+     "ok": "Специи дали аромат, паста обволокла фарш."
+    },
+    {
+     "t": "Всыпь фасоль ({Q blackbeans}), влей 60 мл воды и прогрей 3 мин. Посоли и поперчи.",
+     "ok": "Начинка сочная и держится на ложке, жидкость не растекается."
+    },
+    {
+     "t": "Смешай авокадо ({Q avocado}) с соком лайма ({Q lime}) и щепоткой соли.",
+     "why": "Лайм не даёт авокадо потемнеть и добавляет свежести к острому фаршу."
+    },
+    {
+     "t": "Разрежь батат вдоль, не дорезая до конца, раздвинь половинки и разрыхли мякоть вилкой, посоли. Выложи фарш, сверху — авокадо и кинзу ({Q cilantro})."
+    }
+   ],
+   "fix": "Батат твёрдый в середине — добавь ещё 2–3 мин в микроволновке. Начинка суховата — 2–3 ст. л. воды. Хочешь хрустящую кожицу — после микроволновки подержи батат 10 мин в духовке при 220 °C.",
+   "swap": "Говяжий фарш — фаршем из индейки. Чёрную фасоль — красной. Без микроволновки: запекай батат при 200 °C 45–50 мин. Для небезмолочного варианта — ложка сметаны или тёртый сыр сверху."
+  },
+  "en": {
+   "prep": [
+    [
+     "sweetpotato",
+     "scrub and pat dry"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "avocado",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Plate, fork",
+     "t": "Prick the sweet potato ({Q sweetpotato}) 6–8 times all over with a fork, put it on a plate and microwave on full power for 10–12 minutes, turning halfway.",
+     "ok": "The potato gives when pressed and a knife slides into the thickest part without resistance.",
+     "par": "While it cooks, make the filling.",
+     "warn": "Don’t skip the pricking — trapped steam can split the skin."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) for 3 minutes. Add the mince ({Q beefmince}) and brown it, breaking it into small pieces. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The beef is brown with no pink and the liquid has evaporated."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), cumin, paprika, chili flakes and tomato paste ({Q tomatopaste}) and cook, stirring, for 1 minute.",
+     "fire": "mid",
+     "ok": "The spices are fragrant and the paste coats the meat."
+    },
+    {
+     "t": "Stir in the beans ({Q blackbeans}) and 60 ml water and simmer for 3 minutes. Season with salt and pepper.",
+     "ok": "The filling is juicy and holds on a spoon without running."
+    },
+    {
+     "t": "Toss the avocado ({Q avocado}) with the lime juice ({Q lime}) and a pinch of salt.",
+     "why": "Lime stops the avocado browning and freshens the spicy beef."
+    },
+    {
+     "t": "Cut the sweet potato lengthwise without cutting all the way through, open it up and fluff the flesh with a fork; salt it. Spoon in the beef and top with the avocado and coriander ({Q cilantro})."
+    }
+   ],
+   "fix": "Sweet potato still hard in the middle — another 2–3 minutes in the microwave. Filling dry — 2–3 tbsp water. For crisp skin, give the microwaved potato 10 minutes in a 220 °C oven.",
+   "swap": "Beef mince — turkey mince. Black beans — kidney beans. No microwave: bake at 200 °C for 45–50 minutes. Not dairy-free? A spoonful of sour cream or grated cheese on top."
+  },
+  "de": {
+   "prep": [
+    [
+     "sweetpotato",
+     "gründlich waschen und trocken tupfen"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "avocado",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Teller, Gabel",
+     "t": "Die Süßkartoffel ({Q sweetpotato}) rundum 6–8-mal mit einer Gabel einstechen, auf einen Teller legen und bei voller Leistung 10–12 Minuten in der Mikrowelle garen, nach der Hälfte wenden.",
+     "ok": "Die Süßkartoffel gibt auf Druck nach, ein Messer gleitet ohne Widerstand in die dickste Stelle.",
+     "par": "Währenddessen die Füllung zubereiten.",
+     "warn": "Das Einstechen nicht vergessen — sonst kann der Dampf die Schale aufplatzen lassen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) 3 Minuten andünsten. Das Hackfleisch ({Q beefmince}) zugeben und krümelig anbraten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Das Fleisch ist braun, ohne Rosa, die Flüssigkeit ist verdampft."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Kreuzkümmel, Paprikapulver, Chiliflocken und Tomatenmark ({Q tomatopaste}) zugeben und unter Rühren 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Gewürze duften, das Tomatenmark überzieht das Fleisch."
+    },
+    {
+     "t": "Bohnen ({Q blackbeans}) und 60 ml Wasser einrühren und 3 Minuten köcheln. Salzen und pfeffern.",
+     "ok": "Die Füllung ist saftig und bleibt auf dem Löffel, ohne zu zerlaufen."
+    },
+    {
+     "t": "Die Avocado ({Q avocado}) mit Limettensaft ({Q lime}) und einer Prise Salz mischen.",
+     "why": "Die Limette verhindert, dass die Avocado braun wird, und bringt Frische zum würzigen Hack."
+    },
+    {
+     "t": "Die Süßkartoffel längs einschneiden, ohne sie ganz zu teilen, aufklappen und das Fruchtfleisch mit einer Gabel auflockern; salzen. Das Hackfleisch hineingeben, Avocado und Koriander ({Q cilantro}) darauf verteilen."
+    }
+   ],
+   "fix": "Süßkartoffel in der Mitte noch fest — weitere 2–3 Minuten in die Mikrowelle. Füllung zu trocken — 2–3 EL Wasser. Für eine knusprige Schale die Süßkartoffel nach der Mikrowelle 10 Minuten bei 220 °C in den Ofen geben.",
+   "swap": "Rinderhack — Putenhack. Schwarze Bohnen — Kidneybohnen. Ohne Mikrowelle: bei 200 °C 45–50 Minuten backen. Nicht milchfrei? Ein Klecks Schmand oder geriebener Käse obendrauf."
+  }
+ },
+ "gf-turkey-chili": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "corn",
+     "слей жидкость"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками перед подачей"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля или сотейник с толстым дном, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) и перец ({Q bellpepper}) около 5 мин.",
+     "fire": "mid",
+     "ok": "Лук прозрачный, перец мягкий."
+    },
+    {
+     "t": "Добавь фарш ({Q turkeymince}) и жарь 5–6 мин, разбивая лопаткой на мелкие кусочки.",
+     "fire": "midhigh",
+     "ok": "Фарш без розового, жидкость выпарилась, на дне появились румяные следы.",
+     "why": "Индейка постнее говядины — подрумяненный фарш даёт чили глубину вкуса."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), зиру, паприку, кориандр, травы, хлопья чили и томатную пасту ({Q tomatopaste}) и прогрей, помешивая, 1 мин.",
+     "fire": "mid",
+     "ok": "Специи дали аромат, паста потемнела.",
+     "warn": "Специи пригорают за секунды — если дно темнеет, сразу переходи к следующему шагу."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), фасоль ({Q blackbeans}), кукурузу ({Q corn}) и {ML 100} воды, разомни крупные томаты лопаткой и доведи до кипения.",
+     "fire": "high"
+    },
+    {
+     "t": "Убавь огонь и вари без крышки 15–20 мин, иногда помешивая.",
+     "fire": "low",
+     "ok": "Чили загустело: ложка оставляет на дне дорожку, которая медленно затягивается.",
+     "why": "Без крышки лишняя вода испаряется, и вкус концентрируется."
+    },
+    {
+     "t": "Посоли и поперчи. Разложи по тарелкам и добавь авокадо ({Q avocado}), кинзу ({Q cilantro}) и дольку лайма ({Q lime})."
+    }
+   ],
+   "fix": "Слишком густое — добавь немного воды. Кисловато — щепотка сахара. Пресно — соль, сок лайма и ещё щепотка зиры. Хочешь острее — больше хлопьев чили.",
+   "swap": "Чёрную фасоль — красной. Индейку — куриным фаршем. Готовые смеси «чили» иногда содержат пшеничную муку — смешивай специи сам. Для небезмолочного варианта — сметана и тёртый чеддер. Хранится 4 дня, хорошо замораживается."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "avocado",
+     "dice just before serving"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy pot or sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) and pepper ({Q bellpepper}) for about 5 minutes.",
+     "fire": "mid",
+     "ok": "The onion is translucent and the pepper soft."
+    },
+    {
+     "t": "Add the mince ({Q turkeymince}) and cook for 5–6 minutes, breaking it into small pieces.",
+     "fire": "midhigh",
+     "ok": "No pink left, the liquid has evaporated and there are browned bits on the base.",
+     "why": "Turkey is leaner than beef — browning it gives the chili depth."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), cumin, paprika, coriander, herbs, chili flakes and tomato paste ({Q tomatopaste}) and cook, stirring, for 1 minute.",
+     "fire": "mid",
+     "ok": "The spices are fragrant and the paste has darkened.",
+     "warn": "Spices burn in seconds — if the base darkens, move straight on to the next step."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), beans ({Q blackbeans}), corn ({Q corn}) and {ML 100} water, crush any large tomatoes with the spatula and bring to a boil.",
+     "fire": "high"
+    },
+    {
+     "t": "Lower the heat and simmer uncovered for 15–20 minutes, stirring now and then.",
+     "fire": "low",
+     "ok": "The chili is thick: a spoon drawn across the base leaves a trail that slowly closes.",
+     "why": "Uncovered, the excess water evaporates and the flavour concentrates."
+    },
+    {
+     "t": "Season with salt and pepper. Ladle into bowls and top with the avocado ({Q avocado}), coriander ({Q cilantro}) and a lime wedge ({Q lime})."
+    }
+   ],
+   "fix": "Too thick — add a splash of water. A bit sharp — a pinch of sugar. Flat — salt, lime juice and another pinch of cumin. Want more heat — more chili flakes.",
+   "swap": "Black beans — kidney beans. Turkey — chicken mince. Ready-made chili seasoning sometimes contains wheat flour — mix your own spices. Not dairy-free? Sour cream and grated cheddar. Keeps 4 days and freezes well."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "corn",
+     "abtropfen lassen"
+    ],
+    [
+     "avocado",
+     "kurz vor dem Servieren würfeln"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schwerer Topf oder Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) etwa 5 Minuten andünsten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Paprika weich."
+    },
+    {
+     "t": "Das Hackfleisch ({Q turkeymince}) zugeben und 5–6 Minuten braten, dabei klein zerkrümeln.",
+     "fire": "midhigh",
+     "ok": "Nichts mehr rosa, die Flüssigkeit ist verdampft, am Boden haben sich Röststoffe gebildet.",
+     "why": "Pute ist magerer als Rind — erst die Röststoffe geben dem Chili Tiefe."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Kreuzkümmel, Paprikapulver, Koriander, Kräuter, Chiliflocken und Tomatenmark ({Q tomatopaste}) zugeben und unter Rühren 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Gewürze duften, das Tomatenmark ist dunkler geworden.",
+     "warn": "Gewürze verbrennen in Sekunden — wird der Boden dunkel, sofort mit dem nächsten Schritt weitermachen."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Bohnen ({Q blackbeans}), Mais ({Q corn}) und {ML 100} Wasser zugeben, große Tomatenstücke mit dem Pfannenwender zerdrücken und aufkochen.",
+     "fire": "high"
+    },
+    {
+     "t": "Die Hitze reduzieren und ohne Deckel 15–20 Minuten köcheln, gelegentlich umrühren.",
+     "fire": "low",
+     "ok": "Das Chili ist dick: Zieht man einen Löffel über den Boden, schließt sich die Spur nur langsam.",
+     "why": "Ohne Deckel verdampft überschüssiges Wasser und der Geschmack wird kräftiger."
+    },
+    {
+     "t": "Salzen und pfeffern. In Schalen füllen und mit Avocado ({Q avocado}), Koriander ({Q cilantro}) und einem Limettenschnitz ({Q lime}) servieren."
+    }
+   ],
+   "fix": "Zu dick — einen Schuss Wasser zugeben. Etwas sauer — eine Prise Zucker. Fad — Salz, Limettensaft und noch eine Prise Kreuzkümmel. Schärfer — mehr Chiliflocken.",
+   "swap": "Schwarze Bohnen — Kidneybohnen. Pute — Hähnchenhack. Fertige Chili-Gewürzmischungen enthalten manchmal Weizenmehl — Gewürze lieber selbst mischen. Nicht milchfrei? Saure Sahne und geriebener Cheddar. Hält sich 4 Tage und lässt sich gut einfrieren."
+  }
+ },
+ "gf-chicken-quinoa-salad": {
+  "ru": {
+   "prep": [
+    [
+     "quinoa",
+     "промой в мелком сите 1 мин, пока вода не перестанет пениться"
+    ],
+    [
+     "chicken",
+     "обсуши полотенцем"
+    ],
+    [
+     "lemon",
+     "сними щепотку цедры и выжми сок"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками перед подачей"
+    ],
+    [
+     "parsley",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) {ML 110} подсоленной воды, доведи до кипения, накрой и вари на слабом огне 12 мин.",
+     "fire": "low",
+     "ok": "Вода впиталась, у зёрен отделились белые «хвостики».",
+     "why": "Промывка смывает сапонины — без неё киноа горчит.",
+     "par": "Пока варится киноа, обжарь курицу."
+    },
+    {
+     "t": "Сними с огня, дай постоять 5 мин под крышкой и разложи тонким слоем на тарелке.",
+     "why": "Горячая киноа заставит авокадо и рукколу поникнуть."
+    },
+    {
+     "tool": "Сковорода, плёнка, скалка",
+     "t": "Отбей курицу ({Q chicken}) через плёнку до ровной толщины 1,5 см, посоли, поперчи и посыпь паприкой. Разогрей треть масла ({Q oil 0.33}) и обжарь по 5–6 мин с каждой стороны. {FRY 12}",
+     "fire": "mid",
+     "ok": "Корочка золотистая, сок прозрачный, на разрезе нет розового.",
+     "why": "При ровной толщине филе прожаривается одновременно по всей длине и не пересыхает с узкого края."
+    },
+    {
+     "t": "Переложи курицу на доску и дай отдохнуть 5 мин, затем нарежь ломтиками.",
+     "why": "Сок распределится внутри, а не вытечет на доску."
+    },
+    {
+     "tool": "Миска, вилка или венчик",
+     "t": "Взбей оставшееся масло ({Q oil 0.67}) с соком лимона ({Q lemon}), цедрой, горчицей ({Q mustard}), мёдом ({Q honey}), солью и перцем.",
+     "ok": "Заправка однородная и слегка загустела."
+    },
+    {
+     "tool": "Большая миска",
+     "t": "В большой миске смешай киноа, черри ({Q cherry}), огурец ({Q cucumber}), лук ({Q redonion}), рукколу ({Q arugula}) и петрушку ({Q parsley}) с большей частью заправки. Выложи сверху курицу и авокадо ({Q avocado}), полей оставшейся заправкой."
+    }
+   ],
+   "fix": "Салат пресный — добавь соль и ещё лимонного сока. Киноа сырая в середине — добавь 2 ст. л. воды и подержи под крышкой на слабом огне ещё 3 мин.",
+   "swap": "Курицу — креветками. Рукколу — шпинатом. Мёд — сиропом. Для небезмолочного варианта посыпь фетой. Горчицу бери без пшеничной муки (проверь состав). Без авокадо хранится 2 дня."
+  },
+  "en": {
+   "prep": [
+    [
+     "quinoa",
+     "rinse in a fine sieve for a minute until the water stops foaming"
+    ],
+    [
+     "chicken",
+     "pat dry"
+    ],
+    [
+     "lemon",
+     "grate a pinch of zest and juice"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "cucumber",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "redonion",
+     "slice thinly"
+    ],
+    [
+     "avocado",
+     "dice just before serving"
+    ],
+    [
+     "parsley",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Put the quinoa ({Q quinoa}) in a saucepan with {ML 110} salted water, bring to a boil, cover and cook over low heat for 12 minutes.",
+     "fire": "low",
+     "ok": "The water is absorbed and the little white tails have come away from the grains.",
+     "why": "Rinsing washes off the saponins that make quinoa bitter.",
+     "par": "While the quinoa cooks, fry the chicken."
+    },
+    {
+     "t": "Take off the heat, let it stand covered for 5 minutes and spread thinly on a plate.",
+     "why": "Hot quinoa would wilt the avocado and arugula."
+    },
+    {
+     "tool": "Skillet, cling film, rolling pin",
+     "t": "Pound the chicken ({Q chicken}) under cling film to an even 1.5 cm and season with salt, pepper and paprika. Heat a third of the oil ({Q oil 0.33}) and fry for 5–6 minutes per side. {FRY 12}",
+     "fire": "mid",
+     "ok": "Golden crust, clear juices, no pink inside.",
+     "why": "At an even thickness the fillet cooks through at the same time and the thin end doesn’t dry out."
+    },
+    {
+     "t": "Move the chicken to a board, rest for 5 minutes, then slice.",
+     "why": "The juices settle inside instead of running onto the board."
+    },
+    {
+     "tool": "Bowl, fork or whisk",
+     "t": "Whisk the remaining oil ({Q oil 0.67}) with the lemon juice ({Q lemon}), zest, mustard ({Q mustard}), honey ({Q honey}), salt and pepper.",
+     "ok": "The dressing is smooth and slightly thickened."
+    },
+    {
+     "tool": "Large bowl",
+     "t": "In a large bowl, toss the quinoa, cherry tomatoes ({Q cherry}), cucumber ({Q cucumber}), onion ({Q redonion}), arugula ({Q arugula}) and parsley ({Q parsley}) with most of the dressing. Top with the chicken and avocado ({Q avocado}) and drizzle with the rest."
+    }
+   ],
+   "fix": "Salad tastes flat — more salt and lemon juice. Quinoa still hard in the middle — add 2 tbsp water and keep covered over low heat 3 minutes longer.",
+   "swap": "Chicken — prawns. Arugula — spinach. Honey — maple syrup. Not dairy-free? Crumble over some feta. Check the mustard contains no wheat flour. Without the avocado it keeps 2 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "quinoa",
+     "im feinen Sieb 1 Minute waschen, bis das Wasser nicht mehr schäumt"
+    ],
+    [
+     "chicken",
+     "trocken tupfen"
+    ],
+    [
+     "lemon",
+     "etwas Schale abreiben und auspressen"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "cucumber",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "avocado",
+     "kurz vor dem Servieren würfeln"
+    ],
+    [
+     "parsley",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Die Quinoa ({Q quinoa}) mit {ML 110} Salzwasser aufkochen, zudecken und bei kleiner Hitze 12 Minuten garen.",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, an den Körnern haben sich die weißen Keimfäden gelöst.",
+     "why": "Das Waschen entfernt die Saponine, die Quinoa bitter machen.",
+     "par": "Während die Quinoa gart, das Hähnchen braten."
+    },
+    {
+     "t": "Vom Herd nehmen, zugedeckt 5 Minuten quellen lassen und dünn auf einem Teller ausbreiten.",
+     "why": "Heiße Quinoa lässt Avocado und Rucola zusammenfallen."
+    },
+    {
+     "tool": "Pfanne, Frischhaltefolie, Nudelholz",
+     "t": "Das Hähnchen ({Q chicken}) unter Frischhaltefolie gleichmäßig auf 1,5 cm plattieren und mit Salz, Pfeffer und Paprikapulver würzen. Ein Drittel des Öls ({Q oil 0.33}) erhitzen und pro Seite 5–6 Minuten braten. {FRY 12}",
+     "fire": "mid",
+     "ok": "Goldbraune Kruste, klarer Fleischsaft, innen kein Rosa.",
+     "why": "Bei gleichmäßiger Dicke gart das Filet überall gleichzeitig und das dünne Ende wird nicht trocken."
+    },
+    {
+     "t": "Das Hähnchen auf ein Brett legen, 5 Minuten ruhen lassen und in Scheiben schneiden.",
+     "why": "So bleibt der Saft im Fleisch und läuft nicht aufs Brett."
+    },
+    {
+     "tool": "Schüssel, Gabel oder Schneebesen",
+     "t": "Das restliche Öl ({Q oil 0.67}) mit Zitronensaft ({Q lemon}), Abrieb, Senf ({Q mustard}), Honig ({Q honey}), Salz und Pfeffer verquirlen.",
+     "ok": "Das Dressing ist glatt und leicht gebunden."
+    },
+    {
+     "tool": "Große Schüssel",
+     "t": "In einer großen Schüssel Quinoa, Kirschtomaten ({Q cherry}), Gurke ({Q cucumber}), Zwiebel ({Q redonion}), Rucola ({Q arugula}) und Petersilie ({Q parsley}) mit dem größten Teil des Dressings mischen. Hähnchen und Avocado ({Q avocado}) darauf verteilen und mit dem restlichen Dressing beträufeln."
+    }
+   ],
+   "fix": "Salat schmeckt fad — mehr Salz und Zitronensaft. Quinoa innen noch hart — 2 EL Wasser zugeben und zugedeckt bei kleiner Hitze 3 Minuten weitergaren.",
+   "swap": "Hähnchen — Garnelen. Rucola — Spinat. Honig — Ahornsirup. Nicht milchfrei? Etwas Feta darüberbröseln. Beim Senf darauf achten, dass er kein Weizenmehl enthält. Ohne Avocado hält er sich 2 Tage."
+  }
+ },
+ "gf-caramel-pork": {
+  "ru": {
+   "prep": [
+    [
+     "pork",
+     "нарежь поперёк волокон ломтиками 3 мм"
+    ],
+    [
+     "onion",
+     "нарежь дольками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и мелко наруби"
+    ],
+    [
+     "chili",
+     "мелко наруби, семена удали, если не любишь остро"
+    ],
+    [
+     "greenbeans",
+     "если длинные, разрежь пополам"
+    ],
+    [
+     "cucumber",
+     "нарежь брусками"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "",
+     "Смешай рыбный соус с сахаром, пока сахар не начнёт растворяться."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Промой рис ({Q rice}), залей {ML 110} воды, доведи до кипения, накрой и вари на слабом огне 12 мин, затем дай постоять 5 мин под крышкой.",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Пока варится рис, приготовь свинину."
+    },
+    {
+     "tool": "Большая сковорода или вок, лопатка",
+     "t": "Разогрей масло ({Q oil}) почти до дымка, выложи свинину ({Q pork}) в один слой и не трогай 1 мин, затем жарь, помешивая. {FRY 3} Переложи на тарелку.",
+     "fire": "high",
+     "ok": "Ломтики подрумянены по краям, розового не осталось.",
+     "warn": "Вырезка постная — передержишь, и она станет сухой. Если сковорода небольшая, жарь в два приёма."
+    },
+    {
+     "t": "Выложи в ту же сковороду лук ({Q onion}) и фасоль ({Q greenbeans}), влей 2 ст. л. воды и жарь, помешивая. {FRY 4}",
+     "fire": "high",
+     "ok": "Фасоль ярко-зелёная, мягкая, но ещё хрустит.",
+     "why": "Вода даёт пар, который быстро доводит фасоль, а потом испаряется."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}) и чили ({Q chili}) и жарь 30 секунд.",
+     "ok": "Чеснок и имбирь дали аромат, но не потемнели."
+    },
+    {
+     "t": "Верни свинину, влей смесь рыбного соуса ({Q fishsauce}) и сахара ({Q sugar}) и дай побулькать 1 мин, не мешая. Затем перемешивай ещё 1–2 мин. Поперчи.",
+     "fire": "high",
+     "ok": "Соус уварился в тёмную липкую глазурь, которая блестит на мясе.",
+     "warn": "Глазурь темнеет быстро: как только она стала карамельной — снимай с огня, иначе горчит."
+    },
+    {
+     "t": "Разложи рис по тарелкам, сверху — свинину с фасолью. Добавь огурец ({Q cucumber}), посыпь зелёным луком ({Q greenonion}) и подай с долькой лайма ({Q lime})."
+    }
+   ],
+   "fix": "Глазурь не густеет — подержи на огне ещё минуту без крышки. Слишком солёно — больше риса и огурца, сок лайма. Слишком сладко — капля лайма и щепотка перца.",
+   "swap": "Вырезку — свиной шеей (жарь на минуту дольше) или куриными бёдрами. Фасоль — брокколи. Сахар — коричневым. Рыбный соус проверь по этикетке: в некоторых марках есть пшеничные добавки."
+  },
+  "en": {
+   "prep": [
+    [
+     "pork",
+     "slice across the grain 3 mm thick"
+    ],
+    [
+     "onion",
+     "cut into wedges"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "ginger",
+     "peel and chop finely"
+    ],
+    [
+     "chili",
+     "chop finely; seed it if you don’t like heat"
+    ],
+    [
+     "greenbeans",
+     "halve if long"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "",
+     "Stir the fish sauce and sugar together until the sugar starts to dissolve."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Rinse the rice ({Q rice}), add {ML 110} water, bring to a boil, cover and cook over low heat for 12 minutes, then let it stand covered for 5 minutes.",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "While the rice cooks, make the pork."
+    },
+    {
+     "tool": "Large skillet or wok, spatula",
+     "t": "Heat the oil ({Q oil}) until almost smoking, add the pork ({Q pork}) in a single layer and leave it for 1 minute, then stir-fry. {FRY 3} Move to a plate.",
+     "fire": "high",
+     "ok": "The slices are browned at the edges with no pink left.",
+     "warn": "Tenderloin is lean and dries out if overcooked. If your pan is small, fry in two batches."
+    },
+    {
+     "t": "Add the onion ({Q onion}) and green beans ({Q greenbeans}) to the same pan with 2 tbsp water and stir-fry. {FRY 4}",
+     "fire": "high",
+     "ok": "The beans are bright green and tender but still crisp.",
+     "why": "The water makes steam that cooks the beans quickly, then evaporates."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}) and chili ({Q chili}) and stir-fry for 30 seconds.",
+     "ok": "Fragrant, with the garlic and ginger still pale."
+    },
+    {
+     "t": "Return the pork, pour in the fish sauce ({Q fishsauce}) and sugar ({Q sugar}) mixture and let it bubble for 1 minute without stirring. Then toss for another 1–2 minutes. Add pepper.",
+     "fire": "high",
+     "ok": "The sauce has reduced to a dark, sticky glaze that coats the meat.",
+     "warn": "The glaze darkens fast: once it looks like caramel, take it off the heat or it turns bitter."
+    },
+    {
+     "t": "Divide the rice between plates and top with the pork and beans. Add the cucumber ({Q cucumber}), sprinkle with spring onions ({Q greenonion}) and serve with a lime wedge ({Q lime})."
+    }
+   ],
+   "fix": "Glaze won’t thicken — give it another minute uncovered. Too salty — more rice and cucumber, plus lime juice. Too sweet — a squeeze of lime and a pinch of pepper.",
+   "swap": "Tenderloin — pork neck or shoulder (cook a minute longer) or chicken thighs. Green beans — broccoli. Sugar — brown sugar. Check the fish sauce label: some brands contain wheat."
+  },
+  "de": {
+   "prep": [
+    [
+     "pork",
+     "quer zur Faser in 3 mm dünne Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in Spalten schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und fein hacken"
+    ],
+    [
+     "chili",
+     "fein hacken; für weniger Schärfe entkernen"
+    ],
+    [
+     "greenbeans",
+     "lange Bohnen halbieren"
+    ],
+    [
+     "cucumber",
+     "in Stifte schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "",
+     "Fischsoße und Zucker verrühren, bis sich der Zucker zu lösen beginnt."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) waschen, mit {ML 110} Wasser aufkochen, zudecken und bei kleiner Hitze 12 Minuten garen, dann zugedeckt 5 Minuten quellen lassen.",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Während der Reis gart, das Fleisch zubereiten."
+    },
+    {
+     "tool": "Große Pfanne oder Wok, Pfannenwender",
+     "t": "Das Öl ({Q oil}) fast bis zum Rauchen erhitzen, das Fleisch ({Q pork}) in einer Lage hineingeben, 1 Minute nicht bewegen, dann unter Rühren braten. {FRY 3} Auf einen Teller geben.",
+     "fire": "high",
+     "ok": "Die Scheiben sind an den Rändern gebräunt, nichts mehr rosa.",
+     "warn": "Filet ist mager und wird schnell trocken. Bei kleiner Pfanne in zwei Portionen braten."
+    },
+    {
+     "t": "Zwiebel ({Q onion}) und Bohnen ({Q greenbeans}) mit 2 EL Wasser in dieselbe Pfanne geben und unter Rühren braten. {FRY 4}",
+     "fire": "high",
+     "ok": "Die Bohnen sind leuchtend grün, weich, aber noch knackig.",
+     "why": "Das Wasser erzeugt Dampf, der die Bohnen schnell gart, und verdampft dann."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und Chili ({Q chili}) zugeben und 30 Sekunden mitbraten.",
+     "ok": "Es duftet, Knoblauch und Ingwer sind noch hell."
+    },
+    {
+     "t": "Das Fleisch zurückgeben, die Mischung aus Fischsoße ({Q fishsauce}) und Zucker ({Q sugar}) angießen und 1 Minute ohne Rühren blubbern lassen. Dann noch 1–2 Minuten schwenken. Pfeffern.",
+     "fire": "high",
+     "ok": "Die Soße ist zu einer dunklen, klebrigen Glasur eingekocht, die das Fleisch überzieht.",
+     "warn": "Die Glasur dunkelt schnell nach: Sobald sie nach Karamell aussieht, vom Herd nehmen, sonst wird sie bitter."
+    },
+    {
+     "t": "Den Reis auf Teller verteilen, Fleisch und Bohnen daraufgeben. Gurke ({Q cucumber}) dazulegen, mit Frühlingszwiebeln ({Q greenonion}) bestreuen und mit einem Limettenschnitz ({Q lime}) servieren."
+    }
+   ],
+   "fix": "Glasur wird nicht dick — noch eine Minute ohne Deckel einkochen. Zu salzig — mehr Reis und Gurke, dazu Limettensaft. Zu süß — ein Spritzer Limette und eine Prise Pfeffer.",
+   "swap": "Filet — Schweinenacken (eine Minute länger braten) oder Hähnchenschenkel. Bohnen — Brokkoli. Zucker — brauner Zucker. Bei der Fischsoße aufs Etikett schauen: Manche Marken enthalten Weizen."
+  }
+ }
+}

@@ -1,0 +1,452 @@
+oat-berry | b | Oatmeal with berries and yogurt
+oat-jar | b | Overnight oats in a jar
+syrniki | b | Oil-free syrniki
+omelet-veg | bld | Omelette with tomatoes and spinach
+shakshuka | bld | Shakshuka
+avo-toast | b | Avocado toast with egg
+cottage-bowl | bs | Cottage cheese with banana and nuts
+yogurt-bowl | bs | Yogurt with berries, chia and oats
+buckwheat-egg | bl | Buckwheat with egg and cucumber
+egg-muffins | bs | Veggie egg muffins
+banana-pancakes | b | Banana oat pancakes
+smoothie-green | bs | Green smoothie
+smoothie-berry | bs | Berry yogurt smoothie
+turkey-sandwich | bls | Turkey and veggie sandwich
+millet-pumpkin | b | Millet porridge with pumpkin
+egg-wrap | bl | Egg, spinach and cheese wrap
+chia-pudding | bs | Chia pudding with berries
+cottage-casserole | bs | Cottage cheese bake
+fried-eggs | b | Fried eggs with vegetable salad
+salmon-toast | bs | Toast with cream cheese and salmon
+quinoa-bowl-b | bl | Warm quinoa with egg and avocado
+teriyaki | ld | Chicken teriyaki with rice and broccoli
+sheetpan-chicken | ld | Sheet-pan chicken with vegetables
+paprika-thighs | ld | Paprika chicken thighs with bulgur
+chicken-curry | ld | Chicken curry with rice
+chicken-mex-bowl | ld | Mexican chicken bowl
+chicken-noodle-soup | ld | Chicken noodle soup
+turkey-cutlets | ld | Turkey patties with buckwheat
+chicken-skewers | ld | Chicken skewers with couscous
+caesar | ld | Chicken Caesar salad
+creamy-mushroom-pasta | ld | Pasta with chicken and mushrooms
+chicken-plov | ld | Chicken plov
+meatballs-mash | ld | Chicken meatballs in tomato with mash
+stuffed-chicken | ld | Chicken breast with spinach and feta
+cauliflower-chicken | ld | Cauliflower and chicken cheese bake
+chakhokhbili | ld | Chakhokhbili
+shawarma | ld | Homemade shawarma
+chicken-wrap | l | Chicken and veggie wrap
+turkey-bolognese | ld | Turkey bolognese
+chili | ld | Chili con carne
+buckwheat-beef | ld | Merchant-style buckwheat with beef
+beef-broccoli | ld | Chinese-style beef and broccoli
+pork-cabbage | ld | Pork with braised cabbage
+lazy-golubtsy | ld | Lazy cabbage rolls
+stuffed-peppers | ld | Stuffed peppers
+kofta | ld | Turkey kofta with bulgur
+pelmeni | ld | Homemade pelmeni
+goulash | ld | Beef goulash with mash
+home-burger | ld | Burger with air-fryer fries
+tortilla-pizza | ld | Tortilla pizza
+okroshka | ld | Kefir okroshka
+borscht | ld | Borscht
+pumpkin-soup | ld | Creamy pumpkin soup
+lentil-soup | ld | Red lentil soup
+ramen | ld | Ramen with chicken and egg
+tomyum | ld | Tom yum with shrimp
+meatball-soup | ld | Meatball soup
+broccoli-soup | ld | Creamy broccoli soup
+salmon-sweetpotato | ld | Salmon with sweet potato and green beans
+cod-tomato | ld | Cod in tomato sauce with rice
+fish-cakes | ld | Fish cakes with mash
+tuna-poke | ld | Tuna poke
+tuna-pasta | ld | Pasta with tuna and tomatoes
+shrimp-quinoa | ld | Garlic shrimp with quinoa
+foil-fish | ld | Fish in a foil parcel with vegetables
+nicoise | ld | Niçoise salad with tuna
+chickpea-curry | ld | Chickpea curry with spinach
+tofu-noodles | ld | Noodles with tofu and peanut sauce
+falafel-bowl | ld | Falafel bowl
+veg-ragout | ld | Vegetable stew with beans
+mushroom-risotto | ld | Mushroom risotto
+frittata | bld | Vegetable frittata
+lobio | ld | Lobio
+zucchini-fritters | lds | Zucchini fritters
+turkey-pumpkin | ld | Turkey with pumpkin and quinoa
+apple-pb | s | Apple with peanut butter
+hummus-veg | s | Hummus with veggie sticks
+yogurt-berries | s | Greek yogurt with berries
+cottage-herbs | s | Cottage cheese with herbs on bread
+eggs-cucumber | s | Boiled eggs with cucumber
+banana-shake | s | Banana peanut shake
+almonds-berries | s | Almonds and berries
+crispy-chickpeas | s | Crispy chickpeas
+baked-apple | s | Baked apple with cottage cheese
+curd-toast | s | Crispbread with cream cheese and tomato
+kefir-fritters | b | Kefir pancakes with apple
+rice-porridge | b | Rice porridge with apple and cinnamon
+beans-eggs | bl | Eggs with beans and mushrooms
+lazy-vareniki | b | Lazy vareniki
+oat-pancake | b | Oat pancake with cheese and tomato
+pb-oatmeal | b | Oatmeal with banana and peanut butter
+tofu-scramble | bl | Tofu scramble with vegetables
+french-toast | b | French toast with berries
+chicken-noodles-wok | ld | Chicken stir-fry noodles
+lemon-chicken-potatoes | ld | Greek lemon chicken with potatoes
+turkey-stroganoff | ld | Turkey stroganoff with buckwheat
+turkey-tacos | ld | Turkey tacos
+beef-veg-stew | ld | Beef and vegetable stew
+beef-cutlets | ld | Beef patties with coleslaw
+pork-apple-bulgur | ld | Pork with apples and bulgur
+pork-stirfry | ld | Asian-style pork with vegetables
+salmon-teriyaki | ld | Salmon teriyaki with rice
+ukha | ld | Ukha
+crispy-fish-peas | ld | Crispy fish with mushy peas
+shrimp-pasta | ld | Pasta with shrimp and tomatoes
+shrimp-fried-rice | ld | Fried rice with shrimp and egg
+tuna-patties | ld | Tuna patties with salad
+lentil-bolognese | ld | Pasta with lentil sauce
+buddha-bowl | ld | Chickpea, sweet potato and quinoa bowl
+stuffed-zucchini | ld | Turkey-stuffed zucchini
+moussaka | ld | Eggplant and turkey moussaka
+shepherds-pie | ld | Turkey shepherd’s pie
+shchi | ld | Fresh cabbage shchi
+cheese-soup | ld | Cheese soup with chicken
+kharcho | ld | Kharcho
+lagman | ld | Lagman
+dal | ld | Dal with rice
+satay-chicken | ld | Chicken satay with peanut sauce
+quesadilla | ld | Chicken quesadilla
+paella | ld | Chicken and shrimp paella
+pumpkin-feta | ld | Roast pumpkin with feta and quinoa
+draniki | ld | Draniki with sour cream
+beef-salad | ld | Warm beef salad
+cucumber-rolls | s | Cucumber rolls with salmon
+tuna-toast | s | Crispbread with tuna and egg
+oat-cookies | s | Banana oat cookies
+cheese-apple | s | Cheese with apple
+kefir-shake | s | Kefir with berries
+vg-apple-oats | b | Apple cinnamon oatmeal
+vg-pb-overnight-oats | b | Peanut butter banana overnight oats
+vg-tofu-burrito | bl | Tofu scramble burrito with black beans
+vg-chia-mango | b | Coconut chia pudding with mango
+vg-buckwheat-mushrooms | bld | Buckwheat with mushrooms and onion
+vg-beans-on-toast | bl | Homemade beans on toast
+vg-hummus-toast | bs | Hummus toast with cucumber and tomato
+vg-bean-avo-toast | b | White bean and avocado toast
+vg-banana-pancakes | b | Eggless banana pancakes
+vg-quinoa-porridge | b | Apple cinnamon breakfast quinoa
+vg-smoothie-bowl | b | Berry smoothie bowl
+vg-rosti | bl | Potato rösti with avocado and tomato
+wb-french-omelette | b | French omelette with chives
+wb-denver-omelet | b | Denver omelette with ham and pepper
+wb-menemen | b | Menemen
+wb-huevos-rancheros | b | Huevos rancheros
+wb-cilbir | b | Çılbır — poached eggs on yogurt
+wb-masala-omelet | b | Indian masala omelette
+wb-chickpea-omelette | b | Chickpea flour omelette with spinach
+wb-herb-scramble | b | Herb scrambled eggs with cherry tomatoes
+wb-egg-tomato-scramble | b | Homestyle eggs with tomatoes and onion
+wb-southwest-scramble | b | Tex-Mex scramble with beans
+wb-portobello-eggs | b | Eggs baked in mushrooms
+wb-shirred-eggs | b | Baked eggs with spinach
+wb-eggs-benedict-light | b | Poached egg on toast with turkey
+wb-cottage-scramble | b | Scrambled eggs with cottage cheese and paprika
+wb-pizza-omelet | b | “Pizza” omelette
+wb-pita-eggs | b | Pan-fried pita with eggs
+wb-cheese-egg-toast | b | Eggy bread with cheese
+wb-mexican-omelet | b | Spicy omelette with salsa
+wb-baked-oatmeal | b | Baked oatmeal with apple
+wb-granola | b | Homemade granola with yogurt
+wb-congee | b | Chicken congee
+wb-khara-pongal | b | Pongal — rice with lentils and pepper
+wb-upma | b | Upma — semolina with vegetables
+wb-polenta-parmesan | b | Polenta with parmesan and cherry tomatoes
+wb-savory-oats-lentils | b | Savoury oats with lentils and egg
+wb-breakfast-burrito | b | Breakfast burrito
+wb-cabbage-eggs | b | Turkish-style eggs with cabbage
+wb-silog | b | Silog — garlic rice with a fried egg
+wb-kedgeree | bl | Kedgeree — rice with fish and egg
+wb-bubble-squeak | b | Bubble and squeak with egg
+wb-bliny | b | Yeasted blini with sour cream
+wb-blueberry-pancakes | b | Blueberry kefir pancakes
+wb-corn-pancakes | b | Corn pancakes
+wb-palatschinken | b | Thin crêpes with cottage cheese and berries
+wb-ham-cheese-crepes | b | Ham and cheese crêpes
+wb-oven-pancake | b | Big oven pancake
+wb-breakfast-casserole | b | Breakfast bake with eggs and ricotta
+wb-croque-monsieur | b | Croque monsieur
+wb-tomato-cheese-toast | b | Hot tomato and cheddar sandwich
+wb-pan-tomaca | bs | Pan con tomate with ham
+wb-cucumber-sandwich | bs | Cucumber and avocado sandwich
+wb-fruit-salad | bs | Fruit salad with orange juice
+wb-ful-medames | bl | White bean ful medames
+wb-musli | b | Muesli with nuts and raisins
+wb-soft-eggs | b | Soft-boiled eggs with soldiers
+wb-tortilla-espanola | bld | Spanish potato tortilla
+wb-latino-scramble | b | Scrambled eggs with corn and ham
+wb-breadcrumb-omelette | b | Omelette with breadcrumbs and garlic
+wb-egg-cloud | b | Cloud eggs
+wb-salmon-burrito | b | Egg and salmon burrito
+wb-machacado | b | Machacado — eggs with beef
+wb-cachapa | b | Cachapa — corn cakes with cheese
+wb-green-eggs | b | Green eggs and ham
+wb-ants-on-log | s | Celery with peanut butter and raisins
+wb-popcorn-herbs | s | Popcorn with rosemary and paprika
+wb-baba-ganoush | s | Baba ganoush with pita
+wb-guacamole | s | Guacamole with veggie sticks
+wb-bruschetta | s | Bruschetta with tomatoes and basil
+wb-cucumber-yogurt | s | Cucumber in yogurt with mint
+wb-deviled-eggs | s | Deviled eggs with mustard
+wb-salmon-dip | s | Salmon pâté on crispbread
+wb-paprika-dip | s | Spiced yogurt dip with vegetables
+wb-carrot-spread | s | Carrot and tofu sandwich spread
+wb-pea-walnut-pate | s | Pea and walnut pâté
+wb-carrot-salad | s | Carrot salad with seeds and arugula
+wb-carrot-raisin | s | Carrot with raisins and orange
+wb-applesauce | s | Homemade applesauce with cinnamon
+wb-summer-rolls | s | Summer rolls with shrimp
+wb-onigiri | s | Tuna onigiri
+wb-nachos | s | Nachos with mince and cheese
+wb-potato-skins | s | Cheesy potato skins
+wb-pico-chips | s | Pico de gallo with tortilla chips
+wb-shrimp-toast | s | Sesame shrimp toast
+wb-egg-butter | s | Egg butter on rye bread
+wb-pb-banana-toast | s | Peanut butter and banana toast
+wb-sweetpotato-fries | s | Sweet potato fries with cinnamon
+wb-grilled-bananas | s | Grilled bananas with honey and cumin
+wb-fruit-ice-pops | s | Fruit ice pops
+wb-granola-bars | s | Oat and nut bars
+wb-oat-muffins | s | Kefir oat muffins
+wb-tapenade | s | Olive tapenade on crispbread
+wb-cheese-tomatoes | s | Cheese-baked tomatoes
+wb-stuffed-mushrooms | s | Vegetable-stuffed mushrooms
+wb-cucumber-radish | s | Cucumber and radish salad with egg
+wb-caprese | s | Caprese
+wb-waldorf | s | Waldorf salad with apple and celery
+wb-tomato-onion-salad | s | Tomato salad with olives
+wb-sesame-asparagus | s | Asparagus with sesame and soy sauce
+wb-herbed-corn | s | Corn with herb butter
+wb-mushroom-toast | s | Toast with fried mushrooms
+wb-nut-mix | s | Crunchy nut mix with paprika
+wb-polish-cauliflower | s | Polish-style cauliflower
+wb-miso-eggplant | s | Miso-glazed eggplant
+wb-zucchini-orange-salad | s | Zucchini and orange salad
+wb-moroccan-salad | s | Moroccan salad with cumin
+wb-kanachi | s | Herb plate with radishes and cheese
+wb-coleslaw | s | Coleslaw
+wb-pea-salad | s | Pea salad with egg
+wb-cheese-spread | s | Cheese and mustard spread on bread
+wb-brussels | s | Roasted Brussels sprouts with parmesan
+wb-mushy-peas | s | Minted mushy peas on toast
+wb-chicken-adobo | ld | Chicken adobo with rice
+wb-arroz-con-pollo | ld | Arroz con pollo — chicken and rice
+wb-chicken-cacciatore | ld | Chicken cacciatore with pasta
+wb-chicken-fajitas | ld | Chicken fajitas
+wb-chicken-gyros | ld | Chicken gyros with fries
+wb-chicken-karahi | ld | Chicken karahi
+wb-chicken-paprikash | ld | Chicken paprikash with dumplings
+wb-chicken-parmigiana | ld | Chicken parmigiana
+wb-chicken-tagine | ld | Chicken tagine with lemon and olives
+wb-chicken-tikka | ld | Chicken tikka with rice
+wb-tikka-masala | ld | Chicken tikka masala
+wb-chicken-orange-spinach | ld | Chicken with orange, spinach and cherry tomatoes
+wb-chicken-a-la-king | ld | Chicken à la king
+wb-coronation-chicken | l | Coronation chicken
+wb-cashew-chicken | ld | Cashew chicken with broccoli
+wb-general-tso | ld | General Tso’s chicken
+wb-honey-garlic-chicken | ld | Honey garlic chicken
+wb-greek-chicken | ld | Greek herb chicken
+wb-jerk-chicken | ld | Jerk chicken with rice and beans
+wb-khao-pad-gai | ld | Khao pad gai — Thai chicken fried rice
+wb-chicken-korma | ld | Chicken korma
+wb-musakhan | ld | Musakhan — chicken and onion on flatbread
+wb-pad-kra-pao | ld | Pad kra pao — basil chicken
+wb-peri-peri | ld | Peri-peri chicken with potatoes
+wb-chicken-mushrooms | ld | Chicken with mushrooms and rosemary
+wb-spiced-drumsticks | ld | Spiced chicken thighs with sweet potato
+wb-spicy-chicken-stew | ld | Spicy chicken and potato stew
+wb-green-curry | ld | Green chicken curry
+wb-yassa | ld | Yassa — chicken with onion and mustard
+wb-chicken-biryani | ld | Chicken biryani
+wb-chicken-rice-salad | l | Chicken, rice and walnut salad
+wb-asian-chicken-salad | l | Asian chicken and broccoli salad
+wb-chicken-arugula-salad | l | Warm chicken and arugula salad
+wb-lemon-chicken-pasta | ld | Pasta with chicken, lemon and capers
+wb-kedjenou | ld | Kedjenou — chicken stewed with vegetables
+wb-doro-wat | ld | Doro wat — Ethiopian chicken with egg
+wb-harissa-chicken | ld | Harissa chicken with chickpeas and couscous
+wb-aji-de-gallina | ld | Ají de gallina
+wb-jambalaya | ld | Chicken and shrimp jambalaya
+wb-turkey-rice | ld | Brown rice with turkey mince and tomatoes
+wb-turkey-potato-stew | ld | Turkey stew with potatoes and beans
+wb-turkey-beans | ld | Turkey with white beans and celery
+wb-turkey-wrap | l | Turkey and olive wrap
+wb-turkey-salad | l | Turkey, carrot and egg salad
+wb-turkey-panini | l | Turkey and cheese panini
+wb-bulgogi | ld | Bulgogi — Korean beef with rice
+wb-gyudon | ld | Gyudon — beef and onion rice bowl
+wb-lomo-saltado | ld | Lomo saltado
+wb-picadillo | ld | Cuban picadillo with rice
+wb-sloppy-joes | ld | Sloppy joes
+wb-italian-meatballs | ld | Italian meatballs in tomato with pasta
+wb-swedish-meatballs | ld | Swedish meatballs with mash and lingonberries
+wb-meatloaf | ld | Austrian meatloaf with mash
+wb-shashlik | ld | Pork shashlik with vegetables
+wb-steak-peppers | ld | Beef with peppers in tomato and bulgur
+wb-taco-salad | l | Chicken and bean taco salad
+wb-loco-moco | ld | Loco moco
+wb-pabellon | ld | Pabellón criollo
+wb-mazorca | l | Mazorca — Colombian beef and corn salad
+wb-tibs | ld | Tibs — Ethiopian beef stir-fry
+wb-beef-curry-rice | ld | Curried rice with mince
+wb-sukiyaki | ld | Sukiyaki
+wb-bobotie | ld | Bobotie — mince bake with an egg topping
+wb-keema | ld | Keema — spiced mince with peas
+wb-lasagna-ricotta | ld | Ricotta and spinach lasagne
+wb-bigos | ld | Bigos
+wb-maklubi | ld | Maqluba with mince and eggplant
+wb-qabuli | ld | Kabuli pulao with chickpeas, carrot and raisins
+wb-hamburger-skillet | ld | One-pan pasta with mince in tomato
+wb-mapo-tofu | ld | Mapo tofu
+wb-pork-cacciatore | ld | Pork cacciatore with polenta
+wb-rosemary-pork | ld | Pork tenderloin with lemon and rosemary
+wb-sweet-sour-pork | ld | Sweet and sour pork
+wb-babi-kecap | ld | Babi kecap — pork in soy sauce
+wb-pork-beans | ld | Pork with white beans
+wb-honey-lime-pork | ld | Honey lime pork with roast sweet potato
+wb-garlic-pork-mushrooms | ld | Asian garlic pork with mushrooms
+wb-bicol-express | ld | Bicol express
+wb-pinakbet | ld | Pinakbet — vegetable and pork stew
+wb-tonkatsu | ld | Tonkatsu with cabbage and rice
+wb-gyuvetch | ld | Gyuvech — beef and vegetable pot
+wb-lemon-thyme-fish | ld | White fish with lemon and thyme
+wb-cabbie-claw | ld | Cabbie claw — cod with egg and mash
+wb-fish-tagine | ld | Egyptian-style fish tagine
+wb-fishermans-casserole | ld | Fisherman’s pasta and salmon bake
+wb-herb-crust-fish | ld | Herb-crusted hake
+wb-honey-mustard-salmon | ld | Honey mustard salmon with quinoa
+wb-italian-salmon | ld | Salmon braised in tomato with capers
+wb-parmesan-fish | ld | Parmesan-crusted fish with buckwheat
+wb-pepes-ikan | ld | Pepes ikan — spiced steamed fish
+wb-sindhi-fish | ld | Fish in spiced yogurt
+wb-steamed-salmon | ld | Steamed salmon with ginger
+wb-salmon-spaghetti | ld | Spaghetti with lightly salted salmon and dill
+wb-chuu-chee | ld | Choo chee — fish in red curry
+wb-moqueca | ld | Moqueca — Brazilian fish stew
+wb-cioppino | ld | Cioppino — tomato soup with fish and shrimp
+wb-fish-pie | ld | Fish pie with mashed potato topping
+wb-bachelor-stew | ld | Quick bean and tuna stew
+wb-tuna-noodle-casserole | ld | Tuna noodle casserole
+wb-tuna-curry | ld | Tuna and vegetable curry
+wb-tuna-melt | l | Tuna melt bun with mozzarella
+wb-tuna-herb-salad | l | Tuna, bean and herb salad
+wb-gambas | ld | Gambas al ajillo — shrimp in garlic oil
+wb-keralan-prawns | ld | Keralan prawns
+wb-shrimp-broccoli | ld | Garlic shrimp with broccoli
+wb-pad-thai | ld | Shrimp pad thai
+wb-shrimp-grits | ld | Shrimp with cheesy grits
+wb-seafood-risotto | ld | Shrimp and fish risotto
+wb-shrimp-creole | ld | Shrimp creole
+wb-tom-kha | ld | Tom kha gai — coconut chicken soup
+wb-corn-chicken-soup | ld | Chicken and corn egg drop soup
+wb-asopao | ld | Asopao — Puerto Rican chicken and rice soup
+wb-beef-noodle-soup | ld | Spicy Vietnamese beef noodle soup
+wb-beef-veg-soup | ld | Hearty beef soup with pasta and spinach
+wb-shorba | ld | Shorba — Libyan beef and chickpea soup
+wb-goulash-soup | ld | Goulash soup
+wb-kawlata | ld | Kawlata — Maltese pork and cabbage soup
+wb-cullen-skink | ld | Cullen skink — Scottish fish soup
+wb-mohingha | ld | Mohinga — Burmese fish noodle soup
+wb-corn-shrimp-chowder | ld | Corn and shrimp chowder
+wb-miso-udon | ld | Spicy miso udon soup
+wb-pasta-fagioli | ld | Pasta e fagioli — bean and pasta soup
+wb-minestrone | ld | Homestyle minestrone
+wb-gazpacho | ld | Gazpacho with egg
+wb-tarator | ld | Tarator — cold cucumber and walnut soup
+wb-vichyssoise | ld | Vichyssoise — leek and potato soup
+wb-onion-soup | ld | French onion soup
+wb-garlic-soup | ld | Tourin — garlic soup with egg
+wb-stracciatella | ld | Stracciatella — egg drop soup
+wb-zuppa-toscana | ld | Zuppa toscana with turkey and kale
+wb-black-bean-soup | ld | Black bean soup with salsa
+wb-garbanzo-soup | ld | Galician chickpea soup
+wb-split-pea-soup | ld | Split pea soup with croutons
+wb-mushroom-barley-soup | ld | Mushroom, barley and bean soup
+wb-mushroom-cream-soup | ld | Cream of mushroom soup
+wb-asparagus-soup | ld | Cream of asparagus soup
+wb-carrot-coriander-soup | ld | Carrot and coriander soup
+wb-tomato-basil-soup | ld | Tomato basil soup with garlic croutons
+wb-tortilla-soup | ld | Mexican tortilla soup
+wb-rassolnik | ld | Rassolnik with rice
+wb-zelenchukova | ld | Bulgarian vegetable soup with egg and yogurt
+wb-lentil-barley-soup | ld | Green lentil soup with barley and tomatoes
+wb-miso-soup | ld | Miso soup with tofu, shrimp and rice
+wb-hot-sour-soup | ld | Hot and sour soup
+wb-dovga | ld | Dovga — yogurt and herb soup
+wb-sweetpotato-peanut-soup | ld | Sweet potato and peanut soup
+wb-moroccan-soup | ld | Moroccan chicken and sweet potato soup
+wb-bob-chorba | ld | Bob chorba — Bulgarian bean soup
+wb-chicken-lemon-soup | ld | Lemon chicken soup with cream
+wb-aloo-gobi | ld | Aloo gobi — potato and cauliflower
+wb-baingan-bartha | ld | Baingan bharta — roasted eggplant mash with paneer
+wb-rajma | ld | Rajma — red beans in tomato sauce
+wb-dal-makhani | ld | Dal makhani — creamy lentils
+wb-kik-alicha | ld | Kik alicha — Ethiopian split pea stew
+wb-mjeddrah | ld | Mujaddara — rice and lentils with fried onions
+wb-koshari | ld | Koshari — rice, pasta and lentils in tomato sauce
+wb-gallo-pinto | ld | Gallo pinto with egg
+wb-three-sisters | ld | “Three sisters” stew — squash, beans and corn
+wb-ratatouille | ld | Ratatouille with feta
+wb-stuffed-tomatoes | ld | Tomatoes stuffed with rice and mushrooms
+wb-stuffed-portobello | ld | Mushrooms stuffed with cottage cheese and mozzarella, with quinoa
+wb-eggplant-parm | ld | Eggplant parmigiana
+wb-eggplant-chickpea | ld | Eggplant, chickpea and broccoli skillet
+wb-pasta-norma | ld | Pasta with eggplant and tomatoes
+wb-puttanesca | ld | Spaghetti puttanesca
+wb-carbonara | ld | Carbonara with turkey ham
+wb-kale-pasta | ld | Kale and garlic pasta
+wb-spinach-pesto-pasta | ld | Linguine with spinach pesto, chicken and feta
+wb-mpt | ld | Pasta with mozzarella, cherry tomatoes and basil
+wb-mac-cheese | ld | Baked mac and cheese with broccoli
+wb-tofu-saltado | ld | Tofu saltado
+wb-tandoori-tofu | ld | Tandoori tofu with rice
+wb-paneer-masala | ld | Paneer masala with peppers
+wb-keralan-veg-stew | ld | Keralan coconut vegetable stew
+wb-sesame-noodle-salad | l | Sesame noodle salad with tofu
+wb-beanburger | ld | Bean and carrot burger
+wb-sabich | l | Sabich — pita with eggplant and egg
+wb-garden-bulgur | ld | Bulgur with mushrooms, celery and chickpeas
+wb-tabbouleh | l | Tabbouleh with chickpeas
+wb-quinoa-slaw | l | Quinoa and cabbage slaw with peanut dressing
+wb-millet-tofu-bowl | ld | Millet bowl with corn and crispy tofu
+wb-moroccan-couscous | ld | Moroccan couscous with chickpeas and vegetables
+wb-veg-pulao | ld | Vegetable pulao with cashews
+wb-twice-baked-potatoes | ld | Cheesy twice-baked potatoes
+wb-blackeyed-kale | ld | White beans with kale in tomato
+wb-veg-soft-tacos | ld | Soft bean and mushroom tacos
+wb-egg-roast | ld | Keralan egg roast
+wb-greek-salad | l | Greek salad with bread
+wb-fattoush | l | Fattoush with chickpeas
+wb-three-bean-salad | l | Three-bean salad with corn
+wb-russian-salad | l | Olivier salad with chicken in a light dressing
+wb-german-potato-salad | l | German potato salad
+wb-gado-gado | l | Gado-gado with peanut sauce
+wb-broccoli-salad | l | Broccoli salad with apple and raisins
+wb-spinach-salad | l | Spinach salad with egg and mushrooms
+wb-salade-frisee | l | Lyonnaise salad with poached egg and cheese
+wb-banh-mi | l | Chicken banh mi
+wb-sukuma-wiki | ld | Sukuma wiki — kale with mince and polenta
+wb-potato-zucchini-pancakes | b | Potato and zucchini fritters with kale
+wb-bean-oat-spread | s | Bean, oat and garlic spread
+wb-baked-spring-rolls | s | Baked vegetable spring rolls
+wb-fruit-pouches | s | Baked fruit parcels
+wb-spinach-dip | s | Hot spinach dip with chips
+wb-dhokla | s | Dhokla — steamed chickpea flour cake
+wb-grilled-portobello | s | Grilled mushrooms with feta
+wb-agedashi-tofu | s | Agedashi tofu
+wb-dahi-baingan | s | Eggplant in spiced yogurt
+wb-chukauni | s | Chukauni — Nepali potato salad
+wb-pineapple-yogurt | s | Caramelised pineapple with yogurt
+wb-marinated-cucumbers | s | Quick pickled cucumbers with onion
+wb-shrimp-bruschetta | s | Garlic shrimp bruschetta

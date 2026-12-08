@@ -1,0 +1,1531 @@
+{
+ "vg-kartoffelgulasch": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь мелким кубиком"
+    ],
+    [
+     "bellpepper",
+     "нарежь кусочками 2 см"
+    ],
+    [
+     "tofu",
+     "обсуши и нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "bouillon",
+     "разведи в {ML 400} горячей воды"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.33}) и обжарь тофу ({Q tofu}), переворачивая. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые с нескольких сторон.",
+     "why": "Тофу, обжаренный отдельно, останется упругим, а не размокнет в соусе."
+    },
+    {
+     "t": "Выложи тофу на тарелку. На оставшемся масле обжарь лук ({Q onion}), помешивая. В последнюю минуту добавь чеснок ({Q garlic}). {FRY 8}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый.",
+     "why": "Золотистый лук даёт гуляшу сладость и цвет — не торопи этот шаг."
+    },
+    {
+     "t": "Убавь огонь, вмешай томатную пасту ({Q tomatopaste}), паприку и тимьян и прогрей, помешивая, 30 секунд. Сразу влей уксус ({Q vinegar}).",
+     "fire": "low",
+     "ok": "Специи дали аромат, паста потемнела на тон.",
+     "warn": "Паприка пригорает за секунды и горчит — держи огонь слабым и не отходи."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}), лавровый лист и горячий бульон — он должен только покрыть картофель. Доведи до кипения. {STEW 15}",
+     "sub": [
+      "Пару раз помешай, проводя лопаткой по дну."
+     ],
+     "fire": "low",
+     "ok": "Картофель почти мягкий, нож входит с лёгким сопротивлением."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}) и тофу. {STEW 10}",
+     "ok": "Картофель мягкий, перец мягкий, но держит форму."
+    },
+    {
+     "t": "Разомни лопаткой у стенки 5–6 кубиков картофеля и перемешай. Прогрей без крышки 2–3 мин, достань лавровый лист, посоли, поперчи и посыпь петрушкой ({Q parsley}).",
+     "ok": "Соус густой и обволакивает картофель.",
+     "why": "Крахмал из размятого картофеля связывает соус без муки."
+    }
+   ],
+   "fix": "Соус жидкий — разомни ещё немного картофеля и прогрей без крышки. Слишком густой — подлей горячей воды. Пресно — капля уксуса и щепотка соли.",
+   "swap": "Копчёный тофу — обычным тофу и щепоткой копчёной паприки. Тимьян — майораном. По желанию щепотка тмина вместе с паприкой. На следующий день вкуснее, хранится 3 дня."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "onion",
+     "dice finely"
+    ],
+    [
+     "bellpepper",
+     "cut into 2 cm pieces"
+    ],
+    [
+     "tofu",
+     "pat dry and cut into 1 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "bouillon",
+     "dissolve in {ML 400} hot water"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy-based pot, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.33}) and fry the tofu ({Q tofu}), turning it. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden on several sides.",
+     "why": "Fried separately, the tofu stays firm instead of going soft in the sauce."
+    },
+    {
+     "t": "Set the tofu aside. In the remaining oil, cook the onion ({Q onion}), stirring, adding the garlic ({Q garlic}) for the last minute. {FRY 8}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden.",
+     "why": "Golden onion gives the goulash its sweetness and colour — don’t rush it."
+    },
+    {
+     "t": "Lower the heat, stir in the tomato paste ({Q tomatopaste}), paprika and thyme and cook, stirring, for 30 seconds. Add the vinegar ({Q vinegar}) at once.",
+     "fire": "low",
+     "ok": "The spices are fragrant and the paste is a shade darker.",
+     "warn": "Paprika burns in seconds and turns bitter — keep the heat low and stay at the stove."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}), bay leaf and hot stock to just cover the potatoes. Bring to a boil. {STEW 15}",
+     "sub": [
+      "Stir a couple of times, scraping the bottom."
+     ],
+     "fire": "low",
+     "ok": "The potatoes are nearly tender; a knife meets slight resistance."
+    },
+    {
+     "t": "Add the pepper ({Q bellpepper}) and tofu. {STEW 10}",
+     "ok": "The potatoes are tender and the pepper is soft but holds its shape."
+    },
+    {
+     "t": "Crush 5–6 potato cubes against the side of the pot and stir. Simmer uncovered for 2–3 minutes, remove the bay leaf, season with salt and pepper and scatter over the parsley ({Q parsley}).",
+     "ok": "The sauce is thick and coats the potatoes.",
+     "why": "Starch from the crushed potatoes thickens the sauce without flour."
+    }
+   ],
+   "fix": "Sauce too thin — crush a few more potatoes and simmer uncovered. Too thick — add hot water. Flat — a drop of vinegar and a pinch of salt.",
+   "swap": "Smoked tofu — plain tofu plus a pinch of smoked paprika. Thyme — marjoram. A pinch of caraway with the paprika is traditional. Even better the next day; keeps 3 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "bellpepper",
+     "in 2 cm große Stücke schneiden"
+    ],
+    [
+     "tofu",
+     "trocken tupfen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "bouillon",
+     "in {ML 400} heißem Wasser auflösen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit dickem Boden, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.33}) erhitzen und den Tofu ({Q tofu}) darin unter Wenden braten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind an mehreren Seiten goldbraun.",
+     "why": "Separat gebraten bleibt der Tofu fest und weicht in der Soße nicht auf."
+    },
+    {
+     "t": "Den Tofu herausnehmen. Im restlichen Öl die Zwiebel ({Q onion}) unter Rühren braten, in der letzten Minute den Knoblauch ({Q garlic}) zugeben. {FRY 8}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldgelb.",
+     "why": "Goldbraune Zwiebeln geben dem Gulasch Süße und Farbe — hier nicht hetzen."
+    },
+    {
+     "t": "Die Hitze reduzieren, Tomatenmark ({Q tomatopaste}), Paprikapulver und Thymian einrühren und 30 Sekunden unter Rühren anschwitzen. Sofort mit dem Essig ({Q vinegar}) ablöschen.",
+     "fire": "low",
+     "ok": "Die Gewürze duften, das Tomatenmark ist eine Spur dunkler.",
+     "warn": "Paprikapulver verbrennt in Sekunden und wird bitter — kleine Hitze und am Herd bleiben."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}), Lorbeerblatt und so viel heiße Brühe zugeben, dass die Kartoffeln knapp bedeckt sind. Aufkochen. {STEW 15}",
+     "sub": [
+      "Zwischendurch ein-, zweimal umrühren und dabei über den Boden ziehen."
+     ],
+     "fire": "low",
+     "ok": "Die Kartoffeln sind fast gar, ein Messer spürt noch leichten Widerstand."
+    },
+    {
+     "t": "Paprika ({Q bellpepper}) und Tofu zugeben. {STEW 10}",
+     "ok": "Die Kartoffeln sind weich, die Paprika ist gar, behält aber ihre Form."
+    },
+    {
+     "t": "5–6 Kartoffelwürfel am Topfrand zerdrücken und unterrühren. Ohne Deckel 2–3 Minuten köcheln, das Lorbeerblatt entfernen, salzen, pfeffern und mit Petersilie ({Q parsley}) bestreuen.",
+     "ok": "Die Soße ist sämig und überzieht die Kartoffeln.",
+     "why": "Die Stärke der zerdrückten Kartoffeln bindet die Soße ganz ohne Mehl."
+    }
+   ],
+   "fix": "Soße zu dünn — noch einige Kartoffeln zerdrücken und offen köcheln. Zu dick — heißes Wasser zugießen. Fad — ein Spritzer Essig und eine Prise Salz.",
+   "swap": "Räuchertofu — Naturtofu mit einer Prise geräuchertem Paprikapulver. Thymian — Majoran. Traditionell kommt eine Prise Kümmel mit dem Paprika dazu. Am nächsten Tag noch besser; hält sich 3 Tage."
+  }
+ },
+ "vg-pilzgulasch": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти, крупные клубни разрежь пополам"
+    ],
+    [
+     "mushrooms",
+     "очисти щёткой или салфеткой и нарежь четвертинками"
+    ],
+    [
+     "onion",
+     "нарежь кубиком 1 см"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "bouillon",
+     "разведи в {ML 250} горячей воды"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож легко входит в середину клубня.",
+     "par": "Пока картофель варится, готовь гуляш."
+    },
+    {
+     "tool": "Широкий сотейник, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и выложи грибы ({Q mushrooms}) в один слой. Первые 3 мин не мешай, затем обжаривай, изредка переворачивая. {FRY 8}",
+     "fire": "high",
+     "ok": "Сок испарился, грибы уменьшились и покрылись коричневой корочкой.",
+     "why": "Обжаренные до корочки грибы дают соусу «мясной» вкус; тушёные — нет.",
+     "warn": "Если грибов много, жарь в два захода, иначе они пустят сок и сварятся."
+    },
+    {
+     "t": "Выложи грибы. На оставшемся масле обжарь лук ({Q onion}) и перец ({Q bellpepper}), в последнюю минуту добавь чеснок ({Q garlic}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Убавь огонь, вмешай томатную пасту ({Q tomatopaste}), паприку и муку ({Q flour}) и прогрей, помешивая, 1 мин. Влей уксус ({Q vinegar}) и соевый соус ({Q soy}), затем понемногу бульон, всё время помешивая.",
+     "fire": "low",
+     "ok": "Соус гладкий, без комков муки.",
+     "warn": "Паприка горчит, если пригорит — не оставляй сотейник без внимания."
+    },
+    {
+     "t": "Верни грибы, добавь тимьян и лавровый лист. {BOIL 10}",
+     "sub": [
+      "Вари без крышки на слабом огне, время от времени помешивая."
+     ],
+     "fire": "low",
+     "ok": "Соус загустел и обволакивает грибы."
+    },
+    {
+     "t": "Влей растительное молоко ({Q plantmilk}) и прогрей 2 мин, не доводя до бурного кипения. Достань лавровый лист, посоли и поперчи.",
+     "why": "Молоко смягчает остроту паприки и делает соус бархатным."
+    },
+    {
+     "t": "Слей картофель, разложи по тарелкам вместе с гуляшом и посыпь петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Соус слишком густой — подлей горячей воды. Жидкий — поварить без крышки ещё 3–4 мин. Пресно — соевый соус или капля уксуса.",
+   "swap": "Шампиньоны — смесью с вешенками или лисичками. Картофель — макаронами, рисом или кнедликами. Растительное молоко — растительными сливками для кулинарии."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel; halve any large ones"
+    ],
+    [
+     "mushrooms",
+     "wipe clean and quarter"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "slice into strips"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "bouillon",
+     "dissolve in {ML 250} hot water"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to a boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife slides easily into the centre.",
+     "par": "While the potatoes cook, make the goulash."
+    },
+    {
+     "tool": "Wide sauté pan, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and spread the mushrooms ({Q mushrooms}) in one layer. Leave them alone for the first 3 minutes, then cook, turning occasionally. {FRY 8}",
+     "fire": "high",
+     "ok": "The liquid has evaporated and the mushrooms have shrunk and browned.",
+     "why": "Browned mushrooms give the sauce a meaty depth; steamed ones don’t.",
+     "warn": "If the pan is crowded, fry in two batches or they’ll release their juice and stew."
+    },
+    {
+     "t": "Lift out the mushrooms. In the remaining oil cook the onion ({Q onion}) and pepper ({Q bellpepper}), adding the garlic ({Q garlic}) for the last minute. {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Lower the heat, stir in the tomato paste ({Q tomatopaste}), paprika and flour ({Q flour}) and cook, stirring, for 1 minute. Add the vinegar ({Q vinegar}) and soy sauce ({Q soy}), then the stock a little at a time, stirring constantly.",
+     "fire": "low",
+     "ok": "The sauce is smooth with no lumps of flour.",
+     "warn": "Scorched paprika turns bitter — don’t walk away."
+    },
+    {
+     "t": "Return the mushrooms and add the thyme and bay leaf. {BOIL 10}",
+     "sub": [
+      "Simmer uncovered over low heat, stirring now and then."
+     ],
+     "fire": "low",
+     "ok": "The sauce has thickened and coats the mushrooms."
+    },
+    {
+     "t": "Stir in the plant milk ({Q plantmilk}) and heat for 2 minutes without letting it boil hard. Remove the bay leaf and season with salt and pepper.",
+     "why": "The milk mellows the paprika and makes the sauce silky."
+    },
+    {
+     "t": "Drain the potatoes, plate them with the goulash and scatter over the parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Sauce too thick — add hot water. Too thin — simmer uncovered 3–4 minutes more. Flat — a splash of soy sauce or vinegar.",
+   "swap": "Button mushrooms — a mix with oyster mushrooms or chanterelles. Potatoes — pasta, rice or dumplings. Plant milk — plant-based cooking cream."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen, große Knollen halbieren"
+    ],
+    [
+     "mushrooms",
+     "trocken putzen und vierteln"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "in Streifen schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "bouillon",
+     "in {ML 250} heißem Wasser auflösen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht bis zur Mitte.",
+     "par": "Während die Kartoffeln garen, das Gulasch zubereiten."
+    },
+    {
+     "tool": "Breite Schmorpfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und die Pilze ({Q mushrooms}) in einer Lage hineingeben. Die ersten 3 Minuten nicht rühren, dann gelegentlich wenden. {FRY 8}",
+     "fire": "high",
+     "ok": "Die Flüssigkeit ist verdampft, die Pilze sind geschrumpft und kräftig gebräunt.",
+     "why": "Braun angebratene Pilze geben der Soße eine fleischige Tiefe, gedünstete nicht.",
+     "warn": "Ist die Pfanne zu voll, in zwei Portionen braten — sonst ziehen die Pilze Wasser und kochen."
+    },
+    {
+     "t": "Die Pilze herausnehmen. Im restlichen Öl Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) braten, in der letzten Minute den Knoblauch ({Q garlic}) zugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldgelb."
+    },
+    {
+     "t": "Die Hitze reduzieren, Tomatenmark ({Q tomatopaste}), Paprikapulver und Mehl ({Q flour}) einrühren und 1 Minute anschwitzen. Mit Essig ({Q vinegar}) und Sojasoße ({Q soy}) ablöschen, dann nach und nach unter ständigem Rühren die Brühe angießen.",
+     "fire": "low",
+     "ok": "Die Soße ist glatt, ohne Mehlklümpchen.",
+     "warn": "Verbranntes Paprikapulver wird bitter — nicht vom Herd weggehen."
+    },
+    {
+     "t": "Die Pilze zurück in die Pfanne geben, Thymian und Lorbeerblatt zufügen. {BOIL 10}",
+     "sub": [
+      "Ohne Deckel bei kleiner Hitze köcheln und gelegentlich umrühren."
+     ],
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt und überzieht die Pilze."
+    },
+    {
+     "t": "Den Pflanzendrink ({Q plantmilk}) einrühren und 2 Minuten erhitzen, ohne dass es stark kocht. Lorbeer entfernen, salzen und pfeffern.",
+     "why": "Der Drink mildert den Paprika und macht die Soße samtig."
+    },
+    {
+     "t": "Die Kartoffeln abgießen, mit dem Gulasch anrichten und mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Soße zu dick — heißes Wasser zugießen. Zu dünn — ohne Deckel noch 3–4 Minuten köcheln. Fad — ein Schuss Sojasoße oder Essig.",
+   "swap": "Champignons — gemischt mit Austernpilzen oder Pfifferlingen. Kartoffeln — Nudeln, Reis oder Semmelknödel. Pflanzendrink — pflanzliche Kochcreme."
+  }
+ },
+ "vg-linseneintopf": {
+  "ru": {
+   "prep": [
+    [
+     "greenlentils",
+     "перебери и промой в сите"
+    ],
+    [
+     "onion",
+     "нарежь кубиком 1 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиком 1 см"
+    ],
+    [
+     "celery",
+     "нарежь кубиком 1 см"
+    ],
+    [
+     "leek",
+     "разрежь вдоль, промой между слоями от песка и нарежь полукольцами"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками 1,5 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "bouillon",
+     "разведи в {ML 500} горячей воды"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном на 2–3 л, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь лук ({Q onion}) 2–3 мин, затем добавь морковь ({Q carrot}), сельдерей ({Q celery}) и порей ({Q leek}). {FRY 8}",
+     "fire": "mid",
+     "ok": "Овощи мягкие, лук прозрачный, кое-где золотистый."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}) и томатную пасту ({Q tomatopaste}) и прогрей, помешивая, 1 мин.",
+     "ok": "Паста потемнела и пахнет жареным томатом."
+    },
+    {
+     "t": "Всыпь чечевицу ({Q greenlentils}), добавь лавровый лист, тимьян и горячий бульон. Доведи до кипения. {STEW 15}",
+     "sub": [
+      "Крышку оставь чуть приоткрытой."
+     ],
+     "fire": "low",
+     "why": "Соль и кислота в начале варки делают чечевицу жёсткой — уксус добавим только в конце."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и перемешай. {STEW 20}",
+     "sub": [
+      "Помешивай раз в 5–7 мин. Если суп стал слишком густым, подлей 50–100 мл горячей воды."
+     ],
+     "ok": "Картофель мягкий, чечевица мягкая, но целая."
+    },
+    {
+     "t": "Сними с огня, достань лавровый лист. Вмешай уксус ({Q vinegar 0.6}), горчицу ({Q mustard}) и сахар ({Q sugar}), посоли и поперчи.",
+     "why": "Уксус и щепотка сахара дают типичный для этого супа кисло-сладкий вкус; при варке уксус выдыхается, поэтому — в самом конце."
+    },
+    {
+     "t": "Разлей по тарелкам, посыпь петрушкой ({Q parsley}). Остальной уксус ({Q vinegar 0.4}) поставь на стол."
+    }
+   ],
+   "fix": "Чечевица не разваривается — значит, старая: вари ещё 10 мин, подливая воду. Суп кислый — щепотка сахара. Пресный — соль и ещё капля уксуса.",
+   "swap": "Сельдерей — кусочком корня сельдерея. Порей — ещё одной луковицей. Для дымного вкуса — обжаренные кубики копчёного тофу в конце. На следующий день гуще и вкуснее, хранится 4 дня."
+  },
+  "en": {
+   "prep": [
+    [
+     "greenlentils",
+     "pick over and rinse in a sieve"
+    ],
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "carrot",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "celery",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "leek",
+     "halve lengthwise, rinse out any grit and slice into half-rings"
+    ],
+    [
+     "potato",
+     "peel and cut into 1.5 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "bouillon",
+     "dissolve in {ML 500} hot water"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy 2–3 litre pot, spatula",
+     "t": "Heat the oil ({Q oil}) and cook the onion ({Q onion}) for 2–3 minutes, then add the carrot ({Q carrot}), celery ({Q celery}) and leek ({Q leek}). {FRY 8}",
+     "fire": "mid",
+     "ok": "The vegetables are soft and the onion is translucent, golden in places."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}) and tomato paste ({Q tomatopaste}) and cook, stirring, for 1 minute.",
+     "ok": "The paste has darkened and smells toasty."
+    },
+    {
+     "t": "Add the lentils ({Q greenlentils}), bay leaf, thyme and hot stock. Bring to a boil. {STEW 15}",
+     "sub": [
+      "Leave the lid slightly ajar."
+     ],
+     "fire": "low",
+     "why": "Salt and acid early on keep lentils hard — the vinegar goes in only at the end."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}) and stir. {STEW 20}",
+     "sub": [
+      "Stir every 5–7 minutes. If the stew gets too thick, add 50–100 ml hot water."
+     ],
+     "ok": "The potatoes are tender and the lentils are soft but whole."
+    },
+    {
+     "t": "Take off the heat and remove the bay leaf. Stir in the vinegar ({Q vinegar 0.6}), mustard ({Q mustard}) and sugar ({Q sugar}) and season with salt and pepper.",
+     "why": "Vinegar and a pinch of sugar give the classic sweet-sour taste; vinegar fades with cooking, so add it last."
+    },
+    {
+     "t": "Ladle into bowls and scatter over the parsley ({Q parsley}). Put the rest of the vinegar ({Q vinegar 0.4}) on the table."
+    }
+   ],
+   "fix": "Lentils won’t soften — they’re old: cook 10 minutes more, adding water. Too sour — a pinch of sugar. Flat — salt and another drop of vinegar.",
+   "swap": "Celery — a piece of celeriac. Leek — another onion. For a smoky note, add fried smoked tofu cubes at the end. Thicker and tastier the next day; keeps 4 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "greenlentils",
+     "verlesen und im Sieb waschen"
+    ],
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "leek",
+     "längs halbieren, gründlich waschen und in Halbringe schneiden"
+    ],
+    [
+     "potato",
+     "schälen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "bouillon",
+     "in {ML 500} heißem Wasser auflösen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit dickem Boden (2–3 l), Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, die Zwiebel ({Q onion}) 2–3 Minuten andünsten, dann Möhre ({Q carrot}), Sellerie ({Q celery}) und Lauch ({Q leek}) zugeben. {FRY 8}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich, die Zwiebel glasig und stellenweise goldgelb."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}) und Tomatenmark ({Q tomatopaste}) zugeben und unter Rühren 1 Minute anrösten.",
+     "ok": "Das Tomatenmark ist dunkler geworden und duftet geröstet."
+    },
+    {
+     "t": "Linsen ({Q greenlentils}), Lorbeerblatt, Thymian und heiße Brühe zugeben. Aufkochen. {STEW 15}",
+     "sub": [
+      "Den Deckel einen Spalt offen lassen."
+     ],
+     "fire": "low",
+     "why": "Salz und Säure am Anfang machen Linsen hart — der Essig kommt erst zum Schluss."
+    },
+    {
+     "t": "Die Kartoffeln ({Q potato}) zugeben und umrühren. {STEW 20}",
+     "sub": [
+      "Alle 5–7 Minuten umrühren. Wird der Eintopf zu dick, 50–100 ml heißes Wasser angießen."
+     ],
+     "ok": "Die Kartoffeln sind weich, die Linsen weich, aber nicht zerfallen."
+    },
+    {
+     "t": "Vom Herd nehmen, Lorbeer entfernen. Essig ({Q vinegar 0.6}), Senf ({Q mustard}) und Zucker ({Q sugar}) einrühren, salzen und pfeffern.",
+     "why": "Essig und eine Prise Zucker geben den typischen süß-sauren Geschmack; beim Kochen verfliegt der Essig, deshalb erst am Ende."
+    },
+    {
+     "t": "In Teller füllen und mit Petersilie ({Q parsley}) bestreuen. Den restlichen Essig ({Q vinegar 0.4}) auf den Tisch stellen."
+    }
+   ],
+   "fix": "Linsen werden nicht weich — sie sind alt: 10 Minuten länger garen, dabei Wasser nachgießen. Zu sauer — eine Prise Zucker. Fad — Salz und noch ein Spritzer Essig.",
+   "swap": "Staudensellerie — ein Stück Knollensellerie. Lauch — eine weitere Zwiebel. Für ein rauchiges Aroma zum Schluss gebratene Räuchertofuwürfel zugeben. Am nächsten Tag dicker und besser; hält sich 4 Tage."
+  }
+ },
+ "vg-krautnudeln": {
+  "ru": {
+   "prep": [
+    [
+     "cabbage",
+     "удали кочерыжку и нарежь квадратиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь кубиком"
+    ],
+    [
+     "tofu",
+     "обсуши и нарежь кубиками 1 см"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "bouillon",
+     "разведи в {ML 60} горячей воды"
+    ],
+    [
+     "",
+     "Поставь кипятить подсоленную воду для макарон."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Глубокая сковорода или сотейник с крышкой, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.33}) и обжарь тофу ({Q tofu}), переворачивая. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые с нескольких сторон."
+    },
+    {
+     "t": "Выложи тофу. Влей оставшееся масло, всыпь сахар ({Q sugar}) и, помешивая, дай ему расплавиться и стать светло-золотистым, 1–2 мин. Сразу добавь лук ({Q onion}) и обжарь 2 мин.",
+     "fire": "mid",
+     "warn": "Тёмная карамель горчит — как только сахар порозовел, добавляй лук."
+    },
+    {
+     "t": "Добавь капусту ({Q cabbage}), посоли и обжаривай на сильном огне, помешивая. {FRY 5}",
+     "fire": "high",
+     "ok": "Капуста опала на треть и местами подрумянилась."
+    },
+    {
+     "t": "Влей бульон, накрой крышкой. {STEW 15} Затем сними крышку и обжарь ещё 3–4 мин, пока жидкость не испарится.",
+     "fire": "low",
+     "ok": "Капуста мягкая, сладковатая, с золотистыми краями.",
+     "why": "Подрумяненная капуста даёт блюду главный вкус — карамельный и чуть ореховый.",
+     "par": "Пока капуста тушится, отвари макароны."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари макароны ({Q pasta}) в подсоленной воде. {BOIL 9} Зачерпни полстакана воды и слей.",
+     "ok": "Макароны al dente — мягкие, но с упругой серединкой."
+    },
+    {
+     "t": "Переложи макароны к капусте, добавь тофу, паприку, уксус ({Q vinegar}) и перец и перемешай на огне 1–2 мин, подливая воду от макарон.",
+     "ok": "Лапша блестящая, капуста равномерно распределена."
+    },
+    {
+     "t": "Попробуй, при необходимости посоли. Посыпь петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Сухо — ещё 2–3 ст. л. воды от макарон. Капуста не подрумянилась — жарь без крышки на сильном огне ещё 3 мин. Слишком сладко — капля уксуса.",
+   "swap": "Широкую лапшу — фарфалле или «квадратиками» (флекерль). Копчёный тофу — обычным с копчёной паприкой. По-австрийски — щепотка тмина вместе с капустой. Берите макароны без яйца."
+  },
+  "en": {
+   "prep": [
+    [
+     "cabbage",
+     "remove the core and cut into 2 cm squares"
+    ],
+    [
+     "onion",
+     "dice"
+    ],
+    [
+     "tofu",
+     "pat dry and cut into 1 cm cubes"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "bouillon",
+     "dissolve in {ML 60} hot water"
+    ],
+    [
+     "",
+     "Put salted water on to boil for the pasta."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Deep skillet or sauté pan with a lid, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.33}) and fry the tofu ({Q tofu}), turning it. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden on several sides."
+    },
+    {
+     "t": "Lift out the tofu. Add the rest of the oil and the sugar ({Q sugar}) and stir until it melts and turns pale gold, 1–2 minutes. Add the onion ({Q onion}) at once and cook for 2 minutes.",
+     "fire": "mid",
+     "warn": "Dark caramel is bitter — add the onion as soon as the sugar takes on colour."
+    },
+    {
+     "t": "Add the cabbage ({Q cabbage}), season with salt and fry over high heat, stirring. {FRY 5}",
+     "fire": "high",
+     "ok": "The cabbage has shrunk by a third and browned in places."
+    },
+    {
+     "t": "Pour in the stock and cover. {STEW 15} Then uncover and fry 3–4 minutes more until the liquid has evaporated.",
+     "fire": "low",
+     "ok": "The cabbage is soft, sweet and golden at the edges.",
+     "why": "The browned cabbage is the whole flavour of the dish — caramel-sweet and a little nutty.",
+     "par": "While the cabbage cooks, boil the pasta."
+    },
+    {
+     "tool": "Saucepan, colander",
+     "t": "Cook the pasta ({Q pasta}) in salted water. {BOIL 9} Scoop out half a cup of the water, then drain.",
+     "ok": "The pasta is al dente — tender with a firm centre."
+    },
+    {
+     "t": "Add the pasta to the cabbage with the tofu, paprika, vinegar ({Q vinegar}) and pepper and toss over the heat for 1–2 minutes, adding pasta water as needed.",
+     "ok": "The noodles are glossy and the cabbage is evenly mixed in."
+    },
+    {
+     "t": "Taste and add salt if needed. Scatter over the parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Dry — 2–3 tbsp more pasta water. Cabbage not browned — fry uncovered over high heat 3 minutes more. Too sweet — a drop of vinegar.",
+   "swap": "Wide noodles — farfalle or small pasta squares (Fleckerl). Smoked tofu — plain tofu plus smoked paprika. Austrian-style: a pinch of caraway with the cabbage. Use egg-free pasta."
+  },
+  "de": {
+   "prep": [
+    [
+     "cabbage",
+     "den Strunk entfernen und in 2 cm große Quadrate schneiden"
+    ],
+    [
+     "onion",
+     "würfeln"
+    ],
+    [
+     "tofu",
+     "trocken tupfen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "bouillon",
+     "in {ML 60} heißem Wasser auflösen"
+    ],
+    [
+     "",
+     "Salzwasser für die Nudeln aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Tiefe Pfanne oder Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.33}) erhitzen und den Tofu ({Q tofu}) darin unter Wenden braten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind an mehreren Seiten goldbraun."
+    },
+    {
+     "t": "Den Tofu herausnehmen. Das restliche Öl und den Zucker ({Q sugar}) hineingeben und unter Rühren 1–2 Minuten hellgolden schmelzen lassen. Sofort die Zwiebel ({Q onion}) zugeben und 2 Minuten braten.",
+     "fire": "mid",
+     "warn": "Dunkler Karamell schmeckt bitter — die Zwiebel zugeben, sobald der Zucker Farbe nimmt."
+    },
+    {
+     "t": "Den Kohl ({Q cabbage}) zugeben, salzen und bei starker Hitze unter Rühren anbraten. {FRY 5}",
+     "fire": "high",
+     "ok": "Der Kohl ist um ein Drittel zusammengefallen und stellenweise gebräunt."
+    },
+    {
+     "t": "Die Brühe angießen und zudecken. {STEW 15} Dann ohne Deckel noch 3–4 Minuten braten, bis die Flüssigkeit verdampft ist.",
+     "fire": "low",
+     "ok": "Der Kohl ist weich, süßlich und an den Rändern goldbraun.",
+     "why": "Der gebräunte Kohl macht den ganzen Geschmack aus — karamellig und leicht nussig.",
+     "par": "Während der Kohl schmort, die Nudeln kochen."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Nudeln ({Q pasta}) in Salzwasser kochen. {BOIL 9} Eine halbe Tasse Kochwasser abschöpfen, dann abgießen.",
+     "ok": "Die Nudeln sind al dente — weich mit festem Kern."
+    },
+    {
+     "t": "Die Nudeln mit Tofu, Paprikapulver, Essig ({Q vinegar}) und Pfeffer zum Kohl geben und 1–2 Minuten bei Hitze durchschwenken, nach Bedarf Nudelwasser zugeben.",
+     "ok": "Die Nudeln glänzen, der Kohl ist gleichmäßig verteilt."
+    },
+    {
+     "t": "Abschmecken und bei Bedarf salzen. Mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Zu trocken — noch 2–3 EL Nudelwasser. Kohl nicht gebräunt — ohne Deckel bei starker Hitze 3 Minuten weiterbraten. Zu süß — ein Spritzer Essig.",
+   "swap": "Bandnudeln — Farfalle oder Fleckerl. Räuchertofu — Naturtofu mit geräuchertem Paprikapulver. Auf österreichische Art eine Prise Kümmel mit dem Kohl. Nudeln ohne Ei verwenden."
+  }
+ },
+ "vg-bratkartoffeln-pilze": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "вымой щёткой, не очищая"
+    ],
+    [
+     "mushrooms",
+     "очисти и нарежь ломтиками 5 мм"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной подсоленной водой и доведи до кипения. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Нож входит с небольшим сопротивлением в середине — картофель почти готов.",
+     "warn": "Не переваривай: мягкий картофель на сковороде развалится."
+    },
+    {
+     "t": "Слей воду и дай картофелю остыть и обсохнуть минимум 15 мин, затем очисти и нарежь кружками 5 мм.",
+     "why": "Сухой остывший картофель не прилипает и даёт хрустящую корочку. Можно взять картофель, сваренный накануне.",
+     "par": "Пока картофель остывает, сделай салат и обжарь грибы."
+    },
+    {
+     "tool": "Миска",
+     "t": "Посоли огурец ({Q cucumber}) и оставь на 10 мин. Смешай йогурт ({Q soyyogurt}), лимонный сок ({Q lemon}), укроп ({Q dill}) и перец. Отожми огурец и смешай с соусом.",
+     "why": "Соль вытягивает лишнюю воду — салат не станет водянистым."
+    },
+    {
+     "tool": "Большая сковорода (лучше чугунная), лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.33}), выложи грибы ({Q mushrooms}) в один слой и обжаривай, изредка переворачивая. В последние 30 секунд добавь чеснок ({Q garlic}). {FRY 6}",
+     "fire": "high",
+     "ok": "Сок испарился, грибы коричневые по краям."
+    },
+    {
+     "t": "Выложи грибы. Влей оставшееся масло, выложи картофель в один слой и не трогай. {FRY 8} Переверни лопаткой и обжарь вторую сторону. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Ломтики с обеих сторон золотисто-коричневые и хрустят.",
+     "why": "Если часто мешать, корочка не успеет образоваться."
+    },
+    {
+     "t": "Добавь лук ({Q onion}) и обжарь, осторожно перемешивая. {FRY 4} Верни грибы, добавь тимьян, соль, перец и петрушку ({Q parsley}).",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Разложи по тарелкам и подавай сразу с огуречным салатом."
+    }
+   ],
+   "fix": "Картофель прилипает — сковорода или масло были недостаточно горячими; подожди, пока корочка схватится, и только тогда переворачивай. Разваливается — картофель переварен или ещё тёплый.",
+   "swap": "Шампиньоны — вешенками или лесными грибами. Огуречный салат — квашеной капустой или салатом из свёклы. Для дымного вкуса — кубики копчёного тофу вместе с луком."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub, leave unpeeled"
+    ],
+    [
+     "mushrooms",
+     "clean and slice 5 mm thick"
+    ],
+    [
+     "onion",
+     "slice into thin half-rings"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "cucumber",
+     "slice thinly"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold salted water and bring to a boil. {BOIL 15}",
+     "fire": "mid",
+     "ok": "A knife meets slight resistance in the centre — almost done.",
+     "warn": "Don’t overcook: soft potatoes fall apart in the pan."
+    },
+    {
+     "t": "Drain and let the potatoes cool and steam dry for at least 15 minutes, then peel and slice 5 mm thick.",
+     "why": "Cool, dry potatoes don’t stick and form a crisp crust. Potatoes boiled the day before work perfectly.",
+     "par": "While they cool, make the salad and fry the mushrooms."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Salt the cucumber ({Q cucumber}) and leave for 10 minutes. Mix the yogurt ({Q soyyogurt}), lemon juice ({Q lemon}), dill ({Q dill}) and pepper. Squeeze out the cucumber and stir it into the dressing.",
+     "why": "Salt draws out excess water so the salad doesn’t turn watery."
+    },
+    {
+     "tool": "Large skillet (cast iron is best), spatula",
+     "t": "Heat a third of the oil ({Q oil 0.33}), spread the mushrooms ({Q mushrooms}) in one layer and fry, turning occasionally. Add the garlic ({Q garlic}) for the last 30 seconds. {FRY 6}",
+     "fire": "high",
+     "ok": "The juices have evaporated and the mushrooms are brown at the edges."
+    },
+    {
+     "t": "Lift out the mushrooms. Add the remaining oil, lay the potatoes in a single layer and leave them alone. {FRY 8} Turn with a spatula and brown the other side. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "The slices are golden brown and crisp on both sides.",
+     "why": "Stir too often and the crust never forms."
+    },
+    {
+     "t": "Add the onion ({Q onion}) and cook, tossing gently. {FRY 4} Return the mushrooms and add the thyme, salt, pepper and parsley ({Q parsley}).",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Divide between plates and serve at once with the cucumber salad."
+    }
+   ],
+   "fix": "Potatoes stick — the pan or oil wasn’t hot enough; wait until the crust sets before turning. They fall apart — overcooked or still warm.",
+   "swap": "Button mushrooms — oyster or wild mushrooms. Cucumber salad — sauerkraut or beet salad. For a smoky note, add smoked tofu cubes with the onion."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "gründlich bürsten, nicht schälen"
+    ],
+    [
+     "mushrooms",
+     "putzen und in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "cucumber",
+     "in dünne Scheiben hobeln"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Salzwasser bedecken und aufkochen. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Ein Messer spürt in der Mitte noch leichten Widerstand — fast gar.",
+     "warn": "Nicht zu weich kochen, sonst zerfallen sie in der Pfanne."
+    },
+    {
+     "t": "Abgießen, mindestens 15 Minuten ausdampfen und abkühlen lassen, dann pellen und in 5 mm dicke Scheiben schneiden.",
+     "why": "Abgekühlte, trockene Kartoffeln kleben nicht und werden knusprig. Pellkartoffeln vom Vortag sind ideal.",
+     "par": "Währenddessen den Salat anmachen und die Pilze braten."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Gurke ({Q cucumber}) salzen und 10 Minuten ziehen lassen. Joghurt ({Q soyyogurt}), Zitronensaft ({Q lemon}), Dill ({Q dill}) und Pfeffer verrühren. Die Gurke ausdrücken und unter das Dressing mischen.",
+     "why": "Das Salz zieht Wasser, so wird der Salat nicht wässrig."
+    },
+    {
+     "tool": "Große Pfanne (am besten Gusseisen), Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.33}) erhitzen, die Pilze ({Q mushrooms}) in einer Lage hineingeben und unter gelegentlichem Wenden braten. Die letzten 30 Sekunden den Knoblauch ({Q garlic}) mitbraten. {FRY 6}",
+     "fire": "high",
+     "ok": "Der Saft ist verdampft, die Pilze sind an den Rändern braun."
+    },
+    {
+     "t": "Die Pilze herausnehmen. Das restliche Öl zugeben, die Kartoffeln in einer Lage einlegen und nicht bewegen. {FRY 8} Mit dem Pfannenwender wenden und die zweite Seite bräunen. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "Die Scheiben sind beidseitig goldbraun und knusprig.",
+     "why": "Wer zu oft wendet, bekommt keine Kruste."
+    },
+    {
+     "t": "Die Zwiebel ({Q onion}) zugeben und unter vorsichtigem Schwenken braten. {FRY 4} Pilze, Thymian, Salz, Pfeffer und Petersilie ({Q parsley}) untermischen.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldgelb."
+    },
+    {
+     "t": "Auf Teller verteilen und sofort mit dem Gurkensalat servieren."
+    }
+   ],
+   "fix": "Kartoffeln kleben — Pfanne oder Öl waren nicht heiß genug; erst wenden, wenn die Kruste fest ist. Sie zerfallen — zu weich gekocht oder noch warm.",
+   "swap": "Champignons — Austern- oder Waldpilze. Gurkensalat — Sauerkraut oder Rote-Bete-Salat. Für Raucharoma Räuchertofuwürfel mit der Zwiebel braten."
+  }
+ },
+ "vg-sheetpan-chickpeas": {
+  "ru": {
+   "prep": [
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "cauliflower",
+     "разбери на соцветия размером с грецкий орех"
+    ],
+    [
+     "bellpepper",
+     "нарежь кусками 3 см"
+    ],
+    [
+     "redonion",
+     "нарежь дольками"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито, промой и обсуши полотенцем"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разогрей духовку до 220 °C, застели противень бумагой для выпечки."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая миска, противень",
+     "t": "Перемешай батат ({Q sweetpotato}), капусту ({Q cauliflower}), перец ({Q bellpepper}) и лук ({Q redonion}) с двумя третями масла ({Q oil 0.67}), солью и половиной паприки."
+    },
+    {
+     "t": "Разложи овощи на противне в один слой с промежутками. {BAKE 220 15}",
+     "why": "Если овощи лежат плотно, они тушатся в своём соке и не румянятся.",
+     "warn": "Не помещаются в один слой — возьми второй противень."
+    },
+    {
+     "t": "В той же миске смешай нут ({Q chickpeas}) с оставшимся маслом ({Q oil 0.33}), зирой, остальной паприкой и щепоткой соли.",
+     "par": "Делай это, пока овощи в духовке."
+    },
+    {
+     "t": "Достань противень, переверни овощи лопаткой и рассыпь нут в свободные места. {BAKE 220 20}",
+     "ok": "Батат мягкий, капуста с тёмными краями, нут золотистый и снаружи хрустит."
+    },
+    {
+     "tool": "Небольшая миска, вилка или венчик",
+     "t": "Размешай тахини ({Q tahini}), лимонный сок ({Q lemon}), чеснок ({Q garlic}) и соль. Добавляй по 1 ст. л. холодной воды, всё время размешивая.",
+     "ok": "Соус гладкий и льётся, как жидкая сметана.",
+     "why": "Сначала тахини загустеет и «свернётся» — это нормально, вода снова сделает его гладким."
+    },
+    {
+     "t": "Переложи овощи и нут на тарелку, полей соусом и посыпь петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Овощи не подрумянились — переложи на верхний уровень на 3–5 мин. Соус горчит — добавь лимонного сока и щепотку сахара. Нут мягкий — в следующий раз обсуши его лучше.",
+   "swap": "Батат — тыквой или морковью. Цветную капусту — брокколи (добавляй вместе с нутом). Для сытности подавай с булгуром или кускусом. Храни соус отдельно, до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "sweetpotato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "cauliflower",
+     "break into walnut-sized florets"
+    ],
+    [
+     "bellpepper",
+     "cut into 3 cm pieces"
+    ],
+    [
+     "redonion",
+     "cut into wedges"
+    ],
+    [
+     "chickpeas",
+     "drain, rinse and pat dry with a towel"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Heat the oven to 220 °C and line a tray with baking paper."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large bowl, baking tray",
+     "t": "Toss the sweet potato ({Q sweetpotato}), cauliflower ({Q cauliflower}), pepper ({Q bellpepper}) and onion ({Q redonion}) with two thirds of the oil ({Q oil 0.67}), salt and half the paprika."
+    },
+    {
+     "t": "Spread the vegetables on the tray in one layer with gaps between them. {BAKE 220 15}",
+     "why": "Crowded vegetables steam in their own juices and don’t brown.",
+     "warn": "If they don’t fit in one layer, use a second tray."
+    },
+    {
+     "t": "In the same bowl, toss the chickpeas ({Q chickpeas}) with the remaining oil ({Q oil 0.33}), the cumin, the rest of the paprika and a pinch of salt.",
+     "par": "Do this while the vegetables roast."
+    },
+    {
+     "t": "Take out the tray, turn the vegetables with a spatula and scatter the chickpeas into the gaps. {BAKE 220 20}",
+     "ok": "The sweet potato is tender, the cauliflower has dark edges and the chickpeas are golden and crisp outside."
+    },
+    {
+     "tool": "Small bowl, fork or whisk",
+     "t": "Stir together the tahini ({Q tahini}), lemon juice ({Q lemon}), garlic ({Q garlic}) and salt. Add cold water 1 tbsp at a time, stirring constantly.",
+     "ok": "The sauce is smooth and pours like thin cream.",
+     "why": "Tahini first thickens and looks split — that’s normal; more water makes it smooth again."
+    },
+    {
+     "t": "Pile the vegetables and chickpeas onto a plate, drizzle with the sauce and scatter over the parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Vegetables not browned — move to the top shelf for 3–5 minutes. Bitter sauce — more lemon and a pinch of sugar. Soft chickpeas — dry them better next time.",
+   "swap": "Sweet potato — pumpkin or carrot. Cauliflower — broccoli (add it with the chickpeas). For a bigger meal serve with bulgur or couscous. Keep the sauce separate; keeps 3 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "sweetpotato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "cauliflower",
+     "in walnussgroße Röschen teilen"
+    ],
+    [
+     "bellpepper",
+     "in 3 cm große Stücke schneiden"
+    ],
+    [
+     "redonion",
+     "in Spalten schneiden"
+    ],
+    [
+     "chickpeas",
+     "abgießen, abspülen und mit einem Tuch trocken tupfen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen auf 220 °C vorheizen, ein Blech mit Backpapier auslegen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Schüssel, Backblech",
+     "t": "Süßkartoffel ({Q sweetpotato}), Blumenkohl ({Q cauliflower}), Paprika ({Q bellpepper}) und Zwiebel ({Q redonion}) mit zwei Dritteln des Öls ({Q oil 0.67}), Salz und der Hälfte des Paprikapulvers mischen."
+    },
+    {
+     "t": "Das Gemüse mit Abstand in einer Lage auf dem Blech verteilen. {BAKE 220 15}",
+     "why": "Liegt das Gemüse zu dicht, dünstet es im eigenen Saft und bräunt nicht.",
+     "warn": "Passt nicht alles in eine Lage, ein zweites Blech nehmen."
+    },
+    {
+     "t": "In derselben Schüssel die Kichererbsen ({Q chickpeas}) mit dem restlichen Öl ({Q oil 0.33}), Kreuzkümmel, übrigem Paprikapulver und einer Prise Salz mischen.",
+     "par": "Das erledigen, während das Gemüse im Ofen ist."
+    },
+    {
+     "t": "Das Blech herausnehmen, das Gemüse wenden und die Kichererbsen in die Lücken streuen. {BAKE 220 20}",
+     "ok": "Die Süßkartoffel ist weich, der Blumenkohl hat dunkle Ränder, die Kichererbsen sind goldbraun und außen knusprig."
+    },
+    {
+     "tool": "Kleine Schüssel, Gabel oder Schneebesen",
+     "t": "Tahini ({Q tahini}), Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}) und Salz verrühren. Esslöffelweise kaltes Wasser unter ständigem Rühren zugeben.",
+     "ok": "Die Soße ist glatt und fließt wie dünne Sahne.",
+     "why": "Zuerst wird Tahini dick und scheint zu gerinnen — das ist normal, mit mehr Wasser wird es wieder glatt."
+    },
+    {
+     "t": "Gemüse und Kichererbsen anrichten, mit der Soße beträufeln und mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Gemüse nicht gebräunt — 3–5 Minuten auf die obere Schiene stellen. Soße bitter — mehr Zitrone und eine Prise Zucker. Kichererbsen weich — beim nächsten Mal besser trocknen.",
+   "swap": "Süßkartoffel — Kürbis oder Möhren. Blumenkohl — Brokkoli (mit den Kichererbsen zugeben). Für mehr Sättigung mit Bulgur oder Couscous servieren. Soße getrennt aufbewahren; hält sich 3 Tage."
+  }
+ },
+ "vg-tuscan-bean-soup": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь мелким кубиком"
+    ],
+    [
+     "carrot",
+     "нарежь мелким кубиком"
+    ],
+    [
+     "celery",
+     "нарежь мелким кубиком"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "kale",
+     "сними листья с жёстких черешков и нарежь полосками 1 см"
+    ],
+    [
+     "whitebeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "baguette",
+     "нарежь ломтями 1,5 см"
+    ],
+    [
+     "bouillon",
+     "разведи в {ML 350} горячей воды"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Разогрей две трети масла ({Q oil 0.67}) и обжарь лук ({Q onion}), морковь ({Q carrot}) и сельдерей ({Q celery}), помешивая. {FRY 8}",
+     "fire": "mid",
+     "ok": "Овощи мягкие и блестящие, но почти не подрумянились.",
+     "why": "Медленно обжаренная овощная основа (соффритто) даёт супу сладость и глубину."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), розмарин, хлопья чили и томатную пасту ({Q tomatopaste}) и прогрей, помешивая, 1 мин.",
+     "ok": "Чеснок дал аромат, паста потемнела.",
+     "warn": "Чеснок не должен подгореть — иначе суп станет горьким."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), фасоль ({Q whitebeans}) и бульон, соскреби лопаткой всё, что пристало ко дну. Доведи до кипения. {STEW 15}",
+     "fire": "low",
+     "ok": "Морковь мягкая, вкус томатов стал округлым, без кислоты."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Пробей погружным блендером примерно треть супа прямо в кастрюле. {BLEND}",
+     "sub": [
+      "Нет блендера — разомни часть фасоли толкушкой."
+     ],
+     "ok": "Суп густой, но в нём много целой фасоли."
+    },
+    {
+     "t": "Добавь кале ({Q kale}). {BOIL 5} Влей уксус ({Q vinegar}), посоли и поперчи.",
+     "fire": "mid",
+     "ok": "Кале ярко-зелёная и мягкая."
+    },
+    {
+     "t": "Подсуши хлеб ({Q baguette}) в тостере или на сухой сковороде, сбрызни оставшимся маслом ({Q oil 0.33}). Подавай суп с хлебом.",
+     "ok": "Хлеб хрустит снаружи, но мягкий внутри."
+    }
+   ],
+   "fix": "Суп слишком густой — подлей горячей воды. Жидкий — пробей блендером ещё немного. Кислый — щепотка сахара.",
+   "swap": "Кале — шпинатом (добавь в самом конце) или савойской капустой. Белую фасоль — нутом. На следующий день ещё гуще и вкуснее, хранится 4 дня."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice finely"
+    ],
+    [
+     "carrot",
+     "dice finely"
+    ],
+    [
+     "celery",
+     "dice finely"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "kale",
+     "strip from the tough stems and cut into 1 cm ribbons"
+    ],
+    [
+     "whitebeans",
+     "drain and rinse"
+    ],
+    [
+     "baguette",
+     "cut into 1.5 cm slices"
+    ],
+    [
+     "bouillon",
+     "dissolve in {ML 350} hot water"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy-based pot, spatula",
+     "t": "Heat two thirds of the oil ({Q oil 0.67}) and cook the onion ({Q onion}), carrot ({Q carrot}) and celery ({Q celery}), stirring. {FRY 8}",
+     "fire": "mid",
+     "ok": "The vegetables are soft and glossy but barely coloured.",
+     "why": "A slowly cooked soffritto gives the soup its sweetness and depth."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), rosemary, chili flakes and tomato paste ({Q tomatopaste}) and cook, stirring, for 1 minute.",
+     "ok": "The garlic is fragrant and the paste has darkened.",
+     "warn": "Don’t let the garlic burn or the soup will taste bitter."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), beans ({Q whitebeans}) and stock, scraping up anything stuck to the bottom. Bring to a boil. {STEW 15}",
+     "fire": "low",
+     "ok": "The carrot is tender and the tomatoes taste rounded, not sharp."
+    },
+    {
+     "tool": "Stick blender",
+     "t": "Blend about a third of the soup right in the pot. {BLEND}",
+     "sub": [
+      "No blender — mash some of the beans with a potato masher."
+     ],
+     "ok": "The soup is thick but still full of whole beans."
+    },
+    {
+     "t": "Add the kale ({Q kale}). {BOIL 5} Stir in the vinegar ({Q vinegar}) and season with salt and pepper.",
+     "fire": "mid",
+     "ok": "The kale is bright green and tender."
+    },
+    {
+     "t": "Toast the bread ({Q baguette}) in a toaster or dry pan and drizzle with the remaining oil ({Q oil 0.33}). Serve with the soup.",
+     "ok": "The bread is crisp outside and soft inside."
+    }
+   ],
+   "fix": "Too thick — add hot water. Too thin — blend a little more. Too sharp — a pinch of sugar.",
+   "swap": "Kale — spinach (add at the very end) or savoy cabbage. White beans — chickpeas. Even thicker and better the next day; keeps 4 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "carrot",
+     "fein würfeln"
+    ],
+    [
+     "celery",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "kale",
+     "von den harten Stielen streifen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "whitebeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "baguette",
+     "in 1,5 cm dicke Scheiben schneiden"
+    ],
+    [
+     "bouillon",
+     "in {ML 350} heißem Wasser auflösen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit dickem Boden, Pfannenwender",
+     "t": "Zwei Drittel des Öls ({Q oil 0.67}) erhitzen und Zwiebel ({Q onion}), Möhre ({Q carrot}) und Sellerie ({Q celery}) unter Rühren dünsten. {FRY 8}",
+     "fire": "mid",
+     "ok": "Das Gemüse ist weich und glänzt, hat aber kaum Farbe genommen.",
+     "why": "Ein langsam gedünstetes Soffritto gibt der Suppe Süße und Tiefe."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Rosmarin, Chiliflocken und Tomatenmark ({Q tomatopaste}) zugeben und unter Rühren 1 Minute anschwitzen.",
+     "ok": "Der Knoblauch duftet, das Tomatenmark ist dunkler.",
+     "warn": "Der Knoblauch darf nicht verbrennen, sonst wird die Suppe bitter."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Bohnen ({Q whitebeans}) und Brühe zugeben und den Bodensatz lösen. Aufkochen. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Möhre ist weich, die Tomaten schmecken rund und nicht mehr sauer."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Etwa ein Drittel der Suppe direkt im Topf pürieren. {BLEND}",
+     "sub": [
+      "Ohne Mixer einen Teil der Bohnen mit dem Kartoffelstampfer zerdrücken."
+     ],
+     "ok": "Die Suppe ist sämig, enthält aber noch viele ganze Bohnen."
+    },
+    {
+     "t": "Den Grünkohl ({Q kale}) zugeben. {BOIL 5} Essig ({Q vinegar}) einrühren, salzen und pfeffern.",
+     "fire": "mid",
+     "ok": "Der Grünkohl ist leuchtend grün und weich."
+    },
+    {
+     "t": "Das Brot ({Q baguette}) im Toaster oder in einer trockenen Pfanne rösten und mit dem restlichen Öl ({Q oil 0.33}) beträufeln. Zur Suppe servieren.",
+     "ok": "Das Brot ist außen knusprig, innen weich."
+    }
+   ],
+   "fix": "Zu dick — heißes Wasser zugießen. Zu dünn — noch etwas mehr pürieren. Zu sauer — eine Prise Zucker.",
+   "swap": "Grünkohl — Spinat (ganz zum Schluss) oder Wirsing. Weiße Bohnen — Kichererbsen. Am nächsten Tag noch sämiger; hält sich 4 Tage."
+  }
+ }
+}

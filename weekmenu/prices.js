@@ -15,13 +15,13 @@ window.PRICES = {
  asparagus:[10,1000,8], kale:[4,700,5], brussels:[4,500,4], pickles:[3,250,4], sauerkraut:[2,150,4], mint:[20,1200,15],
  lime:[5,500,5], frozenmix:[3,250,3],
  // фрукты
- banana:[1.5,130,1.8], apple:[2.5,140,2], berries:[6,600,7], orange:[2.5,160,2], pear:[3,220,2.5], raisins:[6,450,7], pineapple:[3.5,350,4],
+ banana:[1.5,130,1.8], apple:[2.5,140,2], berries:[6,600,7], orange:[2.5,160,2], pear:[3,220,2.5], raisins:[6,450,7], pineapple:[3.5,350,4], mango:[4,350,4],
  // мясо и рыба
  chicken:[9,450,10], chickenthigh:[9,400,9], chickenmince:[8,380,9], turkey:[12,600,13], turkeymince:[9,500,10], turkeyham:[12,800,15],
  beef:[18,900,18], beefmince:[10,600,11], pork:[12,550,11], salmon:[22,1600,22], smokedsalmon:[30,2200,30], whitefish:[12,500,14],
  tuna:[10,900,12], shrimp:[18,1300,18],
  // молочное и яйца
- egg:[4.5,230,5], milk:[1.1,90,1.5], kefir:[2,110,4], yogurt:[4,400,5], cottage:[4,450,6], cheese:[10,850,12], mozzarella:[7,900,8],
+ egg:[4.5,230,5], milk:[1.1,90,1.5], kefir:[2,110,4], yogurt:[4,400,5], plantmilk:[1.9,190,2.2], soyyogurt:[3.5,450,4], hummus:[9,800,10], maple:[22,1800,24], cottage:[4,450,6], cheese:[10,850,12], mozzarella:[7,900,8],
  feta:[10,1000,10], parmesan:[20,2500,18], curdcheese:[7,800,8], sourcream:[3,300,5], cream:[3,350,4], butter:[9,1000,9],
  ricotta:[6,800,6], paneer:[18,700,20],
  // крупы, хлеб, макароны

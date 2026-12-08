@@ -1,0 +1,1366 @@
+{
+ "vg-white-bean-rosemary-pasta": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками, раздели пополам"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "whitebeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Сними иголки розмарина с веточки и мелко наруби."
+    ],
+    [
+     "",
+     "Поставь на огонь большую кастрюлю воды (около 1 л на порцию) и посоли её."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Глубокая сковорода с крышкой, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и пассеруй лук ({Q onion}) до прозрачности. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий и полупрозрачный, не подгорел."
+    },
+    {
+     "t": "Добавь половину чеснока ({Q garlic 0.5}), томатную пасту ({Q tomatopaste}) и хлопья чили и прогрей, помешивая, 1 мин.",
+     "ok": "Паста потемнела до кирпичного цвета, чеснок дал аромат.",
+     "why": "Обжаренная томатная паста теряет сырую кислинку и даёт соусу глубину."
+    },
+    {
+     "t": "Добавь черри ({Q cherry}), 3 ст. л. воды и щепотку соли, накрой крышкой. {FRY 5}",
+     "fire": "mid",
+     "ok": "Почти все помидоры лопнули, в сковороде появился сок.",
+     "par": "Пока помидоры готовятся, опусти пасту в кипящую воду."
+    },
+    {
+     "tool": "Большая кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) до состояния аль денте. {BOIL 9} Перед тем как слить, зачерпни стакан воды от варки.",
+     "ok": "Паста гибкая, но в середине ещё чуть упругая.",
+     "why": "Паста ещё дойдёт в соусе — переваренная станет мягкой."
+    },
+    {
+     "t": "Сними крышку, добавь фасоль ({Q whitebeans}) и раздави примерно треть вилкой прямо в сковороде. Добавь пасту и {ML 80} воды от варки и перемешивай на огне 1–2 мин.",
+     "fire": "mid",
+     "ok": "Соус кремовый и обволакивает пасту, на дне нет лужи.",
+     "why": "Раздавленная фасоль и крахмал из воды от варки загущают соус без сливок."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "В маленьком ковшике прогрей оставшееся масло ({Q oil 0.5}) с розмарином и остальным чесноком ({Q garlic 0.5}), пока не перестанет шипеть. Полей пасту, посыпь петрушкой ({Q parsley}) и перцем.",
+     "fire": "low",
+     "warn": "Сними с огня, как только чеснок станет светло-золотистым: тёмный чеснок горчит."
+    }
+   ],
+   "fix": "Суховато — добавь ещё немного воды от варки и перемешай на огне. Пресно — соль и капля лимонного сока. Помидоры не лопаются — раздави их лопаткой.",
+   "swap": "Черри — консервированными томатами (150 г). Фасоль — нутом. Розмарин можно заменить шалфеем или тимьяном. Хранится в холодильнике до 3 дней, разогревай с ложкой воды."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "slice thinly and divide in half"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "whitebeans",
+     "drain and rinse"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Strip the rosemary needles from the sprig and chop them finely."
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil (about 1 l per serving) and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Deep skillet with a lid, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and sauté the onion ({Q onion}) until translucent. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent, not browned."
+    },
+    {
+     "t": "Add half the garlic ({Q garlic 0.5}), the tomato paste ({Q tomatopaste}) and the chili flakes and cook, stirring, for 1 minute.",
+     "ok": "The paste has darkened to brick red and the garlic is fragrant.",
+     "why": "Frying tomato paste takes away its raw tang and gives the sauce depth."
+    },
+    {
+     "t": "Add the tomatoes ({Q cherry}), 3 tbsp water and a pinch of salt and cover. {FRY 5}",
+     "fire": "mid",
+     "ok": "Most of the tomatoes have burst and there is juice in the pan.",
+     "par": "While the tomatoes cook, drop the pasta into the boiling water."
+    },
+    {
+     "tool": "Large pot, colander",
+     "t": "Cook the pasta ({Q pasta}) until al dente. {BOIL 9} Before draining, scoop out a cup of the cooking water.",
+     "ok": "The pasta bends but still has a little bite in the centre.",
+     "why": "It finishes cooking in the sauce — overcooked now, it turns soft."
+    },
+    {
+     "t": "Uncover, add the beans ({Q whitebeans}) and crush about a third of them with a fork right in the pan. Add the pasta and {ML 80} of the cooking water and toss over the heat for 1–2 minutes.",
+     "fire": "mid",
+     "ok": "The sauce is creamy and clings to the pasta with no puddle in the pan.",
+     "why": "Crushed beans and the starch in the pasta water thicken the sauce without cream."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "In a small pan, heat the rest of the oil ({Q oil 0.5}) with the rosemary and the remaining garlic ({Q garlic 0.5}) until the sizzling dies down. Spoon over the pasta and finish with the parsley ({Q parsley}) and black pepper.",
+     "fire": "low",
+     "warn": "Take it off the heat as soon as the garlic is pale gold: dark garlic is bitter."
+    }
+   ],
+   "fix": "Too dry — add a little more pasta water and toss over the heat. Flat — salt and a squeeze of lemon. Tomatoes won’t burst — press them with the spatula.",
+   "swap": "Cherry tomatoes — canned tomatoes (150 g). White beans — chickpeas. Rosemary — sage or thyme. Keeps 3 days in the fridge; reheat with a spoonful of water."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden und halbieren"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "whitebeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Die Rosmarinnadeln vom Zweig streifen und fein hacken."
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser (etwa 1 l pro Portion) aufsetzen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Tiefe Pfanne mit Deckel, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und die Zwiebel ({Q onion}) glasig andünsten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, nicht gebräunt."
+    },
+    {
+     "t": "Die Hälfte des Knoblauchs ({Q garlic 0.5}), Tomatenmark ({Q tomatopaste}) und Chiliflocken zugeben und unter Rühren 1 Minute anschwitzen.",
+     "ok": "Das Tomatenmark ist ziegelrot, der Knoblauch duftet.",
+     "why": "Angeröstetes Tomatenmark verliert seine rohe Säure und gibt der Soße Tiefe."
+    },
+    {
+     "t": "Kirschtomaten ({Q cherry}), 3 EL Wasser und eine Prise Salz zugeben und zudecken. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die meisten Tomaten sind geplatzt, in der Pfanne steht Saft.",
+     "par": "Währenddessen die Pasta ins kochende Wasser geben."
+    },
+    {
+     "tool": "Großer Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) al dente kochen. {BOIL 9} Vor dem Abgießen eine Tasse Kochwasser abschöpfen.",
+     "ok": "Die Nudeln biegen sich, haben innen aber noch Biss.",
+     "why": "Sie garen in der Soße nach — jetzt zu weich gekocht, werden sie matschig."
+    },
+    {
+     "t": "Den Deckel abnehmen, die Bohnen ({Q whitebeans}) zugeben und etwa ein Drittel direkt in der Pfanne mit der Gabel zerdrücken. Pasta und {ML 80} Kochwasser zugeben und 1–2 Minuten auf dem Herd schwenken.",
+     "fire": "mid",
+     "ok": "Die Soße ist cremig und haftet an der Pasta, in der Pfanne steht keine Flüssigkeit.",
+     "why": "Zerdrückte Bohnen und die Stärke im Kochwasser binden die Soße ohne Sahne."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "In einem kleinen Topf das restliche Öl ({Q oil 0.5}) mit Rosmarin und dem übrigen Knoblauch ({Q garlic 0.5}) erhitzen, bis das Brutzeln nachlässt. Über die Pasta geben, mit Petersilie ({Q parsley}) und Pfeffer bestreuen.",
+     "fire": "low",
+     "warn": "Vom Herd nehmen, sobald der Knoblauch hellgolden ist: dunkler Knoblauch wird bitter."
+    }
+   ],
+   "fix": "Zu trocken — noch etwas Kochwasser zugeben und auf dem Herd schwenken. Fad — Salz und ein Spritzer Zitrone. Tomaten platzen nicht — mit dem Pfannenwender andrücken.",
+   "swap": "Kirschtomaten — Dosentomaten (150 g). Weiße Bohnen — Kichererbsen. Rosmarin — Salbei oder Thymian. Hält sich 3 Tage im Kühlschrank; mit einem Löffel Wasser aufwärmen."
+  }
+ },
+ "vg-pasta-pomodoro": {
+  "ru": {
+   "prep": [
+    [
+     "tomatoescan",
+     "разомни руками в миске вместе с соком до мелких кусочков"
+    ],
+    [
+     "garlic",
+     "раздави плоской стороной ножа, сними шелуху"
+    ],
+    [
+     "basil",
+     "оборви листья, стебли оставь для соуса"
+    ],
+    [
+     "",
+     "Поставь на огонь большую кастрюлю воды (около 1 л на порцию) и посоли её."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Широкая сковорода или сотейник, лопатка",
+     "t": "Влей в холодную сковороду почти всё масло ({Q oil 0.8}), положи чеснок ({Q garlic}) и прогревай на слабом огне, наклонив сковороду, чтобы зубчики были в масле. {FRY 3}",
+     "fire": "low",
+     "ok": "Чеснок светло-золотистый, масло пахнет чесноком.",
+     "why": "Медленный нагрев отдаёт маслу аромат, а чеснок не успевает подгореть."
+    },
+    {
+     "t": "Вынь чеснок. Влей томаты ({Q tomatoescan}) — масло зашипит, — посоли и положи стебли базилика.",
+     "fire": "mid",
+     "warn": "Масло брызгает — вливай томаты сбоку, держась подальше."
+    },
+    {
+     "t": "Доведи до кипения. {BOIL 15} без крышки, помешивая каждые 2–3 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел: лопатка оставляет на дне дорожку, которая медленно затягивается. Масло проступает по краям.",
+     "why": "Вода испаряется, вкус концентрируется, и соус перестаёт быть водянистым.",
+     "par": "Когда соус проварится 5 мин, опусти спагетти в кипящую воду."
+    },
+    {
+     "tool": "Большая кастрюля, щипцы",
+     "t": "Отвари спагетти ({Q spaghetti}) на минуту меньше, чем указано на упаковке. {BOIL 9} Перед тем как слить, зачерпни полстакана воды от варки.",
+     "ok": "Спагетти гнутся, но в середине ещё упругие."
+    },
+    {
+     "t": "Попробуй соус. Если кислит, добавь сахар ({Q sugar}). Вынь стебли базилика.",
+     "why": "Кислотность консервированных томатов бывает разной — сахар нужен не всегда."
+    },
+    {
+     "t": "Переложи спагетти щипцами прямо в соус, добавь {ML 50} воды от варки и перемешивай на среднем огне 1–2 мин. Сними с огня, вмешай рваные листья базилика ({Q basil}), сбрызни оставшимся маслом ({Q oil 0.2}) и поперчи.",
+     "fire": "mid",
+     "ok": "Соус обволакивает каждую макаронину, на тарелке не растекается."
+    }
+   ],
+   "fix": "Соус водянистый — уварь ещё 3–5 мин. Слишком густой — добавь 2–3 ст. л. воды от варки. Кислый — щепотка сахара. Пресный — соль.",
+   "swap": "Консервированные томаты — 300 г спелых свежих: надрежь крестом, опусти на минуту в кипяток, сними кожицу и наруби. Спагетти — любой длинной пастой. Для сытности можно добавить 80 г белой фасоли в соус."
+  },
+  "en": {
+   "prep": [
+    [
+     "tomatoescan",
+     "crush by hand in a bowl with their juice into small pieces"
+    ],
+    [
+     "garlic",
+     "smash with the flat of a knife and peel"
+    ],
+    [
+     "basil",
+     "pick the leaves; keep the stems for the sauce"
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil (about 1 l per serving) and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Wide skillet or sauté pan, spatula",
+     "t": "Pour most of the oil ({Q oil 0.8}) into a cold pan, add the garlic ({Q garlic}) and warm over low heat, tilting the pan so the cloves sit in the oil. {FRY 3}",
+     "fire": "low",
+     "ok": "The garlic is pale gold and the oil smells of garlic.",
+     "why": "Gentle heat flavours the oil before the garlic has a chance to burn."
+    },
+    {
+     "t": "Lift out the garlic. Pour in the tomatoes ({Q tomatoescan}) — the oil will sizzle — season with salt and add the basil stems.",
+     "fire": "mid",
+     "warn": "The oil spits — pour the tomatoes in from the side and keep your distance."
+    },
+    {
+     "t": "Bring to a boil. {BOIL 15} uncovered, stirring every 2–3 minutes.",
+     "fire": "mid",
+     "ok": "The sauce has thickened: a spatula leaves a trail across the bottom that closes slowly. Oil shows at the edges.",
+     "why": "As the water evaporates the flavour concentrates and the sauce stops being watery.",
+     "par": "Once the sauce has simmered for 5 minutes, drop the spaghetti into the boiling water."
+    },
+    {
+     "tool": "Large pot, tongs",
+     "t": "Cook the spaghetti ({Q spaghetti}) for a minute less than the packet says. {BOIL 9} Before draining, scoop out half a cup of the cooking water.",
+     "ok": "The spaghetti bends but is still firm in the centre."
+    },
+    {
+     "t": "Taste the sauce. If it’s sharp, add the sugar ({Q sugar}). Remove the basil stems.",
+     "why": "Canned tomatoes vary in acidity — you won’t always need sugar."
+    },
+    {
+     "t": "Lift the spaghetti straight into the sauce with tongs, add {ML 50} of the cooking water and toss over medium heat for 1–2 minutes. Off the heat, stir in the torn basil leaves ({Q basil}), drizzle with the rest of the oil ({Q oil 0.2}) and add pepper.",
+     "fire": "mid",
+     "ok": "The sauce coats every strand and doesn’t pool on the plate."
+    }
+   ],
+   "fix": "Watery sauce — simmer 3–5 minutes more. Too thick — add 2–3 tbsp pasta water. Sharp — a pinch of sugar. Flat — salt.",
+   "swap": "Canned tomatoes — 300 g ripe fresh ones: score a cross, dip in boiling water for a minute, peel and chop. Spaghetti — any long pasta. For a more filling bowl, add 80 g white beans to the sauce."
+  },
+  "de": {
+   "prep": [
+    [
+     "tomatoescan",
+     "in einer Schüssel samt Saft mit den Händen klein zerdrücken"
+    ],
+    [
+     "garlic",
+     "mit der flachen Messerseite andrücken und schälen"
+    ],
+    [
+     "basil",
+     "Blätter abzupfen, die Stiele für die Soße aufheben"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser (etwa 1 l pro Portion) aufsetzen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Breite Pfanne oder Schmorpfanne, Pfannenwender",
+     "t": "Den größten Teil des Öls ({Q oil 0.8}) in die kalte Pfanne geben, den Knoblauch ({Q garlic}) hineinlegen und bei schwacher Hitze erwärmen, die Pfanne dabei schräg halten, damit die Zehen im Öl liegen. {FRY 3}",
+     "fire": "low",
+     "ok": "Der Knoblauch ist hellgolden, das Öl duftet nach Knoblauch.",
+     "why": "Bei sanfter Hitze aromatisiert er das Öl, bevor er verbrennen kann."
+    },
+    {
+     "t": "Den Knoblauch herausnehmen. Die Tomaten ({Q tomatoescan}) angießen — das Öl zischt —, salzen und die Basilikumstiele zugeben.",
+     "fire": "mid",
+     "warn": "Das Öl spritzt — die Tomaten vom Rand her angießen und Abstand halten."
+    },
+    {
+     "t": "Aufkochen. {BOIL 15} ohne Deckel und alle 2–3 Minuten umrühren.",
+     "fire": "mid",
+     "ok": "Die Soße ist eingedickt: Ein Pfannenwender zieht eine Spur über den Boden, die sich langsam schließt. Am Rand tritt Öl aus.",
+     "why": "Das Wasser verdampft, der Geschmack konzentriert sich, die Soße ist nicht mehr wässrig.",
+     "par": "Nach 5 Minuten Köcheln die Spaghetti ins kochende Wasser geben."
+    },
+    {
+     "tool": "Großer Topf, Zange",
+     "t": "Die Spaghetti ({Q spaghetti}) eine Minute kürzer als auf der Packung angegeben kochen. {BOIL 9} Vor dem Abgießen eine halbe Tasse Kochwasser abschöpfen.",
+     "ok": "Die Spaghetti biegen sich, sind innen aber noch fest."
+    },
+    {
+     "t": "Die Soße abschmecken. Ist sie zu sauer, den Zucker ({Q sugar}) zugeben. Die Basilikumstiele entfernen.",
+     "why": "Dosentomaten sind unterschiedlich sauer — Zucker braucht es nicht immer."
+    },
+    {
+     "t": "Die Spaghetti mit der Zange direkt in die Soße heben, {ML 50} Kochwasser zugeben und bei mittlerer Hitze 1–2 Minuten schwenken. Vom Herd nehmen, die zerzupften Basilikumblätter ({Q basil}) unterheben, mit dem restlichen Öl ({Q oil 0.2}) beträufeln und pfeffern.",
+     "fire": "mid",
+     "ok": "Die Soße überzieht jede Nudel und zerläuft nicht auf dem Teller."
+    }
+   ],
+   "fix": "Soße wässrig — noch 3–5 Minuten einkochen. Zu dick — 2–3 EL Kochwasser zugeben. Zu sauer — eine Prise Zucker. Fad — Salz.",
+   "swap": "Dosentomaten — 300 g reife frische Tomaten: kreuzweise einritzen, eine Minute in kochendes Wasser legen, häuten und hacken. Spaghetti — jede lange Nudelsorte. Für mehr Sättigung 80 g weiße Bohnen in die Soße geben."
+  }
+ },
+ "vg-broccoli-chili-pasta": {
+  "ru": {
+   "prep": [
+    [
+     "broccoli",
+     "разбери на соцветия размером с грецкий орех, стебель очисти от жёсткой кожицы и нарежь кружками 3 мм"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "chili",
+     "нарежь колечками; если боишься остроты — убери семена"
+    ],
+    [
+     "almonds",
+     "крупно наруби"
+    ],
+    [
+     "lemon",
+     "сними цедру и выжми сок"
+    ],
+    [
+     "",
+     "Поставь на огонь большую кастрюлю воды (около 1 л на порцию) и посоли её."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода",
+     "t": "Обжарь миндаль ({Q almonds}) на сухой сковороде, встряхивая. {FRY 3} Пересыпь в миску.",
+     "fire": "mid",
+     "ok": "Миндаль золотистый и пахнет орехом.",
+     "warn": "Сразу пересыпь: в горячей сковороде орехи дожариваются и подгорают."
+    },
+    {
+     "tool": "Большая кастрюля, шумовка",
+     "t": "Опусти брокколи ({Q broccoli}) в кипящую воду. {BOIL 4} Вынь шумовкой, воду не сливай.",
+     "ok": "Стебли мягкие, нож входит легко.",
+     "why": "Варёная в воде для пасты брокколи отдаёт ей вкус, а соус потом получится нежнее."
+    },
+    {
+     "t": "Опусти пасту ({Q pasta}) в ту же воду и отвари до состояния аль денте. {BOIL 10} Перед тем как слить, зачерпни стакан воды от варки.",
+     "par": "Пока варится паста, сделай соус."
+    },
+    {
+     "t": "Влей масло ({Q oil}) в сковороду, добавь чеснок ({Q garlic}), чили ({Q chili}) и хлопья чили и прогревай на слабом огне. {FRY 3}",
+     "fire": "low",
+     "ok": "Чеснок светло-золотистый, масло ароматное.",
+     "warn": "Не дай чесноку потемнеть — соус станет горьким."
+    },
+    {
+     "t": "Добавь брокколи и {ML 60} воды от варки. Томи, разминая соцветия лопаткой, 4–5 мин.",
+     "fire": "mid",
+     "ok": "Часть соцветий распалась и вместе с маслом превратилась в зелёный кремовый соус; остальные — кусочками."
+    },
+    {
+     "t": "Добавь пасту и ещё {ML 40} воды от варки и перемешивай на огне 1 мин. Сними с огня, добавь лимонную цедру и сок ({Q lemon}), поперчи и посыпь миндалём.",
+     "fire": "mid",
+     "ok": "Паста блестит, соус держится на ней, на дне не остаётся воды."
+    }
+   ],
+   "fix": "Суховато — добавь ещё воды от варки. Брокколи не разминается — недоварилась: накрой крышкой и потоми 2–3 мин. Пресно — соль и ещё лимона.",
+   "swap": "Брокколи — брокколини или цветной капустой. Миндаль — грецкими орехами или панировочными сухарями, обжаренными в масле. Для ещё большей сытности добавь 80 г нута вместе с брокколи."
+  },
+  "en": {
+   "prep": [
+    [
+     "broccoli",
+     "cut into walnut-sized florets; peel the tough skin off the stalk and slice it into 3 mm rounds"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "chili",
+     "slice into rings; remove the seeds if you want less heat"
+    ],
+    [
+     "almonds",
+     "chop roughly"
+    ],
+    [
+     "lemon",
+     "zest and juice"
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil (about 1 l per serving) and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large skillet",
+     "t": "Toast the almonds ({Q almonds}) in a dry pan, shaking it. {FRY 3} Tip into a bowl.",
+     "fire": "mid",
+     "ok": "The almonds are golden and smell nutty.",
+     "warn": "Tip them out at once: nuts keep cooking in a hot pan and burn."
+    },
+    {
+     "tool": "Large pot, slotted spoon",
+     "t": "Drop the broccoli ({Q broccoli}) into the boiling water. {BOIL 4} Lift it out with a slotted spoon and keep the water.",
+     "ok": "The stalks are tender and a knife slides in easily.",
+     "why": "Broccoli cooked in the pasta water flavours it, and the sauce comes out softer."
+    },
+    {
+     "t": "Cook the pasta ({Q pasta}) in the same water until al dente. {BOIL 10} Before draining, scoop out a cup of the cooking water.",
+     "par": "While the pasta cooks, make the sauce."
+    },
+    {
+     "t": "Pour the oil ({Q oil}) into the skillet, add the garlic ({Q garlic}), chili ({Q chili}) and chili flakes and warm over low heat. {FRY 3}",
+     "fire": "low",
+     "ok": "The garlic is pale gold and the oil is fragrant.",
+     "warn": "Don’t let the garlic darken — the sauce will turn bitter."
+    },
+    {
+     "t": "Add the broccoli and {ML 60} of the cooking water. Cook, crushing the florets with the spatula, for 4–5 minutes.",
+     "fire": "mid",
+     "ok": "Some florets have broken down with the oil into a creamy green sauce; the rest are in pieces."
+    },
+    {
+     "t": "Add the pasta and another {ML 40} of the cooking water and toss over the heat for 1 minute. Off the heat, add the lemon zest and juice ({Q lemon}) and pepper and scatter with the almonds.",
+     "fire": "mid",
+     "ok": "The pasta is glossy, the sauce clings to it and no water is left in the pan."
+    }
+   ],
+   "fix": "Too dry — add more pasta water. Broccoli won’t crush — it’s undercooked: cover and cook 2–3 minutes more. Flat — salt and more lemon.",
+   "swap": "Broccoli — broccolini or cauliflower. Almonds — walnuts or breadcrumbs fried in oil. For an even more filling bowl, add 80 g chickpeas with the broccoli."
+  },
+  "de": {
+   "prep": [
+    [
+     "broccoli",
+     "in walnussgroße Röschen teilen, den Strunk schälen und in 3 mm dünne Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "chili",
+     "in Ringe schneiden; für weniger Schärfe entkernen"
+    ],
+    [
+     "almonds",
+     "grob hacken"
+    ],
+    [
+     "lemon",
+     "Schale abreiben, Saft auspressen"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser (etwa 1 l pro Portion) aufsetzen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Pfanne",
+     "t": "Die Mandeln ({Q almonds}) in einer trockenen Pfanne unter Schwenken rösten. {FRY 3} In eine Schüssel geben.",
+     "fire": "mid",
+     "ok": "Die Mandeln sind goldbraun und duften nussig.",
+     "warn": "Sofort herausnehmen: In der heißen Pfanne rösten Nüsse weiter und verbrennen."
+    },
+    {
+     "tool": "Großer Topf, Schaumkelle",
+     "t": "Den Brokkoli ({Q broccoli}) ins kochende Wasser geben. {BOIL 4} Mit der Schaumkelle herausheben, das Wasser nicht abgießen.",
+     "ok": "Die Strunkscheiben sind weich, ein Messer gleitet leicht hinein.",
+     "why": "Im Nudelwasser gegart, gibt der Brokkoli ihm Geschmack ab, und die Soße wird zarter."
+    },
+    {
+     "t": "Die Pasta ({Q pasta}) im selben Wasser al dente kochen. {BOIL 10} Vor dem Abgießen eine Tasse Kochwasser abschöpfen.",
+     "par": "Während die Pasta kocht, die Soße zubereiten."
+    },
+    {
+     "t": "Das Öl ({Q oil}) in die Pfanne geben, Knoblauch ({Q garlic}), Chili ({Q chili}) und Chiliflocken zugeben und bei schwacher Hitze erwärmen. {FRY 3}",
+     "fire": "low",
+     "ok": "Der Knoblauch ist hellgolden, das Öl duftet.",
+     "warn": "Den Knoblauch nicht dunkel werden lassen — sonst wird die Soße bitter."
+    },
+    {
+     "t": "Brokkoli und {ML 60} Kochwasser zugeben. 4–5 Minuten schmoren und die Röschen dabei mit dem Pfannenwender zerdrücken.",
+     "fire": "mid",
+     "ok": "Ein Teil der Röschen ist mit dem Öl zu einer cremigen grünen Soße zerfallen, der Rest in Stücken."
+    },
+    {
+     "t": "Pasta und weitere {ML 40} Kochwasser zugeben und 1 Minute auf dem Herd schwenken. Vom Herd nehmen, Zitronenschale und -saft ({Q lemon}) zugeben, pfeffern und mit den Mandeln bestreuen.",
+     "fire": "mid",
+     "ok": "Die Pasta glänzt, die Soße haftet, in der Pfanne bleibt kein Wasser."
+    }
+   ],
+   "fix": "Zu trocken — mehr Kochwasser zugeben. Brokkoli lässt sich nicht zerdrücken — noch nicht gar: zudecken und 2–3 Minuten weiterschmoren. Fad — Salz und mehr Zitrone.",
+   "swap": "Brokkoli — Bimi oder Blumenkohl. Mandeln — Walnüsse oder in Öl geröstetes Paniermehl. Für noch mehr Sättigung 80 g Kichererbsen mit dem Brokkoli zugeben."
+  }
+ },
+ "vg-aglio-olio-pangrattato": {
+  "ru": {
+   "prep": [
+    [
+     "garlic",
+     "1 зубчик мелко наруби для сухарей, остальные нарежь тонкими пластинками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "сними цедру мелкой тёркой"
+    ],
+    [
+     "",
+     "Поставь на огонь большую кастрюлю воды (около 1 л на порцию) и посоли её."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей четверть масла ({Q oil 0.25}), всыпь сухари ({Q breadcrumbs}) и рубленый чеснок и обжаривай, постоянно помешивая. {FRY 4} Посоли и пересыпь в миску.",
+     "fire": "mid",
+     "ok": "Сухари равномерно золотистые и хрустят.",
+     "why": "Хрустящие сухари — «пармезан бедняка»: дают блюду текстуру и сытность.",
+     "warn": "Сухари темнеют за секунды — не отходи от плиты."
+    },
+    {
+     "tool": "Большая кастрюля, щипцы",
+     "t": "Опусти спагетти ({Q spaghetti}) в кипящую воду и отвари на минуту меньше, чем указано на упаковке. {BOIL 9}",
+     "par": "Пока варится паста, вытри сковороду бумажным полотенцем."
+    },
+    {
+     "t": "За 4 мин до готовности пасты влей в сковороду остальное масло ({Q oil 0.75}), положи чесночные пластинки ({Q garlic}) и прогревай на слабом огне 2–3 мин. В конце добавь хлопья чили на 20–30 секунд.",
+     "fire": "low",
+     "ok": "Чеснок светло-золотистый по краям, масло пахнет чесноком.",
+     "warn": "Если чеснок начинает темнеть — сразу сними сковороду с огня: подгоревший чеснок испортит всё блюдо."
+    },
+    {
+     "t": "Зачерпни стакан воды от варки и переложи спагетти щипцами прямо в сковороду. Влей {ML 60} воды от варки и энергично перемешивай на сильном огне 1–1,5 мин.",
+     "fire": "high",
+     "ok": "На дне нет ни лужи воды, ни масла, спагетти блестят и покрыты лёгким соусом.",
+     "why": "Крахмал из воды соединяет масло и воду в эмульсию — так соус держится на пасте."
+    },
+    {
+     "t": "Сними с огня, вмешай петрушку ({Q parsley}), лимонную цедру ({Q lemon}) и перец, попробуй и досоли."
+    },
+    {
+     "t": "Разложи по тарелкам и сразу щедро посыпь сухарями.",
+     "why": "Если посыпать заранее, сухари размокнут и потеряют хруст."
+    }
+   ],
+   "fix": "Паста слиплась — добавь ложку-другую воды от варки и перемешай на огне. Чеснок подгорел — начни соус заново: исправить горечь нельзя.",
+   "swap": "Сухари — рубленым миндалём или грецкими орехами. Петрушку — зелёным луком. Можно бросить в воду для пасты горсть брокколини или стручковой фасоли за 3 мин до конца варки."
+  },
+  "en": {
+   "prep": [
+    [
+     "garlic",
+     "finely chop 1 clove for the breadcrumbs and slice the rest thinly"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "zest on a fine grater"
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil (about 1 l per serving) and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat a quarter of the oil ({Q oil 0.25}), add the breadcrumbs ({Q breadcrumbs}) and the chopped garlic and fry, stirring constantly. {FRY 4} Salt and tip into a bowl.",
+     "fire": "mid",
+     "ok": "The crumbs are evenly golden and crisp.",
+     "why": "Crisp crumbs are the “poor man’s Parmesan”: they bring texture and make the dish more filling.",
+     "warn": "Breadcrumbs darken in seconds — stay at the stove."
+    },
+    {
+     "tool": "Large pot, tongs",
+     "t": "Drop the spaghetti ({Q spaghetti}) into the boiling water and cook for a minute less than the packet says. {BOIL 9}",
+     "par": "While the pasta cooks, wipe out the skillet with a paper towel."
+    },
+    {
+     "t": "Four minutes before the pasta is ready, add the rest of the oil ({Q oil 0.75}) and the sliced garlic ({Q garlic}) to the skillet and warm over low heat for 2–3 minutes. Add the chili flakes for the last 20–30 seconds.",
+     "fire": "low",
+     "ok": "The garlic is pale gold at the edges and the oil smells of garlic.",
+     "warn": "If the garlic starts to darken, pull the pan off the heat at once: burnt garlic ruins the whole dish."
+    },
+    {
+     "t": "Scoop out a cup of the cooking water and lift the spaghetti straight into the skillet with tongs. Add {ML 60} of the cooking water and toss hard over high heat for 1–1½ minutes.",
+     "fire": "high",
+     "ok": "There’s no pool of water or oil in the pan and the spaghetti is glossy and lightly coated.",
+     "why": "The starch in the water binds oil and water into an emulsion that clings to the pasta."
+    },
+    {
+     "t": "Off the heat, stir in the parsley ({Q parsley}), lemon zest ({Q lemon}) and pepper; taste and add salt."
+    },
+    {
+     "t": "Divide among plates and top generously with the breadcrumbs right away.",
+     "why": "Added too early, the crumbs go soggy and lose their crunch."
+    }
+   ],
+   "fix": "Pasta clumps — add a spoonful or two of cooking water and toss over the heat. Garlic burnt — start the sauce again: the bitterness can’t be fixed.",
+   "swap": "Breadcrumbs — chopped almonds or walnuts. Parsley — spring onion. A handful of broccolini or green beans can go into the pasta water for the last 3 minutes."
+  },
+  "de": {
+   "prep": [
+    [
+     "garlic",
+     "1 Zehe für die Brösel fein hacken, den Rest in dünne Scheiben schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "die Schale fein abreiben"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser (etwa 1 l pro Portion) aufsetzen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Ein Viertel des Öls ({Q oil 0.25}) erhitzen, Paniermehl ({Q breadcrumbs}) und gehackten Knoblauch zugeben und unter ständigem Rühren rösten. {FRY 4} Salzen und in eine Schüssel geben.",
+     "fire": "mid",
+     "ok": "Die Brösel sind gleichmäßig goldbraun und knusprig.",
+     "why": "Knusprige Brösel sind der „Parmesan der Armen“: Sie bringen Biss und machen satt.",
+     "warn": "Paniermehl wird in Sekunden dunkel — am Herd bleiben."
+    },
+    {
+     "tool": "Großer Topf, Zange",
+     "t": "Die Spaghetti ({Q spaghetti}) ins kochende Wasser geben und eine Minute kürzer als auf der Packung angegeben kochen. {BOIL 9}",
+     "par": "Währenddessen die Pfanne mit Küchenpapier auswischen."
+    },
+    {
+     "t": "4 Minuten bevor die Pasta fertig ist, das restliche Öl ({Q oil 0.75}) und die Knoblauchscheiben ({Q garlic}) in die Pfanne geben und bei schwacher Hitze 2–3 Minuten erwärmen. Die Chiliflocken für die letzten 20–30 Sekunden zugeben.",
+     "fire": "low",
+     "ok": "Der Knoblauch ist an den Rändern hellgolden, das Öl duftet nach Knoblauch.",
+     "warn": "Wird der Knoblauch dunkel, die Pfanne sofort vom Herd ziehen: Verbrannter Knoblauch verdirbt das ganze Gericht."
+    },
+    {
+     "t": "Eine Tasse Kochwasser abschöpfen und die Spaghetti mit der Zange direkt in die Pfanne heben. {ML 60} Kochwasser zugeben und bei starker Hitze 1–1½ Minuten kräftig schwenken.",
+     "fire": "high",
+     "ok": "In der Pfanne steht weder Wasser noch Öl, die Spaghetti glänzen und sind leicht überzogen.",
+     "why": "Die Stärke im Wasser bindet Öl und Wasser zu einer Emulsion, die an der Pasta haftet."
+    },
+    {
+     "t": "Vom Herd nehmen, Petersilie ({Q parsley}), Zitronenschale ({Q lemon}) und Pfeffer unterheben, abschmecken und salzen."
+    },
+    {
+     "t": "Auf Teller verteilen und sofort großzügig mit den Bröseln bestreuen.",
+     "why": "Zu früh daraufgegeben, weichen die Brösel durch und verlieren ihren Biss."
+    }
+   ],
+   "fix": "Pasta klebt — ein, zwei Löffel Kochwasser zugeben und auf dem Herd schwenken. Knoblauch verbrannt — die Soße neu ansetzen: Die Bitterkeit lässt sich nicht retten.",
+   "swap": "Paniermehl — gehackte Mandeln oder Walnüsse. Petersilie — Frühlingszwiebel. Eine Handvoll Bimi oder grüne Bohnen kann in den letzten 3 Minuten mit ins Nudelwasser."
+  }
+ },
+ "vg-penne-arrabbiata": {
+  "ru": {
+   "prep": [
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "chili",
+     "мелко наруби вместе с семенами; для мягкой остроты семена убери"
+    ],
+    [
+     "tomatoescan",
+     "разомни вилкой или руками до мелких кусочков"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Поставь на огонь большую кастрюлю воды (около 1 л на порцию) и посоли её."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Сотейник или глубокая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) на среднем огне, добавь чеснок ({Q garlic}) и через 10 секунд — чили ({Q chili}) и хлопья чили. {FRY 1}",
+     "fire": "mid",
+     "ok": "Чеснок светло-золотистый, от сковороды идёт острый аромат.",
+     "warn": "Не наклоняйся над сковородой — пары чили щиплют глаза."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}), ополосни банку парой ложек воды и тоже влей. Посоли и доведи до кипения.",
+     "fire": "high"
+    },
+    {
+     "t": "Убавь огонь. {BOIL 12} без крышки, помешивая каждые 2–3 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел, стал темнее, по краям проступило масло.",
+     "par": "Пока соус варится, опусти пенне в кипящую воду."
+    },
+    {
+     "tool": "Большая кастрюля, дуршлаг",
+     "t": "Отвари пенне ({Q pasta}) до состояния аль денте. {BOIL 11} Перед тем как слить, зачерпни полстакана воды от варки.",
+     "ok": "Пенне упругие, в середине без белой сердцевины."
+    },
+    {
+     "t": "Попробуй соус: если кислит, добавь сахар ({Q sugar}); если мало остроты — ещё хлопьев чили. Поперчи."
+    },
+    {
+     "t": "Переложи пенне в соус, влей {ML 50} воды от варки и перемешивай на среднем огне 1 мин. Сними с огня, вмешай петрушку ({Q parsley}) и подавай сразу.",
+     "fire": "mid",
+     "ok": "Соус покрывает пенне снаружи и затекает внутрь трубочек."
+    }
+   ],
+   "fix": "Слишком остро — добавь ложку оливкового масла и немного воды от варки, в следующий раз положи чили без семян. Соус жидкий — уварь ещё 3 мин.",
+   "swap": "Пенне — ригатони или спагетти. Свежий чили — 1/2 ч. л. хлопьев. Для сытности можно добавить 80 г белой фасоли в соус за 5 мин до конца."
+  },
+  "en": {
+   "prep": [
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "chili",
+     "chop finely, seeds and all; remove the seeds for milder heat"
+    ],
+    [
+     "tomatoescan",
+     "crush with a fork or your hands into small pieces"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil (about 1 l per serving) and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Sauté pan or deep skillet, spatula",
+     "t": "Heat the oil ({Q oil}) over medium heat, add the garlic ({Q garlic}) and after 10 seconds the chili ({Q chili}) and chili flakes. {FRY 1}",
+     "fire": "mid",
+     "ok": "The garlic is pale gold and the pan smells hot and spicy.",
+     "warn": "Don’t lean over the pan — chili fumes sting the eyes."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}), swirl a couple of spoonfuls of water in the can and add that too. Season with salt and bring to a boil.",
+     "fire": "high"
+    },
+    {
+     "t": "Lower the heat. {BOIL 12} uncovered, stirring every 2–3 minutes.",
+     "fire": "mid",
+     "ok": "The sauce has thickened and darkened, with oil showing at the edges.",
+     "par": "While the sauce simmers, drop the penne into the boiling water."
+    },
+    {
+     "tool": "Large pot, colander",
+     "t": "Cook the penne ({Q pasta}) until al dente. {BOIL 11} Before draining, scoop out half a cup of the cooking water.",
+     "ok": "The penne is firm, with no chalky white centre."
+    },
+    {
+     "t": "Taste the sauce: if it’s sharp, add the sugar ({Q sugar}); if not hot enough, more chili flakes. Add pepper."
+    },
+    {
+     "t": "Add the penne to the sauce with {ML 50} of the cooking water and toss over medium heat for 1 minute. Off the heat, stir in the parsley ({Q parsley}) and serve right away.",
+     "fire": "mid",
+     "ok": "The sauce coats the penne and runs inside the tubes."
+    }
+   ],
+   "fix": "Too hot — add a spoonful of olive oil and a little pasta water; next time seed the chili. Sauce runny — simmer 3 minutes more.",
+   "swap": "Penne — rigatoni or spaghetti. Fresh chili — ½ tsp chili flakes. For a more filling bowl, add 80 g white beans to the sauce 5 minutes before the end."
+  },
+  "de": {
+   "prep": [
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "chili",
+     "samt Kernen fein hacken; für mildere Schärfe entkernen"
+    ],
+    [
+     "tomatoescan",
+     "mit Gabel oder Händen klein zerdrücken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser (etwa 1 l pro Portion) aufsetzen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schmorpfanne oder tiefe Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) bei mittlerer Hitze erhitzen, den Knoblauch ({Q garlic}) und nach 10 Sekunden Chili ({Q chili}) und Chiliflocken zugeben. {FRY 1}",
+     "fire": "mid",
+     "ok": "Der Knoblauch ist hellgolden, aus der Pfanne steigt ein scharfer Duft.",
+     "warn": "Nicht über die Pfanne beugen — die Chilidämpfe brennen in den Augen."
+    },
+    {
+     "t": "Die Tomaten ({Q tomatoescan}) angießen, die Dose mit zwei Löffeln Wasser ausschwenken und dazugeben. Salzen und aufkochen.",
+     "fire": "high"
+    },
+    {
+     "t": "Die Hitze reduzieren. {BOIL 12} ohne Deckel und alle 2–3 Minuten umrühren.",
+     "fire": "mid",
+     "ok": "Die Soße ist eingedickt und dunkler, am Rand tritt Öl aus.",
+     "par": "Während die Soße köchelt, die Penne ins kochende Wasser geben."
+    },
+    {
+     "tool": "Großer Topf, Sieb",
+     "t": "Die Penne ({Q pasta}) al dente kochen. {BOIL 11} Vor dem Abgießen eine halbe Tasse Kochwasser abschöpfen.",
+     "ok": "Die Penne sind bissfest, ohne weißen Kern."
+    },
+    {
+     "t": "Die Soße abschmecken: Ist sie zu sauer, den Zucker ({Q sugar}) zugeben; ist sie nicht scharf genug, mehr Chiliflocken. Pfeffern."
+    },
+    {
+     "t": "Die Penne mit {ML 50} Kochwasser in die Soße geben und bei mittlerer Hitze 1 Minute schwenken. Vom Herd nehmen, Petersilie ({Q parsley}) unterheben und sofort servieren.",
+     "fire": "mid",
+     "ok": "Die Soße überzieht die Penne und läuft in die Röhren."
+    }
+   ],
+   "fix": "Zu scharf — einen Löffel Olivenöl und etwas Kochwasser einrühren, beim nächsten Mal die Chili entkernen. Soße zu dünn — noch 3 Minuten einkochen.",
+   "swap": "Penne — Rigatoni oder Spaghetti. Frische Chili — ½ TL Chiliflocken. Für mehr Sättigung 5 Minuten vor Schluss 80 g weiße Bohnen in die Soße geben."
+  }
+ },
+ "vg-pea-lemon-risotto": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "peas",
+     "разморозь: залей кипятком на 1 мин и слей"
+    ],
+    [
+     "lemon",
+     "сними цедру и выжми сок"
+    ],
+    [
+     "mint",
+     "оборви листья и нарежь тонкой соломкой"
+    ],
+    [
+     "almonds",
+     "крупно наруби"
+    ],
+    [
+     "bouillon",
+     "разведи в 400 мл горячей воды и держи на слабом огне"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Маленькая сковорода",
+     "t": "Обжарь миндаль ({Q almonds}) на сухой сковороде, встряхивая, и пересыпь в миску. {FRY 3}",
+     "fire": "mid",
+     "ok": "Миндаль золотистый и пахнет орехом."
+    },
+    {
+     "tool": "Блендер или погружной блендер",
+     "t": "Пюрируй треть горошка ({Q peas 0.33}) с 3 ст. л. горячего бульона до гладкости. {BLEND}",
+     "why": "Пюре даёт ризотто сливочность и яркий зелёный цвет без сыра и масла."
+    },
+    {
+     "tool": "Сотейник или широкая кастрюля с толстым дном, деревянная лопатка",
+     "t": "Разогрей две трети масла ({Q oil 0.67}) и пассеруй лук ({Q onion}) до прозрачности. Добавь чеснок ({Q garlic}) на 30 секунд. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный, не зарумянился."
+    },
+    {
+     "t": "Всыпь рис ({Q arborio}) и прогревай, помешивая, 1–2 мин.",
+     "fire": "mid",
+     "ok": "Края зёрен стали полупрозрачными, в центре — белая точка.",
+     "warn": "Рис для ризотто не промывают — нужен крахмал на поверхности зёрен."
+    },
+    {
+     "t": "Влей половник горячего бульона и помешивай, пока он почти не впитается. Повторяй, добавляя бульон по половнику, 17–18 мин. Через 15 мин добавь целый горошек ({Q peas 0.67}).",
+     "sub": [
+      "Помешивай часто, но не постоянно — каждые 20–30 секунд.",
+      "Если бульон закончился, а рис ещё твёрдый, добавь горячей воды."
+     ],
+     "fire": "mid",
+     "ok": "Рис мягкий, но с лёгкой упругостью в центре; масса растекается по тарелке медленной волной.",
+     "why": "Горячий бульон и помешивание вытягивают крахмал — отсюда кремовость.",
+     "warn": "Холодный бульон останавливает варку — держи его горячим."
+    },
+    {
+     "t": "Сними с огня, вмешай пюре из горошка, оставшееся масло ({Q oil 0.33}), лимонную цедру и сок ({Q lemon}), посоли и поперчи. Накрой и дай постоять 2 мин. Разложи по тарелкам, посыпь мятой ({Q mint}) и миндалём.",
+     "ok": "Ризотто кремовое и текучее, лимон чувствуется, но не перебивает горошек.",
+     "why": "За 2 мин под крышкой крахмал схватывается и ризотто становится бархатным."
+    }
+   ],
+   "fix": "Густо и клейко — влей пару ложек горячей воды и размешай. Рис твёрдый, а бульон кончился — добавляй горячую воду по половнику. Пресно — соль и ещё лимона.",
+   "swap": "Мяту — базиликом или петрушкой. Миндаль — кешью или кедровыми орехами. Можно добавить спаржу или шпинат вместе с горошком. Лучше есть сразу: в холодильнике рис загустевает."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "peas",
+     "thaw: cover with boiling water for 1 minute and drain"
+    ],
+    [
+     "lemon",
+     "zest and juice"
+    ],
+    [
+     "mint",
+     "pick the leaves and slice into thin ribbons"
+    ],
+    [
+     "almonds",
+     "chop roughly"
+    ],
+    [
+     "bouillon",
+     "dissolve in 400 ml hot water and keep over low heat"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small skillet",
+     "t": "Toast the almonds ({Q almonds}) in a dry pan, shaking it, and tip into a bowl. {FRY 3}",
+     "fire": "mid",
+     "ok": "The almonds are golden and smell nutty."
+    },
+    {
+     "tool": "Blender or stick blender",
+     "t": "Purée a third of the peas ({Q peas 0.33}) with 3 tbsp of the hot stock until smooth. {BLEND}",
+     "why": "The purée gives the risotto creaminess and a bright green colour without cheese or butter."
+    },
+    {
+     "tool": "Heavy-based sauté pan or wide pot, wooden spoon",
+     "t": "Heat two thirds of the oil ({Q oil 0.67}) and sauté the onion ({Q onion}) until translucent. Add the garlic ({Q garlic}) for 30 seconds. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent, not browned."
+    },
+    {
+     "t": "Add the rice ({Q arborio}) and stir for 1–2 minutes.",
+     "fire": "mid",
+     "ok": "The edges of the grains are translucent with a white dot in the centre.",
+     "warn": "Don’t rinse risotto rice — you need the starch on the grains."
+    },
+    {
+     "t": "Add a ladle of hot stock and stir until it’s almost absorbed. Keep adding stock a ladle at a time for 17–18 minutes. After 15 minutes add the whole peas ({Q peas 0.67}).",
+     "sub": [
+      "Stir often but not constantly — every 20–30 seconds.",
+      "If the stock runs out and the rice is still firm, use hot water."
+     ],
+     "fire": "mid",
+     "ok": "The rice is tender with a slight bite in the centre, and the risotto spreads across a plate in a slow wave.",
+     "why": "Hot stock and stirring draw out the starch — that’s where the creaminess comes from.",
+     "warn": "Cold stock stalls the cooking — keep it hot."
+    },
+    {
+     "t": "Off the heat, stir in the pea purée, the rest of the oil ({Q oil 0.33}) and the lemon zest and juice ({Q lemon}); season with salt and pepper. Cover and rest for 2 minutes. Spoon into bowls and scatter with the mint ({Q mint}) and almonds.",
+     "ok": "The risotto is creamy and loose; the lemon comes through without masking the peas.",
+     "why": "Two minutes under the lid lets the starch set and the risotto turns velvety."
+    }
+   ],
+   "fix": "Thick and gluey — stir in a couple of spoonfuls of hot water. Rice still firm and no stock left — add hot water a ladle at a time. Flat — salt and more lemon.",
+   "swap": "Mint — basil or parsley. Almonds — cashews or pine nuts. Asparagus or spinach can go in with the peas. Best eaten straight away: the rice firms up in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "peas",
+     "auftauen: 1 Minute mit kochendem Wasser übergießen und abgießen"
+    ],
+    [
+     "lemon",
+     "Schale abreiben, Saft auspressen"
+    ],
+    [
+     "mint",
+     "Blätter abzupfen und in feine Streifen schneiden"
+    ],
+    [
+     "almonds",
+     "grob hacken"
+    ],
+    [
+     "bouillon",
+     "in 400 ml heißem Wasser auflösen und bei schwacher Hitze warm halten"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleine Pfanne",
+     "t": "Die Mandeln ({Q almonds}) in einer trockenen Pfanne unter Schwenken rösten und in eine Schüssel geben. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Mandeln sind goldbraun und duften nussig."
+    },
+    {
+     "tool": "Standmixer oder Stabmixer",
+     "t": "Ein Drittel der Erbsen ({Q peas 0.33}) mit 3 EL heißer Brühe glatt pürieren. {BLEND}",
+     "why": "Das Püree macht das Risotto cremig und leuchtend grün — ohne Käse und Butter."
+    },
+    {
+     "tool": "Schmortopf oder breiter Topf mit dickem Boden, Holzlöffel",
+     "t": "Zwei Drittel des Öls ({Q oil 0.67}) erhitzen und die Zwiebel ({Q onion}) glasig andünsten. Den Knoblauch ({Q garlic}) 30 Sekunden mitdünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, nicht gebräunt."
+    },
+    {
+     "t": "Den Reis ({Q arborio}) zugeben und unter Rühren 1–2 Minuten anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Körner sind am Rand glasig, in der Mitte mit weißem Punkt.",
+     "warn": "Risottoreis nicht waschen — die Stärke an den Körnern wird gebraucht."
+    },
+    {
+     "t": "Eine Kelle heiße Brühe angießen und rühren, bis sie fast aufgesogen ist. So 17–18 Minuten lang kellenweise Brühe nachgießen. Nach 15 Minuten die ganzen Erbsen ({Q peas 0.67}) zugeben.",
+     "sub": [
+      "Oft, aber nicht ununterbrochen rühren — alle 20–30 Sekunden.",
+      "Ist die Brühe aufgebraucht und der Reis noch hart, heißes Wasser nehmen."
+     ],
+     "fire": "mid",
+     "ok": "Der Reis ist weich mit leichtem Biss im Kern, das Risotto läuft in einer langsamen Welle über den Teller.",
+     "why": "Heiße Brühe und Rühren lösen die Stärke — daher die Cremigkeit.",
+     "warn": "Kalte Brühe unterbricht das Garen — immer heiß halten."
+    },
+    {
+     "t": "Vom Herd nehmen, Erbsenpüree, restliches Öl ({Q oil 0.33}), Zitronenschale und -saft ({Q lemon}) unterrühren, salzen und pfeffern. Zugedeckt 2 Minuten ruhen lassen. Auf Teller verteilen und mit Minze ({Q mint}) und Mandeln bestreuen.",
+     "ok": "Das Risotto ist cremig und fließend, die Zitrone ist zu schmecken, ohne die Erbsen zu überdecken.",
+     "why": "In 2 Minuten unter dem Deckel bindet die Stärke, das Risotto wird samtig."
+    }
+   ],
+   "fix": "Dick und klebrig — ein paar Löffel heißes Wasser einrühren. Reis noch hart, Brühe aufgebraucht — kellenweise heißes Wasser zugeben. Fad — Salz und mehr Zitrone.",
+   "swap": "Minze — Basilikum oder Petersilie. Mandeln — Cashewkerne oder Pinienkerne. Spargel oder Spinat können mit den Erbsen hinein. Am besten sofort essen: Im Kühlschrank wird der Reis fest."
+  }
+ },
+ "vg-chickpea-zucchini-stew": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь кубиками 1 см"
+    ],
+    [
+     "zucchini",
+     "нарежь кубиками 2 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "выжми сок"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Глубокая сковорода или сотейник с крышкой, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}), выложи кабачок ({Q zucchini}) в один слой и обжаривай, переворачивая 1–2 раза. {FRY 5} Посоли и переложи в миску.",
+     "fire": "midhigh",
+     "ok": "Края кубиков румяные, середина ещё упругая.",
+     "why": "Обжаренный отдельно кабачок не разварится в кашу и даст рагу вкус жареного."
+    },
+    {
+     "t": "Влей оставшееся масло ({Q oil 0.5}), добавь лук ({Q onion}) и перец ({Q bellpepper}) и пассеруй до мягкости. {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук прозрачный, перец мягкий."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), томатную пасту ({Q tomatopaste}), паприку, зиру, итальянские травы и хлопья чили и прогрей, помешивая, 1 мин.",
+     "ok": "Специи дали аромат, паста потемнела.",
+     "warn": "Паприка пригорает быстро — не держи дольше минуты."
+    },
+    {
+     "t": "Добавь томаты ({Q tomatoescan}), нут ({Q chickpeas}), лавровый лист и {ML 100} воды, посоли и доведи до кипения. {STEW 15}",
+     "fire": "low",
+     "ok": "Нут пропитался соусом, соус слегка загустел.",
+     "par": "Пока рагу тушится, разогрей хлеб в духовке или тостере."
+    },
+    {
+     "t": "Верни кабачок и готовь без крышки, изредка помешивая, 5 мин.",
+     "fire": "mid",
+     "ok": "Кабачок мягкий, но держит форму, соус густой и обволакивает нут."
+    },
+    {
+     "t": "Вынь лавровый лист, влей лимонный сок ({Q lemon}), попробуй и досоли, поперчи. Посыпь петрушкой ({Q parsley}) и подавай с хлебом ({Q baguette}).",
+     "why": "Лимон в конце освежает томатный соус и делает вкус ярче."
+    }
+   ],
+   "fix": "Соус жидкий — уварь без крышки ещё 3–5 мин или раздави ложкой часть нута. Слишком густо — добавь немного воды. Кисло — щепотка сахара.",
+   "swap": "Кабачок — баклажаном (обжарь дольше). Перец — горстью шпината в конце. Хлеб — кускусом или булгуром. Хранится в холодильнике до 4 дней, на второй день ещё вкуснее."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice into 1 cm pieces"
+    ],
+    [
+     "bellpepper",
+     "seed and dice into 1 cm pieces"
+    ],
+    [
+     "zucchini",
+     "cut into 2 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "juice"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Deep skillet or sauté pan with a lid, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}), add the zucchini ({Q zucchini}) in a single layer and fry, turning once or twice. {FRY 5} Salt and set aside in a bowl.",
+     "fire": "midhigh",
+     "ok": "The edges are browned and the centres still firm.",
+     "why": "Browned separately, the zucchini doesn’t turn to mush and gives the stew a roasted flavour."
+    },
+    {
+     "t": "Add the rest of the oil ({Q oil 0.5}), the onion ({Q onion}) and the pepper ({Q bellpepper}) and cook until soft. {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is translucent and the pepper soft."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), tomato paste ({Q tomatopaste}), paprika, cumin, Italian herbs and chili flakes and cook, stirring, for 1 minute.",
+     "ok": "The spices are fragrant and the paste has darkened.",
+     "warn": "Paprika scorches quickly — no longer than a minute."
+    },
+    {
+     "t": "Add the tomatoes ({Q tomatoescan}), chickpeas ({Q chickpeas}), bay leaf and {ML 100} water, season with salt and bring to a boil. {STEW 15}",
+     "fire": "low",
+     "ok": "The chickpeas have soaked up the sauce and it has thickened slightly.",
+     "par": "While the stew simmers, warm the bread in the oven or toaster."
+    },
+    {
+     "t": "Return the zucchini and cook uncovered, stirring now and then, for 5 minutes.",
+     "fire": "mid",
+     "ok": "The zucchini is tender but holds its shape, and the sauce is thick and coats the chickpeas."
+    },
+    {
+     "t": "Remove the bay leaf, add the lemon juice ({Q lemon}), taste and adjust the salt and pepper. Sprinkle with parsley ({Q parsley}) and serve with the bread ({Q baguette}).",
+     "why": "Lemon at the end lifts the tomato sauce."
+    }
+   ],
+   "fix": "Sauce too thin — simmer uncovered 3–5 minutes more or crush some chickpeas with a spoon. Too thick — add a little water. Sharp — a pinch of sugar.",
+   "swap": "Zucchini — eggplant (fry it longer). Pepper — a handful of spinach at the end. Bread — couscous or bulgur. Keeps 4 days in the fridge and tastes even better the next day."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "zucchini",
+     "in 2 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "Saft auspressen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Tiefe Pfanne oder Schmortopf mit Deckel, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen, die Zucchini ({Q zucchini}) in einer Lage hineingeben und ein- bis zweimal wenden. {FRY 5} Salzen und in eine Schüssel geben.",
+     "fire": "midhigh",
+     "ok": "Die Ränder sind gebräunt, innen sind die Würfel noch fest.",
+     "why": "Separat angebraten zerfällt die Zucchini nicht und gibt dem Eintopf Röstaroma."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.5}), Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) in den Topf geben und weich dünsten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Paprika weich."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Tomatenmark ({Q tomatopaste}), Paprikapulver, Kreuzkümmel, italienische Kräuter und Chiliflocken zugeben und unter Rühren 1 Minute anschwitzen.",
+     "ok": "Die Gewürze duften, das Tomatenmark ist dunkler geworden.",
+     "warn": "Paprikapulver verbrennt schnell — höchstens eine Minute."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}), Kichererbsen ({Q chickpeas}), Lorbeerblatt und {ML 100} Wasser zugeben, salzen und aufkochen. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Kichererbsen haben Soße aufgenommen, die Soße ist leicht eingedickt.",
+     "par": "Währenddessen das Brot im Ofen oder Toaster aufbacken."
+    },
+    {
+     "t": "Die Zucchini zurück in den Topf geben und ohne Deckel unter gelegentlichem Rühren 5 Minuten garen.",
+     "fire": "mid",
+     "ok": "Die Zucchini ist weich, behält aber ihre Form, die Soße ist dick und umhüllt die Kichererbsen."
+    },
+    {
+     "t": "Das Lorbeerblatt entfernen, den Zitronensaft ({Q lemon}) zugeben, mit Salz und Pfeffer abschmecken. Mit Petersilie ({Q parsley}) bestreuen und mit dem Brot ({Q baguette}) servieren.",
+     "why": "Zitrone zum Schluss macht die Tomatensoße frischer."
+    }
+   ],
+   "fix": "Soße zu dünn — ohne Deckel noch 3–5 Minuten einkochen oder einen Teil der Kichererbsen mit dem Löffel zerdrücken. Zu dick — etwas Wasser zugeben. Zu sauer — eine Prise Zucker.",
+   "swap": "Zucchini — Aubergine (länger braten). Paprika — zum Schluss eine Handvoll Spinat. Brot — Couscous oder Bulgur. Hält sich 4 Tage im Kühlschrank und schmeckt am zweiten Tag noch besser."
+  }
+ }
+}

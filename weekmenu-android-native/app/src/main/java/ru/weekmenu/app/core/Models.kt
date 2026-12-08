@@ -106,7 +106,16 @@ data class AppState(
     val folders: List<Folder> = emptyList(),
     /** Что уже есть дома: ключи продуктов. Не попадают в список покупок, блюда из них идут в меню первыми. */
     val home: List<String> = emptyList(),
+    /** Блюда прошлых недель, новые сначала: генератор реже их повторяет. */
+    val recent: List<List<String>> = emptyList(),
 ) {
+    /** Запомнить текущее меню перед заменой новым (храним три недели). */
+    fun withPlan(p: Plan): AppState {
+        val old = plan?.batches?.map { it.rid }?.distinct()
+        val hist = if (old.isNullOrEmpty() || plan == p) recent else (listOf(old) + recent).take(3)
+        return copy(plan = p, recent = hist)
+    }
+
     fun vote(pid: String, rid: String): Int = votes[pid]?.get(rid) ?: 0
     fun has(device: String) = kitchen[device] ?: false
 }

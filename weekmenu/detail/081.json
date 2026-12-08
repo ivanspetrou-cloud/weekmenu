@@ -1,0 +1,1726 @@
+{
+ "vg-red-curry-tofu": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "tofu",
+     "обсуши полотенцем, слегка прижимая, и нарежь кубиками 2 см"
+    ],
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри на мелкой тёрке"
+    ],
+    [
+     "chili",
+     "нарежь тонкими кольцами; для мягкой остроты удали семена"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками 1 см"
+    ],
+    [
+     "broccoli",
+     "разбери на небольшие соцветия"
+    ],
+    [
+     "greenbeans",
+     "нарежь кусочками 4 см"
+    ],
+    [
+     "lime",
+     "выжми сок"
+    ],
+    [
+     "basil",
+     "оборви листья"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) полуторным объёмом воды, посоли и доведи до кипения. Убавь огонь до минимума и накрой крышкой. {BOIL 12}",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Пока варится рис, обжарь тофу и готовь соус. Готовый рис сними с огня и оставь под крышкой на 10 мин."
+    },
+    {
+     "tool": "Широкая сковорода или вок, лопатка",
+     "t": "Разогрей масло ({Q oil}) и выложи тофу ({Q tofu}) в один слой. Обжаривай, переворачивая, пока все стороны не станут золотистыми, затем переложи на тарелку. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые, упругие и держат форму.",
+     "why": "Корочка не даст тофу развалиться в соусе.",
+     "warn": "Не трогай кубики первые 2 мин — пока не схватится корочка, тофу прилипает."
+    },
+    {
+     "t": "В ту же сковороду положи лук ({Q onion}). {FRY 3}",
+     "fire": "mid",
+     "ok": "Лук мягкий и начал становиться прозрачным."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}), чили ({Q chili}), карри, паприку и томатную пасту ({Q tomatopaste}). Прогревай, помешивая, около минуты.",
+     "ok": "Специи дали аромат, паста потемнела и пустила масло.",
+     "why": "Специи раскрываются в масле — так соус по вкусу ближе к настоящей пасте карри.",
+     "warn": "Не дольше полутора минут, иначе специи подгорят и дадут горечь."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}) и {ML 60} воды, добавь соевый соус ({Q soy}) и сахар ({Q sugar}) и доведи до лёгкого кипения. Положи фасоль ({Q greenbeans}) и брокколи ({Q broccoli}). {BOIL 4}",
+     "fire": "mid",
+     "ok": "Брокколи ярко-зелёная, нож входит с небольшим усилием.",
+     "warn": "Держи соус на слабом бульканье: при сильном кипении кокосовое молоко расслаивается."
+    },
+    {
+     "t": "Добавь перец ({Q bellpepper}). {BOIL 2} Верни тофу, влей сок лайма ({Q lime}), добавь базилик ({Q basil}) и прогрей 1 мин.",
+     "ok": "Перец чуть смягчился, но хрустит; базилик опал."
+    },
+    {
+     "t": "Попробуй соус и подправь солью, щепоткой сахара или лаймом. Разложи рис по тарелкам и полей карри."
+    }
+   ],
+   "fix": "Слишком остро — добавь ложку кокосового молока или щепотку сахара. Соус жидкий — поварить без крышки ещё 2–3 мин. Пресно — соль и сок лайма.",
+   "swap": "Вместо карри, паприки и томатной пасты — 1–1,5 ст. л. веганской красной пасты карри (проверь, что в составе нет креветок). Брокколи и фасоль — кабачком или цветной капустой. Базилик — кинзой. Хранится в холодильнике до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "tofu",
+     "pat dry with a towel, pressing lightly, and cut into 2 cm cubes"
+    ],
+    [
+     "onion",
+     "slice into thin half-rings"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "chili",
+     "slice into thin rings; seed it for milder heat"
+    ],
+    [
+     "bellpepper",
+     "cut into 1 cm strips"
+    ],
+    [
+     "broccoli",
+     "cut into small florets"
+    ],
+    [
+     "greenbeans",
+     "cut into 4 cm pieces"
+    ],
+    [
+     "lime",
+     "squeeze the juice"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add one and a half times its volume of water to the rice ({Q rice}), salt it and bring to a boil. Turn the heat to the lowest setting and cover. {BOIL 12}",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "While the rice cooks, fry the tofu and make the sauce. Once done, take the rice off the heat and leave it covered for 10 minutes."
+    },
+    {
+     "tool": "Wide skillet or wok, spatula",
+     "t": "Heat the oil ({Q oil}) and add the tofu ({Q tofu}) in a single layer. Fry, turning, until golden on all sides, then transfer to a plate. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden, springy and hold their shape.",
+     "why": "The crust keeps the tofu from breaking up in the sauce.",
+     "warn": "Leave the cubes alone for the first 2 minutes — tofu sticks until the crust sets."
+    },
+    {
+     "t": "Add the onion ({Q onion}) to the same pan. {FRY 3}",
+     "fire": "mid",
+     "ok": "The onion is soft and turning translucent."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}), chili ({Q chili}), curry powder, paprika and tomato paste ({Q tomatopaste}). Cook, stirring, for about a minute.",
+     "ok": "The spices smell fragrant and the paste has darkened and released oil.",
+     "why": "Spices bloom in oil, which brings the sauce closer to a real curry paste.",
+     "warn": "No longer than a minute and a half, or the spices scorch and turn bitter."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}) and {ML 60} water, add the soy sauce ({Q soy}) and sugar ({Q sugar}) and bring to a gentle simmer. Add the green beans ({Q greenbeans}) and broccoli ({Q broccoli}). {BOIL 4}",
+     "fire": "mid",
+     "ok": "The broccoli is bright green and a knife goes in with slight resistance.",
+     "warn": "Keep it at a gentle bubble: a hard boil makes coconut milk split."
+    },
+    {
+     "t": "Add the pepper ({Q bellpepper}). {BOIL 2} Return the tofu, add the lime juice ({Q lime}) and basil ({Q basil}) and heat for 1 minute.",
+     "ok": "The pepper has softened slightly but still has bite; the basil has wilted."
+    },
+    {
+     "t": "Taste and adjust with salt, a pinch of sugar or lime. Spoon the rice onto plates and top with the curry."
+    }
+   ],
+   "fix": "Too hot — stir in a spoonful of coconut milk or a pinch of sugar. Sauce too thin — simmer uncovered 2–3 minutes more. Flat — salt and lime juice.",
+   "swap": "Instead of curry powder, paprika and tomato paste — 1–1½ tbsp vegan red curry paste (check it contains no shrimp). Broccoli and beans — zucchini or cauliflower. Basil — cilantro. Keeps up to 3 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "tofu",
+     "mit einem Tuch leicht ausdrücken, trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "chili",
+     "in dünne Ringe schneiden; für milde Schärfe entkernen"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "broccoli",
+     "in kleine Röschen teilen"
+    ],
+    [
+     "greenbeans",
+     "in 4 cm lange Stücke schneiden"
+    ],
+    [
+     "lime",
+     "auspressen"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der anderthalbfachen Menge Wasser und etwas Salz aufkochen. Die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 12}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Währenddessen Tofu braten und die Soße zubereiten. Den fertigen Reis vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen."
+    },
+    {
+     "tool": "Große Pfanne oder Wok, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Tofu ({Q tofu}) in einer Lage hineingeben. Unter Wenden rundum goldbraun braten, dann auf einen Teller geben. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind goldbraun, fest und behalten ihre Form.",
+     "why": "Die Kruste verhindert, dass der Tofu in der Soße zerfällt.",
+     "warn": "Die Würfel die ersten 2 Minuten nicht bewegen — bis sich die Kruste gebildet hat, klebt Tofu an."
+    },
+    {
+     "t": "Die Zwiebel ({Q onion}) in dieselbe Pfanne geben. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und wird glasig."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), Chili ({Q chili}), Currypulver, Paprika und Tomatenmark ({Q tomatopaste}) zugeben. Unter Rühren etwa eine Minute anschwitzen.",
+     "ok": "Die Gewürze duften, das Tomatenmark ist dunkler geworden und gibt Öl ab.",
+     "why": "In Öl entfalten Gewürze ihr Aroma — so schmeckt die Soße mehr nach echter Currypaste.",
+     "warn": "Nicht länger als anderthalb Minuten, sonst verbrennen die Gewürze und werden bitter."
+    },
+    {
+     "t": "Kokosmilch ({Q coconutmilk}) und {ML 60} Wasser angießen, Sojasoße ({Q soy}) und Zucker ({Q sugar}) zugeben und sanft aufkochen. Bohnen ({Q greenbeans}) und Brokkoli ({Q broccoli}) zugeben. {BOIL 4}",
+     "fire": "mid",
+     "ok": "Der Brokkoli ist leuchtend grün, ein Messer lässt sich mit leichtem Widerstand hineinstechen.",
+     "warn": "Nur leise köcheln lassen: Bei starkem Kochen flockt die Kokosmilch aus."
+    },
+    {
+     "t": "Die Paprika ({Q bellpepper}) zugeben. {BOIL 2} Den Tofu zurückgeben, Limettensaft ({Q lime}) und Basilikum ({Q basil}) zufügen und 1 Minute erhitzen.",
+     "ok": "Die Paprika ist leicht weich, aber noch knackig; das Basilikum ist zusammengefallen."
+    },
+    {
+     "t": "Abschmecken und mit Salz, einer Prise Zucker oder Limette nachwürzen. Den Reis auf Teller verteilen und das Curry darübergeben."
+    }
+   ],
+   "fix": "Zu scharf — einen Löffel Kokosmilch oder eine Prise Zucker einrühren. Soße zu dünn — ohne Deckel noch 2–3 Minuten köcheln. Fad — Salz und Limettensaft.",
+   "swap": "Statt Currypulver, Paprika und Tomatenmark — 1–1½ EL vegane rote Currypaste (ohne Garnelen, Zutatenliste prüfen). Brokkoli und Bohnen — Zucchini oder Blumenkohl. Basilikum — Koriander. Hält sich bis zu 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-tofu-teriyaki": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "tofu",
+     "заверни в полотенце и прижми чем-нибудь тяжёлым на 10 мин, затем нарежь кубиками 2 см"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "очисти и натри на мелкой тёрке"
+    ],
+    [
+     "broccoli",
+     "разбери на соцветия"
+    ],
+    [
+     "greenonion",
+     "нарежь тонкими кольцами"
+    ],
+    [
+     "",
+     "Поставь кипятиться подсоленную воду для брокколи."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) полуторным объёмом воды, посоли и доведи до кипения. Убавь огонь до минимума и накрой крышкой. {BOIL 12}",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Готовый рис сними с огня и оставь под крышкой на 10 мин — пока готовишь тофу."
+    },
+    {
+     "tool": "Миска",
+     "t": "Обваляй кубики тофу ({Q tofu}) в крахмале ({Q starch 0.8}), чтобы он покрыл их тонким слоем.",
+     "why": "Крахмал даёт хрустящую корочку и помогает соусу держаться на тофу."
+    },
+    {
+     "tool": "Чашка, ложка",
+     "t": "Смешай соевый соус ({Q soy}), сахар ({Q sugar}), чеснок ({Q garlic}), имбирь ({Q ginger}), {ML 45} воды и остаток крахмала ({Q starch 0.2}).",
+     "sub": [
+      "Размешай перед тем, как вливать: крахмал оседает на дно."
+     ]
+    },
+    {
+     "tool": "Антипригарная сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и выложи тофу в один слой. Обжаривай, переворачивая каждые 2 мин. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Все стороны золотистые, кубики хрустят, если постучать лопаткой.",
+     "warn": "Не переворачивай раньше, чем схватится корочка, — иначе она останется на сковороде."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Опусти брокколи ({Q broccoli}) в кипящую подсоленную воду. {BOIL 3} Откинь на дуршлаг.",
+     "fire": "high",
+     "ok": "Брокколи ярко-зелёная, мягкая, но с хрустом.",
+     "par": "Вари брокколи, пока жарится тофу."
+    },
+    {
+     "t": "Убавь огонь под тофу, влей соус и помешивай 1–2 мин.",
+     "fire": "low",
+     "ok": "Соус загустел, стал глянцевым и обволакивает каждый кубик.",
+     "warn": "Сахар в соусе быстро пригорает — не оставляй сковороду без присмотра."
+    },
+    {
+     "t": "Разложи рис, тофу и брокколи по тарелкам, посыпь кунжутом ({Q sesame}) и зелёным луком ({Q greenonion})."
+    }
+   ],
+   "fix": "Глазурь слишком густая — добавь 1–2 ст. л. воды. Жидкая — прогрей ещё минуту. Тофу не хрустит — его не обсушили или жарили в тесноте; жарь в один слой.",
+   "swap": "Если есть мирин, замени им 3 ст. л. воды и половину сахара — вкус будет ближе к японскому. Брокколи — стручковой фасолью или жареными грибами. Хранится в холодильнике до 3 дней, но корочка размягчится."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "tofu",
+     "wrap in a towel and weigh down for 10 minutes, then cut into 2 cm cubes"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "broccoli",
+     "cut into florets"
+    ],
+    [
+     "greenonion",
+     "slice thinly"
+    ],
+    [
+     "",
+     "Put a pot of salted water on to boil for the broccoli."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add one and a half times its volume of water to the rice ({Q rice}), salt it and bring to a boil. Turn the heat to the lowest setting and cover. {BOIL 12}",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "Take the cooked rice off the heat and leave it covered for 10 minutes while you cook the tofu."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the tofu cubes ({Q tofu}) in the cornstarch ({Q starch 0.8}) until thinly coated.",
+     "why": "Cornstarch makes a crisp crust and helps the sauce cling."
+    },
+    {
+     "tool": "Cup, spoon",
+     "t": "Mix the soy sauce ({Q soy}), sugar ({Q sugar}), garlic ({Q garlic}), ginger ({Q ginger}), {ML 45} water and the rest of the cornstarch ({Q starch 0.2}).",
+     "sub": [
+      "Stir again just before pouring: the starch settles."
+     ]
+    },
+    {
+     "tool": "Non-stick skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and add the tofu in a single layer. Fry, turning every 2 minutes. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "All sides are golden and the cubes sound crisp when tapped with the spatula.",
+     "warn": "Don’t turn them before the crust sets, or it will stay in the pan."
+    },
+    {
+     "tool": "Saucepan, colander",
+     "t": "Drop the broccoli ({Q broccoli}) into the boiling salted water. {BOIL 3} Drain in a colander.",
+     "fire": "high",
+     "ok": "The broccoli is bright green and tender but still crisp.",
+     "par": "Cook the broccoli while the tofu fries."
+    },
+    {
+     "t": "Lower the heat under the tofu, pour in the sauce and stir for 1–2 minutes.",
+     "fire": "low",
+     "ok": "The sauce has thickened, turned glossy and coats every cube.",
+     "warn": "The sugar burns quickly — don’t leave the pan."
+    },
+    {
+     "t": "Divide the rice, tofu and broccoli between plates and sprinkle with sesame seeds ({Q sesame}) and spring onion ({Q greenonion})."
+    }
+   ],
+   "fix": "Glaze too thick — add 1–2 tbsp water. Too thin — another minute on the heat. Tofu not crisp — it wasn’t dried well or the pan was crowded; fry in one layer.",
+   "swap": "If you have mirin, use it instead of the 3 tbsp water and half the sugar for a more Japanese flavour. Broccoli — green beans or fried mushrooms. Keeps up to 3 days in the fridge, though the crust softens."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "tofu",
+     "in ein Tuch wickeln, 10 Minuten mit etwas Schwerem beschweren, dann in 2 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "broccoli",
+     "in Röschen teilen"
+    ],
+    [
+     "greenonion",
+     "in feine Ringe schneiden"
+    ],
+    [
+     "",
+     "Salzwasser für den Brokkoli aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der anderthalbfachen Menge Wasser und etwas Salz aufkochen. Die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 12}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Den fertigen Reis vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen, während der Tofu brät."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Tofuwürfel ({Q tofu}) in der Speisestärke ({Q starch 0.8}) wenden, bis sie dünn überzogen sind.",
+     "why": "Die Stärke sorgt für eine knusprige Kruste, an der die Soße haftet."
+    },
+    {
+     "tool": "Tasse, Löffel",
+     "t": "Sojasoße ({Q soy}), Zucker ({Q sugar}), Knoblauch ({Q garlic}), Ingwer ({Q ginger}), {ML 45} Wasser und die restliche Stärke ({Q starch 0.2}) verrühren.",
+     "sub": [
+      "Vor dem Angießen noch einmal umrühren: Die Stärke setzt sich ab."
+     ]
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und den Tofu in einer Lage hineingeben. Alle 2 Minuten wenden. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Alle Seiten sind goldbraun, die Würfel klingen knusprig, wenn man mit dem Wender daraufklopft.",
+     "warn": "Erst wenden, wenn sich die Kruste gebildet hat, sonst bleibt sie in der Pfanne."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Den Brokkoli ({Q broccoli}) in das kochende Salzwasser geben. {BOIL 3} In einem Sieb abtropfen lassen.",
+     "fire": "high",
+     "ok": "Der Brokkoli ist leuchtend grün, weich, aber noch bissfest.",
+     "par": "Den Brokkoli garen, während der Tofu brät."
+    },
+    {
+     "t": "Die Hitze unter dem Tofu reduzieren, die Soße angießen und 1–2 Minuten rühren.",
+     "fire": "low",
+     "ok": "Die Soße ist eingedickt, glänzt und überzieht jeden Würfel.",
+     "warn": "Der Zucker brennt schnell an — die Pfanne nicht unbeaufsichtigt lassen."
+    },
+    {
+     "t": "Reis, Tofu und Brokkoli auf Teller verteilen und mit Sesam ({Q sesame}) und Frühlingszwiebeln ({Q greenonion}) bestreuen."
+    }
+   ],
+   "fix": "Glasur zu dick — 1–2 EL Wasser zugeben. Zu dünn — noch eine Minute erhitzen. Tofu nicht knusprig — nicht gut genug getrocknet oder zu eng in der Pfanne; in einer Lage braten.",
+   "swap": "Mit Mirin statt der 3 EL Wasser und der Hälfte des Zuckers schmeckt es japanischer. Brokkoli — grüne Bohnen oder gebratene Pilze. Hält sich bis zu 3 Tage im Kühlschrank, die Kruste wird dabei weich."
+  }
+ },
+ "vg-sweet-sour-tofu": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "tofu",
+     "обсуши полотенцем, слегка прижимая, и нарежь кубиками 2 см"
+    ],
+    [
+     "pineapple",
+     "откинь на сито над миской — сок пригодится для соуса; крупные кусочки разрежь пополам"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь квадратиками 2–3 см"
+    ],
+    [
+     "redonion",
+     "нарежь крупными кусочками и разбери на лепестки"
+    ],
+    [
+     "carrot",
+     "нарежь тонкими кружочками наискосок"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "ginger",
+     "очисти и натри на мелкой тёрке"
+    ],
+    [
+     "greenonion",
+     "нарежь тонкими кольцами"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) полуторным объёмом воды, посоли и доведи до кипения. Убавь огонь до минимума и накрой крышкой. {BOIL 12}",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Готовый рис сними с огня и оставь под крышкой на 10 мин."
+    },
+    {
+     "tool": "Миска",
+     "t": "Сбрызни тофу ({Q tofu}) соевым соусом ({Q soy 0.33}), перемешай, затем обваляй в крахмале ({Q starch 0.8}) с щепоткой соли и перца.",
+     "ok": "Кубики покрыты тонким сухим слоем крахмала.",
+     "why": "Соевый соус солит тофу изнутри, а крахмал даёт хрустящую корочку без фритюра."
+    },
+    {
+     "tool": "Чашка, вилка",
+     "t": "Смешай {ML 60} ананасового сока, уксус ({Q vinegar}), томатную пасту ({Q tomatopaste}), оставшийся соевый соус ({Q soy 0.67}), сироп ({Q maple}), чеснок ({Q garlic}), имбирь ({Q ginger}) и остаток крахмала ({Q starch 0.2}).",
+     "sub": [
+      "Если сока мало — долей воды."
+     ]
+    },
+    {
+     "tool": "Широкая сковорода или вок, лопатка",
+     "t": "Разогрей две трети масла ({Q oil 0.67}) и обжаривай тофу в один слой, переворачивая, пока все стороны не зарумянятся. {FRY 8} Переложи на тарелку.",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые и хрустят.",
+     "warn": "Не переворачивай первые 2 мин — корочка прилипнет к сковороде."
+    },
+    {
+     "t": "Влей оставшееся масло ({Q oil 0.33}), обжарь лук ({Q redonion}) и морковь ({Q carrot}). {FRY 4} Добавь перец ({Q bellpepper}) и ананас ({Q pineapple}). {FRY 2}",
+     "fire": "high",
+     "ok": "Морковь чуть мягкая, перец яркий и хрустит.",
+     "why": "Овощи в этом блюде должны остаться хрустящими — не держи их дольше."
+    },
+    {
+     "t": "Верни тофу, размешай соус и влей в сковороду. Прогревай, помешивая, 2–3 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел, стал глянцевым и обволакивает тофу и овощи."
+    },
+    {
+     "t": "Разложи рис по тарелкам, сверху — тофу с овощами, посыпь зелёным луком ({Q greenonion}).",
+     "why": "Подавай сразу: в соусе корочка постепенно размягчается."
+    }
+   ],
+   "fix": "Слишком кисло — добавь ложку сиропа. Слишком сладко — каплю уксуса и соевого соуса. Соус густой — 1–2 ст. л. воды.",
+   "swap": "Сироп — сахаром. Ананас — свежим, тогда сок замени апельсиновым. Морковь — брокколи или стручковой фасолью."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "tofu",
+     "pat dry with a towel, pressing lightly, and cut into 2 cm cubes"
+    ],
+    [
+     "pineapple",
+     "drain in a sieve over a bowl — keep the juice for the sauce; halve large chunks"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into 2–3 cm squares"
+    ],
+    [
+     "redonion",
+     "cut into large pieces and separate the layers"
+    ],
+    [
+     "carrot",
+     "slice thinly on the diagonal"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "greenonion",
+     "slice thinly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add one and a half times its volume of water to the rice ({Q rice}), salt it and bring to a boil. Turn the heat to the lowest setting and cover. {BOIL 12}",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "Take the cooked rice off the heat and leave it covered for 10 minutes."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Sprinkle the tofu ({Q tofu}) with soy sauce ({Q soy 0.33}), toss, then coat in the cornstarch ({Q starch 0.8}) with a pinch of salt and pepper.",
+     "ok": "The cubes have a thin, dry coat of starch.",
+     "why": "Soy seasons the tofu, and starch gives a crisp crust without deep-frying."
+    },
+    {
+     "tool": "Cup, fork",
+     "t": "Mix {ML 60} pineapple juice, the vinegar ({Q vinegar}), tomato paste ({Q tomatopaste}), remaining soy sauce ({Q soy 0.67}), maple syrup ({Q maple}), garlic ({Q garlic}), ginger ({Q ginger}) and the rest of the cornstarch ({Q starch 0.2}).",
+     "sub": [
+      "Top up with water if there isn’t enough juice."
+     ]
+    },
+    {
+     "tool": "Wide skillet or wok, spatula",
+     "t": "Heat two thirds of the oil ({Q oil 0.67}) and fry the tofu in a single layer, turning, until browned on all sides. {FRY 8} Transfer to a plate.",
+     "fire": "midhigh",
+     "ok": "The cubes are golden and crisp.",
+     "warn": "Don’t turn them for the first 2 minutes or the crust will stick."
+    },
+    {
+     "t": "Add the rest of the oil ({Q oil 0.33}) and fry the onion ({Q redonion}) and carrot ({Q carrot}). {FRY 4} Add the pepper ({Q bellpepper}) and pineapple ({Q pineapple}). {FRY 2}",
+     "fire": "high",
+     "ok": "The carrot is slightly soft, the pepper bright and crunchy.",
+     "why": "The vegetables should stay crisp here — don’t cook them longer."
+    },
+    {
+     "t": "Return the tofu, stir the sauce and pour it in. Cook, stirring, for 2–3 minutes.",
+     "fire": "mid",
+     "ok": "The sauce has thickened, turned glossy and coats the tofu and vegetables."
+    },
+    {
+     "t": "Spoon the rice onto plates, top with the tofu and vegetables and sprinkle with spring onion ({Q greenonion}).",
+     "why": "Serve right away: the crust softens in the sauce."
+    }
+   ],
+   "fix": "Too sharp — add a spoonful of maple syrup. Too sweet — a drop of vinegar and soy sauce. Sauce too thick — 1–2 tbsp water.",
+   "swap": "Maple syrup — sugar. Canned pineapple — fresh, with orange juice instead of the can juice. Carrot — broccoli or green beans."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "tofu",
+     "mit einem Tuch leicht ausdrücken, trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "pineapple",
+     "in einem Sieb über einer Schüssel abtropfen lassen — den Saft für die Soße auffangen; große Stücke halbieren"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 2–3 cm große Stücke schneiden"
+    ],
+    [
+     "redonion",
+     "in grobe Stücke schneiden und in Schichten zerteilen"
+    ],
+    [
+     "carrot",
+     "schräg in dünne Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "greenonion",
+     "in feine Ringe schneiden"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der anderthalbfachen Menge Wasser und etwas Salz aufkochen. Die Hitze auf die kleinste Stufe stellen und zudecken. {BOIL 12}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Den fertigen Reis vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Den Tofu ({Q tofu}) mit Sojasoße ({Q soy 0.33}) beträufeln, durchmischen und dann mit einer Prise Salz und Pfeffer in der Stärke ({Q starch 0.8}) wenden.",
+     "ok": "Die Würfel sind dünn und trocken mit Stärke überzogen.",
+     "why": "Die Sojasoße würzt den Tofu, die Stärke sorgt ohne Frittieren für eine knusprige Kruste."
+    },
+    {
+     "tool": "Tasse, Gabel",
+     "t": "{ML 60} Ananassaft, Essig ({Q vinegar}), Tomatenmark ({Q tomatopaste}), restliche Sojasoße ({Q soy 0.67}), Ahornsirup ({Q maple}), Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und die restliche Stärke ({Q starch 0.2}) verrühren.",
+     "sub": [
+      "Reicht der Saft nicht, mit Wasser auffüllen."
+     ]
+    },
+    {
+     "tool": "Große Pfanne oder Wok, Pfannenwender",
+     "t": "Zwei Drittel des Öls ({Q oil 0.67}) erhitzen und den Tofu in einer Lage unter Wenden rundum anbraten. {FRY 8} Auf einen Teller geben.",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind goldbraun und knusprig.",
+     "warn": "Die ersten 2 Minuten nicht wenden, sonst klebt die Kruste an."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.33}) zugeben, Zwiebel ({Q redonion}) und Möhre ({Q carrot}) braten. {FRY 4} Paprika ({Q bellpepper}) und Ananas ({Q pineapple}) zugeben. {FRY 2}",
+     "fire": "high",
+     "ok": "Die Möhre ist leicht weich, die Paprika leuchtend und knackig.",
+     "why": "Das Gemüse soll hier knackig bleiben — nicht länger garen."
+    },
+    {
+     "t": "Den Tofu zurückgeben, die Soße umrühren und angießen. Unter Rühren 2–3 Minuten erhitzen.",
+     "fire": "mid",
+     "ok": "Die Soße ist eingedickt, glänzt und überzieht Tofu und Gemüse."
+    },
+    {
+     "t": "Den Reis auf Teller verteilen, Tofu und Gemüse darauf anrichten und mit Frühlingszwiebeln ({Q greenonion}) bestreuen.",
+     "why": "Sofort servieren: In der Soße wird die Kruste allmählich weich."
+    }
+   ],
+   "fix": "Zu sauer — einen Löffel Ahornsirup zugeben. Zu süß — ein Spritzer Essig und Sojasoße. Soße zu dick — 1–2 EL Wasser.",
+   "swap": "Ahornsirup — Zucker. Dosenananas — frische Ananas, dann Orangensaft statt Dosensaft. Möhre — Brokkoli oder grüne Bohnen."
+  }
+ },
+ "vg-peanut-tofu-bowl": {
+  "ru": {
+   "prep": [
+    [
+     "",
+     "Разогрей духовку до 220 °C, застели противень пекарской бумагой."
+    ],
+    [
+     "tofu",
+     "обсуши полотенцем, слегка прижимая, и нарежь кубиками 2 см"
+    ],
+    [
+     "broccoli",
+     "разбери на соцветия, крупные разрежь пополам"
+    ],
+    [
+     "bellpepper",
+     "нарежь полосками 1,5 см"
+    ],
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "ginger",
+     "очисти и натри на мелкой тёрке"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "lime",
+     "выжми сок"
+    ],
+    [
+     "cucumber",
+     "нарежь полукружьями 5 мм"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска",
+     "t": "Посоли тофу ({Q tofu}) и обваляй в крахмале ({Q starch}).",
+     "why": "Крахмал даёт хрустящую корочку даже в духовке."
+    },
+    {
+     "tool": "Противень, пекарская бумага",
+     "t": "Выложи тофу на одну половину противня, брокколи ({Q broccoli}) и перец ({Q bellpepper}) — на другую. Сбрызни всё маслом ({Q oil}), посоли и перемешай руками прямо на противне. {BAKE 220 25}",
+     "sub": [
+      "На середине времени переверни тофу и перемешай овощи."
+     ],
+     "ok": "Тофу золотистый и упругий, края брокколи подрумянились.",
+     "warn": "Раскладывай в один слой с промежутками — в тесноте всё будет тушиться, а не запекаться."
+    },
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) полуторным объёмом воды, посоли и доведи до кипения. Накрой и убавь огонь до минимума. {BOIL 12}",
+     "fire": "low",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Варится рис, пока тофу в духовке. Готовый рис оставь под крышкой на 10 мин."
+    },
+    {
+     "tool": "Миска, вилка или венчик",
+     "t": "Размешай арахисовую пасту ({Q peanutbutter}) с соевым соусом ({Q soy}), соком лайма ({Q lime}), уксусом ({Q vinegar}), сиропом ({Q maple}), имбирём ({Q ginger}) и чесноком ({Q garlic}). Вливай тёплую воду по 1 ст. л., размешивая.",
+     "ok": "Соус гладкий и стекает с ложки густой лентой, как жирные сливки.",
+     "why": "Сначала паста загустеет и станет комковатой — это нормально, с водой она разойдётся."
+    },
+    {
+     "t": "Нарежь огурец ({Q cucumber}) полукружьями, если ещё не нарезал."
+    },
+    {
+     "t": "Разложи по мискам рис, рядом — тофу, запечённые овощи и огурец. Полей соусом, посыпь кинзой ({Q cilantro}) и хлопьями чили."
+    }
+   ],
+   "fix": "Соус слишком густой — ещё ложка воды. Пресный — соевый соус и лайм. Тофу бледный — оставь в духовке ещё на 5 мин.",
+   "swap": "Брокколи и перец — морковью, цветной капустой или сладким картофелем. Арахисовую пасту — миндальной. Для сборки с собой храни соус отдельно — до 3 дней в холодильнике."
+  },
+  "en": {
+   "prep": [
+    [
+     "",
+     "Heat the oven to 220 °C and line a baking tray with parchment."
+    ],
+    [
+     "tofu",
+     "pat dry with a towel, pressing lightly, and cut into 2 cm cubes"
+    ],
+    [
+     "broccoli",
+     "cut into florets, halving large ones"
+    ],
+    [
+     "bellpepper",
+     "cut into 1.5 cm strips"
+    ],
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "lime",
+     "squeeze the juice"
+    ],
+    [
+     "cucumber",
+     "cut into 5 mm half-moons"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl",
+     "t": "Salt the tofu ({Q tofu}) and toss it in the cornstarch ({Q starch}).",
+     "why": "Cornstarch gives a crisp crust even in the oven."
+    },
+    {
+     "tool": "Baking tray, parchment",
+     "t": "Spread the tofu on one half of the tray and the broccoli ({Q broccoli}) and pepper ({Q bellpepper}) on the other. Drizzle everything with the oil ({Q oil}), salt and toss with your hands right on the tray. {BAKE 220 25}",
+     "sub": [
+      "Halfway through, turn the tofu and stir the vegetables."
+     ],
+     "ok": "The tofu is golden and springy and the broccoli edges are browned.",
+     "warn": "Keep it in one spaced-out layer — crowded, it steams instead of roasting."
+    },
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add one and a half times its volume of water to the rice ({Q rice}), salt it and bring to a boil. Cover and turn the heat to the lowest setting. {BOIL 12}",
+     "fire": "low",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "The rice cooks while the tofu roasts. Leave the cooked rice covered for 10 minutes."
+    },
+    {
+     "tool": "Bowl, fork or whisk",
+     "t": "Stir the peanut butter ({Q peanutbutter}) with the soy sauce ({Q soy}), lime juice ({Q lime}), vinegar ({Q vinegar}), maple syrup ({Q maple}), ginger ({Q ginger}) and garlic ({Q garlic}). Add warm water 1 tbsp at a time, stirring.",
+     "ok": "The sauce is smooth and falls from the spoon in a thick ribbon, like heavy cream.",
+     "why": "It will first turn thick and lumpy — that’s normal, the water loosens it."
+    },
+    {
+     "t": "Slice the cucumber ({Q cucumber}) into half-moons if you haven’t yet."
+    },
+    {
+     "t": "Fill the bowls with the rice, then the tofu, roasted vegetables and cucumber. Drizzle with the sauce and sprinkle with cilantro ({Q cilantro}) and chili flakes."
+    }
+   ],
+   "fix": "Sauce too thick — another spoonful of water. Flat — more soy sauce and lime. Tofu pale — give it 5 more minutes in the oven.",
+   "swap": "Broccoli and pepper — carrot, cauliflower or sweet potato. Peanut butter — almond butter. For packed lunches keep the sauce separate — up to 3 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "",
+     "Den Ofen auf 220 °C vorheizen und ein Blech mit Backpapier belegen."
+    ],
+    [
+     "tofu",
+     "mit einem Tuch leicht ausdrücken, trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "broccoli",
+     "in Röschen teilen, große halbieren"
+    ],
+    [
+     "bellpepper",
+     "in 1,5 cm breite Streifen schneiden"
+    ],
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "lime",
+     "auspressen"
+    ],
+    [
+     "cucumber",
+     "in 5 mm dicke Halbmonde schneiden"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel",
+     "t": "Den Tofu ({Q tofu}) salzen und in der Stärke ({Q starch}) wenden.",
+     "why": "Die Stärke sorgt auch im Ofen für eine knusprige Kruste."
+    },
+    {
+     "tool": "Backblech, Backpapier",
+     "t": "Den Tofu auf eine Hälfte des Blechs geben, Brokkoli ({Q broccoli}) und Paprika ({Q bellpepper}) auf die andere. Alles mit dem Öl ({Q oil}) beträufeln, salzen und direkt auf dem Blech mit den Händen vermengen. {BAKE 220 25}",
+     "sub": [
+      "Nach der Hälfte der Zeit den Tofu wenden und das Gemüse durchmischen."
+     ],
+     "ok": "Der Tofu ist goldbraun und fest, die Brokkoliränder sind gebräunt.",
+     "warn": "In einer Lage mit Abstand verteilen — zu dicht gart alles im eigenen Dampf, statt zu rösten."
+    },
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der anderthalbfachen Menge Wasser und etwas Salz aufkochen. Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 12}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Der Reis gart, während der Tofu im Ofen ist. Den fertigen Reis zugedeckt 10 Minuten ziehen lassen."
+    },
+    {
+     "tool": "Schüssel, Gabel oder Schneebesen",
+     "t": "Erdnussbutter ({Q peanutbutter}) mit Sojasoße ({Q soy}), Limettensaft ({Q lime}), Essig ({Q vinegar}), Ahornsirup ({Q maple}), Ingwer ({Q ginger}) und Knoblauch ({Q garlic}) verrühren. Unter Rühren esslöffelweise warmes Wasser zugeben.",
+     "ok": "Die Soße ist glatt und läuft wie dicke Sahne vom Löffel.",
+     "why": "Zuerst wird sie dick und klumpig — das ist normal, mit Wasser wird sie wieder glatt."
+    },
+    {
+     "t": "Die Gurke ({Q cucumber}) in Halbmonde schneiden, falls noch nicht geschehen."
+    },
+    {
+     "t": "Reis in die Schüsseln geben, daneben Tofu, Ofengemüse und Gurke anrichten. Mit der Soße beträufeln und mit Koriander ({Q cilantro}) und Chiliflocken bestreuen."
+    }
+   ],
+   "fix": "Soße zu dick — noch einen Löffel Wasser. Fad — mehr Sojasoße und Limette. Tofu zu blass — noch 5 Minuten im Ofen lassen.",
+   "swap": "Brokkoli und Paprika — Möhre, Blumenkohl oder Süßkartoffel. Erdnussbutter — Mandelmus. Zum Mitnehmen die Soße getrennt aufbewahren — bis zu 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-miso-ramen": {
+  "ru": {
+   "prep": [
+    [
+     "tofu",
+     "обсуши полотенцем, слегка прижимая, и нарежь кубиками 2 см"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри на мелкой тёрке"
+    ],
+    [
+     "corn",
+     "откинь на сито"
+    ],
+    [
+     "greenonion",
+     "нарежь тонкими кольцами"
+    ],
+    [
+     "",
+     "Разведи бульон в кипятке по инструкции на упаковке и поставь кипятиться воду для лапши."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска",
+     "t": "Сбрызни тофу ({Q tofu}) соевым соусом ({Q soy 0.5}), перемешай и обваляй в крахмале ({Q starch})."
+    },
+    {
+     "tool": "Антипригарная сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и обжаривай тофу в один слой, переворачивая. {FRY 6} Переложи на тарелку.",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые и хрустят.",
+     "why": "Тофу кладут в миску в самом конце — так корочка не размокнет в бульоне."
+    },
+    {
+     "tool": "Кастрюля 2–3 л",
+     "t": "В кастрюле разогрей оставшееся масло ({Q oil 0.5}) и выложи грибы ({Q mushrooms}). {FRY 4} Добавь чеснок ({Q garlic}) и имбирь ({Q ginger}) и прогрей 30 секунд.",
+     "fire": "midhigh",
+     "ok": "Грибы подрумянились, чеснок дал аромат, но не потемнел.",
+     "warn": "Первые 2 мин не мешай грибы — так они быстрее зарумянятся."
+    },
+    {
+     "t": "Влей {ML 400} горячего бульона и оставшийся соевый соус ({Q soy 0.5}) и доведи до кипения. {BOIL 5}",
+     "fire": "mid",
+     "par": "Пока бульон варится, отвари лапшу."
+    },
+    {
+     "tool": "Вторая кастрюля, дуршлаг",
+     "t": "Отвари лапшу ({Q noodles}) в отдельной кастрюле по инструкции на упаковке и откинь на дуршлаг.",
+     "fire": "high",
+     "why": "Если варить лапшу прямо в бульоне, крахмал сделает его мутным и густым.",
+     "warn": "Свежую лапшу для рамена варят всего 1–2 мин — не переваривай."
+    },
+    {
+     "t": "Сними бульон с огня. Размешай мисо ({Q miso}) с половником бульона до гладкости и влей обратно. Добавь молоко ({Q plantmilk}) и шпинат ({Q spinach}) и прогрей на слабом огне, не доводя до кипения.",
+     "fire": "low",
+     "ok": "Бульон мутноватый, сливочный, шпинат опал.",
+     "warn": "Не кипяти после мисо и молока: мисо теряет аромат, а соевое молоко может свернуться."
+    },
+    {
+     "t": "Разложи лапшу по мискам и залей горячим бульоном. Сверху выложи тофу, кукурузу ({Q corn}), зелёный лук ({Q greenonion}) и хлопья чили. Подавай сразу."
+    }
+   ],
+   "fix": "Бульон пресный — добавь ещё ложку мисо (разведённого в бульоне) или соевого соуса. Слишком солёный — долей горячей воды или молока.",
+   "swap": "Шпинат — пак-чой или капустой. Шампиньоны — шиитаке. Для остроты размешай с мисо 1 ч. л. пасты чили. Рамен лучше есть сразу: лапша в бульоне разбухает."
+  },
+  "en": {
+   "prep": [
+    [
+     "tofu",
+     "pat dry with a towel, pressing lightly, and cut into 2 cm cubes"
+    ],
+    [
+     "mushrooms",
+     "slice 5 mm thick"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "greenonion",
+     "slice thinly"
+    ],
+    [
+     "",
+     "Make up the stock with boiling water as the packet says and put a pot of water on for the noodles."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl",
+     "t": "Sprinkle the tofu ({Q tofu}) with soy sauce ({Q soy 0.5}), toss and coat in the cornstarch ({Q starch})."
+    },
+    {
+     "tool": "Non-stick skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and fry the tofu in a single layer, turning. {FRY 6} Transfer to a plate.",
+     "fire": "midhigh",
+     "ok": "The cubes are golden and crisp.",
+     "why": "The tofu goes on at the very end so the crust doesn’t go soggy in the broth."
+    },
+    {
+     "tool": "2–3 L saucepan",
+     "t": "Heat the rest of the oil ({Q oil 0.5}) in a saucepan and add the mushrooms ({Q mushrooms}). {FRY 4} Add the garlic ({Q garlic}) and ginger ({Q ginger}) and cook for 30 seconds.",
+     "fire": "midhigh",
+     "ok": "The mushrooms are browned and the garlic is fragrant but not coloured.",
+     "warn": "Don’t stir the mushrooms for the first 2 minutes — they brown faster."
+    },
+    {
+     "t": "Pour in {ML 400} hot stock and the rest of the soy sauce ({Q soy 0.5}) and bring to a boil. {BOIL 5}",
+     "fire": "mid",
+     "par": "While the broth simmers, cook the noodles."
+    },
+    {
+     "tool": "Second pot, colander",
+     "t": "Cook the noodles ({Q noodles}) in a separate pot according to the packet and drain.",
+     "fire": "high",
+     "why": "Noodles cooked in the broth make it cloudy and starchy.",
+     "warn": "Fresh ramen noodles need just 1–2 minutes — don’t overcook them."
+    },
+    {
+     "t": "Take the broth off the heat. Whisk the miso ({Q miso}) with a ladle of broth until smooth and stir it back in. Add the milk ({Q plantmilk}) and spinach ({Q spinach}) and warm over low heat without boiling.",
+     "fire": "low",
+     "ok": "The broth is cloudy and creamy and the spinach has wilted.",
+     "warn": "Don’t boil once the miso and milk are in: miso loses its aroma and soy milk can curdle."
+    },
+    {
+     "t": "Divide the noodles between bowls and ladle over the hot broth. Top with the tofu, corn ({Q corn}), spring onion ({Q greenonion}) and chili flakes. Serve at once."
+    }
+   ],
+   "fix": "Broth flat — add another spoonful of miso (loosened in broth) or soy sauce. Too salty — add hot water or milk.",
+   "swap": "Spinach — bok choy or cabbage. Button mushrooms — shiitake. For heat, whisk 1 tsp chili paste in with the miso. Eat ramen straight away: the noodles swell in the broth."
+  },
+  "de": {
+   "prep": [
+    [
+     "tofu",
+     "mit einem Tuch leicht ausdrücken, trocken tupfen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "mushrooms",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "corn",
+     "abtropfen lassen"
+    ],
+    [
+     "greenonion",
+     "in feine Ringe schneiden"
+    ],
+    [
+     "",
+     "Die Brühe nach Packungsangabe mit kochendem Wasser anrühren und Wasser für die Nudeln aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel",
+     "t": "Den Tofu ({Q tofu}) mit Sojasoße ({Q soy 0.5}) beträufeln, durchmischen und in der Stärke ({Q starch}) wenden."
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und den Tofu in einer Lage unter Wenden braten. {FRY 6} Auf einen Teller geben.",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind goldbraun und knusprig.",
+     "why": "Der Tofu kommt erst ganz zum Schluss auf die Suppe, damit die Kruste nicht aufweicht."
+    },
+    {
+     "tool": "Topf (2–3 l)",
+     "t": "Das restliche Öl ({Q oil 0.5}) im Topf erhitzen und die Pilze ({Q mushrooms}) hineingeben. {FRY 4} Knoblauch ({Q garlic}) und Ingwer ({Q ginger}) zugeben und 30 Sekunden mitbraten.",
+     "fire": "midhigh",
+     "ok": "Die Pilze sind gebräunt, der Knoblauch duftet, ist aber nicht dunkel.",
+     "warn": "Die Pilze die ersten 2 Minuten nicht rühren — so bräunen sie schneller."
+    },
+    {
+     "t": "{ML 400} heiße Brühe und die restliche Sojasoße ({Q soy 0.5}) angießen und aufkochen. {BOIL 5}",
+     "fire": "mid",
+     "par": "Während die Brühe köchelt, die Nudeln kochen."
+    },
+    {
+     "tool": "Zweiter Topf, Sieb",
+     "t": "Die Nudeln ({Q noodles}) in einem zweiten Topf nach Packungsangabe kochen und abgießen.",
+     "fire": "high",
+     "why": "In der Brühe gekocht, machen die Nudeln sie trüb und stärkehaltig.",
+     "warn": "Frische Ramennudeln brauchen nur 1–2 Minuten — nicht zerkochen."
+    },
+    {
+     "t": "Die Brühe vom Herd nehmen. Das Miso ({Q miso}) mit einer Kelle Brühe glatt rühren und zurückgießen. Pflanzendrink ({Q plantmilk}) und Spinat ({Q spinach}) zugeben und bei schwacher Hitze erwärmen, ohne zu kochen.",
+     "fire": "low",
+     "ok": "Die Brühe ist trüb und cremig, der Spinat ist zusammengefallen.",
+     "warn": "Nach Miso und Pflanzendrink nicht mehr kochen: Miso verliert sein Aroma, Sojadrink kann ausflocken."
+    },
+    {
+     "t": "Die Nudeln auf Schalen verteilen und mit der heißen Brühe übergießen. Mit Tofu, Mais ({Q corn}), Frühlingszwiebeln ({Q greenonion}) und Chiliflocken belegen. Sofort servieren."
+    }
+   ],
+   "fix": "Brühe fad — noch einen Löffel Miso (in Brühe verrührt) oder Sojasoße. Zu salzig — mit heißem Wasser oder Pflanzendrink verlängern.",
+   "swap": "Spinat — Pak Choi oder Weißkohl. Champignons — Shiitake. Für Schärfe 1 TL Chilipaste mit dem Miso verrühren. Ramen sofort essen: Die Nudeln quellen in der Brühe nach."
+  }
+ },
+ "vg-yaki-udon": {
+  "ru": {
+   "prep": [
+    [
+     "tofu",
+     "обсуши полотенцем и нарежь брусочками 1,5 × 1,5 × 4 см"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "cabbage",
+     "нарежь квадратами 3 см"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками 5 мм"
+    ],
+    [
+     "greenonion",
+     "нарежь отрезками 5 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "noodles",
+     "85 г сухого удона — это примерно 230 г замороженного или вакуумного"
+    ],
+    [
+     "",
+     "Смешай соевый соус, сахар и 1 ст. л. воды. Поставь кипятиться воду для лапши."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари удон ({Q noodles}) по инструкции на упаковке: сухой — 8–10 мин, замороженный — 1 мин в кипятке, пока пряди не разойдутся. Откинь и промой тёплой водой.",
+     "fire": "high",
+     "ok": "Лапша упругая и не слипается.",
+     "why": "Промывка смывает лишний крахмал, и лапша не склеится на сковороде."
+    },
+    {
+     "tool": "Вок или большая сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и обжарь тофу ({Q tofu}), переворачивая, до золотистого цвета. {FRY 6} Переложи на тарелку.",
+     "fire": "midhigh",
+     "ok": "Брусочки золотистые со всех сторон."
+    },
+    {
+     "t": "Влей оставшееся масло ({Q oil 0.5}), обжарь лук ({Q onion}) и морковь ({Q carrot}). {FRY 2}",
+     "fire": "high",
+     "ok": "Лук начал размягчаться."
+    },
+    {
+     "t": "Добавь капусту ({Q cabbage}), грибы ({Q mushrooms}) и чеснок ({Q garlic}). {FRY 3}",
+     "fire": "high",
+     "ok": "Капуста опала по краям, но в середине ещё хрустит.",
+     "why": "Овощи кладут по очереди: сначала те, что дольше готовятся."
+    },
+    {
+     "t": "Добавь удон, тофу и зелёный лук ({Q greenonion}). Влей соус из соевого соуса ({Q soy}) и сахара ({Q sugar}) и перемешивай щипцами на сильном огне 2 мин.",
+     "fire": "high",
+     "ok": "Соус впитался, на дне не осталось жидкости, местами лапша чуть подрумянилась.",
+     "warn": "Перемешивай бережно, приподнимая снизу, — удон легко рвётся."
+    },
+    {
+     "t": "Попробуй, поперчи и при необходимости добавь соевого соуса. Разложи по тарелкам, посыпь кунжутом ({Q sesame}) и подавай сразу."
+    }
+   ],
+   "fix": "Лапша прилипает — её не промыли или сковорода недостаточно горячая; добавь каплю масла. Пресно — ещё ложка соевого соуса.",
+   "swap": "Капусту — пак-чой или перцем. Шампиньоны — шиитаке. Если есть мирин, добавь 1 ч. л. вместо сахара. Хранится в холодильнике до 2 дней, разогревай на сковороде с ложкой воды."
+  },
+  "en": {
+   "prep": [
+    [
+     "tofu",
+     "pat dry and cut into 1.5 × 1.5 × 4 cm batons"
+    ],
+    [
+     "onion",
+     "slice into half-rings"
+    ],
+    [
+     "cabbage",
+     "cut into 3 cm squares"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "mushrooms",
+     "slice 5 mm thick"
+    ],
+    [
+     "greenonion",
+     "cut into 5 cm lengths"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "noodles",
+     "85 g dried udon is about 230 g frozen or vacuum-packed udon"
+    ],
+    [
+     "",
+     "Mix the soy sauce, sugar and 1 tbsp water. Put a pot of water on for the noodles."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan, colander",
+     "t": "Cook the udon ({Q noodles}) as the packet says: dried takes 8–10 minutes, frozen just 1 minute in boiling water until the strands separate. Drain and rinse with warm water.",
+     "fire": "high",
+     "ok": "The noodles are springy and not sticking together.",
+     "why": "Rinsing washes off surface starch so the noodles don’t clump in the pan."
+    },
+    {
+     "tool": "Wok or large skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and fry the tofu ({Q tofu}), turning, until golden. {FRY 6} Transfer to a plate.",
+     "fire": "midhigh",
+     "ok": "The batons are golden on all sides."
+    },
+    {
+     "t": "Add the rest of the oil ({Q oil 0.5}) and fry the onion ({Q onion}) and carrot ({Q carrot}). {FRY 2}",
+     "fire": "high",
+     "ok": "The onion is starting to soften."
+    },
+    {
+     "t": "Add the cabbage ({Q cabbage}), mushrooms ({Q mushrooms}) and garlic ({Q garlic}). {FRY 3}",
+     "fire": "high",
+     "ok": "The cabbage is wilted at the edges but still crisp in the middle.",
+     "why": "The vegetables go in one after another, longest-cooking first."
+    },
+    {
+     "t": "Add the udon, tofu and spring onion ({Q greenonion}). Pour in the sauce of soy sauce ({Q soy}) and sugar ({Q sugar}) and toss with tongs over high heat for 2 minutes.",
+     "fire": "high",
+     "ok": "The sauce is absorbed, no liquid is left in the pan and some noodles are lightly browned.",
+     "warn": "Toss gently, lifting from underneath — udon breaks easily."
+    },
+    {
+     "t": "Taste, season with pepper and add more soy sauce if needed. Divide between plates, sprinkle with sesame seeds ({Q sesame}) and serve at once."
+    }
+   ],
+   "fix": "Noodles sticking — they weren’t rinsed or the pan isn’t hot enough; add a drop of oil. Bland — another spoonful of soy sauce.",
+   "swap": "Cabbage — bok choy or bell pepper. Button mushrooms — shiitake. If you have mirin, use 1 tsp instead of the sugar. Keeps 2 days in the fridge; reheat in a pan with a spoonful of water."
+  },
+  "de": {
+   "prep": [
+    [
+     "tofu",
+     "trocken tupfen und in Stifte von 1,5 × 1,5 × 4 cm schneiden"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "cabbage",
+     "in 3 cm große Stücke schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "mushrooms",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in 5 cm lange Stücke schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "noodles",
+     "85 g getrocknete Udon entsprechen etwa 230 g TK- oder vakuumverpackten Udon"
+    ],
+    [
+     "",
+     "Sojasoße, Zucker und 1 EL Wasser verrühren. Wasser für die Nudeln aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Udon ({Q noodles}) nach Packungsangabe garen: getrocknete 8–10 Minuten, TK-Udon nur 1 Minute in kochendem Wasser, bis sich die Stränge lösen. Abgießen und warm abspülen.",
+     "fire": "high",
+     "ok": "Die Nudeln sind elastisch und kleben nicht zusammen.",
+     "why": "Abspülen entfernt Stärke, damit die Nudeln in der Pfanne nicht verkleben."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und den Tofu ({Q tofu}) unter Wenden goldbraun braten. {FRY 6} Auf einen Teller geben.",
+     "fire": "midhigh",
+     "ok": "Die Stifte sind rundum goldbraun."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.5}) zugeben, Zwiebel ({Q onion}) und Möhre ({Q carrot}) braten. {FRY 2}",
+     "fire": "high",
+     "ok": "Die Zwiebel wird langsam weich."
+    },
+    {
+     "t": "Weißkohl ({Q cabbage}), Pilze ({Q mushrooms}) und Knoblauch ({Q garlic}) zugeben. {FRY 3}",
+     "fire": "high",
+     "ok": "Der Kohl ist an den Rändern zusammengefallen, in der Mitte noch knackig.",
+     "why": "Das Gemüse kommt nacheinander in die Pfanne — was am längsten braucht, zuerst."
+    },
+    {
+     "t": "Udon, Tofu und Frühlingszwiebeln ({Q greenonion}) zugeben. Die Soße aus Sojasoße ({Q soy}) und Zucker ({Q sugar}) angießen und mit einer Zange bei starker Hitze 2 Minuten schwenken.",
+     "fire": "high",
+     "ok": "Die Soße ist aufgesogen, in der Pfanne ist keine Flüssigkeit mehr, einige Nudeln sind leicht gebräunt.",
+     "warn": "Behutsam von unten anheben — Udon reißen leicht."
+    },
+    {
+     "t": "Abschmecken, pfeffern und bei Bedarf noch Sojasoße zugeben. Auf Teller verteilen, mit Sesam ({Q sesame}) bestreuen und sofort servieren."
+    }
+   ],
+   "fix": "Nudeln kleben — nicht abgespült oder die Pfanne ist nicht heiß genug; einen Tropfen Öl zugeben. Fad — noch einen Löffel Sojasoße.",
+   "swap": "Weißkohl — Pak Choi oder Paprika. Champignons — Shiitake. Mit Mirin: 1 TL statt Zucker. Hält sich 2 Tage im Kühlschrank; mit einem Löffel Wasser in der Pfanne aufwärmen."
+  }
+ },
+ "vg-pineapple-fried-rice": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "лучше всего — рис, сваренный накануне и остывший в холодильнике; если его нет, промой рис в сите"
+    ],
+    [
+     "tofu",
+     "обсуши полотенцем, слегка прижимая, и нарежь кубиками 1,5 см"
+    ],
+    [
+     "pineapple",
+     "откинь на сито и хорошо обсуши; крупные кусочки разрежь на кубики 1,5 см"
+    ],
+    [
+     "onion",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "bellpepper",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "нарежь кольцами"
+    ],
+    [
+     "cashew",
+     "прогрей на сухой сковороде до золотистости"
+    ],
+    [
+     "lime",
+     "нарежь дольками"
+    ],
+    [
+     "cilantro",
+     "оборви листья"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с крышкой, противень",
+     "t": "Если риса со вчера нет: залей рис ({Q rice}) полуторным объёмом воды, посоли, доведи до кипения, накрой и убавь огонь до минимума. {BOIL 12} Разложи тонким слоем на противне и дай остыть минимум 15 мин.",
+     "fire": "low",
+     "ok": "Рис остыл, поверхность подсохла, зёрна отделяются друг от друга.",
+     "why": "Тёплый свежий рис на сковороде слипается в кашу; подсохший — жарится по зёрнышку.",
+     "par": "Пока рис остывает, нарежь овощи и обжарь тофу."
+    },
+    {
+     "tool": "Вок или большая сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и обжаривай тофу ({Q tofu}) в один слой, переворачивая каждые 2 мин. {FRY 8} Переложи на тарелку.",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые со всех сторон."
+    },
+    {
+     "t": "Влей оставшееся масло ({Q oil 0.5}), обжарь лук ({Q onion}) и перец ({Q bellpepper}). {FRY 2} Добавь чеснок ({Q garlic}) и прогрей 30 секунд.",
+     "fire": "high",
+     "ok": "Лук стал прозрачным по краям, чеснок дал аромат."
+    },
+    {
+     "t": "Добавь рис, разбивая комочки лопаткой, и жарь на сильном огне, перемешивая раз в минуту. {FRY 3} Вмешай соевый соус ({Q soy}), сахар ({Q sugar}) и карри.",
+     "fire": "high",
+     "ok": "Рис горячий, зёрна отдельные, равномерно окрасились в золотистый цвет.",
+     "why": "Если мешать постоянно, рис не успеет прожариться и останется влажным."
+    },
+    {
+     "t": "Добавь ананас ({Q pineapple}), горошек ({Q peas}) и тофу. {FRY 3}",
+     "fire": "high",
+     "ok": "Горошек горячий, ананас местами слегка карамелизовался.",
+     "warn": "Влажный ананас сделает рис мокрым — обсуши его заранее."
+    },
+    {
+     "t": "Сними с огня, вмешай зелёный лук ({Q greenonion}) и кешью ({Q cashew}). Попробуй и подправь соевым соусом и перцем. Подавай с дольками лайма ({Q lime}), посыпав кинзой ({Q cilantro}) и хлопьями чили."
+    }
+   ],
+   "fix": "Рис слипся — он был тёплым или влажным; в следующий раз остуди его тоньше и дольше. Пресно — ещё немного соевого соуса и лайм.",
+   "swap": "Кешью — жареным арахисом. Горошек — кукурузой. Для праздничной подачи подавай в половинках свежего ананаса. Хранится в холодильнике до 2 дней, разогревай на сковороде."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "best is rice cooked the day before and chilled; if you have none, rinse raw rice in a sieve"
+    ],
+    [
+     "tofu",
+     "pat dry with a towel, pressing lightly, and cut into 1.5 cm cubes"
+    ],
+    [
+     "pineapple",
+     "drain in a sieve and pat dry; cut large pieces into 1.5 cm cubes"
+    ],
+    [
+     "onion",
+     "dice finely"
+    ],
+    [
+     "bellpepper",
+     "cut into 1 cm dice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "slice"
+    ],
+    [
+     "cashew",
+     "toast in a dry pan until golden"
+    ],
+    [
+     "lime",
+     "cut into wedges"
+    ],
+    [
+     "cilantro",
+     "pick the leaves"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan with a lid, baking tray",
+     "t": "If you have no leftover rice: add one and a half times its volume of water to the rice ({Q rice}), salt, bring to a boil, cover and turn the heat to the lowest setting. {BOIL 12} Spread thinly on a tray and let cool for at least 15 minutes.",
+     "fire": "low",
+     "ok": "The rice is cool, the surface has dried and the grains separate.",
+     "why": "Warm fresh rice turns to mush in the pan; dried-out rice fries grain by grain.",
+     "par": "While the rice cools, chop the vegetables and fry the tofu."
+    },
+    {
+     "tool": "Wok or large skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and fry the tofu ({Q tofu}) in a single layer, turning every 2 minutes. {FRY 8} Transfer to a plate.",
+     "fire": "midhigh",
+     "ok": "The cubes are golden on all sides."
+    },
+    {
+     "t": "Add the rest of the oil ({Q oil 0.5}) and fry the onion ({Q onion}) and pepper ({Q bellpepper}). {FRY 2} Add the garlic ({Q garlic}) and cook for 30 seconds.",
+     "fire": "high",
+     "ok": "The onion is translucent at the edges and the garlic is fragrant."
+    },
+    {
+     "t": "Add the rice, breaking up clumps with the spatula, and fry over high heat, stirring once a minute. {FRY 3} Stir in the soy sauce ({Q soy}), sugar ({Q sugar}) and curry powder.",
+     "fire": "high",
+     "ok": "The rice is hot, the grains separate and evenly golden.",
+     "why": "Stir constantly and the rice never gets a chance to fry — it stays damp."
+    },
+    {
+     "t": "Add the pineapple ({Q pineapple}), peas ({Q peas}) and tofu. {FRY 3}",
+     "fire": "high",
+     "ok": "The peas are hot and the pineapple is lightly caramelised in places.",
+     "warn": "Wet pineapple makes the rice soggy — dry it well first."
+    },
+    {
+     "t": "Take off the heat and stir in the spring onion ({Q greenonion}) and cashews ({Q cashew}). Taste and adjust with soy sauce and pepper. Serve with lime wedges ({Q lime}), sprinkled with cilantro ({Q cilantro}) and chili flakes."
+    }
+   ],
+   "fix": "Rice clumped — it was warm or damp; next time spread it thinner and cool it longer. Bland — a little more soy sauce and lime.",
+   "swap": "Cashews — roasted peanuts. Peas — sweetcorn. For a party, serve it in hollowed-out pineapple halves. Keeps 2 days in the fridge; reheat in a pan."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "am besten Reis vom Vortag, im Kühlschrank ausgekühlt; sonst rohen Reis im Sieb waschen"
+    ],
+    [
+     "tofu",
+     "mit einem Tuch leicht ausdrücken, trocken tupfen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "pineapple",
+     "in einem Sieb abtropfen lassen und trocken tupfen; große Stücke in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "bellpepper",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "cashew",
+     "in einer trockenen Pfanne goldbraun rösten"
+    ],
+    [
+     "lime",
+     "in Spalten schneiden"
+    ],
+    [
+     "cilantro",
+     "die Blätter abzupfen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit Deckel, Backblech",
+     "t": "Ist kein Reis vom Vortag da: Den Reis ({Q rice}) mit der anderthalbfachen Menge Wasser und etwas Salz aufkochen, zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 12} Dünn auf einem Blech verteilen und mindestens 15 Minuten abkühlen lassen.",
+     "fire": "low",
+     "ok": "Der Reis ist abgekühlt, die Oberfläche angetrocknet, die Körner lösen sich voneinander.",
+     "why": "Warmer frischer Reis wird in der Pfanne matschig; angetrockneter brät Korn für Korn.",
+     "par": "Während der Reis abkühlt, das Gemüse schneiden und den Tofu braten."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und den Tofu ({Q tofu}) in einer Lage braten, alle 2 Minuten wenden. {FRY 8} Auf einen Teller geben.",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind rundum goldbraun."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.5}) zugeben, Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) braten. {FRY 2} Den Knoblauch ({Q garlic}) zugeben und 30 Sekunden mitbraten.",
+     "fire": "high",
+     "ok": "Die Zwiebel ist an den Rändern glasig, der Knoblauch duftet."
+    },
+    {
+     "t": "Den Reis zugeben, Klümpchen mit dem Wender zerdrücken und bei starker Hitze braten, dabei nur einmal pro Minute wenden. {FRY 3} Sojasoße ({Q soy}), Zucker ({Q sugar}) und Currypulver unterrühren.",
+     "fire": "high",
+     "ok": "Der Reis ist heiß, die Körner sind locker und gleichmäßig goldgelb.",
+     "why": "Bei ständigem Rühren kann der Reis nicht braten und bleibt feucht."
+    },
+    {
+     "t": "Ananas ({Q pineapple}), Erbsen ({Q peas}) und Tofu zugeben. {FRY 3}",
+     "fire": "high",
+     "ok": "Die Erbsen sind heiß, die Ananas ist stellenweise leicht karamellisiert.",
+     "warn": "Nasse Ananas macht den Reis matschig — vorher gut trocknen."
+    },
+    {
+     "t": "Vom Herd nehmen, Frühlingszwiebeln ({Q greenonion}) und Cashews ({Q cashew}) unterheben. Abschmecken und mit Sojasoße und Pfeffer nachwürzen. Mit Limettenspalten ({Q lime}) servieren und mit Koriander ({Q cilantro}) und Chiliflocken bestreuen."
+    }
+   ],
+   "fix": "Reis verklebt — er war warm oder feucht; beim nächsten Mal dünner verteilen und länger abkühlen lassen. Fad — etwas mehr Sojasoße und Limette.",
+   "swap": "Cashews — geröstete Erdnüsse. Erbsen — Mais. Festlich in ausgehöhlten Ananashälften servieren. Hält sich 2 Tage im Kühlschrank; in der Pfanne aufwärmen."
+  }
+ }
+}

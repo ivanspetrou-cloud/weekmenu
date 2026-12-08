@@ -1,0 +1,1893 @@
+{
+ "vg-aloo-chana": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками 1,5 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри или мелко наруби"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ],
+    [
+     "rice",
+     "промой, пока вода не станет почти прозрачной"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) подсоленной водой — вдвое больше по объёму — и доведи до кипения. Накрой и убавь огонь до минимума. {BOIL 15}",
+     "fire": "low",
+     "ok": "Вода впиталась, рисинки мягкие и отдельные.",
+     "par": "Пока варится рис, готовь карри."
+    },
+    {
+     "tool": "Сотейник или кастрюля с толстым дном, лопатка",
+     "t": "Разогрей масло ({Q oil}), положи лавровый лист и ½ ч. л. зиры на порцию. Когда зира зашкворчит, добавь лук ({Q onion}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый по краям.",
+     "why": "Хорошо обжаренный лук — основа вкуса и цвета соуса."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}) и имбирь ({Q ginger}), через минуту — кориандр, куркуму и щепотку хлопьев чили. Прогрей 30 секунд, помешивая.",
+     "ok": "Специи дали аромат, но не потемнели.",
+     "warn": "Молотые специи пригорают за секунды — если сковорода перегрелась, сразу влей томаты."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}), посоли и уваривай, помешивая, 4–5 мин.",
+     "fire": "mid",
+     "ok": "Соус загустел, по краям выступает масло."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}) и нут ({Q chickpeas}), перемешай и влей {ML 150} горячей воды. Доведи до кипения и накрой. {STEW 15}",
+     "sub": [
+      "Раз-другой перемешай, чтобы картофель не прилип ко дну."
+     ],
+     "fire": "low",
+     "ok": "Нож легко входит в картофель."
+    },
+    {
+     "t": "Разомни ложкой о стенку 2–3 ст. л. нута и перемешай. Вмешай гарам масалу, сок лайма ({Q lime}) и кинзу ({Q cilantro}), попробуй на соль. Подавай с рисом.",
+     "why": "Размятый нут загущает соус без муки и сливок."
+    }
+   ],
+   "fix": "Соус жидкий — поварить без крышки 3–5 мин. Слишком густой — влей немного горячей воды. Пресно — соль и ещё капля лайма.",
+   "swap": "Картофель — бататом. Рис — лепёшками. Хлопья чили — свежим зелёным перцем. Хранится в холодильнике до 4 дней, на второй день ещё вкуснее."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "potato",
+     "peel and cut into 1.5 cm cubes"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate or mince"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ],
+    [
+     "rice",
+     "rinse until the water runs almost clear"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with twice its volume of salted water and bring to a boil. Cover and turn the heat to the lowest setting. {BOIL 15}",
+     "fire": "low",
+     "ok": "The water is absorbed and the grains are tender and separate.",
+     "par": "Make the curry while the rice cooks."
+    },
+    {
+     "tool": "Heavy-based pot or sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and add the bay leaf and ½ tsp cumin per serving. When the cumin sizzles, add the onion ({Q onion}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden at the edges.",
+     "why": "Well-browned onion gives the sauce its depth and colour."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}) and ginger ({Q ginger}); after a minute add the coriander, turmeric and a pinch of chilli flakes. Stir for 30 seconds.",
+     "ok": "The spices are fragrant but not darkened.",
+     "warn": "Ground spices burn in seconds — if the pan is too hot, add the tomatoes straight away."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}), salt and cook down, stirring, for 4–5 minutes.",
+     "fire": "mid",
+     "ok": "The sauce has thickened and oil is pooling at the edges."
+    },
+    {
+     "t": "Add the potato ({Q potato}) and chickpeas ({Q chickpeas}), stir and pour in {ML 150} hot water. Bring to a boil and cover. {STEW 15}",
+     "sub": [
+      "Stir once or twice so the potato doesn’t catch on the bottom."
+     ],
+     "fire": "low",
+     "ok": "A knife slides easily into the potato."
+    },
+    {
+     "t": "Mash 2–3 tbsp of chickpeas against the side of the pan and stir them in. Add the garam masala, lime juice ({Q lime}) and coriander ({Q cilantro}) and check the salt. Serve with the rice.",
+     "why": "Mashed chickpeas thicken the sauce with no flour or cream."
+    }
+   ],
+   "fix": "Sauce too thin — simmer uncovered 3–5 minutes. Too thick — add a splash of hot water. Flat — salt and a little more lime.",
+   "swap": "Potato — sweet potato. Rice — flatbreads. Chilli flakes — a fresh green chilli. Keeps 4 days in the fridge and tastes even better the next day."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "potato",
+     "schälen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben oder fein hacken"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ],
+    [
+     "rice",
+     "waschen, bis das Wasser fast klar bleibt"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der doppelten Menge Salzwasser (nach Volumen) aufkochen. Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 15}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, die Körner sind weich und locker.",
+     "par": "Während der Reis gart, das Curry zubereiten."
+    },
+    {
+     "tool": "Schwerer Topf oder Schmorpfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, Lorbeerblatt und ½ TL Kreuzkümmel pro Portion hineingeben. Sobald der Kreuzkümmel brutzelt, die Zwiebel ({Q onion}) zugeben. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und an den Rändern goldbraun.",
+     "why": "Gut gebräunte Zwiebel gibt der Soße Tiefe und Farbe."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}) und Ingwer ({Q ginger}) zugeben, nach einer Minute Koriander, Kurkuma und eine Prise Chiliflocken. 30 Sekunden unter Rühren anschwitzen.",
+     "ok": "Die Gewürze duften, sind aber nicht dunkel geworden.",
+     "warn": "Gemahlene Gewürze verbrennen in Sekunden — ist der Topf zu heiß, sofort die Tomaten zugeben."
+    },
+    {
+     "t": "Die Tomaten ({Q tomatoescan}) angießen, salzen und unter Rühren 4–5 Minuten einkochen.",
+     "fire": "mid",
+     "ok": "Die Soße ist dicker geworden, am Rand setzt sich Öl ab."
+    },
+    {
+     "t": "Kartoffel ({Q potato}) und Kichererbsen ({Q chickpeas}) unterrühren und {ML 150} heißes Wasser angießen. Aufkochen und zudecken. {STEW 15}",
+     "sub": [
+      "Ein- bis zweimal umrühren, damit die Kartoffeln nicht ansetzen."
+     ],
+     "fire": "low",
+     "ok": "Ein Messer gleitet leicht in die Kartoffel."
+    },
+    {
+     "t": "2–3 EL Kichererbsen am Topfrand zerdrücken und unterrühren. Garam Masala, Limettensaft ({Q lime}) und Koriander ({Q cilantro}) zugeben und mit Salz abschmecken. Mit dem Reis servieren.",
+     "why": "Zerdrückte Kichererbsen binden die Soße ganz ohne Mehl oder Sahne."
+    }
+   ],
+   "fix": "Soße zu dünn — ohne Deckel 3–5 Minuten einkochen. Zu dick — etwas heißes Wasser zugeben. Fad — Salz und noch etwas Limette.",
+   "swap": "Kartoffel — Süßkartoffel. Reis — Fladenbrot. Chiliflocken — eine frische grüne Chili. Hält sich 4 Tage im Kühlschrank und schmeckt am nächsten Tag noch besser."
+  }
+ },
+ "vg-cauli-tikka-masala": {
+  "ru": {
+   "prep": [
+    [
+     "",
+     "Разогрей духовку до 220 °C, застели противень бумагой."
+    ],
+    [
+     "cauliflower",
+     "разбери на соцветия размером с грецкий орех"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "coconutmilk",
+     "встряхни банку"
+    ],
+    [
+     "rice",
+     "промой"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Противень, бумага для выпечки",
+     "t": "Перемешай капусту ({Q cauliflower}) с половиной масла ({Q oil 0.5}), половиной гарам масалы, паприкой и солью. Разложи в один слой. {BAKE 220 25}",
+     "sub": [
+      "Через 12–15 мин переверни соцветия лопаткой."
+     ],
+     "ok": "Капуста мягкая внутри, края местами тёмно-золотистые.",
+     "why": "Если соцветия лежат в два слоя, они тушатся в собственном пару и не румянятся."
+    },
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) подсоленной водой — вдвое больше по объёму, — доведи до кипения, накрой и убавь огонь до минимума. {BOIL 15}",
+     "fire": "low",
+     "par": "Пока запекается капуста и варится рис, готовь соус."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "Разогрей оставшееся масло ({Q oil 0.5}) и обжарь лук ({Q onion}), помешивая. {FRY 7}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}), зиру, кориандр, куркуму, остаток гарам масалы и щепотку хлопьев чили. Прогрей 30 секунд, затем влей томаты ({Q tomatoescan}) и посоли.",
+     "warn": "Специи пригорают быстро — держи их на огне не дольше 30–40 секунд до томатов."
+    },
+    {
+     "t": "Уваривай соус без крышки, помешивая, 8 мин.",
+     "sub": [
+      "Для гладкого ресторанного соуса пробей его погружным блендером."
+     ],
+     "fire": "mid",
+     "ok": "Соус густой, по краям выступает масло."
+    },
+    {
+     "t": "Убавь огонь, влей кокосовое молоко ({Q coconutmilk}) и добавь нут ({Q chickpeas}). Прогрей 5 мин, не доводя до бурного кипения.",
+     "fire": "low",
+     "why": "Если кокосовое молоко сильно кипит, соус может расслоиться."
+    },
+    {
+     "t": "Вмешай запечённую капусту, попробуй на соль, посыпь кинзой ({Q cilantro}) и подавай с рисом."
+    }
+   ],
+   "fix": "Соус кислый — добавь щепотку сахара. Слишком острый — ещё ложку кокосового молока. Капуста не подрумянилась — включи гриль на 3–4 мин.",
+   "swap": "Нут — красной фасолью. Рис — лепёшками. Можно добавить горсть шпината в конце. Хранится до 3 дней, но капуста со временем мягчеет."
+  },
+  "en": {
+   "prep": [
+    [
+     "",
+     "Heat the oven to 220 °C and line a tray with baking paper."
+    ],
+    [
+     "cauliflower",
+     "break into walnut-sized florets"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "coconutmilk",
+     "shake the can"
+    ],
+    [
+     "rice",
+     "rinse"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Baking tray, baking paper",
+     "t": "Toss the cauliflower ({Q cauliflower}) with half the oil ({Q oil 0.5}), half the garam masala, the paprika and salt. Spread in a single layer. {BAKE 220 25}",
+     "sub": [
+      "Turn the florets with a spatula after 12–15 minutes."
+     ],
+     "ok": "The cauliflower is tender inside with dark golden edges in places.",
+     "why": "Piled two deep, the florets steam instead of browning."
+    },
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with twice its volume of salted water, bring to a boil, cover and turn the heat to the lowest setting. {BOIL 15}",
+     "fire": "low",
+     "par": "Make the sauce while the cauliflower roasts and the rice cooks."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Heat the rest of the oil ({Q oil 0.5}) and fry the onion ({Q onion}), stirring. {FRY 7}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}), cumin, coriander, turmeric, the rest of the garam masala and a pinch of chilli flakes. Stir for 30 seconds, then pour in the tomatoes ({Q tomatoescan}) and salt.",
+     "warn": "Spices scorch quickly — no more than 30–40 seconds before the tomatoes go in."
+    },
+    {
+     "t": "Simmer the sauce uncovered, stirring, for 8 minutes.",
+     "sub": [
+      "For a smooth, restaurant-style sauce, blitz it with a stick blender."
+     ],
+     "fire": "mid",
+     "ok": "The sauce is thick and oil is pooling at the edges."
+    },
+    {
+     "t": "Lower the heat, pour in the coconut milk ({Q coconutmilk}) and add the chickpeas ({Q chickpeas}). Heat for 5 minutes without letting it boil hard.",
+     "fire": "low",
+     "why": "Coconut milk boiled hard can split."
+    },
+    {
+     "t": "Fold in the roasted cauliflower, check the salt, sprinkle with coriander ({Q cilantro}) and serve with the rice."
+    }
+   ],
+   "fix": "Too sharp — a pinch of sugar. Too hot — another spoonful of coconut milk. Cauliflower not browned — 3–4 minutes under the grill.",
+   "swap": "Chickpeas — kidney beans. Rice — flatbreads. A handful of spinach can go in at the end. Keeps 3 days, though the cauliflower softens."
+  },
+  "de": {
+   "prep": [
+    [
+     "",
+     "Den Ofen auf 220 °C vorheizen und ein Blech mit Backpapier belegen."
+    ],
+    [
+     "cauliflower",
+     "in walnussgroße Röschen teilen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "coconutmilk",
+     "die Dose schütteln"
+    ],
+    [
+     "rice",
+     "waschen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Backblech, Backpapier",
+     "t": "Den Blumenkohl ({Q cauliflower}) mit der Hälfte des Öls ({Q oil 0.5}), der Hälfte des Garam Masala, Paprikapulver und Salz mischen. In einer Lage verteilen. {BAKE 220 25}",
+     "sub": [
+      "Nach 12–15 Minuten die Röschen mit einem Pfannenwender wenden."
+     ],
+     "ok": "Der Blumenkohl ist innen weich, die Ränder stellenweise dunkel goldbraun.",
+     "why": "Liegen die Röschen übereinander, dämpfen sie, statt zu bräunen."
+    },
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der doppelten Menge Salzwasser (nach Volumen) aufkochen, zudecken und auf kleinster Stufe garen. {BOIL 15}",
+     "fire": "low",
+     "par": "Während Blumenkohl und Reis garen, die Soße zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Das restliche Öl ({Q oil 0.5}) erhitzen und die Zwiebel ({Q onion}) unter Rühren braten. {FRY 7}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldbraun."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), Kreuzkümmel, Koriander, Kurkuma, das restliche Garam Masala und eine Prise Chiliflocken 30 Sekunden anschwitzen. Dann die Tomaten ({Q tomatoescan}) angießen und salzen.",
+     "warn": "Die Gewürze verbrennen schnell — höchstens 30–40 Sekunden bis zu den Tomaten."
+    },
+    {
+     "t": "Die Soße ohne Deckel unter Rühren 8 Minuten einkochen.",
+     "sub": [
+      "Für eine glatte Soße wie im Restaurant mit dem Stabmixer pürieren."
+     ],
+     "fire": "mid",
+     "ok": "Die Soße ist dick, am Rand setzt sich Öl ab."
+    },
+    {
+     "t": "Die Hitze reduzieren, die Kokosmilch ({Q coconutmilk}) angießen und die Kichererbsen ({Q chickpeas}) zugeben. 5 Minuten erhitzen, ohne sprudelnd zu kochen.",
+     "fire": "low",
+     "why": "Sprudelnd gekocht kann Kokosmilch ausflocken."
+    },
+    {
+     "t": "Den gerösteten Blumenkohl unterheben, mit Salz abschmecken, mit Koriander ({Q cilantro}) bestreuen und mit dem Reis servieren."
+    }
+   ],
+   "fix": "Zu sauer — eine Prise Zucker. Zu scharf — noch einen Löffel Kokosmilch. Blumenkohl nicht gebräunt — 3–4 Minuten unter den Grill.",
+   "swap": "Kichererbsen — Kidneybohnen. Reis — Fladenbrot. Zum Schluss passt eine Handvoll Spinat. Hält sich 3 Tage, der Blumenkohl wird aber weicher."
+  }
+ },
+ "vg-palak-tofu": {
+  "ru": {
+   "prep": [
+    [
+     "tofu",
+     "заверни в полотенце, придави тяжёлой доской на 15 мин, нарежь кубиками 2 см"
+    ],
+    [
+     "cashew",
+     "залей кипятком на 15 мин"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "tomato",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chili",
+     "удали семена и мелко наруби"
+    ],
+    [
+     "spinach",
+     "промой"
+    ],
+    [
+     "rice",
+     "промой"
+    ],
+    [
+     "",
+     "Вскипяти большую кастрюлю воды и приготовь миску с холодной водой."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) подсоленной водой — вдвое больше по объёму, — доведи до кипения, накрой и убавь огонь до минимума. {BOIL 15}",
+     "fire": "low",
+     "par": "Пока варится рис, обжарь тофу и сделай соус."
+    },
+    {
+     "tool": "Антипригарная сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}), выложи тофу ({Q tofu}) в один слой и обжаривай, переворачивая, пока не зарумянится со всех сторон. Посоли и переложи на тарелку. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые и держат форму.",
+     "why": "Отжатый тофу меньше брызгается и быстрее берёт корочку."
+    },
+    {
+     "tool": "Большая кастрюля, миска с холодной водой, шумовка",
+     "t": "Опусти шпинат ({Q spinach}) в кипящую воду на 1 мин, затем сразу переложи в холодную воду и отожми руками.",
+     "why": "Холодная вода останавливает варку — соус остаётся ярко-зелёным."
+    },
+    {
+     "tool": "Блендер",
+     "t": "Слей воду с кешью ({Q cashew}) и пюрируй их со шпинатом и 3–4 ст. л. воды до гладкости. {BLEND}",
+     "ok": "Пюре однородное, без кусочков ореха."
+    },
+    {
+     "tool": "Сотейник, лопатка",
+     "t": "На оставшемся масле ({Q oil 0.5}) прогрей ½ ч. л. зиры на порцию, пока не зашкворчит, и обжарь лук ({Q onion}). {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук мягкий и золотистый."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}) и чили ({Q chili}), через минуту — кориандр и куркуму, затем помидор ({Q tomato}). Уваривай, помешивая, 4 мин.",
+     "ok": "Помидор развалился, масса густая."
+    },
+    {
+     "t": "Влей шпинатное пюре, посоли и прогрей на слабом огне 3–4 мин. Если густо, добавь немного воды.",
+     "fire": "low",
+     "warn": "Не вари шпинат дольше 5 мин — он потемнеет и станет травянистым на вкус."
+    },
+    {
+     "t": "Вмешай тофу, гарам масалу и лимонный сок ({Q lemon}), прогрей ещё минуту. Подавай с рисом."
+    }
+   ],
+   "fix": "Соус горчит — добавь щепотку сахара и ложку кокосового молока. Жидкий — поварить 2 мин без крышки. Тофу прилипает — сковорода недостаточно горячая, дай ей прогреться дольше.",
+   "swap": "Кешью — 2 ст. л. кокосового молока. Свежий шпинат — замороженным (разморозь и отожми, бланшировать не нужно). Рис — лепёшками."
+  },
+  "en": {
+   "prep": [
+    [
+     "tofu",
+     "wrap in a towel, weigh down with a heavy board for 15 minutes, cut into 2 cm cubes"
+    ],
+    [
+     "cashew",
+     "cover with boiling water for 15 minutes"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "spinach",
+     "wash"
+    ],
+    [
+     "rice",
+     "rinse"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and have a bowl of cold water ready."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with twice its volume of salted water, bring to a boil, cover and turn the heat to the lowest setting. {BOIL 15}",
+     "fire": "low",
+     "par": "Fry the tofu and make the sauce while the rice cooks."
+    },
+    {
+     "tool": "Non-stick pan, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}), add the tofu ({Q tofu}) in a single layer and fry, turning, until browned on all sides. Salt and set aside on a plate. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden and hold their shape.",
+     "why": "Pressed tofu spits less and crisps faster."
+    },
+    {
+     "tool": "Large pot, bowl of cold water, slotted spoon",
+     "t": "Drop the spinach ({Q spinach}) into the boiling water for 1 minute, then straight into the cold water, and squeeze dry.",
+     "why": "The cold water stops the cooking so the sauce stays bright green."
+    },
+    {
+     "tool": "Blender",
+     "t": "Drain the cashews ({Q cashew}) and blend with the spinach and 3–4 tbsp water until smooth. {BLEND}",
+     "ok": "The purée is smooth with no bits of nut."
+    },
+    {
+     "tool": "Sauté pan, spatula",
+     "t": "Warm ½ tsp cumin per serving in the rest of the oil ({Q oil 0.5}) until it sizzles, then fry the onion ({Q onion}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is soft and golden."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}) and chilli ({Q chili}); after a minute add the coriander and turmeric, then the tomato ({Q tomato}). Cook, stirring, for 4 minutes.",
+     "ok": "The tomato has broken down and the mixture is thick."
+    },
+    {
+     "t": "Pour in the spinach purée, season and heat gently for 3–4 minutes. Add a little water if it’s too thick.",
+     "fire": "low",
+     "warn": "Don’t cook the spinach longer than 5 minutes — it darkens and tastes grassy."
+    },
+    {
+     "t": "Stir in the tofu, garam masala and lemon juice ({Q lemon}) and heat for another minute. Serve with the rice."
+    }
+   ],
+   "fix": "Bitter sauce — a pinch of sugar and a spoonful of coconut milk. Too thin — simmer uncovered 2 minutes. Tofu sticking — the pan wasn’t hot enough; let it heat longer.",
+   "swap": "Cashews — 2 tbsp coconut milk. Fresh spinach — frozen (thaw and squeeze; no need to blanch). Rice — flatbreads."
+  },
+  "de": {
+   "prep": [
+    [
+     "tofu",
+     "in ein Tuch wickeln, 15 Minuten mit einem schweren Brett beschweren, in 2 cm große Würfel schneiden"
+    ],
+    [
+     "cashew",
+     "15 Minuten in kochendem Wasser einweichen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "tomato",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "spinach",
+     "waschen"
+    ],
+    [
+     "rice",
+     "waschen"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und eine Schüssel mit kaltem Wasser bereitstellen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit der doppelten Menge Salzwasser (nach Volumen) aufkochen, zudecken und auf kleinster Stufe garen. {BOIL 15}",
+     "fire": "low",
+     "par": "Währenddessen Tofu braten und Soße zubereiten."
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen, den Tofu ({Q tofu}) in einer Lage hineingeben und unter Wenden rundum goldbraun braten. Salzen und auf einen Teller geben. {FRY 8}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind goldbraun und behalten ihre Form.",
+     "why": "Ausgepresster Tofu spritzt weniger und wird schneller knusprig."
+    },
+    {
+     "tool": "Großer Topf, Schüssel mit kaltem Wasser, Schaumlöffel",
+     "t": "Den Spinat ({Q spinach}) 1 Minute in das kochende Wasser geben, sofort in das kalte Wasser legen und gut ausdrücken.",
+     "why": "Das kalte Wasser stoppt das Garen — die Soße bleibt leuchtend grün."
+    },
+    {
+     "tool": "Mixer",
+     "t": "Die Cashews ({Q cashew}) abgießen und mit dem Spinat und 3–4 EL Wasser glatt pürieren. {BLEND}",
+     "ok": "Das Püree ist glatt, ohne Nussstückchen."
+    },
+    {
+     "tool": "Schmorpfanne, Pfannenwender",
+     "t": "Im restlichen Öl ({Q oil 0.5}) ½ TL Kreuzkümmel pro Portion erhitzen, bis er brutzelt, dann die Zwiebel ({Q onion}) braten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und goldbraun."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und Chili ({Q chili}) zugeben, nach einer Minute Koriander und Kurkuma, dann die Tomate ({Q tomato}). Unter Rühren 4 Minuten einkochen.",
+     "ok": "Die Tomate ist zerfallen, die Masse ist dick."
+    },
+    {
+     "t": "Das Spinatpüree angießen, salzen und bei schwacher Hitze 3–4 Minuten erhitzen. Ist es zu dick, etwas Wasser zugeben.",
+     "fire": "low",
+     "warn": "Den Spinat nicht länger als 5 Minuten garen — er wird dunkel und schmeckt grasig."
+    },
+    {
+     "t": "Tofu, Garam Masala und Zitronensaft ({Q lemon}) unterrühren und noch eine Minute erhitzen. Mit dem Reis servieren."
+    }
+   ],
+   "fix": "Soße bitter — eine Prise Zucker und ein Löffel Kokosmilch. Zu dünn — 2 Minuten ohne Deckel einkochen. Tofu klebt — die Pfanne war nicht heiß genug, länger vorheizen.",
+   "swap": "Cashews — 2 EL Kokosmilch. Frischer Spinat — TK-Spinat (auftauen und ausdrücken, nicht blanchieren). Reis — Fladenbrot."
+  }
+ },
+ "vg-aloo-tikki": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "промой, не очищай"
+    ],
+    [
+     "peas",
+     "разморозь и слегка раздави вилкой"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chili",
+     "удали семена и мелко наруби"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "mint",
+     "оборви листья"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "cucumber",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "redonion",
+     "мелко нарежь"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной подсоленной водой, доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож входит легко, но картофель не разваливается.",
+     "why": "Картофель в мундире не набирает воду — масса не будет липкой."
+    },
+    {
+     "t": "Слей воду, очисти картофель и дай полностью остыть.",
+     "sub": [
+      "Быстрее — разложи на тарелке и поставь в холодильник на 15 мин."
+     ],
+     "why": "Тёплое пюре липнет, и котлетки разваливаются на сковороде.",
+     "par": "Пока картофель остывает, сделай соус и салат."
+    },
+    {
+     "tool": "Блендер или погружной блендер",
+     "t": "Пюрируй йогурт ({Q soyyogurt}) с мятой ({Q mint}), половиной кинзы ({Q cilantro 0.5}), половиной сока лайма ({Q lime 0.5}) и солью. {BLEND}"
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай нут ({Q chickpeas}), огурец ({Q cucumber}), помидор ({Q tomato}) и красный лук ({Q redonion}), заправь оставшимся лаймом ({Q lime 0.5}), солью и щепоткой зиры."
+    },
+    {
+     "tool": "Миска, толкушка",
+     "t": "Разомни картофель без комков. Добавь горошек ({Q peas}), имбирь ({Q ginger}), чили ({Q chili}), оставшуюся кинзу ({Q cilantro 0.5}), гарам масалу, ½ ч. л. зиры на порцию, соль, крахмал ({Q starch}) и сухари ({Q breadcrumbs}). Вымеси до однородности.",
+     "ok": "Масса не липнет к рукам. Если липнет — добавь ещё ложку сухарей."
+    },
+    {
+     "t": "Раздели массу на 3 части на порцию, скатай шарики и расплющи в котлетки толщиной 1,5 см с ровными краями.",
+     "why": "Трещины по краю — место, где котлетка развалится при жарке."
+    },
+    {
+     "tool": "Большая сковорода, широкая лопатка",
+     "t": "Разогрей масло ({Q oil}) и выложи котлетки. Не трогай 3 мин, пока низ не схватится, затем аккуратно переверни. {FRY 4} с каждой стороны.",
+     "fire": "mid",
+     "ok": "Обе стороны тёмно-золотистые и хрустят.",
+     "warn": "Если перевернуть раньше, корочка останется на сковороде."
+    },
+    {
+     "t": "Подавай горячие тикки с салатом из нута и мятным соусом."
+    }
+   ],
+   "fix": "Котлетки разваливаются — масса тёплая или влажная: остуди её и добавь сухарей. Корочка бледная — огонь слишком слабый или мало масла.",
+   "swap": "Горошек — тёртой морковью. Сухари — нутовой мукой. Можно запечь при 200 °C 20 мин, смазав маслом и перевернув в середине."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub; don’t peel"
+    ],
+    [
+     "peas",
+     "thaw and crush lightly with a fork"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "mint",
+     "pick the leaves"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "cucumber",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "redonion",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold salted water and bring to a boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife goes in easily but the potato isn’t falling apart.",
+     "why": "Boiled in their skins, potatoes don’t soak up water, so the mash isn’t sticky."
+    },
+    {
+     "t": "Drain, peel and let the potatoes cool completely.",
+     "sub": [
+      "To speed it up, spread them on a plate and chill for 15 minutes."
+     ],
+     "why": "Warm mash is sticky and the patties fall apart in the pan.",
+     "par": "Make the chutney and salad while the potatoes cool."
+    },
+    {
+     "tool": "Blender or stick blender",
+     "t": "Blend the yogurt ({Q soyyogurt}) with the mint ({Q mint}), half the coriander ({Q cilantro 0.5}), half the lime juice ({Q lime 0.5}) and salt. {BLEND}"
+    },
+    {
+     "tool": "Bowl",
+     "t": "Mix the chickpeas ({Q chickpeas}), cucumber ({Q cucumber}), tomato ({Q tomato}) and red onion ({Q redonion}) and dress with the rest of the lime ({Q lime 0.5}), salt and a pinch of cumin."
+    },
+    {
+     "tool": "Bowl, masher",
+     "t": "Mash the potatoes until smooth. Add the peas ({Q peas}), ginger ({Q ginger}), chilli ({Q chili}), the rest of the coriander ({Q cilantro 0.5}), garam masala, ½ tsp cumin per serving, salt, cornstarch ({Q starch}) and breadcrumbs ({Q breadcrumbs}). Knead until even.",
+     "ok": "The mixture doesn’t stick to your hands. If it does, add another spoonful of breadcrumbs."
+    },
+    {
+     "t": "Divide into 3 pieces per serving, roll into balls and flatten into patties 1.5 cm thick with smooth edges.",
+     "why": "Cracks at the edge are where a patty breaks in the pan."
+    },
+    {
+     "tool": "Large skillet, wide spatula",
+     "t": "Heat the oil ({Q oil}) and add the patties. Leave them alone for 3 minutes until the base sets, then turn carefully. {FRY 4} per side.",
+     "fire": "mid",
+     "ok": "Both sides are deep golden and crisp.",
+     "warn": "Turn them too early and the crust stays in the pan."
+    },
+    {
+     "t": "Serve the tikki hot with the chickpea salad and mint chutney."
+    }
+   ],
+   "fix": "Patties falling apart — the mash was warm or wet: chill it and add breadcrumbs. Pale crust — heat too low or not enough oil.",
+   "swap": "Peas — grated carrot. Breadcrumbs — chickpea flour. To bake: brush with oil and bake at 200 °C for 20 minutes, turning halfway."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "waschen, nicht schälen"
+    ],
+    [
+     "peas",
+     "auftauen und mit einer Gabel leicht zerdrücken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "mint",
+     "Blätter abzupfen"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "cucumber",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "fein würfeln"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Salzwasser bedecken und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht hinein, die Kartoffel zerfällt aber nicht.",
+     "why": "Mit Schale gekocht saugen Kartoffeln kein Wasser auf, die Masse wird nicht klebrig."
+    },
+    {
+     "t": "Abgießen, pellen und vollständig abkühlen lassen.",
+     "sub": [
+      "Schneller geht es auf einem Teller 15 Minuten im Kühlschrank."
+     ],
+     "why": "Warme Masse klebt, und die Taler zerfallen in der Pfanne.",
+     "par": "Während die Kartoffeln abkühlen, Chutney und Salat zubereiten."
+    },
+    {
+     "tool": "Mixer oder Stabmixer",
+     "t": "Den Joghurt ({Q soyyogurt}) mit Minze ({Q mint}), der Hälfte des Korianders ({Q cilantro 0.5}), der Hälfte des Limettensafts ({Q lime 0.5}) und Salz pürieren. {BLEND}"
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Kichererbsen ({Q chickpeas}), Gurke ({Q cucumber}), Tomate ({Q tomato}) und rote Zwiebel ({Q redonion}) mischen und mit restlicher Limette ({Q lime 0.5}), Salz und einer Prise Kreuzkümmel anmachen."
+    },
+    {
+     "tool": "Schüssel, Stampfer",
+     "t": "Die Kartoffeln glatt zerdrücken. Erbsen ({Q peas}), Ingwer ({Q ginger}), Chili ({Q chili}), restlichen Koriander ({Q cilantro 0.5}), Garam Masala, ½ TL Kreuzkümmel pro Portion, Salz, Speisestärke ({Q starch}) und Semmelbrösel ({Q breadcrumbs}) zugeben und gleichmäßig verkneten.",
+     "ok": "Die Masse klebt nicht an den Händen. Sonst noch einen Löffel Brösel zugeben."
+    },
+    {
+     "t": "Pro Portion in 3 Stücke teilen, zu Kugeln rollen und zu 1,5 cm dicken Talern mit glattem Rand flach drücken.",
+     "why": "Risse am Rand sind die Stellen, an denen ein Taler in der Pfanne bricht."
+    },
+    {
+     "tool": "Große Pfanne, breiter Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Taler hineinlegen. 3 Minuten nicht bewegen, bis die Unterseite fest ist, dann vorsichtig wenden. {FRY 4} pro Seite.",
+     "fire": "mid",
+     "ok": "Beide Seiten sind kräftig goldbraun und knusprig.",
+     "warn": "Zu früh gewendet, bleibt die Kruste in der Pfanne."
+    },
+    {
+     "t": "Die Tikki heiß mit Kichererbsensalat und Minz-Chutney servieren."
+    }
+   ],
+   "fix": "Taler zerfallen — die Masse war warm oder feucht: kühlen und Brösel zugeben. Kruste blass — zu wenig Hitze oder Öl.",
+   "swap": "Erbsen — geriebene Möhre. Semmelbrösel — Kichererbsenmehl. Im Ofen: mit Öl bestreichen und bei 200 °C 20 Minuten backen, nach der Hälfte wenden."
+  }
+ },
+ "vg-chickpea-tagine": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "carrot",
+     "нарежь кружками 1 см"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "zucchini",
+     "нарежь полукружьями 1,5 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "lemon",
+     "сними цедру тёрткой, выжми сок"
+    ],
+    [
+     "olives",
+     "разрежь пополам"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном или таджин, лопатка",
+     "t": "Разогрей почти всё масло ({Q oil 0.7}) и пассеруй лук ({Q onion}) до мягкости. {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный, местами золотистый."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}), по ½ ч. л. зиры и кориандра на порцию, по щепотке корицы, паприки и куркумы. Прогрей, помешивая, 1 мин.",
+     "ok": "Специи дали аромат.",
+     "warn": "Корица и паприка быстро пригорают — не дольше минуты."
+    },
+    {
+     "t": "Добавь морковь ({Q carrot}), батат ({Q sweetpotato}), томаты ({Q tomatoescan}), нут ({Q chickpeas}), бульон ({Q bouillon}) и {ML 200} воды. Посоли, поперчи и доведи до кипения. Накрой. {STEW 15}",
+     "fire": "low",
+     "ok": "Батат почти мягкий, но держит форму."
+    },
+    {
+     "t": "Добавь кабачок ({Q zucchini}) и оливки ({Q olives}). {STEW 10}",
+     "fire": "low",
+     "ok": "Кабачок мягкий, соус густой, как у рагу.",
+     "why": "Кабачок кладут позже, чтобы он не разварился в кашу."
+    },
+    {
+     "t": "Вмешай цедру и сок лимона ({Q lemon}), попробуй на соль.",
+     "why": "Лимон в конце освежает пряный соус — это замена традиционному солёному лимону."
+    },
+    {
+     "tool": "Миска, тарелка вместо крышки, вилка",
+     "t": "Залей кускус ({Q couscous}) равным по объёму количеством кипятка — примерно {ML 80} на порцию, — посоли, добавь оставшееся масло ({Q oil 0.3}) и накрой на 5 мин. Разрыхли вилкой.",
+     "ok": "Крупинки набухли и отделяются друг от друга."
+    },
+    {
+     "t": "Выложи кускус в тарелки, сверху — таджин, посыпь кинзой ({Q cilantro})."
+    }
+   ],
+   "fix": "Соус жидкий — поварить без крышки 5 мин. Овощи разварились — в следующий раз режь батат крупнее. Кускус сухой — сбрызни 2 ст. л. кипятка и накрой ещё на 2 мин.",
+   "swap": "Батат — тыквой. Кабачок — баклажаном (добавь вместе с морковью). Оливки — горстью изюма. Кускус — булгуром или киноа. Хранится до 4 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "slice into thin half-rings"
+    ],
+    [
+     "carrot",
+     "slice into 1 cm rounds"
+    ],
+    [
+     "sweetpotato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "zucchini",
+     "cut into 1.5 cm half-moons"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "lemon",
+     "zest and juice"
+    ],
+    [
+     "olives",
+     "halve"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy-based pot or tagine, spatula",
+     "t": "Heat most of the oil ({Q oil 0.7}) and soften the onion ({Q onion}). {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent, golden in places."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}), ½ tsp each of cumin and coriander per serving and a pinch each of cinnamon, paprika and turmeric. Stir for 1 minute.",
+     "ok": "The spices smell fragrant.",
+     "warn": "Cinnamon and paprika scorch quickly — no longer than a minute."
+    },
+    {
+     "t": "Add the carrot ({Q carrot}), sweet potato ({Q sweetpotato}), tomatoes ({Q tomatoescan}), chickpeas ({Q chickpeas}), stock ({Q bouillon}) and {ML 200} water. Season and bring to a boil. Cover. {STEW 15}",
+     "fire": "low",
+     "ok": "The sweet potato is almost tender but holding its shape."
+    },
+    {
+     "t": "Add the zucchini ({Q zucchini}) and olives ({Q olives}). {STEW 10}",
+     "fire": "low",
+     "ok": "The zucchini is tender and the sauce is thick like a stew.",
+     "why": "The zucchini goes in later so it doesn’t turn to mush."
+    },
+    {
+     "t": "Stir in the lemon zest and juice ({Q lemon}) and check the salt.",
+     "why": "Lemon at the end brightens the spiced sauce — a stand-in for traditional preserved lemon."
+    },
+    {
+     "tool": "Bowl, plate as a lid, fork",
+     "t": "Pour the same volume of boiling water over the couscous ({Q couscous}) — about {ML 80} per serving — add salt and the rest of the oil ({Q oil 0.3}) and cover for 5 minutes. Fluff with a fork.",
+     "ok": "The grains are plump and separate."
+    },
+    {
+     "t": "Spoon the couscous onto plates, top with the tagine and scatter with coriander ({Q cilantro})."
+    }
+   ],
+   "fix": "Sauce too thin — simmer uncovered 5 minutes. Vegetables mushy — cut the sweet potato bigger next time. Couscous dry — sprinkle with 2 tbsp boiling water and cover 2 minutes more.",
+   "swap": "Sweet potato — pumpkin. Zucchini — eggplant (add with the carrot). Olives — a handful of raisins. Couscous — bulgur or quinoa. Keeps 4 days."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in dünne Halbringe schneiden"
+    ],
+    [
+     "carrot",
+     "in 1 cm dicke Scheiben schneiden"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "zucchini",
+     "in 1,5 cm dicke Halbmonde schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "lemon",
+     "Schale abreiben, Saft auspressen"
+    ],
+    [
+     "olives",
+     "halbieren"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schwerer Topf oder Tajine, Pfannenwender",
+     "t": "Den größten Teil des Öls ({Q oil 0.7}) erhitzen und die Zwiebel ({Q onion}) weich dünsten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, glasig und stellenweise goldgelb."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), je ½ TL Kreuzkümmel und Koriander pro Portion sowie je eine Prise Zimt, Paprikapulver und Kurkuma zugeben. 1 Minute unter Rühren anschwitzen.",
+     "ok": "Die Gewürze duften.",
+     "warn": "Zimt und Paprika verbrennen schnell — höchstens eine Minute."
+    },
+    {
+     "t": "Möhre ({Q carrot}), Süßkartoffel ({Q sweetpotato}), Tomaten ({Q tomatoescan}), Kichererbsen ({Q chickpeas}), Brühe ({Q bouillon}) und {ML 200} Wasser zugeben. Salzen, pfeffern und aufkochen. Zudecken. {STEW 15}",
+     "fire": "low",
+     "ok": "Die Süßkartoffel ist fast weich, behält aber ihre Form."
+    },
+    {
+     "t": "Zucchini ({Q zucchini}) und Oliven ({Q olives}) zugeben. {STEW 10}",
+     "fire": "low",
+     "ok": "Die Zucchini ist weich, die Soße dick wie ein Eintopf.",
+     "why": "Die Zucchini kommt später dazu, damit sie nicht zerfällt."
+    },
+    {
+     "t": "Zitronenschale und -saft ({Q lemon}) unterrühren und mit Salz abschmecken.",
+     "why": "Zitrone am Ende macht die würzige Soße frisch — ein Ersatz für die traditionelle Salzzitrone."
+    },
+    {
+     "tool": "Schüssel, Teller als Deckel, Gabel",
+     "t": "Den Couscous ({Q couscous}) mit der gleichen Menge kochendem Wasser übergießen — etwa {ML 80} pro Portion —, salzen, das restliche Öl ({Q oil 0.3}) zugeben und 5 Minuten zugedeckt quellen lassen. Mit einer Gabel auflockern.",
+     "ok": "Die Körner sind aufgequollen und locker."
+    },
+    {
+     "t": "Den Couscous auf Teller geben, die Tajine darauf verteilen und mit Koriander ({Q cilantro}) bestreuen."
+    }
+   ],
+   "fix": "Soße zu dünn — ohne Deckel 5 Minuten einkochen. Gemüse zerfallen — die Süßkartoffel beim nächsten Mal größer schneiden. Couscous trocken — mit 2 EL kochendem Wasser beträufeln und 2 Minuten zudecken.",
+   "swap": "Süßkartoffel — Kürbis. Zucchini — Aubergine (mit der Möhre zugeben). Oliven — eine Handvoll Rosinen. Couscous — Bulgur oder Quinoa. Hält sich 4 Tage."
+  }
+ },
+ "vg-eggplant-chickpeas-tahini": {
+  "ru": {
+   "prep": [
+    [
+     "",
+     "Разогрей духовку до 220 °C, застели противень бумагой."
+    ],
+    [
+     "eggplant",
+     "нарежь кубиками 3 см"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито, промой и тщательно обсуши полотенцем"
+    ],
+    [
+     "redonion",
+     "нарежь дольками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "lemon",
+     "выжми сок"
+    ],
+    [
+     "parsley",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большой противень, бумага для выпечки",
+     "t": "Перемешай баклажан ({Q eggplant}) с маслом ({Q oil 0.7}) и солью, разложи в один слой с промежутками. {BAKE 220 15}",
+     "why": "Баклажан впитывает масло мгновенно — перемешивай в миске, чтобы досталось всем кусочкам, а не первым."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай нут ({Q chickpeas}) с оставшимся маслом ({Q oil 0.3}), ½ ч. л. зиры на порцию, паприкой и солью.",
+     "why": "Сухой нут хрустит, мокрый — только парится."
+    },
+    {
+     "t": "Переверни баклажан, добавь на противень нут, черри ({Q cherry}) и лук ({Q redonion}). {BAKE 220 15}",
+     "ok": "Баклажан мягкий насквозь и тёмно-золотистый, нут подсох и местами хрустит, черри лопнули.",
+     "warn": "Недопечённый баклажан резиновый — если середина плотная, оставь ещё на 5 мин."
+    },
+    {
+     "tool": "Миска, венчик или ложка",
+     "t": "Размешай тахини ({Q tahini}) с лимонным соком ({Q lemon}), чесноком ({Q garlic}) и щепоткой соли. Вливай холодную воду по 1 ст. л., размешивая.",
+     "sub": [
+      "Сначала соус загустеет и станет комковатым — так и должно быть, продолжай добавлять воду."
+     ],
+     "ok": "Соус гладкий, светлый и стекает с ложки, как жидкий мёд."
+    },
+    {
+     "t": "Положи питу ({Q pita}) на решётку в духовку на последние 2 мин.",
+     "ok": "Пита тёплая и мягкая."
+    },
+    {
+     "t": "Выложи баклажан, нут и черри на тарелку, поперчи, полей соусом тахини и посыпь петрушкой ({Q parsley}). Подавай с питой."
+    }
+   ],
+   "fix": "Соус горчит — больше лимона и щепотка соли. Слишком густой — ещё вода. Баклажан сухой — в следующий раз больше масла или накрой фольгой на первые 10 мин.",
+   "swap": "Черри — сладким перцем. Петрушку — мятой или кинзой. Питу — кускусом или булгуром. Можно посыпать смесью заатар."
+  },
+  "en": {
+   "prep": [
+    [
+     "",
+     "Heat the oven to 220 °C and line a tray with baking paper."
+    ],
+    [
+     "eggplant",
+     "cut into 3 cm cubes"
+    ],
+    [
+     "chickpeas",
+     "drain, rinse and dry thoroughly with a towel"
+    ],
+    [
+     "redonion",
+     "cut into wedges"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "lemon",
+     "juice"
+    ],
+    [
+     "parsley",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large baking tray, baking paper",
+     "t": "Toss the eggplant ({Q eggplant}) with the oil ({Q oil 0.7}) and salt and spread out in a single layer with gaps. {BAKE 220 15}",
+     "why": "Eggplant soaks up oil instantly — toss in a bowl so every piece gets some, not just the first few."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the chickpeas ({Q chickpeas}) with the rest of the oil ({Q oil 0.3}), ½ tsp cumin per serving, the paprika and salt.",
+     "why": "Dry chickpeas crisp up; wet ones just steam."
+    },
+    {
+     "t": "Turn the eggplant and add the chickpeas, cherry tomatoes ({Q cherry}) and onion ({Q redonion}) to the tray. {BAKE 220 15}",
+     "ok": "The eggplant is soft right through and deep golden, the chickpeas are dry and crisp in places, the tomatoes have burst.",
+     "warn": "Underdone eggplant is rubbery — if the middle is still firm, give it 5 more minutes."
+    },
+    {
+     "tool": "Bowl, whisk or spoon",
+     "t": "Stir the tahini ({Q tahini}) with the lemon juice ({Q lemon}), garlic ({Q garlic}) and a pinch of salt. Add cold water 1 tbsp at a time, stirring.",
+     "sub": [
+      "The sauce will first seize and look lumpy — that’s normal, keep adding water."
+     ],
+     "ok": "The sauce is smooth, pale and runs off the spoon like runny honey."
+    },
+    {
+     "t": "Put the pita ({Q pita}) on the oven rack for the last 2 minutes.",
+     "ok": "The pita is warm and soft."
+    },
+    {
+     "t": "Pile the eggplant, chickpeas and tomatoes on a plate, season with pepper, drizzle with the tahini sauce and sprinkle with parsley ({Q parsley}). Serve with the pita."
+    }
+   ],
+   "fix": "Bitter sauce — more lemon and a pinch of salt. Too thick — more water. Dry eggplant — next time use a little more oil or cover with foil for the first 10 minutes.",
+   "swap": "Cherry tomatoes — bell pepper. Parsley — mint or coriander. Pita — couscous or bulgur. A sprinkle of za’atar works well."
+  },
+  "de": {
+   "prep": [
+    [
+     "",
+     "Den Ofen auf 220 °C vorheizen und ein Blech mit Backpapier belegen."
+    ],
+    [
+     "eggplant",
+     "in 3 cm große Würfel schneiden"
+    ],
+    [
+     "chickpeas",
+     "abgießen, abspülen und mit einem Tuch gründlich trocken tupfen"
+    ],
+    [
+     "redonion",
+     "in Spalten schneiden"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "lemon",
+     "auspressen"
+    ],
+    [
+     "parsley",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Großes Backblech, Backpapier",
+     "t": "Die Aubergine ({Q eggplant}) mit dem Öl ({Q oil 0.7}) und Salz mischen und mit Abstand in einer Lage verteilen. {BAKE 220 15}",
+     "why": "Aubergine saugt Öl sofort auf — in einer Schüssel mischen, damit alle Stücke etwas abbekommen."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Kichererbsen ({Q chickpeas}) mit dem restlichen Öl ({Q oil 0.3}), ½ TL Kreuzkümmel pro Portion, Paprikapulver und Salz mischen.",
+     "why": "Trockene Kichererbsen werden knusprig, nasse dämpfen nur."
+    },
+    {
+     "t": "Die Aubergine wenden, Kichererbsen, Kirschtomaten ({Q cherry}) und Zwiebel ({Q redonion}) aufs Blech geben. {BAKE 220 15}",
+     "ok": "Die Aubergine ist durch und durch weich und kräftig goldbraun, die Kichererbsen sind trocken und stellenweise knusprig, die Tomaten aufgeplatzt.",
+     "warn": "Nicht durchgegarte Aubergine ist gummiartig — ist die Mitte noch fest, 5 Minuten länger rösten."
+    },
+    {
+     "tool": "Schüssel, Schneebesen oder Löffel",
+     "t": "Tahini ({Q tahini}) mit Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}) und einer Prise Salz verrühren. Löffelweise kaltes Wasser einrühren.",
+     "sub": [
+      "Zuerst wird die Soße fest und klumpig — das ist normal, einfach weiter Wasser zugeben."
+     ],
+     "ok": "Die Soße ist glatt, hell und fließt wie flüssiger Honig vom Löffel."
+    },
+    {
+     "t": "Das Pita ({Q pita}) für die letzten 2 Minuten auf den Ofenrost legen.",
+     "ok": "Das Pita ist warm und weich."
+    },
+    {
+     "t": "Aubergine, Kichererbsen und Tomaten auf einem Teller anrichten, pfeffern, mit Tahinisoße beträufeln und mit Petersilie ({Q parsley}) bestreuen. Mit Pita servieren."
+    }
+   ],
+   "fix": "Soße bitter — mehr Zitrone und eine Prise Salz. Zu dick — mehr Wasser. Aubergine trocken — beim nächsten Mal etwas mehr Öl oder die ersten 10 Minuten mit Folie abdecken.",
+   "swap": "Kirschtomaten — Paprika. Petersilie — Minze oder Koriander. Pita — Couscous oder Bulgur. Eine Prise Za’atar passt gut."
+  }
+ },
+ "vg-cauliflower-tahini-quinoa": {
+  "ru": {
+   "prep": [
+    [
+     "",
+     "Разогрей духовку до 220 °C, застели противень бумагой."
+    ],
+    [
+     "cauliflower",
+     "разбери на соцветия, крупные разрежь пополам плоской стороной"
+    ],
+    [
+     "quinoa",
+     "промой в мелком сите под холодной водой 1 мин"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "lemon",
+     "выжми сок"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "raisins",
+     "залей горячей водой на 10 мин и откинь"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Противень, бумага для выпечки",
+     "t": "Перемешай капусту ({Q cauliflower}) с маслом ({Q oil}), ½ ч. л. зиры и ½ ч. л. кориандра на порцию, паприкой и солью. Разложи срезом вниз в один слой. {BAKE 220 25}",
+     "sub": [
+      "Через 15 мин переверни."
+     ],
+     "ok": "Капуста мягкая, срезы тёмно-золотистые.",
+     "why": "Плоский срез лежит на горячем противне и даёт самую вкусную корочку."
+    },
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей киноа ({Q quinoa}) подсоленной водой — вдвое больше по объёму, — доведи до кипения, накрой и убавь огонь. {BOIL 15}",
+     "fire": "low",
+     "ok": "Вода впиталась, у зёрен видны белые «колечки».",
+     "par": "Пока варится киноа, приготовь миндаль и соус."
+    },
+    {
+     "t": "Сними киноа с огня и дай постоять 5 мин под крышкой, затем разрыхли вилкой.",
+     "why": "Так зёрна досыхают и не слипаются."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Подсуши миндаль ({Q almonds}) на сухой сковороде, встряхивая. {FRY 3} Крупно наруби.",
+     "fire": "mid",
+     "ok": "Миндаль пахнет орехом и чуть потемнел."
+    },
+    {
+     "tool": "Миска, ложка",
+     "t": "Размешай тахини ({Q tahini}) с половиной лимонного сока ({Q lemon 0.5}), чесноком ({Q garlic}) и солью. Вливай холодную воду по 1 ст. л., размешивая.",
+     "sub": [
+      "Сначала соус загустеет — продолжай добавлять воду."
+     ],
+     "ok": "Соус гладкий и стекает с ложки, как жидкий мёд."
+    },
+    {
+     "t": "Смешай киноа с петрушкой ({Q parsley}), изюмом ({Q raisins}) и оставшимся лимонным соком ({Q lemon 0.5}), поперчи. Выложи сверху капусту, полей соусом тахини и посыпь миндалём."
+    }
+   ],
+   "fix": "Капуста бледная — переложи повыше и запекай ещё 5 мин. Киноа горчит — её плохо промыли, в следующий раз промывай дольше. Соус густеет при хранении — разбавь водой.",
+   "swap": "Киноа — булгуром или кускусом. Изюм — гранатовыми зёрнами. Миндаль — тыквенными семечками. Можно добавить нут на противень на последние 15 мин."
+  },
+  "en": {
+   "prep": [
+    [
+     "",
+     "Heat the oven to 220 °C and line a tray with baking paper."
+    ],
+    [
+     "cauliflower",
+     "break into florets; halve large ones to give a flat side"
+    ],
+    [
+     "quinoa",
+     "rinse in a fine sieve under cold water for 1 minute"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "lemon",
+     "juice"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "raisins",
+     "soak in hot water for 10 minutes and drain"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Baking tray, baking paper",
+     "t": "Toss the cauliflower ({Q cauliflower}) with the oil ({Q oil}), ½ tsp each of cumin and coriander per serving, the paprika and salt. Lay out cut side down in a single layer. {BAKE 220 25}",
+     "sub": [
+      "Turn after 15 minutes."
+     ],
+     "ok": "The cauliflower is tender and the cut sides are deep golden.",
+     "why": "A flat side on the hot tray gives the best browning."
+    },
+    {
+     "tool": "Saucepan with a lid",
+     "t": "Cover the quinoa ({Q quinoa}) with twice its volume of salted water, bring to a boil, cover and lower the heat. {BOIL 15}",
+     "fire": "low",
+     "ok": "The water is absorbed and the grains show little white rings.",
+     "par": "Toast the almonds and make the sauce while the quinoa cooks."
+    },
+    {
+     "t": "Take the quinoa off the heat and let it stand covered for 5 minutes, then fluff with a fork.",
+     "why": "The grains dry out a little and stay separate."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Toast the almonds ({Q almonds}) in a dry pan, shaking it. {FRY 3} Chop roughly.",
+     "fire": "mid",
+     "ok": "The almonds smell nutty and have darkened slightly."
+    },
+    {
+     "tool": "Bowl, spoon",
+     "t": "Stir the tahini ({Q tahini}) with half the lemon juice ({Q lemon 0.5}), the garlic ({Q garlic}) and salt. Add cold water 1 tbsp at a time, stirring.",
+     "sub": [
+      "It will thicken at first — keep adding water."
+     ],
+     "ok": "The sauce is smooth and runs off the spoon like runny honey."
+    },
+    {
+     "t": "Toss the quinoa with the parsley ({Q parsley}), raisins ({Q raisins}) and the rest of the lemon juice ({Q lemon 0.5}) and season with pepper. Top with the cauliflower, drizzle with the tahini sauce and scatter over the almonds."
+    }
+   ],
+   "fix": "Pale cauliflower — move it higher in the oven for 5 more minutes. Bitter quinoa — it wasn’t rinsed enough; rinse longer next time. The sauce thickens on standing — loosen with water.",
+   "swap": "Quinoa — bulgur or couscous. Raisins — pomegranate seeds. Almonds — pumpkin seeds. Chickpeas can go on the tray for the last 15 minutes."
+  },
+  "de": {
+   "prep": [
+    [
+     "",
+     "Den Ofen auf 220 °C vorheizen und ein Blech mit Backpapier belegen."
+    ],
+    [
+     "cauliflower",
+     "in Röschen teilen, große halbieren, damit sie eine flache Seite haben"
+    ],
+    [
+     "quinoa",
+     "im feinen Sieb 1 Minute kalt abspülen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "lemon",
+     "auspressen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "raisins",
+     "10 Minuten in heißem Wasser einweichen und abgießen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Backblech, Backpapier",
+     "t": "Den Blumenkohl ({Q cauliflower}) mit dem Öl ({Q oil}), je ½ TL Kreuzkümmel und Koriander pro Portion, Paprikapulver und Salz mischen. Mit der Schnittfläche nach unten in einer Lage verteilen. {BAKE 220 25}",
+     "sub": [
+      "Nach 15 Minuten wenden."
+     ],
+     "ok": "Der Blumenkohl ist weich, die Schnittflächen sind kräftig goldbraun.",
+     "why": "Die flache Seite auf dem heißen Blech bräunt am besten."
+    },
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Die Quinoa ({Q quinoa}) mit der doppelten Menge Salzwasser (nach Volumen) aufkochen, zudecken und die Hitze reduzieren. {BOIL 15}",
+     "fire": "low",
+     "ok": "Das Wasser ist aufgesogen, an den Körnern sind kleine weiße Ringe zu sehen.",
+     "par": "Währenddessen Mandeln rösten und Soße anrühren."
+    },
+    {
+     "t": "Die Quinoa vom Herd nehmen, zugedeckt 5 Minuten ziehen lassen und mit einer Gabel auflockern.",
+     "why": "So trocknen die Körner etwas nach und bleiben locker."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Mandeln ({Q almonds}) in einer trockenen Pfanne unter Schwenken rösten. {FRY 3} Grob hacken.",
+     "fire": "mid",
+     "ok": "Die Mandeln duften nussig und sind leicht gebräunt."
+    },
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Tahini ({Q tahini}) mit der Hälfte des Zitronensafts ({Q lemon 0.5}), Knoblauch ({Q garlic}) und Salz verrühren. Löffelweise kaltes Wasser einrühren.",
+     "sub": [
+      "Zuerst wird die Soße dicker — einfach weiter Wasser zugeben."
+     ],
+     "ok": "Die Soße ist glatt und fließt wie flüssiger Honig vom Löffel."
+    },
+    {
+     "t": "Die Quinoa mit Petersilie ({Q parsley}), Rosinen ({Q raisins}) und restlichem Zitronensaft ({Q lemon 0.5}) mischen und pfeffern. Den Blumenkohl darauf verteilen, mit Tahinisoße beträufeln und mit den Mandeln bestreuen."
+    }
+   ],
+   "fix": "Blumenkohl blass — eine Schiene höher noch 5 Minuten rösten. Quinoa bitter — nicht gründlich genug gewaschen, beim nächsten Mal länger spülen. Die Soße dickt beim Stehen nach — mit Wasser verdünnen.",
+   "swap": "Quinoa — Bulgur oder Couscous. Rosinen — Granatapfelkerne. Mandeln — Kürbiskerne. Kichererbsen können die letzten 15 Minuten mit aufs Blech."
+  }
+ },
+ "vg-sweetpotato-lentil-soup": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь кубиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "lentils",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "coconutmilk",
+     "встряхни банку"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ],
+    [
+     "",
+     "Вскипяти чайник."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) до мягкости. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук прозрачный и мягкий."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}), ½ ч. л. зиры и ½ ч. л. кориандра на порцию, щепотку куркумы и хлопьев чили. Прогрей, помешивая, 1 мин.",
+     "ok": "Специи дали аромат.",
+     "warn": "Куркума и зира пригорают быстро — если начали темнеть, сразу добавляй батат и жидкость."
+    },
+    {
+     "t": "Добавь батат ({Q sweetpotato}), чечевицу ({Q lentils}), томаты ({Q tomatoescan}), бульон ({Q bouillon}) и {ML 350} кипятка. Доведи до кипения, убавь огонь и вари под неплотно закрытой крышкой. {BOIL 20}",
+     "sub": [
+      "Раз-другой перемешай, проводя по дну, — чечевица любит прилипать."
+     ],
+     "fire": "low",
+     "ok": "Батат легко разминается ложкой, чечевица разварилась."
+    },
+    {
+     "tool": "Погружной блендер",
+     "t": "Сними с огня, отложи по 1 ст. л. кокосового молока на порцию, остальное ({Q coconutmilk 0.8}) влей в суп. Пюрируй до гладкости. {BLEND}",
+     "ok": "Суп однородный и бархатный, без кусочков.",
+     "warn": "Если пюрируешь в стационарном блендере — заполняй его не больше чем наполовину и придерживай крышку полотенцем."
+    },
+    {
+     "t": "Попробуй, посоли и влей сок лайма ({Q lime}). Слишком густо — добавь немного кипятка.",
+     "why": "Лайм оживляет сладость батата и кокоса."
+    },
+    {
+     "t": "Разлей по тарелкам, сбрызни оставшимся кокосовым молоком ({Q coconutmilk 0.2}), посыпь семечками ({Q seeds}) и кинзой ({Q cilantro})."
+    }
+   ],
+   "fix": "Суп слишком густой — разбавь кипятком. Пресный — соль и ещё лайм. Слишком сладкий — щепотка хлопьев чили и лайм.",
+   "swap": "Батат — тыквой или морковью. Лайм — лимоном. Тыквенные семечки — поджаренным нутом. Хранится до 4 дней, при разогреве разбавляй водой."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "sweetpotato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "lentils",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "coconutmilk",
+     "shake the can"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ],
+    [
+     "",
+     "Boil the kettle."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy-based pot, spatula",
+     "t": "Heat the oil ({Q oil}) and soften the onion ({Q onion}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}), ½ tsp each of cumin and coriander per serving and a pinch each of turmeric and chilli flakes. Stir for 1 minute.",
+     "ok": "The spices smell fragrant.",
+     "warn": "Turmeric and cumin scorch quickly — if they start to darken, add the sweet potato and liquid at once."
+    },
+    {
+     "t": "Add the sweet potato ({Q sweetpotato}), lentils ({Q lentils}), tomatoes ({Q tomatoescan}), stock ({Q bouillon}) and {ML 350} boiling water. Bring to a boil, lower the heat and cook with the lid ajar. {BOIL 20}",
+     "sub": [
+      "Stir once or twice, scraping the bottom — lentils like to stick."
+     ],
+     "fire": "low",
+     "ok": "The sweet potato crushes easily with a spoon and the lentils have broken down."
+    },
+    {
+     "tool": "Stick blender",
+     "t": "Take off the heat. Set aside 1 tbsp coconut milk per serving and pour the rest ({Q coconutmilk 0.8}) into the soup. Purée until smooth. {BLEND}",
+     "ok": "The soup is smooth and velvety with no lumps.",
+     "warn": "In a jug blender, fill it no more than halfway and hold the lid down with a towel."
+    },
+    {
+     "t": "Taste, add salt and the lime juice ({Q lime}). If it’s too thick, add a splash of boiling water.",
+     "why": "Lime lifts the sweetness of the sweet potato and coconut."
+    },
+    {
+     "t": "Ladle into bowls, swirl in the reserved coconut milk ({Q coconutmilk 0.2}) and top with the seeds ({Q seeds}) and coriander ({Q cilantro})."
+    }
+   ],
+   "fix": "Too thick — thin with boiling water. Flat — salt and more lime. Too sweet — a pinch of chilli flakes and lime.",
+   "swap": "Sweet potato — pumpkin or carrot. Lime — lemon. Pumpkin seeds — roasted chickpeas. Keeps 4 days; thin with water when reheating."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "lentils",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "coconutmilk",
+     "die Dose schütteln"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ],
+    [
+     "",
+     "Wasser im Wasserkocher aufkochen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schwerer Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) weich dünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig und weich."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), je ½ TL Kreuzkümmel und Koriander pro Portion sowie je eine Prise Kurkuma und Chiliflocken zugeben. 1 Minute unter Rühren anschwitzen.",
+     "ok": "Die Gewürze duften.",
+     "warn": "Kurkuma und Kreuzkümmel verbrennen schnell — werden sie dunkel, sofort Süßkartoffel und Flüssigkeit zugeben."
+    },
+    {
+     "t": "Süßkartoffel ({Q sweetpotato}), Linsen ({Q lentils}), Tomaten ({Q tomatoescan}), Brühe ({Q bouillon}) und {ML 350} kochendes Wasser zugeben. Aufkochen, die Hitze reduzieren und mit schräg aufgelegtem Deckel garen. {BOIL 20}",
+     "sub": [
+      "Ein- bis zweimal umrühren und über den Boden ziehen — Linsen setzen gern an."
+     ],
+     "fire": "low",
+     "ok": "Die Süßkartoffel lässt sich mit dem Löffel zerdrücken, die Linsen sind zerfallen."
+    },
+    {
+     "tool": "Stabmixer",
+     "t": "Vom Herd nehmen. 1 EL Kokosmilch pro Portion beiseitestellen, den Rest ({Q coconutmilk 0.8}) in die Suppe gießen. Glatt pürieren. {BLEND}",
+     "ok": "Die Suppe ist glatt und samtig, ohne Stückchen.",
+     "warn": "Im Standmixer höchstens zur Hälfte füllen und den Deckel mit einem Tuch festhalten."
+    },
+    {
+     "t": "Abschmecken, salzen und den Limettensaft ({Q lime}) zugeben. Ist sie zu dick, etwas kochendes Wasser zugeben.",
+     "why": "Limette hebt die Süße von Süßkartoffel und Kokos."
+    },
+    {
+     "t": "In Schalen füllen, mit der beiseitegestellten Kokosmilch ({Q coconutmilk 0.2}) beträufeln und mit Kernen ({Q seeds}) und Koriander ({Q cilantro}) bestreuen."
+    }
+   ],
+   "fix": "Zu dick — mit kochendem Wasser verdünnen. Fad — Salz und mehr Limette. Zu süß — eine Prise Chiliflocken und Limette.",
+   "swap": "Süßkartoffel — Kürbis oder Möhre. Limette — Zitrone. Kürbiskerne — geröstete Kichererbsen. Hält sich 4 Tage; beim Aufwärmen mit Wasser verdünnen."
+  }
+ }
+}

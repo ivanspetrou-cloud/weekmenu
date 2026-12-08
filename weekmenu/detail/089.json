@@ -1,0 +1,1611 @@
+{
+ "gf-salmon-spinach-potatoes": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "вымой; крупные клубни разрежь на 4 части, мелкие — пополам"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "spinach",
+     "промой и дай стечь, толстые черешки оборви"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "половину отожми, остальное нарежь дольками"
+    ],
+    [
+     "salmon",
+     "обсуши бумажным полотенцем"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой так, чтобы она покрывала его на 2 см, посоли и доведи до кипения. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Нож входит в самый крупный кусок без усилия.",
+     "par": "Пока картофель варится, пожарь лосось и шпинат."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Посоли и поперчи лосось ({Q salmon}). Разогрей масло ({Q oil}) и положи рыбу кожей вниз. {FRY 4}",
+     "sub": [
+      "Первые 10 секунд прижми филе лопаткой, чтобы кожа не выгнулась."
+     ],
+     "fire": "midhigh",
+     "ok": "Рыба побелела на две трети высоты, кожа хрустящая и легко отходит от сковороды.",
+     "why": "Сдвинутое раньше времени филе прилипнет и порвётся."
+    },
+    {
+     "t": "Переверни и доведи до готовности 2–3 мин, затем переложи на тарелку.",
+     "fire": "mid",
+     "ok": "В центре лосось ещё чуть розовый и расслаивается при нажатии вилкой.",
+     "warn": "Пересушенный лосось становится ватным — сними его, пока середина сочная, он дойдёт на тарелке."
+    },
+    {
+     "t": "Убавь огонь, положи в сковороду сливочное масло ({Q butter}) и чеснок ({Q garlic}) и прогрей 30 секунд.",
+     "fire": "low",
+     "ok": "Чеснок дал аромат, но не потемнел."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}) горстями и помешивай, пока он не опадёт, 1–2 мин. Посоли, добавь щепотку мускатного ореха и сок лимона ({Q lemon 0.5}).",
+     "fire": "mid",
+     "ok": "Листья опали, но остались ярко-зелёными.",
+     "why": "Долгое тушение делает шпинат тёмным и водянистым."
+    },
+    {
+     "t": "Слей воду с картофеля, посыпь его укропом ({Q dill}) и слегка встряхни. Выложи шпинат, сверху — лосось, рядом картофель и дольку лимона ({Q lemon 0.5})."
+    }
+   ],
+   "fix": "Шпинат дал много сока — откинь его на сито перед подачей. Лосось прилип — подожди ещё минуту, готовая корочка отходит сама.",
+   "swap": "Лосось — форелью. Свежий шпинат — замороженным (разморозь и отожми). Без молочного — вместо сливочного масла оливковое."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub; quarter large ones, halve small ones"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "spinach",
+     "rinse and drain; pull off thick stems"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "juice one half, cut the rest into wedges"
+    ],
+    [
+     "salmon",
+     "pat dry with paper towels"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water by 2 cm, salt it and bring to a boil. {BOIL 15}",
+     "fire": "mid",
+     "ok": "A knife slides into the largest piece without resistance.",
+     "par": "While the potatoes cook, fry the salmon and spinach."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Season the salmon ({Q salmon}) with salt and pepper. Heat the oil ({Q oil}) and lay the fish in skin side down. {FRY 4}",
+     "sub": [
+      "Press the fillet down with the spatula for the first 10 seconds so the skin doesn’t curl."
+     ],
+     "fire": "midhigh",
+     "ok": "The fish has turned opaque two thirds of the way up, and the skin is crisp and releases from the pan.",
+     "why": "Moved too early, the fillet sticks and tears."
+    },
+    {
+     "t": "Flip and cook for 2–3 minutes, then move to a plate.",
+     "fire": "mid",
+     "ok": "The centre is still slightly pink and flakes when pressed with a fork.",
+     "warn": "Overcooked salmon turns dry and chalky — take it off while the middle is juicy; it finishes on the plate."
+    },
+    {
+     "t": "Lower the heat, add the butter ({Q butter}) and garlic ({Q garlic}) to the pan and cook for 30 seconds.",
+     "fire": "low",
+     "ok": "The garlic is fragrant but not browned."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}) by the handful and stir until wilted, 1–2 minutes. Season with salt, a pinch of nutmeg and the lemon juice ({Q lemon 0.5}).",
+     "fire": "mid",
+     "ok": "The leaves have collapsed but are still bright green.",
+     "why": "Long cooking makes spinach dark and watery."
+    },
+    {
+     "t": "Drain the potatoes, sprinkle with the dill ({Q dill}) and give them a shake. Plate the spinach, top with the salmon and add the potatoes and a lemon wedge ({Q lemon 0.5})."
+    }
+   ],
+   "fix": "Spinach released a lot of liquid — drain it in a sieve before serving. Salmon sticking — wait another minute; a set crust releases on its own.",
+   "swap": "Salmon — trout. Fresh spinach — frozen (thawed and squeezed). Dairy-free — olive oil instead of butter."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "waschen; große Kartoffeln vierteln, kleine halbieren"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "spinach",
+     "waschen und abtropfen lassen, dicke Stiele abzupfen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "eine Hälfte auspressen, den Rest in Spalten schneiden"
+    ],
+    [
+     "salmon",
+     "mit Küchenpapier trocken tupfen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) 2 cm hoch mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet ohne Widerstand in das größte Stück.",
+     "par": "Während die Kartoffeln garen, Lachs und Spinat braten."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Den Lachs ({Q salmon}) salzen und pfeffern. Das Öl ({Q oil}) erhitzen und den Fisch mit der Hautseite nach unten hineinlegen. {FRY 4}",
+     "sub": [
+      "Das Filet in den ersten 10 Sekunden mit dem Pfannenwender andrücken, damit sich die Haut nicht wölbt."
+     ],
+     "fire": "midhigh",
+     "ok": "Der Fisch ist zu zwei Dritteln hell geworden, die Haut ist knusprig und löst sich von der Pfanne.",
+     "why": "Zu früh bewegt, klebt das Filet an und reißt."
+    },
+    {
+     "t": "Wenden, 2–3 Minuten garen und auf einen Teller legen.",
+     "fire": "mid",
+     "ok": "Innen ist der Lachs noch leicht rosa und zerfällt auf Gabeldruck in Lamellen.",
+     "warn": "Zu lange gebratener Lachs wird trocken — herausnehmen, solange die Mitte saftig ist, er zieht auf dem Teller nach."
+    },
+    {
+     "t": "Die Hitze reduzieren, Butter ({Q butter}) und Knoblauch ({Q garlic}) in die Pfanne geben und 30 Sekunden anschwitzen.",
+     "fire": "low",
+     "ok": "Der Knoblauch duftet, ist aber nicht gebräunt."
+    },
+    {
+     "t": "Den Spinat ({Q spinach}) handvollweise zugeben und rühren, bis er zusammenfällt, 1–2 Minuten. Mit Salz, einer Prise Muskat und dem Zitronensaft ({Q lemon 0.5}) abschmecken.",
+     "fire": "mid",
+     "ok": "Die Blätter sind zusammengefallen, aber noch leuchtend grün.",
+     "why": "Lange gegart wird Spinat dunkel und wässrig."
+    },
+    {
+     "t": "Die Kartoffeln abgießen, mit Dill ({Q dill}) bestreuen und kurz schwenken. Spinat anrichten, den Lachs daraufsetzen, Kartoffeln und eine Zitronenspalte ({Q lemon 0.5}) dazulegen."
+    }
+   ],
+   "fix": "Spinat hat viel Saft gezogen — vor dem Servieren im Sieb abtropfen lassen. Lachs klebt — noch eine Minute warten, eine fertige Kruste löst sich von selbst.",
+   "swap": "Lachs — Forelle. Frischer Spinat — TK-Blattspinat (aufgetaut und ausgedrückt). Ohne Milchprodukte — Olivenöl statt Butter."
+  }
+ },
+ "gf-coconut-shrimp-curry": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет почти прозрачной"
+    ],
+    [
+     "shrimp",
+     "если замороженные — разморозь в холодной воде 10 мин и обсуши"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chili",
+     "удали семена и мелко нарежь"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ],
+    [
+     "coconutmilk",
+     "встряхни банку"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) {ML 140} холодной воды, посоли и доведи до кипения. Убавь огонь до минимума, накрой и {BOIL 12}",
+     "fire": "min",
+     "ok": "Вода впиталась, на поверхности видны «дырочки».",
+     "par": "Пока рис варится, готовь карри."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять под крышкой 5 мин.",
+     "why": "За это время пар доведёт рис, и он станет рассыпчатым."
+    },
+    {
+     "tool": "Миска",
+     "t": "Перемешай креветки ({Q shrimp}) с солью, перцем и половиной сока лайма ({Q lime 0.5}) и оставь, пока готовишь соус."
+    },
+    {
+     "tool": "Сотейник или широкая кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) до мягкости, помешивая, около 4 мин.",
+     "fire": "mid",
+     "ok": "Лук мягкий и полупрозрачный."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), имбирь ({Q ginger}), чили ({Q chili}), карри, куркуму и кориандр и прогрей, помешивая, 1 мин.",
+     "fire": "mid",
+     "ok": "Специи дали аромат и окрасили лук.",
+     "warn": "Молотые специи пригорают быстро — если дно темнеет, влей ложку воды."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}) и кокосовое молоко ({Q coconutmilk}), доведи до кипения и томи без крышки 6 мин, иногда помешивая.",
+     "fire": "low",
+     "ok": "Соус загустел и покрывает ложку."
+    },
+    {
+     "t": "Положи креветки вместе с соком и готовь 2–3 мин. Добавь оставшийся сок лайма ({Q lime 0.5}), посоли по вкусу и посыпь кинзой ({Q cilantro}). Подавай с рисом.",
+     "fire": "low",
+     "ok": "Креветки розовые и свернулись в букву «С».",
+     "warn": "Свернувшиеся в тугое колечко креветки переварены и станут резиновыми."
+    }
+   ],
+   "fix": "Соус слишком жидкий — потоми ещё 2–3 мин без креветок. Слишком острый — добавь ложку кокосового молока.",
+   "swap": "Креветки — кусочками белой рыбы (готовь 4–5 мин). Рис — киноа. Кинзу — петрушкой. Проверь, что в карри-порошке нет пшеничной муки."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs almost clear"
+    ],
+    [
+     "shrimp",
+     "if frozen, thaw in cold water for 10 minutes and pat dry"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ],
+    [
+     "coconutmilk",
+     "shake the can"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add {ML 140} cold water and some salt to the rice ({Q rice}) and bring to a boil. Turn the heat to the lowest setting, cover and {BOIL 12}",
+     "fire": "min",
+     "ok": "The water is absorbed and small steam holes show on the surface.",
+     "par": "While the rice cooks, make the curry."
+    },
+    {
+     "t": "Take the rice off the heat and let it stand covered for 5 minutes.",
+     "why": "The steam finishes the grains and keeps them fluffy."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the shrimp ({Q shrimp}) with salt, pepper and half the lime juice ({Q lime 0.5}) and set aside while you make the sauce."
+    },
+    {
+     "tool": "Sauté pan or wide saucepan, spatula",
+     "t": "Heat the oil ({Q oil}) and soften the onion ({Q onion}), stirring, for about 4 minutes.",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), ginger ({Q ginger}), chili ({Q chili}), curry powder, turmeric and coriander and cook, stirring, for 1 minute.",
+     "fire": "mid",
+     "ok": "The spices are fragrant and have coloured the onion.",
+     "warn": "Ground spices scorch quickly — if the bottom darkens, add a spoonful of water."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}) and coconut milk ({Q coconutmilk}), bring to a boil and simmer uncovered for 6 minutes, stirring now and then.",
+     "fire": "low",
+     "ok": "The sauce has thickened and coats a spoon."
+    },
+    {
+     "t": "Add the shrimp with their juices and cook for 2–3 minutes. Stir in the rest of the lime juice ({Q lime 0.5}), season with salt and scatter over the cilantro ({Q cilantro}). Serve with the rice.",
+     "fire": "low",
+     "ok": "The shrimp are pink and curled into a loose C.",
+     "warn": "Shrimp curled into a tight O are overcooked and rubbery."
+    }
+   ],
+   "fix": "Sauce too thin — simmer 2–3 minutes longer before adding the shrimp. Too hot — stir in a spoonful of coconut milk.",
+   "swap": "Shrimp — chunks of white fish (cook 4–5 minutes). Rice — quinoa. Cilantro — parsley. Check that your curry powder contains no wheat flour."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser fast klar bleibt"
+    ],
+    [
+     "shrimp",
+     "gefrorene 10 Minuten in kaltem Wasser auftauen und trocken tupfen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ],
+    [
+     "coconutmilk",
+     "die Dose schütteln"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 140} kaltem Wasser und etwas Salz aufkochen. Die Hitze auf die kleinste Stufe stellen, zudecken und {BOIL 12}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, an der Oberfläche zeigen sich kleine Löcher.",
+     "par": "Während der Reis gart, das Curry kochen."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen und zugedeckt 5 Minuten ruhen lassen.",
+     "why": "Der Dampf gart die Körner fertig, so wird der Reis locker."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Garnelen ({Q shrimp}) mit Salz, Pfeffer und der Hälfte des Limettensafts ({Q lime 0.5}) mischen und beiseitestellen."
+    },
+    {
+     "tool": "Schmortopf oder breiter Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) unter Rühren etwa 4 Minuten weich dünsten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Ingwer ({Q ginger}), Chili ({Q chili}), Currypulver, Kurkuma und Koriander zugeben und unter Rühren 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Gewürze duften und haben die Zwiebel gefärbt.",
+     "warn": "Gemahlene Gewürze verbrennen schnell — wird der Boden dunkel, einen Löffel Wasser zugeben."
+    },
+    {
+     "t": "Tomaten ({Q tomatoescan}) und Kokosmilch ({Q coconutmilk}) zugießen, aufkochen und ohne Deckel 6 Minuten köcheln, gelegentlich umrühren.",
+     "fire": "low",
+     "ok": "Die Soße ist angedickt und überzieht einen Löffel."
+    },
+    {
+     "t": "Die Garnelen samt Saft zugeben und 2–3 Minuten garen. Restlichen Limettensaft ({Q lime 0.5}) einrühren, salzen und mit Koriandergrün ({Q cilantro}) bestreuen. Mit dem Reis servieren.",
+     "fire": "low",
+     "ok": "Die Garnelen sind rosa und zu einem lockeren C gebogen.",
+     "warn": "Zu einem engen O gerollte Garnelen sind übergart und gummiartig."
+    }
+   ],
+   "fix": "Soße zu dünn — vor dem Zugeben der Garnelen noch 2–3 Minuten einkochen. Zu scharf — einen Löffel Kokosmilch einrühren.",
+   "swap": "Garnelen — Stücke von weißem Fisch (4–5 Minuten garen). Reis — Quinoa. Koriandergrün — Petersilie. Prüfen, ob das Currypulver kein Weizenmehl enthält."
+  }
+ },
+ "gf-cod-potatoes-peas": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "вымой, крупные клубни разрежь на 4 части, мелкие — пополам"
+    ],
+    [
+     "lemon",
+     "сними цедру, половину лимона отожми, остальное нарежь дольками"
+    ],
+    [
+     "mint",
+     "оборви листья и мелко нарежь"
+    ],
+    [
+     "whitefish",
+     "обсуши бумажным полотенцем; если филе разной толщины — тонкий хвост подверни"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 12}",
+     "fire": "mid",
+     "par": "Пока картофель варится, приготовь рыбу."
+    },
+    {
+     "t": "Всыпь горошек ({Q peas}) прямо замороженным, снова доведи до кипения и вари ещё 3 мин.",
+     "ok": "Картофель легко протыкается ножом, горошек ярко-зелёный."
+    },
+    {
+     "tool": "Сковорода с антипригарным покрытием, лопатка",
+     "t": "Натри рыбу ({Q whitefish}) солью, перцем и паприкой. Разогрей треть масла ({Q oil 0.33}) и выложи филе. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "Нижняя сторона золотистая, рыба легко отходит от сковороды.",
+     "why": "Сухая рыба на горячем масле сразу схватывается корочкой и не разваливается."
+    },
+    {
+     "t": "Аккуратно переверни лопаткой и готовь ещё 2–3 мин.",
+     "fire": "mid",
+     "ok": "Рыба непрозрачная в центре и расслаивается на крупные хлопья.",
+     "warn": "Треска нежная — переворачивай один раз, широкой лопаткой."
+    },
+    {
+     "tool": "Вилка или толкушка",
+     "t": "Слей воду с овощей, верни их в кастрюлю и раздави вилкой или толкушкой с остальным маслом ({Q oil 0.67}), цедрой и соком лимона ({Q lemon 0.5}) и мятой ({Q mint}). Посоли и поперчи.",
+     "ok": "Картофель грубо раздавлен, кое-где остались кусочки — это не пюре."
+    },
+    {
+     "t": "Выложи картофель с горошком, сверху — рыбу, рядом дольку лимона ({Q lemon 0.5}). Подавай сразу."
+    }
+   ],
+   "fix": "Рыба прилипла — не отдирай её, подержи ещё минуту, корочка отойдёт сама. Картофель суховат — добавь ложку воды, в которой он варился.",
+   "swap": "Треска — пикшей, минтаем или хеком. Мяту — петрушкой или укропом. Можно добавить ложку каперсов в картофель."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub; quarter large ones, halve small ones"
+    ],
+    [
+     "lemon",
+     "zest it, juice one half, cut the rest into wedges"
+    ],
+    [
+     "mint",
+     "pick the leaves and chop finely"
+    ],
+    [
+     "whitefish",
+     "pat dry with paper towels; tuck under a thin tail end"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt it and bring to a boil. {BOIL 12}",
+     "fire": "mid",
+     "par": "While the potatoes cook, fry the fish."
+    },
+    {
+     "t": "Add the peas ({Q peas}) straight from frozen, return to a boil and cook 3 minutes more.",
+     "ok": "The potatoes are easily pierced with a knife and the peas are bright green."
+    },
+    {
+     "tool": "Nonstick skillet, spatula",
+     "t": "Season the fish ({Q whitefish}) with salt, pepper and paprika. Heat a third of the oil ({Q oil 0.33}) and lay in the fillet. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "The underside is golden and the fish releases from the pan.",
+     "why": "Dry fish in hot oil forms a crust at once and holds together."
+    },
+    {
+     "t": "Carefully turn with a spatula and cook 2–3 minutes more.",
+     "fire": "mid",
+     "ok": "The fish is opaque in the centre and separates into large flakes.",
+     "warn": "Cod is delicate — turn it just once, with a wide spatula."
+    },
+    {
+     "tool": "Fork or masher",
+     "t": "Drain the vegetables, return them to the pan and crush with a fork or masher together with the rest of the oil ({Q oil 0.67}), the lemon zest and juice ({Q lemon 0.5}) and the mint ({Q mint}). Season with salt and pepper.",
+     "ok": "The potatoes are roughly crushed with some chunks left — this isn’t a purée."
+    },
+    {
+     "t": "Spoon the crushed potatoes and peas onto a plate, top with the fish and add a lemon wedge ({Q lemon 0.5}). Serve at once."
+    }
+   ],
+   "fix": "Fish sticking — don’t force it; give it another minute and the crust will release. Potatoes dry — add a spoonful of their cooking water.",
+   "swap": "Cod — haddock, pollock or hake. Mint — parsley or dill. A spoonful of capers in the potatoes works well."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "waschen; große Kartoffeln vierteln, kleine halbieren"
+    ],
+    [
+     "lemon",
+     "Schale abreiben, eine Hälfte auspressen, den Rest in Spalten schneiden"
+    ],
+    [
+     "mint",
+     "Blätter abzupfen und fein schneiden"
+    ],
+    [
+     "whitefish",
+     "mit Küchenpapier trocken tupfen, ein dünnes Schwanzende unterschlagen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 12}",
+     "fire": "mid",
+     "par": "Während die Kartoffeln garen, den Fisch braten."
+    },
+    {
+     "t": "Die Erbsen ({Q peas}) gefroren zugeben, wieder aufkochen und weitere 3 Minuten kochen.",
+     "ok": "Die Kartoffeln lassen sich leicht mit einem Messer einstechen, die Erbsen sind leuchtend grün."
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Den Fisch ({Q whitefish}) mit Salz, Pfeffer und Paprika würzen. Ein Drittel des Öls ({Q oil 0.33}) erhitzen und das Filet hineinlegen. {FRY 4}",
+     "fire": "midhigh",
+     "ok": "Die Unterseite ist goldbraun, der Fisch löst sich von der Pfanne.",
+     "why": "Trockener Fisch bildet im heißen Öl sofort eine Kruste und hält zusammen."
+    },
+    {
+     "t": "Vorsichtig mit dem Pfannenwender wenden und noch 2–3 Minuten garen.",
+     "fire": "mid",
+     "ok": "Der Fisch ist in der Mitte nicht mehr glasig und zerfällt in große Lamellen.",
+     "warn": "Kabeljau ist zart — nur einmal wenden, mit einem breiten Pfannenwender."
+    },
+    {
+     "tool": "Gabel oder Kartoffelstampfer",
+     "t": "Das Gemüse abgießen, zurück in den Topf geben und mit dem restlichen Öl ({Q oil 0.67}), Zitronenabrieb und -saft ({Q lemon 0.5}) und der Minze ({Q mint}) mit Gabel oder Stampfer grob zerdrücken. Salzen und pfeffern.",
+     "ok": "Die Kartoffeln sind grob zerdrückt, einige Stücke bleiben ganz — kein Püree."
+    },
+    {
+     "t": "Den Stampf anrichten, den Fisch daraufsetzen und eine Zitronenspalte ({Q lemon 0.5}) dazulegen. Sofort servieren."
+    }
+   ],
+   "fix": "Fisch klebt — nicht losreißen, noch eine Minute warten, dann löst sich die Kruste. Stampf zu trocken — einen Löffel Kochwasser unterrühren.",
+   "swap": "Kabeljau — Schellfisch, Seelachs oder Seehecht. Minze — Petersilie oder Dill. Ein Löffel Kapern im Stampf passt gut."
+  }
+ },
+ "gf-shrimp-zoodles": {
+  "ru": {
+   "prep": [
+    [
+     "zucchini",
+     "нарежь спиралайзером или овощечисткой в длинную лапшу, длинные нити разрежь ножницами"
+    ],
+    [
+     "shrimp",
+     "очисти, удали кишечную вену, обсуши"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "lemon",
+     "сними цедру и отожми сок"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кухонное полотенце",
+     "t": "Разложи лапшу из цукини ({Q zucchini}) на полотенце и промокни сверху.",
+     "why": "Лишняя влага превратит соус в лужу на дне тарелки."
+    },
+    {
+     "tool": "Большая сковорода, щипцы",
+     "t": "Посоли и поперчи креветки ({Q shrimp}). Разогрей масло ({Q oil}) с хлопьями чили и выложи креветки в один слой. {FRY 3}",
+     "sub": [
+      "Через 1,5 мин переверни."
+     ],
+     "fire": "midhigh",
+     "ok": "Креветки розовые с обеих сторон и свернулись в букву «С»."
+    },
+    {
+     "t": "Переложи креветки на тарелку. Убавь огонь, растопи сливочное масло ({Q butter}) и прогрей чеснок ({Q garlic}) 30 секунд.",
+     "fire": "mid",
+     "ok": "Чеснок дал аромат, но не подрумянился.",
+     "warn": "Подгоревший чеснок горчит — тогда лучше начать заново."
+    },
+    {
+     "t": "Добавь черри ({Q cherry}) и готовь, пока они не начнут лопаться. {FRY 2}",
+     "fire": "mid"
+    },
+    {
+     "t": "Добавь лапшу из цукини, посоли и перемешивай щипцами 1–2 мин.",
+     "fire": "midhigh",
+     "ok": "Цукини горячие, но ещё упругие и чуть хрустят.",
+     "warn": "Не дольше 2 мин: переваренные цукини раскисают и пускают воду."
+    },
+    {
+     "t": "Верни креветки, влей сок лимона ({Q lemon}), добавь цедру и петрушку ({Q parsley}), перемешай и сразу подавай."
+    }
+   ],
+   "fix": "На дне много жидкости — переложи лапшу щипцами, а сок оставь в сковороде. Пресно — щепотка соли и ещё немного лимона.",
+   "swap": "Креветки — кубиками курицы (жарь 6–7 мин). Сливочное масло — оливковым, тогда блюдо без молочного. Половину цукини можно заменить рисовой лапшой."
+  },
+  "en": {
+   "prep": [
+    [
+     "zucchini",
+     "spiralize or cut into long ribbons with a peeler; snip very long strands with scissors"
+    ],
+    [
+     "shrimp",
+     "peel, devein and pat dry"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "lemon",
+     "zest and juice"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kitchen towel",
+     "t": "Spread the zucchini noodles ({Q zucchini}) on a towel and blot the top.",
+     "why": "Extra moisture turns the sauce into a puddle at the bottom of the plate."
+    },
+    {
+     "tool": "Large skillet, tongs",
+     "t": "Season the shrimp ({Q shrimp}) with salt and pepper. Heat the oil ({Q oil}) with the chili flakes and add the shrimp in a single layer. {FRY 3}",
+     "sub": [
+      "Turn them after 1½ minutes."
+     ],
+     "fire": "midhigh",
+     "ok": "The shrimp are pink on both sides and curled into a C."
+    },
+    {
+     "t": "Move the shrimp to a plate. Lower the heat, melt the butter ({Q butter}) and cook the garlic ({Q garlic}) for 30 seconds.",
+     "fire": "mid",
+     "ok": "The garlic is fragrant but not browned.",
+     "warn": "Burnt garlic turns bitter — better to start that step again."
+    },
+    {
+     "t": "Add the cherry tomatoes ({Q cherry}) and cook until they begin to burst. {FRY 2}",
+     "fire": "mid"
+    },
+    {
+     "t": "Add the zucchini noodles, season with salt and toss with tongs for 1–2 minutes.",
+     "fire": "midhigh",
+     "ok": "The zucchini is hot but still firm with a little bite.",
+     "warn": "No longer than 2 minutes: overcooked zucchini goes limp and watery."
+    },
+    {
+     "t": "Return the shrimp, add the lemon juice ({Q lemon}), zest and parsley ({Q parsley}), toss and serve at once."
+    }
+   ],
+   "fix": "Lots of liquid in the pan — lift the noodles out with tongs and leave the juices behind. Bland — a pinch of salt and a little more lemon.",
+   "swap": "Shrimp — diced chicken (cook 6–7 minutes). Butter — olive oil for a dairy-free version. Half the zucchini can be replaced with rice noodles."
+  },
+  "de": {
+   "prep": [
+    [
+     "zucchini",
+     "mit Spiralschneider oder Sparschäler in lange Nudeln schneiden, sehr lange Fäden mit der Schere kürzen"
+    ],
+    [
+     "shrimp",
+     "schälen, Darm entfernen, trocken tupfen"
+    ],
+    [
+     "garlic",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "lemon",
+     "Schale abreiben, Saft auspressen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Küchentuch",
+     "t": "Die Zucchini-Nudeln ({Q zucchini}) auf einem Tuch ausbreiten und von oben trocken tupfen.",
+     "why": "Zu viel Feuchtigkeit sammelt sich sonst als Pfütze im Teller."
+    },
+    {
+     "tool": "Große Pfanne, Küchenzange",
+     "t": "Die Garnelen ({Q shrimp}) salzen und pfeffern. Das Öl ({Q oil}) mit den Chiliflocken erhitzen und die Garnelen in einer Lage hineingeben. {FRY 3}",
+     "sub": [
+      "Nach 1½ Minuten wenden."
+     ],
+     "fire": "midhigh",
+     "ok": "Die Garnelen sind auf beiden Seiten rosa und zu einem C gebogen."
+    },
+    {
+     "t": "Die Garnelen auf einen Teller geben. Die Hitze reduzieren, die Butter ({Q butter}) schmelzen und den Knoblauch ({Q garlic}) 30 Sekunden anschwitzen.",
+     "fire": "mid",
+     "ok": "Der Knoblauch duftet, ist aber nicht gebräunt.",
+     "warn": "Verbrannter Knoblauch wird bitter — dann diesen Schritt lieber neu beginnen."
+    },
+    {
+     "t": "Die Kirschtomaten ({Q cherry}) zugeben und braten, bis sie aufplatzen. {FRY 2}",
+     "fire": "mid"
+    },
+    {
+     "t": "Die Zucchini-Nudeln zugeben, salzen und mit der Zange 1–2 Minuten schwenken.",
+     "fire": "midhigh",
+     "ok": "Die Zucchini sind heiß, aber noch bissfest.",
+     "warn": "Nicht länger als 2 Minuten: Übergarte Zucchini werden schlaff und wässrig."
+    },
+    {
+     "t": "Die Garnelen zurückgeben, Zitronensaft ({Q lemon}), Abrieb und Petersilie ({Q parsley}) zugeben, durchschwenken und sofort servieren."
+    }
+   ],
+   "fix": "Viel Flüssigkeit in der Pfanne — die Nudeln mit der Zange herausheben, den Saft zurücklassen. Fad — eine Prise Salz und etwas mehr Zitrone.",
+   "swap": "Garnelen — Hähnchenwürfel (6–7 Minuten braten). Butter — Olivenöl, dann ohne Milchprodukte. Die Hälfte der Zucchini kann durch Reisnudeln ersetzt werden."
+  }
+ },
+ "gf-smoked-salmon-potato-salad": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "вымой, крупные клубни разрежь на 4 части, мелкие — пополам"
+    ],
+    [
+     "cucumber",
+     "разрежь вдоль и нарежь полукружьями 5 мм"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими перьями и залей холодной водой на 5 мин"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "отожми сок"
+    ],
+    [
+     "smokedsalmon",
+     "нарежь или разорви на полоски шириной 2–3 см"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Нож входит в картофель легко, но кусочки не разваливаются.",
+     "par": "Пока картофель варится, сделай заправку и нарежь овощи."
+    },
+    {
+     "tool": "Миска, венчик или вилка",
+     "t": "Взбей горчицу ({Q mustard}), сок лимона ({Q lemon}), мёд ({Q honey}), щепотку соли и перца, затем тонкой струйкой влей масло ({Q oil}), продолжая взбивать.",
+     "ok": "Заправка однородная и слегка густая."
+    },
+    {
+     "tool": "Дуршлаг, большая миска",
+     "t": "Слей воду с картофеля, дай ему 1 мин обсохнуть в дуршлаге, крупные куски разрежь. Сразу перемешай с двумя третями заправки.",
+     "why": "Горячий картофель впитывает заправку, и салат получается вкусным изнутри, а не только сверху."
+    },
+    {
+     "t": "Дай остыть 5 мин, затем добавь огурец ({Q cucumber}), отжатый лук ({Q redonion}), каперсы ({Q capers}) и почти весь укроп ({Q dill}) и аккуратно перемешай.",
+     "why": "В горячем салате огурец и укроп сразу завянут."
+    },
+    {
+     "t": "Разложи сверху лосось ({Q smokedsalmon}), полей оставшейся заправкой, поперчи и посыпь оставшимся укропом. Подавай тёплым.",
+     "warn": "Лосось не перемешивай с горячим картофелем — он побелеет и станет жёстким."
+    }
+   ],
+   "fix": "Салат кажется сухим — добавь ложку масла и каплю лимона. Слишком кисло — щепотку мёда.",
+   "swap": "Копчёный лосось — горячего копчения (разбери на хлопья) или запечённым лососем. Каперсы — мелко нарезанными корнишонами. Укроп — зелёным луком."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub; quarter large ones, halve small ones"
+    ],
+    [
+     "cucumber",
+     "halve lengthwise and slice into 5 mm half-moons"
+    ],
+    [
+     "redonion",
+     "slice thinly and soak in cold water for 5 minutes"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "juice"
+    ],
+    [
+     "smokedsalmon",
+     "cut or tear into 2–3 cm strips"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt it and bring to a boil. {BOIL 15}",
+     "fire": "mid",
+     "ok": "A knife slides in easily but the pieces hold their shape.",
+     "par": "While the potatoes cook, make the dressing and slice the vegetables."
+    },
+    {
+     "tool": "Bowl, whisk or fork",
+     "t": "Whisk the mustard ({Q mustard}), lemon juice ({Q lemon}), honey ({Q honey}) and a pinch of salt and pepper, then drizzle in the oil ({Q oil}) while whisking.",
+     "ok": "The dressing is smooth and slightly thick."
+    },
+    {
+     "tool": "Colander, large bowl",
+     "t": "Drain the potatoes and let them steam dry in the colander for 1 minute; cut any large pieces. Toss at once with two thirds of the dressing.",
+     "why": "Hot potatoes soak up the dressing, so the salad is seasoned all the way through."
+    },
+    {
+     "t": "Let cool for 5 minutes, then add the cucumber ({Q cucumber}), drained onion ({Q redonion}), capers ({Q capers}) and most of the dill ({Q dill}) and fold together.",
+     "why": "In a hot salad the cucumber and dill wilt straight away."
+    },
+    {
+     "t": "Top with the salmon ({Q smokedsalmon}), drizzle with the rest of the dressing, add pepper and the remaining dill. Serve warm.",
+     "warn": "Don’t toss the salmon with the hot potatoes — it turns pale and firm."
+    }
+   ],
+   "fix": "Salad seems dry — add a spoonful of oil and a drop of lemon. Too sharp — a little more honey.",
+   "swap": "Smoked salmon — hot-smoked salmon (flaked) or leftover baked salmon. Capers — chopped gherkins. Dill — chives or spring onion."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "waschen; große Kartoffeln vierteln, kleine halbieren"
+    ],
+    [
+     "cucumber",
+     "längs halbieren und in 5 mm dicke Halbmonde schneiden"
+    ],
+    [
+     "redonion",
+     "in feine Streifen schneiden und 5 Minuten in kaltes Wasser legen"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "auspressen"
+    ],
+    [
+     "smokedsalmon",
+     "in 2–3 cm breite Streifen schneiden oder zupfen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 15}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht hinein, die Stücke zerfallen aber nicht.",
+     "par": "Während die Kartoffeln garen, das Dressing rühren und das Gemüse schneiden."
+    },
+    {
+     "tool": "Schüssel, Schneebesen oder Gabel",
+     "t": "Senf ({Q mustard}), Zitronensaft ({Q lemon}), Honig ({Q honey}), eine Prise Salz und Pfeffer verquirlen, dann das Öl ({Q oil}) unter Rühren einlaufen lassen.",
+     "ok": "Das Dressing ist glatt und leicht sämig."
+    },
+    {
+     "tool": "Sieb, große Schüssel",
+     "t": "Die Kartoffeln abgießen, 1 Minute im Sieb ausdampfen lassen, große Stücke kleiner schneiden. Sofort mit zwei Dritteln des Dressings mischen.",
+     "why": "Heiße Kartoffeln saugen das Dressing auf, so ist der Salat durch und durch gewürzt."
+    },
+    {
+     "t": "5 Minuten abkühlen lassen, dann Gurke ({Q cucumber}), abgetropfte Zwiebel ({Q redonion}), Kapern ({Q capers}) und den größten Teil des Dills ({Q dill}) vorsichtig unterheben.",
+     "why": "Im heißen Salat fallen Gurke und Dill sofort zusammen."
+    },
+    {
+     "t": "Den Lachs ({Q smokedsalmon}) darauflegen, mit dem restlichen Dressing beträufeln, pfeffern und mit dem übrigen Dill bestreuen. Lauwarm servieren.",
+     "warn": "Den Lachs nicht mit den heißen Kartoffeln mischen — er wird blass und fest."
+    }
+   ],
+   "fix": "Salat zu trocken — einen Löffel Öl und einen Spritzer Zitrone zugeben. Zu sauer — etwas mehr Honig.",
+   "swap": "Räucherlachs — Stremellachs (heiß geräuchert, gezupft) oder gebratener Lachs vom Vortag. Kapern — gehackte Gewürzgurken. Dill — Schnittlauch oder Frühlingszwiebel."
+  }
+ },
+ "gf-cod-chickpeas-tomatoes": {
+  "ru": {
+   "prep": [
+    [
+     "redonion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "olives",
+     "разрежь пополам"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "whitefish",
+     "обсуши бумажным полотенцем"
+    ],
+    [
+     "",
+     "Разогрей духовку до 200 °C, решётку поставь в середину."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Сковорода, которую можно ставить в духовку, лопатка",
+     "t": "Разогрей две трети масла ({Q oil 0.67}) и пассеруй лук ({Q redonion}). В последнюю минуту добавь чеснок ({Q garlic}). {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук мягкий, чеснок дал аромат."
+    },
+    {
+     "t": "Добавь черри ({Q cherry}) и щепотку соли. Готовь, слегка раздавливая лопаткой. {FRY 4}",
+     "fire": "mid",
+     "ok": "Помидоры лопнули и пустили сок, получился густой соус с кусочками."
+    },
+    {
+     "t": "Вмешай нут ({Q chickpeas}), оливки ({Q olives}), каперсы ({Q capers}), тимьян и перец. Попробуй и досоли.",
+     "warn": "Каперсы и оливки солёные — соли осторожно."
+    },
+    {
+     "tool": "Духовка, прихватки",
+     "t": "Утопи рыбу ({Q whitefish}) в овощах наполовину, посыпь солью и паприкой и сбрызни остальным маслом ({Q oil 0.33}). {BAKE 200 12}",
+     "ok": "Рыба непрозрачная и расслаивается вилкой, соус пузырится по краям.",
+     "warn": "Ручка сковороды после духовки горячая — накрой её прихваткой."
+    },
+    {
+     "t": "Сбрызни лимонным соком ({Q lemon}) и посыпь петрушкой ({Q parsley}). Подавай прямо в сковороде."
+    }
+   ],
+   "fix": "Соус жидковат — после того как вынешь рыбу, прогрей его на плите 2–3 мин. Филе тонкое — запекай 8–10 мин.",
+   "swap": "Треска — хеком, пикшей или морским окунем. Нут — белой фасолью. Тимьян — орегано. Для сытности подай с рисом или хлебом без глютена."
+  },
+  "en": {
+   "prep": [
+    [
+     "redonion",
+     "slice thinly"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "olives",
+     "halve"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "whitefish",
+     "pat dry with paper towels"
+    ],
+    [
+     "",
+     "Heat the oven to 200 °C with a rack in the middle."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Ovenproof skillet, spatula",
+     "t": "Heat two thirds of the oil ({Q oil 0.67}) and soften the onion ({Q redonion}), adding the garlic ({Q garlic}) for the last minute. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft and the garlic fragrant."
+    },
+    {
+     "t": "Add the cherry tomatoes ({Q cherry}) and a pinch of salt. Cook, pressing them lightly with the spatula. {FRY 4}",
+     "fire": "mid",
+     "ok": "The tomatoes have burst and turned into a chunky, juicy sauce."
+    },
+    {
+     "t": "Stir in the chickpeas ({Q chickpeas}), olives ({Q olives}), capers ({Q capers}), thyme and pepper. Taste for salt.",
+     "warn": "Capers and olives are salty — season carefully."
+    },
+    {
+     "tool": "Oven, oven gloves",
+     "t": "Nestle the fish ({Q whitefish}) halfway into the vegetables, sprinkle with salt and paprika and drizzle with the rest of the oil ({Q oil 0.33}). {BAKE 200 12}",
+     "ok": "The fish is opaque and flakes with a fork; the sauce is bubbling at the edges.",
+     "warn": "The skillet handle is hot after the oven — cover it with a cloth."
+    },
+    {
+     "t": "Squeeze over the lemon juice ({Q lemon}) and sprinkle with parsley ({Q parsley}). Serve straight from the pan."
+    }
+   ],
+   "fix": "Sauce too thin — lift out the fish and simmer the sauce on the hob for 2–3 minutes. Thin fillets — bake 8–10 minutes.",
+   "swap": "Cod — hake, haddock or sea bass. Chickpeas — white beans. Thyme — oregano. For a bigger meal, serve with rice or gluten-free bread."
+  },
+  "de": {
+   "prep": [
+    [
+     "redonion",
+     "in feine Halbringe schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "olives",
+     "halbieren"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "whitefish",
+     "mit Küchenpapier trocken tupfen"
+    ],
+    [
+     "",
+     "Den Backofen auf 200 °C vorheizen, Rost in die Mitte."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Ofenfeste Pfanne, Pfannenwender",
+     "t": "Zwei Drittel des Öls ({Q oil 0.67}) erhitzen und die Zwiebel ({Q redonion}) weich dünsten, in der letzten Minute den Knoblauch ({Q garlic}) zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, der Knoblauch duftet."
+    },
+    {
+     "t": "Kirschtomaten ({Q cherry}) und eine Prise Salz zugeben und braten, dabei leicht andrücken. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Tomaten sind aufgeplatzt und bilden eine stückige, saftige Soße."
+    },
+    {
+     "t": "Kichererbsen ({Q chickpeas}), Oliven ({Q olives}), Kapern ({Q capers}), Thymian und Pfeffer unterrühren. Abschmecken.",
+     "warn": "Kapern und Oliven sind salzig — vorsichtig salzen."
+    },
+    {
+     "tool": "Backofen, Topflappen",
+     "t": "Den Fisch ({Q whitefish}) zur Hälfte ins Gemüse betten, mit Salz und Paprika bestreuen und mit dem restlichen Öl ({Q oil 0.33}) beträufeln. {BAKE 200 12}",
+     "ok": "Der Fisch ist nicht mehr glasig und zerfällt auf Gabeldruck, die Soße blubbert am Rand.",
+     "warn": "Der Pfannengriff ist nach dem Ofen heiß — mit einem Tuch abdecken."
+    },
+    {
+     "t": "Mit Zitronensaft ({Q lemon}) beträufeln und mit Petersilie ({Q parsley}) bestreuen. Direkt in der Pfanne servieren."
+    }
+   ],
+   "fix": "Soße zu dünn — den Fisch herausnehmen und die Soße auf dem Herd 2–3 Minuten einkochen. Dünne Filets — nur 8–10 Minuten backen.",
+   "swap": "Kabeljau — Seehecht, Schellfisch oder Wolfsbarsch. Kichererbsen — weiße Bohnen. Thymian — Oregano. Für mehr Sättigung Reis oder glutenfreies Brot dazu."
+  }
+ },
+ "gf-salmon-rice-bowl": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет почти прозрачной"
+    ],
+    [
+     "ginger",
+     "очисти и мелко натри"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "chili",
+     "удали семена и мелко нарежь"
+    ],
+    [
+     "cucumber",
+     "разрежь вдоль и нарежь полукружьями"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой или натри на крупной тёрке"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками перед самой подачей"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "salmon",
+     "сними кожу, нарежь кубиками 2–3 см и обсуши"
+    ],
+    [
+     "lime",
+     "отожми сок"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) {ML 110} холодной воды, посоли и доведи до кипения. Убавь огонь до минимума, накрой и {BOIL 12}",
+     "fire": "min",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Пока рис варится, сделай заправку и нарежь овощи."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять под крышкой 5 мин."
+    },
+    {
+     "tool": "Маленькая миска, ложка",
+     "t": "Смешай сок лайма ({Q lime}), уксус ({Q vinegar}), мёд ({Q honey}), имбирь ({Q ginger}), чеснок ({Q garlic}), чили ({Q chili}), щепотку соли и почти всё масло ({Q oil 0.6}).",
+     "why": "Вместо соевого соуса вкус дают кислота лайма, сладость мёда и острота имбиря — и в нём нет глютена."
+    },
+    {
+     "tool": "Сковорода с антипригарным покрытием, щипцы",
+     "t": "Посоли лосось ({Q salmon}). Разогрей остальное масло ({Q oil 0.4}) и обжарь кубики, переворачивая щипцами. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Кубики подрумянились со всех сторон, внутри ещё сочные.",
+     "warn": "Не клади все кубики разом в маленькую сковороду — они пустят сок и не подрумянятся."
+    },
+    {
+     "t": "Сними с огня и сбрызни лосось ложкой заправки.",
+     "why": "На горячей рыбе мёд из заправки слегка карамелизуется."
+    },
+    {
+     "t": "Выложи рис в миску, рядом — лосось, огурец ({Q cucumber}), морковь ({Q carrot}) и авокадо ({Q avocado}). Полей заправкой и посыпь кунжутом ({Q sesame}) и зелёным луком ({Q greenonion})."
+    }
+   ],
+   "fix": "Заправка слишком кислая — добавь ещё немного мёда. Рис слипся — в следующий раз промывай дольше.",
+   "swap": "Лосось — креветками или тофу. Рис — киноа. Морковь — редисом или эдамаме. Если есть безглютеновый тамари, можно добавить ложку в заправку."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs almost clear"
+    ],
+    [
+     "ginger",
+     "peel and grate finely"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "chili",
+     "seed and chop finely"
+    ],
+    [
+     "cucumber",
+     "halve lengthwise and slice into half-moons"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks or coarsely grate"
+    ],
+    [
+     "avocado",
+     "slice just before serving"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "salmon",
+     "remove the skin, cut into 2–3 cm cubes and pat dry"
+    ],
+    [
+     "lime",
+     "juice"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Add {ML 110} cold water and some salt to the rice ({Q rice}) and bring to a boil. Turn the heat to the lowest setting, cover and {BOIL 12}",
+     "fire": "min",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "While the rice cooks, make the dressing and cut the vegetables."
+    },
+    {
+     "t": "Take the rice off the heat and let it stand covered for 5 minutes."
+    },
+    {
+     "tool": "Small bowl, spoon",
+     "t": "Mix the lime juice ({Q lime}), vinegar ({Q vinegar}), honey ({Q honey}), ginger ({Q ginger}), garlic ({Q garlic}), chili ({Q chili}), a pinch of salt and most of the oil ({Q oil 0.6}).",
+     "why": "Instead of soy sauce, the flavour comes from sharp lime, sweet honey and hot ginger — and there’s no hidden gluten."
+    },
+    {
+     "tool": "Nonstick skillet, tongs",
+     "t": "Salt the salmon ({Q salmon}). Heat the rest of the oil ({Q oil 0.4}) and sear the cubes, turning with tongs. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "The cubes are browned on all sides and still juicy inside.",
+     "warn": "Don’t crowd a small pan — the salmon will release liquid and won’t brown."
+    },
+    {
+     "t": "Take off the heat and drizzle a spoonful of dressing over the salmon.",
+     "why": "On hot fish the honey in the dressing lightly caramelises."
+    },
+    {
+     "t": "Spoon the rice into a bowl and arrange the salmon, cucumber ({Q cucumber}), carrot ({Q carrot}) and avocado ({Q avocado}) on top. Drizzle with dressing and sprinkle with sesame ({Q sesame}) and spring onion ({Q greenonion})."
+    }
+   ],
+   "fix": "Dressing too sharp — add a little more honey. Rice sticky — rinse it longer next time.",
+   "swap": "Salmon — shrimp or tofu. Rice — quinoa. Carrot — radish or edamame. If you have gluten-free tamari, a spoonful can go into the dressing."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser fast klar bleibt"
+    ],
+    [
+     "ginger",
+     "schälen und fein reiben"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "chili",
+     "entkernen und fein hacken"
+    ],
+    [
+     "cucumber",
+     "längs halbieren und in Halbmonde schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden oder grob raspeln"
+    ],
+    [
+     "avocado",
+     "erst kurz vor dem Servieren in Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "salmon",
+     "Haut entfernen, in 2–3 cm große Würfel schneiden und trocken tupfen"
+    ],
+    [
+     "lime",
+     "auspressen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 110} kaltem Wasser und etwas Salz aufkochen. Die Hitze auf die kleinste Stufe stellen, zudecken und {BOIL 12}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Während der Reis gart, das Dressing rühren und das Gemüse schneiden."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen und zugedeckt 5 Minuten ruhen lassen."
+    },
+    {
+     "tool": "Kleine Schüssel, Löffel",
+     "t": "Limettensaft ({Q lime}), Essig ({Q vinegar}), Honig ({Q honey}), Ingwer ({Q ginger}), Knoblauch ({Q garlic}), Chili ({Q chili}), eine Prise Salz und fast das ganze Öl ({Q oil 0.6}) verrühren.",
+     "why": "Statt Sojasoße sorgen saure Limette, süßer Honig und scharfer Ingwer für Geschmack — ganz ohne verstecktes Gluten."
+    },
+    {
+     "tool": "Beschichtete Pfanne, Küchenzange",
+     "t": "Den Lachs ({Q salmon}) salzen. Das restliche Öl ({Q oil 0.4}) erhitzen und die Würfel rundum anbraten, dabei mit der Zange wenden. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind rundum gebräunt und innen noch saftig.",
+     "warn": "Eine kleine Pfanne nicht überfüllen — sonst zieht der Lachs Saft und bräunt nicht."
+    },
+    {
+     "t": "Vom Herd nehmen und den Lachs mit einem Löffel Dressing beträufeln.",
+     "why": "Auf dem heißen Fisch karamellisiert der Honig im Dressing leicht."
+    },
+    {
+     "t": "Den Reis in eine Schüssel geben, Lachs, Gurke ({Q cucumber}), Möhre ({Q carrot}) und Avocado ({Q avocado}) darauf anrichten. Mit Dressing beträufeln und mit Sesam ({Q sesame}) und Frühlingszwiebel ({Q greenonion}) bestreuen."
+    }
+   ],
+   "fix": "Dressing zu sauer — etwas mehr Honig zugeben. Reis klebt — beim nächsten Mal länger waschen.",
+   "swap": "Lachs — Garnelen oder Tofu. Reis — Quinoa. Möhre — Radieschen oder Edamame. Wer glutenfreie Tamari hat, kann einen Löffel ins Dressing geben."
+  }
+ },
+ "gf-cobb-salad": {
+  "ru": {
+   "prep": [
+    [
+     "chicken",
+     "если филе толстое — разрежь вдоль на два тонких пласта, обсуши"
+    ],
+    [
+     "redonion",
+     "очень мелко наруби"
+    ],
+    [
+     "lettuce",
+     "промой, тщательно обсуши и нарежь полосками 2 см"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "cheese",
+     "раскроши вилкой"
+    ],
+    [
+     "",
+     "Вскипяти воду для яйца."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля, ложка",
+     "t": "Аккуратно опусти яйцо ({Q egg}) ложкой в кипящую воду. {BOIL 10}",
+     "fire": "mid",
+     "par": "Пока яйцо варится, пожарь курицу.",
+     "warn": "Холодное яйцо из холодильника может треснуть — опускай его медленно."
+    },
+    {
+     "t": "Переложи яйцо в холодную воду минимум на 5 мин.",
+     "why": "Резкое охлаждение останавливает варку, и скорлупа легко снимается."
+    },
+    {
+     "tool": "Сковорода, щипцы",
+     "t": "Посоли курицу ({Q chicken}), приправь паприкой и перцем. Разогрей треть масла ({Q oil 0.33}) и обжарь филе, перевернув один раз посередине. {FRY 10}",
+     "fire": "mid",
+     "ok": "Сок при надрезе в самой толстой части прозрачный, мясо белое."
+    },
+    {
+     "tool": "Доска, нож",
+     "t": "Переложи курицу на доску и дай отдохнуть 5 мин, затем нарежь кубиками 1,5 см.",
+     "why": "Если резать сразу, сок вытечет и курица будет суше."
+    },
+    {
+     "tool": "Банка с крышкой",
+     "t": "Положи в банку уксус ({Q vinegar}), горчицу ({Q mustard}), мёд ({Q honey}), лук ({Q redonion}), соль, перец и остальное масло ({Q oil 0.67}), закрой и энергично встряхни.",
+     "ok": "Заправка стала однородной и слегка мутной."
+    },
+    {
+     "t": "Очисти яйцо и нарежь кубиками, авокадо ({Q avocado}) — тоже кубиками.",
+     "warn": "Авокадо режь в последнюю очередь — он быстро темнеет."
+    },
+    {
+     "t": "Выложи салат ({Q lettuce}) на тарелку и разложи сверху рядами курицу, яйцо, авокадо, черри ({Q cherry}) и сыр ({Q cheese}). Полей заправкой прямо перед едой."
+    }
+   ],
+   "fix": "Заправка расслоилась — встряхни ещё раз. Курица сухая — в следующий раз разрежь филе на тонкие пласты и не пережаривай.",
+   "swap": "Голубой сыр — фетой или чеддером; без сыра салат будет без молочного. Курица — индейкой. Можно добавить хрустящую ветчину из индейки, как бекон в оригинале."
+  },
+  "en": {
+   "prep": [
+    [
+     "chicken",
+     "if thick, slice horizontally into two thin pieces; pat dry"
+    ],
+    [
+     "redonion",
+     "chop very finely"
+    ],
+    [
+     "lettuce",
+     "wash, dry thoroughly and cut into 2 cm strips"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "cheese",
+     "crumble with a fork"
+    ],
+    [
+     "",
+     "Bring water to a boil for the egg."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan, spoon",
+     "t": "Gently lower the egg ({Q egg}) into the boiling water with a spoon. {BOIL 10}",
+     "fire": "mid",
+     "par": "While the egg cooks, fry the chicken.",
+     "warn": "An egg straight from the fridge can crack — lower it slowly."
+    },
+    {
+     "t": "Transfer the egg to cold water for at least 5 minutes.",
+     "why": "Quick cooling stops the cooking and makes the shell easy to peel."
+    },
+    {
+     "tool": "Skillet, tongs",
+     "t": "Season the chicken ({Q chicken}) with salt, paprika and pepper. Heat a third of the oil ({Q oil 0.33}) and cook, turning once halfway through. {FRY 10}",
+     "fire": "mid",
+     "ok": "The juices run clear when you cut into the thickest part and the meat is white."
+    },
+    {
+     "tool": "Board, knife",
+     "t": "Move the chicken to a board and rest for 5 minutes, then cut into 1.5 cm cubes.",
+     "why": "Cut straight away, the juices run out and the chicken is drier."
+    },
+    {
+     "tool": "Jar with a lid",
+     "t": "Put the vinegar ({Q vinegar}), mustard ({Q mustard}), honey ({Q honey}), onion ({Q redonion}), salt, pepper and the rest of the oil ({Q oil 0.67}) in a jar, close and shake hard.",
+     "ok": "The dressing is smooth and slightly cloudy."
+    },
+    {
+     "t": "Peel and dice the egg; dice the avocado ({Q avocado}) too.",
+     "warn": "Cut the avocado last — it browns quickly."
+    },
+    {
+     "t": "Spread the lettuce ({Q lettuce}) on a plate and arrange the chicken, egg, avocado, cherry tomatoes ({Q cherry}) and cheese ({Q cheese}) in rows on top. Dress just before eating."
+    }
+   ],
+   "fix": "Dressing has separated — shake it again. Chicken dry — next time slice it thinner and don’t overcook.",
+   "swap": "Blue cheese — feta or cheddar; leave it out for a dairy-free salad. Chicken — turkey. Crisp-fried turkey ham can stand in for the bacon of the original."
+  },
+  "de": {
+   "prep": [
+    [
+     "chicken",
+     "dicke Filets waagerecht in zwei dünne Scheiben schneiden, trocken tupfen"
+    ],
+    [
+     "redonion",
+     "sehr fein hacken"
+    ],
+    [
+     "lettuce",
+     "waschen, gründlich trocknen und in 2 cm breite Streifen schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "cheese",
+     "mit einer Gabel zerbröckeln"
+    ],
+    [
+     "",
+     "Wasser für das Ei aufkochen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Das Ei ({Q egg}) mit einem Löffel vorsichtig ins kochende Wasser legen. {BOIL 10}",
+     "fire": "mid",
+     "par": "Während das Ei kocht, das Hähnchen braten.",
+     "warn": "Ein kühlschrankkaltes Ei kann platzen — langsam hineingleiten lassen."
+    },
+    {
+     "t": "Das Ei mindestens 5 Minuten in kaltes Wasser legen.",
+     "why": "Das schnelle Abkühlen stoppt das Garen, und die Schale lässt sich leicht lösen."
+    },
+    {
+     "tool": "Pfanne, Küchenzange",
+     "t": "Das Hähnchen ({Q chicken}) mit Salz, Paprika und Pfeffer würzen. Ein Drittel des Öls ({Q oil 0.33}) erhitzen und das Fleisch braten, nach der Hälfte der Zeit einmal wenden. {FRY 10}",
+     "fire": "mid",
+     "ok": "Beim Anschneiden der dicksten Stelle tritt klarer Saft aus, das Fleisch ist weiß."
+    },
+    {
+     "tool": "Brett, Messer",
+     "t": "Das Hähnchen auf ein Brett legen, 5 Minuten ruhen lassen und in 1,5 cm große Würfel schneiden.",
+     "why": "Sofort angeschnitten, läuft der Saft aus und das Fleisch wird trockener."
+    },
+    {
+     "tool": "Schraubglas",
+     "t": "Essig ({Q vinegar}), Senf ({Q mustard}), Honig ({Q honey}), Zwiebel ({Q redonion}), Salz, Pfeffer und das restliche Öl ({Q oil 0.67}) in ein Glas geben, verschließen und kräftig schütteln.",
+     "ok": "Die Vinaigrette ist gebunden und leicht trüb."
+    },
+    {
+     "t": "Das Ei pellen und würfeln, die Avocado ({Q avocado}) ebenfalls würfeln.",
+     "warn": "Die Avocado zuletzt schneiden — sie wird schnell braun."
+    },
+    {
+     "t": "Den Salat ({Q lettuce}) auf einem Teller verteilen und Hähnchen, Ei, Avocado, Kirschtomaten ({Q cherry}) und Käse ({Q cheese}) in Reihen darauflegen. Erst kurz vor dem Essen mit der Vinaigrette beträufeln."
+    }
+   ],
+   "fix": "Vinaigrette hat sich getrennt — noch einmal schütteln. Hähnchen trocken — beim nächsten Mal dünner schneiden und nicht zu lange braten.",
+   "swap": "Blauschimmelkäse — Feta oder Cheddar; ohne Käse ist der Salat milchfrei. Hähnchen — Pute. Knusprig gebratener Putenschinken ersetzt den Speck des Originals."
+  }
+ }
+}

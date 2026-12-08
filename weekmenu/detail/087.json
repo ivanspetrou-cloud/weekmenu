@@ -1,0 +1,1782 @@
+{
+ "vq-egg-fried-rice": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "если нет вчерашнего риса — промой до прозрачной воды"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "carrot",
+     "нарежь мелким кубиком 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками, белую и зелёную части отдельно"
+    ],
+    [
+     "peas",
+     "если замороженный — оставь при комнатной температуре, пока режешь овощи"
+    ],
+    [
+     "egg",
+     "взбей со щепоткой соли"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с крышкой, большая тарелка",
+     "t": "Если готового риса нет: залей рис ({Q rice}) водой ({ML 120}), посоли, доведи до кипения и накрой крышкой. {BOIL 12} Разложи рис тонким слоем на тарелке и дай остыть минимум 10 мин.",
+     "fire": "low",
+     "why": "Горячий свежий рис влажный и слипается в воке в кашу; остывший и подсохший жарится отдельными зёрнами.",
+     "par": "Пока рис остывает, нарежь овощи."
+    },
+    {
+     "tool": "Вок или большая сковорода, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) в воке до лёгкого дымка, влей яйца ({Q egg}) и помешивай лопаткой.",
+     "fire": "high",
+     "ok": "Яйца схватились крупными хлопьями, но ещё влажные.",
+     "why": "Если доводить яйца до сухости здесь, после второго прогрева они станут резиновыми."
+    },
+    {
+     "t": "Переложи яйца на тарелку. Влей оставшееся масло ({Q oil 0.5}) и обжарь лук ({Q onion}), морковь ({Q carrot}) и белую часть зелёного лука, в последние 30 секунд добавь чеснок ({Q garlic}). {FRY 3}",
+     "fire": "high",
+     "ok": "Лук начал прозрачнеть, морковь слегка смягчилась, чеснок дал аромат."
+    },
+    {
+     "t": "Добавь рис и горошек ({Q peas}) и жарь, разбивая комки лопаткой. {FRY 4}",
+     "sub": [
+      "Дай рису полежать неподвижно 20–30 секунд, затем перемешай — так он подрумянится."
+     ],
+     "fire": "high",
+     "ok": "Рис горячий, зёрна отдельные и слегка потрескивают."
+    },
+    {
+     "t": "Влей соевый соус ({Q soy}) по краю вока, верни яйца, поперчи и перемешай, разбивая яйца на кусочки. Сними с огня, посыпь зелёной частью лука ({Q greenonion}).",
+     "why": "Соус, попавший на горячий край вока, карамелизуется и даёт характерный «дымный» вкус.",
+     "warn": "Попробуй перед подачей — соевый соус солёный, соль добавляй только при необходимости."
+    }
+   ],
+   "fix": "Рис слипается — в следующий раз дай ему остыть дольше или используй вчерашний. Сухо — сбрызни 1–2 ст. л. воды и прогрей ещё минуту.",
+   "swap": "Горошек и морковь — замороженной овощной смесью. Можно добавить кукурузу или нарезанный болгарский перец вместе с луком. Капля кунжутного масла в конце — для аромата."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "if you have no leftover rice, rinse until the water runs clear"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "carrot",
+     "cut into small 5 mm dice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "slice, keeping whites and greens apart"
+    ],
+    [
+     "peas",
+     "if frozen, leave out at room temperature while you chop"
+    ],
+    [
+     "egg",
+     "beat with a pinch of salt"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan with lid, large plate",
+     "t": "If you have no cooked rice: add water ({ML 120}) and a little salt to the rice ({Q rice}), bring to a boil and cover. {BOIL 12} Spread the rice thinly on a plate and let it cool for at least 10 minutes.",
+     "fire": "low",
+     "why": "Fresh hot rice is moist and turns to mush in the wok; cooled, slightly dried rice fries into separate grains.",
+     "par": "While the rice cools, chop the vegetables."
+    },
+    {
+     "tool": "Wok or large skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) in the wok until it just smokes, pour in the eggs ({Q egg}) and stir with a spatula.",
+     "fire": "high",
+     "ok": "The eggs have set into large curds but are still moist.",
+     "why": "Cooked dry now, they turn rubbery when reheated with the rice."
+    },
+    {
+     "t": "Tip the eggs onto a plate. Add the remaining oil ({Q oil 0.5}) and stir-fry the onion ({Q onion}), carrot ({Q carrot}) and spring onion whites, adding the garlic ({Q garlic}) for the last 30 seconds. {FRY 3}",
+     "fire": "high",
+     "ok": "The onion is turning translucent, the carrot has softened a little and the garlic is fragrant."
+    },
+    {
+     "t": "Add the rice and peas ({Q peas}) and stir-fry, breaking up clumps with the spatula. {FRY 4}",
+     "sub": [
+      "Let the rice sit undisturbed for 20–30 seconds before stirring so it picks up some colour."
+     ],
+     "fire": "high",
+     "ok": "The rice is hot, the grains are separate and crackling slightly."
+    },
+    {
+     "t": "Pour the soy sauce ({Q soy}) around the edge of the wok, return the eggs, season with pepper and toss, breaking the egg into pieces. Take off the heat and scatter over the spring onion greens ({Q greenonion}).",
+     "why": "Soy sauce hitting the hot wok edge caramelises and gives that smoky fried-rice flavour.",
+     "warn": "Taste before serving — soy sauce is salty, so add salt only if needed."
+    }
+   ],
+   "fix": "Rice clumps — next time let it cool longer or use leftover rice. Too dry — sprinkle over 1–2 tbsp water and toss for another minute.",
+   "swap": "Peas and carrot — frozen mixed vegetables. Corn or diced bell pepper can go in with the onion. A drop of sesame oil at the end adds aroma."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "ohne Reis vom Vortag: waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "carrot",
+     "in kleine Würfel (5 mm) schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden, Weißes und Grünes getrennt"
+    ],
+    [
+     "peas",
+     "TK-Erbsen während des Schneidens bei Raumtemperatur liegen lassen"
+    ],
+    [
+     "egg",
+     "mit einer Prise Salz verquirlen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit Deckel, großer Teller",
+     "t": "Ohne gekochten Reis: den Reis ({Q rice}) mit Wasser ({ML 120}) und etwas Salz aufkochen und zudecken. {BOIL 12} Den Reis dünn auf einem Teller ausbreiten und mindestens 10 Minuten abkühlen lassen.",
+     "fire": "low",
+     "why": "Frischer, heißer Reis ist feucht und wird im Wok matschig; abgekühlter, leicht angetrockneter Reis brät körnig.",
+     "par": "Während der Reis abkühlt, das Gemüse schneiden."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) im Wok erhitzen, bis es leicht raucht, die Eier ({Q egg}) hineingießen und mit dem Pfannenwender rühren.",
+     "fire": "high",
+     "ok": "Die Eier sind zu großen Flocken gestockt, aber noch feucht.",
+     "why": "Jetzt trocken gegart, werden sie beim zweiten Erhitzen gummiartig."
+    },
+    {
+     "t": "Die Eier auf einen Teller geben. Das restliche Öl ({Q oil 0.5}) zugeben und Zwiebel ({Q onion}), Möhre ({Q carrot}) und das Weiße der Frühlingszwiebeln pfannenrühren, in den letzten 30 Sekunden den Knoblauch ({Q garlic}) zugeben. {FRY 3}",
+     "fire": "high",
+     "ok": "Die Zwiebel wird glasig, die Möhre ist leicht weich, der Knoblauch duftet."
+    },
+    {
+     "t": "Reis und Erbsen ({Q peas}) zugeben und unter Rühren braten, Klumpen mit dem Pfannenwender auflösen. {FRY 4}",
+     "sub": [
+      "Den Reis 20–30 Sekunden liegen lassen, bevor man rührt — so bekommt er etwas Farbe."
+     ],
+     "fire": "high",
+     "ok": "Der Reis ist heiß, die Körner sind locker und knistern leicht."
+    },
+    {
+     "t": "Sojasoße ({Q soy}) am Wokrand angießen, die Eier zurückgeben, pfeffern und durchschwenken, dabei das Ei zerteilen. Vom Herd nehmen und mit dem Grün der Frühlingszwiebeln ({Q greenonion}) bestreuen.",
+     "why": "Am heißen Wokrand karamellisiert die Sojasoße und gibt das typische Röstaroma.",
+     "warn": "Vor dem Servieren abschmecken — Sojasoße ist salzig, nur bei Bedarf nachsalzen."
+    }
+   ],
+   "fix": "Reis klebt — beim nächsten Mal länger abkühlen lassen oder Reis vom Vortag nehmen. Zu trocken — 1–2 EL Wasser darübersprenkeln und noch eine Minute schwenken.",
+   "swap": "Erbsen und Möhre — TK-Gemüsemischung. Mais oder gewürfelte Paprika können mit der Zwiebel in den Wok. Ein paar Tropfen Sesamöl zum Schluss geben Aroma."
+  }
+ },
+ "vq-egg-veg-noodles": {
+  "ru": {
+   "prep": [
+    [
+     "cabbage",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "carrot",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "bellpepper",
+     "нарежь тонкими полосками"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и мелко наруби"
+    ],
+    [
+     "greenonion",
+     "нарежь, белую и зелёную части отдельно"
+    ],
+    [
+     "egg",
+     "взбей со щепоткой соли"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая миска",
+     "t": "Смешай соевый соус ({Q soy}), мёд ({Q honey}), уксус ({Q vinegar}), щепотку хлопьев чили и 2 ст. л. воды.",
+     "why": "Соус, смешанный заранее, вливается одним движением — в воке на сильном огне нет времени отмерять."
+    },
+    {
+     "tool": "Большая кастрюля, дуршлаг",
+     "t": "Отвари лапшу ({Q noodles}) на минуту меньше, чем указано на упаковке. Промой холодной водой, откинь и сбрызни каплей масла.",
+     "fire": "high",
+     "why": "Лапша дойдёт в воке; промывка смывает крахмал, и она не слипнется."
+    },
+    {
+     "tool": "Вок или большая сковорода, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.3}) в воке, влей яйца ({Q egg}) и помешивай, пока они не схватятся мягкими хлопьями. Переложи на тарелку.",
+     "fire": "mid",
+     "why": "Если влить яйца прямо в лапшу, они обволокут её мутной плёнкой — отдельно получаются красивые кусочки."
+    },
+    {
+     "t": "Влей остальное масло ({Q oil 0.7}), раскали и обжарь грибы ({Q mushrooms}) {FRY 2}. Добавь морковь ({Q carrot}) и перец ({Q bellpepper}) {FRY 2}, затем капусту ({Q cabbage}), чеснок ({Q garlic}), имбирь ({Q ginger}) и белую часть лука. {FRY 2}",
+     "sub": [
+      "Помешивай постоянно, не накрывай крышкой."
+     ],
+     "fire": "high",
+     "ok": "Капуста опала, но хрустит; грибы подрумянились."
+    },
+    {
+     "t": "Добавь лапшу и влей соус. Перемешивай щипцами. {FRY 2}",
+     "fire": "high",
+     "ok": "Соус впитался, на дне нет лужицы, лапша блестит."
+    },
+    {
+     "t": "Верни яйца, перемешай и посыпь зелёной частью лука ({Q greenonion}). Подавай сразу."
+    }
+   ],
+   "fix": "Лапша слиплась — промой её ещё раз горячей водой и хорошо стряхни. Пресно — добавь ложку соевого соуса или каплю уксуса.",
+   "swap": "Пшеничную лапшу — удоном или спагетти. Капусту — пекинской или брокколи. Мёд — сахаром. Для остроты — больше хлопьев чили."
+  },
+  "en": {
+   "prep": [
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "carrot",
+     "cut into thin strips"
+    ],
+    [
+     "bellpepper",
+     "cut into thin strips"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "ginger",
+     "peel and chop finely"
+    ],
+    [
+     "greenonion",
+     "slice, whites and greens apart"
+    ],
+    [
+     "egg",
+     "beat with a pinch of salt"
+    ],
+    [
+     "",
+     "Put a large pot of water on to boil."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small bowl",
+     "t": "Mix the soy sauce ({Q soy}), honey ({Q honey}), vinegar ({Q vinegar}), a pinch of chilli flakes and 2 tbsp water.",
+     "why": "A ready-mixed sauce goes in at once — there’s no time to measure over high heat."
+    },
+    {
+     "tool": "Large pot, colander",
+     "t": "Cook the noodles ({Q noodles}) for 1 minute less than the packet says. Rinse under cold water, drain and toss with a drop of oil.",
+     "fire": "high",
+     "why": "They finish cooking in the wok; rinsing removes starch so they don’t stick together."
+    },
+    {
+     "tool": "Wok or large skillet, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.3}) in the wok, pour in the eggs ({Q egg}) and stir until they set into soft curds. Tip onto a plate.",
+     "fire": "mid",
+     "why": "Eggs poured straight onto the noodles coat them in a cloudy film; cooked separately they stay in nice pieces."
+    },
+    {
+     "t": "Add the rest of the oil ({Q oil 0.7}), get it very hot and fry the mushrooms ({Q mushrooms}) {FRY 2}. Add the carrot ({Q carrot}) and pepper ({Q bellpepper}) {FRY 2}, then the cabbage ({Q cabbage}), garlic ({Q garlic}), ginger ({Q ginger}) and spring onion whites. {FRY 2}",
+     "sub": [
+      "Keep stirring and don’t cover the pan."
+     ],
+     "fire": "high",
+     "ok": "The cabbage has wilted but still has bite; the mushrooms are browned."
+    },
+    {
+     "t": "Add the noodles and pour in the sauce. Toss with tongs. {FRY 2}",
+     "fire": "high",
+     "ok": "The sauce is absorbed, no puddle in the pan, and the noodles look glossy."
+    },
+    {
+     "t": "Return the eggs, toss and scatter over the spring onion greens ({Q greenonion}). Serve at once."
+    }
+   ],
+   "fix": "Noodles stuck together — rinse again under hot water and shake well. Bland — add a spoonful of soy sauce or a dash of vinegar.",
+   "swap": "Wheat noodles — udon or spaghetti. Cabbage — Chinese cabbage or broccoli. Honey — sugar. More chilli flakes for heat."
+  },
+  "de": {
+   "prep": [
+    [
+     "cabbage",
+     "fein schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und fein hacken"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden, Weißes und Grünes getrennt"
+    ],
+    [
+     "egg",
+     "mit einer Prise Salz verquirlen"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleine Schüssel",
+     "t": "Sojasoße ({Q soy}), Honig ({Q honey}), Essig ({Q vinegar}), eine Prise Chiliflocken und 2 EL Wasser verrühren.",
+     "why": "Fertig angerührt kommt die Soße auf einmal in den Wok — bei starker Hitze ist keine Zeit zum Abmessen."
+    },
+    {
+     "tool": "Großer Topf, Sieb",
+     "t": "Die Nudeln ({Q noodles}) 1 Minute kürzer als angegeben kochen. Kalt abspülen, abtropfen lassen und mit ein paar Tropfen Öl mischen.",
+     "fire": "high",
+     "why": "Sie garen im Wok fertig; durch das Abspülen kleben sie nicht zusammen."
+    },
+    {
+     "tool": "Wok oder große Pfanne, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.3}) im Wok erhitzen, die Eier ({Q egg}) hineingießen und rühren, bis sie zu weichen Flocken stocken. Auf einen Teller geben.",
+     "fire": "mid",
+     "why": "Direkt über die Nudeln gegossen, überzieht das Ei sie trüb; separat gebraten bleibt es in schönen Stücken."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.7}) stark erhitzen und die Pilze ({Q mushrooms}) braten {FRY 2}. Möhre ({Q carrot}) und Paprika ({Q bellpepper}) zugeben {FRY 2}, dann Kohl ({Q cabbage}), Knoblauch ({Q garlic}), Ingwer ({Q ginger}) und das Weiße der Frühlingszwiebeln. {FRY 2}",
+     "sub": [
+      "Ständig rühren, nicht zudecken."
+     ],
+     "fire": "high",
+     "ok": "Der Kohl ist zusammengefallen, aber noch knackig; die Pilze sind gebräunt."
+    },
+    {
+     "t": "Die Nudeln zugeben und die Soße angießen. Mit einer Zange schwenken. {FRY 2}",
+     "fire": "high",
+     "ok": "Die Soße ist aufgesogen, keine Pfütze mehr, die Nudeln glänzen."
+    },
+    {
+     "t": "Die Eier zurückgeben, durchschwenken und mit dem Grün der Frühlingszwiebeln ({Q greenonion}) bestreuen. Sofort servieren."
+    }
+   ],
+   "fix": "Nudeln kleben — noch einmal heiß abspülen und gut abschütteln. Fad — einen Löffel Sojasoße oder einen Spritzer Essig zugeben.",
+   "swap": "Weizennudeln — Udon oder Spaghetti. Weißkohl — Chinakohl oder Brokkoli. Honig — Zucker. Für mehr Schärfe mehr Chiliflocken."
+  }
+ },
+ "vq-palak-paneer": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "spinach",
+     "промой, толстые стебли удали"
+    ],
+    [
+     "paneer",
+     "нарежь кубиками 2 см и залей горячей подсоленной водой на 10 мин"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chili",
+     "удали семена"
+    ],
+    [
+     "",
+     "Приготовь миску ледяной воды. Вскипяти большую кастрюлю воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 100}), посоли, доведи до кипения и накрой. {BOIL 12} Сними с огня и не открывай крышку.",
+     "fire": "low",
+     "par": "Пока рис варится, займись шпинатом и соусом."
+    },
+    {
+     "tool": "Большая кастрюля, шумовка, миска со льдом",
+     "t": "Опусти шпинат ({Q spinach}) в кипящую воду на 1–2 мин, затем сразу переложи шумовкой в ледяную воду. Слегка отожми.",
+     "fire": "high",
+     "ok": "Листья опали и стали ярко-зелёными.",
+     "why": "Ледяная вода останавливает варку — шпинат сохранит цвет и не будет горчить."
+    },
+    {
+     "tool": "Блендер",
+     "t": "Измельчи шпинат с кешью ({Q cashew}), чили ({Q chili}) и 3–4 ст. л. воды. {BLEND}",
+     "ok": "Пюре гладкое, без кусочков листьев."
+    },
+    {
+     "tool": "Сотейник или глубокая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), прогрей зиру 30 секунд, затем добавь лук ({Q onion}) и обжарь. {FRY 6} Добавь чеснок ({Q garlic}) и имбирь ({Q ginger}) и жарь минуту.",
+     "fire": "mid",
+     "ok": "Лук золотистый, чеснок и имбирь дали аромат."
+    },
+    {
+     "t": "Добавь помидор ({Q tomato}), куркуму и соль. {FRY 4}",
+     "fire": "mid",
+     "ok": "Помидор разварился в кашицу, масло начинает отделяться по краям."
+    },
+    {
+     "t": "Влей шпинатное пюре и 3–4 ст. л. воды и прогрей, помешивая, 2–3 мин.",
+     "fire": "low",
+     "ok": "Соус по краям побулькивает и остаётся ярко-зелёным.",
+     "warn": "Не вари шпинат дольше — соус потемнеет и станет горьким."
+    },
+    {
+     "t": "Слей воду с панира ({Q paneer}), добавь его в соус вместе с гарам масалой и сливками ({Q cream}), осторожно перемешай и прогрей 2 мин. Подавай с рисом.",
+     "fire": "low",
+     "why": "Панир только прогревается — если его варить, он становится резиновым."
+    }
+   ],
+   "fix": "Соус густой — добавь немного горячей воды. Горчит — добавь ещё ложку сливок и щепотку сахара. Пресно — соль и капля лимонного сока.",
+   "swap": "Панир — адыгейским сыром или обжаренным тофу. Сливки — йогуртом (добавь вне огня). Кешью можно не класть — соус будет менее кремовым. Рис — лепёшкой."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "spinach",
+     "wash and remove thick stems"
+    ],
+    [
+     "paneer",
+     "cut into 2 cm cubes and cover with hot salted water for 10 minutes"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chili",
+     "deseed"
+    ],
+    [
+     "",
+     "Set out a bowl of iced water. Bring a large pot of water to a boil."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with lid",
+     "t": "Add water ({ML 100}) and salt to the rice ({Q rice}), bring to a boil and cover. {BOIL 12} Take off the heat and keep the lid on.",
+     "fire": "low",
+     "par": "While the rice cooks, do the spinach and sauce."
+    },
+    {
+     "tool": "Large pot, slotted spoon, bowl of ice water",
+     "t": "Drop the spinach ({Q spinach}) into the boiling water for 1–2 minutes, then lift it straight into the iced water with a slotted spoon. Squeeze lightly.",
+     "fire": "high",
+     "ok": "The leaves have wilted and turned bright green.",
+     "why": "Iced water stops the cooking so the spinach keeps its colour and doesn’t turn bitter."
+    },
+    {
+     "tool": "Blender",
+     "t": "Blend the spinach with the cashews ({Q cashew}), chilli ({Q chili}) and 3–4 tbsp water. {BLEND}",
+     "ok": "The purée is smooth with no bits of leaf."
+    },
+    {
+     "tool": "Sauté pan or deep skillet, spatula",
+     "t": "Heat the oil ({Q oil}), warm the cumin for 30 seconds, then add the onion ({Q onion}) and fry. {FRY 6} Add the garlic ({Q garlic}) and ginger ({Q ginger}) and cook for a minute.",
+     "fire": "mid",
+     "ok": "The onion is golden and the garlic and ginger are fragrant."
+    },
+    {
+     "t": "Add the tomato ({Q tomato}), turmeric and salt. {FRY 4}",
+     "fire": "mid",
+     "ok": "The tomato has collapsed into a paste and oil is starting to show at the edges."
+    },
+    {
+     "t": "Pour in the spinach purée and 3–4 tbsp water and heat, stirring, for 2–3 minutes.",
+     "fire": "low",
+     "ok": "The sauce bubbles at the edges and is still bright green.",
+     "warn": "Don’t cook it longer — the sauce darkens and turns bitter."
+    },
+    {
+     "t": "Drain the paneer ({Q paneer}) and add it with the garam masala and cream ({Q cream}); stir gently and heat for 2 minutes. Serve with the rice.",
+     "fire": "low",
+     "why": "Paneer only needs warming through — simmered, it turns rubbery."
+    }
+   ],
+   "fix": "Sauce too thick — add a little hot water. Bitter — another spoonful of cream and a pinch of sugar. Flat — salt and a squeeze of lemon.",
+   "swap": "Paneer — halloumi or fried tofu. Cream — yogurt, stirred in off the heat. Cashews can be left out; the sauce will be less creamy. Rice — naan or flatbread."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "spinach",
+     "waschen, dicke Stiele entfernen"
+    ],
+    [
+     "paneer",
+     "in 2 cm große Würfel schneiden und 10 Minuten in heißes Salzwasser legen"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chili",
+     "entkernen"
+    ],
+    [
+     "",
+     "Eine Schüssel Eiswasser bereitstellen. Einen großen Topf Wasser aufkochen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser ({ML 100}) und Salz aufkochen und zudecken. {BOIL 12} Vom Herd nehmen, Deckel geschlossen lassen.",
+     "fire": "low",
+     "par": "Während der Reis gart, Spinat und Soße zubereiten."
+    },
+    {
+     "tool": "Großer Topf, Schaumkelle, Schüssel mit Eiswasser",
+     "t": "Den Spinat ({Q spinach}) 1–2 Minuten ins kochende Wasser geben, dann mit der Schaumkelle direkt ins Eiswasser legen. Leicht ausdrücken.",
+     "fire": "high",
+     "ok": "Die Blätter sind zusammengefallen und leuchtend grün.",
+     "why": "Das Eiswasser stoppt das Garen — der Spinat bleibt grün und wird nicht bitter."
+    },
+    {
+     "tool": "Mixer",
+     "t": "Spinat mit Cashews ({Q cashew}), Chili ({Q chili}) und 3–4 EL Wasser pürieren. {BLEND}",
+     "ok": "Das Püree ist glatt, ohne Blattstücke."
+    },
+    {
+     "tool": "Schmorpfanne oder tiefe Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, den Kreuzkümmel 30 Sekunden anrösten, dann die Zwiebel ({Q onion}) zugeben und braten. {FRY 6} Knoblauch ({Q garlic}) und Ingwer ({Q ginger}) zugeben und eine Minute mitbraten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist goldbraun, Knoblauch und Ingwer duften."
+    },
+    {
+     "t": "Tomate ({Q tomato}), Kurkuma und Salz zugeben. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Tomate ist zu einer Paste zerfallen, am Rand tritt Öl aus."
+    },
+    {
+     "t": "Spinatpüree und 3–4 EL Wasser zugeben und unter Rühren 2–3 Minuten erhitzen.",
+     "fire": "low",
+     "ok": "Die Soße blubbert am Rand und ist noch leuchtend grün.",
+     "warn": "Nicht länger kochen — die Soße wird dunkel und bitter."
+    },
+    {
+     "t": "Den Paneer ({Q paneer}) abgießen und mit Garam Masala und Sahne ({Q cream}) zugeben, vorsichtig unterheben und 2 Minuten erhitzen. Mit dem Reis servieren.",
+     "fire": "low",
+     "why": "Paneer soll nur warm werden — gekocht wird er gummiartig."
+    }
+   ],
+   "fix": "Soße zu dick — etwas heißes Wasser zugeben. Bitter — noch einen Löffel Sahne und eine Prise Zucker. Fad — Salz und ein Spritzer Zitrone.",
+   "swap": "Paneer — Halloumi oder gebratener Tofu. Sahne — Joghurt, außerhalb der Hitze einrühren. Cashews kann man weglassen, die Soße wird dann weniger cremig. Reis — Naan oder Fladenbrot."
+  }
+ },
+ "vq-matar-paneer": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "paneer",
+     "нарежь кубиками 2 см и залей горячей подсоленной водой на 10 мин"
+    ],
+    [
+     "tomato",
+     "нарежь крупно"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "натри"
+    ],
+    [
+     "ginger",
+     "очисти и натри"
+    ],
+    [
+     "chili",
+     "удали семена, если не любишь остроту"
+    ],
+    [
+     "cilantro",
+     "наруби"
+    ],
+    [
+     "peas",
+     "если замороженный — залей горячей водой на 5 мин и слей"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 90}), посоли, доведи до кипения и накрой. {BOIL 12} Сними с огня и не открывай крышку.",
+     "fire": "low",
+     "par": "Пока рис варится, готовь соус."
+    },
+    {
+     "tool": "Блендер",
+     "t": "Измельчи помидоры ({Q tomato}) с кешью ({Q cashew}) и чили ({Q chili}). {BLEND}",
+     "ok": "Пюре гладкое, без кусочков кешью.",
+     "why": "Кешью делает соус кремовым и мягким без большого количества сливок."
+    },
+    {
+     "tool": "Сотейник или глубокая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}), прогрей зиру 30 секунд, затем добавь лук ({Q onion}). {FRY 7} Добавь чеснок ({Q garlic}) и имбирь ({Q ginger}) и жарь минуту.",
+     "fire": "mid",
+     "ok": "Лук ровного золотистого цвета, чеснок и имбирь дали аромат.",
+     "why": "Хорошо обжаренный лук даёт соусу сладость и глубину."
+    },
+    {
+     "t": "Всыпь куркуму, кориандр и паприку и помешай 20 секунд. Влей томатное пюре, посоли и уваривай, часто помешивая. {FRY 7}",
+     "fire": "mid",
+     "ok": "Соус загустел, потемнел и по краям выступило масло.",
+     "warn": "Томатное пюре брызгается — держи огонь средним и прикрой сковороду наполовину."
+    },
+    {
+     "t": "Влей {ML 150} воды, добавь горошек ({Q peas}) и слитый панир ({Q paneer}). {STEW 5}",
+     "fire": "low",
+     "ok": "Горошек мягкий, соус обволакивает ложку."
+    },
+    {
+     "t": "Вмешай гарам масалу и сливки ({Q cream}), посыпь кинзой ({Q cilantro}). Подавай с рисом.",
+     "why": "Гарам масалу добавляют в конце — при долгой варке её аромат пропадает."
+    }
+   ],
+   "fix": "Соус кислый — добавь щепотку сахара. Слишком густой — немного горячей воды. Пресно — соль и ещё щепотка гарам масалы.",
+   "swap": "Панир — адыгейским сыром или тофу. Сливки — ложкой йогурта вне огня. Паприку — молотым кашмирским чили. Рис — лепёшкой."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "paneer",
+     "cut into 2 cm cubes and cover with hot salted water for 10 minutes"
+    ],
+    [
+     "tomato",
+     "chop roughly"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "grate"
+    ],
+    [
+     "ginger",
+     "peel and grate"
+    ],
+    [
+     "chili",
+     "deseed if you don’t like heat"
+    ],
+    [
+     "cilantro",
+     "chop"
+    ],
+    [
+     "peas",
+     "if frozen, cover with hot water for 5 minutes and drain"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with lid",
+     "t": "Add water ({ML 90}) and salt to the rice ({Q rice}), bring to a boil and cover. {BOIL 12} Take off the heat and keep the lid on.",
+     "fire": "low",
+     "par": "While the rice cooks, make the sauce."
+    },
+    {
+     "tool": "Blender",
+     "t": "Blend the tomatoes ({Q tomato}) with the cashews ({Q cashew}) and chilli ({Q chili}). {BLEND}",
+     "ok": "The purée is smooth with no bits of cashew.",
+     "why": "Cashews make the sauce creamy and mellow without a lot of cream."
+    },
+    {
+     "tool": "Sauté pan or deep skillet, spatula",
+     "t": "Heat the oil ({Q oil}), warm the cumin for 30 seconds, then add the onion ({Q onion}). {FRY 7} Add the garlic ({Q garlic}) and ginger ({Q ginger}) and cook for a minute.",
+     "fire": "mid",
+     "ok": "The onion is evenly golden and the garlic and ginger are fragrant.",
+     "why": "Well-browned onion gives the sauce sweetness and depth."
+    },
+    {
+     "t": "Add the turmeric, coriander and paprika and stir for 20 seconds. Pour in the tomato purée, add salt and cook, stirring often. {FRY 7}",
+     "fire": "mid",
+     "ok": "The sauce has thickened and darkened and oil shows at the edges.",
+     "warn": "The purée spits — keep the heat at medium and half-cover the pan."
+    },
+    {
+     "t": "Pour in {ML 150} water, add the peas ({Q peas}) and the drained paneer ({Q paneer}). {STEW 5}",
+     "fire": "low",
+     "ok": "The peas are tender and the sauce coats a spoon."
+    },
+    {
+     "t": "Stir in the garam masala and cream ({Q cream}) and scatter over the coriander ({Q cilantro}). Serve with the rice.",
+     "why": "Garam masala goes in at the end — long cooking dulls its aroma."
+    }
+   ],
+   "fix": "Sauce too sharp — a pinch of sugar. Too thick — a little hot water. Flat — salt and another pinch of garam masala.",
+   "swap": "Paneer — halloumi or tofu. Cream — a spoonful of yogurt, off the heat. Paprika — Kashmiri chilli powder. Rice — naan or flatbread."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "paneer",
+     "in 2 cm große Würfel schneiden und 10 Minuten in heißes Salzwasser legen"
+    ],
+    [
+     "tomato",
+     "grob würfeln"
+    ],
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "reiben"
+    ],
+    [
+     "ginger",
+     "schälen und reiben"
+    ],
+    [
+     "chili",
+     "entkernen, wer es mild mag"
+    ],
+    [
+     "cilantro",
+     "hacken"
+    ],
+    [
+     "peas",
+     "TK-Erbsen 5 Minuten in heißes Wasser legen und abgießen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) und Salz aufkochen und zudecken. {BOIL 12} Vom Herd nehmen, Deckel geschlossen lassen.",
+     "fire": "low",
+     "par": "Während der Reis gart, die Soße zubereiten."
+    },
+    {
+     "tool": "Mixer",
+     "t": "Tomaten ({Q tomato}) mit Cashews ({Q cashew}) und Chili ({Q chili}) pürieren. {BLEND}",
+     "ok": "Das Püree ist glatt, ohne Cashewstückchen.",
+     "why": "Cashews machen die Soße cremig und mild, ohne viel Sahne."
+    },
+    {
+     "tool": "Schmorpfanne oder tiefe Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen, den Kreuzkümmel 30 Sekunden anrösten, dann die Zwiebel ({Q onion}) zugeben. {FRY 7} Knoblauch ({Q garlic}) und Ingwer ({Q ginger}) zugeben und eine Minute mitbraten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist gleichmäßig goldbraun, Knoblauch und Ingwer duften.",
+     "why": "Gut gebräunte Zwiebel gibt der Soße Süße und Tiefe."
+    },
+    {
+     "t": "Kurkuma, Koriander und Paprikapulver zugeben und 20 Sekunden rühren. Das Tomatenpüree angießen, salzen und unter häufigem Rühren einkochen. {FRY 7}",
+     "fire": "mid",
+     "ok": "Die Soße ist dick und dunkler geworden, am Rand tritt Öl aus.",
+     "warn": "Das Püree spritzt — bei mittlerer Hitze garen und die Pfanne halb abdecken."
+    },
+    {
+     "t": "{ML 150} Wasser angießen, Erbsen ({Q peas}) und den abgegossenen Paneer ({Q paneer}) zugeben. {STEW 5}",
+     "fire": "low",
+     "ok": "Die Erbsen sind weich, die Soße überzieht einen Löffel."
+    },
+    {
+     "t": "Garam Masala und Sahne ({Q cream}) einrühren und mit Koriandergrün ({Q cilantro}) bestreuen. Mit dem Reis servieren.",
+     "why": "Garam Masala kommt zum Schluss dazu — langes Kochen nimmt ihm das Aroma."
+    }
+   ],
+   "fix": "Soße zu sauer — eine Prise Zucker. Zu dick — etwas heißes Wasser. Fad — Salz und noch eine Prise Garam Masala.",
+   "swap": "Paneer — Halloumi oder Tofu. Sahne — ein Löffel Joghurt, außerhalb der Hitze. Paprikapulver — Kaschmir-Chilipulver. Reis — Naan oder Fladenbrot."
+  }
+ },
+ "vq-veg-bibimbap": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой до прозрачной воды; лучше круглозёрный"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой"
+    ],
+    [
+     "zucchini",
+     "нарежь соломкой"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "spinach",
+     "промой и обсуши"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "sesame",
+     "обжарь на сухой сковороде до золотистого цвета"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 110}), посоли, доведи до кипения и накрой. {BOIL 12} Сними с огня и не открывай крышку 10 мин.",
+     "fire": "low",
+     "par": "Пока рис варится и доходит, готовь соус и овощи."
+    },
+    {
+     "tool": "Две маленькие миски",
+     "t": "Размешай мисо ({Q miso}), мёд ({Q honey}), щепотку хлопьев чили, треть соевого соуса ({Q soy 0.3}), несколько капель масла и 1–2 ст. л. воды. Огурец ({Q cucumber}) сбрызни уксусом ({Q vinegar}) и посоли.",
+     "why": "Мисо с чили и мёдом даёт похожий на кочхуджан сладко-острый солёный вкус."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей немного масла и обжарь морковь ({Q carrot}) со щепоткой соли {FRY 2}, отложи. Затем так же обжарь кабачок ({Q zucchini}) {FRY 3}, отложи.",
+     "fire": "mid",
+     "ok": "Овощи слегка смягчились, но хрустят.",
+     "why": "Каждый овощ жарят отдельно — так он сохраняет свой вкус и цвет."
+    },
+    {
+     "t": "Обжарь грибы ({Q mushrooms}) с половиной чеснока ({Q garlic 0.5}), в конце влей остаток соевого соуса ({Q soy 0.7}). {FRY 4} Отложи.",
+     "fire": "midhigh",
+     "ok": "Грибы подрумянились, соус впитался."
+    },
+    {
+     "t": "Брось шпинат ({Q spinach}) и остальной чеснок ({Q garlic 0.5}), помешивай, пока листья не опадут, — около минуты. Отожми лишний сок, заправь половиной кунжута ({Q sesame 0.5}) и щепоткой соли.",
+     "fire": "mid"
+    },
+    {
+     "t": "Протри сковороду, разогрей оставшееся масло, разбей яйцо ({Q egg}) и накрой крышкой. {FRY 3}",
+     "fire": "mid",
+     "ok": "Белок полностью схватился, желток блестит и дрожит.",
+     "why": "Жидкий желток при перемешивании становится частью соуса."
+    },
+    {
+     "tool": "Широкая миска",
+     "t": "Выложи рис в миску, вокруг — овощи и огурец кучками, в центр — яйцо. Посыпь зелёным луком ({Q greenonion}) и остальным кунжутом ({Q sesame 0.5}), полей соусом. Перемешай всё перед едой."
+    }
+   ],
+   "fix": "Соус слишком густой — добавь ложку воды. Слишком острый — больше мёда. Рис слишком влажный — дай ему постоять без крышки 5 мин.",
+   "swap": "Мисо с чили — 1 ст. л. кочхуджана, если он есть. Кабачок — ростками маша (бланшируй 1 мин). Шпинат — кейлом. Можно добавить кимчи."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse until the water runs clear; short-grain is best"
+    ],
+    [
+     "cucumber",
+     "slice into thin rounds"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks"
+    ],
+    [
+     "zucchini",
+     "cut into matchsticks"
+    ],
+    [
+     "mushrooms",
+     "slice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "spinach",
+     "wash and dry"
+    ],
+    [
+     "greenonion",
+     "slice"
+    ],
+    [
+     "sesame",
+     "toast in a dry pan until golden"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with lid",
+     "t": "Add water ({ML 110}) and salt to the rice ({Q rice}), bring to a boil and cover. {BOIL 12} Take off the heat and leave covered for 10 minutes.",
+     "fire": "low",
+     "par": "While the rice cooks and rests, make the sauce and vegetables."
+    },
+    {
+     "tool": "Two small bowls",
+     "t": "Mix the miso ({Q miso}), honey ({Q honey}), a pinch of chilli flakes, a third of the soy sauce ({Q soy 0.3}), a few drops of oil and 1–2 tbsp water. Toss the cucumber ({Q cucumber}) with the vinegar ({Q vinegar}) and a little salt.",
+     "why": "Miso with chilli and honey gives a sweet, spicy, salty flavour close to gochujang."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat a little oil and cook the carrot ({Q carrot}) with a pinch of salt {FRY 2}; set aside. Cook the zucchini ({Q zucchini}) the same way {FRY 3}; set aside.",
+     "fire": "mid",
+     "ok": "The vegetables are slightly softened but still crisp.",
+     "why": "Each vegetable is cooked separately so it keeps its own flavour and colour."
+    },
+    {
+     "t": "Cook the mushrooms ({Q mushrooms}) with half the garlic ({Q garlic 0.5}), adding the rest of the soy sauce ({Q soy 0.7}) at the end. {FRY 4} Set aside.",
+     "fire": "midhigh",
+     "ok": "The mushrooms are browned and the sauce absorbed."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}) and the remaining garlic ({Q garlic 0.5}) and stir until wilted, about a minute. Squeeze out excess liquid and season with half the sesame seeds ({Q sesame 0.5}) and a pinch of salt.",
+     "fire": "mid"
+    },
+    {
+     "t": "Wipe the pan, heat the remaining oil, crack in the egg ({Q egg}) and cover. {FRY 3}",
+     "fire": "mid",
+     "ok": "The white is fully set and the yolk is glossy and wobbly.",
+     "why": "The runny yolk becomes part of the sauce when you mix the bowl."
+    },
+    {
+     "tool": "Wide bowl",
+     "t": "Put the rice in a bowl, arrange the vegetables and cucumber around it in piles and set the egg in the middle. Sprinkle with the spring onion ({Q greenonion}) and the rest of the sesame ({Q sesame 0.5}) and drizzle with the sauce. Mix everything before eating."
+    }
+   ],
+   "fix": "Sauce too thick — add a spoonful of water. Too hot — more honey. Rice too wet — let it stand uncovered for 5 minutes.",
+   "swap": "Miso and chilli — 1 tbsp gochujang if you have it. Zucchini — bean sprouts, blanched for 1 minute. Spinach — kale. Kimchi is a great addition."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "waschen, bis das Wasser klar bleibt; am besten Rundkornreis"
+    ],
+    [
+     "cucumber",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "carrot",
+     "in feine Stifte schneiden"
+    ],
+    [
+     "zucchini",
+     "in Stifte schneiden"
+    ],
+    [
+     "mushrooms",
+     "in Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "spinach",
+     "waschen und trocknen"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "sesame",
+     "in einer trockenen Pfanne goldbraun rösten"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser ({ML 110}) und Salz aufkochen und zudecken. {BOIL 12} Vom Herd nehmen und 10 Minuten zugedeckt ruhen lassen.",
+     "fire": "low",
+     "par": "Während der Reis gart und ruht, Soße und Gemüse zubereiten."
+    },
+    {
+     "tool": "Zwei kleine Schüsseln",
+     "t": "Miso ({Q miso}), Honig ({Q honey}), eine Prise Chiliflocken, ein Drittel der Sojasoße ({Q soy 0.3}), ein paar Tropfen Öl und 1–2 EL Wasser verrühren. Die Gurke ({Q cucumber}) mit Essig ({Q vinegar}) und etwas Salz mischen.",
+     "why": "Miso mit Chili und Honig schmeckt süß-scharf-salzig, ähnlich wie Gochujang."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Etwas Öl erhitzen und die Möhre ({Q carrot}) mit einer Prise Salz braten {FRY 2}, beiseitestellen. Die Zucchini ({Q zucchini}) genauso braten {FRY 3}, beiseitestellen.",
+     "fire": "mid",
+     "ok": "Das Gemüse ist leicht weich, aber noch knackig.",
+     "why": "Jedes Gemüse wird einzeln gebraten und behält so Geschmack und Farbe."
+    },
+    {
+     "t": "Die Pilze ({Q mushrooms}) mit der Hälfte des Knoblauchs ({Q garlic 0.5}) braten, zum Schluss die restliche Sojasoße ({Q soy 0.7}) zugeben. {FRY 4} Beiseitestellen.",
+     "fire": "midhigh",
+     "ok": "Die Pilze sind gebräunt, die Soße ist aufgesogen."
+    },
+    {
+     "t": "Spinat ({Q spinach}) und restlichen Knoblauch ({Q garlic 0.5}) in die Pfanne geben und rühren, bis der Spinat zusammenfällt, etwa eine Minute. Ausdrücken und mit der Hälfte des Sesams ({Q sesame 0.5}) und einer Prise Salz würzen.",
+     "fire": "mid"
+    },
+    {
+     "t": "Die Pfanne auswischen, das restliche Öl erhitzen, das Ei ({Q egg}) hineinschlagen und zudecken. {FRY 3}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist ganz gestockt, das Eigelb glänzt und wackelt.",
+     "why": "Beim Durchmischen wird das flüssige Eigelb Teil der Soße."
+    },
+    {
+     "tool": "Breite Schale",
+     "t": "Den Reis in eine Schale geben, Gemüse und Gurke in Häufchen darum anrichten, das Ei in die Mitte setzen. Mit Frühlingszwiebel ({Q greenonion}) und restlichem Sesam ({Q sesame 0.5}) bestreuen und mit der Soße beträufeln. Vor dem Essen alles durchmischen."
+    }
+   ],
+   "fix": "Soße zu dick — einen Löffel Wasser zugeben. Zu scharf — mehr Honig. Reis zu feucht — 5 Minuten ohne Deckel stehen lassen.",
+   "swap": "Miso und Chili — 1 EL Gochujang, falls vorhanden. Zucchini — Mungbohnensprossen, 1 Minute blanchiert. Spinat — Grünkohl. Kimchi passt sehr gut dazu."
+  }
+ },
+ "vq-bean-quesadillas": {
+  "ru": {
+   "prep": [
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "corn",
+     "откинь на сито"
+    ],
+    [
+     "bellpepper",
+     "нарежь мелким кубиком"
+    ],
+    [
+     "greenonion",
+     "нарежь тонко"
+    ],
+    [
+     "chili",
+     "удали семена и нарежь тонко"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке"
+    ],
+    [
+     "lettuce",
+     "промой, обсуши и нарви"
+    ],
+    [
+     "tomato",
+     "нарежь дольками"
+    ],
+    [
+     "cucumber",
+     "нарежь полукружьями"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни половину фасоли ({Q blackbeans 0.5}) вилкой с зирой и щепоткой соли, смешай с остальной фасолью ({Q blackbeans 0.5}), кукурузой ({Q corn}), перцем ({Q bellpepper}), зелёным луком ({Q greenonion}) и чили ({Q chili}).",
+     "why": "Размятая фасоль склеивает начинку, и она не высыпается при переворачивании."
+    },
+    {
+     "tool": "Доска",
+     "t": "Посыпь половину каждой лепёшки ({Q tortilla}) третью сыра, выложи начинку, сверху — остальной сыр ({Q cheese}). Накрой второй половиной и слегка прижми.",
+     "why": "Сыр снизу и сверху работает как клей и держит обе стороны лепёшки."
+    },
+    {
+     "tool": "Большая сковорода, широкая лопатка",
+     "t": "Разогрей сухую сковороду и обжарь кесадильи, прижимая лопаткой. {FRY 5} Переверни один раз посередине.",
+     "fire": "mid",
+     "ok": "Лепёшка золотистая и хрустит, сыр по краям расплавился.",
+     "par": "Пока кесадильи жарятся, собери салат.",
+     "warn": "Если лепёшка темнеет быстрее, чем плавится сыр, — убавь огонь."
+    },
+    {
+     "tool": "Салатник",
+     "t": "Смешай салат ({Q lettuce}), помидор ({Q tomato}) и огурец ({Q cucumber}), заправь соком лайма ({Q lime}), маслом ({Q oil}), солью и перцем.",
+     "why": "Заправляй прямо перед подачей — иначе листья завянут."
+    },
+    {
+     "t": "Дай кесадильям полежать минуту, разрежь на 3 треугольника каждую и подавай со сметаной ({Q sourcream}) и салатом.",
+     "why": "За минуту сыр немного схватится и не вытечет при нарезке."
+    }
+   ],
+   "fix": "Начинка вываливается — клади меньше и прижимай лепёшку сразу после переворота. Сыр не плавится — накрой сковороду крышкой на минуту.",
+   "swap": "Чёрную фасоль — красной. Сыр — смесью чеддера и моцареллы. Сметану — греческим йогуртом. Добавь сальсу или авокадо."
+  },
+  "en": {
+   "prep": [
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "corn",
+     "drain"
+    ],
+    [
+     "bellpepper",
+     "dice finely"
+    ],
+    [
+     "greenonion",
+     "slice thinly"
+    ],
+    [
+     "chili",
+     "deseed and slice thinly"
+    ],
+    [
+     "cheese",
+     "grate coarsely"
+    ],
+    [
+     "lettuce",
+     "wash, dry and tear"
+    ],
+    [
+     "tomato",
+     "cut into wedges"
+    ],
+    [
+     "cucumber",
+     "slice into half-moons"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash half the beans ({Q blackbeans 0.5}) with a fork, the cumin and a pinch of salt, then mix with the rest of the beans ({Q blackbeans 0.5}), the corn ({Q corn}), pepper ({Q bellpepper}), spring onion ({Q greenonion}) and chilli ({Q chili}).",
+     "why": "The mashed beans bind the filling so it doesn’t spill out when you flip."
+    },
+    {
+     "tool": "Board",
+     "t": "Sprinkle a third of the cheese over half of each tortilla ({Q tortilla}), add the filling and top with the rest of the cheese ({Q cheese}). Fold over and press lightly.",
+     "why": "Cheese above and below acts as glue for both sides of the tortilla."
+    },
+    {
+     "tool": "Large skillet, wide spatula",
+     "t": "Heat a dry pan and cook the quesadillas, pressing with a spatula. {FRY 5} Flip once halfway.",
+     "fire": "mid",
+     "ok": "The tortilla is golden and crisp and the cheese has melted at the edges.",
+     "par": "While they cook, make the salad.",
+     "warn": "If the tortilla browns before the cheese melts, turn the heat down."
+    },
+    {
+     "tool": "Salad bowl",
+     "t": "Toss the lettuce ({Q lettuce}), tomato ({Q tomato}) and cucumber ({Q cucumber}) with the lime juice ({Q lime}), oil ({Q oil}), salt and pepper.",
+     "why": "Dress just before serving or the leaves wilt."
+    },
+    {
+     "t": "Let the quesadillas rest for a minute, cut each into 3 wedges and serve with the sour cream ({Q sourcream}) and salad.",
+     "why": "A minute’s rest lets the cheese set slightly so it doesn’t ooze out when you cut."
+    }
+   ],
+   "fix": "Filling falls out — use less and press the tortilla right after flipping. Cheese won’t melt — cover the pan for a minute.",
+   "swap": "Black beans — kidney beans. Cheese — a mix of cheddar and mozzarella. Sour cream — Greek yogurt. Add salsa or avocado."
+  },
+  "de": {
+   "prep": [
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "corn",
+     "abgießen"
+    ],
+    [
+     "bellpepper",
+     "fein würfeln"
+    ],
+    [
+     "greenonion",
+     "in feine Ringe schneiden"
+    ],
+    [
+     "chili",
+     "entkernen und in feine Ringe schneiden"
+    ],
+    [
+     "cheese",
+     "grob reiben"
+    ],
+    [
+     "lettuce",
+     "waschen, trocknen und zupfen"
+    ],
+    [
+     "tomato",
+     "in Spalten schneiden"
+    ],
+    [
+     "cucumber",
+     "in Halbscheiben schneiden"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Hälfte der Bohnen ({Q blackbeans 0.5}) mit Kreuzkümmel und einer Prise Salz zerdrücken und mit den restlichen Bohnen ({Q blackbeans 0.5}), Mais ({Q corn}), Paprika ({Q bellpepper}), Frühlingszwiebel ({Q greenonion}) und Chili ({Q chili}) mischen.",
+     "why": "Die zerdrückten Bohnen binden die Füllung, sodass beim Wenden nichts herausfällt."
+    },
+    {
+     "tool": "Brett",
+     "t": "Ein Drittel des Käses auf eine Hälfte jeder Tortilla ({Q tortilla}) streuen, die Füllung daraufgeben und mit dem restlichen Käse ({Q cheese}) bedecken. Zuklappen und leicht andrücken.",
+     "why": "Käse oben und unten hält beide Seiten der Tortilla zusammen."
+    },
+    {
+     "tool": "Große Pfanne, breiter Pfannenwender",
+     "t": "Eine trockene Pfanne erhitzen und die Quesadillas braten, dabei mit dem Pfannenwender andrücken. {FRY 5} Nach der Hälfte der Zeit einmal wenden.",
+     "fire": "mid",
+     "ok": "Die Tortilla ist goldbraun und knusprig, der Käse am Rand geschmolzen.",
+     "par": "Währenddessen den Salat zubereiten.",
+     "warn": "Bräunt die Tortilla schneller, als der Käse schmilzt, die Hitze reduzieren."
+    },
+    {
+     "tool": "Salatschüssel",
+     "t": "Salat ({Q lettuce}), Tomate ({Q tomato}) und Gurke ({Q cucumber}) mit Limettensaft ({Q lime}), Öl ({Q oil}), Salz und Pfeffer anmachen.",
+     "why": "Erst kurz vor dem Servieren anmachen, sonst fallen die Blätter zusammen."
+    },
+    {
+     "t": "Die Quesadillas eine Minute ruhen lassen, jede in 3 Ecken schneiden und mit Schmand ({Q sourcream}) und Salat servieren.",
+     "why": "So zieht der Käse etwas an und läuft beim Schneiden nicht heraus."
+    }
+   ],
+   "fix": "Füllung fällt heraus — weniger nehmen und die Tortilla nach dem Wenden sofort andrücken. Käse schmilzt nicht — die Pfanne eine Minute zudecken.",
+   "swap": "Schwarze Bohnen — Kidneybohnen. Käse — Mischung aus Cheddar und Mozzarella. Schmand — griechischer Joghurt. Salsa oder Avocado passen dazu."
+  }
+ },
+ "vq-egg-salad-sandwich": {
+  "ru": {
+   "prep": [
+    [
+     "celery",
+     "нарежь очень мелким кубиком"
+    ],
+    [
+     "greenonion",
+     "мелко нарежь"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "lettuce",
+     "промой и обсуши"
+    ],
+    [
+     "cucumber",
+     "нарежь брусочками"
+    ],
+    [
+     "butter",
+     "достань заранее, чтобы размягчилось"
+    ],
+    [
+     "",
+     "Вскипяти воду в небольшой кастрюле."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля, ложка",
+     "t": "Аккуратно опусти яйца ({Q egg}) ложкой в кипящую воду и убавь огонь до спокойного кипения. {BOIL 9}",
+     "fire": "mid",
+     "ok": "Белок плотный, желток сварился, но в середине ещё чуть влажный.",
+     "why": "Слегка влажный желток делает начинку кремовой, а не сухой и рассыпчатой.",
+     "par": "Пока яйца варятся, нарежь сельдерей и зелень."
+    },
+    {
+     "tool": "Миска с холодной водой",
+     "t": "Переложи яйца в холодную воду на 5 мин, затем очисти, начиная с тупого конца.",
+     "why": "Резкое охлаждение останавливает варку — желток не посереет, и скорлупа снимается легче."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни яйца вилкой до мелкой крошки. Добавь майонез ({Q mayo}), горчицу ({Q mustard}), сельдерей ({Q celery}), зелёный лук ({Q greenonion}), укроп ({Q dill}), щепотку паприки, соль и перец и перемешай.",
+     "warn": "Соли совсем немного — майонез и горчица уже солёные."
+    },
+    {
+     "tool": "Доска, нож",
+     "t": "Смажь хлеб ({Q bread}) тонким слоем масла ({Q butter}). На половину ломтиков положи салат ({Q lettuce}) и намажь яичную начинку ровно до краёв.",
+     "why": "Масло не даёт начинке промочить хлеб."
+    },
+    {
+     "t": "Накрой оставшимися ломтиками, слегка прижми ладонью и разрежь по диагонали. Подавай с брусочками огурца ({Q cucumber})."
+    }
+   ],
+   "fix": "Начинка суховата — добавь ложку майонеза или йогурта. Слишком жидкая — добавь ещё одно рубленое яйцо.",
+   "swap": "Сельдерей — маринованным огурцом. Укроп — шнитт-луком. Часть майонеза — греческим йогуртом. Хлеб — цельнозерновым или булочкой."
+  },
+  "en": {
+   "prep": [
+    [
+     "celery",
+     "dice very finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "lettuce",
+     "wash and dry"
+    ],
+    [
+     "cucumber",
+     "cut into sticks"
+    ],
+    [
+     "butter",
+     "take out ahead so it softens"
+    ],
+    [
+     "",
+     "Bring a small pot of water to a boil."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan, spoon",
+     "t": "Gently lower the eggs ({Q egg}) into the boiling water with a spoon and turn down to a steady simmer. {BOIL 9}",
+     "fire": "mid",
+     "ok": "The white is firm and the yolk is cooked but still slightly moist in the centre.",
+     "why": "A slightly moist yolk makes a creamy filling rather than a dry, crumbly one.",
+     "par": "While the eggs cook, chop the celery and herbs."
+    },
+    {
+     "tool": "Bowl of cold water",
+     "t": "Move the eggs into cold water for 5 minutes, then peel, starting at the wide end.",
+     "why": "Quick cooling stops the cooking so the yolk doesn’t go grey, and the shell comes off more easily."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the eggs finely with a fork. Add the mayonnaise ({Q mayo}), mustard ({Q mustard}), celery ({Q celery}), spring onion ({Q greenonion}), dill ({Q dill}), a pinch of paprika, salt and pepper and mix.",
+     "warn": "Go easy on the salt — the mayonnaise and mustard are already salty."
+    },
+    {
+     "tool": "Board, knife",
+     "t": "Spread the bread ({Q bread}) thinly with the butter ({Q butter}). Put lettuce ({Q lettuce}) on half the slices and spread the egg filling evenly to the edges.",
+     "why": "The butter stops the filling soaking into the bread."
+    },
+    {
+     "t": "Top with the remaining slices, press lightly with your palm and cut diagonally. Serve with the cucumber sticks ({Q cucumber})."
+    }
+   ],
+   "fix": "Filling a bit dry — add a spoonful of mayonnaise or yogurt. Too loose — add another chopped egg.",
+   "swap": "Celery — chopped pickles. Dill — chives. Swap some of the mayo for Greek yogurt. Bread — wholemeal or a soft roll."
+  },
+  "de": {
+   "prep": [
+    [
+     "celery",
+     "sehr fein würfeln"
+    ],
+    [
+     "greenonion",
+     "fein schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "lettuce",
+     "waschen und trocknen"
+    ],
+    [
+     "cucumber",
+     "in Sticks schneiden"
+    ],
+    [
+     "butter",
+     "rechtzeitig herausnehmen, damit sie weich wird"
+    ],
+    [
+     "",
+     "Einen kleinen Topf Wasser aufkochen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Die Eier ({Q egg}) mit einem Löffel vorsichtig ins kochende Wasser legen und die Hitze auf ein gleichmäßiges Sieden reduzieren. {BOIL 9}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist fest, das Eigelb gar, in der Mitte aber noch leicht feucht.",
+     "why": "Leicht feuchtes Eigelb ergibt eine cremige statt trockene, krümelige Füllung.",
+     "par": "Während die Eier kochen, Sellerie und Kräuter hacken."
+    },
+    {
+     "tool": "Schüssel mit kaltem Wasser",
+     "t": "Die Eier 5 Minuten in kaltes Wasser legen, dann vom breiten Ende her schälen.",
+     "why": "Schnelles Abkühlen stoppt das Garen — das Eigelb wird nicht grau, und die Schale löst sich leichter."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier mit einer Gabel fein zerdrücken. Mayonnaise ({Q mayo}), Senf ({Q mustard}), Sellerie ({Q celery}), Frühlingszwiebel ({Q greenonion}), Dill ({Q dill}), eine Prise Paprikapulver, Salz und Pfeffer zugeben und verrühren.",
+     "warn": "Sparsam salzen — Mayonnaise und Senf sind schon salzig."
+    },
+    {
+     "tool": "Brett, Messer",
+     "t": "Das Brot ({Q bread}) dünn mit Butter ({Q butter}) bestreichen. Die Hälfte der Scheiben mit Salat ({Q lettuce}) belegen und die Eiermasse gleichmäßig bis zum Rand daraufstreichen.",
+     "why": "Die Butter verhindert, dass die Füllung das Brot durchweicht."
+    },
+    {
+     "t": "Mit den übrigen Scheiben bedecken, mit der Handfläche leicht andrücken und diagonal halbieren. Mit den Gurkensticks ({Q cucumber}) servieren."
+    }
+   ],
+   "fix": "Füllung zu trocken — einen Löffel Mayonnaise oder Joghurt zugeben. Zu weich — ein weiteres gehacktes Ei unterrühren.",
+   "swap": "Sellerie — gehackte Gewürzgurke. Dill — Schnittlauch. Einen Teil der Mayonnaise durch griechischen Joghurt ersetzen. Brot — Vollkornbrot oder ein weiches Brötchen."
+  }
+ },
+ "vq-egg-foo-young": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой до прозрачной воды"
+    ],
+    [
+     "cabbage",
+     "нашинкуй тонкой соломкой"
+    ],
+    [
+     "mushrooms",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "carrot",
+     "натри на крупной тёрке"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками, немного оставь для подачи"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) водой ({ML 90}), посоли, доведи до кипения и накрой. {BOIL 12} Сними с огня и не открывай крышку.",
+     "fire": "low",
+     "par": "Пока рис варится, приготовь подливку и омлеты."
+    },
+    {
+     "tool": "Маленький сотейник, венчик",
+     "t": "Размешай крахмал ({Q starch}) с соевым соусом ({Q soy}) без комков, добавь {ML 150} воды и бульон ({Q bouillon}). Доведи до кипения, постоянно помешивая, и вари 1–2 мин. Накрой и держи в тепле.",
+     "fire": "mid",
+     "ok": "Подливка прозрачная, глянцевая и густая, как жидкий сироп.",
+     "warn": "Если подливка постоит и загустеет — разбавь ложкой воды и прогрей."
+    },
+    {
+     "tool": "Сковорода с антипригарным покрытием, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.3}) и обжарь грибы ({Q mushrooms}), морковь ({Q carrot}), капусту ({Q cabbage}) и чеснок ({Q garlic}). {FRY 3} Переложи в миску и дай остыть 2–3 мин.",
+     "fire": "high",
+     "why": "Сырые овощи пустят сок в омлет, и он не схватится; обжаренные отдают меньше воды."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Взбей яйца ({Q egg}) с солью и перцем, вмешай овощи и большую часть зелёного лука ({Q greenonion 0.8})."
+    },
+    {
+     "t": "Разогрей оставшееся масло ({Q oil 0.7}). Выливай смесь половником, по 1 половнику на омлет диаметром около 12 см, подправляя края лопаткой. {FRY 3}",
+     "sub": [
+      "Через 1,5–2 мин, когда низ подрумянится, переверни и жарь ещё минуту.",
+      "Жарь в 2–3 захода, не тесни сковороду."
+     ],
+     "fire": "mid",
+     "ok": "Омлеты золотистые с обеих сторон, пышные, в середине без жидкого яйца."
+    },
+    {
+     "t": "Выложи омлеты на рис, полей горячей подливкой и посыпь кунжутом ({Q sesame}) и оставшимся луком ({Q greenonion 0.2})."
+    }
+   ],
+   "fix": "Омлеты разваливаются — дай низу схватиться дольше перед переворачиванием. Подливка жидкая — добавь крахмал, разведённый в ложке холодной воды, и прокипяти.",
+   "swap": "Капусту — ростками маша. Грибы — болгарским перцем. Бульон — овощной или грибной. Капля кунжутного масла в подливке добавит аромата."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse until the water runs clear"
+    ],
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "mushrooms",
+     "slice thinly"
+    ],
+    [
+     "carrot",
+     "grate coarsely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "slice, keeping a little for serving"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with lid",
+     "t": "Add water ({ML 90}) and salt to the rice ({Q rice}), bring to a boil and cover. {BOIL 12} Take off the heat and keep the lid on.",
+     "fire": "low",
+     "par": "While the rice cooks, make the gravy and omelettes."
+    },
+    {
+     "tool": "Small saucepan, whisk",
+     "t": "Mix the starch ({Q starch}) with the soy sauce ({Q soy}) until smooth, then add {ML 150} water and the stock powder ({Q bouillon}). Bring to a boil, stirring constantly, and cook for 1–2 minutes. Cover and keep warm.",
+     "fire": "mid",
+     "ok": "The gravy is clear, glossy and thick like a thin syrup.",
+     "warn": "If it thickens on standing, loosen with a spoonful of water and reheat."
+    },
+    {
+     "tool": "Non-stick skillet, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.3}) and stir-fry the mushrooms ({Q mushrooms}), carrot ({Q carrot}), cabbage ({Q cabbage}) and garlic ({Q garlic}). {FRY 3} Transfer to a bowl and let cool for 2–3 minutes.",
+     "fire": "high",
+     "why": "Raw vegetables leak water into the egg and stop it setting; pre-cooked ones release far less."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "Beat the eggs ({Q egg}) with salt and pepper and stir in the vegetables and most of the spring onion ({Q greenonion 0.8})."
+    },
+    {
+     "t": "Heat the remaining oil ({Q oil 0.7}). Ladle in the mixture, one ladle per omelette about 12 cm across, tidying the edges with the spatula. {FRY 3}",
+     "sub": [
+      "After 1½–2 minutes, once the underside is golden, flip and cook for another minute.",
+      "Cook in 2–3 batches; don’t crowd the pan."
+     ],
+     "fire": "mid",
+     "ok": "The omelettes are golden on both sides, puffy and with no runny egg in the middle."
+    },
+    {
+     "t": "Set the omelettes on the rice, pour over the hot gravy and sprinkle with sesame seeds ({Q sesame}) and the remaining spring onion ({Q greenonion 0.2})."
+    }
+   ],
+   "fix": "Omelettes break apart — let the underside set longer before flipping. Gravy too thin — stir in a little starch mixed with a spoonful of cold water and bring back to a boil.",
+   "swap": "Cabbage — bean sprouts. Mushrooms — bell pepper. Use vegetable or mushroom stock. A drop of sesame oil in the gravy adds aroma."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "mushrooms",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "carrot",
+     "grob reiben"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden, etwas zum Bestreuen zurückbehalten"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit Wasser ({ML 90}) und Salz aufkochen und zudecken. {BOIL 12} Vom Herd nehmen, Deckel geschlossen lassen.",
+     "fire": "low",
+     "par": "Während der Reis gart, Soße und Omeletts zubereiten."
+    },
+    {
+     "tool": "Kleiner Topf, Schneebesen",
+     "t": "Die Stärke ({Q starch}) mit der Sojasoße ({Q soy}) glatt rühren, {ML 150} Wasser und Brühpulver ({Q bouillon}) zugeben. Unter ständigem Rühren aufkochen und 1–2 Minuten köcheln. Zudecken und warm halten.",
+     "fire": "mid",
+     "ok": "Die Soße ist klar, glänzend und dick wie ein dünner Sirup.",
+     "warn": "Dickt sie beim Stehen nach, mit einem Löffel Wasser verdünnen und erhitzen."
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.3}) erhitzen und Pilze ({Q mushrooms}), Möhre ({Q carrot}), Kohl ({Q cabbage}) und Knoblauch ({Q garlic}) unter Rühren braten. {FRY 3} In eine Schüssel geben und 2–3 Minuten abkühlen lassen.",
+     "fire": "high",
+     "why": "Rohes Gemüse gibt Wasser ins Ei ab, und das Omelett stockt nicht; angebratenes gibt viel weniger ab."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Eier ({Q egg}) mit Salz und Pfeffer verquirlen, Gemüse und den Großteil der Frühlingszwiebeln ({Q greenonion 0.8}) unterrühren."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.7}) erhitzen. Die Masse kellenweise hineingeben, eine Kelle pro Omelett von etwa 12 cm, die Ränder mit dem Pfannenwender in Form schieben. {FRY 3}",
+     "sub": [
+      "Nach 1½–2 Minuten, wenn die Unterseite goldbraun ist, wenden und noch eine Minute braten.",
+      "In 2–3 Durchgängen braten, die Pfanne nicht überfüllen."
+     ],
+     "fire": "mid",
+     "ok": "Die Omeletts sind beidseitig goldbraun, locker und in der Mitte ohne flüssiges Ei."
+    },
+    {
+     "t": "Die Omeletts auf den Reis setzen, mit der heißen Soße übergießen und mit Sesam ({Q sesame}) und den restlichen Frühlingszwiebeln ({Q greenonion 0.2}) bestreuen."
+    }
+   ],
+   "fix": "Omeletts zerfallen — die Unterseite vor dem Wenden länger stocken lassen. Soße zu dünn — etwas Stärke mit einem Löffel kaltem Wasser anrühren, einrühren und aufkochen.",
+   "swap": "Kohl — Mungbohnensprossen. Pilze — Paprika. Gemüse- oder Pilzbrühe verwenden. Ein paar Tropfen Sesamöl in der Soße geben Aroma."
+  }
+ }
+}

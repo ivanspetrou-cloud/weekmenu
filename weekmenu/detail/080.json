@@ -1,0 +1,1670 @@
+{
+ "vg-apple-oats": {
+  "ru": {
+   "prep": [
+    [
+     "apple",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "nuts",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля, ложка",
+     "t": "Смешай хлопья ({Q oats}), молоко ({Q plantmilk}), две трети яблока ({Q apple 0.67}), корицу и щепотку соли."
+    },
+    {
+     "t": "Доведи до кипения, затем убавь огонь. {BOIL 6}",
+     "sub": [
+      "Помешивай каждые 1–2 мин, проводя ложкой по дну."
+     ],
+     "fire": "mid",
+     "ok": "Хлопья набухли, каша густая и медленно стекает с ложки.",
+     "warn": "Если молоко поднимается шапкой — сразу убавь огонь, иначе убежит."
+    },
+    {
+     "t": "Сними с огня, вмешай ваниль и дай постоять под крышкой 2 мин.",
+     "why": "Каша догустеет сама — не вываривай её до густоты на огне."
+    },
+    {
+     "t": "Выложи в тарелку, сверху — оставшееся яблоко ({Q apple 0.33}) и орехи ({Q nuts}), полей сиропом ({Q maple})."
+    }
+   ],
+   "fix": "Слишком густо — влей 2–3 ст. л. горячего молока и размешай. Жидко — дай постоять ещё 2–3 мин.",
+   "swap": "Яблоко — грушей. Орехи — тыквенными семечками. Сироп можно убрать, если яблоко сладкое."
+  },
+  "en": {
+   "prep": [
+    [
+     "apple",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "nuts",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan, spoon",
+     "t": "Combine the oats ({Q oats}), milk ({Q plantmilk}), two thirds of the apple ({Q apple 0.67}), the cinnamon and a pinch of salt."
+    },
+    {
+     "t": "Bring to a boil, then lower the heat. {BOIL 6}",
+     "sub": [
+      "Stir every 1–2 minutes, scraping the bottom."
+     ],
+     "fire": "mid",
+     "ok": "The oats are plump and the porridge falls slowly from the spoon.",
+     "warn": "If the milk foams up, lower the heat at once or it will boil over."
+    },
+    {
+     "t": "Take off the heat, stir in the vanilla and let it stand covered for 2 minutes.",
+     "why": "The porridge keeps thickening off the heat — don’t cook it down to the final texture."
+    },
+    {
+     "t": "Spoon into a bowl and top with the rest of the apple ({Q apple 0.33}) and the walnuts ({Q nuts}); drizzle with maple syrup ({Q maple})."
+    }
+   ],
+   "fix": "Too thick — stir in 2–3 tbsp hot milk. Too thin — let it stand 2–3 minutes longer.",
+   "swap": "Apple — pear. Walnuts — pumpkin seeds. Skip the syrup if the apple is sweet."
+  },
+  "de": {
+   "prep": [
+    [
+     "apple",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "nuts",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Haferflocken ({Q oats}), Pflanzendrink ({Q plantmilk}), zwei Drittel des Apfels ({Q apple 0.67}), Zimt und eine Prise Salz verrühren."
+    },
+    {
+     "t": "Aufkochen, dann die Hitze reduzieren. {BOIL 6}",
+     "sub": [
+      "Alle 1–2 Minuten umrühren und dabei über den Boden ziehen."
+     ],
+     "fire": "mid",
+     "ok": "Die Flocken sind aufgequollen, der Brei fließt langsam vom Löffel.",
+     "warn": "Steigt der Drink schäumend hoch, sofort die Hitze reduzieren, sonst kocht er über."
+    },
+    {
+     "t": "Vom Herd nehmen, Vanille einrühren und zugedeckt 2 Minuten ziehen lassen.",
+     "why": "Der Brei dickt nach — nicht auf dem Herd bis zur fertigen Konsistenz einkochen."
+    },
+    {
+     "t": "In eine Schüssel geben, mit dem restlichen Apfel ({Q apple 0.33}) und den Walnüssen ({Q nuts}) bestreuen und mit Ahornsirup ({Q maple}) beträufeln."
+    }
+   ],
+   "fix": "Zu dick — 2–3 EL heißen Pflanzendrink einrühren. Zu flüssig — noch 2–3 Minuten ziehen lassen.",
+   "swap": "Apfel — Birne. Walnüsse — Kürbiskerne. Ist der Apfel süß, den Sirup weglassen."
+  }
+ },
+ "vg-pb-overnight-oats": {
+  "ru": {
+   "prep": [
+    [
+     "banana",
+     "две трети разомни вилкой в пюре, остальное не режь до утра"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Банка или контейнер на 400 мл, ложка",
+     "t": "Размешай пюре банана с арахисовой пастой ({Q peanutbutter}) до однородности, затем постепенно влей молоко ({Q plantmilk}).",
+     "why": "Если сразу залить пасту холодным молоком, она соберётся комками."
+    },
+    {
+     "t": "Добавь йогурт ({Q soyyogurt}), чиа ({Q chia}), сироп ({Q maple}), корицу и щепотку соли и перемешай."
+    },
+    {
+     "t": "Всыпь хлопья ({Q oats}) и утопи их ложкой, чтобы все были под жидкостью.",
+     "ok": "Сверху нет сухих хлопьев."
+    },
+    {
+     "t": "Закрой крышкой и убери в холодильник минимум на 6 часов, лучше на ночь.",
+     "sub": [
+      "Через 15 мин перемешай ещё раз — так чиа не опустятся комком на дно."
+     ],
+     "ok": "Утром жидкости не видно, ложка стоит, хлопья мягкие, но целые."
+    },
+    {
+     "t": "Перемешай, нарежь оставшийся банан ({Q banana 0.33}) кружками и выложи сверху.",
+     "why": "Если положить банан с вечера, он потемнеет."
+    }
+   ],
+   "fix": "Слишком густо — влей 2–3 ст. л. молока. Жидко — добавь 1 ч. л. чиа и дай постоять 20 мин.",
+   "swap": "Арахисовую пасту — миндальной. Йогурт — тем же количеством молока. Хранится в холодильнике до 2 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "banana",
+     "mash two thirds with a fork; leave the rest whole until morning"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "400 ml jar or container, spoon",
+     "t": "Stir the mashed banana into the peanut butter ({Q peanutbutter}) until smooth, then gradually pour in the milk ({Q plantmilk}).",
+     "why": "Cold milk poured straight onto peanut butter makes it seize into lumps."
+    },
+    {
+     "t": "Add the yogurt ({Q soyyogurt}), chia ({Q chia}), maple syrup ({Q maple}), cinnamon and a pinch of salt and stir."
+    },
+    {
+     "t": "Add the oats ({Q oats}) and press them down so they are all under the liquid.",
+     "ok": "No dry oats on top."
+    },
+    {
+     "t": "Cover and refrigerate for at least 6 hours, ideally overnight.",
+     "sub": [
+      "Stir again after 15 minutes so the chia doesn’t sink into a clump."
+     ],
+     "ok": "By morning there is no free liquid, a spoon stands up, the oats are soft but intact."
+    },
+    {
+     "t": "Stir, slice the rest of the banana ({Q banana 0.33}) and put it on top.",
+     "why": "Banana added the night before turns brown."
+    }
+   ],
+   "fix": "Too thick — stir in 2–3 tbsp milk. Too runny — add 1 tsp chia and wait 20 minutes.",
+   "swap": "Peanut butter — almond butter. Yogurt — the same amount of milk. Keeps up to 2 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "banana",
+     "zwei Drittel mit einer Gabel zerdrücken, den Rest bis morgens ganz lassen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Glas oder Dose (400 ml), Löffel",
+     "t": "Das Bananenmus mit dem Erdnussmus ({Q peanutbutter}) glatt rühren, dann nach und nach den Pflanzendrink ({Q plantmilk}) einrühren.",
+     "why": "Gießt man kalten Drink direkt auf das Erdnussmus, verklumpt es."
+    },
+    {
+     "t": "Joghurt ({Q soyyogurt}), Chiasamen ({Q chia}), Ahornsirup ({Q maple}), Zimt und eine Prise Salz zugeben und verrühren."
+    },
+    {
+     "t": "Die Haferflocken ({Q oats}) zugeben und andrücken, bis alle unter der Flüssigkeit sind.",
+     "ok": "Oben liegen keine trockenen Flocken."
+    },
+    {
+     "t": "Verschließen und mindestens 6 Stunden, am besten über Nacht, kalt stellen.",
+     "sub": [
+      "Nach 15 Minuten noch einmal umrühren, damit die Chiasamen nicht als Klumpen absinken."
+     ],
+     "ok": "Morgens ist keine Flüssigkeit mehr zu sehen, ein Löffel bleibt stehen, die Flocken sind weich, aber nicht zerfallen."
+    },
+    {
+     "t": "Umrühren, die restliche Banane ({Q banana 0.33}) in Scheiben schneiden und darauflegen.",
+     "why": "Am Vorabend aufgelegte Banane wird braun."
+    }
+   ],
+   "fix": "Zu fest — 2–3 EL Pflanzendrink einrühren. Zu flüssig — 1 TL Chiasamen zugeben und 20 Minuten warten.",
+   "swap": "Erdnussmus — Mandelmus. Joghurt — dieselbe Menge Pflanzendrink. Hält sich im Kühlschrank bis zu 2 Tage."
+  }
+ },
+ "vg-tofu-burrito": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "tomato",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "tofu",
+     "обсуши бумажным полотенцем, слегка прижимая"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук до прозрачности. В последнюю минуту добавь чеснок. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук полупрозрачный и мягкий, чеснок дал аромат, но не потемнел."
+    },
+    {
+     "t": "Раскроши тофу ({Q tofu}) руками прямо в сковороду кусочками размером с горошину и обжаривай, помешивая. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "На дне сковороды нет жидкости, края кусочков золотистые.",
+     "why": "Пока тофу отдаёт воду, он не зарумянится — дай ей испариться."
+    },
+    {
+     "t": "Размешай в молоке ({Q plantmilk}) куркуму, зиру, паприку, соль и перец, влей к тофу и сразу перемешай.",
+     "fire": "low",
+     "ok": "Тофу равномерно жёлтый, без белых пятен.",
+     "warn": "Если медлить, куркума ляжет пятнами."
+    },
+    {
+     "t": "Добавь фасоль ({Q blackbeans}) и шпинат ({Q spinach}) и прогрей, помешивая, 1–2 мин.",
+     "ok": "Шпинат опал, фасоль горячая."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортилью ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны.",
+     "why": "Тёплая лепёшка гнётся и не трескается при сворачивании."
+    },
+    {
+     "t": "Выложи начинку на нижнюю треть лепёшки, сверху — помидор ({Q tomato}) и авокадо ({Q avocado}), сбрызни лаймом ({Q lime}). Подверни бока и плотно сверни, положи швом вниз.",
+     "sub": [
+      "По желанию подрумянь буррито швом вниз на сухой сковороде 1–2 мин — так он не раскроется."
+     ]
+    }
+   ],
+   "fix": "Скрэмбл водянистый — верни на огонь без крышки на 2–3 мин. Лепёшка трескается — прогрей её ещё раз.",
+   "swap": "Чёрную фасоль — красной. Шпинат — рукколой (добавь в самом конце). Можно добавить ложку острой сальсы."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "tofu",
+     "pat dry with paper towels, pressing lightly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion until translucent, adding the garlic for the last minute. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent; the garlic is fragrant but not browned."
+    },
+    {
+     "t": "Crumble the tofu ({Q tofu}) into the pan in pea-sized pieces and cook, stirring. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "No liquid left in the pan and the edges are golden.",
+     "why": "Tofu won’t brown until the water it releases has cooked off."
+    },
+    {
+     "t": "Stir the turmeric, cumin, paprika, salt and pepper into the milk ({Q plantmilk}), pour over the tofu and stir at once.",
+     "fire": "low",
+     "ok": "The tofu is evenly yellow with no white patches.",
+     "warn": "If you wait, the turmeric will stain unevenly."
+    },
+    {
+     "t": "Add the beans ({Q blackbeans}) and spinach ({Q spinach}) and heat, stirring, for 1–2 minutes.",
+     "ok": "The spinach has wilted and the beans are hot."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortilla ({Q tortilla}) in a dry pan for 20 seconds per side.",
+     "why": "A warm tortilla bends without cracking."
+    },
+    {
+     "t": "Spoon the filling onto the lower third, top with the tomato ({Q tomato}) and avocado ({Q avocado}) and squeeze over the lime ({Q lime}). Fold in the sides, roll up tightly and set seam side down.",
+     "sub": [
+      "Optionally toast the burrito seam side down in the dry pan for 1–2 minutes so it stays closed."
+     ]
+    }
+   ],
+   "fix": "Watery scramble — return it to the heat uncovered for 2–3 minutes. Tortilla cracks — warm it again.",
+   "swap": "Black beans — kidney beans. Spinach — arugula, added at the very end. A spoonful of hot salsa works well."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "tomato",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "tofu",
+     "mit Küchenpapier leicht andrücken und trocken tupfen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel glasig andünsten, in der letzten Minute den Knoblauch zugeben. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, der Knoblauch duftet, ist aber nicht gebräunt."
+    },
+    {
+     "t": "Den Tofu ({Q tofu}) in erbsengroßen Stücken in die Pfanne krümeln und unter Rühren braten. {FRY 6}",
+     "fire": "midhigh",
+     "ok": "In der Pfanne ist keine Flüssigkeit mehr, die Ränder sind goldbraun.",
+     "why": "Tofu bräunt erst, wenn das austretende Wasser verdampft ist."
+    },
+    {
+     "t": "Kurkuma, Kreuzkümmel, Paprika, Salz und Pfeffer in den Pflanzendrink ({Q plantmilk}) rühren, über den Tofu gießen und sofort umrühren.",
+     "fire": "low",
+     "ok": "Der Tofu ist gleichmäßig gelb, ohne weiße Stellen.",
+     "warn": "Wartet man zu lange, färbt die Kurkuma fleckig."
+    },
+    {
+     "t": "Bohnen ({Q blackbeans}) und Spinat ({Q spinach}) zugeben und unter Rühren 1–2 Minuten erhitzen.",
+     "ok": "Der Spinat ist zusammengefallen, die Bohnen sind heiß."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortilla ({Q tortilla}) in einer trockenen Pfanne pro Seite 20 Sekunden erwärmen.",
+     "why": "Warm lässt sie sich biegen, ohne zu reißen."
+    },
+    {
+     "t": "Die Füllung auf das untere Drittel geben, Tomate ({Q tomato}) und Avocado ({Q avocado}) darauflegen und mit Limette ({Q lime}) beträufeln. Die Seiten einschlagen, fest aufrollen und mit der Naht nach unten legen.",
+     "sub": [
+      "Nach Belieben mit der Naht nach unten 1–2 Minuten in der trockenen Pfanne anrösten, damit er geschlossen bleibt."
+     ]
+    }
+   ],
+   "fix": "Rührei wässrig — ohne Deckel noch 2–3 Minuten braten. Tortilla reißt — noch einmal erwärmen.",
+   "swap": "Schwarze Bohnen — Kidneybohnen. Spinat — Rucola, ganz zum Schluss zugeben. Ein Löffel scharfe Salsa passt gut."
+  }
+ },
+ "vg-chia-mango": {
+  "ru": {
+   "prep": [
+    [
+     "coconutmilk",
+     "встряхни банку; если сливки застыли — прогрей 30 секунд в микроволновке и размешай"
+    ],
+    [
+     "almonds",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Банка или миска, венчик",
+     "t": "Размешай кокосовое молоко ({Q coconutmilk}), растительное молоко ({Q plantmilk}), сироп ({Q maple}), ваниль и щепотку соли."
+    },
+    {
+     "t": "Всыпь чиа ({Q chia}) тонкой струйкой, постоянно размешивая венчиком.",
+     "why": "Если высыпать семена разом, они слипнутся в комки, которые не размокнут."
+    },
+    {
+     "t": "Дай постоять 5 мин и перемешай ещё раз, поднимая семена со дна.",
+     "sub": [
+      "Ещё раз перемешай через 30 мин, если есть возможность."
+     ]
+    },
+    {
+     "t": "Закрой и убери в холодильник минимум на 4 часа, лучше на ночь.",
+     "ok": "Семена набухли и не хрустят, жидкости сверху нет, пудинг густой, но ложка оставляет след."
+    },
+    {
+     "tool": "Нож, доска",
+     "t": "Нарежь манго ({Q mango}) кубиками 1 см и сбрызни лаймом ({Q lime}). Выложи на пудинг йогурт ({Q soyyogurt}), манго и миндаль ({Q almonds})."
+    }
+   ],
+   "fix": "Слишком жидкий — добавь 1–2 ч. л. чиа, перемешай и подожди час. Слишком плотный — разбавь 2–3 ст. л. молока.",
+   "swap": "Манго — замороженным манго, ананасом или ягодами. Миндаль — кокосовой стружкой. Хранится в холодильнике до 3 дней без фруктов."
+  },
+  "en": {
+   "prep": [
+    [
+     "coconutmilk",
+     "shake the can; if the cream has set, warm it for 30 seconds in the microwave and stir"
+    ],
+    [
+     "almonds",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Jar or bowl, whisk",
+     "t": "Whisk together the coconut milk ({Q coconutmilk}), plant milk ({Q plantmilk}), maple syrup ({Q maple}), vanilla and a pinch of salt."
+    },
+    {
+     "t": "Sprinkle in the chia ({Q chia}) while whisking constantly.",
+     "why": "Dumped in all at once, the seeds form clumps that never hydrate."
+    },
+    {
+     "t": "Let it stand for 5 minutes, then stir again, lifting the seeds from the bottom.",
+     "sub": [
+      "Stir once more after 30 minutes if you can."
+     ]
+    },
+    {
+     "t": "Cover and refrigerate for at least 4 hours, ideally overnight.",
+     "ok": "The seeds are swollen with no crunch, there is no liquid on top, and the pudding is thick but a spoon leaves a trail."
+    },
+    {
+     "tool": "Knife, board",
+     "t": "Dice the mango ({Q mango}) into 1 cm cubes and squeeze over the lime ({Q lime}). Top the pudding with the yogurt ({Q soyyogurt}), mango and almonds ({Q almonds})."
+    }
+   ],
+   "fix": "Too thin — stir in 1–2 tsp chia and wait an hour. Too stiff — loosen with 2–3 tbsp milk.",
+   "swap": "Mango — frozen mango, pineapple or berries. Almonds — toasted coconut flakes. Keeps up to 3 days without the fruit."
+  },
+  "de": {
+   "prep": [
+    [
+     "coconutmilk",
+     "die Dose schütteln; ist die Creme fest geworden, 30 Sekunden in der Mikrowelle erwärmen und verrühren"
+    ],
+    [
+     "almonds",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Glas oder Schüssel, Schneebesen",
+     "t": "Kokosmilch ({Q coconutmilk}), Pflanzendrink ({Q plantmilk}), Ahornsirup ({Q maple}), Vanille und eine Prise Salz verrühren."
+    },
+    {
+     "t": "Die Chiasamen ({Q chia}) unter ständigem Rühren einrieseln lassen.",
+     "why": "Auf einmal hineingeschüttet bilden die Samen Klumpen, die nicht aufquellen."
+    },
+    {
+     "t": "5 Minuten quellen lassen und noch einmal umrühren, dabei die Samen vom Boden lösen.",
+     "sub": [
+      "Wenn möglich, nach 30 Minuten noch einmal umrühren."
+     ]
+    },
+    {
+     "t": "Abdecken und mindestens 4 Stunden, am besten über Nacht, kalt stellen.",
+     "ok": "Die Samen sind aufgequollen und knacken nicht mehr, oben steht keine Flüssigkeit, der Pudding ist dick, aber ein Löffel zieht eine Spur."
+    },
+    {
+     "tool": "Messer, Brett",
+     "t": "Die Mango ({Q mango}) in 1 cm große Würfel schneiden und mit Limette ({Q lime}) beträufeln. Joghurt ({Q soyyogurt}), Mango und Mandeln ({Q almonds}) auf den Pudding geben."
+    }
+   ],
+   "fix": "Zu flüssig — 1–2 TL Chiasamen einrühren und eine Stunde warten. Zu fest — mit 2–3 EL Pflanzendrink lockern.",
+   "swap": "Mango — TK-Mango, Ananas oder Beeren. Mandeln — geröstete Kokoschips. Ohne Obst hält er sich bis zu 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-buckwheat-mushrooms": {
+  "ru": {
+   "prep": [
+    [
+     "buckwheat",
+     "промой в сите, пока вода не станет прозрачной, дай стечь"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками 5 мм"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Вскипяти чайник."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей гречку ({Q buckwheat}) на сухой сковороде, помешивая. {FRY 3}",
+     "fire": "mid",
+     "ok": "Крупа сухая, рассыпчатая и пахнет орехом.",
+     "why": "Прогретая крупа не разваривается и получается рассыпчатой."
+    },
+    {
+     "tool": "Кастрюля с плотной крышкой",
+     "t": "Пересыпь гречку в кастрюлю, залей {ML 150} кипятка, посоли и накрой крышкой. {BOIL 15}",
+     "fire": "min",
+     "ok": "Вся вода впиталась, на поверхности видны «дырочки», крупинки мягкие и отдельные.",
+     "warn": "Не открывай крышку и не мешай — гречка станет клейкой."
+    },
+    {
+     "t": "Сними с огня и дай постоять 10 мин под крышкой.",
+     "par": "Пока гречка доходит, обжарь лук и грибы."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) до прозрачности. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук стал полупрозрачным и мягким."
+    },
+    {
+     "t": "Добавь грибы ({Q mushrooms}) и обжаривай, редко помешивая. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Сок, который дали грибы, испарился, грибы золотистые по краям.",
+     "why": "Пока в сковороде есть жидкость, грибы тушатся, а не жарятся."
+    },
+    {
+     "t": "Посоли, поперчи, смешай грибы с гречкой и посыпь укропом."
+    }
+   ],
+   "fix": "Гречка осталась твёрдой — добавь 3–4 ст. л. кипятка, накрой и подержи на минимальном огне ещё 5 мин. Получилась вязкой — в следующий раз прогрей крупу дольше и не открывай крышку.",
+   "swap": "Шампиньоны — вешенками или лесными грибами. Укроп — петрушкой. Можно добавить натёртую морковь вместе с луком."
+  },
+  "en": {
+   "prep": [
+    [
+     "buckwheat",
+     "rinse in a sieve until the water runs clear and drain"
+    ],
+    [
+     "onion",
+     "slice into half-rings"
+    ],
+    [
+     "mushrooms",
+     "slice 5 mm thick"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "",
+     "Boil the kettle."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Dry skillet",
+     "t": "Toast the buckwheat ({Q buckwheat}) in a dry pan, stirring. {FRY 3}",
+     "fire": "mid",
+     "ok": "The groats are dry, loose and smell nutty.",
+     "why": "Toasted groats stay separate instead of turning mushy."
+    },
+    {
+     "tool": "Saucepan with a tight lid",
+     "t": "Transfer to a saucepan, pour over {ML 150} boiling water, add salt and cover. {BOIL 15}",
+     "fire": "min",
+     "ok": "All the water is absorbed, small steam holes show on the surface, the grains are tender and separate.",
+     "warn": "Don’t lift the lid or stir — the buckwheat will turn gluey."
+    },
+    {
+     "t": "Take off the heat and let it stand covered for 10 minutes.",
+     "par": "While it rests, cook the onion and mushrooms."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) until translucent. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent."
+    },
+    {
+     "t": "Add the mushrooms ({Q mushrooms}) and cook, stirring only occasionally. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "The liquid the mushrooms released has evaporated and they are golden at the edges.",
+     "why": "While there is liquid in the pan the mushrooms steam instead of browning."
+    },
+    {
+     "t": "Season with salt and pepper, mix the mushrooms into the buckwheat and sprinkle with dill."
+    }
+   ],
+   "fix": "Buckwheat still firm — add 3–4 tbsp boiling water, cover and keep over the lowest heat 5 minutes more. Gluey — next time toast it longer and keep the lid on.",
+   "swap": "Button mushrooms — oyster or wild mushrooms. Dill — parsley. Grated carrot can go in with the onion."
+  },
+  "de": {
+   "prep": [
+    [
+     "buckwheat",
+     "im Sieb waschen, bis das Wasser klar bleibt, abtropfen lassen"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "mushrooms",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Wasser im Wasserkocher aufkochen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Den Buchweizen ({Q buckwheat}) in einer trockenen Pfanne unter Rühren rösten. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Körner sind trocken, rieseln und duften nussig.",
+     "why": "Geröstet bleiben die Körner locker und werden nicht matschig."
+    },
+    {
+     "tool": "Topf mit dicht schließendem Deckel",
+     "t": "In einen Topf geben, mit {ML 150} kochendem Wasser übergießen, salzen und zudecken. {BOIL 15}",
+     "fire": "min",
+     "ok": "Das Wasser ist vollständig aufgesogen, an der Oberfläche zeigen sich kleine Löcher, die Körner sind weich und locker.",
+     "warn": "Den Deckel nicht heben und nicht rühren — sonst wird der Buchweizen klebrig."
+    },
+    {
+     "t": "Vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen.",
+     "par": "In der Zwischenzeit Zwiebel und Pilze braten."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) glasig andünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig."
+    },
+    {
+     "t": "Die Pilze ({Q mushrooms}) zugeben und nur gelegentlich wenden. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Der ausgetretene Saft ist verdampft, die Pilze sind an den Rändern goldbraun.",
+     "why": "Solange Flüssigkeit in der Pfanne ist, dünsten die Pilze, statt zu bräunen."
+    },
+    {
+     "t": "Salzen, pfeffern, die Pilze unter den Buchweizen mischen und mit Dill bestreuen."
+    }
+   ],
+   "fix": "Buchweizen noch fest — 3–4 EL kochendes Wasser zugeben und zugedeckt 5 Minuten bei kleinster Hitze garen. Klebrig — beim nächsten Mal länger rösten und den Deckel geschlossen lassen.",
+   "swap": "Champignons — Austernpilze oder Waldpilze. Dill — Petersilie. Geriebene Möhre kann mit der Zwiebel in die Pfanne."
+  }
+ },
+ "vg-beans-on-toast": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "whitebeans",
+     "откинь на сито и промой холодной водой"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Сотейник или сковорода с высокими бортами, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук до прозрачности. {FRY 4}",
+     "fire": "mid",
+     "ok": "Лук полупрозрачный и мягкий."
+    },
+    {
+     "t": "Добавь чеснок и паприку и прогрей, помешивая, 30–40 секунд.",
+     "ok": "Специи дали аромат, чеснок не потемнел.",
+     "warn": "Паприка быстро пригорает и горчит — не держи дольше минуты."
+    },
+    {
+     "t": "Влей томаты ({Q tomatoescan}), добавь горчицу ({Q mustard}), уксус ({Q vinegar}) и сироп ({Q maple}), размешай. Добавь фасоль ({Q whitebeans}), посоли и поперчи."
+    },
+    {
+     "t": "Доведи до кипения. {BOIL 8}",
+     "sub": [
+      "Вари без крышки и часто помешивай, раздавливая крупные кусочки томата."
+     ],
+     "fire": "midhigh",
+     "ok": "Соус уварился, стал глянцевым и обволакивает фасоль, а не растекается.",
+     "why": "Под крышкой вода не испаряется, и соус останется жидким.",
+     "par": "Пока фасоль варится, подсуши хлеб."
+    },
+    {
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}",
+     "ok": "Тост золотистый и хрустящий."
+    },
+    {
+     "t": "Попробуй соус и при необходимости добавь соли или каплю уксуса. Выложи горячую фасоль на тосты и посыпь петрушкой ({Q parsley}). Подавай сразу.",
+     "why": "Если выложить заранее, тост размокнет."
+    }
+   ],
+   "fix": "Соус слишком кислый — добавь щепотку сахара или ещё каплю сиропа. Пресный — соль и капля уксуса. Слишком густой — 2–3 ст. л. воды.",
+   "swap": "Белую фасоль — нутом. Копчёную паприку — сладкой с щепоткой зиры. Хранится в холодильнике до 3 дней, разогревай с ложкой воды."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "whitebeans",
+     "drain and rinse under cold water"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Deep skillet or sauté pan, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion until translucent. {FRY 4}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent."
+    },
+    {
+     "t": "Add the garlic and paprika and cook, stirring, for 30–40 seconds.",
+     "ok": "The spices are fragrant and the garlic hasn’t browned.",
+     "warn": "Paprika scorches quickly and turns bitter — no longer than a minute."
+    },
+    {
+     "t": "Pour in the tomatoes ({Q tomatoescan}), add the mustard ({Q mustard}), vinegar ({Q vinegar}) and maple syrup ({Q maple}) and stir. Add the beans ({Q whitebeans}) and season with salt and pepper."
+    },
+    {
+     "t": "Bring to a boil. {BOIL 8}",
+     "sub": [
+      "Cook uncovered and stir often, breaking up large pieces of tomato."
+     ],
+     "fire": "midhigh",
+     "ok": "The sauce has reduced, turned glossy and clings to the beans instead of running off.",
+     "why": "Under a lid the water can’t evaporate and the sauce stays thin.",
+     "par": "While the beans cook, make the toast."
+    },
+    {
+     "t": "Toast the bread ({Q bread}). {TOAST}",
+     "ok": "The toast is golden and crisp."
+    },
+    {
+     "t": "Taste the sauce and add salt or a drop of vinegar if needed. Pile the hot beans on the toast and sprinkle with parsley ({Q parsley}). Serve at once.",
+     "why": "Assembled ahead, the toast goes soggy."
+    }
+   ],
+   "fix": "Too sharp — add a pinch of sugar or a little more maple. Flat — salt and a drop of vinegar. Too thick — 2–3 tbsp water.",
+   "swap": "White beans — chickpeas. Smoked paprika — sweet paprika with a pinch of cumin. Keeps 3 days in the fridge; reheat with a spoonful of water."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "whitebeans",
+     "abgießen und kalt abspülen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schmorpfanne oder hohe Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel glasig andünsten. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig."
+    },
+    {
+     "t": "Knoblauch und Paprikapulver zugeben und unter Rühren 30–40 Sekunden anschwitzen.",
+     "ok": "Die Gewürze duften, der Knoblauch ist nicht gebräunt.",
+     "warn": "Paprikapulver verbrennt schnell und wird bitter — höchstens eine Minute."
+    },
+    {
+     "t": "Die Tomaten ({Q tomatoescan}) angießen, Senf ({Q mustard}), Essig ({Q vinegar}) und Ahornsirup ({Q maple}) einrühren. Die Bohnen ({Q whitebeans}) zugeben, salzen und pfeffern."
+    },
+    {
+     "t": "Aufkochen. {BOIL 8}",
+     "sub": [
+      "Ohne Deckel garen und häufig rühren, große Tomatenstücke dabei zerdrücken."
+     ],
+     "fire": "midhigh",
+     "ok": "Die Soße ist eingekocht, glänzt und haftet an den Bohnen, statt zu zerlaufen.",
+     "why": "Unter dem Deckel kann das Wasser nicht verdampfen, die Soße bleibt dünn.",
+     "par": "Während die Bohnen garen, das Brot toasten."
+    },
+    {
+     "t": "Das Brot ({Q bread}) toasten. {TOAST}",
+     "ok": "Der Toast ist goldbraun und knusprig."
+    },
+    {
+     "t": "Die Soße abschmecken, bei Bedarf salzen oder einen Spritzer Essig zugeben. Die heißen Bohnen auf den Toast geben und mit Petersilie ({Q parsley}) bestreuen. Sofort servieren.",
+     "why": "Vorher belegt, weicht der Toast durch."
+    }
+   ],
+   "fix": "Zu sauer — eine Prise Zucker oder etwas mehr Ahornsirup. Fad — Salz und ein Spritzer Essig. Zu dick — 2–3 EL Wasser.",
+   "swap": "Weiße Bohnen — Kichererbsen. Geräuchertes Paprikapulver — edelsüßes mit einer Prise Kreuzkümmel. Hält sich 3 Tage im Kühlschrank; mit einem Löffel Wasser aufwärmen."
+  }
+ },
+ "vg-hummus-toast": {
+  "ru": {
+   "prep": [
+    [
+     "cucumber",
+     "нарежь тонкими ломтиками"
+    ],
+    [
+     "tomato",
+     "нарежь кружками 5 мм и посоли"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Тостер или сухая сковорода",
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}",
+     "ok": "Тост золотистый и хрустит, если надавить на середину.",
+     "why": "Мягкий хлеб под хумусом сразу размокнет."
+    },
+    {
+     "tool": "Нож",
+     "t": "Намажь тосты хумусом ({Q hummus}) толстым ровным слоем до самых краёв."
+    },
+    {
+     "t": "Выложи огурец ({Q cucumber}) и помидор ({Q tomato}) внахлёст.",
+     "warn": "Больше двух слоёв овощей будут соскальзывать."
+    },
+    {
+     "t": "Сбрызни маслом ({Q oil}) и лимонным соком ({Q lemon}), посыпь паприкой и перцем. Ешь сразу."
+    }
+   ],
+   "fix": "Хумус слишком плотный и рвёт хлеб — размешай его с 1 ч. л. воды или лимонного сока.",
+   "swap": "Огурец — редисом. Паприку — смесью заатар. Сверху можно добавить листья петрушки или хлопья чили."
+  },
+  "en": {
+   "prep": [
+    [
+     "cucumber",
+     "slice thinly"
+    ],
+    [
+     "tomato",
+     "slice into 5 mm rounds and salt"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Toaster or dry skillet",
+     "t": "Toast the bread ({Q bread}). {TOAST}",
+     "ok": "The toast is golden and crunches when you press the middle.",
+     "why": "Soft bread goes soggy under the hummus right away."
+    },
+    {
+     "tool": "Knife",
+     "t": "Spread the hummus ({Q hummus}) thickly and evenly right to the edges."
+    },
+    {
+     "t": "Lay the cucumber ({Q cucumber}) and tomato ({Q tomato}) on top, overlapping.",
+     "warn": "More than two layers of vegetables will slide off."
+    },
+    {
+     "t": "Drizzle with the oil ({Q oil}) and lemon juice ({Q lemon}) and sprinkle with paprika and pepper. Eat at once."
+    }
+   ],
+   "fix": "Hummus too stiff and tearing the bread — loosen it with 1 tsp water or lemon juice.",
+   "swap": "Cucumber — radish. Paprika — za’atar. Add parsley leaves or chili flakes on top."
+  },
+  "de": {
+   "prep": [
+    [
+     "cucumber",
+     "in dünne Scheiben schneiden"
+    ],
+    [
+     "tomato",
+     "in 5 mm dicke Scheiben schneiden und salzen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Toaster oder trockene Pfanne",
+     "t": "Das Brot ({Q bread}) toasten. {TOAST}",
+     "ok": "Der Toast ist goldbraun und knackt, wenn man in die Mitte drückt.",
+     "why": "Weiches Brot weicht unter dem Hummus sofort durch."
+    },
+    {
+     "tool": "Messer",
+     "t": "Den Hummus ({Q hummus}) dick und gleichmäßig bis zum Rand aufstreichen."
+    },
+    {
+     "t": "Gurke ({Q cucumber}) und Tomate ({Q tomato}) überlappend darauflegen.",
+     "warn": "Mehr als zwei Lagen Gemüse rutschen herunter."
+    },
+    {
+     "t": "Mit Öl ({Q oil}) und Zitronensaft ({Q lemon}) beträufeln, mit Paprika und Pfeffer bestreuen. Sofort essen."
+    }
+   ],
+   "fix": "Hummus zu fest und reißt das Brot — mit 1 TL Wasser oder Zitronensaft glatt rühren.",
+   "swap": "Gurke — Radieschen. Paprikapulver — Za’atar. Obendrauf passen Petersilienblätter oder Chiliflocken."
+  }
+ },
+ "vg-bean-avo-toast": {
+  "ru": {
+   "prep": [
+    [
+     "whitebeans",
+     "откинь на сито, промой и обсуши полотенцем"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска, вилка",
+     "t": "Выложи фасоль ({Q whitebeans}) и мякоть авокадо ({Q avocado}) в миску и разомни вилкой.",
+     "ok": "Получилась густая паста с кусочками — часть фасолин целые.",
+     "why": "Если растереть в пюре, намазка станет клейкой и потеряет вкус фасоли."
+    },
+    {
+     "t": "Вмешай лимонный сок ({Q lemon}), чеснок ({Q garlic}), петрушку, соль и перец. Попробуй и досоли.",
+     "why": "Фасоль и авокадо пресные — без соли и кислоты намазка безвкусная."
+    },
+    {
+     "tool": "Тостер или сухая сковорода",
+     "t": "Подсуши хлеб ({Q bread}). {TOAST}",
+     "ok": "Тост золотистый и хрустящий."
+    },
+    {
+     "t": "Намажь толстым слоем, сверху выложи черри ({Q cherry}) срезом вверх, посоли и посыпь хлопьями чили. Подавай сразу.",
+     "why": "Авокадо темнеет на воздухе, а тост размокает."
+    }
+   ],
+   "fix": "Намазка слишком густая — добавь 1–2 ч. л. воды или оливкового масла.",
+   "swap": "Белую фасоль — нутом. Петрушку — базиликом. Сверху можно добавить тыквенные семечки."
+  },
+  "en": {
+   "prep": [
+    [
+     "whitebeans",
+     "drain, rinse and pat dry"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "cherry",
+     "halve"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl, fork",
+     "t": "Put the beans ({Q whitebeans}) and avocado flesh ({Q avocado}) in a bowl and mash with a fork.",
+     "ok": "A thick, chunky spread with some whole beans.",
+     "why": "Puréed smooth it turns gluey and loses the bean texture."
+    },
+    {
+     "t": "Stir in the lemon juice ({Q lemon}), garlic ({Q garlic}), parsley, salt and pepper. Taste and add more salt.",
+     "why": "Beans and avocado are bland — without salt and acid the spread tastes flat."
+    },
+    {
+     "tool": "Toaster or dry skillet",
+     "t": "Toast the bread ({Q bread}). {TOAST}",
+     "ok": "The toast is golden and crisp."
+    },
+    {
+     "t": "Spread on thickly, top with the cherry tomatoes ({Q cherry}) cut side up, salt them and sprinkle with chili flakes. Serve at once.",
+     "why": "Avocado browns in the air and the toast softens."
+    }
+   ],
+   "fix": "Spread too stiff — loosen with 1–2 tsp water or olive oil.",
+   "swap": "White beans — chickpeas. Parsley — basil. Pumpkin seeds on top are good."
+  },
+  "de": {
+   "prep": [
+    [
+     "whitebeans",
+     "abgießen, abspülen und trocken tupfen"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Bohnen ({Q whitebeans}) und Avocadofleisch ({Q avocado}) in eine Schüssel geben und mit einer Gabel zerdrücken.",
+     "ok": "Eine dicke, stückige Paste, einige Bohnen sind noch ganz.",
+     "why": "Fein püriert wird sie klebrig und verliert den Bohnenbiss."
+    },
+    {
+     "t": "Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}), Petersilie, Salz und Pfeffer unterrühren. Abschmecken und nachsalzen.",
+     "why": "Bohnen und Avocado sind mild — ohne Salz und Säure schmeckt der Aufstrich fad."
+    },
+    {
+     "tool": "Toaster oder trockene Pfanne",
+     "t": "Das Brot ({Q bread}) toasten. {TOAST}",
+     "ok": "Der Toast ist goldbraun und knusprig."
+    },
+    {
+     "t": "Dick aufstreichen, die Kirschtomaten ({Q cherry}) mit der Schnittfläche nach oben darauflegen, salzen und mit Chiliflocken bestreuen. Sofort servieren.",
+     "why": "Avocado wird an der Luft braun und der Toast weich."
+    }
+   ],
+   "fix": "Aufstrich zu fest — mit 1–2 TL Wasser oder Olivenöl lockern.",
+   "swap": "Weiße Bohnen — Kichererbsen. Petersilie — Basilikum. Obendrauf passen Kürbiskerne."
+  }
+ },
+ "vg-banana-pancakes": {
+  "ru": {
+   "prep": [
+    [
+     "banana",
+     "возьми спелый, с тёмными точками на кожуре"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска, вилка",
+     "t": "Разомни банан ({Q banana}) вилкой в однородное пюре.",
+     "why": "Спелый банан сладкий и хорошо скрепляет тесто вместо яйца."
+    },
+    {
+     "t": "Вмешай молоко ({Q plantmilk}), уксус ({Q vinegar}), половину масла ({Q oil 0.5}), ваниль и корицу.",
+     "why": "Уксус вступает в реакцию с разрыхлителем — панкейки получаются пышнее."
+    },
+    {
+     "tool": "Лопатка",
+     "t": "Всыпь муку ({Q flour}), разрыхлитель ({Q bakingpowder}) и щепотку соли и перемешай лопаткой только до исчезновения сухой муки.",
+     "ok": "Тесто густое, как сметана, с комочками, и медленно стекает с ложки.",
+     "warn": "Если долго мешать, панкейки получатся плотными и резиновыми."
+    },
+    {
+     "t": "Дай тесту постоять 10 мин.",
+     "sub": [
+      "Если загустело так, что не растекается, вмешай 1–2 ст. л. молока."
+     ]
+    },
+    {
+     "tool": "Сковорода с антипригарным покрытием, лопатка",
+     "t": "Разогрей сковороду на среднем огне и смажь тонким слоем оставшегося масла. Выкладывай тесто по 2 ст. л. на расстоянии друг от друга. {FRY 6}",
+     "sub": [
+      "Переворачивай, когда сверху появятся пузырьки, а края станут матовыми, — примерно через 2 мин.",
+      "Жарь вторую сторону ещё 1–1,5 мин.",
+      "Перед каждой партией снова смажь сковороду и, если панкейки быстро темнеют, убавь огонь."
+     ],
+     "fire": "mid",
+     "ok": "Обе стороны золотистые, бок пружинит при нажатии, середина пропеклась.",
+     "warn": "Если панкейки темнеют снаружи, а внутри сырые, — огонь слишком сильный."
+    },
+    {
+     "t": "Подавай с йогуртом ({Q soyyogurt}), ягодами ({Q berries}) и сиропом ({Q maple})."
+    }
+   ],
+   "fix": "Панкейки плоские — тесто слишком жидкое или разрыхлитель старый. Плотные — тесто перемешали или оно слишком густое.",
+   "swap": "Половину муки — овсяными хлопьями, смолотыми в блендере. Ягоды — кусочками яблока. Готовые панкейки хранятся в холодильнике сутки, разогревай на сухой сковороде."
+  },
+  "en": {
+   "prep": [
+    [
+     "banana",
+     "use a ripe one with dark spots on the skin"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl, fork",
+     "t": "Mash the banana ({Q banana}) with a fork until smooth.",
+     "why": "A ripe banana is sweet and binds the batter in place of egg."
+    },
+    {
+     "t": "Stir in the milk ({Q plantmilk}), vinegar ({Q vinegar}), half the oil ({Q oil 0.5}), the vanilla and cinnamon.",
+     "why": "The vinegar reacts with the baking powder for a fluffier rise."
+    },
+    {
+     "tool": "Spatula",
+     "t": "Add the flour ({Q flour}), baking powder ({Q bakingpowder}) and a pinch of salt and fold with a spatula just until no dry flour remains.",
+     "ok": "The batter is as thick as sour cream, a little lumpy, and falls slowly from the spoon.",
+     "warn": "Overmixing makes the pancakes dense and rubbery."
+    },
+    {
+     "t": "Let the batter rest for 10 minutes.",
+     "sub": [
+      "If it has thickened so much it won’t spread, stir in 1–2 tbsp milk."
+     ]
+    },
+    {
+     "tool": "Nonstick skillet, spatula",
+     "t": "Heat a pan over medium heat and brush it thinly with the remaining oil. Spoon in 2 tbsp of batter per pancake, leaving space between them. {FRY 6}",
+     "sub": [
+      "Flip when bubbles appear on top and the edges look matte — about 2 minutes.",
+      "Cook the second side for 1–1½ minutes more.",
+      "Grease the pan again before each batch, and lower the heat if they brown too fast."
+     ],
+     "fire": "mid",
+     "ok": "Both sides are golden, the pancakes spring back when pressed and the middle is cooked.",
+     "warn": "Dark outside and raw inside means the heat is too high."
+    },
+    {
+     "t": "Serve with the yogurt ({Q soyyogurt}), berries ({Q berries}) and maple syrup ({Q maple})."
+    }
+   ],
+   "fix": "Flat pancakes — the batter is too thin or the baking powder is old. Dense — the batter was overmixed or too thick.",
+   "swap": "Half the flour — rolled oats blitzed in a blender. Berries — diced apple. Leftovers keep a day in the fridge; reheat in a dry pan."
+  },
+  "de": {
+   "prep": [
+    [
+     "banana",
+     "eine reife Banane mit dunklen Punkten auf der Schale nehmen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Die Banane ({Q banana}) mit einer Gabel glatt zerdrücken.",
+     "why": "Reife Banane ist süß und bindet den Teig anstelle von Ei."
+    },
+    {
+     "t": "Pflanzendrink ({Q plantmilk}), Essig ({Q vinegar}), die Hälfte des Öls ({Q oil 0.5}), Vanille und Zimt einrühren.",
+     "why": "Der Essig reagiert mit dem Backpulver, die Pancakes gehen besser auf."
+    },
+    {
+     "tool": "Teigschaber",
+     "t": "Mehl ({Q flour}), Backpulver ({Q bakingpowder}) und eine Prise Salz zugeben und mit einem Teigschaber nur unterheben, bis kein trockenes Mehl mehr zu sehen ist.",
+     "ok": "Der Teig ist dick wie Schmand, leicht klumpig und fließt langsam vom Löffel.",
+     "warn": "Zu langes Rühren macht die Pancakes fest und zäh."
+    },
+    {
+     "t": "Den Teig 10 Minuten ruhen lassen.",
+     "sub": [
+      "Ist er so dick geworden, dass er nicht mehr verläuft, 1–2 EL Pflanzendrink einrühren."
+     ]
+    },
+    {
+     "tool": "Beschichtete Pfanne, Pfannenwender",
+     "t": "Eine Pfanne bei mittlerer Hitze erhitzen und dünn mit dem restlichen Öl auspinseln. Je 2 EL Teig mit Abstand hineingeben. {FRY 6}",
+     "sub": [
+      "Wenden, wenn sich oben Bläschen zeigen und die Ränder matt aussehen — nach etwa 2 Minuten.",
+      "Die zweite Seite noch 1–1½ Minuten backen.",
+      "Vor jeder Portion die Pfanne erneut einfetten; bräunen sie zu schnell, die Hitze reduzieren."
+     ],
+     "fire": "mid",
+     "ok": "Beide Seiten sind goldbraun, die Pancakes federn auf Druck zurück, die Mitte ist durch.",
+     "warn": "Außen dunkel und innen roh — die Hitze ist zu hoch."
+    },
+    {
+     "t": "Mit Joghurt ({Q soyyogurt}), Beeren ({Q berries}) und Ahornsirup ({Q maple}) servieren."
+    }
+   ],
+   "fix": "Flache Pancakes — der Teig ist zu dünn oder das Backpulver alt. Fest — zu lange gerührt oder zu dicker Teig.",
+   "swap": "Die Hälfte des Mehls — im Mixer gemahlene Haferflocken. Beeren — Apfelwürfel. Reste halten sich einen Tag im Kühlschrank; in der trockenen Pfanne aufwärmen."
+  }
+ },
+ "vg-quinoa-porridge": {
+  "ru": {
+   "prep": [
+    [
+     "quinoa",
+     "промой в мелком сите под холодной водой 30 секунд, растирая пальцами"
+    ],
+    [
+     "apple",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "nuts",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Смешай киноа ({Q quinoa}), две трети молока ({Q plantmilk 0.67}), две трети яблока ({Q apple 0.67}), корицу и щепотку соли.",
+     "why": "Промывка смывает с зёрен горьковатый налёт."
+    },
+    {
+     "t": "Доведи до лёгкого кипения, накрой крышкой и убавь огонь. {BOIL 15}",
+     "fire": "low",
+     "ok": "Молоко почти всё впиталось, зёрна прозрачные, у каждого виден белый «хвостик».",
+     "warn": "Молоко легко убегает — первые минуты не отходи и держи слабый огонь."
+    },
+    {
+     "t": "Сними с огня и дай постоять 5 мин под крышкой."
+    },
+    {
+     "t": "Вмешай оставшееся молоко ({Q plantmilk 0.33}), ваниль и сироп ({Q maple}).",
+     "ok": "Каша кремовая и легко берётся ложкой."
+    },
+    {
+     "t": "Разложи по мискам, сверху — оставшееся яблоко ({Q apple 0.33}) и орехи ({Q nuts})."
+    }
+   ],
+   "fix": "Подгорело ко дну — не мешай, аккуратно переложи верхний слой в чистую кастрюлю. Слишком густо после холодильника — разогрей с 2–3 ст. л. молока.",
+   "swap": "Яблоко — грушей или ягодами. Грецкие орехи — миндалём. Хранится в холодильнике до 2 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "quinoa",
+     "rinse in a fine sieve under cold water for 30 seconds, rubbing it with your fingers"
+    ],
+    [
+     "apple",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "nuts",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Combine the quinoa ({Q quinoa}), two thirds of the milk ({Q plantmilk 0.67}), two thirds of the apple ({Q apple 0.67}), the cinnamon and a pinch of salt.",
+     "why": "Rinsing removes the bitter coating on the grains."
+    },
+    {
+     "t": "Bring to a gentle boil, cover and lower the heat. {BOIL 15}",
+     "fire": "low",
+     "ok": "The milk is almost all absorbed, the grains are translucent and each shows a little white tail.",
+     "warn": "Milk boils over easily — stay close for the first minutes and keep the heat low."
+    },
+    {
+     "t": "Take off the heat and let it stand covered for 5 minutes."
+    },
+    {
+     "t": "Stir in the rest of the milk ({Q plantmilk 0.33}), the vanilla and maple syrup ({Q maple}).",
+     "ok": "The porridge is creamy and easy to spoon."
+    },
+    {
+     "t": "Divide into bowls and top with the rest of the apple ({Q apple 0.33}) and the walnuts ({Q nuts})."
+    }
+   ],
+   "fix": "Scorched on the bottom — don’t stir; spoon the top into a clean pan. Too thick from the fridge — reheat with 2–3 tbsp milk.",
+   "swap": "Apple — pear or berries. Walnuts — almonds. Keeps 2 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "quinoa",
+     "in einem feinen Sieb 30 Sekunden unter kaltem Wasser waschen und dabei mit den Fingern reiben"
+    ],
+    [
+     "apple",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "nuts",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Quinoa ({Q quinoa}), zwei Drittel des Pflanzendrinks ({Q plantmilk 0.67}), zwei Drittel des Apfels ({Q apple 0.67}), Zimt und eine Prise Salz verrühren.",
+     "why": "Das Waschen entfernt die bittere Schicht auf den Körnern."
+    },
+    {
+     "t": "Leicht aufkochen, zudecken und die Hitze reduzieren. {BOIL 15}",
+     "fire": "low",
+     "ok": "Der Drink ist fast vollständig aufgesogen, die Körner sind glasig und zeigen ein kleines weißes Schwänzchen.",
+     "warn": "Pflanzendrink kocht leicht über — in den ersten Minuten dabeibleiben und die Hitze schwach halten."
+    },
+    {
+     "t": "Vom Herd nehmen und zugedeckt 5 Minuten ziehen lassen."
+    },
+    {
+     "t": "Den restlichen Pflanzendrink ({Q plantmilk 0.33}), Vanille und Ahornsirup ({Q maple}) einrühren.",
+     "ok": "Der Brei ist cremig und lässt sich gut löffeln."
+    },
+    {
+     "t": "In Schüsseln füllen und mit dem restlichen Apfel ({Q apple 0.33}) und den Walnüssen ({Q nuts}) bestreuen."
+    }
+   ],
+   "fix": "Am Boden angebrannt — nicht umrühren, die obere Schicht in einen sauberen Topf geben. Aus dem Kühlschrank zu dick — mit 2–3 EL Pflanzendrink aufwärmen.",
+   "swap": "Apfel — Birne oder Beeren. Walnüsse — Mandeln. Hält sich 2 Tage im Kühlschrank."
+  }
+ },
+ "vg-smoothie-bowl": {
+  "ru": {
+   "prep": [
+    [
+     "banana",
+     "нарежь кружками и заморозь в пакете минимум на 3 часа"
+    ],
+    [
+     "berries",
+     "возьми замороженные, не размораживай"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Стационарный блендер, лопатка",
+     "t": "Положи в блендер замороженные ягоды ({Q berries}) и банан ({Q banana}) и измельчи короткими импульсами. {BLEND}",
+     "ok": "Фрукты превратились в мелкую крошку размером с горошину.",
+     "why": "Если сразу включить полную скорость с йогуртом, ножи провернутся в воздушной подушке."
+    },
+    {
+     "t": "Добавь йогурт ({Q soyyogurt}) и измельчай на низкой скорости, останавливая блендер и счищая массу со стенок.",
+     "sub": [
+      "Молоко ({Q plantmilk}) добавляй по 1 ст. л. и только если ножи крутятся вхолостую."
+     ],
+     "ok": "Масса густая, как мягкое мороженое: ложка стоит, масса держит форму горкой.",
+     "warn": "Лишняя жидкость превратит боул в смузи — исправить можно только добавкой замороженных фруктов."
+    },
+    {
+     "t": "Выложи в миску и посыпь хлопьями ({Q oats}), семечками ({Q seeds}) и чиа ({Q chia}), полей сиропом ({Q maple}).",
+     "why": "Если посыпать заранее, хлопья размокнут."
+    },
+    {
+     "t": "Ешь сразу."
+    }
+   ],
+   "fix": "Получилось жидко — добавь горсть замороженных ягод или 2 ст. л. йогурта и снова измельчи. Блендер не справляется — дай ему остыть минуту и работай импульсами.",
+   "swap": "Банан — замороженным манго. Тыквенные семечки — рублеными орехами. Можно добавить 1 ст. л. арахисовой пасты для сытности."
+  },
+  "en": {
+   "prep": [
+    [
+     "banana",
+     "slice and freeze in a bag for at least 3 hours"
+    ],
+    [
+     "berries",
+     "use frozen, don’t thaw"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Countertop blender, spatula",
+     "t": "Put the frozen berries ({Q berries}) and banana ({Q banana}) in the blender and pulse. {BLEND}",
+     "ok": "The fruit is broken down into pea-sized crumbs.",
+     "why": "Starting on full speed with the yogurt lets the blades spin in an air pocket."
+    },
+    {
+     "t": "Add the yogurt ({Q soyyogurt}) and blend on low, stopping to scrape down the sides.",
+     "sub": [
+      "Add the milk ({Q plantmilk}) 1 tbsp at a time, only if the blades spin freely."
+     ],
+     "ok": "Thick as soft-serve: a spoon stands up and the mixture mounds.",
+     "warn": "Too much liquid turns it into a smoothie — only more frozen fruit can fix it."
+    },
+    {
+     "t": "Spoon into a bowl and top with the oats ({Q oats}), seeds ({Q seeds}) and chia ({Q chia}); drizzle with maple syrup ({Q maple}).",
+     "why": "Added early, the oats go soggy."
+    },
+    {
+     "t": "Eat right away."
+    }
+   ],
+   "fix": "Too thin — add a handful of frozen berries or 2 tbsp yogurt and blend again. Blender stalls — let it rest a minute and use the pulse button.",
+   "swap": "Banana — frozen mango. Pumpkin seeds — chopped nuts. Add 1 tbsp peanut butter to make it more filling."
+  },
+  "de": {
+   "prep": [
+    [
+     "banana",
+     "in Scheiben schneiden und im Beutel mindestens 3 Stunden einfrieren"
+    ],
+    [
+     "berries",
+     "gefroren verwenden, nicht auftauen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Standmixer, Teigschaber",
+     "t": "Die gefrorenen Beeren ({Q berries}) und die Banane ({Q banana}) in den Mixer geben und mit kurzen Impulsen zerkleinern. {BLEND}",
+     "ok": "Das Obst ist zu erbsengroßen Krümeln zerkleinert.",
+     "why": "Startet man gleich auf voller Stufe mit dem Joghurt, drehen die Messer in einem Luftloch."
+    },
+    {
+     "t": "Den Joghurt ({Q soyyogurt}) zugeben und auf niedriger Stufe mixen, dabei anhalten und die Masse vom Rand schieben.",
+     "sub": [
+      "Den Pflanzendrink ({Q plantmilk}) nur esslöffelweise zugeben, wenn die Messer leer drehen."
+     ],
+     "ok": "Dick wie Softeis: Ein Löffel bleibt stehen, die Masse bildet einen Berg.",
+     "warn": "Zu viel Flüssigkeit macht daraus einen Smoothie — retten lässt sich das nur mit mehr gefrorenem Obst."
+    },
+    {
+     "t": "In eine Schüssel geben und mit Haferflocken ({Q oats}), Kernen ({Q seeds}) und Chiasamen ({Q chia}) bestreuen, mit Ahornsirup ({Q maple}) beträufeln.",
+     "why": "Zu früh aufgestreut, weichen die Flocken auf."
+    },
+    {
+     "t": "Sofort essen."
+    }
+   ],
+   "fix": "Zu flüssig — eine Handvoll gefrorene Beeren oder 2 EL Joghurt zugeben und erneut mixen. Mixer schafft es nicht — eine Minute ruhen lassen und mit Impulsen arbeiten.",
+   "swap": "Banane — TK-Mango. Kürbiskerne — gehackte Nüsse. Für mehr Sättigung 1 EL Erdnussmus zugeben."
+  }
+ },
+ "vg-rosti": {
+  "ru": {
+   "prep": [
+    [
+     "tomato",
+     "нарежь кружками 5 мм"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "",
+     "Сковороду с антипригарным покрытием 18–20 см и тарелку чуть больше её диаметра положи рядом."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Крупная тёрка, миска",
+     "t": "Очисти картофель ({Q potato}) и натри на крупной тёрке.",
+     "why": "Тёртый картофель быстро темнеет — натирай прямо перед жаркой.",
+     "warn": "Не промывай стружку: крахмал заменяет яйцо и скрепляет лепёшку."
+    },
+    {
+     "t": "Посоли, перемешай и с силой отожми горстями над раковиной.",
+     "ok": "При сжатии из картофеля почти не капает.",
+     "why": "Лишняя вода не даст корочке схватиться — рёшти будет тушиться и развалится."
+    },
+    {
+     "tool": "Сковорода 18–20 см, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}). Выложи картофель ровным слоем 1–1,5 см, края подправь лопаткой. {FRY 9}",
+     "fire": "mid",
+     "ok": "Сковорода при встряхивании свободно двигает лепёшку, край снизу тёмно-золотистый.",
+     "warn": "Не утрамбовывай слой — внутри получится плотная клейкая масса. Если через 8 мин корочки нет — чуть прибавь огонь, если темнеет быстрее — убавь."
+    },
+    {
+     "t": "Сдвинь рёшти на тарелку, накрой сковородой и переверни. Влей оставшееся масло ({Q oil 0.5}) и верни рёшти в сковороду сырой стороной вниз. {FRY 8}",
+     "fire": "mid",
+     "ok": "Вторая сторона золотистая и хрустит, нож входит в середину без сопротивления."
+    },
+    {
+     "t": "Пока жарится вторая сторона, нарежь помидор ({Q tomato}) и авокадо ({Q avocado}), сбрызни лимоном ({Q lemon}) и посоли.",
+     "par": "Делай это, пока жарится вторая сторона."
+    },
+    {
+     "t": "Подавай рёшти сразу, сверху — авокадо, помидоры, зелёный лук ({Q greenonion}) и свежемолотый перец.",
+     "why": "Остывая, корочка теряет хруст."
+    }
+   ],
+   "fix": "Рёшти разваливается — картофель плохо отжат или перевернули слишком рано. Снаружи подгорел, а внутри сырой — огонь слишком сильный или слой толще 1,5 см.",
+   "swap": "Авокадо и помидоры — салатом из огурцов. Для невеганского варианта — жареное яйцо сверху."
+  },
+  "en": {
+   "prep": [
+    [
+     "tomato",
+     "slice into 5 mm rounds"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "",
+     "Have an 18–20 cm nonstick skillet and a plate slightly wider than it ready."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Coarse grater, bowl",
+     "t": "Peel the potatoes ({Q potato}) and grate them coarsely.",
+     "why": "Grated potato turns grey quickly — grate it right before cooking.",
+     "warn": "Don’t rinse the shreds: the starch replaces egg and holds the cake together."
+    },
+    {
+     "t": "Salt, toss and squeeze out hard by the handful over the sink.",
+     "ok": "Almost nothing drips when you squeeze.",
+     "why": "Excess water stops the crust from setting — the rösti steams and falls apart."
+    },
+    {
+     "tool": "18–20 cm skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}). Spread the potato in an even 1–1.5 cm layer and neaten the edges with a spatula. {FRY 9}",
+     "fire": "mid",
+     "ok": "The cake slides freely when you shake the pan and the underside edge is deep golden.",
+     "warn": "Don’t pack it down — the inside turns dense and gluey. If it isn’t browning after 8 minutes, raise the heat a little; if it darkens faster, lower it."
+    },
+    {
+     "t": "Slide the rösti onto the plate, cover with the pan and flip. Add the remaining oil ({Q oil 0.5}) and return the rösti raw side down. {FRY 8}",
+     "fire": "mid",
+     "ok": "The second side is golden and crisp and a knife goes into the middle without resistance."
+    },
+    {
+     "t": "Meanwhile, slice the tomato ({Q tomato}) and avocado ({Q avocado}), squeeze over the lemon ({Q lemon}) and salt them.",
+     "par": "Do this while the second side cooks."
+    },
+    {
+     "t": "Serve at once, topped with the avocado, tomato, green onion ({Q greenonion}) and freshly ground pepper.",
+     "why": "The crust loses its crunch as it cools."
+    }
+   ],
+   "fix": "Falls apart — the potato wasn’t squeezed enough or was flipped too early. Burnt outside, raw inside — the heat was too high or the layer thicker than 1.5 cm.",
+   "swap": "Avocado and tomato — cucumber salad. Not vegan? Top it with a fried egg."
+  },
+  "de": {
+   "prep": [
+    [
+     "tomato",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "",
+     "Eine beschichtete Pfanne (18–20 cm) und einen etwas größeren Teller bereitstellen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Grobe Reibe, Schüssel",
+     "t": "Die Kartoffeln ({Q potato}) schälen und grob reiben.",
+     "why": "Geriebene Kartoffeln werden schnell grau — erst direkt vor dem Braten reiben.",
+     "warn": "Die Raspel nicht waschen: Die Stärke ersetzt das Ei und hält die Rösti zusammen."
+    },
+    {
+     "t": "Salzen, mischen und portionsweise über der Spüle kräftig ausdrücken.",
+     "ok": "Beim Drücken tropft kaum noch etwas.",
+     "why": "Zu viel Wasser verhindert die Kruste — die Rösti dünstet und zerfällt."
+    },
+    {
+     "tool": "Pfanne (18–20 cm), Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen. Die Kartoffeln 1–1,5 cm dick gleichmäßig verteilen und den Rand mit dem Pfannenwender formen. {FRY 9}",
+     "fire": "mid",
+     "ok": "Die Rösti gleitet beim Rütteln frei, der Rand unten ist tief goldbraun.",
+     "warn": "Nicht festdrücken — innen wird sie sonst dicht und klebrig. Nach 8 Minuten noch keine Bräune: Hitze etwas erhöhen; dunkelt sie schneller: reduzieren."
+    },
+    {
+     "t": "Die Rösti auf den Teller gleiten lassen, mit der Pfanne bedecken und wenden. Das restliche Öl ({Q oil 0.5}) zugeben und die Rösti mit der rohen Seite nach unten zurück in die Pfanne geben. {FRY 8}",
+     "fire": "mid",
+     "ok": "Die zweite Seite ist goldbraun und knusprig, ein Messer gleitet ohne Widerstand in die Mitte."
+    },
+    {
+     "t": "Inzwischen Tomate ({Q tomato}) und Avocado ({Q avocado}) in Scheiben schneiden, mit Zitrone ({Q lemon}) beträufeln und salzen.",
+     "par": "Das erledigen, während die zweite Seite brät."
+    },
+    {
+     "t": "Sofort servieren, mit Avocado, Tomate, Frühlingszwiebel ({Q greenonion}) und frisch gemahlenem Pfeffer belegt.",
+     "why": "Beim Abkühlen verliert die Kruste ihren Biss."
+    }
+   ],
+   "fix": "Zerfällt — die Kartoffeln nicht genug ausgedrückt oder zu früh gewendet. Außen verbrannt, innen roh — zu heiß gebraten oder dicker als 1,5 cm.",
+   "swap": "Avocado und Tomate — Gurkensalat. Nicht vegan? Ein Spiegelei obendrauf."
+  }
+ }
+}

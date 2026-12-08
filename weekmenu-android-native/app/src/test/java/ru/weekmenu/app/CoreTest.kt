@@ -33,13 +33,23 @@ class CoreTest {
             catalog = Catalog(::read)
         }
 
+        /** Каталог на момент снимка веб-версии: только исходные 440 рецептов. */
+        val catalogV1: Catalog by lazy {
+            val ids = File("src/test/resources/catalog_v1_ids.txt").readLines().filter { it.isNotBlank() }.toSet()
+            Catalog { p ->
+                if (p != "data/recipes.json") read(p)
+                else kotlinx.serialization.json.JsonArray(json.parseToJsonElement(read(p)).let { it as kotlinx.serialization.json.JsonArray }
+                    .filter { (it as kotlinx.serialization.json.JsonObject)["id"].toString().trim('"') in ids }).toString()
+            }
+        }
+
         val webState: String get() = File("src/test/resources/web_state.json").readText(Charsets.UTF_8)
     }
 
     @Test fun catalogLoads() {
-        assertEquals(440, catalog.all.count { !it.isTakeaway })
+        assertTrue(catalog.all.count { !it.isTakeaway } >= 440)
         assertTrue(catalog.takeaways.isNotEmpty())
-        assertEquals(440, RecipeDetails.count)
+        assertEquals(catalog.all.count { !it.isTakeaway }, RecipeDetails.count)
     }
 
     /** Перенос из веб-версии: люди, оценки, план, покупки. */
@@ -65,9 +75,23 @@ class CoreTest {
     @Test fun generatorMatchesWeb() {
         val s = Migration.convert(webState)!!.copy(votes = emptyMap())
         val web = s.plan!!
-        val plan = MenuGenerator.generate(Planner(catalog, s, pro = true), web.key, web.seed)
+        // веб-версия не помнила прошлые недели — сравниваем без истории
+        val plan = MenuGenerator.generate(Planner(catalogV1, s.copy(plan = null), pro = true), web.key, web.seed)
         assertEquals(web.batches.map { it.rid }, plan.batches.map { it.rid })
         assertEquals(web.days, plan.days)
+    }
+
+    /** Новое меню почти не повторяет обеды и ужины текущего и прошлых недель. */
+    @Test fun nextWeekAvoidsRecent() {
+        var st = AppState()
+        val mains = mutableListOf<Set<String>>()
+        for (w in 1..4) {
+            val plan = MenuGenerator.generate(Planner(catalog, st, pro = true), "variety", w)
+            mains += plan.batches.filter { it.slot == Slot.L || it.slot == Slot.D }.map { it.rid }.toSet()
+            st = st.withPlan(plan)
+        }
+        assertEquals(3, st.recent.size)
+        for (w in 1 until mains.size) assertTrue(mains[w].count { it in mains[w - 1] } <= 1)
     }
 
     /** Все варианты меню на двоих, с ограничениями, всеми стилями — без падений и с полной неделей. */

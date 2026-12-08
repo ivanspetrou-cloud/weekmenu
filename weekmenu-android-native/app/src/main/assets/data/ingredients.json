@@ -820,6 +820,22 @@
   "tags": []
  },
  {
+  "key": "mango",
+  "name": {
+   "ru": "Манго",
+   "en": "Mango",
+   "de": "Mango"
+  },
+  "kcal": 60,
+  "p": 0.8,
+  "f": 0.4,
+  "c": 15,
+  "cat": "fruit",
+  "unitG": 300,
+  "unit": "шт",
+  "tags": []
+ },
+ {
   "key": "chicken",
   "name": {
    "ru": "Куриное филе",
@@ -1150,6 +1166,40 @@
   "unit": "",
   "tags": [
    "dairy"
+  ]
+ },
+ {
+  "key": "plantmilk",
+  "name": {
+   "ru": "Растительное молоко (соевое или овсяное)",
+   "en": "Plant milk (soy or oat)",
+   "de": "Pflanzendrink (Soja oder Hafer)"
+  },
+  "kcal": 43,
+  "p": 2.3,
+  "f": 1.6,
+  "c": 4.5,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "soyyogurt",
+  "name": {
+   "ru": "Соевый йогурт без сахара",
+   "en": "Unsweetened soy yogurt",
+   "de": "Sojajoghurt ohne Zucker"
+  },
+  "kcal": 50,
+  "p": 4,
+  "f": 2.4,
+  "c": 2.6,
+  "cat": "dairy",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
   ]
  },
  {
@@ -1870,6 +1920,24 @@
   ]
  },
  {
+  "key": "hummus",
+  "name": {
+   "ru": "Хумус",
+   "en": "Hummus",
+   "de": "Hummus"
+  },
+  "kcal": 240,
+  "p": 7,
+  "f": 18,
+  "c": 13,
+  "cat": "legume",
+  "unitG": 0,
+  "unit": "",
+  "tags": [
+   "legume"
+  ]
+ },
+ {
   "key": "beans",
   "name": {
    "ru": "Фасоль красная консерв.",
@@ -2228,6 +2296,22 @@
   "p": 0.3,
   "f": 0,
   "c": 82,
+  "cat": "sauce",
+  "unitG": 0,
+  "unit": "",
+  "tags": []
+ },
+ {
+  "key": "maple",
+  "name": {
+   "ru": "Кленовый сироп",
+   "en": "Maple syrup",
+   "de": "Ahornsirup"
+  },
+  "kcal": 260,
+  "p": 0,
+  "f": 0.1,
+  "c": 67,
   "cat": "sauce",
   "unitG": 0,
   "unit": "",

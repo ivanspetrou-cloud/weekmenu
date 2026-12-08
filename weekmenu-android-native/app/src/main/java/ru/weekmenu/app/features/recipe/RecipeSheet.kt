@@ -548,7 +548,7 @@ private fun LockedRecipe(env: AppEnv, batchId: Int?) {
             Icon(Icons.Filled.Lock, null, tint = Theme.ink, modifier = Modifier.size(22.dp))
             Text(t("Рецепт из Pro"), style = Theme.title(19f))
         }
-        Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 150 рецептов, и меню собирается из них."),
+        Text(t("Продукты и шаги этого блюда открываются в Pro. В бесплатной версии — 190 рецептов, и меню собирается из них."),
             style = Theme.body(14.5f, color = Theme.inkSoft))
         ru.weekmenu.app.ui.PrimaryButton(t("Открыть Pro"), Modifier.fillMaxWidth()) { env.nav.open(Sheet.Paywall) }
         if (batchId != null) ru.weekmenu.app.ui.SecondaryButton(t("Заменить блюдо"), Modifier.fillMaxWidth()) { env.nav.close(); env.nav.open(Sheet.Swap(batchId)) }

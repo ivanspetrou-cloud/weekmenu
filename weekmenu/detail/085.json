@@ -1,0 +1,1854 @@
+{
+ "vg-sweetpotato-chili": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена, нарежь кубиками 1 см"
+    ],
+    [
+     "sweetpotato",
+     "очисти и нарежь кубиками 1,5 см"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито вместе с красной фасолью и промой"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с толстым дном, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) и перец ({Q bellpepper}) до мягкости. {FRY 6}",
+     "fire": "mid",
+     "ok": "Лук прозрачный, перец мягкий, края овощей чуть зарумянились."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), томатную пасту ({Q tomatopaste}), зиру, паприку, орегано, хлопья чили и щепотку корицы. Прогрей, помешивая, 1 мин.",
+     "fire": "mid",
+     "ok": "Паста потемнела до кирпичного цвета, специи дали аромат.",
+     "warn": "Паприка и чеснок быстро пригорают — не держи дольше полутора минут."
+    },
+    {
+     "t": "Добавь батат ({Q sweetpotato}), томаты ({Q tomatoescan}), чёрную ({Q blackbeans}) и красную фасоль ({Q beans}), влей {ML 120} воды и посоли. Доведи до кипения.",
+     "fire": "high"
+    },
+    {
+     "t": "Убавь огонь и накрой крышкой, оставив щель. {STEW 25}",
+     "sub": [
+      "Помешивай раз в 8–10 мин, проводя ложкой по дну."
+     ],
+     "fire": "low",
+     "ok": "Батат легко протыкается ножом.",
+     "warn": "Если чили начинает прилипать ко дну — добавь 2–3 ст. л. воды."
+    },
+    {
+     "t": "Сними крышку и уваривай ещё 5–10 мин. Раздави ложкой часть батата о стенку кастрюли и перемешай.",
+     "fire": "mid",
+     "ok": "Чили густое: ложка оставляет на дне дорожку, которая медленно затягивается.",
+     "why": "Раздавленный батат загущает соус без муки."
+    },
+    {
+     "t": "Попробуй и досоли. Сбрызни лаймом ({Q lime}), разложи по тарелкам, сверху — авокадо ({Q avocado}) и кинза ({Q cilantro})."
+    }
+   ],
+   "fix": "Слишком жидко — уваривай без крышки ещё 5 мин. Слишком остро — добавь ложку соевого йогурта или больше авокадо. Пресно — соль и сок лайма.",
+   "swap": "Красную фасоль — нутом или ещё чёрной фасолью. Батат — тыквой. Хранится в холодильнике до 4 дней, хорошо замораживается (без авокадо)."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "bellpepper",
+     "seed and dice into 1 cm cubes"
+    ],
+    [
+     "sweetpotato",
+     "peel and dice into 1.5 cm cubes"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain together with the kidney beans and rinse"
+    ],
+    [
+     "avocado",
+     "dice"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Heavy-based pot, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) and pepper ({Q bellpepper}) until soft. {FRY 6}",
+     "fire": "mid",
+     "ok": "The onion is translucent, the pepper soft and the edges lightly browned."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), tomato paste ({Q tomatopaste}), cumin, paprika, oregano, chili flakes and a pinch of cinnamon. Stir for 1 minute.",
+     "fire": "mid",
+     "ok": "The paste has darkened to brick red and the spices smell fragrant.",
+     "warn": "Paprika and garlic scorch fast — no longer than a minute and a half."
+    },
+    {
+     "t": "Add the sweet potato ({Q sweetpotato}), tomatoes ({Q tomatoescan}), black beans ({Q blackbeans}) and kidney beans ({Q beans}), pour in {ML 120} water and salt. Bring to a boil.",
+     "fire": "high"
+    },
+    {
+     "t": "Lower the heat and cover, leaving the lid ajar. {STEW 25}",
+     "sub": [
+      "Stir every 8–10 minutes, scraping the bottom."
+     ],
+     "fire": "low",
+     "ok": "The sweet potato is easily pierced with a knife.",
+     "warn": "If the chili starts to catch, add 2–3 tbsp water."
+    },
+    {
+     "t": "Uncover and simmer 5–10 minutes more. Press some of the sweet potato against the side of the pot and stir it in.",
+     "fire": "mid",
+     "ok": "The chili is thick: a spoon drawn across the bottom leaves a path that closes slowly.",
+     "why": "Mashed sweet potato thickens the sauce without flour."
+    },
+    {
+     "t": "Taste and add salt. Squeeze over the lime ({Q lime}), ladle into bowls and top with the avocado ({Q avocado}) and cilantro ({Q cilantro})."
+    }
+   ],
+   "fix": "Too thin — simmer uncovered 5 minutes more. Too hot — add a spoonful of soy yogurt or more avocado. Flat — salt and lime juice.",
+   "swap": "Kidney beans — chickpeas or more black beans. Sweet potato — pumpkin. Keeps 4 days in the fridge and freezes well (without the avocado)."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "sweetpotato",
+     "schälen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "zusammen mit den Kidneybohnen abgießen und abspülen"
+    ],
+    [
+     "avocado",
+     "würfeln"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit schwerem Boden, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) weich dünsten. {FRY 6}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Paprika weich, die Ränder leicht gebräunt."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Tomatenmark ({Q tomatopaste}), Kreuzkümmel, Paprikapulver, Oregano, Chiliflocken und eine Prise Zimt zugeben und 1 Minute unter Rühren anschwitzen.",
+     "fire": "mid",
+     "ok": "Das Tomatenmark ist ziegelrot geworden, die Gewürze duften.",
+     "warn": "Paprikapulver und Knoblauch verbrennen schnell — höchstens anderthalb Minuten."
+    },
+    {
+     "t": "Süßkartoffel ({Q sweetpotato}), Tomaten ({Q tomatoescan}), schwarze Bohnen ({Q blackbeans}) und Kidneybohnen ({Q beans}) zugeben, {ML 120} Wasser angießen und salzen. Aufkochen.",
+     "fire": "high"
+    },
+    {
+     "t": "Die Hitze reduzieren und den Deckel schräg auflegen. {STEW 25}",
+     "sub": [
+      "Alle 8–10 Minuten umrühren und dabei über den Boden ziehen."
+     ],
+     "fire": "low",
+     "ok": "Die Süßkartoffel lässt sich leicht mit einem Messer einstechen.",
+     "warn": "Setzt das Chili an, 2–3 EL Wasser zugeben."
+    },
+    {
+     "t": "Den Deckel abnehmen und 5–10 Minuten weiter köcheln lassen. Einen Teil der Süßkartoffel am Topfrand zerdrücken und unterrühren.",
+     "fire": "mid",
+     "ok": "Das Chili ist dick: Ein Löffel zieht am Boden eine Spur, die sich langsam schließt.",
+     "why": "Zerdrückte Süßkartoffel bindet die Soße ohne Mehl."
+    },
+    {
+     "t": "Abschmecken und salzen. Mit Limette ({Q lime}) beträufeln, in Schalen füllen und mit Avocado ({Q avocado}) und Koriander ({Q cilantro}) bestreuen."
+    }
+   ],
+   "fix": "Zu flüssig — ohne Deckel noch 5 Minuten einkochen. Zu scharf — einen Löffel Sojajoghurt oder mehr Avocado dazu. Fad — Salz und Limettensaft.",
+   "swap": "Kidneybohnen — Kichererbsen oder mehr schwarze Bohnen. Süßkartoffel — Kürbis. Hält sich 4 Tage im Kühlschrank und lässt sich gut einfrieren (ohne Avocado)."
+  }
+ },
+ "vg-lentil-shepherds-pie": {
+  "ru": {
+   "prep": [
+    [
+     "greenlentils",
+     "промой в сите и перебери"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "carrot",
+     "нарежь мелкими кубиками 5 мм"
+    ],
+    [
+     "celery",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "mushrooms",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кусками по 4–5 см"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Глубокая сковорода или сотейник с крышкой, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.35}) и пассеруй лук ({Q onion}), морковь ({Q carrot}) и сельдерей ({Q celery}). {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук прозрачный, морковь начала размягчаться."
+    },
+    {
+     "t": "Добавь грибы ({Q mushrooms}) и жарь, помешивая. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Грибной сок испарился, на дне появилась румяная корочка.",
+     "why": "Обжаренные грибы дают начинке «мясной» вкус."
+    },
+    {
+     "t": "Вмешай чеснок ({Q garlic}), томатную пасту ({Q tomatopaste}), тимьян и розмарин и прогрей 1 мин. Добавь чечевицу ({Q greenlentils}), соевый соус ({Q soy}), бульон ({Q bouillon}) и {ML 250} воды. Доведи до кипения.",
+     "fire": "high"
+    },
+    {
+     "t": "Убавь огонь и накрой. {STEW 30}",
+     "sub": [
+      "Через 25 мин сними крышку и уваривай, помешивая, пока соус не загустеет."
+     ],
+     "fire": "low",
+     "ok": "Чечевица мягкая, но держит форму; соус густой и не растекается по ложке.",
+     "par": "Пока тушится чечевица, свари картофель и разогрей духовку до 200°C.",
+     "warn": "Если вода выкипела раньше, чем чечевица сварилась, — подлей 3–4 ст. л. горячей воды."
+    },
+    {
+     "tool": "Кастрюля, толкушка",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 18} Слей воду и подсуши картофель на выключенной плите 1 мин.",
+     "fire": "mid",
+     "ok": "Нож входит в картофель без сопротивления."
+    },
+    {
+     "t": "Разомни картофель, постепенно вливая горячее молоко ({Q plantmilk}) и половину масла ({Q oil 0.5}). Посоли и добавь щепотку мускатного ореха.",
+     "ok": "Пюре гладкое и держит форму на ложке.",
+     "why": "Горячее молоко впитывается равномерно — холодное делает пюре клейким."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Вмешай в начинку горошек ({Q peas}) и переложи в форму. Выложи пюре ложкой по краям, затем в центр, разровняй и проведи вилкой бороздки. Сбрызни остатком масла ({Q oil 0.15}). {BAKE 200 20}",
+     "ok": "Гребешки пюре золотистые, по краям пузырится соус.",
+     "why": "Бороздки зарумяниваются и дают хрустящую корочку."
+    },
+    {
+     "t": "Дай постоять 10 мин и подавай.",
+     "why": "Горячая начинка жидкая — за 10 мин она схватывается, и пирог аккуратно режется."
+    }
+   ],
+   "fix": "Начинка жидкая — в следующий раз уваривай дольше без крышки; сейчас дай пирогу постоять 15 мин. Пюре не румянится — включи гриль на 2–3 мин и следи.",
+   "swap": "Зелёную чечевицу — коричневой (не красной — она разварится). Шампиньоны — любыми грибами. Часть картофеля можно заменить цветной капустой или бататом. Хранится в холодильнике до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "greenlentils",
+     "rinse in a sieve and pick over"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "carrot",
+     "dice into 5 mm cubes"
+    ],
+    [
+     "celery",
+     "dice finely"
+    ],
+    [
+     "mushrooms",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "potato",
+     "peel and cut into 4–5 cm chunks"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Deep skillet or sauté pan with a lid, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.35}) and sauté the onion ({Q onion}), carrot ({Q carrot}) and celery ({Q celery}). {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is translucent and the carrot has started to soften."
+    },
+    {
+     "t": "Add the mushrooms ({Q mushrooms}) and cook, stirring. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "The mushroom liquid has evaporated and a brown crust has formed on the bottom.",
+     "why": "Browned mushrooms give the filling a meaty depth."
+    },
+    {
+     "t": "Stir in the garlic ({Q garlic}), tomato paste ({Q tomatopaste}), thyme and rosemary for 1 minute. Add the lentils ({Q greenlentils}), soy sauce ({Q soy}), stock powder ({Q bouillon}) and {ML 250} water. Bring to a boil.",
+     "fire": "high"
+    },
+    {
+     "t": "Lower the heat and cover. {STEW 30}",
+     "sub": [
+      "After 25 minutes, uncover and simmer, stirring, until the gravy thickens."
+     ],
+     "fire": "low",
+     "ok": "The lentils are tender but hold their shape; the gravy is thick and doesn’t run off the spoon.",
+     "par": "While the lentils cook, boil the potatoes and heat the oven to 200°C.",
+     "warn": "If the water runs out before the lentils are done, add 3–4 tbsp hot water."
+    },
+    {
+     "tool": "Saucepan, masher",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to a boil. {BOIL 18} Drain and let them steam dry on the turned-off burner for 1 minute.",
+     "fire": "mid",
+     "ok": "A knife slides into the potatoes with no resistance."
+    },
+    {
+     "t": "Mash the potatoes, gradually adding the hot plant milk ({Q plantmilk}) and half the oil ({Q oil 0.5}). Season with salt and a pinch of nutmeg.",
+     "ok": "The mash is smooth and holds its shape on a spoon.",
+     "why": "Hot milk is absorbed evenly; cold milk makes the mash gluey."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Stir the peas ({Q peas}) into the filling and transfer to the dish. Spoon the mash around the edges first, then the middle, smooth it and drag a fork across the top. Drizzle with the rest of the oil ({Q oil 0.15}). {BAKE 200 20}",
+     "ok": "The ridges are golden and the gravy bubbles at the edges.",
+     "why": "The fork ridges brown into a crisp crust."
+    },
+    {
+     "t": "Let it rest for 10 minutes, then serve.",
+     "why": "The filling is runny when piping hot — 10 minutes lets it set so the pie cuts cleanly."
+    }
+   ],
+   "fix": "Runny filling — next time reduce it longer uncovered; for now let the pie stand 15 minutes. Top won’t brown — 2–3 minutes under the grill, watching closely.",
+   "swap": "Green lentils — brown (not red, they turn to mush). Button mushrooms — any mushrooms. Swap some potato for cauliflower or sweet potato. Keeps 3 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "greenlentils",
+     "im Sieb abspülen und verlesen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "carrot",
+     "in 5 mm kleine Würfel schneiden"
+    ],
+    [
+     "celery",
+     "fein würfeln"
+    ],
+    [
+     "mushrooms",
+     "fein hacken"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "potato",
+     "schälen und in 4–5 cm große Stücke schneiden"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Tiefe Pfanne oder Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.35}) erhitzen und Zwiebel ({Q onion}), Möhre ({Q carrot}) und Sellerie ({Q celery}) andünsten. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist glasig, die Möhre beginnt weich zu werden."
+    },
+    {
+     "t": "Die Pilze ({Q mushrooms}) zugeben und unter Rühren braten. {FRY 5}",
+     "fire": "midhigh",
+     "ok": "Der Pilzsaft ist verdampft, am Boden bildet sich eine braune Kruste.",
+     "why": "Gebräunte Pilze geben der Füllung einen herzhaften, fleischigen Geschmack."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Tomatenmark ({Q tomatopaste}), Thymian und Rosmarin 1 Minute mitrösten. Linsen ({Q greenlentils}), Sojasoße ({Q soy}), Brühpulver ({Q bouillon}) und {ML 250} Wasser zugeben. Aufkochen.",
+     "fire": "high"
+    },
+    {
+     "t": "Die Hitze reduzieren und zudecken. {STEW 30}",
+     "sub": [
+      "Nach 25 Minuten den Deckel abnehmen und unter Rühren einkochen, bis die Soße dick ist."
+     ],
+     "fire": "low",
+     "ok": "Die Linsen sind weich, aber nicht zerfallen; die Soße ist dick und läuft nicht vom Löffel.",
+     "par": "Während die Linsen garen, die Kartoffeln kochen und den Ofen auf 200 °C vorheizen.",
+     "warn": "Ist das Wasser verkocht, bevor die Linsen gar sind, 3–4 EL heißes Wasser nachgießen."
+    },
+    {
+     "tool": "Topf, Kartoffelstampfer",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 18} Abgießen und auf der ausgeschalteten Platte 1 Minute ausdampfen lassen.",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet ohne Widerstand in die Kartoffeln."
+    },
+    {
+     "t": "Die Kartoffeln zerstampfen, dabei nach und nach den heißen Pflanzendrink ({Q plantmilk}) und die Hälfte des Öls ({Q oil 0.5}) einarbeiten. Mit Salz und einer Prise Muskat würzen.",
+     "ok": "Das Püree ist glatt und hält auf dem Löffel seine Form.",
+     "why": "Heißer Drink zieht gleichmäßig ein, kalter macht das Püree kleistrig."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Erbsen ({Q peas}) unter die Füllung rühren und in die Form geben. Das Püree zuerst am Rand, dann in der Mitte verteilen, glatt streichen und mit einer Gabel Rillen ziehen. Mit dem restlichen Öl ({Q oil 0.15}) beträufeln. {BAKE 200 20}",
+     "ok": "Die Rillen sind goldbraun, am Rand blubbert die Soße.",
+     "why": "Die Gabelrillen bräunen zu einer knusprigen Kruste."
+    },
+    {
+     "t": "10 Minuten ruhen lassen und servieren.",
+     "why": "Heiß ist die Füllung noch flüssig — nach 10 Minuten zieht sie an und der Auflauf lässt sich sauber schneiden."
+    }
+   ],
+   "fix": "Füllung zu flüssig — beim nächsten Mal länger ohne Deckel einkochen; jetzt 15 Minuten ruhen lassen. Haube bräunt nicht — 2–3 Minuten unter den Grill, dabei aufpassen.",
+   "swap": "Grüne Linsen — braune (keine roten, die zerfallen). Champignons — beliebige Pilze. Einen Teil der Kartoffeln durch Blumenkohl oder Süßkartoffel ersetzen. Hält sich 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-cuban-black-beans-rice": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "bellpepper",
+     "возьми зелёный, удали семена и мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито, жидкость слей"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с плотной крышкой",
+     "t": "Залей рис ({Q rice}) {ML 140} воды, посоли и доведи до кипения. Накрой крышкой и убавь огонь до минимума. {BOIL 15}",
+     "fire": "min",
+     "ok": "Вода впиталась, на поверхности видны «дырочки».",
+     "warn": "Не открывай крышку и не мешай — рис станет клейким."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять под крышкой 10 мин.",
+     "par": "Пока варится и доходит рис, готовь фасоль."
+    },
+    {
+     "tool": "Сотейник или кастрюля, лопатка",
+     "t": "Разогрей масло ({Q oil}) и медленно пассеруй лук ({Q onion}) и перец ({Q bellpepper}), часто помешивая. {FRY 10}",
+     "fire": "low",
+     "ok": "Овощи совсем мягкие, полупрозрачные и сладкие на вкус, но не коричневые.",
+     "why": "Медленный софрито — главный секрет кубинской фасоли: он даёт соусу сладость и глубину."
+    },
+    {
+     "t": "Добавь чеснок ({Q garlic}), зиру, орегано и лавровый лист и прогрей 1 мин.",
+     "fire": "mid",
+     "ok": "Чеснок дал аромат, но не потемнел."
+    },
+    {
+     "t": "Добавь фасоль ({Q blackbeans}), {ML 100} воды и сахар ({Q sugar}), посоли и доведи до кипения. {STEW 15}",
+     "sub": [
+      "В конце раздави ложкой о стенку примерно четверть фасоли и перемешай."
+     ],
+     "fire": "low",
+     "ok": "Соус густой, тёмный и бархатистый, обволакивает фасоль.",
+     "warn": "Если соус слишком загустел — подлей 2–3 ст. л. воды."
+    },
+    {
+     "t": "Вмешай уксус ({Q vinegar}), достань лавровый лист и попробуй на соль. Взбей рис вилкой, выложи фасоль сверху или рядом и посыпь петрушкой ({Q parsley}).",
+     "why": "Капля уксуса в конце оживляет вкус фасоли — это классический кубинский приём."
+    }
+   ],
+   "fix": "Фасоль пресная — добавь соли и ещё каплю уксуса. Соус жидкий — раздави больше фасоли и прокипяти 2–3 мин без крышки.",
+   "swap": "Белый рис — бурым (вари 35–40 мин). Зелёный перец — красным. Уксус — соком лайма. Фасоль хранится в холодильнике до 4 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "bellpepper",
+     "use a green one; seed and chop finely"
+    ],
+    [
+     "garlic",
+     "mince"
+    ],
+    [
+     "blackbeans",
+     "drain, discarding the liquid"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a tight lid",
+     "t": "Cover the rice ({Q rice}) with {ML 140} water, salt and bring to a boil. Cover and turn the heat to the lowest setting. {BOIL 15}",
+     "fire": "min",
+     "ok": "The water is absorbed and small steam holes show on the surface.",
+     "warn": "Don’t lift the lid or stir — the rice will turn sticky."
+    },
+    {
+     "t": "Take the rice off the heat and let it stand covered for 10 minutes.",
+     "par": "While the rice cooks and rests, make the beans."
+    },
+    {
+     "tool": "Sauté pan or pot, spatula",
+     "t": "Heat the oil ({Q oil}) and slowly sauté the onion ({Q onion}) and pepper ({Q bellpepper}), stirring often. {FRY 10}",
+     "fire": "low",
+     "ok": "The vegetables are very soft, translucent and sweet, but not brown.",
+     "why": "A slow sofrito is the secret of Cuban black beans: it gives the sauce sweetness and depth."
+    },
+    {
+     "t": "Add the garlic ({Q garlic}), cumin, oregano and bay leaf and stir for 1 minute.",
+     "fire": "mid",
+     "ok": "The garlic is fragrant but not browned."
+    },
+    {
+     "t": "Add the beans ({Q blackbeans}), {ML 100} water and the sugar ({Q sugar}), salt and bring to a boil. {STEW 15}",
+     "sub": [
+      "At the end, mash about a quarter of the beans against the side of the pan and stir."
+     ],
+     "fire": "low",
+     "ok": "The sauce is thick, dark and velvety and coats the beans.",
+     "warn": "If the sauce gets too thick, add 2–3 tbsp water."
+    },
+    {
+     "t": "Stir in the vinegar ({Q vinegar}), remove the bay leaf and check the salt. Fluff the rice with a fork, spoon the beans over or alongside and sprinkle with parsley ({Q parsley}).",
+     "why": "A splash of vinegar at the end brightens the beans — a classic Cuban touch."
+    }
+   ],
+   "fix": "Beans taste flat — more salt and another drop of vinegar. Sauce too thin — mash more beans and boil 2–3 minutes uncovered.",
+   "swap": "White rice — brown (cook 35–40 minutes). Green pepper — red. Vinegar — lime juice. The beans keep 4 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "bellpepper",
+     "eine grüne nehmen, entkernen und fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen, die Flüssigkeit weggießen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit dicht schließendem Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 140} Wasser bedecken, salzen und aufkochen. Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 15}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, an der Oberfläche zeigen sich kleine Löcher.",
+     "warn": "Den Deckel nicht heben und nicht rühren — sonst wird der Reis klebrig."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen.",
+     "par": "Während der Reis gart und ruht, die Bohnen zubereiten."
+    },
+    {
+     "tool": "Schmorpfanne oder Topf, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Paprika ({Q bellpepper}) unter häufigem Rühren langsam dünsten. {FRY 10}",
+     "fire": "low",
+     "ok": "Das Gemüse ist ganz weich, glasig und süßlich, aber nicht gebräunt.",
+     "why": "Ein langsam gegartes Sofrito ist das Geheimnis kubanischer Bohnen: Es macht die Soße süß und tief im Geschmack."
+    },
+    {
+     "t": "Knoblauch ({Q garlic}), Kreuzkümmel, Oregano und Lorbeerblatt zugeben und 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Der Knoblauch duftet, ist aber nicht gebräunt."
+    },
+    {
+     "t": "Bohnen ({Q blackbeans}), {ML 100} Wasser und den Zucker ({Q sugar}) zugeben, salzen und aufkochen. {STEW 15}",
+     "sub": [
+      "Zum Schluss etwa ein Viertel der Bohnen am Topfrand zerdrücken und unterrühren."
+     ],
+     "fire": "low",
+     "ok": "Die Soße ist dick, dunkel und samtig und umhüllt die Bohnen.",
+     "warn": "Wird die Soße zu dick, 2–3 EL Wasser zugeben."
+    },
+    {
+     "t": "Den Essig ({Q vinegar}) einrühren, das Lorbeerblatt entfernen und abschmecken. Den Reis mit einer Gabel auflockern, die Bohnen darauf oder daneben geben und mit Petersilie ({Q parsley}) bestreuen.",
+     "why": "Ein Spritzer Essig zum Schluss macht die Bohnen frischer — ein klassischer kubanischer Kniff."
+    }
+   ],
+   "fix": "Bohnen schmecken fad — mehr Salz und noch ein Spritzer Essig. Soße zu dünn — mehr Bohnen zerdrücken und 2–3 Minuten offen kochen.",
+   "swap": "Weißer Reis — Naturreis (35–40 Minuten garen). Grüne Paprika — rote. Essig — Limettensaft. Die Bohnen halten sich 4 Tage im Kühlschrank."
+  }
+ },
+ "vg-lentil-tacos": {
+  "ru": {
+   "prep": [
+    [
+     "greenlentils",
+     "промой в сите"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "tomato",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами, залей соком половины лайма с щепоткой соли и оставь мариноваться"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Сотейник с крышкой, лопатка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) до мягкости, затем добавь чеснок ({Q garlic}) и помидор ({Q tomato}). {FRY 7}",
+     "fire": "mid",
+     "ok": "Помидор распался в густую массу."
+    },
+    {
+     "t": "Вмешай томатную пасту ({Q tomatopaste}), зиру, паприку, орегано и хлопья чили и прогрей 1 мин.",
+     "fire": "mid",
+     "ok": "Специи дали аромат.",
+     "warn": "Не дай специям пригореть — они станут горькими."
+    },
+    {
+     "t": "Добавь чечевицу ({Q greenlentils}) и {ML 220} воды, посоли и доведи до кипения. Убавь огонь и накрой. {STEW 30}",
+     "fire": "low",
+     "ok": "Чечевица мягкая, легко раздавливается пальцами.",
+     "warn": "Загляни через 20 мин: если вода выкипела, подлей 3–4 ст. л."
+    },
+    {
+     "t": "Сними крышку и выпари остатки жидкости, помешивая, 2–3 мин. Раздави примерно половину чечевицы толкушкой или вилкой.",
+     "fire": "mid",
+     "ok": "Начинка густая и рассыпчатая, на дне нет жидкости.",
+     "why": "Часть раздавленной чечевицы связывает начинку, и она не высыпается из тако."
+    },
+    {
+     "tool": "Сухая сковорода",
+     "t": "Прогрей тортильи ({Q tortilla}) на сухой сковороде по 20–30 секунд с каждой стороны. Сложи стопкой и накрой полотенцем.",
+     "fire": "midhigh",
+     "why": "Под полотенцем лепёшки остаются мягкими и не трескаются."
+    },
+    {
+     "t": "Разложи начинку по лепёшкам, сверху — капуста ({Q cabbage}), маринованный лук ({Q redonion}), авокадо ({Q avocado}) и кинза ({Q cilantro}). Сбрызни оставшимся лаймом ({Q lime 0.5})."
+    }
+   ],
+   "fix": "Начинка водянистая — прогрей без крышки ещё 3–4 мин. Чечевица осталась твёрдой — подлей воды и туши ещё 10 мин.",
+   "swap": "Зелёную чечевицу — консервированной (около 130 г на порцию, тушить 5 мин). Пшеничные тортильи — кукурузными. Капусту — салатом. Начинка хранится в холодильнике до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "greenlentils",
+     "rinse in a sieve"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "tomato",
+     "dice finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "redonion",
+     "slice thinly, cover with the juice of half the lime and a pinch of salt and leave to pickle"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Sauté pan with a lid, spatula",
+     "t": "Heat the oil ({Q oil}) and sauté the onion ({Q onion}) until soft, then add the garlic ({Q garlic}) and tomato ({Q tomato}). {FRY 7}",
+     "fire": "mid",
+     "ok": "The tomato has collapsed into a thick sauce."
+    },
+    {
+     "t": "Stir in the tomato paste ({Q tomatopaste}), cumin, paprika, oregano and chili flakes for 1 minute.",
+     "fire": "mid",
+     "ok": "The spices smell fragrant.",
+     "warn": "Don’t let the spices burn — they turn bitter."
+    },
+    {
+     "t": "Add the lentils ({Q greenlentils}) and {ML 220} water, salt and bring to a boil. Lower the heat and cover. {STEW 30}",
+     "fire": "low",
+     "ok": "The lentils are tender and crush easily between your fingers.",
+     "warn": "Check after 20 minutes: if the water has gone, add 3–4 tbsp."
+    },
+    {
+     "t": "Uncover and cook off the remaining liquid, stirring, for 2–3 minutes. Mash about half the lentils with a masher or fork.",
+     "fire": "mid",
+     "ok": "The filling is thick and crumbly with no liquid on the bottom.",
+     "why": "The mashed lentils bind the filling so it doesn’t fall out of the taco."
+    },
+    {
+     "tool": "Dry skillet",
+     "t": "Warm the tortillas ({Q tortilla}) in a dry pan for 20–30 seconds per side. Stack them and cover with a towel.",
+     "fire": "midhigh",
+     "why": "Under a towel they stay soft and don’t crack."
+    },
+    {
+     "t": "Fill the tortillas and top with the cabbage ({Q cabbage}), pickled onion ({Q redonion}), avocado ({Q avocado}) and cilantro ({Q cilantro}). Squeeze over the rest of the lime ({Q lime 0.5})."
+    }
+   ],
+   "fix": "Watery filling — cook uncovered 3–4 minutes more. Lentils still firm — add water and simmer 10 minutes longer.",
+   "swap": "Green lentils — canned (about 130 g per serving, simmer 5 minutes). Flour tortillas — corn. Cabbage — lettuce. The filling keeps 3 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "greenlentils",
+     "im Sieb abspülen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "tomato",
+     "klein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "cabbage",
+     "fein hobeln"
+    ],
+    [
+     "redonion",
+     "in dünne Halbringe schneiden, mit dem Saft einer halben Limette und einer Prise Salz übergießen und ziehen lassen"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schmorpfanne mit Deckel, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel ({Q onion}) weich dünsten, dann Knoblauch ({Q garlic}) und Tomate ({Q tomato}) zugeben. {FRY 7}",
+     "fire": "mid",
+     "ok": "Die Tomate ist zu einer dicken Soße zerfallen."
+    },
+    {
+     "t": "Tomatenmark ({Q tomatopaste}), Kreuzkümmel, Paprikapulver, Oregano und Chiliflocken einrühren und 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Die Gewürze duften.",
+     "warn": "Die Gewürze nicht verbrennen lassen — sie werden bitter."
+    },
+    {
+     "t": "Linsen ({Q greenlentils}) und {ML 220} Wasser zugeben, salzen und aufkochen. Die Hitze reduzieren und zudecken. {STEW 30}",
+     "fire": "low",
+     "ok": "Die Linsen sind weich und lassen sich zwischen den Fingern zerdrücken.",
+     "warn": "Nach 20 Minuten nachsehen: Ist das Wasser verkocht, 3–4 EL nachgießen."
+    },
+    {
+     "t": "Den Deckel abnehmen und die restliche Flüssigkeit unter Rühren 2–3 Minuten verdampfen lassen. Etwa die Hälfte der Linsen mit Stampfer oder Gabel zerdrücken.",
+     "fire": "mid",
+     "ok": "Die Füllung ist dick und krümelig, am Boden steht keine Flüssigkeit.",
+     "why": "Die zerdrückten Linsen binden die Füllung, sodass sie nicht aus dem Taco fällt."
+    },
+    {
+     "tool": "Trockene Pfanne",
+     "t": "Die Tortillas ({Q tortilla}) in einer trockenen Pfanne pro Seite 20–30 Sekunden erwärmen. Stapeln und mit einem Tuch abdecken.",
+     "fire": "midhigh",
+     "why": "Unter dem Tuch bleiben sie weich und reißen nicht."
+    },
+    {
+     "t": "Die Füllung auf die Tortillas geben, mit Kohl ({Q cabbage}), eingelegter Zwiebel ({Q redonion}), Avocado ({Q avocado}) und Koriander ({Q cilantro}) belegen. Mit der restlichen Limette ({Q lime 0.5}) beträufeln."
+    }
+   ],
+   "fix": "Füllung wässrig — ohne Deckel noch 3–4 Minuten garen. Linsen noch fest — Wasser zugeben und 10 Minuten länger köcheln.",
+   "swap": "Grüne Linsen — aus der Dose (etwa 130 g pro Portion, 5 Minuten köcheln). Weizentortillas — Maistortillas. Kohl — Blattsalat. Die Füllung hält sich 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-burrito-bowl": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "bellpepper",
+     "удали семена, нарежь полосками 1 см"
+    ],
+    [
+     "onion",
+     "нарежь перьями"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "corn",
+     "если консервированная — слей жидкость, если замороженная — разморозь"
+    ],
+    [
+     "tomato",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "redonion",
+     "мелко нарежь"
+    ],
+    [
+     "lettuce",
+     "нарежь полосками"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с плотной крышкой",
+     "t": "Залей рис ({Q rice}) {ML 120} воды, посоли и доведи до кипения. Накрой и убавь огонь до минимума. {BOIL 15}",
+     "fire": "min",
+     "ok": "Вода впиталась, рис мягкий.",
+     "par": "Пока варится рис, обжарь овощи и фасоль и сделай сальсу.",
+     "warn": "Не открывай крышку — пар доваривает рис."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять 10 мин. Взбей вилкой и вмешай сок половины лайма ({Q lime 0.5}) и половину кинзы ({Q cilantro 0.5}).",
+     "why": "Если добавить лайм в воду до варки, аромат выварится."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Раскали половину масла ({Q oil 0.5}) и обжарь перец ({Q bellpepper}) и лук ({Q onion}), почти не мешая. {FRY 7} Посоли и переложи в тарелку.",
+     "fire": "high",
+     "ok": "Овощи мягкие, но с хрустом, с тёмными подпалинами.",
+     "why": "Если часто мешать, овощи потушатся и не подрумянятся."
+    },
+    {
+     "t": "На оставшемся масле ({Q oil 0.5}) прогрей чеснок ({Q garlic}), зиру, паприку и хлопья чили 30 секунд. Добавь фасоль ({Q blackbeans}) и 2–3 ст. л. воды, посоли и прогрей, раздавив ложкой часть фасоли. {FRY 4}",
+     "fire": "mid",
+     "ok": "Фасоль горячая, в густом соусе."
+    },
+    {
+     "tool": "Миска",
+     "t": "Для сальсы смешай помидор ({Q tomato}), красный лук ({Q redonion}), кукурузу ({Q corn}), оставшуюся кинзу ({Q cilantro 0.5}) и лайм ({Q lime 0.5}), посоли."
+    },
+    {
+     "t": "Собери боул: рис, салат ({Q lettuce}), фасоль, жареные овощи, сальса и авокадо ({Q avocado})."
+    }
+   ],
+   "fix": "Рис недоварен — добавь 2–3 ст. л. кипятка и подержи под крышкой на минимальном огне ещё 5 мин. Фасоль суховата — добавь ложку воды.",
+   "swap": "Белый рис — бурым или киноа. Чёрную фасоль — красной. Салат — капустой. Можно добавить ложку соевого йогурта с лаймом вместо сметаны. Без авокадо хранится в холодильнике до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into 1 cm strips"
+    ],
+    [
+     "onion",
+     "slice into wedges"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "corn",
+     "drain if canned, thaw if frozen"
+    ],
+    [
+     "tomato",
+     "dice finely"
+    ],
+    [
+     "redonion",
+     "chop finely"
+    ],
+    [
+     "lettuce",
+     "shred"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a tight lid",
+     "t": "Cover the rice ({Q rice}) with {ML 120} water, salt and bring to a boil. Cover and turn the heat to the lowest setting. {BOIL 15}",
+     "fire": "min",
+     "ok": "The water is absorbed and the rice is tender.",
+     "par": "While the rice cooks, cook the vegetables and beans and make the salsa.",
+     "warn": "Keep the lid on — the steam finishes the rice."
+    },
+    {
+     "t": "Take the rice off the heat and let it stand 10 minutes. Fluff with a fork and stir in the juice of half the lime ({Q lime 0.5}) and half the cilantro ({Q cilantro 0.5}).",
+     "why": "Lime added to the cooking water loses its aroma."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) until very hot and sear the pepper ({Q bellpepper}) and onion ({Q onion}), stirring as little as possible. {FRY 7} Salt and transfer to a plate.",
+     "fire": "high",
+     "ok": "The vegetables are tender-crisp with dark charred spots.",
+     "why": "Stirred too often, they steam instead of browning."
+    },
+    {
+     "t": "In the rest of the oil ({Q oil 0.5}), warm the garlic ({Q garlic}), cumin, paprika and chili flakes for 30 seconds. Add the beans ({Q blackbeans}) and 2–3 tbsp water, salt and heat through, mashing some of the beans with a spoon. {FRY 4}",
+     "fire": "mid",
+     "ok": "The beans are hot in a thick sauce."
+    },
+    {
+     "tool": "Bowl",
+     "t": "For the salsa, mix the tomato ({Q tomato}), red onion ({Q redonion}), corn ({Q corn}), the remaining cilantro ({Q cilantro 0.5}) and lime ({Q lime 0.5}); salt."
+    },
+    {
+     "t": "Build the bowl: rice, lettuce ({Q lettuce}), beans, charred vegetables, salsa and avocado ({Q avocado})."
+    }
+   ],
+   "fix": "Rice undercooked — add 2–3 tbsp boiling water and keep covered over the lowest heat 5 minutes more. Beans too dry — add a spoonful of water.",
+   "swap": "White rice — brown rice or quinoa. Black beans — kidney beans. Lettuce — cabbage. A spoonful of soy yogurt with lime works instead of sour cream. Keeps 3 days in the fridge without the avocado."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in Spalten schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "corn",
+     "aus der Dose abtropfen lassen, TK-Mais auftauen"
+    ],
+    [
+     "tomato",
+     "klein würfeln"
+    ],
+    [
+     "redonion",
+     "fein würfeln"
+    ],
+    [
+     "lettuce",
+     "in Streifen schneiden"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit dicht schließendem Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 120} Wasser bedecken, salzen und aufkochen. Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 15}",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, der Reis ist weich.",
+     "par": "Während der Reis gart, Gemüse und Bohnen braten und die Salsa zubereiten.",
+     "warn": "Den Deckel geschlossen lassen — der Dampf gart den Reis fertig."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen und 10 Minuten ziehen lassen. Mit einer Gabel auflockern und den Saft einer halben Limette ({Q lime 0.5}) und die Hälfte des Korianders ({Q cilantro 0.5}) unterrühren.",
+     "why": "Limette im Kochwasser verliert ihr Aroma."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) stark erhitzen und Paprika ({Q bellpepper}) und Zwiebel ({Q onion}) braten, dabei möglichst wenig rühren. {FRY 7} Salzen und auf einen Teller geben.",
+     "fire": "high",
+     "ok": "Das Gemüse ist bissfest und hat dunkle Röststellen.",
+     "why": "Wird zu oft gerührt, dünstet das Gemüse, statt zu bräunen."
+    },
+    {
+     "t": "Im restlichen Öl ({Q oil 0.5}) Knoblauch ({Q garlic}), Kreuzkümmel, Paprikapulver und Chiliflocken 30 Sekunden anschwitzen. Bohnen ({Q blackbeans}) und 2–3 EL Wasser zugeben, salzen und erhitzen, dabei einen Teil der Bohnen mit dem Löffel zerdrücken. {FRY 4}",
+     "fire": "mid",
+     "ok": "Die Bohnen sind heiß und von einer dicken Soße umhüllt."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Für die Salsa Tomate ({Q tomato}), rote Zwiebel ({Q redonion}), Mais ({Q corn}), restlichen Koriander ({Q cilantro 0.5}) und Limette ({Q lime 0.5}) mischen und salzen."
+    },
+    {
+     "t": "Die Schüssel füllen: Reis, Salat ({Q lettuce}), Bohnen, gebratenes Gemüse, Salsa und Avocado ({Q avocado})."
+    }
+   ],
+   "fix": "Reis noch hart — 2–3 EL kochendes Wasser zugeben und zugedeckt bei kleinster Hitze 5 Minuten weitergaren. Bohnen zu trocken — einen Löffel Wasser zugeben.",
+   "swap": "Weißer Reis — Naturreis oder Quinoa. Schwarze Bohnen — Kidneybohnen. Blattsalat — Kohl. Ein Löffel Sojajoghurt mit Limette ersetzt Sauerrahm. Ohne Avocado hält es sich 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-mushroom-fajitas": {
+  "ru": {
+   "prep": [
+    [
+     "mushrooms",
+     "протри влажным полотенцем, удали ножки, по желанию выскобли ложкой тёмные пластинки, нарежь полосками 1 см"
+    ],
+    [
+     "bellpepper",
+     "удали семена, нарежь полосками 1 см"
+    ],
+    [
+     "onion",
+     "нарежь тонкими перьями"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "avocado",
+     "нарежь ломтиками"
+    ],
+    [
+     "lime",
+     "половину нарежь дольками"
+    ],
+    [
+     "cilantro",
+     "крупно наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска",
+     "t": "Смешай половину масла ({Q oil 0.5}) с соевым соусом ({Q soy}), чесноком ({Q garlic}), зирой, паприкой, орегано и хлопьями чили. Аккуратно перемешай с грибами ({Q mushrooms}) руками.",
+     "why": "Грибы впитывают маринад как губка — перемешивай сразу перед жаркой, долго держать не нужно."
+    },
+    {
+     "tool": "Большая чугунная или толстостенная сковорода, щипцы",
+     "t": "Раскали сковороду и выложи грибы в один слой. Не трогай 2 мин, затем переверни. {FRY 5} Переложи на тарелку.",
+     "fire": "high",
+     "ok": "Грибы мягкие, с румяными краями, сок испарился.",
+     "warn": "Если грибы не помещаются в один слой — жарь в два приёма, иначе они потушатся."
+    },
+    {
+     "t": "Влей оставшееся масло ({Q oil 0.5}) и обжарь перец ({Q bellpepper}) и лук ({Q onion}), изредка перемешивая. {FRY 7}",
+     "fire": "high",
+     "ok": "Овощи мягкие, но с хрустом, местами с тёмными подпалинами."
+    },
+    {
+     "t": "Верни грибы в сковороду, посоли и сбрызни соком половины лайма ({Q lime 0.5}).",
+     "fire": "low",
+     "par": "Пока жарятся овощи, прогрей фасоль."
+    },
+    {
+     "tool": "Маленькая кастрюля, вилка, сухая сковорода",
+     "t": "Прогрей фасоль ({Q blackbeans}) с 2 ст. л. воды, щепоткой зиры и соли 2–3 мин и разомни вилкой. Прогрей тортильи ({Q tortilla}) на сухой сковороде по 20 секунд с каждой стороны.",
+     "fire": "mid",
+     "ok": "Фасоль превратилась в густое пюре, которое легко намазывается."
+    },
+    {
+     "t": "Намажь лепёшки фасолью, выложи грибы с овощами, авокадо ({Q avocado}) и кинзу ({Q cilantro}). Подавай с дольками лайма."
+    }
+   ],
+   "fix": "Грибы водянистые — сковорода была недостаточно горячей или переполнена; дожарь их без крышки на сильном огне. Слишком солёно — убери часть соевого соуса в следующий раз и добавь больше лайма.",
+   "swap": "Портобелло — шампиньонами или вешенками. Чёрную фасоль — красной. Тортильи — листьями салата. Можно добавить ложку сальсы или соевого йогурта."
+  },
+  "en": {
+   "prep": [
+    [
+     "mushrooms",
+     "wipe with a damp towel, remove the stems, scrape out the dark gills with a spoon if you like, slice into 1 cm strips"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into 1 cm strips"
+    ],
+    [
+     "onion",
+     "slice into thin wedges"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "avocado",
+     "slice"
+    ],
+    [
+     "lime",
+     "cut half into wedges"
+    ],
+    [
+     "cilantro",
+     "chop roughly"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl",
+     "t": "Mix half the oil ({Q oil 0.5}) with the soy sauce ({Q soy}), garlic ({Q garlic}), cumin, paprika, oregano and chili flakes. Gently toss the mushrooms ({Q mushrooms}) in it by hand.",
+     "why": "Mushrooms soak up marinade like a sponge — toss just before cooking, no need to wait."
+    },
+    {
+     "tool": "Large cast-iron or heavy skillet, tongs",
+     "t": "Heat the pan until very hot and lay the mushrooms in a single layer. Leave them for 2 minutes, then turn. {FRY 5} Transfer to a plate.",
+     "fire": "high",
+     "ok": "The mushrooms are tender with browned edges and the juices have cooked off.",
+     "warn": "If they don’t fit in one layer, cook in two batches or they will stew."
+    },
+    {
+     "t": "Add the remaining oil ({Q oil 0.5}) and sear the pepper ({Q bellpepper}) and onion ({Q onion}), stirring only now and then. {FRY 7}",
+     "fire": "high",
+     "ok": "The vegetables are tender-crisp with dark charred spots."
+    },
+    {
+     "t": "Return the mushrooms to the pan, salt and squeeze over the juice of half the lime ({Q lime 0.5}).",
+     "fire": "low",
+     "par": "While the vegetables cook, warm the beans."
+    },
+    {
+     "tool": "Small pot, fork, dry skillet",
+     "t": "Warm the beans ({Q blackbeans}) with 2 tbsp water, a pinch of cumin and salt for 2–3 minutes and mash with a fork. Warm the tortillas ({Q tortilla}) in a dry pan for 20 seconds per side.",
+     "fire": "mid",
+     "ok": "The beans are a thick, spreadable mash."
+    },
+    {
+     "t": "Spread the tortillas with the beans and top with the mushrooms and vegetables, avocado ({Q avocado}) and cilantro ({Q cilantro}). Serve with lime wedges."
+    }
+   ],
+   "fix": "Watery mushrooms — the pan wasn’t hot enough or was crowded; cook them uncovered over high heat a little longer. Too salty — use less soy sauce next time and more lime.",
+   "swap": "Portobello — button or oyster mushrooms. Black beans — kidney beans. Tortillas — lettuce leaves. A spoonful of salsa or soy yogurt is a good addition."
+  },
+  "de": {
+   "prep": [
+    [
+     "mushrooms",
+     "mit einem feuchten Tuch abreiben, Stiele entfernen, nach Belieben die dunklen Lamellen mit einem Löffel herauskratzen, in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm breite Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in dünne Spalten schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "avocado",
+     "in Scheiben schneiden"
+    ],
+    [
+     "lime",
+     "eine Hälfte in Spalten schneiden"
+    ],
+    [
+     "cilantro",
+     "grob hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) mit Sojasoße ({Q soy}), Knoblauch ({Q garlic}), Kreuzkümmel, Paprikapulver, Oregano und Chiliflocken verrühren. Die Pilze ({Q mushrooms}) mit den Händen vorsichtig darin wenden.",
+     "why": "Pilze saugen Marinade wie ein Schwamm — direkt vor dem Braten mischen, Ziehenlassen ist nicht nötig."
+    },
+    {
+     "tool": "Große Guss- oder schwere Pfanne, Zange",
+     "t": "Die Pfanne stark erhitzen und die Pilze in einer Lage hineingeben. 2 Minuten nicht bewegen, dann wenden. {FRY 5} Auf einen Teller geben.",
+     "fire": "high",
+     "ok": "Die Pilze sind weich, die Ränder gebräunt, der Saft ist verdampft.",
+     "warn": "Passen sie nicht in eine Lage, in zwei Portionen braten — sonst schmoren sie."
+    },
+    {
+     "t": "Das restliche Öl ({Q oil 0.5}) zugeben und Paprika ({Q bellpepper}) und Zwiebel ({Q onion}) braten, nur ab und zu wenden. {FRY 7}",
+     "fire": "high",
+     "ok": "Das Gemüse ist bissfest und hat dunkle Röststellen."
+    },
+    {
+     "t": "Die Pilze zurück in die Pfanne geben, salzen und mit dem Saft einer halben Limette ({Q lime 0.5}) beträufeln.",
+     "fire": "low",
+     "par": "Während das Gemüse brät, die Bohnen erwärmen."
+    },
+    {
+     "tool": "Kleiner Topf, Gabel, trockene Pfanne",
+     "t": "Die Bohnen ({Q blackbeans}) mit 2 EL Wasser, einer Prise Kreuzkümmel und Salz 2–3 Minuten erhitzen und mit einer Gabel zerdrücken. Die Tortillas ({Q tortilla}) in einer trockenen Pfanne pro Seite 20 Sekunden erwärmen.",
+     "fire": "mid",
+     "ok": "Die Bohnen sind ein dickes, streichfähiges Mus."
+    },
+    {
+     "t": "Die Tortillas mit den Bohnen bestreichen, Pilze und Gemüse, Avocado ({Q avocado}) und Koriander ({Q cilantro}) daraufgeben. Mit Limettenspalten servieren."
+    }
+   ],
+   "fix": "Pilze wässrig — die Pfanne war nicht heiß genug oder zu voll; ohne Deckel bei starker Hitze noch etwas weiterbraten. Zu salzig — beim nächsten Mal weniger Sojasoße und mehr Limette.",
+   "swap": "Portobello — Champignons oder Austernpilze. Schwarze Bohnen — Kidneybohnen. Tortillas — Salatblätter. Ein Löffel Salsa oder Sojajoghurt passt gut dazu."
+  }
+ },
+ "vg-jamaican-rice-peas": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "greenonion",
+     "нарежь кусочками 2 см"
+    ],
+    [
+     "beans",
+     "откинь на сито и промой"
+    ],
+    [
+     "chili",
+     "оставь целым, не надрезай"
+    ],
+    [
+     "cabbage",
+     "тонко нашинкуй"
+    ],
+    [
+     "carrot",
+     "нарежь тонкой соломкой или настругай овощечисткой"
+    ],
+    [
+     "bellpepper",
+     "удали семена, нарежь полосками"
+    ],
+    [
+     "coconutmilk",
+     "встряхни банку, чтобы сливки смешались с водой"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с плотной крышкой, лопатка",
+     "t": "Разогрей половину масла ({Q oil 0.5}) и обжарь половину лука ({Q onion 0.5}), большую часть чеснока ({Q garlic 0.6}), зелёный лук ({Q greenonion}) и тимьян. {FRY 3}",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный, тимьян дал аромат."
+    },
+    {
+     "t": "Влей кокосовое молоко ({Q coconutmilk}) и {ML 50} воды, добавь фасоль ({Q beans}), лавровый лист, целый чили ({Q chili}) и соль. Доведи до кипения.",
+     "fire": "high",
+     "why": "Целый перец отдаёт аромат, но почти не добавляет остроты. Если он лопнет, рис станет очень острым."
+    },
+    {
+     "t": "Всыпь рис ({Q rice}), перемешай один раз и снова доведи до кипения.",
+     "fire": "high",
+     "ok": "На поверхности снова лопаются пузыри."
+    },
+    {
+     "t": "Накрой крышкой и убавь огонь до минимума. {BOIL 20}",
+     "fire": "min",
+     "ok": "Жидкость впиталась, рис мягкий; сверху может остаться немного кокосовых сливок — это нормально.",
+     "par": "Пока варится рис, приготовь капусту.",
+     "warn": "Не мешай рис во время варки — он станет клейким и пригорит."
+    },
+    {
+     "t": "Сними рис с огня и дай постоять под крышкой 10 мин."
+    },
+    {
+     "tool": "Сковорода с крышкой",
+     "t": "Разогрей оставшееся масло ({Q oil 0.5}) и обжарь остаток лука ({Q onion 0.5}), чеснока ({Q garlic 0.4}) и перец ({Q bellpepper}) 2 мин. Добавь капусту ({Q cabbage}), морковь ({Q carrot}), щепотку тимьяна, 2 ст. л. воды, соль и перец и накрой. {STEW 8}",
+     "sub": [
+      "Один раз перемешай в середине."
+     ],
+     "fire": "low",
+     "ok": "Капуста опала и стала мягкой, но ещё чуть хрустит.",
+     "why": "Капусту не нужно тушить до мягкости — на Ямайке её подают яркой и хрустящей."
+    },
+    {
+     "t": "Вынь из риса чили и лавровый лист, взбей рис вилкой и подавай с капустой."
+    }
+   ],
+   "fix": "Рис твёрдый, а жидкость впиталась — добавь 3–4 ст. л. кипятка и подержи на минимальном огне под крышкой ещё 5–7 мин. Рис влажный — сними крышку и подержи на огне 2 мин.",
+   "swap": "Красную фасоль — голубиным горохом (так тоже готовят на Ямайке). Если есть душистый перец — добавь щепотку в рис. Чили — хабанеро. Хранится в холодильнике до 3 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "greenonion",
+     "cut into 2 cm pieces"
+    ],
+    [
+     "beans",
+     "drain and rinse"
+    ],
+    [
+     "chili",
+     "leave whole, don’t pierce it"
+    ],
+    [
+     "cabbage",
+     "shred finely"
+    ],
+    [
+     "carrot",
+     "cut into thin matchsticks or shave with a peeler"
+    ],
+    [
+     "bellpepper",
+     "seed and cut into strips"
+    ],
+    [
+     "coconutmilk",
+     "shake the can so the cream mixes with the liquid"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Pot with a tight lid, spatula",
+     "t": "Heat half the oil ({Q oil 0.5}) and sauté half the onion ({Q onion 0.5}), most of the garlic ({Q garlic 0.6}), the green onion ({Q greenonion}) and the thyme. {FRY 3}",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent and the thyme smells fragrant."
+    },
+    {
+     "t": "Pour in the coconut milk ({Q coconutmilk}) and {ML 50} water, add the beans ({Q beans}), bay leaf, the whole chili ({Q chili}) and salt. Bring to a boil.",
+     "fire": "high",
+     "why": "A whole chili gives aroma but little heat. If it bursts, the rice will be very hot."
+    },
+    {
+     "t": "Add the rice ({Q rice}), stir once and bring back to a boil.",
+     "fire": "high",
+     "ok": "Bubbles are breaking the surface again."
+    },
+    {
+     "t": "Cover and turn the heat to the lowest setting. {BOIL 20}",
+     "fire": "min",
+     "ok": "The liquid is absorbed and the rice is tender; a little coconut cream on top is normal.",
+     "par": "While the rice cooks, make the cabbage.",
+     "warn": "Don’t stir while it cooks — the rice turns gluey and catches."
+    },
+    {
+     "t": "Take the rice off the heat and let it stand covered for 10 minutes."
+    },
+    {
+     "tool": "Skillet with a lid",
+     "t": "Heat the remaining oil ({Q oil 0.5}) and sauté the rest of the onion ({Q onion 0.5}) and garlic ({Q garlic 0.4}) with the pepper ({Q bellpepper}) for 2 minutes. Add the cabbage ({Q cabbage}), carrot ({Q carrot}), a pinch of thyme, 2 tbsp water, salt and pepper and cover. {STEW 8}",
+     "sub": [
+      "Stir once halfway through."
+     ],
+     "fire": "low",
+     "ok": "The cabbage has wilted and softened but still has a little bite.",
+     "why": "No need to cook it soft — in Jamaica it’s served bright and slightly crisp."
+    },
+    {
+     "t": "Remove the chili and bay leaf from the rice, fluff it with a fork and serve with the cabbage."
+    }
+   ],
+   "fix": "Rice still firm but the liquid is gone — add 3–4 tbsp boiling water and keep covered over the lowest heat 5–7 minutes more. Rice too wet — uncover and leave on the heat 2 minutes.",
+   "swap": "Kidney beans — pigeon peas (also traditional in Jamaica). Add a pinch of ground allspice to the rice if you have it. Chili — habanero. Keeps 3 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "greenonion",
+     "in 2 cm lange Stücke schneiden"
+    ],
+    [
+     "beans",
+     "abgießen und abspülen"
+    ],
+    [
+     "chili",
+     "ganz lassen, nicht einstechen"
+    ],
+    [
+     "cabbage",
+     "in feine Streifen schneiden"
+    ],
+    [
+     "carrot",
+     "in dünne Stifte schneiden oder mit dem Sparschäler hobeln"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in Streifen schneiden"
+    ],
+    [
+     "coconutmilk",
+     "die Dose schütteln, damit sich die Creme mit der Flüssigkeit verbindet"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit dicht schließendem Deckel, Pfannenwender",
+     "t": "Die Hälfte des Öls ({Q oil 0.5}) erhitzen und die Hälfte der Zwiebel ({Q onion 0.5}), den größten Teil des Knoblauchs ({Q garlic 0.6}), die Frühlingszwiebel ({Q greenonion}) und den Thymian andünsten. {FRY 3}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, der Thymian duftet."
+    },
+    {
+     "t": "Kokosmilch ({Q coconutmilk}) und {ML 50} Wasser angießen, Bohnen ({Q beans}), Lorbeerblatt, die ganze Chili ({Q chili}) und Salz zugeben. Aufkochen.",
+     "fire": "high",
+     "why": "Eine ganze Chili gibt Aroma, aber kaum Schärfe. Platzt sie, wird der Reis sehr scharf."
+    },
+    {
+     "t": "Den Reis ({Q rice}) zugeben, einmal umrühren und erneut aufkochen.",
+     "fire": "high",
+     "ok": "An der Oberfläche steigen wieder Blasen auf."
+    },
+    {
+     "t": "Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 20}",
+     "fire": "min",
+     "ok": "Die Flüssigkeit ist aufgesogen, der Reis ist weich; etwas Kokoscreme obenauf ist normal.",
+     "par": "Während der Reis gart, den Kohl zubereiten.",
+     "warn": "Während des Garens nicht rühren — sonst wird der Reis klebrig und setzt an."
+    },
+    {
+     "t": "Den Reis vom Herd nehmen und zugedeckt 10 Minuten ziehen lassen."
+    },
+    {
+     "tool": "Pfanne mit Deckel",
+     "t": "Das restliche Öl ({Q oil 0.5}) erhitzen und restliche Zwiebel ({Q onion 0.5}), restlichen Knoblauch ({Q garlic 0.4}) und Paprika ({Q bellpepper}) 2 Minuten andünsten. Kohl ({Q cabbage}), Möhre ({Q carrot}), eine Prise Thymian, 2 EL Wasser, Salz und Pfeffer zugeben und zudecken. {STEW 8}",
+     "sub": [
+      "Nach der Hälfte der Zeit einmal umrühren."
+     ],
+     "fire": "low",
+     "ok": "Der Kohl ist zusammengefallen und weich, hat aber noch etwas Biss.",
+     "why": "Der Kohl muss nicht weich geschmort werden — auf Jamaika serviert man ihn bunt und leicht knackig."
+    },
+    {
+     "t": "Chili und Lorbeerblatt aus dem Reis nehmen, den Reis mit einer Gabel auflockern und mit dem Kohl servieren."
+    }
+   ],
+   "fix": "Reis noch fest, aber die Flüssigkeit ist weg — 3–4 EL kochendes Wasser zugeben und zugedeckt bei kleinster Hitze 5–7 Minuten weitergaren. Reis zu nass — Deckel abnehmen und 2 Minuten auf dem Herd lassen.",
+   "swap": "Kidneybohnen — Straucherbsen (auf Jamaika ebenfalls üblich). Wer hat, gibt eine Prise gemahlenen Piment in den Reis. Chili — Habanero. Hält sich 3 Tage im Kühlschrank."
+  }
+ },
+ "vg-bean-rice-stuffed-peppers": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет прозрачной"
+    ],
+    [
+     "bellpepper",
+     "разрежь пополам вдоль вместе с хвостиком, удали семена и перегородки"
+    ],
+    [
+     "onion",
+     "мелко нарежь"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "blackbeans",
+     "откинь на сито и промой"
+    ],
+    [
+     "corn",
+     "если консервированная — слей жидкость"
+    ],
+    [
+     "avocado",
+     "нарежь кубиками"
+    ],
+    [
+     "cilantro",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разогрей духовку до 200°C."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Небольшая кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) {ML 90} воды, посоли и доведи до кипения. Накрой и убавь огонь до минимума. {BOIL 15} Сними с огня.",
+     "fire": "min",
+     "ok": "Вода впиталась; рис может быть чуть твёрдым — он дойдёт в духовке."
+    },
+    {
+     "tool": "Форма для запекания",
+     "t": "Выложи половинки перца ({Q bellpepper}) срезом вверх в форму, сбрызни третью масла ({Q oil 0.35}) и посоли. {BAKE 200 12}",
+     "ok": "Перцы начали размягчаться, но держат форму.",
+     "why": "Сырой перец не успеет пропечься за то время, что прогревается начинка.",
+     "par": "Пока запекаются перцы, готовь начинку."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей оставшееся масло ({Q oil 0.65}) и пассеруй лук ({Q onion}) до мягкости, в последнюю минуту добавь чеснок ({Q garlic}), зиру, паприку и хлопья чили. {FRY 5}",
+     "fire": "mid",
+     "ok": "Лук мягкий, специи дали аромат."
+    },
+    {
+     "t": "Добавь половину томатов ({Q tomatoescan 0.5}), фасоль ({Q blackbeans}) и кукурузу ({Q corn}) и прогрей 3–4 мин. Сними с огня, вмешай рис, сок лайма ({Q lime}) и половину кинзы ({Q cilantro 0.5}), посоли и поперчи.",
+     "fire": "mid",
+     "ok": "Начинка влажная, но не жидкая; на вкус чуть солонее, чем нужно — перец её «разбавит»."
+    },
+    {
+     "tool": "Фольга",
+     "t": "Слей сок, скопившийся в перцах. Плотно наполни их начинкой горкой. Вылей оставшиеся томаты ({Q tomatoescan 0.5}) на дно формы вокруг перцев и накрой фольгой. {BAKE 200 20}",
+     "why": "Под фольгой начинка прогревается в пару и не пересыхает."
+    },
+    {
+     "t": "Сними фольгу и запекай ещё 10 мин. Подавай с авокадо ({Q avocado}) и оставшейся кинзой ({Q cilantro 0.5}), полив томатным соусом со дна формы.",
+     "ok": "Перцы мягкие, кожица местами сморщилась, верх начинки подсох и зарумянился."
+    }
+   ],
+   "fix": "Перцы твёрдые — запекай под фольгой ещё 10 мин. Начинка сухая — полей ложкой томатного соуса со дна формы.",
+   "swap": "Рис — киноа или булгуром. Чёрную фасоль — красной. Кукурузу — нарезанным цукини. Хранится в холодильнике до 3 дней, разогревай в духовке."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water runs clear"
+    ],
+    [
+     "bellpepper",
+     "halve lengthwise through the stem, remove the seeds and ribs"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "blackbeans",
+     "drain and rinse"
+    ],
+    [
+     "corn",
+     "drain if canned"
+    ],
+    [
+     "avocado",
+     "dice"
+    ],
+    [
+     "cilantro",
+     "chop finely"
+    ],
+    [
+     "",
+     "Heat the oven to 200°C."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Small saucepan with a lid",
+     "t": "Cover the rice ({Q rice}) with {ML 90} water, salt and bring to a boil. Cover and turn the heat to the lowest setting. {BOIL 15} Take off the heat.",
+     "fire": "min",
+     "ok": "The water is absorbed; the rice can be slightly firm — it finishes in the oven."
+    },
+    {
+     "tool": "Baking dish",
+     "t": "Put the pepper halves ({Q bellpepper}) cut side up in the dish, drizzle with a third of the oil ({Q oil 0.35}) and salt. {BAKE 200 12}",
+     "ok": "The peppers have started to soften but hold their shape.",
+     "why": "Raw peppers won’t cook through in the time it takes to heat the filling.",
+     "par": "While the peppers bake, make the filling."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the rest of the oil ({Q oil 0.65}) and sauté the onion ({Q onion}) until soft, adding the garlic ({Q garlic}), cumin, paprika and chili flakes for the last minute. {FRY 5}",
+     "fire": "mid",
+     "ok": "The onion is soft and the spices are fragrant."
+    },
+    {
+     "t": "Add half the tomatoes ({Q tomatoescan 0.5}), the beans ({Q blackbeans}) and corn ({Q corn}) and heat for 3–4 minutes. Take off the heat and stir in the rice, lime juice ({Q lime}) and half the cilantro ({Q cilantro 0.5}); season with salt and pepper.",
+     "fire": "mid",
+     "ok": "The filling is moist but not runny and tastes slightly saltier than you’d like — the pepper will balance it."
+    },
+    {
+     "tool": "Foil",
+     "t": "Pour off any juice from the peppers. Pack them with the filling, mounding it up. Pour the rest of the tomatoes ({Q tomatoescan 0.5}) into the dish around the peppers and cover with foil. {BAKE 200 20}",
+     "why": "Under foil the filling heats in steam and doesn’t dry out."
+    },
+    {
+     "t": "Remove the foil and bake 10 minutes more. Serve with the avocado ({Q avocado}) and the rest of the cilantro ({Q cilantro 0.5}), spooning over the tomato sauce from the dish.",
+     "ok": "The peppers are soft, the skins slightly wrinkled and the top of the filling lightly browned."
+    }
+   ],
+   "fix": "Peppers still firm — bake 10 minutes more under foil. Filling dry — spoon over some of the tomato sauce from the dish.",
+   "swap": "Rice — quinoa or bulgur. Black beans — kidney beans. Corn — diced zucchini. Keeps 3 days in the fridge; reheat in the oven."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser klar bleibt"
+    ],
+    [
+     "bellpepper",
+     "samt Stiel längs halbieren, Kerne und Trennwände entfernen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "blackbeans",
+     "abgießen und abspülen"
+    ],
+    [
+     "corn",
+     "aus der Dose abtropfen lassen"
+    ],
+    [
+     "avocado",
+     "würfeln"
+    ],
+    [
+     "cilantro",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Den Ofen auf 200 °C vorheizen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Kleiner Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 90} Wasser bedecken, salzen und aufkochen. Zudecken und die Hitze auf die kleinste Stufe stellen. {BOIL 15} Vom Herd nehmen.",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen; der Reis darf noch leicht bissfest sein — er gart im Ofen nach."
+    },
+    {
+     "tool": "Auflaufform",
+     "t": "Die Paprikahälften ({Q bellpepper}) mit der Schnittseite nach oben in die Form legen, mit einem Drittel des Öls ({Q oil 0.35}) beträufeln und salzen. {BAKE 200 12}",
+     "ok": "Die Paprika werden weicher, behalten aber ihre Form.",
+     "why": "Roh würden die Paprika nicht gar, während die Füllung heiß wird.",
+     "par": "Während die Paprika backen, die Füllung zubereiten."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das restliche Öl ({Q oil 0.65}) erhitzen und die Zwiebel ({Q onion}) weich dünsten, in der letzten Minute Knoblauch ({Q garlic}), Kreuzkümmel, Paprikapulver und Chiliflocken zugeben. {FRY 5}",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, die Gewürze duften."
+    },
+    {
+     "t": "Die Hälfte der Tomaten ({Q tomatoescan 0.5}), Bohnen ({Q blackbeans}) und Mais ({Q corn}) zugeben und 3–4 Minuten erhitzen. Vom Herd nehmen, Reis, Limettensaft ({Q lime}) und die Hälfte des Korianders ({Q cilantro 0.5}) unterrühren, salzen und pfeffern.",
+     "fire": "mid",
+     "ok": "Die Füllung ist saftig, aber nicht flüssig, und schmeckt etwas salziger als gewünscht — die Paprika gleicht das aus."
+    },
+    {
+     "tool": "Alufolie",
+     "t": "Den Saft aus den Paprika abgießen. Die Paprika fest und gehäuft füllen. Die restlichen Tomaten ({Q tomatoescan 0.5}) um die Paprika in die Form gießen und mit Alufolie abdecken. {BAKE 200 20}",
+     "why": "Unter der Folie wird die Füllung im Dampf heiß und trocknet nicht aus."
+    },
+    {
+     "t": "Die Folie abnehmen und 10 Minuten weiterbacken. Mit Avocado ({Q avocado}) und restlichem Koriander ({Q cilantro 0.5}) servieren und mit der Tomatensoße aus der Form beträufeln.",
+     "ok": "Die Paprika sind weich, die Haut leicht runzlig, die Füllung oben leicht gebräunt."
+    }
+   ],
+   "fix": "Paprika noch fest — unter der Folie 10 Minuten weiterbacken. Füllung trocken — etwas Tomatensoße aus der Form darüberlöffeln.",
+   "swap": "Reis — Quinoa oder Bulgur. Schwarze Bohnen — Kidneybohnen. Mais — gewürfelte Zucchini. Hält sich 3 Tage im Kühlschrank; im Ofen aufwärmen."
+  }
+ }
+}

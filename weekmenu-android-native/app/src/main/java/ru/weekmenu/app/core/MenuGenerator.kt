@@ -33,6 +33,12 @@ class MenuGenerator private constructor(private val pl: Planner, private val key
     private val kAvg = pl.people.sumOf { (Planner.calc(it)?.kcal ?: 1800).toDouble() } / n
     private val sh = pl.shares()
     private val home = pl.state.home.toHashSet()
+    /** Сколько недель назад блюдо было в меню: 1 — в текущем (его и заменяем). */
+    private val ago: Map<String, Int> = HashMap<String, Int>().also { m ->
+        // текущее меню — то, что сейчас заменяем, дальше — недели до него
+        pl.state.plan?.batches?.forEach { m[it.rid] = 1 }
+        pl.state.recent.forEachIndexed { i, ids -> ids.forEach { m.putIfAbsent(it, i + 2) } }
+    }
     private val costRef: Double = pl.available().let { av -> av.sumOf { pl.costPortion(it) / max(60, it.kcal) } / max(1, av.size) }
 
     companion object {
@@ -74,6 +80,8 @@ class MenuGenerator private constructor(private val pl: Planner, private val key
         val share = sh[slot] ?: 0.0
         if (share > 0) s -= abs(ln(kAvg * share / max(60, x.kcal))) * 3.5
         if (prevMain?.id == x.id) s -= 9
+        // недавние недели: чем ближе, тем реже повторяем (любимое всеми всё равно пробьётся)
+        ago[x.id]?.let { s -= when (it) { 1 -> 7.0; 2 -> 4.5; else -> 2.5 } }
         if (slot == Slot.L && x.isSoup) s += 0.8
         if (slot == Slot.D && x.isSoup) s -= 0.6
         if (ctx.minKeeps > 0 && x.keeps < ctx.minKeeps) s -= 60

@@ -510,7 +510,7 @@ fun VariantsScreen(env: AppEnv, header: @Composable () -> Unit) {
                 Column(
                     Modifier.pressable {
                         if (locked) { env.nav.open(ru.weekmenu.app.Sheet.Paywall); return@pressable }
-                        env.update { s -> s.copy(plan = item.plan, checked = s.checked.filterKeys { it.startsWith("x:") }) }
+                        env.update { s -> s.withPlan(item.plan).copy(checked = s.checked.filterKeys { it.startsWith("x:") }) }
                         env.nav.finish()
                     }.inkCard(),
                     verticalArrangement = Arrangement.spacedBy(12.dp),

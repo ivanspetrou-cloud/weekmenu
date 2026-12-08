@@ -1,0 +1,1539 @@
+{
+ "vq-ricotta-pea-pasta": {
+  "ru": {
+   "prep": [
+    [
+     "lemon",
+     "сними цедру мелкой тёркой, затем выжми сок"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "mint",
+     "сорви листья и крупно нарви"
+    ],
+    [
+     "parmesan",
+     "мелко натри"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды и посоли (около 10 г соли на литр)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая миска, вилка",
+     "t": "В большой миске разотри вилкой рикотту ({Q ricotta}) с пармезаном ({Q parmesan}), цедрой и половиной сока, посоли и щедро поперчи.",
+     "why": "Если рикотту заранее размять, она разойдётся в соус гладко, без крупинок."
+    },
+    {
+     "tool": "Большая кастрюля",
+     "t": "Отвари пасту ({Q pasta}) на 1 мин меньше, чем указано на упаковке. За 2 мин до конца всыпь горошек ({Q peas}) прямо в кастрюлю. {BOIL 9}",
+     "fire": "high",
+     "ok": "Паста упругая, но без твёрдой белой серединки; горошек ярко-зелёный."
+    },
+    {
+     "tool": "Кружка, дуршлаг",
+     "t": "Перед тем как сливать, отлей {ML 120} воды от варки. Слей пасту с горошком в дуршлаг.",
+     "why": "Крахмалистая вода — основа соуса: она связывает рикотту и делает её кремовой."
+    },
+    {
+     "t": "В пустую кастрюлю влей масло ({Q oil}), добавь чеснок и прогрей, помешивая, 1 мин.",
+     "fire": "low",
+     "ok": "Чеснок дал аромат, но не потемнел.",
+     "warn": "Подгоревший чеснок горчит — держи огонь слабым."
+    },
+    {
+     "t": "Верни в кастрюлю пасту с горошком и сними с огня. Добавь рикоттовую смесь и половину отлитой воды и энергично перемешай щипцами 1 мин.",
+     "sub": [
+      "Если соус густой — подливай воду по 1 ст. л., пока он не станет как жидкие сливки."
+     ],
+     "ok": "Соус гладкий, обволакивает пасту и не собирается комками.",
+     "warn": "Не возвращай кастрюлю на огонь — рикотта свернётся крупинками."
+    },
+    {
+     "t": "Попробуй, досоли, сбрызни оставшимся соком, посыпь мятой ({Q mint}) и чёрным перцем. Подавай сразу.",
+     "why": "Соус из рикотты густеет по мере остывания."
+    }
+   ],
+   "fix": "Соус крупитчатый — паста была слишком горячей или стояла на огне; в следующий раз смешивай вне огня. Сухо — ещё воды от варки. Пресно — соль и лимонный сок.",
+   "swap": "Мяту — базиликом или петрушкой. Горошек — шпинатом (кинь в кастрюлю за 30 секунд до конца варки). Рикотту — мягким творогом, протёртым через сито."
+  },
+  "en": {
+   "prep": [
+    [
+     "lemon",
+     "finely zest, then squeeze the juice"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "mint",
+     "pick the leaves and tear roughly"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and salt it (about 10 g salt per litre)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large bowl, fork",
+     "t": "In a large bowl, mash the ricotta ({Q ricotta}) with the parmesan ({Q parmesan}), lemon zest and half the juice; season with salt and plenty of pepper.",
+     "why": "Ricotta mashed beforehand melts into a smooth sauce with no grainy bits."
+    },
+    {
+     "tool": "Large pot",
+     "t": "Cook the pasta ({Q pasta}) 1 minute less than the packet says. 2 minutes before the end, tip the peas ({Q peas}) into the pot. {BOIL 9}",
+     "fire": "high",
+     "ok": "The pasta is firm without a chalky white centre; the peas are bright green."
+    },
+    {
+     "tool": "Mug, colander",
+     "t": "Before draining, scoop out {ML 120} of the cooking water. Drain the pasta and peas in a colander.",
+     "why": "The starchy water is what turns ricotta into a creamy sauce."
+    },
+    {
+     "t": "Pour the oil ({Q oil}) into the empty pot, add the garlic and warm it, stirring, for 1 minute.",
+     "fire": "low",
+     "ok": "The garlic is fragrant but not browned.",
+     "warn": "Burnt garlic turns bitter — keep the heat low."
+    },
+    {
+     "t": "Return the pasta and peas to the pot and take it off the heat. Add the ricotta mixture and half the reserved water and toss hard with tongs for 1 minute.",
+     "sub": [
+      "If the sauce is thick, add more water a tablespoon at a time until it looks like pouring cream."
+     ],
+     "ok": "The sauce is smooth, coats the pasta and doesn’t clump.",
+     "warn": "Don’t put the pot back on the heat — the ricotta will split into curds."
+    },
+    {
+     "t": "Taste, add salt if needed, squeeze over the rest of the lemon, scatter with mint ({Q mint}) and black pepper. Serve at once.",
+     "why": "Ricotta sauce thickens as it cools."
+    }
+   ],
+   "fix": "Grainy sauce — the pasta was too hot or on the heat; mix off the heat next time. Dry — more cooking water. Flat — salt and lemon juice.",
+   "swap": "Mint — basil or parsley. Peas — spinach, dropped into the pot 30 seconds before draining. Ricotta — soft curd cheese pushed through a sieve."
+  },
+  "de": {
+   "prep": [
+    [
+     "lemon",
+     "die Schale fein abreiben, dann den Saft auspressen"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "mint",
+     "die Blätter abzupfen und grob zerreißen"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und salzen (etwa 10 g Salz pro Liter)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Schüssel, Gabel",
+     "t": "In einer großen Schüssel Ricotta ({Q ricotta}) mit Parmesan ({Q parmesan}), Zitronenschale und dem halben Saft mit einer Gabel verrühren, salzen und kräftig pfeffern.",
+     "why": "Vorher glatt gerührt, verbindet sich der Ricotta ohne Krümel zur Soße."
+    },
+    {
+     "tool": "Großer Topf",
+     "t": "Die Pasta ({Q pasta}) 1 Minute kürzer kochen als auf der Packung angegeben. 2 Minuten vor Schluss die Erbsen ({Q peas}) in den Topf geben. {BOIL 9}",
+     "fire": "high",
+     "ok": "Die Pasta ist bissfest ohne weißen, harten Kern, die Erbsen sind leuchtend grün."
+    },
+    {
+     "tool": "Becher, Sieb",
+     "t": "Vor dem Abgießen {ML 120} Kochwasser abschöpfen. Pasta und Erbsen in ein Sieb abgießen.",
+     "why": "Das stärkehaltige Wasser macht aus Ricotta eine cremige Soße."
+    },
+    {
+     "t": "Das Öl ({Q oil}) in den leeren Topf geben, den Knoblauch zugeben und unter Rühren 1 Minute anschwitzen.",
+     "fire": "low",
+     "ok": "Der Knoblauch duftet, ist aber nicht gebräunt.",
+     "warn": "Verbrannter Knoblauch wird bitter — die Hitze niedrig halten."
+    },
+    {
+     "t": "Pasta und Erbsen zurück in den Topf geben und vom Herd nehmen. Die Ricottamischung und die Hälfte des Kochwassers zugeben und 1 Minute kräftig mit der Zange durchschwenken.",
+     "sub": [
+      "Ist die Soße zu dick, löffelweise mehr Wasser zugeben, bis sie wie flüssige Sahne aussieht."
+     ],
+     "ok": "Die Soße ist glatt, umhüllt die Pasta und klumpt nicht.",
+     "warn": "Den Topf nicht zurück auf den Herd stellen — sonst flockt der Ricotta aus."
+    },
+    {
+     "t": "Abschmecken, nach Bedarf salzen, den restlichen Zitronensaft darüberträufeln, mit Minze ({Q mint}) und Pfeffer bestreuen. Sofort servieren.",
+     "why": "Ricottasoße zieht beim Abkühlen an."
+    }
+   ],
+   "fix": "Soße krisselig — die Pasta war zu heiß oder stand auf dem Herd; beim nächsten Mal abseits der Hitze mischen. Zu trocken — mehr Kochwasser. Fad — Salz und Zitronensaft.",
+   "swap": "Minze — Basilikum oder Petersilie. Erbsen — Spinat, 30 Sekunden vor dem Abgießen in den Topf geben. Ricotta — Speisequark, durch ein Sieb gestrichen."
+  }
+ },
+ "vq-pesto-potato-beans": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь кубиками 1 см"
+    ],
+    [
+     "basil",
+     "сорви листья, стебли выброси"
+    ],
+    [
+     "parmesan",
+     "мелко натри"
+    ],
+    [
+     "nuts",
+     "если орехи сырые — подсуши 2–3 мин на сухой сковороде и остуди"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды и посоли (около 10 г соли на литр)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая кастрюля",
+     "t": "Брось картофель ({Q potato}) в кипящую воду. {BOIL 4}",
+     "fire": "high"
+    },
+    {
+     "t": "Добавь пасту ({Q pasta}) и вари по времени на упаковке, помешивая в первую минуту.",
+     "fire": "high",
+     "why": "Картофель с форой в несколько минут поспеет вместе с пастой и отдаст в воду крахмал — соус выйдет кремовее."
+    },
+    {
+     "t": "За 5 мин до конца варки добавь стручковую фасоль ({Q greenbeans}).",
+     "ok": "Фасоль ярко-зелёная и мягкая, но ещё чуть хрустит; картофель легко протыкается ножом."
+    },
+    {
+     "tool": "Блендер или чаша измельчителя",
+     "t": "Пока всё варится, сложи в блендер базилик ({Q basil}), орехи ({Q nuts}), чеснок ({Q garlic}), пармезан ({Q parmesan}), масло ({Q oil}) и щепотку соли. {BLEND}",
+     "sub": [
+      "Включай импульсами и сбивай со стенок лопаткой."
+     ],
+     "ok": "Густая ярко-зелёная паста с мелкой крупкой орехов.",
+     "warn": "Не взбивай долго: от нагрева ножей базилик темнеет и горчит."
+    },
+    {
+     "tool": "Кружка, дуршлаг",
+     "t": "Отлей {ML 120} воды от варки и слей пасту с овощами."
+    },
+    {
+     "t": "Верни пасту с овощами в кастрюлю, сними с огня. Разведи песто 2–3 ст. л. отлитой воды, вмешай и перемешай. Если суховато — ещё немного воды. Поперчи и подавай.",
+     "ok": "Песто ровно покрывает пасту, картофель местами чуть разварился и связал соус.",
+     "why": "На огне песто темнеет и теряет аромат базилика — его только прогревают теплом пасты."
+    }
+   ],
+   "fix": "Песто тёмное и горькое — перегрелось в блендере или на огне. Сухо — ещё воды от варки. Картофель твёрдый — в следующий раз режь мельче или клади раньше.",
+   "swap": "Грецкие орехи — кедровыми (классика) или миндалём. Свежую фасоль можно вместо замороженной — та же варка. Пасту — трофие, тренетте или любой короткой."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and cut into 1 cm cubes"
+    ],
+    [
+     "basil",
+     "pick the leaves, discard the stems"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "nuts",
+     "if raw, toast for 2–3 minutes in a dry pan and cool"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and salt it (about 10 g salt per litre)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large pot",
+     "t": "Drop the potato ({Q potato}) into the boiling water. {BOIL 4}",
+     "fire": "high"
+    },
+    {
+     "t": "Add the pasta ({Q pasta}) and cook for the time on the packet, stirring during the first minute.",
+     "fire": "high",
+     "why": "With a head start the potato finishes with the pasta and releases starch into the water, which makes the sauce creamier."
+    },
+    {
+     "t": "5 minutes before the end, add the green beans ({Q greenbeans}).",
+     "ok": "The beans are bright green and tender with a little bite; a knife slides easily into the potato."
+    },
+    {
+     "tool": "Blender or mini chopper",
+     "t": "Meanwhile, put the basil ({Q basil}), nuts ({Q nuts}), garlic ({Q garlic}), parmesan ({Q parmesan}), oil ({Q oil}) and a pinch of salt in a blender. {BLEND}",
+     "sub": [
+      "Pulse and scrape down the sides with a spatula."
+     ],
+     "ok": "A thick, bright green paste with fine bits of nut.",
+     "warn": "Don’t blend for long: the heat of the blades turns basil dark and bitter."
+    },
+    {
+     "tool": "Mug, colander",
+     "t": "Scoop out {ML 120} of cooking water, then drain the pasta and vegetables."
+    },
+    {
+     "t": "Return the pasta and vegetables to the pot off the heat. Loosen the pesto with 2–3 tbsp of the reserved water, add it and toss. Add a little more water if dry, season with pepper and serve.",
+     "ok": "The pesto coats everything evenly and a few bits of potato have broken down and bound the sauce.",
+     "why": "Heat dulls pesto and kills the basil aroma — the warmth of the pasta is enough."
+    }
+   ],
+   "fix": "Dark, bitter pesto — it overheated in the blender or the pan. Dry — more cooking water. Potato still firm — cut it smaller or add it earlier next time.",
+   "swap": "Walnuts — pine nuts (the classic) or almonds. Fresh green beans work the same as frozen. Pasta — trofie, trenette or any short shape."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen, Stiele entfernen"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "nuts",
+     "rohe Nüsse 2–3 Minuten in einer trockenen Pfanne rösten und abkühlen lassen"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und salzen (etwa 10 g Salz pro Liter)."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Großer Topf",
+     "t": "Die Kartoffel ({Q potato}) ins kochende Wasser geben. {BOIL 4}",
+     "fire": "high"
+    },
+    {
+     "t": "Die Pasta ({Q pasta}) zugeben und nach Packungsangabe kochen, in der ersten Minute umrühren.",
+     "fire": "high",
+     "why": "Mit Vorsprung wird die Kartoffel gleichzeitig mit der Pasta gar und gibt Stärke ans Wasser ab — die Soße wird cremiger."
+    },
+    {
+     "t": "5 Minuten vor Garende die grünen Bohnen ({Q greenbeans}) zugeben.",
+     "ok": "Die Bohnen sind leuchtend grün und zart mit etwas Biss, ein Messer gleitet leicht in die Kartoffel."
+    },
+    {
+     "tool": "Mixer oder Zerkleinerer",
+     "t": "Inzwischen Basilikum ({Q basil}), Nüsse ({Q nuts}), Knoblauch ({Q garlic}), Parmesan ({Q parmesan}), Öl ({Q oil}) und eine Prise Salz in den Mixer geben. {BLEND}",
+     "sub": [
+      "Im Intervall mixen und den Rand mit einem Spatel abstreifen."
+     ],
+     "ok": "Eine dicke, leuchtend grüne Paste mit feinen Nussstückchen.",
+     "warn": "Nicht zu lange mixen: Durch die Wärme der Messer wird Basilikum dunkel und bitter."
+    },
+    {
+     "tool": "Becher, Sieb",
+     "t": "{ML 120} Kochwasser abschöpfen, dann Pasta und Gemüse abgießen."
+    },
+    {
+     "t": "Pasta und Gemüse zurück in den Topf geben, vom Herd nehmen. Das Pesto mit 2–3 EL Kochwasser verdünnen, zugeben und durchschwenken. Bei Bedarf noch etwas Wasser zugeben, pfeffern und servieren.",
+     "ok": "Das Pesto überzieht alles gleichmäßig, einige Kartoffelstücke sind zerfallen und binden die Soße.",
+     "why": "Auf dem Herd wird Pesto dunkel und verliert das Basilikumaroma — die Wärme der Pasta reicht."
+    }
+   ],
+   "fix": "Pesto dunkel und bitter — im Mixer oder in der Pfanne überhitzt. Zu trocken — mehr Kochwasser. Kartoffel noch fest — beim nächsten Mal kleiner schneiden oder früher zugeben.",
+   "swap": "Walnüsse — Pinienkerne (klassisch) oder Mandeln. Frische grüne Bohnen garen genauso wie TK-Bohnen. Pasta — Trofie, Trenette oder jede kurze Sorte."
+  }
+ },
+ "vq-cacio-e-pepe": {
+  "ru": {
+   "prep": [
+    [
+     "parmesan",
+     "натри на самой мелкой тёрке — пекорино романо или пармезан, лучше пополам"
+    ],
+    [
+     "pepper",
+     "крупно смели целый перец, около 1 ч. л. на порцию"
+    ],
+    [
+     "",
+     "Налей в широкую кастрюлю воды только чтобы покрыть спагетти (около литра на 2 порции) и посоли слабее обычного — сыр солёный."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Широкая кастрюля, щипцы",
+     "t": "Отвари спагетти ({Q spaghetti}) на 2 мин меньше, чем указано на упаковке, чаще помешивая. {BOIL 8}",
+     "fire": "high",
+     "why": "В небольшом количестве воды крахмала больше — именно он превратит сыр в соус, а не в комки."
+    },
+    {
+     "tool": "Миска, вилка",
+     "t": "Пока варится паста, разотри в миске три четверти сыра ({Q parmesan 0.75}) с 2 ст. л. холодной воды в пасту густоты мягкого сливочного сыра.",
+     "why": "Сыр, заранее размешанный с холодной водой, плавится ровно и не тянется резиновыми нитками."
+    },
+    {
+     "tool": "Большая сковорода",
+     "t": "Прогрей перец ({Q pepper}) на сухой сковороде 1 мин, затем добавь масло ({Q butter}) и половник воды от варки ({ML 80}).",
+     "fire": "mid",
+     "ok": "Перец дал резкий аромат, масло растаяло, в сковороде мутная кипящая жидкость."
+    },
+    {
+     "t": "Переложи спагетти щипцами прямо в сковороду и перемешивай 1–2 мин, пока они не дойдут, а жидкость не уварится и не станет сиропной.",
+     "fire": "mid",
+     "ok": "Спагетти аль денте, на дне немного густой мутной жидкости.",
+     "par": "Отлей ещё кружку воды от варки, прежде чем выключить кастрюлю."
+    },
+    {
+     "t": "Сними сковороду с огня и подожди 30 секунд. Добавь сырную пасту и энергично перемешивай щипцами, подливая воду от варки по 1–2 ст. л., пока соус не станет гладким и кремовым.",
+     "ok": "Соус блестящий, как жидкие сливки, без крупинок сыра.",
+     "warn": "Если сковорода раскалена, сыр мгновенно свернётся комками — только вне огня."
+    },
+    {
+     "t": "Разложи по тёплым тарелкам, посыпь оставшимся сыром ({Q parmesan 0.25}) и ещё раз поперчи. Подавай сразу.",
+     "why": "Соус быстро густеет — каччо э пепе не ждёт."
+    }
+   ],
+   "fix": "Сыр свернулся комками — сковорода была слишком горячей; добавь 2–3 ст. л. тёплой воды и перемешай вне огня, мелкие комки разойдутся. Соус жидкий — помешивай ещё 30 секунд, он загустеет.",
+   "swap": "Классика — пекорино романо; с пармезаном вкус мягче, можно смешать пополам. Масло можно заменить 1 ст. л. оливкового. Спагетти — тоннарелли или бучатини."
+  },
+  "en": {
+   "prep": [
+    [
+     "parmesan",
+     "grate on the finest grater — pecorino romano or parmesan, ideally half and half"
+    ],
+    [
+     "pepper",
+     "coarsely grind whole peppercorns, about 1 tsp per serving"
+    ],
+    [
+     "",
+     "Fill a wide pot with just enough water to cover the spaghetti (about a litre for 2 servings) and salt it more lightly than usual — the cheese is salty."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Wide pot, tongs",
+     "t": "Cook the spaghetti ({Q spaghetti}) 2 minutes less than the packet says, stirring often. {BOIL 8}",
+     "fire": "high",
+     "why": "Less water means starchier water — that starch is what turns cheese into sauce rather than lumps."
+    },
+    {
+     "tool": "Bowl, fork",
+     "t": "While it cooks, mash three quarters of the cheese ({Q parmesan 0.75}) in a bowl with 2 tbsp cold water into a paste as thick as soft cream cheese.",
+     "why": "Cheese pre-mixed with cold water melts evenly instead of forming rubbery strings."
+    },
+    {
+     "tool": "Large skillet",
+     "t": "Toast the pepper ({Q pepper}) in a dry pan for 1 minute, then add the butter ({Q butter}) and a ladle of pasta water ({ML 80}).",
+     "fire": "mid",
+     "ok": "The pepper smells sharp, the butter has melted and the liquid is cloudy and bubbling."
+    },
+    {
+     "t": "Lift the spaghetti straight into the pan with tongs and toss for 1–2 minutes until it is just done and the liquid has reduced to a syrupy glaze.",
+     "fire": "mid",
+     "ok": "The spaghetti is al dente with a little thick, cloudy liquid in the pan.",
+     "par": "Scoop out another mug of pasta water before you turn off the pot."
+    },
+    {
+     "t": "Take the pan off the heat and wait 30 seconds. Add the cheese paste and toss vigorously with tongs, adding pasta water 1–2 tbsp at a time, until the sauce is smooth and creamy.",
+     "ok": "The sauce is glossy like pouring cream, with no specks of cheese.",
+     "warn": "In a hot pan the cheese seizes into clumps instantly — off the heat only."
+    },
+    {
+     "t": "Divide between warm plates, top with the remaining cheese ({Q parmesan 0.25}) and more pepper. Serve at once.",
+     "why": "The sauce thickens quickly — cacio e pepe doesn’t wait."
+    }
+   ],
+   "fix": "Cheese clumped — the pan was too hot; add 2–3 tbsp warm water and toss off the heat, small lumps will melt. Sauce runny — keep tossing for 30 seconds, it will thicken.",
+   "swap": "The classic is pecorino romano; parmesan is milder, or mix the two. Butter can be swapped for 1 tbsp olive oil. Spaghetti — tonnarelli or bucatini."
+  },
+  "de": {
+   "prep": [
+    [
+     "parmesan",
+     "auf der feinsten Reibe reiben — Pecorino Romano oder Parmesan, am besten halb und halb"
+    ],
+    [
+     "pepper",
+     "ganze Pfefferkörner grob mahlen, etwa 1 TL pro Portion"
+    ],
+    [
+     "",
+     "Einen breiten Topf nur so hoch mit Wasser füllen, dass die Spaghetti bedeckt sind (etwa 1 Liter für 2 Portionen), und schwächer als üblich salzen — der Käse ist salzig."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Breiter Topf, Zange",
+     "t": "Die Spaghetti ({Q spaghetti}) 2 Minuten kürzer kochen als auf der Packung angegeben, dabei oft umrühren. {BOIL 8}",
+     "fire": "high",
+     "why": "Weniger Wasser bedeutet mehr Stärke — und die macht aus Käse eine Soße statt Klumpen."
+    },
+    {
+     "tool": "Schüssel, Gabel",
+     "t": "Währenddessen drei Viertel des Käses ({Q parmesan 0.75}) in einer Schüssel mit 2 EL kaltem Wasser zu einer Paste verrühren, so dick wie weicher Frischkäse.",
+     "why": "Mit kaltem Wasser vorgemischter Käse schmilzt gleichmäßig und zieht keine gummiartigen Fäden."
+    },
+    {
+     "tool": "Große Pfanne",
+     "t": "Den Pfeffer ({Q pepper}) 1 Minute in einer trockenen Pfanne rösten, dann Butter ({Q butter}) und eine Kelle Nudelwasser ({ML 80}) zugeben.",
+     "fire": "mid",
+     "ok": "Der Pfeffer duftet scharf, die Butter ist geschmolzen, die Flüssigkeit ist trüb und köchelt."
+    },
+    {
+     "t": "Die Spaghetti mit der Zange direkt in die Pfanne heben und 1–2 Minuten schwenken, bis sie gar sind und die Flüssigkeit sirupartig eingekocht ist.",
+     "fire": "mid",
+     "ok": "Die Spaghetti sind al dente, in der Pfanne ist nur noch etwas dicke, trübe Flüssigkeit.",
+     "par": "Vor dem Ausschalten noch einen Becher Nudelwasser abschöpfen."
+    },
+    {
+     "t": "Die Pfanne vom Herd nehmen und 30 Sekunden warten. Die Käsepaste zugeben und kräftig mit der Zange schwenken, dabei löffelweise Nudelwasser zugießen, bis die Soße glatt und cremig ist.",
+     "ok": "Die Soße glänzt wie flüssige Sahne, ohne Käsekrümel.",
+     "warn": "In der heißen Pfanne verklumpt der Käse sofort — nur abseits der Hitze."
+    },
+    {
+     "t": "Auf vorgewärmte Teller verteilen, mit dem restlichen Käse ({Q parmesan 0.25}) und noch etwas Pfeffer bestreuen. Sofort servieren.",
+     "why": "Die Soße zieht schnell an — Cacio e pepe wartet nicht."
+    }
+   ],
+   "fix": "Käse verklumpt — die Pfanne war zu heiß; 2–3 EL warmes Wasser zugeben und abseits der Hitze schwenken, kleine Klümpchen schmelzen. Soße zu flüssig — noch 30 Sekunden schwenken, sie dickt an.",
+   "swap": "Klassisch ist Pecorino Romano; Parmesan ist milder, beide lassen sich mischen. Statt Butter 1 EL Olivenöl. Spaghetti — Tonnarelli oder Bucatini."
+  }
+ },
+ "vq-mushroom-cream-pasta": {
+  "ru": {
+   "prep": [
+    [
+     "mushrooms",
+     "протри влажным полотенцем и нарежь ломтиками 5 мм"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "parmesan",
+     "мелко натри"
+    ],
+    [
+     "bouillon",
+     "раствори в горячей воде — около 60 мл на порцию"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды и посоли."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Раскали масло ({Q oil}) и выложи грибы ({Q mushrooms}) в один слой. Не трогай 2 мин, затем жарь, помешивая. {FRY 6}",
+     "sub": [
+      "Если грибов много, жарь в две партии.",
+      "Посоли только в конце."
+     ],
+     "fire": "high",
+     "ok": "Сок испарился, грибы золотисто-коричневые и уменьшились вдвое.",
+     "why": "В переполненной сковороде грибы тушатся в собственном соке и остаются серыми."
+    },
+    {
+     "t": "Убавь огонь, добавь сливочное масло ({Q butter}), чеснок и тимьян и прогрей, помешивая, 1 мин.",
+     "fire": "mid",
+     "ok": "Чеснок дал аромат и чуть позолотился."
+    },
+    {
+     "tool": "Большая кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) на 1 мин меньше, чем указано на упаковке. Отлей {ML 120} воды от варки и слей пасту.",
+     "fire": "high",
+     "par": "Начни варить пасту, пока жарятся грибы."
+    },
+    {
+     "t": "Влей к грибам сливки ({Q cream}) и бульон, добавь пармезан ({Q parmesan}) и поперчи. {BOIL 2}",
+     "fire": "mid",
+     "ok": "Соус чуть загустел и покрывает ложку тонким слоем.",
+     "warn": "Не кипяти сильно — нежирные сливки могут расслоиться."
+    },
+    {
+     "t": "Добавь шпинат ({Q spinach}) и пасту и перемешивай щипцами 1–2 мин, подливая воду от варки, пока соус не станет кремовым и не обволочёт пасту.",
+     "fire": "low",
+     "ok": "Шпинат опал, на дне сковороды нет жидкой лужицы.",
+     "why": "Крахмал из воды от варки связывает соус — он держится на пасте и не стекает."
+    },
+    {
+     "t": "Попробуй, досоли, посыпь петрушкой ({Q parsley}) и, по желанию, ещё пармезаном. Подавай сразу."
+    }
+   ],
+   "fix": "Соус жидкий — поуваривай ещё 1–2 мин или добавь ложку пармезана. Густой — воду от варки по ложке. Грибы серые и водянистые — в следующий раз сильнее огонь и меньше грибов за раз.",
+   "swap": "Шампиньоны — смесью с вёшенками или лесными грибами. Шпинат — рукколой (вмешай в самом конце). Тимьян — розмарином. Пасту — феттуччине или тальятелле."
+  },
+  "en": {
+   "prep": [
+    [
+     "mushrooms",
+     "wipe with a damp cloth and slice 5 mm thick"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "bouillon",
+     "dissolve in hot water — about 60 ml per serving"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) until shimmering and spread the mushrooms ({Q mushrooms}) in one layer. Leave them for 2 minutes, then fry, stirring. {FRY 6}",
+     "sub": [
+      "If you have a lot, fry them in two batches.",
+      "Salt only at the end."
+     ],
+     "fire": "high",
+     "ok": "The liquid has evaporated and the mushrooms are golden brown and shrunk by half.",
+     "why": "In a crowded pan mushrooms stew in their own juice and stay grey."
+    },
+    {
+     "t": "Lower the heat, add the butter ({Q butter}), garlic and thyme and cook, stirring, for 1 minute.",
+     "fire": "mid",
+     "ok": "The garlic is fragrant and just turning golden."
+    },
+    {
+     "tool": "Large pot, colander",
+     "t": "Cook the pasta ({Q pasta}) 1 minute less than the packet says. Scoop out {ML 120} of cooking water and drain.",
+     "fire": "high",
+     "par": "Start the pasta while the mushrooms fry."
+    },
+    {
+     "t": "Pour the cream ({Q cream}) and stock over the mushrooms, add the parmesan ({Q parmesan}) and pepper. {BOIL 2}",
+     "fire": "mid",
+     "ok": "The sauce has thickened slightly and coats a spoon thinly.",
+     "warn": "Don’t boil hard — light cream can split."
+    },
+    {
+     "t": "Add the spinach ({Q spinach}) and pasta and toss with tongs for 1–2 minutes, adding cooking water until the sauce is creamy and clings to the pasta.",
+     "fire": "low",
+     "ok": "The spinach has wilted and there is no runny pool in the pan.",
+     "why": "Starch from the cooking water binds the sauce so it clings instead of running off."
+    },
+    {
+     "t": "Taste, add salt, sprinkle with parsley ({Q parsley}) and more parmesan if you like. Serve at once."
+    }
+   ],
+   "fix": "Sauce thin — simmer 1–2 minutes more or add a spoonful of parmesan. Too thick — cooking water by the spoonful. Grey, watery mushrooms — next time hotter pan, fewer at a time.",
+   "swap": "Button mushrooms — a mix with oyster or wild mushrooms. Spinach — arugula, stirred in at the very end. Thyme — rosemary. Pasta — fettuccine or tagliatelle."
+  },
+  "de": {
+   "prep": [
+    [
+     "mushrooms",
+     "mit einem feuchten Tuch abreiben und in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "bouillon",
+     "in heißem Wasser auflösen — etwa 60 ml pro Portion"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) stark erhitzen und die Pilze ({Q mushrooms}) in einer Lage verteilen. 2 Minuten nicht bewegen, dann unter Wenden braten. {FRY 6}",
+     "sub": [
+      "Bei großen Mengen in zwei Portionen braten.",
+      "Erst zum Schluss salzen."
+     ],
+     "fire": "high",
+     "ok": "Die Flüssigkeit ist verdampft, die Pilze sind goldbraun und auf die Hälfte geschrumpft.",
+     "why": "In einer vollen Pfanne schmoren Pilze im eigenen Saft und bleiben grau."
+    },
+    {
+     "t": "Die Hitze reduzieren, Butter ({Q butter}), Knoblauch und Thymian zugeben und unter Rühren 1 Minute anschwitzen.",
+     "fire": "mid",
+     "ok": "Der Knoblauch duftet und wird gerade golden."
+    },
+    {
+     "tool": "Großer Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) 1 Minute kürzer kochen als auf der Packung angegeben. {ML 120} Kochwasser abschöpfen und abgießen.",
+     "fire": "high",
+     "par": "Die Pasta aufsetzen, während die Pilze braten."
+    },
+    {
+     "t": "Sahne ({Q cream}) und Brühe zu den Pilzen gießen, Parmesan ({Q parmesan}) zugeben und pfeffern. {BOIL 2}",
+     "fire": "mid",
+     "ok": "Die Soße ist leicht angedickt und überzieht einen Löffel dünn.",
+     "warn": "Nicht sprudelnd kochen — Kochsahne kann ausflocken."
+    },
+    {
+     "t": "Spinat ({Q spinach}) und Pasta zugeben und 1–2 Minuten mit der Zange schwenken, dabei Kochwasser zugießen, bis die Soße cremig ist und an der Pasta haftet.",
+     "fire": "low",
+     "ok": "Der Spinat ist zusammengefallen, in der Pfanne steht keine flüssige Pfütze.",
+     "why": "Die Stärke im Kochwasser bindet die Soße, damit sie an der Pasta haftet."
+    },
+    {
+     "t": "Abschmecken, salzen, mit Petersilie ({Q parsley}) und nach Belieben mehr Parmesan bestreuen. Sofort servieren."
+    }
+   ],
+   "fix": "Soße zu dünn — noch 1–2 Minuten köcheln oder einen Löffel Parmesan zugeben. Zu dick — löffelweise Kochwasser. Pilze grau und wässrig — beim nächsten Mal heißere Pfanne, weniger auf einmal.",
+   "swap": "Champignons — gemischt mit Austern- oder Waldpilzen. Spinat — Rucola, ganz zum Schluss unterheben. Thymian — Rosmarin. Pasta — Fettuccine oder Tagliatelle."
+  }
+ },
+ "vq-zucchini-ricotta-pasta": {
+  "ru": {
+   "prep": [
+    [
+     "zucchini",
+     "разрежь вдоль пополам и нарежь полукружьями 3–4 мм"
+    ],
+    [
+     "garlic",
+     "нарежь тонкими пластинками"
+    ],
+    [
+     "lemon",
+     "сними цедру мелкой тёркой, сок оставь"
+    ],
+    [
+     "basil",
+     "сорви листья"
+    ],
+    [
+     "parmesan",
+     "мелко натри"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды и посоли."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода с высокими бортами, лопатка",
+     "t": "Разогрей масло ({Q oil}) и выложи цукини ({Q zucchini}). Обжаривай, помешивая каждые 2 мин. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Цукини мягкие, часть кусочков разваливается, края золотистые.",
+     "why": "Чем мягче цукини, тем легче они превратятся в кремовый соус."
+    },
+    {
+     "t": "Добавь чеснок и щепотку хлопьев чили, посоли и прогрей 1 мин.",
+     "fire": "mid",
+     "ok": "Чеснок дал аромат и чуть позолотился."
+    },
+    {
+     "tool": "Большая кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) на 1 мин меньше, чем указано на упаковке. Отлей {ML 120} воды от варки и слей.",
+     "fire": "high",
+     "par": "Поставь пасту вариться сразу, как выложишь цукини в сковороду."
+    },
+    {
+     "tool": "Миска, ложка",
+     "t": "В миске перемешай рикотту ({Q ricotta}) с цедрой лимона ({Q lemon}), солью и перцем."
+    },
+    {
+     "t": "Переложи пасту к цукини, добавь пармезан ({Q parmesan}) и половину отлитой воды. Перемешивай на среднем огне 1–2 мин, слегка раздавливая цукини ложкой.",
+     "sub": [
+      "Подлей ещё воды, если суховато.",
+      "Добавь пару капель лимонного сока."
+     ],
+     "fire": "mid",
+     "ok": "Часть цукини разошлась в соус, паста глянцевая."
+    },
+    {
+     "t": "Разложи по тарелкам, сверху — ложки рикотты и рваный базилик ({Q basil}). Поперчи.",
+     "why": "Рикотта сверху остаётся прохладной и нежной и смешивается уже в тарелке."
+    }
+   ],
+   "fix": "Цукини водянистые и бледные — огонь был слабый или сковорода переполнена; дожарь без крышки. Сухо — ещё воды от варки. Пресно — соль и лимонный сок.",
+   "swap": "Рикотту — мягким творогом или страчателлой. Базилик — мятой. Хлопья чили можно убрать. Сверху хорошо — поджаренные кедровые орехи или миндаль."
+  },
+  "en": {
+   "prep": [
+    [
+     "zucchini",
+     "halve lengthwise and slice into 3–4 mm half-moons"
+    ],
+    [
+     "garlic",
+     "slice thinly"
+    ],
+    [
+     "lemon",
+     "finely zest; keep the juice"
+    ],
+    [
+     "basil",
+     "pick the leaves"
+    ],
+    [
+     "parmesan",
+     "grate finely"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large deep skillet, spatula",
+     "t": "Heat the oil ({Q oil}) and add the zucchini ({Q zucchini}). Fry, stirring every 2 minutes. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "The zucchini is soft, some pieces are falling apart and the edges are golden.",
+     "why": "The softer the zucchini, the more easily it turns into a creamy sauce."
+    },
+    {
+     "t": "Add the garlic and a pinch of chili flakes, season with salt and cook for 1 minute.",
+     "fire": "mid",
+     "ok": "The garlic is fragrant and just golden."
+    },
+    {
+     "tool": "Large pot, colander",
+     "t": "Cook the pasta ({Q pasta}) 1 minute less than the packet says. Scoop out {ML 120} of cooking water and drain.",
+     "fire": "high",
+     "par": "Put the pasta on as soon as the zucchini goes into the pan."
+    },
+    {
+     "tool": "Bowl, spoon",
+     "t": "In a bowl, mix the ricotta ({Q ricotta}) with the lemon zest ({Q lemon}), salt and pepper."
+    },
+    {
+     "t": "Add the pasta to the zucchini with the parmesan ({Q parmesan}) and half the reserved water. Toss over medium heat for 1–2 minutes, lightly crushing the zucchini with a spoon.",
+     "sub": [
+      "Add more water if it looks dry.",
+      "Add a few drops of lemon juice."
+     ],
+     "fire": "mid",
+     "ok": "Some of the zucchini has melted into a sauce and the pasta is glossy."
+    },
+    {
+     "t": "Divide between plates and top with spoonfuls of ricotta and torn basil ({Q basil}). Grind over pepper.",
+     "why": "Ricotta on top stays cool and soft and gets mixed in on the plate."
+    }
+   ],
+   "fix": "Pale, watery zucchini — the heat was too low or the pan crowded; keep frying uncovered. Dry — more cooking water. Flat — salt and lemon juice.",
+   "swap": "Ricotta — soft curd cheese or stracciatella. Basil — mint. Skip the chili if you like. Toasted pine nuts or almonds on top are good."
+  },
+  "de": {
+   "prep": [
+    [
+     "zucchini",
+     "längs halbieren und in 3–4 mm dicke Halbmonde schneiden"
+    ],
+    [
+     "garlic",
+     "in feine Scheiben schneiden"
+    ],
+    [
+     "lemon",
+     "die Schale fein abreiben, den Saft aufheben"
+    ],
+    [
+     "basil",
+     "die Blätter abzupfen"
+    ],
+    [
+     "parmesan",
+     "fein reiben"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große, hohe Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zucchini ({Q zucchini}) zugeben. Braten und alle 2 Minuten wenden. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Die Zucchini sind weich, einige Stücke zerfallen, die Ränder sind goldbraun.",
+     "why": "Je weicher die Zucchini, desto leichter werden sie zur cremigen Soße."
+    },
+    {
+     "t": "Knoblauch und eine Prise Chiliflocken zugeben, salzen und 1 Minute weiterbraten.",
+     "fire": "mid",
+     "ok": "Der Knoblauch duftet und ist leicht golden."
+    },
+    {
+     "tool": "Großer Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) 1 Minute kürzer kochen als auf der Packung angegeben. {ML 120} Kochwasser abschöpfen und abgießen.",
+     "fire": "high",
+     "par": "Die Pasta aufsetzen, sobald die Zucchini in der Pfanne sind."
+    },
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "In einer Schüssel Ricotta ({Q ricotta}) mit Zitronenschale ({Q lemon}), Salz und Pfeffer verrühren."
+    },
+    {
+     "t": "Die Pasta mit Parmesan ({Q parmesan}) und der Hälfte des Kochwassers zu den Zucchini geben. Bei mittlerer Hitze 1–2 Minuten schwenken und die Zucchini dabei mit einem Löffel leicht zerdrücken.",
+     "sub": [
+      "Bei Bedarf mehr Wasser zugeben.",
+      "Ein paar Tropfen Zitronensaft zugeben."
+     ],
+     "fire": "mid",
+     "ok": "Ein Teil der Zucchini ist zur Soße geworden, die Pasta glänzt."
+    },
+    {
+     "t": "Auf Teller verteilen, Ricotta-Kleckse und zerzupftes Basilikum ({Q basil}) daraufgeben. Pfeffern.",
+     "why": "Obenauf bleibt der Ricotta kühl und zart und wird erst auf dem Teller untergemischt."
+    }
+   ],
+   "fix": "Zucchini blass und wässrig — zu wenig Hitze oder Pfanne zu voll; ohne Deckel weiterbraten. Zu trocken — mehr Kochwasser. Fad — Salz und Zitronensaft.",
+   "swap": "Ricotta — Speisequark oder Stracciatella. Basilikum — Minze. Chili nach Belieben weglassen. Geröstete Pinienkerne oder Mandeln passen obendrauf."
+  }
+ },
+ "vq-greek-pasta-salad": {
+  "ru": {
+   "prep": [
+    [
+     "cucumber",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "cherry",
+     "разрежь пополам"
+    ],
+    [
+     "bellpepper",
+     "удали семена и нарежь кубиками 1 см"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами и залей холодной водой на 5 мин"
+    ],
+    [
+     "olives",
+     "нарежь кольцами"
+    ],
+    [
+     "chickpeas",
+     "откинь на сито и промой"
+    ],
+    [
+     "feta",
+     "раскроши крупными кусочками"
+    ],
+    [
+     "garlic",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Поставь кипятиться подсоленную воду."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) по времени на упаковке. {BOIL 10}",
+     "fire": "high",
+     "ok": "Паста мягкая, но упругая.",
+     "why": "Для салата пасту не недовариваешь: остывая, она становится плотнее."
+    },
+    {
+     "t": "Слей пасту и промой холодной водой, затем дай хорошо стечь 2–3 мин.",
+     "why": "Холодная вода останавливает варку и смывает крахмал — паста не слипнется.",
+     "warn": "Если оставить воду, заправка станет пресной и жидкой."
+    },
+    {
+     "tool": "Большая миска, венчик",
+     "t": "В большой миске взбей масло ({Q oil}), уксус ({Q vinegar}), лимонный сок ({Q lemon}), чеснок ({Q garlic}), орегано или итальянские травы ({Q herbs}), соль и перец.",
+     "ok": "Заправка помутнела и чуть загустела."
+    },
+    {
+     "t": "Добавь пасту, нут ({Q chickpeas}), огурец ({Q cucumber}), помидоры ({Q cherry}), перец ({Q bellpepper}), отжатый лук ({Q redonion}) и оливки ({Q olives}) и перемешай."
+    },
+    {
+     "t": "Добавь фету ({Q feta}) и петрушку ({Q parsley}) и аккуратно перемешай ещё раз, чтобы фета не превратилась в крошку."
+    },
+    {
+     "t": "Подавай сразу или убери в холодильник на 30 мин. Перед подачей попробуй и при необходимости добавь соли, уксуса или ложку масла.",
+     "why": "Паста впитывает заправку — после холодильника салат почти всегда нужно досолить."
+    }
+   ],
+   "fix": "Салат пресный — щепотка соли и капля уксуса. Суховат после холодильника — ложка масла и лимонного сока. Лук слишком резкий — дольше подержи его в холодной воде.",
+   "swap": "Нут можно убрать или заменить белой фасолью. Пасту — орзо или фузилли. Петрушку — укропом или мятой. Хранится в холодильнике до 2 дней."
+  },
+  "en": {
+   "prep": [
+    [
+     "cucumber",
+     "dice into 1 cm cubes"
+    ],
+    [
+     "cherry",
+     "halve"
+    ],
+    [
+     "bellpepper",
+     "seed and dice into 1 cm cubes"
+    ],
+    [
+     "redonion",
+     "slice thinly and soak in cold water for 5 minutes"
+    ],
+    [
+     "olives",
+     "slice into rings"
+    ],
+    [
+     "chickpeas",
+     "drain and rinse"
+    ],
+    [
+     "feta",
+     "crumble into large pieces"
+    ],
+    [
+     "garlic",
+     "grate finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Put a pot of salted water on to boil."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) for the time on the packet. {BOIL 10}",
+     "fire": "high",
+     "ok": "The pasta is tender but springy.",
+     "why": "For salad, don’t undercook: pasta firms up as it cools."
+    },
+    {
+     "t": "Drain, rinse under cold water and let it drain well for 2–3 minutes.",
+     "why": "Cold water stops the cooking and rinses off starch so the pasta doesn’t stick.",
+     "warn": "Leftover water makes the dressing thin and bland."
+    },
+    {
+     "tool": "Large bowl, whisk",
+     "t": "In a large bowl, whisk the oil ({Q oil}), vinegar ({Q vinegar}), lemon juice ({Q lemon}), garlic ({Q garlic}), oregano or Italian herbs ({Q herbs}), salt and pepper.",
+     "ok": "The dressing looks cloudy and slightly thickened."
+    },
+    {
+     "t": "Add the pasta, chickpeas ({Q chickpeas}), cucumber ({Q cucumber}), tomatoes ({Q cherry}), pepper ({Q bellpepper}), drained onion ({Q redonion}) and olives ({Q olives}) and toss."
+    },
+    {
+     "t": "Add the feta ({Q feta}) and parsley ({Q parsley}) and fold gently so the feta doesn’t crumble to dust."
+    },
+    {
+     "t": "Serve right away or chill for 30 minutes. Before serving, taste and add salt, vinegar or a spoonful of oil if needed.",
+     "why": "Pasta soaks up the dressing — after chilling it almost always needs more salt."
+    }
+   ],
+   "fix": "Bland — a pinch of salt and a drop of vinegar. Dry after chilling — a spoonful of oil and lemon juice. Onion too sharp — soak it longer in cold water.",
+   "swap": "Leave out the chickpeas or use white beans. Pasta — orzo or fusilli. Parsley — dill or mint. Keeps up to 2 days in the fridge."
+  },
+  "de": {
+   "prep": [
+    [
+     "cucumber",
+     "in 1 cm große Würfel schneiden"
+    ],
+    [
+     "cherry",
+     "halbieren"
+    ],
+    [
+     "bellpepper",
+     "entkernen und in 1 cm große Würfel schneiden"
+    ],
+    [
+     "redonion",
+     "in feine Ringe schneiden und 5 Minuten in kaltes Wasser legen"
+    ],
+    [
+     "olives",
+     "in Ringe schneiden"
+    ],
+    [
+     "chickpeas",
+     "abgießen und abspülen"
+    ],
+    [
+     "feta",
+     "in grobe Stücke bröckeln"
+    ],
+    [
+     "garlic",
+     "fein reiben"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Gesalzenes Wasser aufsetzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Pasta ({Q pasta}) nach Packungsangabe kochen. {BOIL 10}",
+     "fire": "high",
+     "ok": "Die Pasta ist weich, aber noch elastisch.",
+     "why": "Für Salat nicht zu bissfest kochen: Beim Abkühlen wird Pasta fester."
+    },
+    {
+     "t": "Abgießen, kalt abspülen und 2–3 Minuten gut abtropfen lassen.",
+     "why": "Kaltes Wasser stoppt das Garen und spült Stärke ab, damit die Pasta nicht klebt.",
+     "warn": "Restwasser macht das Dressing dünn und fad."
+    },
+    {
+     "tool": "Große Schüssel, Schneebesen",
+     "t": "In einer großen Schüssel Öl ({Q oil}), Essig ({Q vinegar}), Zitronensaft ({Q lemon}), Knoblauch ({Q garlic}), Oregano oder italienische Kräuter ({Q herbs}), Salz und Pfeffer verquirlen.",
+     "ok": "Das Dressing ist trüb und leicht gebunden."
+    },
+    {
+     "t": "Pasta, Kichererbsen ({Q chickpeas}), Gurke ({Q cucumber}), Tomaten ({Q cherry}), Paprika ({Q bellpepper}), abgetropfte Zwiebel ({Q redonion}) und Oliven ({Q olives}) zugeben und mischen."
+    },
+    {
+     "t": "Feta ({Q feta}) und Petersilie ({Q parsley}) zugeben und vorsichtig unterheben, damit der Feta nicht zerbröselt."
+    },
+    {
+     "t": "Sofort servieren oder 30 Minuten kalt stellen. Vor dem Servieren abschmecken und bei Bedarf Salz, Essig oder einen Löffel Öl zugeben.",
+     "why": "Pasta saugt das Dressing auf — nach dem Kühlen muss fast immer nachgesalzen werden."
+    }
+   ],
+   "fix": "Fad — eine Prise Salz und ein Spritzer Essig. Nach dem Kühlen trocken — ein Löffel Öl und Zitronensaft. Zwiebel zu scharf — länger in kaltes Wasser legen.",
+   "swap": "Kichererbsen weglassen oder durch weiße Bohnen ersetzen. Pasta — Orzo oder Fusilli. Petersilie — Dill oder Minze. Hält sich bis zu 2 Tage im Kühlschrank."
+  }
+ },
+ "vq-cheese-noodles-onions": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь тонкими кольцами 2–3 мм и разбери на колечки"
+    ],
+    [
+     "cheese",
+     "натри на крупной тёрке — лучше смесь бергкезе и эмменталя пополам"
+    ],
+    [
+     "greenonion",
+     "мелко нарежь"
+    ],
+    [
+     "",
+     "Поставь кипятиться большую кастрюлю воды и посоли."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска",
+     "t": "Перемешай лук ({Q onion}) с мукой ({Q flour}) и щепоткой паприки, стряхни лишнее.",
+     "why": "Мука подсушивает лук, и он становится хрустящим, а не мягким."
+    },
+    {
+     "tool": "Сковорода, лопатка, бумажное полотенце",
+     "t": "Разогрей масло ({Q oil}) и обжаривай лук, помешивая, до тёмно-золотистого цвета. {FRY 10} Выложи на бумажное полотенце и посоли.",
+     "fire": "mid",
+     "ok": "Колечки равномерно золотисто-коричневые и хрустят, остывая.",
+     "warn": "В последние минуты лук темнеет очень быстро — не отходи от плиты."
+    },
+    {
+     "tool": "Кастрюля, дуршлаг",
+     "t": "Отвари пасту ({Q pasta}) на 1 мин меньше, чем указано на упаковке. Отлей {ML 100} воды от варки и слей.",
+     "sub": [
+      "Лучше всего подходят шпецле, яичная лапша или спиральки."
+     ],
+     "fire": "high",
+     "par": "Поставь пасту, как только лук окажется в сковороде."
+    },
+    {
+     "t": "Растопи в кастрюле сливочное масло ({Q butter}), верни пасту и влей половину отлитой воды.",
+     "fire": "low"
+    },
+    {
+     "t": "Вмешивай сыр ({Q cheese}) по горсти, аккуратно переворачивая пасту, пока он не расплавится и не начнёт тянуться нитями. Приправь мускатным орехом и перцем.",
+     "sub": [
+      "Если стало суховато — ещё немного воды от варки."
+     ],
+     "fire": "low",
+     "ok": "Сыр полностью растаял и тянется, на дне нет масляной лужицы.",
+     "warn": "Сильный огонь — и сыр отделит жир и станет резиновым."
+    },
+    {
+     "t": "Разложи по тёплым тарелкам, сверху — жареный лук и зелёный лук ({Q greenonion}). Подавай сразу, с зелёным салатом.",
+     "why": "Лук размокнет, если смешать его с пастой заранее."
+    }
+   ],
+   "fix": "Сыр собрался комком — слишком мало воды или сильный огонь; добавь 2–3 ст. л. горячей воды и мешай на минимуме. Лук мягкий — жарь дольше и меньшей порцией.",
+   "swap": "Сыр — любой хорошо плавящийся: гауда, грюйер, эмменталь, бергкезе. Зелёный лук — шнитт-луком или петрушкой. Есть время — запеки 5 мин при 200 °C, чтобы сыр подрумянился."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "slice into 2–3 mm rings and separate them"
+    ],
+    [
+     "cheese",
+     "grate coarsely — ideally half mountain cheese, half Emmental"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Bring a large pot of water to a boil and salt it."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl",
+     "t": "Toss the onion ({Q onion}) with the flour ({Q flour}) and a pinch of paprika; shake off the excess.",
+     "why": "Flour dries the surface so the onion crisps instead of going limp."
+    },
+    {
+     "tool": "Skillet, spatula, paper towels",
+     "t": "Heat the oil ({Q oil}) and fry the onion, stirring, until deep golden. {FRY 10} Drain on paper towels and salt.",
+     "fire": "mid",
+     "ok": "The rings are evenly golden brown and crisp up as they cool.",
+     "warn": "In the last minutes the onion darkens very fast — stay by the stove."
+    },
+    {
+     "tool": "Pot, colander",
+     "t": "Cook the pasta ({Q pasta}) 1 minute less than the packet says. Scoop out {ML 100} of cooking water and drain.",
+     "sub": [
+      "Spätzle, egg noodles or fusilli work best."
+     ],
+     "fire": "high",
+     "par": "Start the pasta as soon as the onion goes into the pan."
+    },
+    {
+     "t": "Melt the butter ({Q butter}) in the pot, return the pasta and pour in half the reserved water.",
+     "fire": "low"
+    },
+    {
+     "t": "Fold in the cheese ({Q cheese}) a handful at a time, turning the pasta gently, until it melts and pulls into strings. Season with nutmeg and pepper.",
+     "sub": [
+      "Add a little more cooking water if it gets dry."
+     ],
+     "fire": "low",
+     "ok": "The cheese has fully melted and stretches, with no pool of fat at the bottom.",
+     "warn": "High heat makes the cheese split and turn rubbery."
+    },
+    {
+     "t": "Divide between warm plates and top with the crispy onions and the spring onion ({Q greenonion}). Serve at once with a green salad.",
+     "why": "The onions go soft if mixed in ahead."
+    }
+   ],
+   "fix": "Cheese seized into a lump — too little water or too much heat; add 2–3 tbsp hot water and stir on the lowest heat. Onions soft — fry longer and in smaller batches.",
+   "swap": "Any good melting cheese: Gouda, Gruyère, Emmental, mountain cheese. Spring onion — chives or parsley. With time to spare, bake for 5 minutes at 200 °C to brown the cheese."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in 2–3 mm dünne Ringe schneiden und auseinanderlösen"
+    ],
+    [
+     "cheese",
+     "grob reiben — am besten Bergkäse und Emmentaler zu gleichen Teilen"
+    ],
+    [
+     "greenonion",
+     "fein schneiden"
+    ],
+    [
+     "",
+     "Einen großen Topf Wasser aufkochen und salzen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel",
+     "t": "Die Zwiebel ({Q onion}) mit Mehl ({Q flour}) und einer Prise Paprika mischen, überschüssiges Mehl abschütteln.",
+     "why": "Das Mehl trocknet die Oberfläche, so werden die Zwiebeln knusprig statt weich."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender, Küchenpapier",
+     "t": "Das Öl ({Q oil}) erhitzen und die Zwiebel unter Wenden dunkelgolden braten. {FRY 10} Auf Küchenpapier abtropfen lassen und salzen.",
+     "fire": "mid",
+     "ok": "Die Ringe sind gleichmäßig goldbraun und werden beim Abkühlen knusprig.",
+     "warn": "In den letzten Minuten dunkeln die Zwiebeln sehr schnell nach — am Herd bleiben."
+    },
+    {
+     "tool": "Topf, Sieb",
+     "t": "Die Nudeln ({Q pasta}) 1 Minute kürzer kochen als auf der Packung angegeben. {ML 100} Kochwasser abschöpfen und abgießen.",
+     "sub": [
+      "Am besten passen Spätzle, Eiernudeln oder Spirelli."
+     ],
+     "fire": "high",
+     "par": "Die Nudeln aufsetzen, sobald die Zwiebeln in der Pfanne sind."
+    },
+    {
+     "t": "Die Butter ({Q butter}) im Topf schmelzen, die Nudeln zurückgeben und die Hälfte des Kochwassers zugießen.",
+     "fire": "low"
+    },
+    {
+     "t": "Den Käse ({Q cheese}) handvollweise unterheben und die Nudeln dabei vorsichtig wenden, bis er geschmolzen ist und Fäden zieht. Mit Muskat und Pfeffer würzen.",
+     "sub": [
+      "Wird es zu trocken, noch etwas Kochwasser zugeben."
+     ],
+     "fire": "low",
+     "ok": "Der Käse ist ganz geschmolzen und zieht Fäden, am Boden steht kein Fett.",
+     "warn": "Bei starker Hitze trennt sich das Fett und der Käse wird gummiartig."
+    },
+    {
+     "t": "Auf vorgewärmte Teller verteilen, mit Röstzwiebeln und Frühlingszwiebeln ({Q greenonion}) bestreuen. Sofort mit grünem Salat servieren.",
+     "why": "Vorher untergemischt, werden die Zwiebeln weich."
+    }
+   ],
+   "fix": "Käse zu einem Klumpen verklebt — zu wenig Wasser oder zu viel Hitze; 2–3 EL heißes Wasser zugeben und bei kleinster Hitze rühren. Zwiebeln weich — länger und in kleineren Portionen braten.",
+   "swap": "Jeder gut schmelzende Käse: Gouda, Gruyère, Emmentaler, Bergkäse. Frühlingszwiebeln — Schnittlauch oder Petersilie. Mit etwas mehr Zeit 5 Minuten bei 200 °C überbacken."
+  }
+ },
+ "vq-tortilla-flammkuchen": {
+  "ru": {
+   "prep": [
+    [
+     "leek",
+     "возьми белую и светло-зелёную часть, разрежь вдоль, промой от песка и нарежь кольцами 2–3 мм"
+    ],
+    [
+     "mushrooms",
+     "нарежь как можно тоньше, 2–3 мм"
+    ],
+    [
+     "redonion",
+     "нарежь тонкими полукольцами"
+    ],
+    [
+     "cheese",
+     "натри на мелкой тёрке"
+    ],
+    [
+     "greenonion",
+     "мелко нарежь"
+    ],
+    [
+     "",
+     "Разогрей духовку до 240 °C и застели противень бумагой для выпечки."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Миска, ложка",
+     "t": "Размешай сметану ({Q sourcream}) с щепоткой соли, перцем и щепоткой мускатного ореха.",
+     "sub": [
+      "Если сметана жидкая, добавь 1 ст. л. сливочного сыра — слой должен быть густым."
+     ]
+    },
+    {
+     "tool": "Противень с бумагой",
+     "t": "Выложи тортильи ({Q tortilla}) на противень. Намажь сметаной тонким ровным слоем, оставив 1 см у края.",
+     "why": "Толстый слой сметаны размочит лепёшку — нужна только тонкая плёнка."
+    },
+    {
+     "t": "Разложи порей ({Q leek}), грибы ({Q mushrooms}) и красный лук ({Q redonion}) в один слой, посыпь сыром ({Q cheese}) и поперчи.",
+     "warn": "Не перегружай — овощи должны лежать в один слой, иначе не пропекутся."
+    },
+    {
+     "t": "Выпекай на средней полке. {BAKE 240 7}",
+     "sub": [
+      "Если тортильи не помещаются, пеки в два захода."
+     ],
+     "fire": "high",
+     "ok": "Края тортильи коричневые и хрустят, сметана местами подрумянилась, порей мягкий."
+    },
+    {
+     "t": "Посыпь зелёным луком ({Q greenonion}), нарежь на куски ножом для пиццы или ножницами и подавай сразу.",
+     "why": "Остывая, тортилья быстро теряет хруст."
+    }
+   ],
+   "fix": "Середина мягкая — слишком толстый слой сметаны или овощей; допеки 2 мин на нижней полке. Края подгорают, а верх бледный — духовка с сильным нижним нагревом, ставь противень выше.",
+   "swap": "Сметану — смесью творога и сметаны пополам (как в Эльзасе). Грибы — тонкими кольцами цукини. Сыр можно убрать — классический фламмкухен без сыра."
+  },
+  "en": {
+   "prep": [
+    [
+     "leek",
+     "use the white and light green part; halve lengthwise, rinse out any grit and slice into 2–3 mm rings"
+    ],
+    [
+     "mushrooms",
+     "slice as thinly as you can, 2–3 mm"
+    ],
+    [
+     "redonion",
+     "slice into thin half-rings"
+    ],
+    [
+     "cheese",
+     "grate finely"
+    ],
+    [
+     "greenonion",
+     "chop finely"
+    ],
+    [
+     "",
+     "Heat the oven to 240 °C and line a baking tray with baking paper."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Bowl, spoon",
+     "t": "Mix the sour cream ({Q sourcream}) with a pinch of salt, pepper and a pinch of nutmeg.",
+     "sub": [
+      "If the cream is runny, stir in 1 tbsp cream cheese — the layer should be thick."
+     ]
+    },
+    {
+     "tool": "Lined baking tray",
+     "t": "Lay the tortillas ({Q tortilla}) on the tray. Spread with a thin, even layer of cream, leaving 1 cm at the edge.",
+     "why": "A thick layer of cream makes the base soggy — you only need a thin film."
+    },
+    {
+     "t": "Scatter over the leek ({Q leek}), mushrooms ({Q mushrooms}) and red onion ({Q redonion}) in one layer, sprinkle with the cheese ({Q cheese}) and grind over pepper.",
+     "warn": "Don’t overload — keep the vegetables in a single layer or they won’t cook through."
+    },
+    {
+     "t": "Bake on the middle shelf. {BAKE 240 7}",
+     "sub": [
+      "If the tortillas don’t all fit, bake in two rounds."
+     ],
+     "fire": "high",
+     "ok": "The tortilla edges are brown and crisp, the cream is browned in spots and the leek is soft."
+    },
+    {
+     "t": "Sprinkle with spring onion ({Q greenonion}), cut into pieces with a pizza cutter or scissors and serve at once.",
+     "why": "The tortilla loses its crunch quickly as it cools."
+    }
+   ],
+   "fix": "Soft in the middle — too much cream or topping; bake 2 minutes more on the bottom shelf. Edges burning but top pale — your oven has strong bottom heat, move the tray higher.",
+   "swap": "Sour cream — half curd cheese, half sour cream, as in Alsace. Mushrooms — thin zucchini rounds. Leave out the cheese for the classic version."
+  },
+  "de": {
+   "prep": [
+    [
+     "leek",
+     "den weißen und hellgrünen Teil längs halbieren, gründlich waschen und in 2–3 mm dünne Ringe schneiden"
+    ],
+    [
+     "mushrooms",
+     "so dünn wie möglich schneiden, 2–3 mm"
+    ],
+    [
+     "redonion",
+     "in feine Halbringe schneiden"
+    ],
+    [
+     "cheese",
+     "fein reiben"
+    ],
+    [
+     "greenonion",
+     "fein schneiden"
+    ],
+    [
+     "",
+     "Den Backofen auf 240 °C vorheizen und ein Blech mit Backpapier belegen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Schüssel, Löffel",
+     "t": "Den Schmand ({Q sourcream}) mit einer Prise Salz, Pfeffer und einer Prise Muskat verrühren.",
+     "sub": [
+      "Ist der Schmand zu flüssig, 1 EL Frischkäse einrühren — die Creme soll dick sein."
+     ]
+    },
+    {
+     "tool": "Blech mit Backpapier",
+     "t": "Die Tortillas ({Q tortilla}) auf das Blech legen. Dünn und gleichmäßig mit Schmand bestreichen, dabei 1 cm Rand frei lassen.",
+     "why": "Eine dicke Schmandschicht weicht den Boden auf — ein dünner Film genügt."
+    },
+    {
+     "t": "Lauch ({Q leek}), Pilze ({Q mushrooms}) und rote Zwiebel ({Q redonion}) in einer Lage verteilen, mit Käse ({Q cheese}) bestreuen und pfeffern.",
+     "warn": "Nicht überladen — das Gemüse in einer Lage verteilen, sonst gart es nicht durch."
+    },
+    {
+     "t": "Auf der mittleren Schiene backen. {BAKE 240 7}",
+     "sub": [
+      "Passen nicht alle Tortillas aufs Blech, in zwei Durchgängen backen."
+     ],
+     "fire": "high",
+     "ok": "Die Ränder sind braun und knusprig, der Schmand ist stellenweise gebräunt, der Lauch ist weich."
+    },
+    {
+     "t": "Mit Frühlingszwiebeln ({Q greenonion}) bestreuen, mit dem Pizzaschneider oder einer Schere in Stücke schneiden und sofort servieren.",
+     "why": "Abgekühlt verliert die Tortilla schnell ihre Knusprigkeit."
+    }
+   ],
+   "fix": "In der Mitte weich — zu viel Schmand oder Belag; 2 Minuten auf der unteren Schiene nachbacken. Ränder verbrennen, Belag blass — der Ofen hat starke Unterhitze, das Blech höher schieben.",
+   "swap": "Schmand — halb Quark, halb Schmand, wie im Elsass. Pilze — dünne Zucchinischeiben. Für die klassische Variante den Käse weglassen."
+  }
+ }
+}

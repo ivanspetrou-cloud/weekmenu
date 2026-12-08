@@ -99,7 +99,7 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
             SmallText(if (Pro.hasTrial(plan)) t("Первые 7 дней бесплатно, потом — выбранный тариф.") else t("Один платёж — и всё открыто навсегда."))
         }
         Column(Modifier.padding(vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(11.dp)) {
-            Feature(Icons.Outlined.RestaurantMenu, t("Все 440 рецептов"), t("В бесплатной версии — 150"))
+            Feature(Icons.Outlined.RestaurantMenu, t("Все 500+ рецептов"), t("В бесплатной версии — 190"))
             Feature(Icons.Outlined.PhotoLibrary, t("Готовка по шагам с картинками"), t("Каждый шаг крупно, с рисунком — не собьёшься"))
             Feature(Icons.Outlined.Groups, t("Вся семья — до 6 человек"), t("В бесплатной версии — двое"))
             Feature(Icons.Outlined.Insights, t("Меню «Больше белка» и «Быстро и просто»"), t("И белки, жиры, углеводы за каждый день"))

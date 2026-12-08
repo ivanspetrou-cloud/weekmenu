@@ -1,0 +1,1703 @@
+{
+ "de-frikadellen": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "промой, не очищая"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "pickles",
+     "нарежь мелкими кубиками"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "breadcrumbs",
+     "залей молоком и дай набухнуть 10 мин"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли, доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож входит в самую крупную картофелину без усилия.",
+     "par": "Пока картофель варится, приготовь маринад и фарш."
+    },
+    {
+     "tool": "Маленький ковшик",
+     "t": "Вскипяти {ML 80} воды с бульонным кубиком ({Q bouillon}), уксусом ({Q vinegar}), сахаром ({Q sugar}) и частью лука ({Q onion 0.4}). Провари 1 мин.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Миска, нож",
+     "t": "Слей картофель, очисти его горячим и нарежь кружками 5 мм. Залей горячим маринадом, аккуратно перемешай и дай постоять 15 мин.",
+     "why": "Горячий картофель впитывает маринад, остывший — нет: салат будет пресным.",
+     "warn": "Картофель горячий — держи его вилкой или полотенцем."
+    },
+    {
+     "t": "Вмешай в салат масло ({Q oil 0.4}), огурцы ({Q pickles}) и зелёный лук ({Q greenonion}). Попробуй: при необходимости добавь соли, перца или каплю уксуса.",
+     "ok": "Салат сочный и блестящий, на дне миски почти нет жидкости."
+    },
+    {
+     "tool": "Миска",
+     "t": "Вымеси фарш ({Q beefmince}) с размокшими сухарями ({Q breadcrumbs}) вместе с молоком ({Q milk}), яйцом ({Q egg}), оставшимся луком ({Q onion 0.6}), горчицей ({Q mustard}), паприкой, солью и перцем. Мокрыми руками сформуй 3 плоские котлеты толщиной 2 см.",
+     "ok": "Фарш однородный, держит форму и не липнет к мокрым рукам."
+    },
+    {
+     "tool": "Сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil 0.6}) и жарь фрикадельки, перевернув на середине. {FRY 10}",
+     "fire": "mid",
+     "ok": "Обе стороны тёмно-золотистые, при надрезе в центре сок прозрачный.",
+     "warn": "На сильном огне корка подгорит раньше, чем середина прожарится."
+    },
+    {
+     "t": "Подавай фрикадельки с картофельным салатом и горчицей."
+    }
+   ],
+   "fix": "Салат суховат — влей 2–3 ст. л. горячего бульона. Фрикадельки разваливаются — добавь в фарш 1 ст. л. сухарей и охлади его 10 мин.",
+   "swap": "Говяжий фарш — смешанным (говядина и свинина) или индюшиным. Сухари — замоченной булкой. Фрикадельки хороши и холодными на следующий день."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "scrub, leave unpeeled"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "pickles",
+     "dice small"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "breadcrumbs",
+     "soak in the milk for 10 minutes"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife slides easily into the largest potato.",
+     "par": "While they cook, make the dressing and the meat mixture."
+    },
+    {
+     "tool": "Small saucepan",
+     "t": "Bring {ML 80} water to the boil with the stock cube ({Q bouillon}), vinegar ({Q vinegar}), sugar ({Q sugar}) and some of the onion ({Q onion 0.4}). Simmer for 1 minute.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Bowl, knife",
+     "t": "Drain the potatoes, peel them while hot and slice 5 mm thick. Pour over the hot dressing, mix gently and let stand for 15 minutes.",
+     "why": "Hot potatoes soak up the dressing; cold ones don’t and the salad tastes flat.",
+     "warn": "The potatoes are hot — hold them with a fork or a towel."
+    },
+    {
+     "t": "Stir in the oil ({Q oil 0.4}), pickles ({Q pickles}) and spring onion ({Q greenonion}). Taste and add salt, pepper or a drop of vinegar if needed.",
+     "ok": "The salad is moist and glossy with hardly any liquid at the bottom."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Knead the mince ({Q beefmince}) with the soaked breadcrumbs ({Q breadcrumbs}) and their milk ({Q milk}), the egg ({Q egg}), the rest of the onion ({Q onion 0.6}), mustard ({Q mustard}), paprika, salt and pepper. With wet hands shape 3 flat patties 2 cm thick.",
+     "ok": "The mixture is even, holds its shape and doesn’t stick to wet hands."
+    },
+    {
+     "tool": "Skillet, spatula",
+     "t": "Heat the oil ({Q oil 0.6}) and fry the patties, turning halfway. {FRY 10}",
+     "fire": "mid",
+     "ok": "Both sides are deep golden and the juices run clear when cut.",
+     "warn": "On high heat the crust burns before the middle is cooked."
+    },
+    {
+     "t": "Serve the Frikadellen with the potato salad and mustard."
+    }
+   ],
+   "fix": "Salad too dry — add 2–3 tbsp hot stock. Patties falling apart — add 1 tbsp breadcrumbs and chill the mixture for 10 minutes.",
+   "swap": "Beef mince — mixed beef and pork, or turkey. Breadcrumbs — a soaked stale roll. Frikadellen are good cold the next day too."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "waschen, nicht schälen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "pickles",
+     "klein würfeln"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "breadcrumbs",
+     "in der Milch 10 Minuten einweichen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet mühelos in die größte Kartoffel.",
+     "par": "Währenddessen Marinade und Hackmasse vorbereiten."
+    },
+    {
+     "tool": "Kleiner Topf",
+     "t": "{ML 80} Wasser mit Brühe ({Q bouillon}), Essig ({Q vinegar}), Zucker ({Q sugar}) und einem Teil der Zwiebel ({Q onion 0.4}) aufkochen und 1 Minute köcheln lassen.",
+     "fire": "mid"
+    },
+    {
+     "tool": "Schüssel, Messer",
+     "t": "Die Kartoffeln abgießen, heiß pellen und in 5 mm dicke Scheiben schneiden. Mit der heißen Marinade übergießen, vorsichtig mischen und 15 Minuten ziehen lassen.",
+     "why": "Heiße Kartoffeln saugen die Marinade auf, kalte nicht — dann schmeckt der Salat fad.",
+     "warn": "Die Kartoffeln sind heiß — mit einer Gabel oder einem Tuch festhalten."
+    },
+    {
+     "t": "Öl ({Q oil 0.4}), Gewürzgurken ({Q pickles}) und Frühlingszwiebel ({Q greenonion}) unterheben. Abschmecken und bei Bedarf mit Salz, Pfeffer oder einem Spritzer Essig nachwürzen.",
+     "ok": "Der Salat ist saftig und glänzt, unten steht kaum Flüssigkeit."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Das Hackfleisch ({Q beefmince}) mit dem eingeweichten Paniermehl ({Q breadcrumbs}) samt Milch ({Q milk}), Ei ({Q egg}), restlicher Zwiebel ({Q onion 0.6}), Senf ({Q mustard}), Paprika, Salz und Pfeffer verkneten. Mit nassen Händen 3 flache, 2 cm dicke Frikadellen formen.",
+     "ok": "Die Masse ist gleichmäßig, hält die Form und klebt nicht an nassen Händen."
+    },
+    {
+     "tool": "Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil 0.6}) erhitzen und die Frikadellen braten, nach der Hälfte der Zeit wenden. {FRY 10}",
+     "fire": "mid",
+     "ok": "Beide Seiten sind kräftig goldbraun, beim Anschneiden tritt klarer Saft aus.",
+     "warn": "Bei starker Hitze verbrennt die Kruste, bevor die Mitte gar ist."
+    },
+    {
+     "t": "Die Frikadellen mit Kartoffelsalat und Senf servieren."
+    }
+   ],
+   "fix": "Salat zu trocken — 2–3 EL heiße Brühe unterheben. Frikadellen zerfallen — 1 EL Paniermehl in die Masse geben und 10 Minuten kalt stellen.",
+   "swap": "Rinderhack — gemischtes Hack oder Putenhack. Paniermehl — ein eingeweichtes altes Brötchen. Frikadellen schmecken am nächsten Tag auch kalt."
+  }
+ },
+ "de-zuercher-geschnetzeltes": {
+  "ru": {
+   "prep": [
+    [
+     "rice",
+     "промой в сите, пока вода не станет почти прозрачной"
+    ],
+    [
+     "chicken",
+     "нарежь поперёк волокон полосками 1 × 4 см и обсуши"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "mushrooms",
+     "нарежь ломтиками 5 мм"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "",
+     "Разведи бульонный кубик ({Q bouillon}) в {ML 100} горячей воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля с крышкой",
+     "t": "Залей рис ({Q rice}) {ML 120} холодной воды, посоли, доведи до кипения и накрой крышкой. {BOIL 15} на самом слабом огне, затем сними с огня и дай постоять 5 мин.",
+     "fire": "min",
+     "ok": "Вода впиталась, рисинки мягкие и отдельные.",
+     "par": "Пока рис варится, приготовь курицу в соусе."
+    },
+    {
+     "tool": "Большая сковорода, лопатка",
+     "t": "Разогрей масло ({Q oil}) до лёгкой дымки и обжарь курицу ({Q chicken}) в один слой, не трогая первую минуту. {FRY 3}",
+     "fire": "high",
+     "ok": "Полоски румяные снаружи, внутри ещё чуть розоватые.",
+     "why": "Курица дойдёт в соусе; если дожарить сразу, она станет сухой.",
+     "warn": "Если выложить всё разом, мясо пустит сок и будет вариться — жарь в 2 захода."
+    },
+    {
+     "t": "Переложи курицу на тарелку. Убавь огонь, растопи сливочное масло ({Q butter}) и пассеруй лук ({Q onion}) 2 мин, затем добавь грибы ({Q mushrooms}). {FRY 7}",
+     "fire": "mid",
+     "ok": "Сок от грибов испарился, края подрумянились."
+    },
+    {
+     "t": "Присыпь мукой ({Q flour}), перемешай 30 секунд, влей бульон и сливки ({Q cream}), соскребая пригоревшее со дна. Уваривай 3–4 мин.",
+     "fire": "mid",
+     "ok": "Соус обволакивает ложку и оставляет на ней след."
+    },
+    {
+     "t": "Верни курицу вместе с соком с тарелки и прогрей 2 мин, не доводя до бурного кипения. Добавь лимонный сок ({Q lemon}), соль, перец и петрушку ({Q parsley}).",
+     "fire": "low",
+     "ok": "Курица белая на срезе и сочная."
+    },
+    {
+     "t": "Разрыхли рис вилкой и подавай рядом с курицей."
+    }
+   ],
+   "fix": "Соус слишком густой — влей 2–3 ст. л. воды или бульона. Жидкий — уваривай ещё 1–2 мин без курицы.",
+   "swap": "Курицу — телятиной (оригинал) или свиной вырезкой. Рис — рёшти, шпецле или лапшой. Сливки 10% можно заменить более жирными — соус станет гуще."
+  },
+  "en": {
+   "prep": [
+    [
+     "rice",
+     "rinse in a sieve until the water is almost clear"
+    ],
+    [
+     "chicken",
+     "cut across the grain into 1 × 4 cm strips and pat dry"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "mushrooms",
+     "slice 5 mm thick"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "",
+     "Dissolve the stock cube ({Q bouillon}) in {ML 100} hot water."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan with lid",
+     "t": "Cover the rice ({Q rice}) with {ML 120} cold water, salt, bring to the boil and cover. {BOIL 15} over the lowest heat, then take off the heat and let stand for 5 minutes.",
+     "fire": "min",
+     "ok": "The water is absorbed and the grains are tender and separate.",
+     "par": "While the rice cooks, make the Geschnetzeltes."
+    },
+    {
+     "tool": "Large skillet, spatula",
+     "t": "Heat the oil ({Q oil}) until shimmering and add the chicken ({Q chicken}) in a single layer; leave it untouched for the first minute. {FRY 3}",
+     "fire": "high",
+     "ok": "The strips are browned outside and still slightly pink inside.",
+     "why": "The chicken finishes in the sauce; cooked through now, it will dry out.",
+     "warn": "Crowd the pan and the meat releases juice and stews — work in two batches."
+    },
+    {
+     "t": "Move the chicken to a plate. Lower the heat, melt the butter ({Q butter}) and soften the onion ({Q onion}) for 2 minutes, then add the mushrooms ({Q mushrooms}). {FRY 7}",
+     "fire": "mid",
+     "ok": "The mushroom liquid has evaporated and the edges are browned."
+    },
+    {
+     "t": "Dust with the flour ({Q flour}), stir for 30 seconds, then pour in the stock and cream ({Q cream}), scraping up the browned bits. Simmer for 3–4 minutes.",
+     "fire": "mid",
+     "ok": "The sauce coats a spoon and leaves a trail."
+    },
+    {
+     "t": "Return the chicken with the juices from the plate and heat for 2 minutes without a rolling boil. Add the lemon juice ({Q lemon}), salt, pepper and parsley ({Q parsley}).",
+     "fire": "low",
+     "ok": "The chicken is white throughout and juicy."
+    },
+    {
+     "t": "Fluff the rice with a fork and serve alongside."
+    }
+   ],
+   "fix": "Sauce too thick — add 2–3 tbsp water or stock. Too thin — simmer 1–2 minutes longer before adding the chicken.",
+   "swap": "Chicken — veal (the original) or pork tenderloin. Rice — rösti, spätzle or noodles. Use richer cream for a thicker sauce."
+  },
+  "de": {
+   "prep": [
+    [
+     "rice",
+     "im Sieb waschen, bis das Wasser fast klar ist"
+    ],
+    [
+     "chicken",
+     "quer zur Faser in 1 × 4 cm große Streifen schneiden und trocken tupfen"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "mushrooms",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "",
+     "Die Brühe ({Q bouillon}) in {ML 100} heißem Wasser auflösen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf mit Deckel",
+     "t": "Den Reis ({Q rice}) mit {ML 120} kaltem Wasser und Salz aufkochen und zudecken. {BOIL 15} bei kleinster Hitze, dann vom Herd nehmen und 5 Minuten ruhen lassen.",
+     "fire": "min",
+     "ok": "Das Wasser ist aufgesogen, die Körner sind weich und locker.",
+     "par": "Währenddessen das Geschnetzelte zubereiten."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender",
+     "t": "Das Öl ({Q oil}) stark erhitzen und das Hähnchen ({Q chicken}) nebeneinander hineinlegen, die erste Minute nicht bewegen. {FRY 3}",
+     "fire": "high",
+     "ok": "Die Streifen sind außen gebräunt, innen noch leicht rosa.",
+     "why": "Das Fleisch gart in der Soße fertig — jetzt durchgebraten wird es trocken.",
+     "warn": "Liegt zu viel in der Pfanne, tritt Saft aus und das Fleisch kocht — in zwei Portionen braten."
+    },
+    {
+     "t": "Das Fleisch auf einen Teller geben. Die Hitze reduzieren, die Butter ({Q butter}) schmelzen, die Zwiebel ({Q onion}) 2 Minuten dünsten, dann die Champignons ({Q mushrooms}) zugeben. {FRY 7}",
+     "fire": "mid",
+     "ok": "Der Pilzsaft ist verdampft, die Ränder sind gebräunt."
+    },
+    {
+     "t": "Mit Mehl ({Q flour}) bestäuben, 30 Sekunden rühren, dann Brühe und Sahne ({Q cream}) angießen und den Bratensatz vom Boden lösen. 3–4 Minuten köcheln lassen.",
+     "fire": "mid",
+     "ok": "Die Soße überzieht einen Löffel und hinterlässt eine Spur."
+    },
+    {
+     "t": "Das Fleisch mit dem ausgetretenen Saft zurückgeben und 2 Minuten erhitzen, ohne dass es sprudelnd kocht. Mit Zitronensaft ({Q lemon}), Salz, Pfeffer und Petersilie ({Q parsley}) abschmecken.",
+     "fire": "low",
+     "ok": "Das Hähnchen ist innen weiß und saftig."
+    },
+    {
+     "t": "Den Reis mit einer Gabel auflockern und dazu servieren."
+    }
+   ],
+   "fix": "Soße zu dick — 2–3 EL Wasser oder Brühe einrühren. Zu dünn — vor dem Fleisch 1–2 Minuten länger einköcheln.",
+   "swap": "Hähnchen — Kalb (das Original) oder Schweinefilet. Reis — Rösti, Spätzle oder Bandnudeln. Mit fetterer Sahne wird die Soße noch cremiger."
+  }
+ },
+ "de-koenigsberger-klopse": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и разрежь крупные клубни пополам"
+    ],
+    [
+     "onion",
+     "очень мелко наруби"
+    ],
+    [
+     "breadcrumbs",
+     "залей 2 ст. л. воды и дай набухнуть 5 мин"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож легко входит в клубень.",
+     "par": "Пока картофель варится, приготовь клопсы и соус."
+    },
+    {
+     "tool": "Миска",
+     "t": "Вымеси фарш ({Q beefmince}) с набухшими сухарями ({Q breadcrumbs}), яйцом ({Q egg}), луком ({Q onion}), солью и перцем. Мокрыми руками скатай 5 шариков диаметром около 4 см.",
+     "ok": "Шарики гладкие, без трещин."
+    },
+    {
+     "tool": "Широкая кастрюля, шумовка",
+     "t": "Вскипяти {ML 400} воды с бульонным кубиком ({Q bouillon}) и лавровым листом. Опусти клопсы, убавь огонь и держи 12 мин при едва заметном кипении.",
+     "fire": "low",
+     "ok": "Клопсы всплыли и упругие, на разрезе серые без розового.",
+     "warn": "При бурном кипении клопсы растрескаются и станут жёсткими."
+    },
+    {
+     "t": "Вынь клопсы шумовкой в миску и накрой. Процеди и отмерь {ML 250} бульона."
+    },
+    {
+     "tool": "Сотейник, венчик",
+     "t": "Растопи масло ({Q butter}), всыпь муку ({Q flour}) и помешивай 1 мин. Вливай бульон понемногу, всё время работая венчиком, и провари 5 мин.",
+     "fire": "mid",
+     "ok": "Соус гладкий, без комочков и обволакивает ложку.",
+     "why": "Мука должна провариться, иначе соус отдаёт сырым тестом."
+    },
+    {
+     "t": "Добавь сливки ({Q cream}), каперсы ({Q capers}), лимонный сок ({Q lemon}) и щепотку мускатного ореха. Посоли, верни клопсы и прогрей 2–3 мин.",
+     "fire": "low",
+     "ok": "Соус приятно кисловатый; клопсы горячие насквозь."
+    },
+    {
+     "t": "Слей картофель и подавай с клопсами и соусом, посыпав петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Соус жидкий — провари ещё 2–3 мин. Густой — разбавь бульоном. Пресный — больше лимонного сока и каперсов.",
+   "swap": "Говяжий фарш — смешанным или телячьим. Сливки — 1 желтком, вмешанным в конце (не кипятить). Классический гарнир — ещё и свёкла."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and halve large ones"
+    ],
+    [
+     "onion",
+     "chop very finely"
+    ],
+    [
+     "breadcrumbs",
+     "soak in 2 tbsp water for 5 minutes"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife slides in easily.",
+     "par": "While they cook, make the meatballs and sauce."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Knead the mince ({Q beefmince}) with the soaked breadcrumbs ({Q breadcrumbs}), egg ({Q egg}), onion ({Q onion}), salt and pepper. With wet hands roll 5 balls about 4 cm across.",
+     "ok": "The balls are smooth with no cracks."
+    },
+    {
+     "tool": "Wide saucepan, slotted spoon",
+     "t": "Bring {ML 400} water to the boil with the stock cube ({Q bouillon}) and bay leaf. Add the meatballs, lower the heat and keep at a bare simmer for 12 minutes.",
+     "fire": "low",
+     "ok": "The meatballs float and feel firm; inside they are grey with no pink.",
+     "warn": "A rolling boil cracks the meatballs and toughens them."
+    },
+    {
+     "t": "Lift the meatballs into a bowl and cover. Strain and measure {ML 250} of the stock."
+    },
+    {
+     "tool": "Sauté pan, whisk",
+     "t": "Melt the butter ({Q butter}), add the flour ({Q flour}) and stir for 1 minute. Pour in the stock gradually, whisking all the time, and simmer for 5 minutes.",
+     "fire": "mid",
+     "ok": "The sauce is smooth and coats a spoon.",
+     "why": "The flour needs to cook out or the sauce tastes doughy."
+    },
+    {
+     "t": "Add the cream ({Q cream}), capers ({Q capers}), lemon juice ({Q lemon}) and a pinch of nutmeg. Season, return the meatballs and heat for 2–3 minutes.",
+     "fire": "low",
+     "ok": "The sauce is pleasantly tangy and the meatballs are hot through."
+    },
+    {
+     "t": "Drain the potatoes and serve with the meatballs and sauce, sprinkled with parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Sauce thin — simmer 2–3 minutes more. Thick — loosen with stock. Flat — more lemon and capers.",
+   "swap": "Beef mince — mixed or veal mince. Cream — 1 egg yolk stirred in at the end (don’t boil). Pickled beetroot is the classic side."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen, große Knollen halbieren"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "breadcrumbs",
+     "in 2 EL Wasser 5 Minuten einweichen"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht hinein.",
+     "par": "Währenddessen Klopse und Soße zubereiten."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Das Hackfleisch ({Q beefmince}) mit dem eingeweichten Paniermehl ({Q breadcrumbs}), Ei ({Q egg}), Zwiebel ({Q onion}), Salz und Pfeffer verkneten. Mit nassen Händen 5 Klopse von etwa 4 cm formen.",
+     "ok": "Die Klopse sind glatt und ohne Risse."
+    },
+    {
+     "tool": "Weiter Topf, Schaumkelle",
+     "t": "{ML 400} Wasser mit Brühe ({Q bouillon}) und Lorbeerblatt aufkochen. Die Klopse hineingeben, die Hitze reduzieren und 12 Minuten knapp unter dem Siedepunkt ziehen lassen.",
+     "fire": "low",
+     "ok": "Die Klopse schwimmen oben und sind fest, innen grau ohne Rosa.",
+     "warn": "Sprudelnd gekocht reißen die Klopse und werden zäh."
+    },
+    {
+     "t": "Die Klopse mit der Schaumkelle herausheben und abdecken. Die Brühe durchsieben und {ML 250} abmessen."
+    },
+    {
+     "tool": "Schmortopf, Schneebesen",
+     "t": "Die Butter ({Q butter}) schmelzen, das Mehl ({Q flour}) einrühren und 1 Minute anschwitzen. Die Brühe nach und nach mit dem Schneebesen einrühren und 5 Minuten köcheln lassen.",
+     "fire": "mid",
+     "ok": "Die Soße ist glatt, klümpchenfrei und überzieht einen Löffel.",
+     "why": "Das Mehl muss auskochen, sonst schmeckt die Soße mehlig."
+    },
+    {
+     "t": "Sahne ({Q cream}), Kapern ({Q capers}), Zitronensaft ({Q lemon}) und eine Prise Muskat zugeben. Salzen, die Klopse zurücklegen und 2–3 Minuten erwärmen.",
+     "fire": "low",
+     "ok": "Die Soße ist angenehm säuerlich, die Klopse sind durch und durch heiß."
+    },
+    {
+     "t": "Die Kartoffeln abgießen und mit Klopsen und Soße anrichten, mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Soße zu dünn — 2–3 Minuten weiter köcheln. Zu dick — mit Brühe verdünnen. Fad — mehr Zitronensaft und Kapern.",
+   "swap": "Rinderhack — gemischtes Hack oder Kalbshack. Sahne — 1 Eigelb zum Schluss einrühren (nicht mehr kochen). Klassisch passt Rote Bete dazu."
+  }
+ },
+ "de-bohneneintopf": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками 2 см"
+    ],
+    [
+     "carrot",
+     "нарежь кружками 5 мм"
+    ],
+    [
+     "greenbeans",
+     "обрежь кончики и нарежь кусочками 3–4 см (замороженную не размораживай)"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля 3 л, лопатка",
+     "t": "Разогрей масло ({Q oil}) и обжарь фарш ({Q beefmince}), разбивая лопаткой комки, 5–6 мин.",
+     "fire": "midhigh",
+     "ok": "Фарш рассыпчатый, местами подрумянен, жидкости на дне нет.",
+     "why": "Обжаренный фарш даёт супу глубокий мясной вкус."
+    },
+    {
+     "t": "Добавь лук ({Q onion}) и жарь ещё 3 мин, помешивая.",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}), морковь ({Q carrot}), {ML 500} воды, бульонный кубик ({Q bouillon}), тимьян и лавровый лист. Доведи до кипения и вари 8 мин.",
+     "fire": "mid"
+    },
+    {
+     "t": "Добавь фасоль ({Q greenbeans}), снова доведи до кипения и убавь огонь. {STEW 12}",
+     "fire": "low",
+     "ok": "Картофель мягкий, фасоль нежная, но ещё ярко-зелёная."
+    },
+    {
+     "t": "Вынь лавровый лист. Разомни ложкой 4–5 кусочков картофеля о стенку кастрюли и перемешай.",
+     "why": "Крахмал из картофеля делает айнтопф густым без муки."
+    },
+    {
+     "t": "Посоли, поперчи и посыпь петрушкой ({Q parsley})."
+    }
+   ],
+   "fix": "Слишком жидко — разомни ещё немного картофеля и провари без крышки 5 мин. Густо — долей горячей воды.",
+   "swap": "Тимьян — чабером (Bohnenkraut — классика для этого супа). Говяжий фарш — кусочками говядины (вари на 40 мин дольше). Можно добавить ложку уксуса в конце."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "potato",
+     "peel and cut into 2 cm cubes"
+    ],
+    [
+     "carrot",
+     "slice 5 mm thick"
+    ],
+    [
+     "greenbeans",
+     "trim and cut into 3–4 cm pieces (use frozen straight from the freezer)"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "3 litre pot, spatula",
+     "t": "Heat the oil ({Q oil}) and brown the mince ({Q beefmince}) for 5–6 minutes, breaking it up with a spatula.",
+     "fire": "midhigh",
+     "ok": "The mince is crumbly, browned in places, with no liquid left.",
+     "why": "Browned mince gives the stew a deep meaty flavour."
+    },
+    {
+     "t": "Add the onion ({Q onion}) and cook 3 minutes more, stirring.",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}), carrot ({Q carrot}), {ML 500} water, stock cube ({Q bouillon}), thyme and bay leaf. Bring to the boil and cook for 8 minutes.",
+     "fire": "mid"
+    },
+    {
+     "t": "Add the beans ({Q greenbeans}), bring back to the boil and lower the heat. {STEW 12}",
+     "fire": "low",
+     "ok": "The potatoes are soft; the beans are tender but still bright green."
+    },
+    {
+     "t": "Remove the bay leaf. Crush 4–5 potato cubes against the side of the pot and stir.",
+     "why": "The potato starch thickens the stew without flour."
+    },
+    {
+     "t": "Season with salt and pepper and sprinkle with parsley ({Q parsley})."
+    }
+   ],
+   "fix": "Too thin — crush a little more potato and simmer uncovered 5 minutes. Too thick — add hot water.",
+   "swap": "Thyme — summer savory (Bohnenkraut, the classic herb here). Mince — diced beef (simmer 40 minutes longer). A splash of vinegar at the end is traditional."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "potato",
+     "schälen und in 2 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 5 mm dicke Scheiben schneiden"
+    ],
+    [
+     "greenbeans",
+     "putzen und in 3–4 cm lange Stücke schneiden (TK-Bohnen gefroren verwenden)"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf (3 l), Pfannenwender",
+     "t": "Das Öl ({Q oil}) erhitzen und das Hackfleisch ({Q beefmince}) 5–6 Minuten krümelig braten, dabei mit dem Pfannenwender zerteilen.",
+     "fire": "midhigh",
+     "ok": "Das Hack ist krümelig und stellenweise gebräunt, im Topf ist keine Flüssigkeit mehr.",
+     "why": "Angebratenes Hack gibt dem Eintopf ein kräftiges Aroma."
+    },
+    {
+     "t": "Die Zwiebel ({Q onion}) zugeben und unter Rühren 3 Minuten mitbraten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}), Möhre ({Q carrot}), {ML 500} Wasser, Brühe ({Q bouillon}), Thymian und Lorbeerblatt zugeben. Aufkochen und 8 Minuten kochen lassen.",
+     "fire": "mid"
+    },
+    {
+     "t": "Die Bohnen ({Q greenbeans}) zugeben, erneut aufkochen und die Hitze reduzieren. {STEW 12}",
+     "fire": "low",
+     "ok": "Die Kartoffeln sind weich, die Bohnen zart, aber noch kräftig grün."
+    },
+    {
+     "t": "Das Lorbeerblatt entfernen. 4–5 Kartoffelwürfel am Topfrand zerdrücken und unterrühren.",
+     "why": "Die Kartoffelstärke bindet den Eintopf ohne Mehl."
+    },
+    {
+     "t": "Mit Salz und Pfeffer abschmecken und mit Petersilie ({Q parsley}) bestreuen."
+    }
+   ],
+   "fix": "Zu dünn — noch etwas Kartoffel zerdrücken und ohne Deckel 5 Minuten köcheln. Zu dick — heißes Wasser zugießen.",
+   "swap": "Thymian — Bohnenkraut, das klassische Gewürz dafür. Hackfleisch — gewürfeltes Rindfleisch (40 Minuten länger garen). Ein Schuss Essig zum Schluss ist typisch."
+  }
+ },
+ "de-kartoffelsuppe": {
+  "ru": {
+   "prep": [
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "leek",
+     "разрежь вдоль, промой от песка и нарежь кольцами"
+    ],
+    [
+     "potato",
+     "очисти и нарежь кубиками 1,5 см"
+    ],
+    [
+     "carrot",
+     "нарежь кубиками 1,5 см"
+    ],
+    [
+     "celery",
+     "нарежь кубиками 1 см"
+    ],
+    [
+     "turkeyham",
+     "нарежь полосками"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля 3 л, ложка",
+     "t": "Разогрей масло ({Q oil}) и пассеруй лук ({Q onion}) и порей ({Q leek}) 4 мин, помешивая.",
+     "fire": "mid",
+     "ok": "Лук мягкий и прозрачный, но не подрумянился."
+    },
+    {
+     "t": "Добавь картофель ({Q potato}), морковь ({Q carrot}) и сельдерей ({Q celery}), влей {ML 600} воды, добавь бульонный кубик ({Q bouillon}), майоран и лавровый лист. Доведи до кипения и убавь огонь. {STEW 20}",
+     "fire": "low",
+     "ok": "Картофель легко раздавливается ложкой о стенку."
+    },
+    {
+     "tool": "Толкушка",
+     "t": "Вынь лавровый лист и разомни толкушкой примерно половину овощей прямо в кастрюле.",
+     "why": "Суп становится густым и бархатным, но в нём остаются кусочки.",
+     "par": "Пока суп доходит, обжарь ветчину."
+    },
+    {
+     "tool": "Сковорода",
+     "t": "Обжарь ветчину ({Q turkeyham}) на сухой сковороде, помешивая. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Края полосок подрумянились."
+    },
+    {
+     "t": "Влей сливки ({Q cream}), добавь ветчину и прогрей 2 мин, не кипятя. Приправь мускатным орехом, солью и перцем, посыпь петрушкой ({Q parsley}).",
+     "fire": "low"
+    }
+   ],
+   "fix": "Суп слишком густой — разбавь горячей водой. Жидкий — разомни ещё часть картофеля. Пресный — щепотка соли и ещё майорана.",
+   "swap": "Ветчину — сосисками (классика, Wiener Würstchen) или копчёным тофу. Сельдерей черешковый — корневым. Майоран можно заменить сушёным тимьяном."
+  },
+  "en": {
+   "prep": [
+    [
+     "onion",
+     "slice into half-rings"
+    ],
+    [
+     "leek",
+     "halve lengthways, rinse out the grit and slice"
+    ],
+    [
+     "potato",
+     "peel and cut into 1.5 cm cubes"
+    ],
+    [
+     "carrot",
+     "cut into 1.5 cm cubes"
+    ],
+    [
+     "celery",
+     "cut into 1 cm pieces"
+    ],
+    [
+     "turkeyham",
+     "cut into strips"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "3 litre pot, spoon",
+     "t": "Heat the oil ({Q oil}) and soften the onion ({Q onion}) and leek ({Q leek}) for 4 minutes, stirring.",
+     "fire": "mid",
+     "ok": "The onion is soft and translucent but not browned."
+    },
+    {
+     "t": "Add the potatoes ({Q potato}), carrot ({Q carrot}) and celery ({Q celery}), pour in {ML 600} water and add the stock cube ({Q bouillon}), marjoram and bay leaf. Bring to the boil and lower the heat. {STEW 20}",
+     "fire": "low",
+     "ok": "A potato cube squashes easily against the side of the pot."
+    },
+    {
+     "tool": "Potato masher",
+     "t": "Remove the bay leaf and mash about half of the vegetables right in the pot.",
+     "why": "The soup turns thick and velvety but keeps some texture.",
+     "par": "While it finishes, fry the ham."
+    },
+    {
+     "tool": "Skillet",
+     "t": "Fry the ham ({Q turkeyham}) in a dry pan, stirring. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "The edges of the strips are browned."
+    },
+    {
+     "t": "Stir in the cream ({Q cream}), add the ham and heat for 2 minutes without boiling. Season with nutmeg, salt and pepper and sprinkle with parsley ({Q parsley}).",
+     "fire": "low"
+    }
+   ],
+   "fix": "Too thick — add hot water. Too thin — mash more potato. Flat — a pinch of salt and more marjoram.",
+   "swap": "Ham — sliced frankfurters (the classic) or smoked tofu. Celery — celeriac. Dried thyme can stand in for marjoram."
+  },
+  "de": {
+   "prep": [
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "leek",
+     "längs halbieren, gründlich waschen und in Ringe schneiden"
+    ],
+    [
+     "potato",
+     "schälen und in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "carrot",
+     "in 1,5 cm große Würfel schneiden"
+    ],
+    [
+     "celery",
+     "in 1 cm große Stücke schneiden"
+    ],
+    [
+     "turkeyham",
+     "in Streifen schneiden"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf (3 l), Kochlöffel",
+     "t": "Das Öl ({Q oil}) erhitzen und Zwiebel ({Q onion}) und Lauch ({Q leek}) unter Rühren 4 Minuten andünsten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich und glasig, aber nicht gebräunt."
+    },
+    {
+     "t": "Kartoffeln ({Q potato}), Möhre ({Q carrot}) und Sellerie ({Q celery}) zugeben, {ML 600} Wasser angießen, Brühe ({Q bouillon}), Majoran und Lorbeerblatt zugeben. Aufkochen und die Hitze reduzieren. {STEW 20}",
+     "fire": "low",
+     "ok": "Ein Kartoffelwürfel lässt sich am Topfrand leicht zerdrücken."
+    },
+    {
+     "tool": "Kartoffelstampfer",
+     "t": "Das Lorbeerblatt entfernen und etwa die Hälfte des Gemüses direkt im Topf zerstampfen.",
+     "why": "So wird die Suppe sämig, behält aber Stückchen.",
+     "par": "Währenddessen den Schinken braten."
+    },
+    {
+     "tool": "Pfanne",
+     "t": "Den Schinken ({Q turkeyham}) in einer trockenen Pfanne unter Rühren braten. {FRY 3}",
+     "fire": "midhigh",
+     "ok": "Die Ränder der Streifen sind gebräunt."
+    },
+    {
+     "t": "Die Sahne ({Q cream}) einrühren, den Schinken zugeben und 2 Minuten erhitzen, ohne zu kochen. Mit Muskat, Salz und Pfeffer abschmecken und mit Petersilie ({Q parsley}) bestreuen.",
+     "fire": "low"
+    }
+   ],
+   "fix": "Zu dick — mit heißem Wasser verdünnen. Zu dünn — noch mehr Kartoffeln zerstampfen. Fad — eine Prise Salz und mehr Majoran.",
+   "swap": "Putenschinken — Wiener Würstchen (der Klassiker) oder Räuchertofu. Staudensellerie — Knollensellerie. Statt Majoran geht getrockneter Thymian."
+  }
+ },
+ "de-senfeier": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и разрежь крупные клубни пополам"
+    ],
+    [
+     "onion",
+     "очень мелко наруби"
+    ],
+    [
+     "cucumber",
+     "нарежь тонкими кружками"
+    ],
+    [
+     "greenonion",
+     "нарежь колечками"
+    ],
+    [
+     "",
+     "Разведи бульонный кубик ({Q bouillon}) в {ML 100} горячей воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож легко входит в клубень.",
+     "par": "Пока картофель варится, свари яйца и сделай соус."
+    },
+    {
+     "tool": "Ковшик, ложка",
+     "t": "Опусти яйца ({Q egg}) ложкой в кипящую воду. {BOIL 8} Затем переложи в холодную воду на 2 мин и очисти.",
+     "fire": "mid",
+     "ok": "Белок плотный, желток твёрдый, но ещё ярко-жёлтый.",
+     "warn": "Дольше 10 мин — и вокруг желтка появится серый ободок."
+    },
+    {
+     "tool": "Миска",
+     "t": "Смешай огурец ({Q cucumber}) с уксусом ({Q vinegar}), сахаром ({Q sugar}) и щепоткой соли и оставь до подачи."
+    },
+    {
+     "tool": "Сотейник, венчик",
+     "t": "Растопи масло ({Q butter}), пассеруй лук ({Q onion}) 2 мин, всыпь муку ({Q flour}) и помешивай 1 мин. Вливай молоко ({Q milk}) и бульон понемногу, всё время работая венчиком. Провари 5 мин.",
+     "fire": "mid",
+     "ok": "Соус гладкий и густой, как жидкая сметана.",
+     "why": "Мука должна провариться, иначе соус отдаёт сырым тестом."
+    },
+    {
+     "t": "Сними соус с огня и вмешай горчицу ({Q mustard}), посоли и поперчи. Разрежь яйца пополам, уложи в соус и прогрей 2 мин на слабом огне.",
+     "fire": "low",
+     "why": "Горчица при кипении горчит и теряет аромат.",
+     "warn": "Не кипяти — белок станет резиновым."
+    },
+    {
+     "t": "Слей картофель и подавай с яйцами в соусе и огуречным салатом, посыпав зелёным луком ({Q greenonion})."
+    }
+   ],
+   "fix": "Соус слишком острый — добавь ложку молока или щепотку сахара. Жидкий — провари ещё 2 мин до добавления горчицы. Комочки — пробей венчиком или процеди.",
+   "swap": "Горчицу — смесью средней и зернистой. Молоко — частично сливками. Картофель — пюре. Зелёный лук — укропом или петрушкой."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and halve large ones"
+    ],
+    [
+     "onion",
+     "chop very finely"
+    ],
+    [
+     "cucumber",
+     "slice thinly"
+    ],
+    [
+     "greenonion",
+     "slice into rings"
+    ],
+    [
+     "",
+     "Dissolve the stock cube ({Q bouillon}) in {ML 100} hot water."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife slides in easily.",
+     "par": "While they cook, boil the eggs and make the sauce."
+    },
+    {
+     "tool": "Small saucepan, spoon",
+     "t": "Lower the eggs ({Q egg}) into boiling water with a spoon. {BOIL 8} Then move them to cold water for 2 minutes and peel.",
+     "fire": "mid",
+     "ok": "The white is firm and the yolk set but still bright yellow.",
+     "warn": "Past 10 minutes a grey ring forms around the yolk."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Toss the cucumber ({Q cucumber}) with the vinegar ({Q vinegar}), sugar ({Q sugar}) and a pinch of salt and set aside."
+    },
+    {
+     "tool": "Sauté pan, whisk",
+     "t": "Melt the butter ({Q butter}), soften the onion ({Q onion}) for 2 minutes, add the flour ({Q flour}) and stir for 1 minute. Pour in the milk ({Q milk}) and stock gradually, whisking all the time. Simmer for 5 minutes.",
+     "fire": "mid",
+     "ok": "The sauce is smooth and as thick as pouring cream.",
+     "why": "The flour needs to cook out or the sauce tastes doughy."
+    },
+    {
+     "t": "Take the sauce off the heat, stir in the mustard ({Q mustard}) and season. Halve the eggs, lay them in the sauce and warm for 2 minutes over low heat.",
+     "fire": "low",
+     "why": "Boiled mustard turns bitter and loses its aroma.",
+     "warn": "Don’t boil — the whites turn rubbery."
+    },
+    {
+     "t": "Drain the potatoes and serve with the eggs in sauce and the cucumber salad, sprinkled with spring onion ({Q greenonion})."
+    }
+   ],
+   "fix": "Sauce too sharp — add a spoonful of milk or a pinch of sugar. Thin — simmer 2 minutes longer before the mustard. Lumpy — whisk hard or strain.",
+   "swap": "Mustard — a mix of medium and wholegrain. Milk — partly cream. Potatoes — mash. Spring onion — chives, dill or parsley."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen, große Knollen halbieren"
+    ],
+    [
+     "onion",
+     "sehr fein würfeln"
+    ],
+    [
+     "cucumber",
+     "in dünne Scheiben hobeln"
+    ],
+    [
+     "greenonion",
+     "in Ringe schneiden"
+    ],
+    [
+     "",
+     "Die Brühe ({Q bouillon}) in {ML 100} heißem Wasser auflösen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht hinein.",
+     "par": "Währenddessen Eier kochen und Soße zubereiten."
+    },
+    {
+     "tool": "Kleiner Topf, Löffel",
+     "t": "Die Eier ({Q egg}) mit einem Löffel in kochendes Wasser legen. {BOIL 8} Danach 2 Minuten in kaltes Wasser legen und pellen.",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist fest, das Eigelb durchgegart, aber noch leuchtend gelb.",
+     "warn": "Nach mehr als 10 Minuten bildet sich ein grauer Rand ums Eigelb."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Gurke ({Q cucumber}) mit Essig ({Q vinegar}), Zucker ({Q sugar}) und einer Prise Salz mischen und beiseitestellen."
+    },
+    {
+     "tool": "Schmortopf, Schneebesen",
+     "t": "Die Butter ({Q butter}) schmelzen, die Zwiebel ({Q onion}) 2 Minuten dünsten, das Mehl ({Q flour}) einrühren und 1 Minute anschwitzen. Milch ({Q milk}) und Brühe nach und nach mit dem Schneebesen einrühren. 5 Minuten köcheln lassen.",
+     "fire": "mid",
+     "ok": "Die Soße ist glatt und dickflüssig wie Sahne.",
+     "why": "Das Mehl muss auskochen, sonst schmeckt die Soße mehlig."
+    },
+    {
+     "t": "Die Soße vom Herd nehmen, den Senf ({Q mustard}) einrühren, salzen und pfeffern. Die Eier halbieren, in die Soße legen und 2 Minuten bei kleiner Hitze erwärmen.",
+     "fire": "low",
+     "why": "Gekochter Senf wird bitter und verliert sein Aroma.",
+     "warn": "Nicht kochen — sonst wird das Eiweiß gummiartig."
+    },
+    {
+     "t": "Die Kartoffeln abgießen und mit den Senfeiern und dem Gurkensalat anrichten, mit Frühlingszwiebel ({Q greenonion}) bestreuen."
+    }
+   ],
+   "fix": "Soße zu scharf — einen Löffel Milch oder eine Prise Zucker einrühren. Zu dünn — vor dem Senf 2 Minuten länger köcheln. Klümpchen — kräftig schlagen oder durchsieben.",
+   "swap": "Senf — mittelscharfer und körniger gemischt. Milch — teilweise Sahne. Salzkartoffeln — Kartoffelpüree. Frühlingszwiebel — Schnittlauch, Dill oder Petersilie."
+  }
+ },
+ "de-rahmspinat-spiegelei": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь крупными кусками"
+    ],
+    [
+     "onion",
+     "мелко наруби"
+    ],
+    [
+     "garlic",
+     "мелко наруби"
+    ],
+    [
+     "spinach",
+     "свежий промой и обсуши; замороженный разморозь и отожми"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Кусочки разваливаются при нажатии вилкой.",
+     "par": "Пока картофель варится, приготовь шпинат."
+    },
+    {
+     "tool": "Большая сковорода с высокими бортами, лопатка",
+     "t": "Растопи половину масла ({Q butter 0.5}) и пассеруй лук ({Q onion}) 2 мин, добавь чеснок ({Q garlic}) на 30 секунд. Добавь шпинат ({Q spinach}) порциями и прогрей, помешивая, пока не опадёт. {FRY 3}",
+     "fire": "mid",
+     "ok": "Весь шпинат опал, на дне почти нет жидкости.",
+     "warn": "Если жидкости много — выпари её, иначе соус получится водянистым."
+    },
+    {
+     "t": "Крупно наруби шпинат прямо в сковороде краем лопатки. Присыпь мукой ({Q flour}), перемешай, влей молоко ({Q milk 0.36}) и сливки ({Q cream}). Провари 3 мин и приправь мускатом, солью и перцем.",
+     "fire": "low",
+     "ok": "Шпинат густой и кремовый, соус не растекается по тарелке."
+    },
+    {
+     "tool": "Толкушка",
+     "t": "Слей картофель, верни в кастрюлю на огонь на 1 мин, чтобы испарилась влага. Разомни толкушкой с горячим молоком ({Q milk 0.64}), оставшимся маслом ({Q butter 0.5}), солью и щепоткой муската.",
+     "fire": "low",
+     "why": "Сухой картофель впитывает молоко и даёт пышное, а не клейкое пюре.",
+     "warn": "Не взбивай пюре блендером — оно станет клейким."
+    },
+    {
+     "tool": "Сковорода",
+     "t": "Разогрей масло ({Q oil}), разбей яйца ({Q egg}) и жарь, пока белок не схватится полностью, а желток останется жидким. Посоли белок. {FRY 4}",
+     "fire": "mid",
+     "ok": "Белок белый и плотный, края слегка кружевные, желток блестит."
+    },
+    {
+     "t": "Выложи на тарелку пюре и шпинат, сверху — глазунью. Подавай сразу."
+    }
+   ],
+   "fix": "Шпинат водянистый — провари без крышки ещё 2 мин. Пюре густое — добавь горячего молока. Желток затянулся белым — в следующий раз жарь без крышки.",
+   "swap": "Пюре — отварным картофелем. Шпинат — мангольдом. Глазунью — яйцом пашот или варёным яйцом."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel and cut into large chunks"
+    ],
+    [
+     "onion",
+     "chop finely"
+    ],
+    [
+     "garlic",
+     "chop finely"
+    ],
+    [
+     "spinach",
+     "wash and dry fresh spinach; thaw and squeeze frozen"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "The pieces fall apart when pressed with a fork.",
+     "par": "While they cook, make the spinach."
+    },
+    {
+     "tool": "Large deep skillet, spatula",
+     "t": "Melt half the butter ({Q butter 0.5}) and soften the onion ({Q onion}) for 2 minutes, adding the garlic ({Q garlic}) for 30 seconds. Add the spinach ({Q spinach}) in batches and cook, stirring, until wilted. {FRY 3}",
+     "fire": "mid",
+     "ok": "All the spinach has wilted and there is little liquid in the pan.",
+     "warn": "Cook off excess liquid or the sauce will be watery."
+    },
+    {
+     "t": "Roughly chop the spinach in the pan with the edge of the spatula. Dust with the flour ({Q flour}), stir, then add the milk ({Q milk 0.36}) and cream ({Q cream}). Simmer for 3 minutes and season with nutmeg, salt and pepper.",
+     "fire": "low",
+     "ok": "The spinach is thick and creamy and doesn’t run on the plate."
+    },
+    {
+     "tool": "Potato masher",
+     "t": "Drain the potatoes and return them to the pot over the heat for 1 minute to steam dry. Mash with the hot milk ({Q milk 0.64}), the rest of the butter ({Q butter 0.5}), salt and a pinch of nutmeg.",
+     "fire": "low",
+     "why": "Dry potatoes absorb the milk and give a fluffy mash rather than a gluey one.",
+     "warn": "Don’t use a blender — the mash turns gluey."
+    },
+    {
+     "tool": "Skillet",
+     "t": "Heat the oil ({Q oil}), crack in the eggs ({Q egg}) and fry until the whites are fully set and the yolks still runny. Salt the whites. {FRY 4}",
+     "fire": "mid",
+     "ok": "The whites are opaque and firm with lacy edges; the yolks are glossy."
+    },
+    {
+     "t": "Plate the mash and spinach and top with the eggs. Serve at once."
+    }
+   ],
+   "fix": "Spinach watery — simmer uncovered 2 minutes more. Mash too stiff — add hot milk. Yolks filmed over — fry without a lid next time.",
+   "swap": "Mash — boiled potatoes. Spinach — chard. Fried eggs — poached or boiled eggs."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen und in große Stücke schneiden"
+    ],
+    [
+     "onion",
+     "fein würfeln"
+    ],
+    [
+     "garlic",
+     "fein hacken"
+    ],
+    [
+     "spinach",
+     "frischen Spinat waschen und trocken schleudern; TK-Spinat auftauen und ausdrücken"
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Die Stücke zerfallen beim Druck mit der Gabel.",
+     "par": "Währenddessen den Spinat zubereiten."
+    },
+    {
+     "tool": "Große, hohe Pfanne, Pfannenwender",
+     "t": "Die Hälfte der Butter ({Q butter 0.5}) schmelzen, die Zwiebel ({Q onion}) 2 Minuten dünsten, den Knoblauch ({Q garlic}) 30 Sekunden mitdünsten. Den Spinat ({Q spinach}) portionsweise zugeben und unter Rühren zusammenfallen lassen. {FRY 3}",
+     "fire": "mid",
+     "ok": "Der Spinat ist ganz zusammengefallen, in der Pfanne ist kaum Flüssigkeit.",
+     "warn": "Überschüssige Flüssigkeit verdampfen lassen, sonst wird die Soße wässrig."
+    },
+    {
+     "t": "Den Spinat mit der Kante des Pfannenwenders in der Pfanne grob zerkleinern. Mit Mehl ({Q flour}) bestäuben, umrühren, Milch ({Q milk 0.36}) und Sahne ({Q cream}) angießen. 3 Minuten köcheln lassen und mit Muskat, Salz und Pfeffer würzen.",
+     "fire": "low",
+     "ok": "Der Spinat ist dick und cremig und verläuft nicht auf dem Teller."
+    },
+    {
+     "tool": "Kartoffelstampfer",
+     "t": "Die Kartoffeln abgießen und 1 Minute im Topf auf dem Herd ausdampfen lassen. Mit heißer Milch ({Q milk 0.64}), restlicher Butter ({Q butter 0.5}), Salz und einer Prise Muskat zerstampfen.",
+     "fire": "low",
+     "why": "Trockene Kartoffeln nehmen die Milch auf, das Püree wird locker statt kleistrig.",
+     "warn": "Nicht mit dem Mixer pürieren — sonst wird es kleistrig."
+    },
+    {
+     "tool": "Pfanne",
+     "t": "Das Öl ({Q oil}) erhitzen, die Eier ({Q egg}) hineinschlagen und braten, bis das Eiweiß ganz gestockt und das Eigelb noch flüssig ist. Das Eiweiß salzen. {FRY 4}",
+     "fire": "mid",
+     "ok": "Das Eiweiß ist weiß und fest, die Ränder leicht knusprig, das Eigelb glänzt."
+    },
+    {
+     "t": "Püree und Spinat anrichten, die Spiegeleier daraufsetzen und sofort servieren."
+    }
+   ],
+   "fix": "Spinat wässrig — ohne Deckel 2 Minuten weiter köcheln. Püree zu fest — heiße Milch einrühren. Eigelb hat einen weißen Schleier — beim nächsten Mal ohne Deckel braten.",
+   "swap": "Püree — Salzkartoffeln. Spinat — Mangold. Spiegelei — pochiertes oder gekochtes Ei."
+  }
+ },
+ "de-sauerkrautpfanne": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти и нарежь кубиками 1,5 см, обсуши полотенцем"
+    ],
+    [
+     "pork",
+     "нарежь полосками 1 × 4 см"
+    ],
+    [
+     "onion",
+     "нарежь полукольцами"
+    ],
+    [
+     "apple",
+     "удали сердцевину, нарежь тонкими дольками"
+    ],
+    [
+     "sauerkraut",
+     "слегка отожми; если очень кислая — промой"
+    ],
+    [
+     "",
+     "Разведи бульонный кубик ({Q bouillon}) в {ML 100} горячей воды."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Большая сковорода с крышкой, лопатка",
+     "t": "Разогрей треть масла ({Q oil 0.3}) до лёгкой дымки и обжарь свинину ({Q pork}), посолив и поперчив. {FRY 3}",
+     "fire": "high",
+     "ok": "Полоски подрумянились снаружи.",
+     "why": "Мясо дойдёт в конце — так оно останется сочным."
+    },
+    {
+     "t": "Переложи свинину на тарелку. Влей оставшееся масло ({Q oil 0.7}), выложи картофель ({Q potato}) в один слой и жарь, переворачивая раз в 3 мин. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Кубики золотистые со всех сторон, но внутри ещё плотные.",
+     "warn": "Не мешай часто — корочка не успеет образоваться."
+    },
+    {
+     "t": "Добавь лук ({Q onion}) и яблоко ({Q apple}) и жарь, помешивая, 3 мин.",
+     "fire": "mid",
+     "ok": "Лук мягкий, яблоко чуть подрумянилось."
+    },
+    {
+     "t": "Добавь капусту ({Q sauerkraut}), паприку, лавровый лист и бульон, перемешай и накрой крышкой. {STEW 12}",
+     "fire": "low",
+     "ok": "Картофель мягкий, капуста пропиталась и стала нежнее."
+    },
+    {
+     "t": "Вынь лавровый лист. Верни свинину с соком, вмешай горчицу ({Q mustard}), прогрей 2 мин и попробуй на соль.",
+     "fire": "mid"
+    },
+    {
+     "t": "Подавай с ложкой сметаны ({Q sourcream})."
+    }
+   ],
+   "fix": "Слишком кисло — добавь щепотку сахара или ещё немного яблока. Картофель не мягкий — добавь 2–3 ст. л. воды и туши ещё 5 мин.",
+   "swap": "Свинину — копчёной свиной корейкой (Kasseler, тогда не соли) или куриным филе. Добавь щепотку тмина или пару ягод можжевельника — классика к капусте."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel, cut into 1.5 cm cubes and pat dry"
+    ],
+    [
+     "pork",
+     "cut into 1 × 4 cm strips"
+    ],
+    [
+     "onion",
+     "slice into half-rings"
+    ],
+    [
+     "apple",
+     "core and cut into thin wedges"
+    ],
+    [
+     "sauerkraut",
+     "squeeze lightly; rinse if very sour"
+    ],
+    [
+     "",
+     "Dissolve the stock cube ({Q bouillon}) in {ML 100} hot water."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Large skillet with lid, spatula",
+     "t": "Heat a third of the oil ({Q oil 0.3}) until shimmering and brown the pork ({Q pork}), seasoned with salt and pepper. {FRY 3}",
+     "fire": "high",
+     "ok": "The strips are browned outside.",
+     "why": "The pork finishes cooking at the end and stays juicy."
+    },
+    {
+     "t": "Move the pork to a plate. Add the rest of the oil ({Q oil 0.7}), spread the potatoes ({Q potato}) in a single layer and fry, turning every 3 minutes. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "The cubes are golden all over but still firm inside.",
+     "warn": "Don’t stir too often or no crust forms."
+    },
+    {
+     "t": "Add the onion ({Q onion}) and apple ({Q apple}) and cook, stirring, for 3 minutes.",
+     "fire": "mid",
+     "ok": "The onion is soft and the apple lightly browned."
+    },
+    {
+     "t": "Add the sauerkraut ({Q sauerkraut}), paprika, bay leaf and stock, stir and cover. {STEW 12}",
+     "fire": "low",
+     "ok": "The potatoes are tender and the sauerkraut has softened."
+    },
+    {
+     "t": "Remove the bay leaf. Return the pork and its juices, stir in the mustard ({Q mustard}), heat for 2 minutes and check the salt.",
+     "fire": "mid"
+    },
+    {
+     "t": "Serve with a spoonful of sour cream ({Q sourcream})."
+    }
+   ],
+   "fix": "Too sour — add a pinch of sugar or a little more apple. Potatoes still firm — add 2–3 tbsp water and cook covered 5 minutes more.",
+   "swap": "Pork — smoked pork loin (Kasseler; skip the salt) or chicken breast. A pinch of caraway or a couple of juniper berries is the classic sauerkraut seasoning."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen, in 1,5 cm große Würfel schneiden und trocken tupfen"
+    ],
+    [
+     "pork",
+     "in 1 × 4 cm große Streifen schneiden"
+    ],
+    [
+     "onion",
+     "in Halbringe schneiden"
+    ],
+    [
+     "apple",
+     "entkernen und in dünne Spalten schneiden"
+    ],
+    [
+     "sauerkraut",
+     "leicht ausdrücken; sehr saures Kraut kurz abspülen"
+    ],
+    [
+     "",
+     "Die Brühe ({Q bouillon}) in {ML 100} heißem Wasser auflösen."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Große Pfanne mit Deckel, Pfannenwender",
+     "t": "Ein Drittel des Öls ({Q oil 0.3}) stark erhitzen und das gesalzene und gepfefferte Fleisch ({Q pork}) anbraten. {FRY 3}",
+     "fire": "high",
+     "ok": "Die Streifen sind außen gebräunt.",
+     "why": "Das Fleisch gart am Ende fertig und bleibt so saftig."
+    },
+    {
+     "t": "Das Fleisch auf einen Teller geben. Das restliche Öl ({Q oil 0.7}) in die Pfanne geben, die Kartoffeln ({Q potato}) nebeneinander verteilen und alle 3 Minuten wenden. {FRY 10}",
+     "fire": "midhigh",
+     "ok": "Die Würfel sind rundum goldbraun, innen aber noch fest.",
+     "warn": "Nicht zu oft wenden, sonst bildet sich keine Kruste."
+    },
+    {
+     "t": "Zwiebel ({Q onion}) und Apfel ({Q apple}) zugeben und unter Rühren 3 Minuten mitbraten.",
+     "fire": "mid",
+     "ok": "Die Zwiebel ist weich, der Apfel leicht gebräunt."
+    },
+    {
+     "t": "Sauerkraut ({Q sauerkraut}), Paprika, Lorbeerblatt und Brühe zugeben, umrühren und zudecken. {STEW 12}",
+     "fire": "low",
+     "ok": "Die Kartoffeln sind weich, das Kraut ist mürbe."
+    },
+    {
+     "t": "Das Lorbeerblatt entfernen. Das Fleisch samt Saft zurückgeben, den Senf ({Q mustard}) unterrühren, 2 Minuten erhitzen und mit Salz abschmecken.",
+     "fire": "mid"
+    },
+    {
+     "t": "Mit einem Klecks Schmand ({Q sourcream}) servieren."
+    }
+   ],
+   "fix": "Zu sauer — eine Prise Zucker oder etwas mehr Apfel. Kartoffeln noch fest — 2–3 EL Wasser zugeben und zugedeckt 5 Minuten weitergaren.",
+   "swap": "Schweinefleisch — Kasseler (dann nicht salzen) oder Hähnchenbrust. Eine Prise Kümmel oder ein paar Wacholderbeeren passen klassisch zum Kraut."
+  }
+ },
+ "de-schnitzel": {
+  "ru": {
+   "prep": [
+    [
+     "potato",
+     "очисти; крупные разрежь пополам"
+    ],
+    [
+     "cucumber",
+     "нарежь очень тонкими кружками"
+    ],
+    [
+     "dill",
+     "мелко наруби"
+    ],
+    [
+     "parsley",
+     "мелко наруби"
+    ],
+    [
+     "lemon",
+     "нарежь дольками"
+    ],
+    [
+     "egg",
+     "взбей вилкой с 1 ст. л. воды и щепоткой соли"
+    ],
+    [
+     "",
+     "Расставь в ряд три тарелки: мука, яйцо, сухари."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Кастрюля",
+     "t": "Залей картофель ({Q potato}) холодной водой, посоли и доведи до кипения. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Нож легко входит в клубень.",
+     "par": "Пока картофель варится, сделай салат и шницель."
+    },
+    {
+     "tool": "Миска",
+     "t": "Посоли огурец ({Q cucumber}) и оставь на 10 мин. Отожми сок и смешай со сметаной ({Q sourcream}), уксусом ({Q vinegar}), сахаром ({Q sugar}), укропом ({Q dill}) и перцем.",
+     "why": "Отжатый огурец не пустит воду в соус."
+    },
+    {
+     "tool": "Молоток для мяса или дно сковороды, плёнка",
+     "t": "Надрежь кусок свинины ({Q pork}) вдоль, не дорезая, и раскрой книжкой. Отбей между двумя слоями плёнки до толщины 5 мм. Посоли и поперчи.",
+     "ok": "Пласт ровной толщины, без дыр.",
+     "why": "Тонкое мясо жарится за минуты и остаётся сочным."
+    },
+    {
+     "t": "Обваляй мясо в муке ({Q flour}) и стряхни лишнее, обмакни в яйцо ({Q egg}) и дай стечь, затем обваляй в сухарях ({Q breadcrumbs}), не прижимая.",
+     "why": "Неприжатая панировка при жарке отходит волной и получается воздушной."
+    },
+    {
+     "tool": "Большая сковорода, лопатка, бумажные полотенца",
+     "t": "Налей в сковороду масло слоем 3–4 мм и раскали. Жарь шницель по 2–3 мин с каждой стороны, всё время покачивая сковороду, чтобы масло заливало верх. Выложи на бумажное полотенце — в шницеле останется около {Q oil} масла.",
+     "fire": "midhigh",
+     "ok": "Панировка золотисто-коричневая, вздулась волнами, мясо белое на срезе.",
+     "warn": "Если масло недостаточно горячее, панировка впитает его и станет жирной: брошенная крошка должна сразу зашипеть."
+    },
+    {
+     "t": "Слей картофель, добавь масло ({Q butter}) и петрушку ({Q parsley}), посоли и встряхни кастрюлю. Подавай со шницелем, салатом и лимоном ({Q lemon})."
+    }
+   ],
+   "fix": "Панировка отходит пятнами — мясо было влажным: в следующий раз обсуши его перед мукой. Подгорает — убавь огонь.",
+   "swap": "Свинину — телятиной (настоящий Wiener Schnitzel) или индейкой. Огуречный салат — картофельным. Шницель можно запечь в духовке при 220 °C 15 мин, сбрызнув маслом."
+  },
+  "en": {
+   "prep": [
+    [
+     "potato",
+     "peel; halve large ones"
+    ],
+    [
+     "cucumber",
+     "slice very thinly"
+    ],
+    [
+     "dill",
+     "chop finely"
+    ],
+    [
+     "parsley",
+     "chop finely"
+    ],
+    [
+     "lemon",
+     "cut into wedges"
+    ],
+    [
+     "egg",
+     "beat with 1 tbsp water and a pinch of salt"
+    ],
+    [
+     "",
+     "Line up three plates: flour, egg, breadcrumbs."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Saucepan",
+     "t": "Cover the potatoes ({Q potato}) with cold water, salt and bring to the boil. {BOIL 20}",
+     "fire": "mid",
+     "ok": "A knife slides in easily.",
+     "par": "While they cook, make the salad and the schnitzel."
+    },
+    {
+     "tool": "Bowl",
+     "t": "Salt the cucumber ({Q cucumber}) and leave for 10 minutes. Squeeze out the juice and mix with the sour cream ({Q sourcream}), vinegar ({Q vinegar}), sugar ({Q sugar}), dill ({Q dill}) and pepper.",
+     "why": "Squeezed cucumber won’t water down the dressing."
+    },
+    {
+     "tool": "Meat mallet or heavy pan, cling film",
+     "t": "Cut the pork ({Q pork}) lengthways without going all the way through and open it like a book. Pound between two sheets of cling film to 5 mm. Season with salt and pepper.",
+     "ok": "An even sheet with no holes.",
+     "why": "Thin meat cooks in minutes and stays juicy."
+    },
+    {
+     "t": "Dredge the meat in the flour ({Q flour}) and shake off the excess, dip in the egg ({Q egg}) and let it drip, then coat in the breadcrumbs ({Q breadcrumbs}) without pressing.",
+     "why": "Loose crumbs puff away from the meat in waves while frying and turn airy."
+    },
+    {
+     "tool": "Large skillet, spatula, paper towels",
+     "t": "Heat 3–4 mm of oil in the pan. Fry the schnitzel for 2–3 minutes per side, swirling the pan so the oil washes over the top. Drain on paper towels — about {Q oil} of oil stays in the schnitzel.",
+     "fire": "midhigh",
+     "ok": "The crumb is golden brown and rippled; the meat is white when cut.",
+     "warn": "If the oil isn’t hot enough the crumb soaks it up and turns greasy — a crumb dropped in should sizzle at once."
+    },
+    {
+     "t": "Drain the potatoes, add the butter ({Q butter}) and parsley ({Q parsley}), season and shake the pot. Serve with the schnitzel, salad and lemon ({Q lemon})."
+    }
+   ],
+   "fix": "Crumb falls off in patches — the meat was wet; pat it dry before the flour next time. Browning too fast — lower the heat.",
+   "swap": "Pork — veal (true Wiener Schnitzel) or turkey. Cucumber salad — potato salad. To bake instead: drizzle with oil and bake at 220 °C for 15 minutes."
+  },
+  "de": {
+   "prep": [
+    [
+     "potato",
+     "schälen, große halbieren"
+    ],
+    [
+     "cucumber",
+     "in sehr dünne Scheiben hobeln"
+    ],
+    [
+     "dill",
+     "fein hacken"
+    ],
+    [
+     "parsley",
+     "fein hacken"
+    ],
+    [
+     "lemon",
+     "in Spalten schneiden"
+    ],
+    [
+     "egg",
+     "mit 1 EL Wasser und einer Prise Salz verquirlen"
+    ],
+    [
+     "",
+     "Drei Teller bereitstellen: Mehl, Ei, Paniermehl."
+    ]
+   ],
+   "steps": [
+    {
+     "tool": "Topf",
+     "t": "Die Kartoffeln ({Q potato}) mit kaltem Wasser bedecken, salzen und aufkochen. {BOIL 20}",
+     "fire": "mid",
+     "ok": "Ein Messer gleitet leicht hinein.",
+     "par": "Währenddessen Salat und Schnitzel zubereiten."
+    },
+    {
+     "tool": "Schüssel",
+     "t": "Die Gurke ({Q cucumber}) salzen und 10 Minuten ziehen lassen. Ausdrücken und mit Schmand ({Q sourcream}), Essig ({Q vinegar}), Zucker ({Q sugar}), Dill ({Q dill}) und Pfeffer mischen.",
+     "why": "Ausgedrückte Gurke verwässert das Dressing nicht."
+    },
+    {
+     "tool": "Fleischklopfer oder schwerer Topf, Frischhaltefolie",
+     "t": "Das Fleisch ({Q pork}) der Länge nach einschneiden, nicht durchschneiden, und aufklappen. Zwischen zwei Lagen Folie 5 mm dünn klopfen. Salzen und pfeffern.",
+     "ok": "Eine gleichmäßig dünne Scheibe ohne Löcher.",
+     "why": "Dünnes Fleisch ist in Minuten gar und bleibt saftig."
+    },
+    {
+     "t": "Das Fleisch in Mehl ({Q flour}) wenden und abklopfen, durch das Ei ({Q egg}) ziehen und abtropfen lassen, dann locker in Paniermehl ({Q breadcrumbs}) wenden, nicht andrücken.",
+     "why": "Locker aufgelegte Panade wirft beim Ausbacken Wellen und wird luftig."
+    },
+    {
+     "tool": "Große Pfanne, Pfannenwender, Küchenpapier",
+     "t": "Öl 3–4 mm hoch in die Pfanne geben und erhitzen. Das Schnitzel pro Seite 2–3 Minuten ausbacken und die Pfanne dabei schwenken, sodass das Öl über die Oberseite schwappt. Auf Küchenpapier abtropfen lassen — im Schnitzel bleiben etwa {Q oil} Öl.",
+     "fire": "midhigh",
+     "ok": "Die Panade ist goldbraun und wellig, das Fleisch innen weiß.",
+     "warn": "Ist das Öl nicht heiß genug, saugt sich die Panade voll und wird fettig — ein Bröselchen muss sofort zischen."
+    },
+    {
+     "t": "Die Kartoffeln abgießen, Butter ({Q butter}) und Petersilie ({Q parsley}) zugeben, salzen und im Topf schwenken. Mit Schnitzel, Gurkensalat und Zitrone ({Q lemon}) servieren."
+    }
+   ],
+   "fix": "Panade löst sich fleckig — das Fleisch war nass; beim nächsten Mal vor dem Mehl trocken tupfen. Bräunt zu schnell — Hitze reduzieren.",
+   "swap": "Schwein — Kalb (echtes Wiener Schnitzel) oder Pute. Gurkensalat — Kartoffelsalat. Im Ofen: mit Öl beträufeln und bei 220 °C 15 Minuten backen."
+  }
+ }
+}
