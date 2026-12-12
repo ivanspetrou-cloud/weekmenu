@@ -19,7 +19,6 @@ import com.android.billingclient.api.queryPurchasesAsync
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import ru.weekmenu.app.core.Pro
 
@@ -30,33 +29,34 @@ import ru.weekmenu.app.core.Pro
 class Billing(context: Context, private val onMessage: (String) -> Unit) : PurchasesUpdatedListener {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private val details = HashMap<String, ProductDetails>()
-    private var retry = 1000L
+    private var connecting = false
 
     private val client = BillingClient.newBuilder(context.applicationContext)
         .setListener(this)
         .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
+        .enableAutoServiceReconnection()
         .build()
 
-    /** Магазин ответил и товары найдены — можно покупать. */
-    val ready: Boolean get() = details.isNotEmpty()
-
+    /** Подключиться к магазину, загрузить цены и проверить покупки. После обрыва библиотека переподключается сама. */
     fun connect() {
-        if (client.isReady) return
+        if (connecting) return
+        if (client.isReady) { scope.launch { loadProducts(); refresh() }; return }
+        connecting = true
+        Pro.store = Pro.Store.LOADING
         client.startConnection(object : BillingClientStateListener {
             override fun onBillingSetupFinished(r: BillingResult) {
-                if (r.responseCode == BillingClient.BillingResponseCode.OK) {
-                    retry = 1000L
-                    scope.launch { loadProducts(); refresh() }
+                scope.launch {
+                    connecting = false
+                    if (r.responseCode == BillingClient.BillingResponseCode.OK) { loadProducts(); refresh() }
+                    else if (details.isEmpty()) Pro.store = Pro.Store.FAILED
                 }
             }
-            override fun onBillingServiceDisconnected() {
-                // повторяем с нарастающей паузой, не чаще раза в минуту
-                scope.launch { delay(retry); retry = (retry * 2).coerceAtMost(60_000L); connect() }
-            }
+            override fun onBillingServiceDisconnected() { connecting = false }
         })
     }
 
     private suspend fun loadProducts() {
+        if (details.isEmpty()) Pro.store = Pro.Store.LOADING
         suspend fun query(type: String, ids: List<String>) {
             val params = QueryProductDetailsParams.newBuilder().setProductList(ids.map {
                 QueryProductDetailsParams.Product.newBuilder().setProductId(it).setProductType(type).build()
@@ -77,6 +77,7 @@ class Billing(context: Context, private val onMessage: (String) -> Unit) : Purch
         }
         query(BillingClient.ProductType.SUBS, Pro.subs)
         query(BillingClient.ProductType.INAPP, listOf(Pro.LIFETIME))
+        Pro.store = if (Pro.prices.isNotEmpty()) Pro.Store.READY else Pro.Store.FAILED
     }
 
     /** Спросить у магазина, что куплено. Возвращает, есть ли Pro; null — магазин недоступен. */
@@ -88,8 +89,9 @@ class Billing(context: Context, private val onMessage: (String) -> Unit) : Purch
             inapp.billingResult.responseCode != BillingClient.BillingResponseCode.OK) return null
         val all = subs.purchasesList + inapp.purchasesList
         all.forEach { acknowledge(it) }
-        val has = all.any { p -> p.purchaseState == Purchase.PurchaseState.PURCHASED && p.products.any { it in Pro.all } }
-        Pro.markOwned(has)
+        val paid = all.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED }.flatMap { it.productsList }
+        val has = paid.any { it.productId in Pro.all }
+        Pro.markOwned(has, paid.any { it.productId == Pro.LIFETIME }, paid.any { it.productId in Pro.subs && it.isAutoRenewing == true })
         return has
     }
 
@@ -116,8 +118,8 @@ class Billing(context: Context, private val onMessage: (String) -> Unit) : Purch
         when (r.responseCode) {
             BillingClient.BillingResponseCode.OK -> scope.launch {
                 purchases.orEmpty().forEach { acknowledge(it) }
-                val bought = purchases.orEmpty().any { p -> p.purchaseState == Purchase.PurchaseState.PURCHASED && p.products.any { it in Pro.all } }
-                if (bought) { Pro.markOwned(true); onMessage(ru.weekmenu.app.core.t("Pro открыт. Спасибо!")) }
+                val bought = purchases.orEmpty().any { p -> p.purchaseState == Purchase.PurchaseState.PURCHASED && p.productsList.any { it.productId in Pro.all } }
+                if (bought) { if (refresh() != true) Pro.markOwned(true); onMessage(ru.weekmenu.app.core.t("Pro открыт. Спасибо!")) }
                 else if (purchases.orEmpty().any { it.purchaseState == Purchase.PurchaseState.PENDING })
                     onMessage(ru.weekmenu.app.core.t("Оплата ещё идёт — Pro откроется, как только она пройдёт."))
             }

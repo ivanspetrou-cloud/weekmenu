@@ -65,6 +65,9 @@ function opCompact(op, a){ const a0=+a[0]||0, a1=+a[1]||0;
   if(op==='BAKE'||op==='AIR') return a0&&a1 ? `${a0}\u00A0°C, ${a1}\u00A0мин` : '';
   if(['FRY','BOIL','STEW','STEAM','GRILL'].includes(op)) return a0 ? `${a0}\u00A0мин` : '';
   return ''; }
+// точка после метки, если за ней начинается новое предложение
+const stopAfter = (text, from, to, html) => { const b = text.slice(0, from).trim();
+  return (!b || /[.!?]$/.test(b)) && !/[.!?…]\s*$/.test(html) && /^\s+\p{Lu}/u.test(text.slice(to)) ? '.' : ''; };
 const attachCompact = (html, c) => html.replace(/\s*\.?\s*$/, '') + (c ? ' — ' + c : '');
 function renderStep(text, kit){
   let html = '', last = 0, m; const chips = []; OP_RE.lastIndex = 0;
@@ -73,11 +76,11 @@ function renderStep(text, kit){
     const op = OPS[m[1]], args = m[2].trim().split(/\s+/).filter(Boolean);
     const d = devFor(m[1], kit) || (op && op.dev[0]);
     const fl = window.OPS_L && OPS_L[m[1]] && OPS_L[m[1]][d];
-    if(op && opRedundant(m[1], d, text)){ html = attachCompact(html, opCompact(m[1], args)); last = m.index + m[0].length; continue; }
+    if(op && opRedundant(m[1], d, text)){ html = attachCompact(html, opCompact(m[1], args)); html += stopAfter(text, m.index, m.index + m[0].length, html); last = m.index + m[0].length; continue; }
     let t = op ? (fl || op.t[d])(...args) : '';
     const before = text.slice(0, m.index).trim();
     if(!before || /[.!?]$/.test(before)) t = t.charAt(0).toUpperCase() + t.slice(1);
-    html += esc(t);
+    html += esc(t); html += stopAfter(text, m.index, m.index + m[0].length, html);
     if(op && d !== op.dev[0]) chips.push(`<span class="dev">вместо ${DEV_GEN[op.dev[0]]}</span>`);
     last = m.index + m[0].length;
   }
@@ -1001,10 +1004,10 @@ function detText(text, r, sv, kit, sentence){
     if(op==='Q'){ const it=r.I.find(x=>x.k===a[0]); html += `<span class="am">${it&&it.g ? fmtQtyPlain(a[0], it.g*sv*fracOf(a[1])).replace(/\s*\(.*\)$/,'') : 'по вкусу'}</span>`; }
     else if(op==='ML'||op==='G'){ const b=(+a[0]||0)*sv, v=Math.max(5, b<50?Math.round(b/5)*5:Math.round(b/10)*10);
       html += `<span class="am">${v>=1000 ? String(Math.round(v/100)/10).replace('.',DEC)+(op==='ML'?' л':' кг') : v+(op==='ML'?' мл':' г')}</span>`; }
-    else if(OPS[op] && opRedundant(op, devFor(op,kit)||OPS[op].dev[0], text)){ const d=devFor(op,kit)||OPS[op].dev[0]; html = attachCompact(html, opCompact(op, a)); min += effMin(op,d,a); }
+    else if(OPS[op] && opRedundant(op, devFor(op,kit)||OPS[op].dev[0], text)){ const d=devFor(op,kit)||OPS[op].dev[0]; html = attachCompact(html, opCompact(op, a)); html += stopAfter(text, m.index, m.index + m[0].length, html); min += effMin(op,d,a); }
     else if(OPS[op]){ const o=OPS[op], d=devFor(op,kit)||o.dev[0]; const fl=window.OPS_L&&OPS_L[op]&&OPS_L[op][d];
       let t=(fl||o.t[d])(...a); const before=html.replace(/<[^>]+>/g,'').trim(); if(!before||/[.!?]$/.test(before)) t=t.charAt(0).toUpperCase()+t.slice(1);
-      html += esc(t); min += effMin(op,d,a); if(d!==o.dev[0]) chips.push(`<span class="dev">вместо ${DEV_GEN[o.dev[0]]}</span>`); }
+      html += esc(t); html += stopAfter(text, m.index, m.index + m[0].length, html); min += effMin(op,d,a); if(d!==o.dev[0]) chips.push(`<span class="dev">вместо ${DEV_GEN[o.dev[0]]}</span>`); }
     last = m.index + m[0].length;
   }
   html += esc(text.slice(last)); html = html.trim();

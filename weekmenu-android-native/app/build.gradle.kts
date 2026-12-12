@@ -13,8 +13,8 @@ android {
         applicationId = "ru.weekmenu.app"
         minSdk = 23
         targetSdk = 35
-        versionCode = 4
-        versionName = "2.2"
+        versionCode = 5
+        versionName = "2.3"
     }
     buildTypes {
         // переключатель Pro без покупки: в отладке всегда, в релизе — только в тестовой сборке
@@ -34,7 +34,6 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
         isCoreLibraryDesugaringEnabled = true
     }
-    kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true; buildConfig = true }
     androidResources { noCompress += listOf("json") }
     // в Google Play картинки шагов приходят пакетом ресурсов (AAB);
@@ -45,6 +44,8 @@ android {
     if (project.hasProperty("withSteps")) sourceSets.getByName("release").assets.srcDir(
         (project.findProperty("stepsDir") as String?) ?: "../steps_pack/src/main/assets")
 }
+
+kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
 
 dependencies {
     val bom = platform("androidx.compose:compose-bom:2024.10.01")
@@ -58,7 +59,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
-    implementation("com.android.billingclient:billing-ktx:7.1.1")
+    implementation("com.android.billingclient:billing-ktx:9.2.1")
     testImplementation("junit:junit:4.13.2")
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.2")
 }

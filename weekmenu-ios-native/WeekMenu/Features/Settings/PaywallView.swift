@@ -20,9 +20,17 @@ enum PaywallPresenter {
 struct PaywallView: View {
     let onClose: () -> Void
     @ObservedObject private var pro = Pro.shared
-    @State private var plan = Pro.yearly
+    @State private var picked = Pro.yearly
     /// Открыт ли Pro был при показе: если откроется сейчас (купили) — закрываемся сами.
     @State private var wasActive = Pro.shared.active
+
+    /// Показываем только тарифы, у которых есть настоящая цена.
+    private var offered: [String] { Pro.all.filter { pro.price($0) != nil } }
+    private var plan: String { offered.contains(picked) ? picked : (offered.first ?? picked) }
+
+    /// Условия — стандартное соглашение Apple, политика — наша страница (папка docs, GitHub Pages).
+    private static let termsUrl = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+    private static var privacyUrl: String { "https://ivanspetrou-cloud.github.io/weekmenu/privacy-" + Loc.pick("ru", "en", "de") + ".html" }
 
     var body: some View {
         ScrollView {
@@ -41,13 +49,14 @@ struct PaywallView: View {
                 if !pro.active {
                     plans
                 } else if pro.owned {
-                    HStack {
-                        Spacer()
-                        LinkButton(title: t("Управлять подпиской в App Store")) { ProStore.shared.manageSubscriptions() }
-                        Spacer()
-                    }
-                    .padding(.top, 6)
+                    ownedBlock
                 }
+                VStack(spacing: 6) {
+                    LinkButton(title: t("Условия использования"), color: Theme.inkSoft) { open(Self.termsUrl) }
+                    LinkButton(title: t("Политика конфиденциальности"), color: Theme.inkSoft) { open(Self.privacyUrl) }
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.top, 4)
                 if Pro.debugBuild {
                     HStack {
                         Spacer()
@@ -62,6 +71,7 @@ struct PaywallView: View {
             .padding(.horizontal, Theme.gutter).padding(.bottom, 24)
         }
         .screenBackground()
+        .onAppear { if pro.store == .failed { reload() } }
         .onChange(of: pro.active) { now in
             // купили — закрываем сами: открытая функция уже доступна
             if now && !wasActive {
@@ -73,7 +83,10 @@ struct PaywallView: View {
 
     private var subtitle: String {
         if pro.active { return t("Pro уже открыт на этом iPhone. Спасибо, что поддерживаешь приложение!") }
-        return pro.hasTrial(plan) ? t("Первые 7 дней бесплатно, потом — выбранный тариф.") : t("Один платёж — и всё открыто навсегда.")
+        if !offered.contains(plan) { return t("Подписка на месяц или год либо один платёж навсегда.") }
+        if pro.hasTrial(plan) { return t("Первые 7 дней бесплатно, потом — выбранный тариф.") }
+        if Pro.subs.contains(plan) { return t("Подписка продлевается сама, отменить можно в любой момент.") }
+        return t("Один платёж — и всё открыто навсегда.")
     }
 
     private var features: some View {
@@ -102,45 +115,101 @@ struct PaywallView: View {
         .accessibilityElement(children: .combine)
     }
 
-    private var plans: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            planRow(Pro.monthly, title: t("На месяц"), per: t("в месяц"), badge: nil)
-            planRow(Pro.yearly, title: t("На год"), per: t("в год"), badge: t("Выгоднее всего"))
-            planRow(Pro.lifetime, title: t("Навсегда"), per: t("один платёж"), badge: nil)
-            Button(pro.hasTrial(plan) ? t("Попробовать 7 дней бесплатно") : t("Купить навсегда")) { buy() }
-                .buttonStyle(PrimaryButtonStyle())
-                .padding(.top, 6)
-            SmallText(text: finePrint)
+    @ViewBuilder private var plans: some View {
+        if !offered.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                ForEach(offered, id: \.self) { row($0) }
+                Button(buyTitle) { buy(plan) }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.top, 6)
+                SmallText(text: finePrint)
+            }
+        } else if pro.store == .loading {
+            SmallText(text: t("Загружаем цены из App Store…"))
+        } else {
+            VStack(alignment: .leading, spacing: 10) {
+                SmallText(text: t("Не получилось загрузить цены из App Store. Проверь интернет и попробуй ещё раз."))
+                Button(t("Попробовать ещё раз")) { reload() }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.top, 6)
+            }
         }
     }
 
+    /// Уже куплено: предложение «навсегда» подписчику и предупреждение о двойной оплате.
+    private var ownedBlock: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if pro.forever {
+                if pro.subRenews {
+                    notice(t("У тебя уже есть Pro навсегда, а подписка всё ещё продлевается. Отмени её, чтобы не платить дважды."))
+                }
+            } else if pro.price(Pro.lifetime) != nil {
+                row(Pro.lifetime, selected: true)
+                if pro.subRenews {
+                    notice(t("Подписка сама не отменится. После покупки отмени её в App Store, иначе будешь платить дважды."))
+                }
+                Button(t("Купить навсегда")) { buy(Pro.lifetime) }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.top, 6)
+            }
+            // у купивших навсегда без подписки управлять нечем
+            if !pro.forever || pro.subRenews {
+                LinkButton(title: t("Управлять подпиской в App Store")) { ProStore.shared.manageSubscriptions() }
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .padding(.top, 6)
+    }
+
+    private func notice(_ text: String) -> some View {
+        Text(text).font(Theme.body(14.5, .semibold)).foregroundColor(Theme.ink)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .inkCard(fill: Theme.paper, radius: 18, padding: 14, shadow: 3)
+    }
+
+    private func row(_ id: String, selected: Bool? = nil) -> some View {
+        let on = selected ?? (plan == id)
+        switch id {
+        case Pro.monthly: return planRow(id, title: t("На месяц"), per: t("в месяц"), badge: nil, selected: on)
+        case Pro.yearly: return planRow(id, title: t("На год"), per: t("в год"), badge: t("Выгоднее всего"), selected: on)
+        default: return planRow(id, title: t("Навсегда"), per: t("один платёж"), badge: nil, selected: on)
+        }
+    }
+
+    private var buyTitle: String {
+        if pro.hasTrial(plan) { return t("Попробовать 7 дней бесплатно") }
+        return Pro.subs.contains(plan) ? t("Оформить подписку") : t("Купить навсегда")
+    }
+
+    /// Условия под кнопкой: цена, автопродление, отмена.
     private var finePrint: String {
-        let price = pro.price(plan)
-        switch plan {
-        case Pro.monthly:
-            return Loc.pick("Потом \(price) в месяц. Отменить можно когда угодно в App Store — до конца пробной недели ничего не спишется.",
-                            "Then \(price) a month. Cancel anytime in the App Store — you won’t be charged during the free week.",
-                            "Danach \(price) im Monat. Jederzeit im App Store kündbar — in der Probewoche wird nichts abgebucht.")
-        case Pro.yearly:
-            return Loc.pick("Потом \(price) в год. Отменить можно когда угодно в App Store — до конца пробной недели ничего не спишется.",
-                            "Then \(price) a year. Cancel anytime in the App Store — you won’t be charged during the free week.",
-                            "Danach \(price) im Jahr. Jederzeit im App Store kündbar — in der Probewoche wird nichts abgebucht.")
-        default:
+        guard Pro.subs.contains(plan) else {
             return t("Без подписки: платишь один раз, Pro остаётся с тобой и на новом телефоне с тем же Apple ID.")
         }
+        let price = pro.price(plan) ?? ""
+        let year = plan == Pro.yearly
+        let ru = year ? "в год" : "в месяц", en = year ? "year" : "month", de = year ? "Jahr" : "Monat"
+        if pro.hasTrial(plan) {
+            return Loc.pick("Потом \(price) \(ru), подписка продлевается сама. Отменить можно когда угодно в App Store — если успеть хотя бы за сутки до конца пробной недели, ничего не спишется.",
+                            "Then \(price) a \(en), renewing automatically. Cancel anytime in the App Store — you won’t be charged if you cancel at least a day before the free week ends.",
+                            "Danach \(price) im \(de), verlängert sich automatisch. Jederzeit im App Store kündbar — wenn du spätestens einen Tag vor Ende der Probewoche kündigst, wird nichts abgebucht.")
+        }
+        return Loc.pick("\(price) \(ru), подписка продлевается сама. Отменить можно когда угодно в App Store.",
+                        "\(price) a \(en), renewing automatically. Cancel anytime in the App Store.",
+                        "\(price) im \(de), verlängert sich automatisch. Jederzeit im App Store kündbar.")
     }
 
-    private func planRow(_ id: String, title: String, per: String, badge: String?) -> some View {
-        let selected = plan == id
-        return Button {
+    private func planRow(_ id: String, title: String, per: String, badge: String?, selected: Bool) -> some View {
+        Button {
             if !selected { Haptics.play(.tick) }
-            withAnimation(.easeOut(duration: 0.18)) { plan = id }
+            withAnimation(.easeOut(duration: 0.18)) { picked = id }
         } label: {
             HStack(spacing: 12) {
                 Text(title).font(Theme.body(16, .bold)).foregroundColor(Theme.fg(selected))
                 Spacer(minLength: 8)
                 VStack(alignment: .trailing, spacing: 1) {
-                    Text(pro.price(id)).font(Theme.body(17, .heavy)).foregroundColor(Theme.fg(selected))
+                    Text(pro.price(id) ?? "").font(Theme.body(17, .heavy)).foregroundColor(Theme.fg(selected))
                     Text(per).font(Theme.body(12.5)).foregroundColor(Theme.fgSoft(selected))
                 }
             }
@@ -160,14 +229,15 @@ struct PaywallView: View {
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
-    private func buy() {
-        if ProStore.shared.buy(plan) { return }
-        if Pro.debugBuild {
-            pro.forceDebug(true)
-            ProStore.shared.say(t("Отладка: магазина нет, Pro включён"))
-        } else {
-            ProStore.shared.say(t("Покупки пока недоступны. Проверь, что вошёл в App Store, и попробуй позже."))
-        }
+    private func buy(_ id: String) {
+        if ProStore.shared.buy(id) { return }
+        ProStore.shared.say(t("Покупки пока недоступны. Проверь, что вошёл в App Store, и попробуй позже."))
+    }
+
+    private func reload() { Task { await ProStore.shared.loadProducts() } }
+
+    private func open(_ link: String) {
+        if let url = URL(string: link) { UIApplication.shared.open(url) }
     }
 
     private func restore() {

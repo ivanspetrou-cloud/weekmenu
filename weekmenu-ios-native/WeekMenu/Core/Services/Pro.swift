@@ -34,6 +34,15 @@ final class Pro: ObservableObject {
 
     @Published private(set) var owned: Bool
     @Published private(set) var debug: Bool?
+    /// Куплено навсегда.
+    @Published private(set) var forever = false
+    /// Есть подписка, которая продлится сама: вместе с покупкой навсегда это двойная оплата.
+    @Published private(set) var subRenews = false
+
+    /// Загрузились ли товары из App Store. Без них цен не показываем.
+    enum Store { case loading, ready, failed }
+    @Published var store = Store.loading
+
     /// Цены из App Store в валюте покупателя: товар → «2,99 €». Пусто, пока магазин не ответил.
     @Published private(set) var prices: [String: String] = [:]
     /// Товары с пробным периодом (который положен этому покупателю).
@@ -52,7 +61,9 @@ final class Pro: ObservableObject {
         }
     }
 
-    func markOwned(_ v: Bool) {
+    func markOwned(_ v: Bool, forever: Bool, subRenews: Bool) {
+        if self.forever != forever { self.forever = forever }
+        if self.subRenews != subRenews { self.subRenews = subRenews }
         if owned != v { owned = v }
         d.set(v, forKey: "pro.owned")
     }
@@ -67,19 +78,14 @@ final class Pro: ObservableObject {
     func setStore(prices: [String: String], trials: [String: Bool]) {
         self.prices = prices
         self.trials = trials
+        store = prices.isEmpty ? .failed : .ready
     }
 
-    /// Цена для показа: из App Store, а пока его нет — запасная в евро.
-    func price(_ id: String) -> String {
-        if let p = prices[id] { return p }
-        switch id {
-        case Pro.monthly: return Loc.pick("2,99 €", "€2.99", "2,99 €")
-        case Pro.yearly: return Loc.pick("19,99 €", "€19.99", "19,99 €")
-        default: return Loc.pick("39,99 €", "€39.99", "39,99 €")
-        }
-    }
+    /// Цена из App Store; nil — магазин её не дал, выдумывать нельзя.
+    func price(_ id: String) -> String? { prices[id] }
 
-    func hasTrial(_ id: String) -> Bool { trials[id] ?? (id != Pro.lifetime) }
+    /// Пробная неделя обещана, только если её подтвердил магазин.
+    func hasTrial(_ id: String) -> Bool { trials[id] == true }
 
     /// Функция из Pro: если открыт — выполнить, иначе показать экран оплаты.
     static func gate(_ action: () -> Void) {
@@ -117,9 +123,16 @@ final class ProStore {
         }
     }
 
-    private func loadProducts() async {
+    /// Загрузить товары и цены. Зовётся при запуске и кнопкой «Попробовать ещё раз».
+    func loadProducts() async {
+        await MainActor.run { if self.products.isEmpty { Pro.shared.store = .loading } }
         let list: [Product]
-        do { list = try await Product.products(for: Pro.all) } catch { return }
+        do {
+            list = try await Product.products(for: Pro.all)
+        } catch {
+            await MainActor.run { if self.products.isEmpty { Pro.shared.store = .failed } }
+            return
+        }
         var prices: [String: String] = [:]
         var trials: [String: Bool] = [:]
         var byId: [String: Product] = [:]
@@ -147,14 +160,27 @@ final class ProStore {
     @discardableResult
     func refresh() async -> Bool {
         var has = false
+        var lifetime = false
+        var renews = false
         for await result in Transaction.currentEntitlements {
             if case .verified(let tr) = result, Pro.all.contains(tr.productID), tr.revocationDate == nil {
                 has = true
+                if tr.productID == Pro.lifetime { lifetime = true }
+                if let group = tr.subscriptionGroupID, await willRenew(group) { renews = true }
             }
         }
-        let value = has
-        await MainActor.run { Pro.shared.markOwned(value) }
+        let value = has, forever = lifetime, subRenews = renews
+        await MainActor.run { Pro.shared.markOwned(value, forever: forever, subRenews: subRenews) }
         return value
+    }
+
+    /// Продлится ли подписка сама (false — её уже отменили).
+    private func willRenew(_ group: String) async -> Bool {
+        guard let list = try? await Product.SubscriptionInfo.status(for: group) else { return false }
+        for status in list where status.state != .expired && status.state != .revoked {
+            if case .verified(let info) = status.renewalInfo, info.willAutoRenew { return true }
+        }
+        return false
     }
 
     /// «Восстановить покупки»: синхронизировать с App Store. nil — магазин недоступен.

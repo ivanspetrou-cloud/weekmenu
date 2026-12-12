@@ -56,15 +56,18 @@ enum DetailRenderer {
                     } else if let c = StepRenderer.compact(op, ints) {
                         plain(" — " + c)
                     }
+                    plain(StepRenderer.stopAfter(ns, m.range, segs.map(\.text).joined()))
                     break
                 }
                 var phrase = StepRenderer.phrase(op, dev, ints)
                 let before = segs.map(\.text).joined().trimmingCharacters(in: .whitespaces)
                 if before.isEmpty || ".!?".contains(before.last!) { phrase = phrase.prefix(1).uppercased() + phrase.dropFirst() }
                 plain(phrase)
+                plain(StepRenderer.stopAfter(ns, m.range, segs.map(\.text).joined()))
                 if dev != list[0], let d = Device.byId(list[0]) { subs.append(d.insteadOf) }
             }
             last = m.range.location + m.range.length
+            if StepRenderer.devices[op] != nil, StepRenderer.doubleStop(ns, last, segs.last?.text ?? "") { last += 1 }
         }
         plain(ns.substring(from: last))
         if sentence, let l = segs.last?.text.trimmingCharacters(in: .whitespaces).last, !".!?…»):;,".contains(l) {

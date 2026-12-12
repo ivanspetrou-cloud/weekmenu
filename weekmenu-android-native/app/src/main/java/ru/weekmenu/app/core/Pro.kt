@@ -33,6 +33,17 @@ object Pro {
         private set
     val active: Boolean get() = debug ?: owned
 
+    /** Куплено навсегда. */
+    var forever by mutableStateOf(false)
+        private set
+    /** Есть подписка, которая продлится сама: вместе с покупкой навсегда это двойная оплата. */
+    var subRenews by mutableStateOf(false)
+        private set
+
+    /** Загрузились ли товары из магазина. Без них цен не показываем. */
+    enum class Store { LOADING, READY, FAILED }
+    var store by mutableStateOf(Store.LOADING)
+
     /** Цены из магазина в валюте покупателя: товар → «2,99 €». Пусто, пока магазин не ответил. */
     val prices = mutableStateMapOf<String, String>()
     /** Товары с пробным периодом. */
@@ -46,8 +57,10 @@ object Pro {
         debug = if (ru.weekmenu.app.BuildConfig.PRO_TOGGLE && p.contains("debug")) p.getBoolean("debug", false) else null
     }
 
-    fun markOwned(v: Boolean) {
+    fun markOwned(v: Boolean, forever: Boolean = false, subRenews: Boolean = false) {
         owned = v
+        this.forever = forever
+        this.subRenews = subRenews
         app?.getSharedPreferences(PREFS, Context.MODE_PRIVATE)?.edit()?.putBoolean("owned", v)?.apply()
     }
 
@@ -56,11 +69,8 @@ object Pro {
         app?.getSharedPreferences(PREFS, Context.MODE_PRIVATE)?.edit()?.apply { if (v == null) remove("debug") else putBoolean("debug", v) }?.apply()
     }
 
-    /** Цена для показа: из магазина, а пока его нет — запасная в евро. */
-    fun price(id: String): String = prices[id] ?: when (id) {
-        MONTHLY -> Loc.pick("2,99 €", "€2.99", "2,99 €")
-        YEARLY -> Loc.pick("19,99 €", "€19.99", "19,99 €")
-        else -> Loc.pick("39,99 €", "€39.99", "39,99 €")
-    }
-    fun hasTrial(id: String) = trials[id] ?: (id != LIFETIME)
+    /** Цена из магазина; null — магазин её не дал, выдумывать нельзя. */
+    fun price(id: String): String? = prices[id]
+    /** Пробная неделя обещана, только если её подтвердил магазин. */
+    fun hasTrial(id: String) = trials[id] == true
 }

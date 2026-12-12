@@ -65,12 +65,25 @@ private tailrec fun Context.activity(): Activity? = when (this) {
     else -> null
 }
 
+/** Страницы на трёх языках; лежат в папке docs и публикуются через GitHub Pages. */
+private fun legalUrl(page: String) = "https://ivanspetrou-cloud.github.io/weekmenu/$page-${Loc.lang.code}.html"
+
 /** Экран Pro: что даёт, три тарифа (месяц, год, навсегда), пробная неделя, восстановление покупок. */
 @Composable
 fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
     val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
-    var plan by rememberSaveable { mutableStateOf(Pro.YEARLY) }
+    var picked by rememberSaveable { mutableStateOf(Pro.YEARLY) }
+    // показываем только тарифы, у которых есть настоящая цена
+    val offered = Pro.all.filter { Pro.price(it) != null }
+    val plan = if (picked in offered) picked else offered.firstOrNull() ?: picked
+    val openUrl = { url: String -> runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }; Unit }
+    val manage = { openUrl("https://play.google.com/store/account/subscriptions?package=${ctx.packageName}") }
+    val buy = { id: String ->
+        val act = ctx.activity()
+        if (act == null || !env.billing.buy(act, id)) env.toast(t("Покупки пока недоступны. Проверь, что вошёл в Google Play, и попробуй позже."))
+    }
+    LaunchedEffect(Unit) { if (Pro.store == Pro.Store.FAILED) env.billing.connect() }
     // купили — закрываем сами: открытая функция уже доступна
     val wasActive = remember { Pro.active }
     LaunchedEffect(Pro.active) { if (Pro.active && !wasActive) { Haptics.play(Haptics.Kind.MATCH); onClose() } }
@@ -96,7 +109,12 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
         if (Pro.active) {
             SmallText(t("Pro уже открыт на этом телефоне. Спасибо, что поддерживаешь приложение!"))
         } else {
-            SmallText(if (Pro.hasTrial(plan)) t("Первые 7 дней бесплатно, потом — выбранный тариф.") else t("Один платёж — и всё открыто навсегда."))
+            SmallText(when {
+                plan !in offered -> t("Подписка на месяц или год либо один платёж навсегда.")
+                Pro.hasTrial(plan) -> t("Первые 7 дней бесплатно, потом — выбранный тариф.")
+                plan in Pro.subs -> t("Подписка продлевается сама, отменить можно в любой момент.")
+                else -> t("Один платёж — и всё открыто навсегда.")
+            })
         }
         Column(Modifier.padding(vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(11.dp)) {
             Feature(Icons.Outlined.RestaurantMenu, t("Все 500+ рецептов"), t("В бесплатной версии — 190"))
@@ -106,35 +124,39 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
             Feature(Icons.Outlined.Kitchen, t("Что есть дома и подборки"), t("Меню из запасов и свои списки рецептов"))
         }
         if (!Pro.active) {
-            PlanRow(t("На месяц"), Pro.price(Pro.MONTHLY), t("в месяц"), null, plan == Pro.MONTHLY) { plan = Pro.MONTHLY }
-            PlanRow(t("На год"), Pro.price(Pro.YEARLY), t("в год"), t("Выгоднее всего"), plan == Pro.YEARLY) { plan = Pro.YEARLY }
-            PlanRow(t("Навсегда"), Pro.price(Pro.LIFETIME), t("один платёж"), null, plan == Pro.LIFETIME) { plan = Pro.LIFETIME }
-            PrimaryButton(
-                if (Pro.hasTrial(plan)) t("Попробовать 7 дней бесплатно") else t("Купить навсегда"),
-                Modifier.fillMaxWidth().padding(top = 6.dp),
-            ) {
-                val act = ctx.activity()
-                if (act == null || !env.billing.buy(act, plan)) {
-                    if (BuildConfig.PRO_TOGGLE) { Pro.forceDebug(true); env.toast(t("Отладка: магазина нет, Pro включён")) }
-                    else env.toast(t("Покупки пока недоступны. Проверь, что вошёл в Google Play, и попробуй позже."))
+            when {
+                offered.isNotEmpty() -> {
+                    PlanRows(offered, plan) { picked = it }
+                    PrimaryButton(
+                        when {
+                            Pro.hasTrial(plan) -> t("Попробовать 7 дней бесплатно")
+                            plan in Pro.subs -> t("Оформить подписку")
+                            else -> t("Купить навсегда")
+                        },
+                        Modifier.fillMaxWidth().padding(top = 6.dp),
+                    ) { buy(plan) }
+                    SmallText(finePrint(plan))
+                }
+                Pro.store == Pro.Store.LOADING -> SmallText(t("Загружаем цены из Google Play…"))
+                else -> {
+                    SmallText(t("Не получилось загрузить цены из Google Play. Проверь интернет и что вошёл в аккаунт Google."))
+                    PrimaryButton(t("Попробовать ещё раз"), Modifier.fillMaxWidth().padding(top = 6.dp)) { env.billing.connect() }
                 }
             }
-            SmallText(
-                when (plan) {
-                    Pro.MONTHLY -> Loc.pick("Потом ${Pro.price(plan)} в месяц. Отменить можно когда угодно в Google Play — до конца пробной недели ничего не спишется.",
-                        "Then ${Pro.price(plan)} a month. Cancel anytime in Google Play — you won’t be charged during the free week.",
-                        "Danach ${Pro.price(plan)} im Monat. Jederzeit in Google Play kündbar — in der Probewoche wird nichts abgebucht.")
-                    Pro.YEARLY -> Loc.pick("Потом ${Pro.price(plan)} в год. Отменить можно когда угодно в Google Play — до конца пробной недели ничего не спишется.",
-                        "Then ${Pro.price(plan)} a year. Cancel anytime in Google Play — you won’t be charged during the free week.",
-                        "Danach ${Pro.price(plan)} im Jahr. Jederzeit in Google Play kündbar — in der Probewoche wird nichts abgebucht.")
-                    else -> t("Без подписки: платишь один раз, Pro остаётся с тобой и на новом телефоне с тем же аккаунтом Google.")
-                },
-                Modifier.fillMaxWidth(),
-            )
         } else if (Pro.owned) {
-            LinkButton(t("Управлять подпиской в Google Play")) {
-                runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/account/subscriptions?package=${ctx.packageName}"))) }
+            if (Pro.forever) {
+                if (Pro.subRenews) Notice(t("У тебя уже есть Pro навсегда, а подписка всё ещё продлевается. Отмени её, чтобы не платить дважды."))
+            } else if (Pro.price(Pro.LIFETIME) != null) {
+                PlanRows(listOf(Pro.LIFETIME), Pro.LIFETIME) {}
+                if (Pro.subRenews) Notice(t("Подписка сама не отменится. После покупки отмени её в Google Play, иначе будешь платить дважды."))
+                PrimaryButton(t("Купить навсегда"), Modifier.fillMaxWidth().padding(top = 6.dp)) { buy(Pro.LIFETIME) }
             }
+            // у купивших навсегда без подписки управлять нечем
+            if (!Pro.forever || Pro.subRenews) Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { LinkButton(t("Управлять подпиской в Google Play")) { manage() } }
+        }
+        Column(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            LinkButton(t("Условия использования"), color = Theme.inkSoft) { openUrl(legalUrl("terms")) }
+            LinkButton(t("Политика конфиденциальности"), color = Theme.inkSoft) { openUrl(legalUrl("privacy")) }
         }
         if (BuildConfig.PRO_TOGGLE) Box(Modifier.fillMaxWidth().padding(top = 8.dp), contentAlignment = Alignment.Center) {
             LinkButton(if (Pro.active) t("Отладка: выключить Pro") else t("Отладка: включить Pro"), color = Theme.inkSoft) {
@@ -142,6 +164,42 @@ fun PaywallSheet(env: AppEnv, onClose: () -> Unit) {
             }
         }
     }
+}
+
+/** Условия под кнопкой: цена, автопродление, отмена. */
+private fun finePrint(plan: String): String {
+    val price = Pro.price(plan).orEmpty()
+    val trial = Pro.hasTrial(plan)
+    val year = plan == Pro.YEARLY
+    return when {
+        plan !in Pro.subs -> t("Без подписки: платишь один раз, Pro остаётся с тобой и на новом телефоне с тем же аккаунтом Google.")
+        trial -> Loc.pick(
+            "Потом $price ${if (year) "в год" else "в месяц"}, подписка продлевается сама. Отменить можно когда угодно в Google Play — если успеть до конца пробной недели, ничего не спишется.",
+            "Then $price a ${if (year) "year" else "month"}, renewing automatically. Cancel anytime in Google Play — you won’t be charged if you cancel before the free week ends.",
+            "Danach $price im ${if (year) "Jahr" else "Monat"}, verlängert sich automatisch. Jederzeit in Google Play kündbar — wenn du vor Ende der Probewoche kündigst, wird nichts abgebucht.")
+        else -> Loc.pick(
+            "$price ${if (year) "в год" else "в месяц"}, подписка продлевается сама. Отменить можно когда угодно в Google Play.",
+            "$price a ${if (year) "year" else "month"}, renewing automatically. Cancel anytime in Google Play.",
+            "$price im ${if (year) "Jahr" else "Monat"}, verlängert sich automatisch. Jederzeit in Google Play kündbar.")
+    }
+}
+
+@Composable
+private fun PlanRows(ids: List<String>, selected: String, onPick: (String) -> Unit) {
+    for (id in ids) {
+        val price = Pro.price(id) ?: continue
+        when (id) {
+            Pro.MONTHLY -> PlanRow(t("На месяц"), price, t("в месяц"), null, selected == id) { onPick(id) }
+            Pro.YEARLY -> PlanRow(t("На год"), price, t("в год"), t("Выгоднее всего"), selected == id) { onPick(id) }
+            else -> PlanRow(t("Навсегда"), price, t("один платёж"), null, selected == id) { onPick(id) }
+        }
+    }
+}
+
+/** Предупреждение, которое нельзя пропустить. */
+@Composable
+private fun Notice(text: String) {
+    Text(text, style = Theme.body(14.5f, FontWeight.SemiBold), modifier = Modifier.fillMaxWidth().inkCard(Theme.paper, 18.dp, 14.dp, 3.dp))
 }
 
 @Composable

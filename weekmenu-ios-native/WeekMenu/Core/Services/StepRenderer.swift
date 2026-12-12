@@ -49,16 +49,20 @@ enum StepRenderer {
             if redundant(tag.op, dev, text) {
                 let (cut, add) = attachCompact(out, compact(tag.op, tag.args))
                 out = cut + add
+                out += stopAfter(ns, tag.range, out)
                 if dev != list[0], let d = Device.byId(list[0]) { chips.append(d.insteadOf) }
                 last = tag.range.location + tag.range.length
+                if doubleStop(ns, last, out) { last += 1 }
                 continue
             }
             var phrase = self.phrase(tag.op, dev, tag.args)
             let before = ns.substring(to: tag.range.location).trimmingCharacters(in: .whitespaces)
             if before.isEmpty || ".!?".contains(before.last!) { phrase = phrase.prefix(1).uppercased() + phrase.dropFirst() }
             out += phrase
+            out += stopAfter(ns, tag.range, out)
             if dev != list[0], let d = Device.byId(list[0]) { chips.append(d.insteadOf) }
             last = tag.range.location + tag.range.length
+            if doubleStop(ns, last, out) { last += 1 }
         }
         out += ns.substring(from: last)
         out = out.trimmingCharacters(in: .whitespaces)
@@ -106,6 +110,21 @@ enum StepRenderer {
         while let l = b.last, l == " " { b.removeLast() }
         if b.hasSuffix(".") { b.removeLast() }
         return (b, short.map { " — \($0)" } ?? "")
+    }
+
+    /// Точка после метки, если за ней начинается новое предложение: «Обжарь лук. {FRY 5} Переложи…» → «… — 5 мин. Переложи…»
+    static func stopAfter(_ text: NSString, _ tag: NSRange, _ shown: String) -> String {
+        let before = text.substring(to: tag.location).trimmingCharacters(in: .whitespaces)
+        if let l = before.last, !".!?".contains(l) { return "" }
+        guard let end = shown.trimmingCharacters(in: .whitespaces).last, !".!?…".contains(end) else { return "" }
+        let rest = text.substring(from: tag.location + tag.length)
+        return rest.range(of: "^\\s+\\p{Lu}", options: .regularExpression) != nil ? "." : ""
+    }
+
+    /// «5 Min.» уже кончается точкой — вторую, из текста рецепта, не ставим.
+    static func doubleStop(_ text: NSString, _ next: Int, _ shown: String) -> Bool {
+        let rest = text.substring(from: next)
+        return shown.hasSuffix(".") && rest.hasPrefix(".") && !rest.hasPrefix("..")
     }
 
     /// Как разогреть еду из контейнера тем, что есть.

@@ -1614,5 +1614,41 @@
  "Все рецепты, готовка по шагам, вся семья": {
   "en": "All recipes, step-by-step cooking, the whole family",
   "de": "Alle Rezepte, Schritt für Schritt kochen, die ganze Familie"
+ },
+ "Подписка на месяц или год либо один платёж навсегда.": {
+  "en": "A monthly or yearly subscription, or one payment for good.",
+  "de": "Monats- oder Jahresabo – oder einmal zahlen und für immer behalten."
+ },
+ "Подписка продлевается сама, отменить можно в любой момент.": {
+  "en": "Renews automatically. Cancel anytime.",
+  "de": "Verlängert sich automatisch, jederzeit kündbar."
+ },
+ "Оформить подписку": {
+  "en": "Subscribe",
+  "de": "Abo abschließen"
+ },
+ "Условия использования": {
+  "en": "Terms of use",
+  "de": "Nutzungsbedingungen"
+ },
+ "Политика конфиденциальности": {
+  "en": "Privacy policy",
+  "de": "Datenschutzerklärung"
+ },
+ "У тебя уже есть Pro навсегда, а подписка всё ещё продлевается. Отмени её, чтобы не платить дважды.": {
+  "en": "You already own Pro for life, but your subscription is still renewing. Cancel it so you don’t pay twice.",
+  "de": "Du hast Pro schon für immer, aber dein Abo verlängert sich weiter. Kündige es, damit du nicht doppelt zahlst."
+ },
+ "Загружаем цены из Google Play…": {
+  "en": "Loading prices from Google Play…",
+  "de": "Preise werden aus Google Play geladen…"
+ },
+ "Подписка сама не отменится. После покупки отмени её в Google Play, иначе будешь платить дважды.": {
+  "en": "Your subscription won’t cancel itself. After buying, cancel it in Google Play, or you’ll pay twice.",
+  "de": "Dein Abo endet nicht von selbst. Kündige es nach dem Kauf in Google Play, sonst zahlst du doppelt."
+ },
+ "Не получилось загрузить цены из Google Play. Проверь интернет и что вошёл в аккаунт Google.": {
+  "en": "Couldn’t load prices from Google Play. Check your connection and that you’re signed in to your Google account.",
+  "de": "Die Preise konnten nicht aus Google Play geladen werden. Prüfe die Internetverbindung und ob du in deinem Google-Konto angemeldet bist."
  }
 }

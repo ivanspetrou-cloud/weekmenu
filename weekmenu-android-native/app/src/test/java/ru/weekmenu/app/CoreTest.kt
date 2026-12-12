@@ -187,7 +187,34 @@ class CoreTest {
         assertTrue(c, c.contains("мультиварк"))
         val d = DetailRenderer.render("Обжарь лук ({Q onion}). {FRY 5}", k, 2.0, true) { _, _ -> "40 г" }.plain
         assertEquals("Обжарь лук (40 г) — 5 мин.", d)
+        // после времени идёт новое предложение — между ними точка, но не две
+        assertEquals("Обжарь лук — 8\u00A0мин. Переложи в миску.", StepRenderer.render("Обжарь лук. {FRY 8} Переложи в миску.", k).text)
+        assertEquals("Обжарь лук (40\u00A0г) — 4\u00A0мин. Добавь перец.", DetailRenderer.render("Обжарь лук ({Q onion}). {FRY 4} Добавь перец.", k, 2.0, true) { _, _ -> "40\u00A0г" }.plain)
+        assertEquals("Вари рис — 5\u00A0мин и остуди.", StepRenderer.render("Вари рис {BOIL 5} и остуди.", k).text)
+        Loc.initForTest(read("data/strings.json"), Lang.DE)
+        assertEquals("Zwiebel braten — 8\u00A0Min. Auf einen Teller geben.", StepRenderer.render("Zwiebel braten. {FRY 8} Auf einen Teller geben.", k).text)
+        Loc.initForTest(read("data/strings.json"), Lang.RU)
         // шаг из одной метки — полная фраза
         assertTrue(StepRenderer.render("{BAKE 190 35}", k).text.contains("духовк"))
+    }
+
+    /** После времени и перед новым предложением точка есть во всех шагах, и она одна. */
+    @Test fun noLostStops() {
+        val k = mapOf("stove" to true, "oven" to true, "airfryer" to true, "blender" to true, "toaster" to true, "steamer" to true)
+        val lost = Regex("\\d\u00A0(мин|min) \\p{Lu}|[^.]\\.\\.(?!\\.)")
+        val bad = mutableListOf<String>()
+        for (lang in Lang.entries) {
+            Loc.initForTest(read("data/strings.json"), lang)
+            for (r in catalog.all) for (st in r.steps) {
+                val x = StepRenderer.render(st, k).text
+                if (lost.containsMatchIn(x)) bad += "${r.id} ${lang.code}: $x"
+            }
+            for (r in catalog.all) for (st in RecipeDetails.detail(r.id)?.steps.orEmpty()) {
+                val x = DetailRenderer.render(st.t, k, 2.0, true) { _, _ -> "1" }.plain
+                if (lost.containsMatchIn(x)) bad += "${r.id} ${lang.code} подробно: $x"
+            }
+        }
+        Loc.initForTest(read("data/strings.json"), Lang.RU)
+        assertTrue(bad.take(20).joinToString("\n"), bad.isEmpty())
     }
 }

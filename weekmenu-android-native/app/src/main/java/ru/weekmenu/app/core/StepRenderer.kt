@@ -45,6 +45,8 @@ object StepRenderer {
                 val (cut, add) = attachCompact(out.toString(), compact(tag.op, tag.args))
                 out.setLength(0); out.append(cut).append(add)
             } else out.append(capitalizeIfSentenceStart(out.toString(), phrase(tag.op, dev, tag.args)))
+            out.append(stopAfter(text, tag.range, out))
+            if (doubleStop(text, last, out)) last++
             if (dev != list[0]) Device.byId(list[0])?.let { chips += it.insteadOf }
         }
         out.append(text.substring(last))
@@ -102,6 +104,20 @@ object StepRenderer {
         val cut = if (b.endsWith(".")) b.dropLast(1) else b
         return if (short == null) cut to "" else cut to " — $short"
     }
+
+    private val newSentence = Regex("^\\s+\\p{Lu}")
+
+    /** Точка после метки, если за ней начинается новое предложение: «Обжарь лук. {FRY 5} Переложи…» → «… — 5 мин. Переложи…» */
+    fun stopAfter(text: String, tag: IntRange, shown: CharSequence): String {
+        val before = text.substring(0, tag.first).trimEnd()
+        val closed = before.isEmpty() || before.last() in ".!?"
+        val has = shown.trimEnd().lastOrNull()?.let { it in ".!?…" } ?: true
+        return if (closed && !has && newSentence.containsMatchIn(text.substring(tag.last + 1))) "." else ""
+    }
+
+    /** «5 Min.» уже кончается точкой — вторую, из текста рецепта, не ставим. */
+    fun doubleStop(text: String, next: Int, shown: CharSequence): Boolean =
+        shown.endsWith(".") && text.startsWith(".", next) && !text.startsWith("..", next)
 
     /** Фраза операции на текущем языке. Аргументы: температура и/или минуты. */
     fun phrase(op: String, dev: String, a: List<Int>): String {
@@ -207,12 +223,14 @@ object DetailRenderer {
                                 plain(add)
                             } else StepRenderer.compact(op, ints)?.let { plain(" — $it") }
                         } else plain(StepRenderer.capitalizeIfSentenceStart(before, StepRenderer.phrase(op, dev, ints)))
+                        plain(StepRenderer.stopAfter(text, m.range, segs.joinToString("") { it.text }))
                         minutes += effectiveMinutes(op, dev, ints)
                         if (dev != list[0]) Device.byId(list[0])?.let { subs += it.insteadOf }
                     }
                 }
             }
             last = m.range.last + 1
+            if (op in StepRenderer.devices && StepRenderer.doubleStop(text, last, segs.lastOrNull()?.text ?: "")) last++
         }
         plain(text.substring(last))
         if (sentence) {

@@ -166,6 +166,7 @@ class MainActivity : ComponentActivity() {
         // с сохранённым состоянием, а навигация в новом процессе пустая — без start() открылся бы приветственный экран.
         if (!env.nav.started && !migrating) startup()
         env.billing.connect()
+        if (BuildConfig.DEBUG) showPaywallForShots()
         preferHighRefreshRate()
         setContent {
             val look = ru.weekmenu.app.ui.Look
@@ -183,6 +184,23 @@ class MainActivity : ComponentActivity() {
             MaterialTheme(colorScheme = lightColorScheme(primary = Theme.cherry, background = Theme.butter, surface = Theme.butter, onSurface = Theme.ink)) {
                 if (migrating) Migrating() else AppRoot(env)
             }
+        }
+    }
+
+    /** Для проверки без магазина: adb shell am start … --es paywall ready|owned|failed. Только в отладочной сборке. */
+    private fun showPaywallForShots() {
+        val mode = intent.getStringExtra("paywall") ?: return
+        val pro = ru.weekmenu.app.core.Pro
+        lifecycleScope.launch {
+            kotlinx.coroutines.delay(4000)
+            if (mode != "failed") {
+                pro.prices.putAll(mapOf(pro.MONTHLY to "€2.99", pro.YEARLY to "€19.99", pro.LIFETIME to "€39.99"))
+                pro.subs.forEach { pro.trials[it] = mode != "notrial" }
+                pro.store = ru.weekmenu.app.core.Pro.Store.READY
+            }
+            if (mode == "owned") pro.markOwned(true, forever = false, subRenews = true)
+            if (mode == "double") pro.markOwned(true, forever = true, subRenews = true)
+            env.nav.open(Sheet.Paywall)
         }
     }
 

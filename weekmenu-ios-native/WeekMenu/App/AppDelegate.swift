@@ -40,7 +40,25 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let c = AppCoordinator(window: window, env: app.env)
         coordinator = c
         c.start()
+        #if DEBUG
+        showPaywallForShots()
+        #endif
     }
+
+    #if DEBUG
+    /// Для снимков экрана без App Store: запуск с «-paywall ready», «-paywall owned» или «-paywall failed».
+    private func showPaywallForShots() {
+        guard let mode = UserDefaults.standard.string(forKey: "paywall") else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+            if mode != "failed" {
+                Pro.shared.setStore(prices: [Pro.monthly: "€2.99", Pro.yearly: "€19.99", Pro.lifetime: "€39.99"],
+                                    trials: [Pro.monthly: true, Pro.yearly: true])
+            }
+            if mode == "owned" { Pro.shared.markOwned(true, forever: false, subRenews: true) }
+            PaywallPresenter.show()
+        }
+    }
+    #endif
 
     @objc private func hideKeyboard() { window?.endEditing(true) }
 

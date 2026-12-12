@@ -1618,5 +1618,41 @@
  "Pro уже открыт на этом iPhone. Спасибо, что поддерживаешь приложение!": {
   "en": "Pro is already unlocked on this iPhone. Thanks for supporting the app!",
   "de": "Pro ist auf diesem iPhone schon freigeschaltet. Danke, dass du die App unterstützt!"
+ },
+ "Подписка на месяц или год либо один платёж навсегда.": {
+  "en": "A monthly or yearly subscription, or one payment for good.",
+  "de": "Monats- oder Jahresabo – oder einmal zahlen und für immer behalten."
+ },
+ "Подписка продлевается сама, отменить можно в любой момент.": {
+  "en": "Renews automatically. Cancel anytime.",
+  "de": "Verlängert sich automatisch, jederzeit kündbar."
+ },
+ "Оформить подписку": {
+  "en": "Subscribe",
+  "de": "Abo abschließen"
+ },
+ "Условия использования": {
+  "en": "Terms of use",
+  "de": "Nutzungsbedingungen"
+ },
+ "Политика конфиденциальности": {
+  "en": "Privacy policy",
+  "de": "Datenschutzerklärung"
+ },
+ "У тебя уже есть Pro навсегда, а подписка всё ещё продлевается. Отмени её, чтобы не платить дважды.": {
+  "en": "You already own Pro for life, but your subscription is still renewing. Cancel it so you don’t pay twice.",
+  "de": "Du hast Pro schon für immer, aber dein Abo verlängert sich weiter. Kündige es, damit du nicht doppelt zahlst."
+ },
+ "Загружаем цены из App Store…": {
+  "en": "Loading prices from the App Store…",
+  "de": "Preise werden aus dem App Store geladen…"
+ },
+ "Подписка сама не отменится. После покупки отмени её в App Store, иначе будешь платить дважды.": {
+  "en": "Your subscription won’t cancel itself. After buying, cancel it in the App Store, or you’ll pay twice.",
+  "de": "Dein Abo endet nicht von selbst. Kündige es nach dem Kauf im App Store, sonst zahlst du doppelt."
+ },
+ "Не получилось загрузить цены из App Store. Проверь интернет и попробуй ещё раз.": {
+  "en": "Couldn’t load prices from the App Store. Check your connection and try again.",
+  "de": "Die Preise konnten nicht aus dem App Store geladen werden. Prüfe die Internetverbindung und versuch es noch einmal."
  }
 }
