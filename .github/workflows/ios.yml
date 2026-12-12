@@ -56,7 +56,7 @@ jobs:
             cp "$f" "$DATA/Library/Application Support/state.json"
             ARGS=$(cat "weekmenu-ios-native/tools/shots/$name.args" 2>/dev/null || true)
             xcrun simctl launch "$DEV" ru.weekmenu.app $ARGS
-            sleep 6
+            sleep 20
             xcrun simctl io "$DEV" screenshot "shots/$name.png"
           done
 
